@@ -66,7 +66,8 @@ mark{background:var(--accbg);color:inherit;border-radius:2px}
 #fmore{font:inherit;font-size:12px;margin:6px 0;padding:4px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
 .tag.b0,.tag.b1,.tag.b2,.tag.b3{font-weight:700;color:#fff;border:0}
 .tag.b0{background:#c0392b}.tag.b1{background:#d68910}.tag.b2{background:#2e86c1}.tag.b3{background:#555}
-.ban{display:inline-block;margin:0 0 8px;padding:3px 10px;border-radius:6px;font-weight:700;color:#fff;font-size:13px}
+.ban{display:inline-block;margin:0 0 8px;vertical-align:middle;padding:3px 10px;border-radius:6px;font-weight:700;color:#fff;font-size:13px}
+.meta .ban{margin:0 0 0 10px;padding:1px 8px;text-transform:none;letter-spacing:normal;font-size:12px}
 .ban.b0{background:#c0392b}.ban.b1{background:#d68910}.ban.b2{background:#2e86c1}.ban.b3{background:#555}
 .yrf{border:1px dashed #8e5bb5;border-radius:8px;background:color-mix(in srgb,#8e5bb5 6%,var(--card));padding:8px 12px 10px;margin:14px 0 2px}
 .yrf .yt{font-weight:700;font-size:13px;color:#8e5bb5}.yrf .yt span{font-weight:500}
@@ -181,7 +182,7 @@ body:not(.faqv) #faqView{display:none}
 <footer>
 Rulings: Sammlung von <a href="https://www.edisonformat.com/rulings.html" target="_blank" rel="noopener">edisonformat.com</a> (basierend auf der archivierten UDE Gameplay FAQ und Konami Card-Ruling-Dokumenten), inkl. „Relevant Functional Errata“. Rulings auf Englisch (Original) und Deutsch (Übersetzung von Claude, 2205 von 2205 Abschnitten übersetzt). Deutsche Namen und Kartentexte aus der Kartenliste edison-cards.json. Pro Karte zwei Abschnitte: oben (grün) die historischen Pre-UTW-Rulings von edisonformat.com, darunter (gold) Edison-Accurate PSCT und Revised/Post-UTW Rulings von <a href="https://edisonformat.net/card" target="_blank" rel="noopener">edisonformat.net</a> (Englisch original, Deutsch übersetzt von Claude, Stand 20.12.2026).
 Bannliste: <span class="tag b0">Verboten</span> <span class="tag b1">Limitiert</span> <span class="tag b2">Semi-limitiert</span> <span class="tag b3">Nicht erlaubt</span> = Edison-Format-Bannliste (Stand März 2010) nach edisonformat.net; „Nicht erlaubt“ = Karte ist im Format nicht zugelassen. Zusätzlich (lila, gestrichelt, im edisonformat.net-Abschnitt) Pre-UTW-Rulings von <a href="https://ygoretroformat.com/rulings/" target="_blank" rel="noopener">ygoretroformat.com</a>, die auf edisonformat.com/.net fehlen (dort ohne Quellenangabe; bei Widerspruch gilt edisonformat.net).
-Markierung <span class="tag gap">DE-Name fehlt</span>: Eintrag konnte keiner Karte der Kartenliste zugeordnet werden. Stand der Daten: 20.12.2026.<br>FAQ: 10.962 Frage-Antwort-Rulings von <a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> (Englisch original, Deutsch übersetzt von Claude: 4209 übersetzt), mit Themenfilter. „geprüft“ = auf edisonrulings.org als verifiziert markiert.
+Markierung <span class="tag gap">DE-Name fehlt</span>: Eintrag konnte keiner Karte der Kartenliste zugeordnet werden. Stand der Daten: 20.12.2026.<br>FAQ: 10.962 Frage-Antwort-Rulings von <a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> (Englisch original, Deutsch übersetzt von Claude: 5797 übersetzt), mit Themenfilter. „geprüft“ = auf edisonrulings.org als verifiziert markiert.
 </footer>
 <script src="cards.js"></script>
 <script src="faq.js"></script>
@@ -222,8 +223,8 @@ function render(c,terms){
   if(c.np||c.nr)tags.push('<span class="tag n">edisonformat.net</span>');
   if(c.fq)tags.push('<span class="tag f">FAQ '+c.fq.length+'</span>');
   d.innerHTML='<summary><span class="dot '+dotCls(c.t)+'"></span><span class="en">'+hl(c.en,terms)+'</span>'+(c.de?'<span class="de">'+hl(c.de,terms)+'</span>':'')+'<span class="tags">'+tags.join('')+'</span></summary>';
-  d.addEventListener('toggle',()=>{if(d.open&&!d.querySelector('.body'))d.appendChild(body(c));},{once:false});
-  if(d.open)d.appendChild(body(c));
+  d.addEventListener('toggle',()=>{if(d.open&&!d.querySelector('.body'))d.appendChild(body(c));if(d.open)alignBan(d);},{once:false});
+  if(d.open){d.appendChild(body(c));requestAnimationFrame(()=>alignBan(d));}
   return d;}
 function eff(t){return String(t||'').replace(/\r/g,'').replace(/([.!?)])[ \t]+(?=[A-ZÄÖÜ①-⑳„"“])/g,'$1\n').replace(/\n{2,}/g,'\n');}
 function numDe(en,de,dn){if(!en||!de)return de;if(dn&&!/[①-⑳]/.test(circ(de))){const L=eff(circ(de)).split('\n').filter(s=>s.trim());if(L.length===dn.length)return L.map((s,i)=>dn[i]>='1'&&dn[i]<='9'?String.fromCharCode(0x245F+ +dn[i])+' '+s:s).join('\n');}const ce=eff(circ(en)),m=ce.match(/^[①-⑳]/gm)||[];if(!m.length||/[①-⑳]/.test(de))return de;const L=eff(circ(de)).split('\n').filter(s=>s.trim());return L.length===m.length?L.map((s,i)=>m[i]+' '+s).join('\n'):de;}
@@ -243,7 +244,7 @@ function net(c){const u='https://edisonformat.net/card?name='+encodeURIComponent
 function yrf(c){const ul=a=>'<ul>'+a.map(x=>'<li>'+esc(x).replace(/&quot;/g,'"')+'</li>').join('')+'</ul>';const de=c.y.every(x=>x[1]);
   return '<div class="yrf"><div class="yt">Ygoretroformat.com <span>(zusätzliche Pre-UTW-Rulings, ohne Quellenangabe)</span></div><div class="src">Quelle: <a href="'+esc(c.yu)+'" target="_blank" rel="noopener">'+esc(c.yu)+'</a> · '+c.y.length+' Rulings, die auf edisonformat.com/.net fehlen. Bei Widerspruch gilt edisonformat.net.</div>'
    +both(bx(ul(c.y.map(x=>x[0]))),de?bx(ul(c.y.map(x=>x[1]))):(c.y.some(x=>x[1])?bx(ul(c.y.map(x=>x[1]||'(Übersetzung folgt) '+x[0]))):''),false)+'</div>';}
-function qa(q,s,a){return '<p class="fq">'+esc(q)+'</p>'+(s?'<p class="fs">'+esc(s)+'</p>':'')+'<p class="fa">'+esc(a)+'</p>';}
+function qa(q,s,a){return '<p class="fq">'+esc(circ(q))+'</p>'+(s?'<p class="fs">'+esc(circ(s))+'</p>':'')+'<p class="fa">'+esc(circ(a))+'</p>';}
 const FSTEP=40;
 function fboth(en,de){const L=$('lang').value;const P='<p class="pend">Deutsche Übersetzung folgt noch.</p>';
   if(L==='en')return linkify(en);if(L==='de')return de?linkify(de):P+linkify(en);
@@ -261,11 +262,17 @@ function faq(c){const tp=$('topic').value;const all=(c.fq||[]).length;const [h0,
   h+='<div class="fnote">'+(tp?n+' von '+all+' FAQs zum Thema „'+esc(tl(tp))+'“':all+' FAQs')+'</div><div class="fl">'+h0+'</div>';
   if(n>FSTEP)h+='<button type="button" id="fmore" data-k="'+FSTEP+'">Weitere FAQs anzeigen ('+(n-FSTEP)+')</button>';
   return h+'</section>';}
+function alignBan(d){const t=d.querySelector('summary .tags'),bn=d.querySelector('.meta .ban');if(!t||!bn||!d.open)return;
+  bn.style.marginLeft='10px';const tl=(t.firstElementChild||t).getBoundingClientRect().left,bl=bn.getBoundingClientRect().left;
+  if(!tl||!bl)return;const dx=Math.min(tl-bl,Math.min(t.getBoundingClientRect().right,bn.parentNode.getBoundingClientRect().right-1)-bn.getBoundingClientRect().right);if(dx>0)bn.style.marginLeft=(10+dx)+'px';}
+window.addEventListener('resize',()=>document.querySelectorAll('details[open]').forEach(alignBan));
+function deD(s){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s);return m?m[3]+'.'+m[2]+'.'+m[1]:s;}
 function body(c){
   const b=document.createElement('div');b.className='body';let h='';
   if(c.gf){b.innerHTML=faq(c);return b;}
-  if(c.t&&!c.g)h+='<div class="meta">'+esc(c.t)+(c.d?' · seit '+esc(c.d):'')+(c.al?' · früher: '+esc(c.al.join(' / ')):'')+'</div>';
-  if(c.b!=null)h+='<div class="ban b'+c.b+'">Edison-Bannliste: '+BANL[c.b]+' ('+BANX[c.b]+')</div>';
+  const banH=c.b!=null?'<span class="ban b'+c.b+'">Edison-Bannliste: '+BANL[c.b]+' ('+BANX[c.b]+')</span>':'';
+  if(c.t&&!c.g)h+='<div class="meta">'+esc(c.t)+(c.d?' · seit '+esc(deD(c.d)):'')+(c.al?' · früher: '+esc(c.al.join(' / ')):'')+(banH?' '+banH:'')+'</div>';
+  else if(banH)h+='<div>'+banH+'</div>';
   if(c.g){h+=(c.x?'<p class="txt">'+esc(c.x)+'</p>':'');}
   else h+='<div class="secs">';
   h+='<section class="sec com"><div class="nt">Edisonformat.com <span>(Historical, Pre-UTW Rulings)</span></div><div class="src">Quelle: <a href="https://www.edisonformat.com/rulings" target="_blank" rel="noopener">https://www.edisonformat.com/rulings</a></div>';
@@ -329,11 +336,11 @@ function fcol(de,en){const L=$('flang').value;const P='<p class="pend">Deutsche 
   if(L==='en')return en;if(L==='de')return de||P+en;
   return '<div class="cols"><div class="col"><div class="lang">Deutsch</div>'+(de||P)+'</div><div class="col cen"><div class="lang">English</div>'+en+'</div></div>';}
 function fitem(j){const it=F.items[j];const L=$('flang').value;
-  const ti=L==='en'?esc(it.q):(it.qd?esc(it.qd)+(L==='both'?'<small>'+esc(it.q)+'</small>':''):esc(it.q));
+  const ti=L==='en'?esc(circ(it.q)):(it.qd?esc(circ(it.qd))+(L==='both'?'<small>'+esc(circ(it.q))+'</small>':''):esc(circ(it.q)));
   const vb=it.v?'<button type="button" class="vb ok" title="Von einer Person geprüft, die sich mit den Yu-Gi-Oh!-Regeln auskennt. Geprüfte Interaktionen geben die Ruling-Logik mit höherer Wahrscheinlichkeit richtig wieder.">✓</button>'
     :'<button type="button" class="vb no" title="Diese Interaktion ist noch nicht geprüft. Bis zur Bestätigung als vorläufig betrachten.">!</button>';
   const chips=(it.c||[]).map(n=>'<a class="x" href="#" data-n="'+esc((fcard(n)||{}).en||n)+'">'+esc(fname(n))+'</a>').join('');
-  const sc=(s,a)=>'<div class="sct">'+linkify(esc(s))+'</div><p>'+linkify(esc(a))+'</p>';
+  const sc=(s,a)=>'<div class="sct">'+linkify(esc(circ(s)))+'</div><p>'+linkify(esc(circ(a)))+'</p>';
   const tags=it.t.map(tg=>'<button type="button" class="rtg" data-t="'+esc(tg)+'" data-r="'+ftopic(tg)+'" title="'+(ftopic(tg)?'Regelthema öffnen':'nach Thema filtern')+'">'+esc(tl(tg))+'</button>').join('');
   return '<article class="fitem"><div class="fh"><h3>'+ti+'</h3>'+vb+'</div>'+(chips?'<div class="fchips">'+chips+'</div>':'')
     +'<div class="fsc">'+fcol(it.qd?sc(it.sd,it.ad):'',sc(it.s,it.a))+'</div>'
