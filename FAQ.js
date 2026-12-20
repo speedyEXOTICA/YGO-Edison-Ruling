@@ -47991,10 +47991,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why doesn't Light-Imprisoning Mirror negate Archlord Kristya's Special Summon lock?",
  "s": "Archlord Kristya is face-up while Light-Imprisoning Mirror is active.",
- "a": "Kristya's Special Summon lock is a continuous effect, not an activated effect, so Light-Imprisoning Mirror does not negate it.",
- "qd": "Warum annulliert „Lichteinsperrender Spiegel“ die Spezialbeschwörungssperre von „Erzherrscher Kristya“ nicht?",
- "sd": "„Erzherrscher Kristya“ liegt offen, während „Lichteinsperrender Spiegel“ aktiv ist.",
- "ad": "Die Spezialbeschwörungssperre von Kristya ist ein Dauereffekt, kein aktivierter Effekt, daher annulliert „Lichteinsperrender Spiegel“ sie nicht."
+ "a": "Kristya's Special Summon lock is a continuous effect, not an activated effect, so Light-Imprisoning Mirror does not negate it."
 },
 {
  "i": "i3tv",
@@ -48002,10 +47999,7 @@ window.EDFAQ={
  "t": ["missing-timing", "damage-step"],
  "q": "If a monster equipped with Armory Arm is destroyed, does Dupe Frog miss timing?",
  "s": "Dupe Frog is destroyed by battle while Armory Arm's effect would inflict damage.",
- "a": "No. Armory Arm's damage and Dupe Frog's search both trigger in Damage Step substep 7 and go on the same chain (mandatory Armory Arm first, optional Dupe Frog after it), so Dupe Frog does not miss the timing.",
- "qd": "Wenn ein mit „Waffe aus der Waffenkammer“ ausgerüstetes Monster zerstört wird, verpasst „Täuschungsfrosch“ den Zeitpunkt?",
- "sd": "„Täuschungsfrosch“ wird durch Kampf zerstört, während der Effekt von „Waffe aus der Waffenkammer“ Schaden zufügen würde.",
- "ad": "Nein. Der Schaden von „Waffe aus der Waffenkammer“ und die Suche von „Täuschungsfrosch“ werden beide in Teilschritt 7 des Damage Step ausgelöst und kommen in dieselbe Kette (verpflichtend „Waffe aus der Waffenkammer“ zuerst, optional „Täuschungsfrosch“ danach), daher verpasst „Täuschungsfrosch“ den Zeitpunkt nicht."
+ "a": "No. Armory Arm's damage and Dupe Frog's search both trigger in Damage Step substep 7 and go on the same chain (mandatory Armory Arm first, optional Dupe Frog after it), so Dupe Frog does not miss the timing."
 },
 {
  "i": "i3tw",
@@ -48013,10 +48007,7 @@ window.EDFAQ={
  "t": [],
  "q": "In the End Phase, who chooses the order of phase-trigger effects like Judgment Dragon and Jester Confit?",
  "s": "Both players have End Phase trigger effects available.",
- "a": "The turn player chooses whether to activate their effect first; if they pass, the opponent may choose, then mandatory effects resolve in order.",
- "qd": "Wer wählt in der End Phase die Reihenfolge von Phasen-Triggereffekten wie „Urteilsdrache“ und „Narrenconfit“?",
- "sd": "Beide Spieler haben Triggereffekte in der End Phase verfügbar.",
- "ad": "Der Spieler am Zug entscheidet, ob er seinen Effekt zuerst aktiviert; passt er, darf der Gegner wählen, dann werden verpflichtende Effekte der Reihe nach abgehandelt."
+ "a": "The turn player chooses whether to activate their effect first; if they pass, the opponent may choose, then mandatory effects resolve in order."
 },
 {
  "i": "i3tx",
@@ -48024,10 +48015,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Shura destroys Machina Fortress and Fortress destroys Shura, does Shura still tag out?",
  "s": "Shura destroys Fortress by battle and Fortress's effect activates.",
- "a": "Yes. Both effects activate and can be chained; Shura's effect still resolves.",
- "qd": "Wenn Shura „Maschinenwesen Festung“ zerstört und Fortress Shura zerstört, wechselt Shura trotzdem aus?",
- "sd": "Shura zerstört Fortress durch Kampf, und der Effekt von Fortress wird aktiviert.",
- "ad": "Ja. Beide Effekte werden aktiviert und können gekettet werden; der Effekt von Shura wird trotzdem abgehandelt."
+ "a": "Yes. Both effects activate and can be chained; Shura's effect still resolves."
 },
 {
  "i": "i3ty",
@@ -48035,10 +48023,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I chain Gemini Spark in the Damage Step after Honest is used?",
  "s": "Honest is activated during damage calculation and you control Elemental HERO Neos Alius.",
- "a": "No. Gemini Spark cannot be activated during the Damage Step.",
- "qd": "Kann ich „Zwillingsfunke“ im Damage Step ketten, nachdem „Aufrichtig“ eingesetzt wurde?",
- "sd": "„Aufrichtig“ wird während der Schadensberechnung aktiviert, und du kontrollierst „Elementar-HELD Another Neos“.",
- "ad": "Nein. „Zwillingsfunke“ kann im Damage Step nicht aktiviert werden."
+ "a": "No. Gemini Spark cannot be activated during the Damage Step."
 },
 {
  "i": "i3tz",
@@ -48046,10 +48031,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I use Honest in response to an opponent's Honest?",
  "s": "Your opponent activates Honest during damage calculation.",
- "a": "Yes, you can chain Honest, but the chain link 1 Honest will resolve last and usually ends up favorable for that player.",
- "qd": "Kann ich „Aufrichtig“ als Antwort auf das „Aufrichtig“ des Gegners einsetzen?",
- "sd": "Dein Gegner aktiviert „Aufrichtig“ während der Schadensberechnung.",
- "ad": "Ja, du kannst „Aufrichtig“ ketten, aber das „Aufrichtig“ als Glied 1 wird zuletzt abgehandelt und fällt meist zugunsten dieses Spielers aus."
+ "a": "Yes, you can chain Honest, but the chain link 1 Honest will resolve last and usually ends up favorable for that player."
 },
 {
  "i": "i3u0",
@@ -48057,10 +48039,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Fairy Box reduces an attacker's ATK to 0, what can still increase its ATK that battle?",
  "s": "Fairy Box's coin toss succeeds and the attacking monster's ATK becomes 0.",
- "a": "Only monster effects: Trap Cards and Quick-Play Spells can't further increase its ATK this battle, but a monster effect such as Injection Fairy Lily can still raise its own ATK (Fairy Box ruling).",
- "qd": "Was kann die ATK eines Angreifers in diesem Kampf noch erhöhen, nachdem „Elfenbox“ sie auf 0 gesenkt hat?",
- "sd": "Der Münzwurf von „Elfenbox“ gelingt, und die ATK des angreifenden Monsters werden 0.",
- "ad": "Nur Monstereffekte: Fallenkarten und Schnellzauber können seine ATK in diesem Kampf nicht weiter erhöhen, aber ein Monstereffekt wie „Injektionsfee Lily“ kann seine eigenen ATK trotzdem erhöhen (Ruling zu „Elfenbox“)."
+ "a": "Only monster effects: Trap Cards and Quick-Play Spells can't further increase its ATK this battle, but a monster effect such as Injection Fairy Lily can still raise its own ATK (Fairy Box ruling)."
 },
 {
  "i": "i3u1",
@@ -48068,10 +48047,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Solemn Judgment negate the Summon from Miracle Fusion, and is banishing a cost?",
  "s": "Miracle Fusion is activated to Summon Absolute Zero.",
- "a": "You cannot negate the Summon itself with Solemn; you must negate Miracle Fusion's activation. The banish is part of the effect, not a cost, and D.D. Crow can only remove potential materials.",
- "qd": "Kann „Feierliches Urteil“ die Beschwörung durch „Wunderfusion“ annullieren, und ist das Verbannen Kosten?",
- "sd": "„Wunderfusion“ wird aktiviert, um Absolute Zero zu beschwören.",
- "ad": "Die Beschwörung selbst kannst du mit Solemn nicht annullieren; du musst die Aktivierung von „Wunderfusion“ annullieren. Das Verbannen ist Teil des Effekts, keine Kosten, und „D.D. Krähe“ kann nur mögliche Materialien entfernen."
+ "a": "You cannot negate the Summon itself with Solemn; you must negate Miracle Fusion's activation. The banish is part of the effect, not a cost, and D.D. Crow can only remove potential materials."
 },
 {
  "i": "i3u2",
@@ -48079,10 +48055,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can tokens be used as materials for Chimeratech Fortress Dragon?",
  "s": "A player wants to contact fuse Chimeratech Fortress Dragon using a Token.",
- "a": "No. Per the Edison ruling, Tokens can't be used as Material for Chimeratech Fortress Dragon.",
- "qd": "Können Spielmarken als Materialien für „Chimeratech-Festungsdrache“ verwendet werden?",
- "sd": "Ein Spieler will „Chimeratech-Festungsdrache“ per Kontaktfusion mit einer Spielmarke beschwören.",
- "ad": "Nein. Laut Edison-Ruling können Spielmarken nicht als Material für „Chimeratech-Festungsdrache“ verwendet werden."
+ "a": "No. Per the Edison ruling, Tokens can't be used as Material for Chimeratech Fortress Dragon."
 },
 {
  "i": "i3u3",
@@ -48090,10 +48063,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "If Stardust Dragon/Assault Mode negates Geartown's activation, does Geartown still Special Summon?",
  "s": "Geartown's activation is negated and it is destroyed.",
- "a": "Yes. When Geartown's activation is negated and it is destroyed, CL1 never resolves, so its destruction is the last thing to happen and Geartown's effect can activate in the GY.",
- "qd": "Wenn „Sternenstaubdrache/Angriffsmodus“ die Aktivierung von „Antriebsstadt“ annulliert, beschwört „Antriebsstadt“ trotzdem als Spezialbeschwörung?",
- "sd": "Die Aktivierung von „Antriebsstadt“ wird annulliert, und es wird zerstört.",
- "ad": "Ja. Wird die Aktivierung von „Antriebsstadt“ annulliert und es zerstört, wird Glied 1 nie abgehandelt, daher ist seine Zerstörung das Letzte, was geschieht, und der Effekt von „Antriebsstadt“ kann im Friedhof aktiviert werden."
+ "a": "Yes. When Geartown's activation is negated and it is destroyed, CL1 never resolves, so its destruction is the last thing to happen and Geartown's effect can activate in the GY."
 },
 {
  "i": "i3u4",
@@ -48101,10 +48071,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "If Brionac is Summoned and the turn player uses priority to activate its effect, can I chain Bottomless Trap Hole?",
  "s": "Brionac is Summoned and its ignition effect is activated as chain link 1.",
- "a": "Yes. Ignition Effect Priority lets Brionac's effect be CL1 before you respond, but you can still chain Bottomless Trap Hole as CL2; Brionac is banished first and its effect still resolves.",
- "qd": "Wenn Brionac beschworen wird und der Spieler am Zug mit Priorität seinen Effekt aktiviert, kann ich „Bodenlose Fallgrube“ ketten?",
- "sd": "Brionac wird beschworen, und sein Aktivierungseffekt wird als Glied 1 aktiviert.",
- "ad": "Ja. Die Priorität für Aktivierungseffekte lässt den Effekt von Brionac Glied 1 sein, bevor du antwortest, aber du kannst trotzdem „Bodenlose Fallgrube“ als Glied 2 ketten; Brionac wird zuerst verbannt, und sein Effekt wird trotzdem abgehandelt."
+ "a": "Yes. Ignition Effect Priority lets Brionac's effect be CL1 before you respond, but you can still chain Bottomless Trap Hole as CL2; Brionac is banished first and its effect still resolves."
 },
 {
  "i": "i3u5",
@@ -48112,10 +48079,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Light-Imprisoning Mirror negate Jain's 300 ATK boost?",
  "s": "Jain battles while Light-Imprisoning Mirror is active.",
- "a": "No. Jain's boost is not an activated effect, so Light-Imprisoning Mirror does not negate it.",
- "qd": "Annulliert „Lichteinsperrender Spiegel“ die ATK-Erhöhung um 300 von Jain?",
- "sd": "Jain kämpft, während „Lichteinsperrender Spiegel“ aktiv ist.",
- "ad": "Nein. Die Erhöhung von Jain ist kein aktivierter Effekt, daher annulliert „Lichteinsperrender Spiegel“ sie nicht."
+ "a": "No. Jain's boost is not an activated effect, so Light-Imprisoning Mirror does not negate it."
 },
 {
  "i": "i3u6",
@@ -48123,10 +48087,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Goyo Guardian destroys Ryko by battle, does Goyo still Special Summon it if Ryko's effect destroys Goyo?",
  "s": "Ryko is destroyed by battle and its effect targets Goyo Guardian.",
- "a": "No. Ryko's Flip effect destroys Goyo in Damage Step substep 6, before Goyo's effect would activate in substep 7, so Goyo is not on the field to activate. (If Goyo had already activated, it would still Summon even if destroyed afterwards.)",
- "qd": "Wenn „Goyowächter“ Ryko durch Kampf zerstört, beschwört Goyo ihn trotzdem als Spezialbeschwörung, wenn der Effekt von Ryko Goyo zerstört?",
- "sd": "Ryko wird durch Kampf zerstört, und sein Effekt wählt „Goyowächter“ als Ziel.",
- "ad": "Nein. Der Flipeffekt von Ryko zerstört Goyo in Teilschritt 6 des Damage Step, bevor der Effekt von Goyo in Teilschritt 7 aktiviert würde, daher ist Goyo zur Aktivierung nicht auf dem Feld. (Wäre Goyo bereits aktiviert worden, würde er trotzdem beschwören, auch wenn er danach zerstört wird.)"
+ "a": "No. Ryko's Flip effect destroys Goyo in Damage Step substep 6, before Goyo's effect would activate in substep 7, so Goyo is not on the field to activate. (If Goyo had already activated, it would still Summon even if destroyed afterwards.)"
 },
 {
  "i": "i3u8",
@@ -48134,10 +48095,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Gearframe targets a monster to equip and Treacherous Trap Hole destroys the targets, where does Gearframe go?",
  "s": "Treacherous Trap Hole destroys the equip target before Gearframe can equip.",
- "a": "Gearframe is sent to the Graveyard since it has no valid monster to equip to.",
- "qd": "Wenn Gearframe ein Monster zum Ausrüsten als Ziel wählt und „Heimtückische Fallgrube“ die Ziele zerstört, wohin kommt Gearframe?",
- "sd": "„Heimtückische Fallgrube“ zerstört das Ausrüstungsziel, bevor Gearframe ausgerüstet werden kann.",
- "ad": "Gearframe wird auf den Friedhof gelegt, da er kein gültiges Monster zum Ausrüsten hat."
+ "a": "Gearframe is sent to the Graveyard since it has no valid monster to equip to."
 },
 {
  "i": "i3u9",
@@ -48145,10 +48103,7 @@ window.EDFAQ={
  "t": [],
  "q": "With Rivalry of Warlords and Zombie World active, can Nimble Mega Hamster still summon a monster?",
  "s": "Mega Hamster flips while Zombie World changes all monsters to Zombie.",
- "a": "Yes. Mega Hamster Special Summons the Beast face-down, and Rivalry of Warlords does not stop face-down Summons of a different Type, so the Summon resolves.",
- "qd": "Kann Nimble Mega Hamster unter „Rivalität der Kriegsherren“ und „Zombiewelt“ trotzdem ein Monster beschwören?",
- "sd": "Mega Hamster wird aufgedeckt, während „Zombiewelt“ alle Monster zu Zombies macht.",
- "ad": "Ja. Mega Hamster beschwört das Ungeheuer verdeckt als Spezialbeschwörung, und „Rivalität der Kriegsherren“ verhindert keine verdeckten Beschwörungen eines anderen Typs, daher wird die Beschwörung abgehandelt."
+ "a": "Yes. Mega Hamster Special Summons the Beast face-down, and Rivalry of Warlords does not stop face-down Summons of a different Type, so the Summon resolves."
 },
 {
  "i": "i3ub",
@@ -48156,10 +48111,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Tytannial negates an effect that targets Spirit Reaper, does Reaper still destroy itself?",
  "s": "Spirit Reaper is targeted by an effect that is then negated.",
- "a": "No. Spirit Reaper is destroyed only after a targeting effect resolves; Tytannial negates the activation, so nothing resolves and Spirit Reaper stays.",
- "qd": "Wenn Tytannial einen Effekt annulliert, der „Geister-Sensenmann“ als Ziel wählt, zerstört Reaper sich trotzdem selbst?",
- "sd": "„Geister-Sensenmann“ wird von einem Effekt als Ziel gewählt, der dann annulliert wird.",
- "ad": "Nein. „Geister-Sensenmann“ wird erst zerstört, nachdem ein Effekt mit Ziel abgehandelt wurde; Tytannial annulliert die Aktivierung, daher wird nichts abgehandelt, und „Geister-Sensenmann“ bleibt."
+ "a": "No. Spirit Reaper is destroyed only after a targeting effect resolves; Tytannial negates the activation, so nothing resolves and Spirit Reaper stays."
 },
 {
  "i": "i3uc",
@@ -48167,10 +48119,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can the opponent respond when you manually change a monster's battle position?",
  "s": "A player changes a monster's battle position during their Main Phase.",
- "a": "Yes. After the position change, the opponent may respond with fast effects in the next response window.",
- "qd": "Kann der Gegner antworten, wenn du die Kampfposition eines Monsters manuell änderst?",
- "sd": "Ein Spieler ändert in seiner Main Phase die Kampfposition eines Monsters.",
- "ad": "Ja. Nach dem Positionswechsel kann der Gegner im nächsten Antwortfenster mit schnellen Effekten antworten."
+ "a": "Yes. After the position change, the opponent may respond with fast effects in the next response window."
 },
 {
  "i": "i3ud",
@@ -48178,10 +48127,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent Brain Controls my Absolute Zero and it leaves the field, whose monsters are destroyed?",
  "s": "Absolute Zero is controlled by the opponent when it is sent to the Graveyard.",
- "a": "Absolute Zero activates in its owner's Graveyard and destroys the opponent's monsters, which in this case is the player who was controlling it.",
- "qd": "Wenn mein Gegner meinen Absolute Zero mit „Gehirnkontrolle“ übernimmt und er das Feld verlässt, wessen Monster werden zerstört?",
- "sd": "Absolute Zero wird vom Gegner kontrolliert, als er auf den Friedhof gelegt wird.",
- "ad": "Absolute Zero wird im Friedhof seines Besitzers aktiviert und zerstört die Monster des Gegners, was in diesem Fall der Spieler ist, der ihn kontrolliert hat."
+ "a": "Absolute Zero activates in its owner's Graveyard and destroys the opponent's monsters, which in this case is the player who was controlling it."
 },
 {
  "i": "i3ue",
@@ -48189,10 +48135,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can My Body as a Shield be chained to Royal Oppression?",
  "s": "Royal Oppression is activated to negate a Special Summon.",
- "a": "It can be chained if Oppression would destroy a monster that is already on the field. It cannot be used against inherent summons where the monster is not yet on the field.",
- "qd": "Kann „Mein Körper als Schutzschild“ an „Unterdrückungsherrschaft“ gekettet werden?",
- "sd": "„Unterdrückungsherrschaft“ wird aktiviert, um eine Spezialbeschwörung zu annullieren.",
- "ad": "Es kann gekettet werden, wenn Oppression ein Monster zerstören würde, das bereits auf dem Feld ist. Gegen eingebaute Beschwörungen, bei denen das Monster noch nicht auf dem Feld ist, kann es nicht eingesetzt werden."
+ "a": "It can be chained if Oppression would destroy a monster that is already on the field. It cannot be used against inherent summons where the monster is not yet on the field."
 },
 {
  "i": "i3uf",
@@ -48200,10 +48143,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Armory Arm inflicts damage after Fortress's effect, can I still activate Gorz?",
  "s": "Armory Arm is equipped and its damage effect resolves after a chain.",
- "a": "Yes. The last thing to happen is damage, so Gorz can be activated if you control no cards.",
- "qd": "Wenn „Waffe aus der Waffenkammer“ nach dem Effekt von Fortress Schaden zufügt, kann ich trotzdem Gorz aktivieren?",
- "sd": "„Waffe aus der Waffenkammer“ ist ausgerüstet, und sein Schadenseffekt wird nach einer Kette abgehandelt.",
- "ad": "Ja. Das Letzte, was geschieht, ist der Schaden, daher kann Gorz aktiviert werden, wenn du keine Karten kontrollierst."
+ "a": "Yes. The last thing to happen is damage, so Gorz can be activated if you control no cards."
 },
 {
  "i": "i3uh",
@@ -48211,10 +48151,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Magic Drain is activated and the opponent discards a Spell, do I still draw with Bountiful Artemis?",
  "s": "Magic Drain is activated while Bountiful Artemis is on the field.",
- "a": "Yes. Magic Drain negates the effect, not the activation, so Artemis still triggers and you draw.",
- "qd": "Wenn „Magischer Abfluss“ aktiviert wird und der Gegner einen Zauber abwirft, ziehe ich trotzdem mit „Großzügige Artemis“?",
- "sd": "„Magischer Abfluss“ wird aktiviert, während „Großzügige Artemis“ auf dem Feld ist.",
- "ad": "Ja. „Magischer Abfluss“ annulliert den Effekt, nicht die Aktivierung, daher wird Artemis trotzdem ausgelöst, und du ziehst."
+ "a": "Yes. Magic Drain negates the effect, not the activation, so Artemis still triggers and you draw."
 },
 {
  "i": "i3ui",
@@ -48222,10 +48159,7 @@ window.EDFAQ={
  "t": [],
  "q": "If D.D. Warrior Lady battles and I have Tragoedia in hand, can I summon Tragoedia before DDWL banishes?",
  "s": "A battle reaches the Damage Step with D.D. Warrior Lady involved.",
- "a": "Yes. Tragoedia can be activated in substep 5, and D.D. Warrior Lady resolves in substep 6 afterward.",
- "qd": "Wenn „D.D. Kriegerin“ kämpft und ich „Tragödia“ auf der Hand habe, kann ich „Tragödia“ beschwören, bevor DDWL verbannt?",
- "sd": "Ein Kampf mit „D.D. Kriegerin“ erreicht den Damage Step.",
- "ad": "Ja. „Tragödia“ kann in Teilschritt 5 aktiviert werden, und „D.D. Kriegerin“ wird danach in Teilschritt 6 abgehandelt."
+ "a": "Yes. Tragoedia can be activated in substep 5, and D.D. Warrior Lady resolves in substep 6 afterward."
 },
 {
  "i": "i3uj",
@@ -48233,10 +48167,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Future Fusion to reveal Five-Headed Dragon while Koa'ki Meiru Drago is on the field?",
  "s": "Koa'ki Meiru Drago is face-up; it stops all LIGHT and DARK Special Summons.",
- "a": "No. Koa'ki Meiru Drago stops Special Summons of LIGHT and DARK monsters, and Five-Headed Dragon is DARK. Per Drago's ruling, Future Fusion can't be activated while Drago applies unless you reveal a non-LIGHT/DARK Fusion Monster.",
- "qd": "Kann ich „Zukunftsfusion“ aktivieren, um „Fünfköpfiger Drache“ offenzulegen, während „Drache von Koa'ki Meiru“ auf dem Feld ist?",
- "sd": "„Drache von Koa'ki Meiru“ liegt offen; er verhindert alle Spezialbeschwörungen von LICHT und FINSTERNIS.",
- "ad": "Nein. „Drache von Koa'ki Meiru“ verhindert Spezialbeschwörungen von LICHT- und FINSTERNIS-Monstern, und „Fünfköpfiger Drache“ ist FINSTERNIS. Laut Ruling zu Drago kann „Zukunftsfusion“ nicht aktiviert werden, solange Drago gilt, außer du legst ein Fusionsmonster offen, das nicht LICHT/FINSTERNIS ist."
+ "a": "No. Koa'ki Meiru Drago stops Special Summons of LIGHT and DARK monsters, and Five-Headed Dragon is DARK. Per Drago's ruling, Future Fusion can't be activated while Drago applies unless you reveal a non-LIGHT/DARK Fusion Monster."
 },
 {
  "i": "i3ul",
@@ -48244,10 +48175,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "Does Cross Porter trigger when discarded for Quickdraw Synchron in Edison?",
  "s": "Quickdraw Synchron's effect sends Cross Porter from the hand to the GY and Special Summons Quickdraw.",
- "a": "Yes. Quickdraw Synchron's send is part of its effect, not a cost, and happens together with the Summon ('send ... and Special Summon'), so Cross Porter's 'When this card is sent to the GY' effect does not miss the timing.",
- "qd": "Wird „Querteleportierer“ in Edison ausgelöst, wenn er für „Schnellziehsynchron“ abgeworfen wird?",
- "sd": "Der Effekt von „Schnellziehsynchron“ legt „Querteleportierer“ von der Hand auf den Friedhof und beschwört Quickdraw als Spezialbeschwörung.",
- "ad": "Ja. Das Legen durch „Schnellziehsynchron“ ist Teil seines Effekts, keine Kosten, und geschieht zusammen mit der Beschwörung („lege … und beschwöre als Spezialbeschwörung“), daher verpasst der Effekt „Wenn diese Karte auf den Friedhof gelegt wird“ von „Querteleportierer“ den Zeitpunkt nicht."
+ "a": "Yes. Quickdraw Synchron's send is part of its effect, not a cost, and happens together with the Summon ('send ... and Special Summon'), so Cross Porter's 'When this card is sent to the GY' effect does not miss the timing."
 },
 {
  "i": "i3um",
@@ -48255,10 +48183,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Herald of Orange Light negate D.D. Warrior Lady's banish effect?",
  "s": "D.D. Warrior Lady activates her effect in the Damage Step.",
- "a": "Yes. Herald of Orange Light can be activated in the Damage Step to negate a monster effect.",
- "qd": "Kann „Herold des orangen Lichts“ den Verbannungseffekt von „D.D. Kriegerin“ annullieren?",
- "sd": "„D.D. Kriegerin“ aktiviert ihren Effekt im Damage Step.",
- "ad": "Ja. „Herold des orangen Lichts“ kann im Damage Step aktiviert werden, um einen Monstereffekt zu annullieren."
+ "a": "Yes. Herald of Orange Light can be activated in the Damage Step to negate a monster effect."
 },
 {
  "i": "i3un",
@@ -48266,10 +48191,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "Does Cross Porter miss the timing if it is discarded by Drill Warrior's effect?",
  "s": "Drill Warrior's second effect discards Cross Porter and banishes Drill Warrior.",
- "a": "No. Drill Warrior's discard is part of its effect, not a cost, and happens together with the banish ('and if you do'), so Cross Porter's 'When sent to the GY' effect can activate after it resolves.",
- "qd": "Verpasst „Querteleportierer“ den Zeitpunkt, wenn er durch den Effekt von „Bohrkrieger“ abgeworfen wird?",
- "sd": "Der zweite Effekt von „Bohrkrieger“ wirft „Querteleportierer“ ab und verbannt „Bohrkrieger“.",
- "ad": "Nein. Das Abwerfen durch „Bohrkrieger“ ist Teil seines Effekts, keine Kosten, und geschieht zusammen mit dem Verbannen („und falls du das tust“), daher kann der Effekt „Wenn auf den Friedhof gelegt“ von „Querteleportierer“ nach dem Abhandeln aktiviert werden."
+ "a": "No. Drill Warrior's discard is part of its effect, not a cost, and happens together with the banish ('and if you do'), so Cross Porter's 'When sent to the GY' effect can activate after it resolves."
 },
 {
  "i": "i3uo",
@@ -48277,10 +48199,7 @@ window.EDFAQ={
  "t": [],
  "q": "With Royal Decree face-up, can Prime Material Dragon negate an activated Mirror Force?",
  "s": "Royal Decree is face-up; the opponent attacks with Prime Material Dragon and Mirror Force is activated.",
- "a": "Yes. Royal Decree does not stop Mirror Force from being activated; it only negates its effect. Prime Material Dragon can still negate Mirror Force's activation and destroy it, since that does more than Decree already does.",
- "qd": "Kann „Urmaterialdrache“ ein aktiviertes „Spiegelkraft“ annullieren, während „Königlicher Erlass“ offen liegt?",
- "sd": "„Königlicher Erlass“ liegt offen; der Gegner greift mit „Urmaterialdrache“ an, und „Spiegelkraft“ wird aktiviert.",
- "ad": "Ja. „Königlicher Erlass“ verhindert nicht, dass „Spiegelkraft“ aktiviert wird; es annulliert nur dessen Effekt. „Urmaterialdrache“ kann die Aktivierung von „Spiegelkraft“ trotzdem annullieren und es zerstören, da das mehr bewirkt als Decree ohnehin."
+ "a": "Yes. Royal Decree does not stop Mirror Force from being activated; it only negates its effect. Prime Material Dragon can still negate Mirror Force's activation and destroy it, since that does more than Decree already does."
 },
 {
  "i": "i3uq",
@@ -48288,10 +48207,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Rainbow Dark Dragon be used as the material for Rainbow Neos?",
  "s": "A player wants to Fusion Summon Rainbow Neos.",
- "a": "Yes. Edison Rainbow Neos lists its materials as Elemental HERO Neos + 'Rainbow Dragon' or 'Rainbow Dark Dragon', so Rainbow Dark Dragon is a legal material.",
- "qd": "Kann „Regenbogenfinsternisdrache“ als Material für „Regenbogen-Neos“ verwendet werden?",
- "sd": "Ein Spieler will „Regenbogen-Neos“ als Fusionsbeschwörung beschwören.",
- "ad": "Ja. „Regenbogen-Neos“ in Edison nennt als Materialien „Elementar-HELD Neos“ + „Rainbow Dragon“ oder „Rainbow Dark Dragon“, daher ist „Regenbogenfinsternisdrache“ ein gültiges Material."
+ "a": "Yes. Edison Rainbow Neos lists its materials as Elemental HERO Neos + 'Rainbow Dragon' or 'Rainbow Dark Dragon', so Rainbow Dark Dragon is a legal material."
 },
 {
  "i": "i3ur",
@@ -48299,10 +48215,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Absolute Zero is returned to the Extra Deck, does its effect activate?",
  "s": "Absolute Zero leaves the field without going to the Graveyard.",
- "a": "Yes, if it leaves the field face-up, its effect activates. If it leaves face-down, it does not.",
- "qd": "Wenn Absolute Zero ins Extra Deck zurückgegeben wird, wird sein Effekt aktiviert?",
- "sd": "Absolute Zero verlässt das Feld, ohne auf den Friedhof zu kommen.",
- "ad": "Ja, verlässt er das Feld offen, wird sein Effekt aktiviert. Verlässt er es verdeckt, nicht."
+ "a": "Yes, if it leaves the field face-up, its effect activates. If it leaves face-down, it does not."
 },
 {
  "i": "i3us",
@@ -48310,10 +48223,7 @@ window.EDFAQ={
  "t": [],
  "q": "If the Synchro Monster Summoned by Vayu is flipped face-down by Book of Moon, does it regain its effects when flipped face-up?",
  "s": "A Blackwing Synchro Special Summoned by Vayu has its effects negated, then Book of Moon flips it face-down.",
- "a": "Yes. Vayu's negation applies only to that face-up monster; once it is flipped face-down and later face-up again, it is treated as a new card and its effects apply.",
- "qd": "Wenn das durch Vayu beschworene Synchromonster durch „Buch des Mondes“ verdeckt gedreht wird, erhält es seine Effekte zurück, wenn es aufgedeckt wird?",
- "sd": "Ein durch Vayu als Spezialbeschwörung beschworenes Blackwing-Synchromonster hat annullierte Effekte, dann dreht „Buch des Mondes“ es verdeckt.",
- "ad": "Ja. Die Annullierung durch Vayu gilt nur für dieses offene Monster; sobald es verdeckt und später wieder aufgedeckt wird, wird es als neue Karte behandelt, und seine Effekte gelten."
+ "a": "Yes. Vayu's negation applies only to that face-up monster; once it is flipped face-down and later face-up again, it is treated as a new card and its effects apply."
 },
 {
  "i": "i3ut",
@@ -48321,10 +48231,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Royal Tribute resolves, do both players reveal their hands?",
  "s": "Royal Tribute is activated with Necrovalley on the field.",
- "a": "Yes. Both players reveal their hands so all monster cards can be discarded.",
- "qd": "Wenn „Königlicher Tribut“ abgehandelt wird, legen beide Spieler ihre Hände offen?",
- "sd": "„Königlicher Tribut“ wird aktiviert, während „Tal der Toten“ auf dem Feld ist.",
- "ad": "Ja. Beide Spieler legen ihre Hände offen, damit alle Monsterkarten abgeworfen werden können."
+ "a": "Yes. Both players reveal their hands so all monster cards can be discarded."
 },
 {
  "i": "i3uu",
@@ -48332,10 +48239,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do players need to show their Decks when Nobleman of Crossout destroys a Flip monster?",
  "s": "Nobleman of Crossout destroys and banishes a Set Flip monster.",
- "a": "In paper, yes: if the destroyed monster was a Flip monster, each player banishes all copies from their Deck and both players briefly show their Decks to verify. Online (Duelingbook) the Decks are not revealed.",
- "qd": "Müssen Spieler ihre Decks zeigen, wenn „Adliger der Auslöschung“ ein Flipmonster zerstört?",
- "sd": "„Adliger der Auslöschung“ zerstört und verbannt ein gesetztes Flipmonster.",
- "ad": "Am Tisch ja: War das zerstörte Monster ein Flipmonster, verbannt jeder Spieler alle Exemplare aus seinem Deck, und beide Spieler zeigen kurz ihre Decks zur Prüfung. Online (Duelingbook) werden die Decks nicht offengelegt."
+ "a": "In paper, yes: if the destroyed monster was a Flip monster, each player banishes all copies from their Deck and both players briefly show their Decks to verify. Online (Duelingbook) the Decks are not revealed."
 },
 {
  "i": "i3uv",
@@ -48343,10 +48247,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Oracle of the Sun activate if it is destroyed face-down, like Absolute Zero?",
  "s": "Oracle of the Sun is destroyed while face-down.",
- "a": "Yes. Oracle of the Sun can still activate because it does not require being face-up, unlike Absolute Zero's special ruling.",
- "qd": "Wird „Orakel der Sonne“ aktiviert, wenn es verdeckt zerstört wird, wie bei Absolute Zero?",
- "sd": "„Orakel der Sonne“ wird verdeckt zerstört.",
- "ad": "Ja. „Orakel der Sonne“ kann trotzdem aktiviert werden, weil es nicht offen sein muss, anders als beim besonderen Ruling zu Absolute Zero."
+ "a": "Yes. Oracle of the Sun can still activate because it does not require being face-up, unlike Absolute Zero's special ruling."
 },
 {
  "i": "i3uw",
@@ -48354,10 +48255,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Red-Eyes Darkness Metal Dragon Special Summon Dark Armed Dragon from the Graveyard?",
  "s": "Dark Armed Dragon is in the Graveyard after being properly Summoned.",
- "a": "No. Dark Armed Dragon can only be Special Summoned from the hand by its own procedure, so Red-Eyes Darkness Metal Dragon can't Summon it from the GY, even if it was properly Summoned before.",
- "qd": "Kann „Rotäugiger finsterer Metalldrache“ „Finsterer bewaffneter Drache“ vom Friedhof als Spezialbeschwörung beschwören?",
- "sd": "„Finsterer bewaffneter Drache“ liegt nach ordnungsgemäßer Beschwörung im Friedhof.",
- "ad": "Nein. „Finsterer bewaffneter Drache“ kann nur durch sein eigenes Verfahren von der Hand als Spezialbeschwörung beschworen werden, daher kann „Rotäugiger finsterer Metalldrache“ ihn nicht vom Friedhof beschwören, auch wenn er vorher ordnungsgemäß beschworen wurde."
+ "a": "No. Dark Armed Dragon can only be Special Summoned from the hand by its own procedure, so Red-Eyes Darkness Metal Dragon can't Summon it from the GY, even if it was properly Summoned before."
 },
 {
  "i": "i3ux",
@@ -48365,10 +48263,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "If you Synchro Summon Brionac using Goblin Zombie, can you still use Brionac's effect with Ignition Effect Priority?",
  "s": "Goblin Zombie is sent to the Graveyard as Synchro Material.",
- "a": "No. Goblin Zombie's search is a mandatory trigger that starts a chain after the Synchro Summon, so you lose Ignition Effect Priority; the opponent can respond to the Summon on that chain, and Brionac can only be used after it resolves.",
- "qd": "Wenn du Brionac mit „Goblinzombie“ als Synchrobeschwörung beschwörst, kannst du den Effekt von Brionac trotzdem mit Priorität für Aktivierungseffekte nutzen?",
- "sd": "„Goblinzombie“ wird als Synchromaterial auf den Friedhof gelegt.",
- "ad": "Nein. Die Suche von „Goblinzombie“ ist ein verpflichtender Trigger, der nach der Synchrobeschwörung eine Kette beginnt, daher verlierst du die Priorität für Aktivierungseffekte; der Gegner kann in dieser Kette auf die Beschwörung antworten, und Brionac kann erst nach dem Abhandeln eingesetzt werden."
+ "a": "No. Goblin Zombie's search is a mandatory trigger that starts a chain after the Synchro Summon, so you lose Ignition Effect Priority; the opponent can respond to the Summon on that chain, and Brionac can only be used after it resolves."
 },
 {
  "i": "i3uy",
@@ -48376,10 +48271,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Brain Control a monster and then Book of Moon it, do I keep it after the End Phase?",
  "s": "A monster is taken with Brain Control and then set face-down.",
- "a": "No. Control still returns to the owner at the End Phase.",
- "qd": "Wenn ich ein Monster mit „Gehirnkontrolle“ übernehme und dann „Buch des Mondes“ darauf anwende, behalte ich es nach der End Phase?",
- "sd": "Ein Monster wird mit „Gehirnkontrolle“ übernommen und dann verdeckt gesetzt.",
- "ad": "Nein. Die Kontrolle geht in der End Phase trotzdem an den Besitzer zurück."
+ "a": "No. Control still returns to the owner at the End Phase."
 },
 {
  "i": "i3uz",
@@ -48387,10 +48279,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Machina Peacekeeper equips a Machine and Zombie World changes its type, what happens?",
  "s": "Peacekeeper is equipped to a Machine that becomes a Zombie.",
- "a": "Peacekeeper is destroyed by game mechanics because the equipped monster is no longer a Machine. Its search effect can then activate.",
- "qd": "Wenn „Maschinenwesen Friedensstifter“ an eine Maschine ausgerüstet ist und „Zombiewelt“ ihren Typ ändert, was passiert?",
- "sd": "Peacekeeper ist an eine Maschine ausgerüstet, die zu einem Zombie wird.",
- "ad": "Peacekeeper wird durch die Spielmechanik zerstört, weil das ausgerüstete Monster keine Maschine mehr ist. Sein Sucheffekt kann dann aktiviert werden."
+ "a": "Peacekeeper is destroyed by game mechanics because the equipped monster is no longer a Machine. Its search effect can then activate."
 },
 {
  "i": "i3v1",
@@ -48398,10 +48287,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Oppression negates Book of Life, does the banish still happen?",
  "s": "Book of Life is activated and Royal Oppression negates the Special Summon.",
- "a": "No. The banish is part of Book of Life's effect, so it does not happen if the effect is negated.",
- "qd": "Wenn „Unterdrückungsherrschaft“ „Buch des Lebens“ annulliert, findet das Verbannen trotzdem statt?",
- "sd": "„Buch des Lebens“ wird aktiviert, und „Unterdrückungsherrschaft“ annulliert die Spezialbeschwörung.",
- "ad": "Nein. Das Verbannen ist Teil des Effekts von „Buch des Lebens“, daher findet es nicht statt, wenn der Effekt annulliert wird."
+ "a": "No. The banish is part of Book of Life's effect, so it does not happen if the effect is negated."
 },
 {
  "i": "i3v2",
@@ -48409,10 +48295,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Can Cipher Soldier and Honest both activate in damage calculation, and how do they chain?",
  "s": "Cipher Soldier battles a LIGHT Warrior monster that has Honest in its controller's hand.",
- "a": "Yes. Cipher Soldier's boost is CL1 in damage calculation and Honest can be chained as CL2. Honest resolves first, adding Cipher Soldier's current 1350 ATK, then Cipher Soldier gains 2000 ATK/DEF.",
- "qd": "Können „Cipher-Soldat“ und „Aufrichtig“ beide in der Schadensberechnung aktiviert werden, und wie werden sie gekettet?",
- "sd": "„Cipher-Soldat“ kämpft gegen ein LICHT-Krieger-Monster, dessen Beherrscher „Aufrichtig“ auf der Hand hat.",
- "ad": "Ja. Die Erhöhung von „Cipher-Soldat“ ist in der Schadensberechnung Glied 1, und „Aufrichtig“ kann als Glied 2 gekettet werden. „Aufrichtig“ wird zuerst abgehandelt und addiert die aktuellen 1350 ATK von „Cipher-Soldat“, dann erhält „Cipher-Soldat“ 2000 ATK/DEF."
+ "a": "Yes. Cipher Soldier's boost is CL1 in damage calculation and Honest can be chained as CL2. Honest resolves first, adding Cipher Soldier's current 1350 ATK, then Cipher Soldier gains 2000 ATK/DEF."
 },
 {
  "i": "i3v3",
@@ -48420,10 +48303,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Snowman Eater activate its effect when it is Flip Summoned?",
  "s": "Snowman Eater is Flip Summoned during your turn.",
- "a": "Yes. Its effect can activate when it is Flip Summoned and destroy a monster.",
- "qd": "Kann „Schneemannfresser“ seinen Effekt aktivieren, wenn er als Flipbeschwörung beschworen wird?",
- "sd": "„Schneemannfresser“ wird in deinem Spielzug als Flipbeschwörung beschworen.",
- "ad": "Ja. Sein Effekt kann aktiviert werden, wenn er als Flipbeschwörung beschworen wird, und ein Monster zerstören."
+ "a": "Yes. Its effect can activate when it is Flip Summoned and destroy a monster."
 },
 {
  "i": "i3v4",
@@ -48431,10 +48311,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Skill Drain stop Machina Gearframe's protection while it is equipped?",
  "s": "Gearframe is equipped to a Machine while Skill Drain is face-up.",
- "a": "No. While equipped, Gearframe is treated as an Equip Spell, so Skill Drain does not negate its protection.",
- "qd": "Stoppt „Kräfte rauben“ den Schutz von „Maschinenwesen Antriebsrahmen“, solange er ausgerüstet ist?",
- "sd": "Gearframe ist an eine Maschine ausgerüstet, während „Kräfte rauben“ offen liegt.",
- "ad": "Nein. Solange er ausgerüstet ist, wird Gearframe als Ausrüstungszauber behandelt, daher annulliert „Kräfte rauben“ seinen Schutz nicht."
+ "a": "No. While equipped, Gearframe is treated as an Equip Spell, so Skill Drain does not negate its protection."
 },
 {
  "i": "i3v5",
@@ -48442,10 +48319,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Roll Out during the Damage Step after Absolute Zero is destroyed?",
  "s": "Machina Fortress battles Absolute Zero and a player wants to chain Roll Out in the Damage Step.",
- "a": "No. Roll Out is a Trap that cannot be activated in the Damage Step, so the proposed chain is illegal.",
- "qd": "Kann ich Roll Out im Damage Step aktivieren, nachdem Absolute Zero zerstört wurde?",
- "sd": "„Maschinenwesen Festung“ kämpft gegen Absolute Zero, und ein Spieler will im Damage Step Roll Out ketten.",
- "ad": "Nein. Roll Out ist eine Falle, die im Damage Step nicht aktiviert werden kann, daher ist die vorgeschlagene Kette nicht erlaubt."
+ "a": "No. Roll Out is a Trap that cannot be activated in the Damage Step, so the proposed chain is illegal."
 },
 {
  "i": "i3v6",
@@ -48453,10 +48327,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Quickdraw Synchron and my opponent chains Trap Dustshoot to return it, do I still discard a monster?",
  "s": "Quickdraw's effect is activated, then Dustshoot resolves and puts Quickdraw back.",
- "a": "No. If the Summon cannot occur, the discard does not happen, so no card is sent.",
- "qd": "Wenn ich „Schnellziehsynchron“ aktiviere und mein Gegner „Bodenklappenfalle“ kettet, um ihn zurückzulegen, werfe ich trotzdem ein Monster ab?",
- "sd": "Der Effekt von Quickdraw wird aktiviert, dann wird Dustshoot abgehandelt und legt Quickdraw zurück.",
- "ad": "Nein. Kann die Beschwörung nicht stattfinden, findet das Abwerfen nicht statt, daher wird keine Karte gelegt."
+ "a": "No. If the Summon cannot occur, the discard does not happen, so no card is sent."
 },
 {
  "i": "i3v7",
@@ -48464,10 +48335,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is a chain like BTH, Stardust, MST, Torrential legal in the summon response window?",
  "s": "A monster is Summoned and multiple fast effects are chained in response.",
- "a": "Yes, as long as each effect is legal to activate at that timing, the chain can be built that way.",
- "qd": "Ist eine Kette wie BTH, Stardust, „Mystischer Raum-Taifun“, Torrential im Antwortfenster der Beschwörung erlaubt?",
- "sd": "Ein Monster wird beschworen, und als Antwort werden mehrere schnelle Effekte gekettet.",
- "ad": "Ja, solange jeder Effekt zu diesem Zeitpunkt aktiviert werden darf, kann die Kette so aufgebaut werden."
+ "a": "Yes, as long as each effect is legal to activate at that timing, the chain can be built that way."
 },
 {
  "i": "i3v8",
@@ -48475,10 +48343,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you start a second manual chain during Damage Step substep 7?",
  "s": "A Damage Step chain has already resolved and a player wants to start another.",
- "a": "No. Only trigger effects can create additional chains there; you cannot start a new manual chain in substep 7.",
- "qd": "Kannst du in Teilschritt 7 des Damage Step eine zweite manuelle Kette beginnen?",
- "sd": "Eine Kette im Damage Step wurde bereits abgehandelt, und ein Spieler will eine weitere beginnen.",
- "ad": "Nein. Dort können nur Triggereffekte zusätzliche Ketten erzeugen; in Teilschritt 7 kannst du keine neue manuelle Kette beginnen."
+ "a": "No. Only trigger effects can create additional chains there; you cannot start a new manual chain in substep 7."
 },
 {
  "i": "i3v9",
@@ -48486,10 +48351,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ryko targets Raigeki Break and it chains to target Torrential Tribute, can I chain Torrential?",
  "s": "Ryko is Flip Summoned and its effect targets a Set Raigeki Break, which is chained targeting a Set Torrential Tribute.",
- "a": "Yes, if Ryko was Flip Summoned: the chain is still answering the Flip Summon, so Torrential Tribute can be chained as CL3 and resolves before Raigeki Break. If Ryko was flipped by an attack or a card effect, there was no Summon and Torrential can't be activated.",
- "qd": "Wenn Ryko „Raigeki-Brecher“ als Ziel wählt und es mit „Reißender Tribut“ als Ziel gekettet wird, kann ich Torrential ketten?",
- "sd": "Ryko wird als Flipbeschwörung beschworen, und sein Effekt wählt ein gesetztes „Raigeki-Brecher“ als Ziel, das mit einem gesetzten „Reißender Tribut“ als Ziel gekettet wird.",
- "ad": "Ja, wenn Ryko als Flipbeschwörung beschworen wurde: Die Kette antwortet noch auf die Flipbeschwörung, daher kann „Reißender Tribut“ als Glied 3 gekettet werden und wird vor „Raigeki-Brecher“ abgehandelt. Wurde Ryko durch einen Angriff oder einen Karteneffekt aufgedeckt, gab es keine Beschwörung, und Torrential kann nicht aktiviert werden."
+ "a": "Yes, if Ryko was Flip Summoned: the chain is still answering the Flip Summon, so Torrential Tribute can be chained as CL3 and resolves before Raigeki Break. If Ryko was flipped by an attack or a card effect, there was no Summon and Torrential can't be activated."
 },
 {
  "i": "i3va",
@@ -48497,10 +48359,7 @@ window.EDFAQ={
  "t": [],
  "q": "In Edison, does D.D. Prison target?",
  "s": "A player checks pre-errata interaction timing for D.D. Prison.",
- "a": "Yes. D.D. Prison targets in Edison.",
- "qd": "Wählt D.D. Prison in Edison ein Ziel?",
- "sd": "Ein Spieler prüft den Interaktionszeitpunkt von D.D. Prison vor der Errata.",
- "ad": "Ja. D.D. Prison wählt in Edison ein Ziel."
+ "a": "Yes. D.D. Prison targets in Edison."
 },
 {
  "i": "i3vb",
@@ -48508,10 +48367,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Light and Darkness Dragon still Special Summon a monster if you control no cards to destroy?",
  "s": "Light and Darkness Dragon is destroyed while you have no other cards.",
- "a": "Yes. It still Special Summons a monster even if there are no cards to destroy.",
- "qd": "Kann „Drache des Lichts und der Finsternis“ trotzdem ein Monster als Spezialbeschwörung beschwören, wenn du keine Karten zum Zerstören kontrollierst?",
- "sd": "„Drache des Lichts und der Finsternis“ wird zerstört, während du keine anderen Karten hast.",
- "ad": "Ja. Er beschwört trotzdem ein Monster als Spezialbeschwörung, auch wenn es keine Karten zu zerstören gibt."
+ "a": "Yes. It still Special Summons a monster even if there are no cards to destroy."
 },
 {
  "i": "i3vc",
@@ -48519,10 +48375,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Koa'ki Meiru Guardian be activated in the Damage Step?",
  "s": "Koa'ki Meiru Guardian meets its activation condition during battle.",
- "a": "Yes. It can be activated in the Damage Step.",
- "qd": "Kann „Koa'ki Meiru Wächter“ im Damage Step aktiviert werden?",
- "sd": "Die Aktivierungsbedingung von „Koa'ki Meiru Wächter“ ist während eines Kampfes erfüllt.",
- "ad": "Ja. Er kann im Damage Step aktiviert werden."
+ "a": "Yes. It can be activated in the Damage Step."
 },
 {
  "i": "i3vd",
@@ -48530,10 +48383,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Can you activate Aegis of the Ocean Dragon Lord when your Set Level 3 WATER monster is flipped face-up by an attack?",
  "s": "Your Set Level 3 WATER monster is attacked and will be flipped face-up in the Damage Step.",
- "a": "No. Aegis can't be activated in the Damage Step. Activate it at attack declaration instead: once the Set monster is flipped face-up it is covered, so it can't be destroyed by that battle.",
- "qd": "Kannst du „Obhut des Ozeandrachenherrschers“ aktivieren, wenn dein gesetztes WASSER-Monster der Stufe 3 durch einen Angriff aufgedeckt wird?",
- "sd": "Dein gesetztes WASSER-Monster der Stufe 3 wird angegriffen und wird im Damage Step aufgedeckt.",
- "ad": "Nein. Aegis kann im Damage Step nicht aktiviert werden. Aktiviere es stattdessen bei der Angriffserklärung: Sobald das gesetzte Monster aufgedeckt wird, ist es geschützt und kann durch diesen Kampf nicht zerstört werden."
+ "a": "No. Aegis can't be activated in the Damage Step. Activate it at attack declaration instead: once the Set monster is flipped face-up it is covered, so it can't be destroyed by that battle."
 },
 {
  "i": "i3ve",
@@ -48541,10 +48391,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Expressroid require two targets to activate its effect?",
  "s": "Expressroid is Summoned and its trigger effect is available.",
- "a": "Yes. Expressroid targets exactly 2 \"roid\" monsters in your GY (except Expressroid); with only 1 valid target it can't be activated, since the text doesn't say \"up to 2\".",
- "qd": "Braucht Expressroid zwei Ziele, um seinen Effekt zu aktivieren?",
- "sd": "Expressroid wird beschworen, und sein Triggereffekt ist verfügbar.",
- "ad": "Ja. Expressroid wählt genau 2 „roid“-Monster in deinem Friedhof (außer Expressroid) als Ziel; mit nur 1 gültigen Ziel kann er nicht aktiviert werden, da der Text nicht „bis zu 2“ sagt."
+ "a": "Yes. Expressroid targets exactly 2 \"roid\" monsters in your GY (except Expressroid); with only 1 valid target it can't be activated, since the text doesn't say \"up to 2\"."
 },
 {
  "i": "i3vf",
@@ -48552,10 +48399,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Can Herald of Orange Light negate Ally of Justice Catastor's destruction effect?",
  "s": "Ally of Justice Catastor battles a face-up non-DARK monster.",
- "a": "Yes. Catastor's destruction is a mandatory trigger that activates at the start of the Damage Step against a non-DARK monster, and Herald of Orange Light can negate that activation even in the Damage Step.",
- "qd": "Kann „Herold des orangen Lichts“ den Zerstörungseffekt von „Verbündeter der Gerechtigkeit Catastor“ annullieren?",
- "sd": "„Verbündeter der Gerechtigkeit Catastor“ kämpft gegen ein offenes Nicht-FINSTERNIS-Monster.",
- "ad": "Ja. Die Zerstörung durch Catastor ist ein verpflichtender Trigger, der zu Beginn des Damage Step gegen ein Nicht-FINSTERNIS-Monster aktiviert wird, und „Herold des orangen Lichts“ kann diese Aktivierung auch im Damage Step annullieren."
+ "a": "Yes. Catastor's destruction is a mandatory trigger that activates at the start of the Damage Step against a non-DARK monster, and Herald of Orange Light can negate that activation even in the Damage Step."
 },
 {
  "i": "i3vh",
@@ -48563,10 +48407,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Swap Frog still return a monster to hand if I do not use its sending effect?",
  "s": "Swap Frog is Normal Summoned and its optional effects are available.",
- "a": "Yes. The bounce effect is independent and can be used even if you do not send a Frog from the Deck.",
- "qd": "Kann „Austauschfrosch“ trotzdem ein Monster auf die Hand zurückgeben, wenn ich seinen Lege-Effekt nicht nutze?",
- "sd": "„Austauschfrosch“ wird als Normalbeschwörung beschworen, und seine optionalen Effekte sind verfügbar.",
- "ad": "Ja. Der Rückgabe-Effekt ist unabhängig und kann genutzt werden, auch wenn du keinen Frosch aus dem Deck legst."
+ "a": "Yes. The bounce effect is independent and can be used even if you do not send a Frog from the Deck."
 },
 {
  "i": "i3vi",
@@ -48574,10 +48415,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you Tribute Consecrated Light itself to Tribute Summon a DARK monster?",
  "s": "You control Consecrated Light, which stops DARK Normal and Special Summons.",
- "a": "Yes. You can Tribute Consecrated Light itself to Tribute Summon a DARK monster, face-up included. While Consecrated Light stays on the field, DARK monsters can't be Summoned.",
- "qd": "Kannst du „Gesegnetes Licht“ selbst als Tribut anbieten, um ein FINSTERNIS-Monster als Tributbeschwörung zu beschwören?",
- "sd": "Du kontrollierst „Gesegnetes Licht“, das Normal- und Spezialbeschwörungen von FINSTERNIS-Monstern verhindert.",
- "ad": "Ja. Du kannst „Gesegnetes Licht“ selbst als Tribut anbieten, um ein FINSTERNIS-Monster als Tributbeschwörung zu beschwören, auch offen. Solange „Gesegnetes Licht“ auf dem Feld bleibt, können FINSTERNIS-Monster nicht beschworen werden."
+ "a": "Yes. You can Tribute Consecrated Light itself to Tribute Summon a DARK monster, face-up included. While Consecrated Light stays on the field, DARK monsters can't be Summoned."
 },
 {
  "i": "i3vj",
@@ -48585,10 +48423,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Bottomless Trap Hole hit Beelze Frog if its own effect raises its ATK to 1500 or more?",
  "s": "Beelze Frog is Summoned with enough T.A.D.P.O.L.E. in the GY to reach 1500+ ATK.",
- "a": "Yes. Beelze Frog's ATK gain is continuous and already applies in the Summon response window, so Bottomless Trap Hole can be activated if its ATK is 1500 or more.",
- "qd": "Kann „Bodenlose Fallgrube“ „Teufelsfrosch“ treffen, wenn sein eigener Effekt seine ATK auf 1500 oder mehr erhöht?",
- "sd": "„Teufelsfrosch“ wird beschworen, mit genug T.A.D.P.O.L.E. im Friedhof, um 1500 oder mehr ATK zu erreichen.",
- "ad": "Ja. Die ATK-Erhöhung von „Teufelsfrosch“ ist ein Dauereffekt und gilt bereits im Antwortfenster der Beschwörung, daher kann „Bodenlose Fallgrube“ aktiviert werden, wenn seine ATK 1500 oder mehr betragen."
+ "a": "Yes. Beelze Frog's ATK gain is continuous and already applies in the Summon response window, so Bottomless Trap Hole can be activated if its ATK is 1500 or more."
 },
 {
  "i": "i3vl",
@@ -48596,10 +48431,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "If Cross Porter is milled by Ryko, does it miss timing?",
  "s": "Ryko destroys a card, then mills Cross Porter.",
- "a": "No. Cross Porter's effect is an optional 'When' trigger, but Ryko's mill is the last thing its effect does, so Cross Porter was sent by the final action of the chain and can activate.",
- "qd": "Wenn „Querteleportierer“ durch Ryko abgelegt wird, verpasst er den Zeitpunkt?",
- "sd": "Ryko zerstört eine Karte und legt dann „Querteleportierer“ ab.",
- "ad": "Nein. Der Effekt von „Querteleportierer“ ist ein optionaler „wenn“-Trigger, aber das Ablegen ist das Letzte, was Rykos Effekt tut, daher wurde „Querteleportierer“ durch die letzte Aktion der Kette gelegt und kann aktiviert werden."
+ "a": "No. Cross Porter's effect is an optional 'When' trigger, but Ryko's mill is the last thing its effect does, so Cross Porter was sent by the final action of the chain and can activate."
 },
 {
  "i": "i3vm",
@@ -48607,10 +48439,7 @@ window.EDFAQ={
  "t": [],
  "q": "How does Bottomless Trap Hole interact with Imperial Iron Wall?",
  "s": "Imperial Iron Wall is either already face-up or chained to Bottomless Trap Hole.",
- "a": "With Imperial Iron Wall already face-up, Bottomless Trap Hole can't be activated. If Iron Wall is chained to Bottomless, the monster is still destroyed but goes to the GY instead of being banished.",
- "qd": "Wie wirkt „Bodenlose Fallgrube“ mit „Kaiserliche Eisenmauer“ zusammen?",
- "sd": "„Kaiserliche Eisenmauer“ liegt entweder bereits offen oder wird an „Bodenlose Fallgrube“ gekettet.",
- "ad": "Liegt „Kaiserliche Eisenmauer“ bereits offen, kann „Bodenlose Fallgrube“ nicht aktiviert werden. Wird Iron Wall an Bottomless gekettet, wird das Monster trotzdem zerstört, kommt aber auf den Friedhof, statt verbannt zu werden."
+ "a": "With Imperial Iron Wall already face-up, Bottomless Trap Hole can't be activated. If Iron Wall is chained to Bottomless, the monster is still destroyed but goes to the GY instead of being banished."
 },
 {
  "i": "i3vn",
@@ -48618,10 +48447,7 @@ window.EDFAQ={
  "t": ["segoc"],
  "q": "If I Tribute Goblin Zombie for Caius, can I chain Caius as CL1 and Goblin Zombie as CL2?",
  "s": "Caius is Tribute Summoned using Goblin Zombie.",
- "a": "No. Both effects are mandatory and Goblin Zombie's condition (sent to the GY as the Tribute) was met before Caius's, so Goblin Zombie is Chain Link 1 and Caius Chain Link 2; you can't reorder them.",
- "qd": "Wenn ich „Goblinzombie“ für Caius als Tribut anbiete, kann ich Caius als Glied 1 und „Goblinzombie“ als Glied 2 ketten?",
- "sd": "Caius wird mit „Goblinzombie“ als Tributbeschwörung beschworen.",
- "ad": "Nein. Beide Effekte sind verpflichtend, und die Bedingung von „Goblinzombie“ (als Tribut auf den Friedhof gelegt) wurde vor der von Caius erfüllt, daher ist „Goblinzombie“ Glied 1 und Caius Glied 2; du kannst sie nicht umordnen."
+ "a": "No. Both effects are mandatory and Goblin Zombie's condition (sent to the GY as the Tribute) was met before Caius's, so Goblin Zombie is Chain Link 1 and Caius Chain Link 2; you can't reorder them."
 },
 {
  "i": "i3vo",
@@ -48629,10 +48455,7 @@ window.EDFAQ={
  "t": [],
  "q": "If you Special Summon Lava Golem to your opponent's field in your Main Phase, do you get ignition priority to use Chaos Sorcerer before they can activate Torrential Tribute?",
  "s": "In your Main Phase you Special Summon Lava Golem to your opponent's field; you control a face-up Chaos Sorcerer.",
- "a": "Yes. Your Summon started no chain, so you hold Ignition Effect Priority and can activate Chaos Sorcerer as Chain Link 1 even though Lava Golem went to your opponent's field.",
- "qd": "Wenn du „Lava-Golem“ in deiner Main Phase als Spezialbeschwörung auf das Feld deines Gegners beschwörst, erhältst du die Priorität für Aktivierungseffekte, um „Chaos Hexer“ einzusetzen, bevor er „Reißender Tribut“ aktivieren kann?",
- "sd": "In deiner Main Phase beschwörst du „Lava-Golem“ als Spezialbeschwörung auf das Feld deines Gegners; du kontrollierst einen offenen „Chaos Hexer“.",
- "ad": "Ja. Deine Beschwörung hat keine Kette begonnen, daher hast du die Priorität für Aktivierungseffekte und kannst „Chaos Hexer“ als Glied 1 aktivieren, obwohl „Lava-Golem“ auf das Feld deines Gegners kam."
+ "a": "Yes. Your Summon started no chain, so you hold Ignition Effect Priority and can activate Chaos Sorcerer as Chain Link 1 even though Lava Golem went to your opponent's field."
 },
 {
  "i": "i3vp",
@@ -48640,10 +48463,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my Machina Peacekeeper is used as Synchro Material under Mind Control, do both Peacekeepers miss timing?",
  "s": "Peacekeeper is equipped, then the monster is used as Synchro Material for Catastor.",
- "a": "Yes. Peacekeeper is sent as part of the Synchro Summon and its 'when' trigger misses timing.",
- "qd": "Wenn mein „Maschinenwesen Friedensstifter“ unter „Gedankenkontrolle“ als Synchromaterial verwendet wird, verpassen beide Peacekeeper den Zeitpunkt?",
- "sd": "Peacekeeper ist ausgerüstet, dann wird das Monster als Synchromaterial für Catastor verwendet.",
- "ad": "Ja. Peacekeeper wird als Teil der Synchrobeschwörung gelegt, und sein „wenn“-Trigger verpasst den Zeitpunkt."
+ "a": "Yes. Peacekeeper is sent as part of the Synchro Summon and its 'when' trigger misses timing."
 },
 {
  "i": "i3vq",
@@ -48651,10 +48471,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Light and Darkness Dragon negate Jain's 300 ATK boost?",
  "s": "Jain battles while Light and Darkness Dragon is on the field.",
- "a": "No. Jain's boost is continuous and does not activate, so it is not negated by Light and Darkness Dragon.",
- "qd": "Annulliert „Drache des Lichts und der Finsternis“ die ATK-Erhöhung um 300 von Jain?",
- "sd": "Jain kämpft, während „Drache des Lichts und der Finsternis“ auf dem Feld ist.",
- "ad": "Nein. Die Erhöhung von Jain ist ein Dauereffekt und wird nicht aktiviert, daher wird sie von „Drache des Lichts und der Finsternis“ nicht annulliert."
+ "a": "No. Jain's boost is continuous and does not activate, so it is not negated by Light and Darkness Dragon."
 },
 {
  "i": "i3vr",
@@ -48662,10 +48479,7 @@ window.EDFAQ={
  "t": [],
  "q": "With King Tiger Wanghu on the field, can Lonefire Blossom tribute itself before being destroyed?",
  "s": "Lonefire Blossom is Normal Summoned while King Tiger Wanghu is face-up.",
- "a": "No. Wanghu's effect destroys Lonefire on Summon before you can activate Lonefire's effect.",
- "qd": "Kann „Einzelfeuerblüte“ sich mit „Königstiger Wanghu“ auf dem Feld selbst als Tribut anbieten, bevor er zerstört wird?",
- "sd": "„Einzelfeuerblüte“ wird als Normalbeschwörung beschworen, während „Königstiger Wanghu“ offen liegt.",
- "ad": "Nein. Der Effekt von Wanghu zerstört Lonefire bei der Beschwörung, bevor du den Effekt von Lonefire aktivieren kannst."
+ "a": "No. Wanghu's effect destroys Lonefire on Summon before you can activate Lonefire's effect."
 },
 {
  "i": "i3vs",
@@ -48673,10 +48487,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is a Normal Set a Normal Summon?",
  "s": "A player sets a monster in Main Phase.",
- "a": "No. Setting a monster is not a Summon, so 'when Summoned' cards like Torrential Tribute can't respond to it, but a Normal Set does use your one Normal Summon/Set for the turn.",
- "qd": "Ist ein normales Setzen eine Normalbeschwörung?",
- "sd": "Ein Spieler setzt in der Main Phase ein Monster.",
- "ad": "Nein. Das Setzen eines Monsters ist keine Beschwörung, daher können Karten mit „wenn beschworen“ wie „Reißender Tribut“ nicht darauf antworten, aber ein normales Setzen verbraucht deine eine Normalbeschwörung/dein eines Setzen des Spielzugs."
+ "a": "No. Setting a monster is not a Summon, so 'when Summoned' cards like Torrential Tribute can't respond to it, but a Normal Set does use your one Normal Summon/Set for the turn."
 },
 {
  "i": "i3vv",
@@ -48684,10 +48495,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Mind Control a face-down monster, does it stay face-down and can I use its Flip Effect?",
  "s": "A face-down monster is taken with Mind Control.",
- "a": "It stays face-down. You can Flip Summon it on your turn to activate its Flip Effect.",
- "qd": "Wenn ich ein verdecktes Monster mit „Gedankenkontrolle“ übernehme, bleibt es verdeckt, und kann ich seinen Flipeffekt nutzen?",
- "sd": "Ein verdecktes Monster wird mit „Gedankenkontrolle“ übernommen.",
- "ad": "Es bleibt verdeckt. Du kannst es in deinem Spielzug als Flipbeschwörung beschwören, um seinen Flipeffekt zu aktivieren."
+ "a": "It stays face-down. You can Flip Summon it on your turn to activate its Flip Effect."
 },
 {
  "i": "i3vw",
@@ -48695,10 +48503,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Icarus Attack if there are fewer than two targets on the field?",
  "s": "A player wants to activate Icarus Attack with only one valid target.",
- "a": "No. You must have two valid targets to activate Icarus Attack.",
- "qd": "Kann ich „Icarus-Angriff“ aktivieren, wenn weniger als zwei Ziele auf dem Feld sind?",
- "sd": "Ein Spieler will „Icarus-Angriff“ mit nur einem gültigen Ziel aktivieren.",
- "ad": "Nein. Du brauchst zwei gültige Ziele, um „Icarus-Angriff“ zu aktivieren."
+ "a": "No. You must have two valid targets to activate Icarus Attack."
 },
 {
  "i": "i3vx",
@@ -48706,10 +48511,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "Does Ryko's effect make Dupe Frog miss timing in Edison?",
  "s": "Ryko's Flip effect destroys a face-up Dupe Frog, then sends the top 3 cards of the Deck to the GY.",
- "a": "Yes. Ryko destroys its target, then mills 3; the mill is the last thing to happen, so the destroyed Dupe Frog's optional 'When' effect misses the timing.",
- "qd": "Lässt der Effekt von Ryko „Täuschungsfrosch“ in Edison den Zeitpunkt verpassen?",
- "sd": "Der Flipeffekt von Ryko zerstört einen offenen „Täuschungsfrosch“ und legt dann die obersten 3 Karten des Decks auf den Friedhof.",
- "ad": "Ja. Ryko zerstört sein Ziel und legt dann 3 ab; das Ablegen ist das Letzte, was geschieht, daher verpasst der optionale „wenn“-Effekt des zerstörten „Täuschungsfrosch“ den Zeitpunkt."
+ "a": "Yes. Ryko destroys its target, then mills 3; the mill is the last thing to happen, so the destroyed Dupe Frog's optional 'When' effect misses the timing."
 },
 {
  "i": "i3vy",
@@ -48717,10 +48519,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Peacekeeper's equipped monster leaves the field mid-chain, does Peacekeeper miss timing?",
  "s": "An equip target is removed by Compulsory while MST is also on the chain.",
- "a": "Yes. Peacekeeper is destroyed immediately by game mechanics during the chain, so its 'when' trigger misses timing.",
- "qd": "Wenn das ausgerüstete Monster von Peacekeeper mitten in der Kette das Feld verlässt, verpasst Peacekeeper den Zeitpunkt?",
- "sd": "Ein Ausrüstungsziel wird durch Compulsory entfernt, während auch „Mystischer Raum-Taifun“ in der Kette ist.",
- "ad": "Ja. Peacekeeper wird während der Kette sofort durch die Spielmechanik zerstört, daher verpasst sein „wenn“-Trigger den Zeitpunkt."
+ "a": "Yes. Peacekeeper is destroyed immediately by game mechanics during the chain, so its 'when' trigger misses timing."
 },
 {
  "i": "i3vz",
@@ -48728,10 +48527,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my equipped monster is used for contact fusion, does Peacekeeper miss timing?",
  "s": "A monster equipped with Peacekeeper is used to summon Chimeratech Fortress Dragon.",
- "a": "Yes. Peacekeeper is destroyed by game mechanics during the fusion, so its 'when' trigger misses timing.",
- "qd": "Wenn mein ausgerüstetes Monster für eine Kontaktfusion verwendet wird, verpasst Peacekeeper den Zeitpunkt?",
- "sd": "Ein mit Peacekeeper ausgerüstetes Monster wird verwendet, um „Chimeratech-Festungsdrache“ zu beschwören.",
- "ad": "Ja. Peacekeeper wird während der Fusion durch die Spielmechanik zerstört, daher verpasst sein „wenn“-Trigger den Zeitpunkt."
+ "a": "Yes. Peacekeeper is destroyed by game mechanics during the fusion, so its 'when' trigger misses timing."
 },
 {
  "i": "i3w1",
@@ -48739,10 +48535,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "If the opponent Special Summons a monster with Call of the Haunted during your Main Phase, do you get Ignition Effect Priority before they can use Torrential Tribute?",
  "s": "A monster is Special Summoned by Call of the Haunted during the turn player's Main Phase.",
- "a": "Yes. When Call of the Haunted's Summon is the last thing its chain did, a Summon response window opens and you, as turn player, hold Ignition Effect Priority, so you can activate an ignition effect (Exiled Force, Chaos Sorcerer) as CL1 before the opponent can activate Torrential Tribute.",
- "qd": "Wenn der Gegner während deiner Main Phase ein Monster mit „Ruf der Gejagten“ als Spezialbeschwörung beschwört, erhältst du die Priorität für Aktivierungseffekte, bevor er „Reißender Tribut“ einsetzen kann?",
- "sd": "Ein Monster wird während der Main Phase des Spielers am Zug durch „Ruf der Gejagten“ als Spezialbeschwörung beschworen.",
- "ad": "Ja. Ist die Beschwörung durch „Ruf der Gejagten“ das Letzte, was seine Kette getan hat, öffnet sich ein Antwortfenster der Beschwörung, und du als Spieler am Zug hast die Priorität für Aktivierungseffekte, daher kannst du einen Aktivierungseffekt („Truppen im Exil“, „Chaos Hexer“) als Glied 1 aktivieren, bevor der Gegner „Reißender Tribut“ aktivieren kann."
+ "a": "Yes. When Call of the Haunted's Summon is the last thing its chain did, a Summon response window opens and you, as turn player, hold Ignition Effect Priority, so you can activate an ignition effect (Exiled Force, Chaos Sorcerer) as CL1 before the opponent can activate Torrential Tribute."
 },
 {
  "i": "i3w2",
@@ -48750,10 +48543,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Reptilianne Gardna is destroyed by battle and you take battle damage, do Damage = Reptile and Gardna's search make each other miss the timing?",
  "s": "Your Reptilianne Gardna attacks a stronger monster; you take battle damage and Gardna is destroyed.",
- "a": "No. Damage = Reptile activates in Damage Step substep 5 (battle damage) and Gardna's search in substep 7 (sent to the GY), on separate chains, and battle destruction never makes an effect miss the timing.",
- "qd": "Wenn „Reptilianische Wache“ durch Kampf zerstört wird und du Kampfschaden erhältst, lassen sich „Schaden = Reptil“ und die Suche von Gardna gegenseitig den Zeitpunkt verpassen?",
- "sd": "Dein „Reptilianische Wache“ greift ein stärkeres Monster an; du erhältst Kampfschaden, und Gardna wird zerstört.",
- "ad": "Nein. „Schaden = Reptil“ wird in Teilschritt 5 des Damage Step aktiviert (Kampfschaden) und die Suche von Gardna in Teilschritt 7 (auf den Friedhof gelegt), in getrennten Ketten, und Zerstörung durch Kampf lässt nie einen Effekt den Zeitpunkt verpassen."
+ "a": "No. Damage = Reptile activates in Damage Step substep 5 (battle damage) and Gardna's search in substep 7 (sent to the GY), on separate chains, and battle destruction never makes an effect miss the timing."
 },
 {
  "i": "i3w3",
@@ -48761,10 +48551,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I discard a Lightsworn for Lumina, can I target that discarded monster to revive it?",
  "s": "Lumina is activated and you discard a Lightsworn monster.",
- "a": "Yes, as long as there was already a Lightsworn in the Graveyard to activate Lumina, you can then target the discarded one.",
- "qd": "Wenn ich einen Lightsworn für Lumina abwerfe, kann ich dieses abgeworfene Monster als Ziel wählen, um es wiederzubeleben?",
- "sd": "Lumina wird aktiviert, und du wirfst ein Lightsworn-Monster ab.",
- "ad": "Ja, solange schon ein Lightsworn im Friedhof war, um Lumina zu aktivieren, kannst du dann das abgeworfene als Ziel wählen."
+ "a": "Yes, as long as there was already a Lightsworn in the Graveyard to activate Lumina, you can then target the discarded one."
 },
 {
  "i": "i3w4",
@@ -48772,10 +48559,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If D.D. Warrior battles Snowman Eater, how do their effects resolve?",
  "s": "D.D. Warrior attacks a Set Snowman Eater; after damage calculation both effects activate.",
- "a": "D.D. Warrior's mandatory effect is CL1 and Snowman Eater's Flip effect is CL2. Snowman destroys D.D. Warrior first, then D.D. Warrior's effect still banishes Snowman Eater ('also'), but D.D. Warrior itself stays in the GY.",
- "qd": "Wenn „D.D. Krieger“ gegen „Schneemannfresser“ kämpft, wie werden ihre Effekte abgehandelt?",
- "sd": "„D.D. Krieger“ greift einen gesetzten „Schneemannfresser“ an; nach der Schadensberechnung werden beide Effekte aktiviert.",
- "ad": "Der verpflichtende Effekt von „D.D. Krieger“ ist Glied 1 und der Flipeffekt von „Schneemannfresser“ Glied 2. Snowman zerstört zuerst „D.D. Krieger“, dann verbannt der Effekt von „D.D. Krieger“ trotzdem „Schneemannfresser“ („außerdem“), aber „D.D. Krieger“ selbst bleibt im Friedhof."
+ "a": "D.D. Warrior's mandatory effect is CL1 and Snowman Eater's Flip effect is CL2. Snowman destroys D.D. Warrior first, then D.D. Warrior's effect still banishes Snowman Eater ('also'), but D.D. Warrior itself stays in the GY."
 },
 {
  "i": "i3w5",
@@ -48783,10 +48567,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why does Fortune Lady Light activate when it leaves face-down, but Absolute Zero does not?",
  "s": "Both cards leave the field face-down in Edison.",
- "a": "It is a specific ruling difference. Fortune Lady Light is allowed to activate face-down, while Absolute Zero is ruled not to.",
- "qd": "Warum wird „Schicksalsdame Licht“ aktiviert, wenn sie das Feld verdeckt verlässt, Absolute Zero aber nicht?",
- "sd": "Beide Karten verlassen in Edison das Feld verdeckt.",
- "ad": "Das ist ein spezieller Unterschied in den Rulings. „Schicksalsdame Licht“ darf verdeckt aktiviert werden, während für Absolute Zero entschieden wurde, dass er es nicht kann."
+ "a": "It is a specific ruling difference. Fortune Lady Light is allowed to activate face-down, while Absolute Zero is ruled not to."
 },
 {
  "i": "i3w6",
@@ -48794,10 +48575,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Machina Fortress discards itself for its own Summon, is it Summoned from the hand or the GY, and can D.D. Crow stop it?",
  "s": "Machina Fortress is discarded and then attempts to Summon itself.",
- "a": "From the GY: a Fortress discarded as part of its own cost is Special Summoned from the GY. The Summon doesn't activate or start a chain, so there is no window to D.D. Crow it between the discard and the Summon.",
- "qd": "Wenn „Maschinenwesen Festung“ sich für seine eigene Beschwörung selbst abwirft, wird er von der Hand oder vom Friedhof beschworen, und kann „D.D. Krähe“ ihn aufhalten?",
- "sd": "„Maschinenwesen Festung“ wird abgeworfen und versucht dann, sich selbst zu beschwören.",
- "ad": "Vom Friedhof: Ein als Teil seiner eigenen Kosten abgeworfener Fortress wird vom Friedhof als Spezialbeschwörung beschworen. Die Beschwörung wird nicht aktiviert und beginnt keine Kette, daher gibt es zwischen Abwerfen und Beschwörung kein Fenster für „D.D. Krähe“."
+ "a": "From the GY: a Fortress discarded as part of its own cost is Special Summoned from the GY. The Summon doesn't activate or start a chain, so there is no window to D.D. Crow it between the discard and the Summon."
 },
 {
  "i": "i3w7",
@@ -48805,10 +48583,7 @@ window.EDFAQ={
  "t": [],
  "q": "Are Flying Fortress SKY FIRE's effects on the opponent's turn mandatory?",
  "s": "Flying Fortress SKY FIRE is face-up and the opponent Summons a monster or Sets a card.",
- "a": "No. They are optional: SKY FIRE says 'you can', so you choose whether to destroy the Summoned or Set card(s) and inflict 800 damage.",
- "qd": "Sind die Effekte von „Fliegende Festung SKY FIRE“ im Spielzug des Gegners verpflichtend?",
- "sd": "„Fliegende Festung SKY FIRE“ liegt offen, und der Gegner beschwört ein Monster oder setzt eine Karte.",
- "ad": "Nein. Sie sind optional: SKY FIRE sagt „du kannst“, daher entscheidest du, ob du die beschworene(n) oder gesetzte(n) Karte(n) zerstörst und 800 Schaden zufügst."
+ "a": "No. They are optional: SKY FIRE says 'you can', so you choose whether to destroy the Summoned or Set card(s) and inflict 800 damage."
 },
 {
  "i": "i3w8",
@@ -48816,10 +48591,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Sangan search Tragoedia in Edison?",
  "s": "Sangan is sent from the field to the Graveyard.",
- "a": "No. Tragoedia's ATK is '?' and undefined while it is in the Deck, so it does not meet Sangan's 1500-or-less ATK requirement.",
- "qd": "Kann Sangan in Edison „Tragödia“ suchen?",
- "sd": "Sangan wird vom Feld auf den Friedhof gelegt.",
- "ad": "Nein. Die ATK von „Tragödia“ sind „?“ und im Deck undefiniert, daher erfüllt er nicht die Bedingung von Sangan von 1500 oder weniger ATK."
+ "a": "No. Tragoedia's ATK is '?' and undefined while it is in the Deck, so it does not meet Sangan's 1500-or-less ATK requirement."
 },
 {
  "i": "i3w9",
@@ -48827,10 +48599,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do '?' ATK/DEF monsters have values in the hand or Deck for effects that check ATK/DEF?",
  "s": "A player compares how effects like Deck Devastation Virus treat '?' ATK monsters.",
- "a": "Generally, '?' ATK/DEF monsters are undefined in the hand or Deck, so ATK/DEF-based checks fail unless a card has a special ruling (like Deck Devastation Virus).",
- "qd": "Haben Monster mit „?“ ATK/DEF auf der Hand oder im Deck Werte für Effekte, die ATK/DEF prüfen?",
- "sd": "Ein Spieler vergleicht, wie Effekte wie „Deckverwüstungsvirus“ Monster mit „?“ ATK behandeln.",
- "ad": "Allgemein sind Monster mit „?“ ATK/DEF auf der Hand oder im Deck undefiniert, daher schlagen Prüfungen anhand von ATK/DEF fehl, außer eine Karte hat ein besonderes Ruling (wie „Deckverwüstungsvirus“)."
+ "a": "Generally, '?' ATK/DEF monsters are undefined in the hand or Deck, so ATK/DEF-based checks fail unless a card has a special ruling (like Deck Devastation Virus)."
 },
 {
  "i": "i3wa",
@@ -48838,10 +48607,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression negate Dimensional Alchemist when it is Special Summoned by Shining Angel in battle?",
  "s": "Shining Angel Special Summons Dimensional Alchemist during the Damage Step.",
- "a": "No. Royal Oppression cannot be activated during the Damage Step, so it cannot negate that summon.",
- "qd": "Kann „Unterdrückungsherrschaft“ „Dimensionsalchemist“ annullieren, wenn er im Kampf durch „Glänzender Elf“ als Spezialbeschwörung beschworen wird?",
- "sd": "„Glänzender Elf“ beschwört „Dimensionsalchemist“ im Damage Step als Spezialbeschwörung.",
- "ad": "Nein. „Unterdrückungsherrschaft“ kann im Damage Step nicht aktiviert werden, daher kann es diese Beschwörung nicht annullieren."
+ "a": "No. Royal Oppression cannot be activated during the Damage Step, so it cannot negate that summon."
 },
 {
  "i": "i3wb",
@@ -48849,10 +48615,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Can Honest be activated after damage calculation?",
  "s": "A player tries to use Honest after damage calculation has passed.",
- "a": "No. Honest can be activated at any point in the Damage Step up to and including damage calculation (substeps 1-4), but not after damage calculation (substep 5).",
- "qd": "Kann „Aufrichtig“ nach der Schadensberechnung aktiviert werden?",
- "sd": "Ein Spieler versucht, „Aufrichtig“ nach der Schadensberechnung einzusetzen.",
- "ad": "Nein. „Aufrichtig“ kann zu jedem Zeitpunkt im Damage Step bis einschließlich der Schadensberechnung aktiviert werden (Teilschritt 1–4), aber nicht nach der Schadensberechnung (Teilschritt 5)."
+ "a": "No. Honest can be activated at any point in the Damage Step up to and including damage calculation (substeps 1-4), but not after damage calculation (substep 5)."
 },
 {
  "i": "i3wc",
@@ -48860,10 +48623,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Jinzo - Returner trigger when discarded by Morphing Jar?",
  "s": "Morphing Jar makes both players discard and then draw.",
- "a": "No. The discard is not the last thing to happen, so Jinzo - Returner misses timing.",
- "qd": "Wird „Jinzo - Rückholer“ ausgelöst, wenn er durch „Verwandlungskrug“ abgeworfen wird?",
- "sd": "„Verwandlungskrug“ lässt beide Spieler abwerfen und dann ziehen.",
- "ad": "Nein. Das Abwerfen ist nicht das Letzte, was geschieht, daher verpasst „Jinzo - Rückholer“ den Zeitpunkt."
+ "a": "No. The discard is not the last thing to happen, so Jinzo - Returner misses timing."
 },
 {
  "i": "i3we",
@@ -48871,10 +48631,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Stardust is banished and later returned, does it still come back in the End Phase?",
  "s": "Stardust leaves the Graveyard after activating its return effect.",
- "a": "No. Once Stardust leaves the Graveyard, it no longer remembers its pending return.",
- "qd": "Wenn Stardust verbannt und später zurückgegeben wird, kehrt er trotzdem in der End Phase zurück?",
- "sd": "Stardust verlässt den Friedhof, nachdem er seinen Rückkehr-Effekt aktiviert hat.",
- "ad": "Nein. Sobald Stardust den Friedhof verlässt, erinnert er sich nicht mehr an seine anstehende Rückkehr."
+ "a": "No. Once Stardust leaves the Graveyard, it no longer remembers its pending return."
 },
 {
  "i": "i3wf",
@@ -48882,10 +48639,7 @@ window.EDFAQ={
  "t": [],
  "q": "How do Majestic Mechs behave when returned by Future Visions?",
  "s": "A Majestic Mech or Goku En Normal Summoned with fewer Tributes is banished by Future Visions and returns in its controller's next Standby Phase.",
- "a": "They are returned to the field in Attack Position, not Summoned (Torrential Tribute cannot respond, and 'when Summoned' effects do not activate). They still remember how they were Normal Summoned. Majestic Mech - Ohka Summoned without Tributes, Majestic Mech - Goryu Summoned with 1 Tribute, and Malevolent Mech - Goku En Summoned without Tributes still send themselves to the GY in the End Phase after they return. Goku En does so only if it is the only Zombie on the field. A Mech Tribute Summoned with the full number of Tributes stays.",
- "qd": "Wie verhalten sich Majestic Mechs, wenn sie durch „Zukunftsvisionen“ zurückgegeben werden?",
- "sd": "Ein Majestic Mech oder Goku En, der mit weniger Tributen als Normalbeschwörung beschworen wurde, wird durch „Zukunftsvisionen“ verbannt und kehrt in der nächsten Standby Phase seines Beherrschers zurück.",
- "ad": "Sie werden in Angriffsposition aufs Feld zurückgegeben, nicht beschworen („Reißender Tribut“ kann nicht antworten, und „wenn beschworen“-Effekte werden nicht aktiviert). Sie erinnern sich trotzdem, wie sie als Normalbeschwörung beschworen wurden. „Majestätischer Mech - Ohka“ ohne Tribute beschworen, „Majestätischer Mech - Goryu“ mit 1 Tribut beschworen und „Übelwollender Mech - Goku En“ ohne Tribute beschworen legen sich nach der Rückkehr in der End Phase trotzdem selbst auf den Friedhof. Goku En tut das nur, wenn er der einzige Zombie auf dem Feld ist. Ein Mech, der mit der vollen Anzahl Tribute als Tributbeschwörung beschworen wurde, bleibt."
+ "a": "They are returned to the field in Attack Position, not Summoned (Torrential Tribute cannot respond, and 'when Summoned' effects do not activate). They still remember how they were Normal Summoned. Majestic Mech - Ohka Summoned without Tributes, Majestic Mech - Goryu Summoned with 1 Tribute, and Malevolent Mech - Goku En Summoned without Tributes still send themselves to the GY in the End Phase after they return. Goku En does so only if it is the only Zombie on the field. A Mech Tribute Summoned with the full number of Tributes stays."
 },
 {
  "i": "i3wg",
@@ -48893,10 +48647,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Colossal Fighter attacks Thought Ruler Archfiend and is destroyed, does Thought Ruler gain LP even if Colossal Fighter revives?",
  "s": "Thought Ruler Archfiend destroys an attacking Colossal Fighter by battle; Colossal Fighter's optional revival is CL2.",
- "a": "Yes. Thought Ruler gains LP equal to Colossal Fighter's original ATK even if it is no longer in the GY when the effect resolves, and battle damage is not required.",
- "qd": "Wenn „Kolossaler Kämpfer“ „Gedankenherrscher-Erzunterweltler“ angreift und zerstört wird, erhält Thought Ruler LP, auch wenn „Kolossaler Kämpfer“ sich wiederbelebt?",
- "sd": "„Gedankenherrscher-Erzunterweltler“ zerstört einen angreifenden „Kolossaler Kämpfer“ durch Kampf; die optionale Wiederbelebung von „Kolossaler Kämpfer“ ist Glied 2.",
- "ad": "Ja. Thought Ruler erhält LP in Höhe der Original-ATK von „Kolossaler Kämpfer“, auch wenn dieser beim Abhandeln des Effekts nicht mehr im Friedhof ist, und Kampfschaden ist nicht erforderlich."
+ "a": "Yes. Thought Ruler gains LP equal to Colossal Fighter's original ATK even if it is no longer in the GY when the effect resolves, and battle damage is not required."
 },
 {
  "i": "i3wh",
@@ -48904,10 +48655,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Card Trooper use its mill effect while Dimensional Fissure is active?",
  "s": "Card Trooper's effect mills three cards under Dimensional Fissure.",
- "a": "No. Sending the top cards to the GY is Card Trooper's cost, and that cost can't be paid as written while Dimensional Fissure is active, so the effect can't be activated at all.",
- "qd": "Kann „Kartenkavallerist“ seinen Ablege-Effekt nutzen, während „Dimensionsriss“ aktiv ist?",
- "sd": "Der Effekt von „Kartenkavallerist“ legt unter „Dimensionsriss“ drei Karten ab.",
- "ad": "Nein. Die obersten Karten auf den Friedhof zu legen sind die Kosten von „Kartenkavallerist“, und diese Kosten können nicht wie geschrieben bezahlt werden, solange „Dimensionsriss“ aktiv ist, daher kann der Effekt gar nicht aktiviert werden."
+ "a": "No. Sending the top cards to the GY is Card Trooper's cost, and that cost can't be paid as written while Dimensional Fissure is active, so the effect can't be activated at all."
 },
 {
  "i": "i3wi",
@@ -48915,10 +48663,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Quickdraw's Summon is negated by Herald and I discarded Dandylion, do I get tokens?",
  "s": "Quickdraw Synchron's effect would send Dandylion from the hand; Herald of Orange Light negates the activation.",
- "a": "No. Quickdraw Synchron's send is part of its effect, not a cost, so when Herald negates the activation nothing is sent and Dandylion stays in your hand.",
- "qd": "Wenn die Beschwörung von Quickdraw durch Herald annulliert wird und ich „Löwenzahn-Löwe“ abgeworfen habe, erhalte ich Spielmarken?",
- "sd": "Der Effekt von „Schnellziehsynchron“ würde „Löwenzahn-Löwe“ von der Hand legen; „Herold des orangen Lichts“ annulliert die Aktivierung.",
- "ad": "Nein. Das Legen durch „Schnellziehsynchron“ ist Teil seines Effekts, keine Kosten, daher wird nichts gelegt, wenn Herald die Aktivierung annulliert, und „Löwenzahn-Löwe“ bleibt auf deiner Hand."
+ "a": "No. Quickdraw Synchron's send is part of its effect, not a cost, so when Herald negates the activation nothing is sent and Dandylion stays in your hand."
 },
 {
  "i": "i3wj",
@@ -48926,10 +48671,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Stardust is Summoned by Starlight Road and later banished, can Return from the Different Dimension bring it back?",
  "s": "Stardust Dragon was properly Summoned and then banished.",
- "a": "No. A Stardust Dragon Special Summoned by Starlight Road was not Synchro Summoned, so it was not properly Summoned and can't be Special Summoned from banishment by Return from the Different Dimension.",
- "qd": "Wenn Stardust durch „Straße zum Sternenlicht“ beschworen und später verbannt wird, kann „Rückkehr aus der anderen Dimension“ ihn zurückholen?",
- "sd": "„Sternenstaubdrache“ wurde ordnungsgemäß beschworen und dann verbannt.",
- "ad": "Nein. Ein durch „Straße zum Sternenlicht“ als Spezialbeschwörung beschworener „Sternenstaubdrache“ wurde nicht als Synchrobeschwörung beschworen, daher wurde er nicht ordnungsgemäß beschworen und kann nicht durch „Rückkehr aus der anderen Dimension“ aus der Verbannung als Spezialbeschwörung beschworen werden."
+ "a": "No. A Stardust Dragon Special Summoned by Starlight Road was not Synchro Summoned, so it was not properly Summoned and can't be Special Summoned from banishment by Return from the Different Dimension."
 },
 {
  "i": "i3wk",
@@ -48937,10 +48679,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Mind Control a Cyber Dragon equipped with Machina Gearframe, what happens to the equip?",
  "s": "Cyber Dragon changes control while Gearframe is equipped to it.",
- "a": "Gearframe stays equipped and is not destroyed, but it does not change control. It stays in its original controller's Spell & Trap Zone as an Equip Spell, and its destroy-instead protection still applies to Cyber Dragon. Its controller can still use it to unequip and Special Summon Gearframe to their own field. If Cyber Dragon later leaves the field (for example, as Synchro Material), Gearframe is destroyed.",
- "qd": "Wenn ich einen mit „Maschinenwesen Antriebsrahmen“ ausgerüsteten „Cyber Drache“ mit „Gedankenkontrolle“ übernehme, was passiert mit der Ausrüstung?",
- "sd": "„Cyber Drache“ wechselt den Beherrscher, während Gearframe an ihn ausgerüstet ist.",
- "ad": "Gearframe bleibt ausgerüstet und wird nicht zerstört, wechselt aber nicht den Beherrscher. Er bleibt als Ausrüstungszauber in der Zauber- & Fallenzone seines ursprünglichen Beherrschers, und sein Schutz „stattdessen zerstören“ gilt weiterhin für „Cyber Drache“. Sein Beherrscher kann ihn weiterhin nutzen, um die Ausrüstung zu lösen und Gearframe als Spezialbeschwörung auf sein eigenes Feld zu beschwören. Verlässt „Cyber Drache“ später das Feld (zum Beispiel als Synchromaterial), wird Gearframe zerstört."
+ "a": "Gearframe stays equipped and is not destroyed, but it does not change control. It stays in its original controller's Spell & Trap Zone as an Equip Spell, and its destroy-instead protection still applies to Cyber Dragon. Its controller can still use it to unequip and Special Summon Gearframe to their own field. If Cyber Dragon later leaves the field (for example, as Synchro Material), Gearframe is destroyed."
 },
 {
  "i": "i3wl",
@@ -48948,10 +48687,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my Divine Wrath is chained by Solemn Judgment, can I chain a second Divine Wrath?",
  "s": "A counter trap is activated and another counter trap is chained.",
- "a": "No. Divine Wrath only negates the activation of a monster effect directly before it in the chain; Solemn Judgment is a Trap, so a second Divine Wrath can't be chained to it.",
- "qd": "Wenn an mein „Göttlicher Zorn“ „Feierliches Urteil“ gekettet wird, kann ich ein zweites „Göttlicher Zorn“ ketten?",
- "sd": "Eine Konterfalle wird aktiviert, und eine weitere Konterfalle wird gekettet.",
- "ad": "Nein. „Göttlicher Zorn“ annulliert nur die Aktivierung eines Monstereffekts direkt davor in der Kette; „Feierliches Urteil“ ist eine Falle, daher kann kein zweites „Göttlicher Zorn“ daran gekettet werden."
+ "a": "No. Divine Wrath only negates the activation of a monster effect directly before it in the chain; Solemn Judgment is a Trap, so a second Divine Wrath can't be chained to it."
 },
 {
  "i": "i3wm",
@@ -48959,10 +48695,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain D.D. Crow to Vayu, does the other Blackwing stay in the Graveyard?",
  "s": "Vayu's effect is activated and D.D. Crow removes Vayu.",
- "a": "Yes. If Vayu is removed, the effect does not resolve and the other monster stays in the Graveyard.",
- "qd": "Wenn ich „D.D. Krähe“ an Vayu kette, bleibt das andere Blackwing im Friedhof?",
- "sd": "Der Effekt von Vayu wird aktiviert, und „D.D. Krähe“ entfernt Vayu.",
- "ad": "Ja. Wird Vayu entfernt, wird der Effekt nicht abgehandelt, und das andere Monster bleibt im Friedhof."
+ "a": "Yes. If Vayu is removed, the effect does not resolve and the other monster stays in the Graveyard."
 },
 {
  "i": "i3wo",
@@ -48970,10 +48703,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Spirit Reaper inflicts battle damage, can the opponent summon Tragoedia or Gorz before the discard?",
  "s": "Spirit Reaper deals battle damage and its discard effect is pending.",
- "a": "Yes. Tragoedia (and Gorz if its conditions are met) can be activated before Spirit Reaper's discard effect resolves.",
- "qd": "Nachdem „Geister-Sensenmann“ Kampfschaden zugefügt hat, kann der Gegner „Tragödia“ oder Gorz vor dem Abwerfen beschwören?",
- "sd": "„Geister-Sensenmann“ fügt Kampfschaden zu, und sein Abwurf-Effekt steht an.",
- "ad": "Ja. „Tragödia“ (und Gorz, wenn seine Bedingungen erfüllt sind) kann aktiviert werden, bevor der Abwurf-Effekt von „Geister-Sensenmann“ abgehandelt wird."
+ "a": "Yes. Tragoedia (and Gorz if its conditions are met) can be activated before Spirit Reaper's discard effect resolves."
 },
 {
  "i": "i3wp",
@@ -48981,10 +48711,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can effects that need a card type, like Return from the Different Dimension, use a face-down banished card?",
  "s": "A card is banished face-down by Different Dimension Capsule.",
- "a": "No. A face-down banished card is not treated as a monster, Spell or Trap, so Return from the Different Dimension or Burial from a Different Dimension can't use it. Effects that affect banished cards generically (Necroface) still affect it.",
- "qd": "Können Effekte, die einen Kartentyp benötigen, wie „Rückkehr aus der anderen Dimension“, eine verdeckt verbannte Karte verwenden?",
- "sd": "Eine Karte wird durch „Dimensionskapsel“ verdeckt verbannt.",
- "ad": "Nein. Eine verdeckt verbannte Karte wird nicht als Monster, Zauber oder Falle behandelt, daher können „Rückkehr aus der anderen Dimension“ oder „Begräbnis aus einer anderen Dimension“ sie nicht verwenden. Effekte, die verbannte Karten allgemein betreffen („Gesicht des Todes“), betreffen sie trotzdem."
+ "a": "No. A face-down banished card is not treated as a monster, Spell or Trap, so Return from the Different Dimension or Burial from a Different Dimension can't use it. Effects that affect banished cards generically (Necroface) still affect it."
 },
 {
  "i": "i3wr",
@@ -48992,10 +48719,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can My Body as a Shield be used against Deck Devastation Virus on a face-down monster?",
  "s": "Deck Devastation Virus would destroy a face-down monster you control.",
- "a": "No. My Body as a Shield can be chained to Deck Devastation Virus only if you control a face-up monster with 1500 or less ATK; a face-down monster doesn't count.",
- "qd": "Kann „Mein Körper als Schutzschild“ gegen „Deckverwüstungsvirus“ auf ein verdecktes Monster eingesetzt werden?",
- "sd": "„Deckverwüstungsvirus“ würde ein verdecktes Monster zerstören, das du kontrollierst.",
- "ad": "Nein. „Mein Körper als Schutzschild“ kann nur an „Deckverwüstungsvirus“ gekettet werden, wenn du ein offenes Monster mit 1500 oder weniger ATK kontrollierst; ein verdecktes Monster zählt nicht."
+ "a": "No. My Body as a Shield can be chained to Deck Devastation Virus only if you control a face-up monster with 1500 or less ATK; a face-down monster doesn't count."
 },
 {
  "i": "i3wt",
@@ -49003,10 +48727,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Pole Position is removed face-down, does it activate an effect to destroy a monster?",
  "s": "Pole Position leaves the field while face-down.",
- "a": "No. Pole Position's second effect destroys the highest-ATK monster(s) only if it leaves the field face-up; it is a continuous effect that doesn't start a chain, and it doesn't apply if Pole Position left face-down.",
- "qd": "Wenn Pole Position verdeckt entfernt wird, aktiviert es einen Effekt, um ein Monster zu zerstören?",
- "sd": "Pole Position verlässt das Feld verdeckt.",
- "ad": "Nein. Der zweite Effekt von Pole Position zerstört das/die Monster mit den höchsten ATK nur, wenn es das Feld offen verlässt; es ist ein Dauereffekt, der keine Kette beginnt, und er gilt nicht, wenn Pole Position verdeckt das Feld verlassen hat."
+ "a": "No. Pole Position's second effect destroys the highest-ATK monster(s) only if it leaves the field face-up; it is a continuous effect that doesn't start a chain, and it doesn't apply if Pole Position left face-down."
 },
 {
  "i": "i3wu",
@@ -49014,10 +48735,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Compulsory Evacuation Device to Dark Grepher, does Grepher still send a monster from the Deck?",
  "s": "Dark Grepher's effect is activated and Grepher is returned to the hand.",
- "a": "Yes. Grepher's effect resolves even if it leaves the field, so the monster is still sent.",
- "qd": "Wenn ich „Zwangsevakuierungsgerät“ an „Finsterer Grepher“ kette, legt Grepher trotzdem ein Monster aus dem Deck?",
- "sd": "Der Effekt von „Finsterer Grepher“ wird aktiviert, und Grepher wird auf die Hand zurückgegeben.",
- "ad": "Ja. Der Effekt von Grepher wird abgehandelt, auch wenn er das Feld verlässt, daher wird das Monster trotzdem gelegt."
+ "a": "Yes. Grepher's effect resolves even if it leaves the field, so the monster is still sent."
 },
 {
  "i": "i3wv",
@@ -49025,10 +48743,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "Can Bottomless Trap Hole be activated on Stardust Dragon Summoned by Starlight Road?",
  "s": "Stardust Dragon is Special Summoned during the resolution of Starlight Road.",
- "a": "No. Starlight Road is always chained to the card that would destroy your cards, so its Summon of Stardust happens at CL2 or higher and is not the last thing to happen; Bottomless Trap Hole misses the timing.",
- "qd": "Kann „Bodenlose Fallgrube“ auf einen durch „Straße zum Sternenlicht“ beschworenen „Sternenstaubdrache“ aktiviert werden?",
- "sd": "„Sternenstaubdrache“ wird während des Abhandelns von „Straße zum Sternenlicht“ als Spezialbeschwörung beschworen.",
- "ad": "Nein. „Straße zum Sternenlicht“ wird immer an die Karte gekettet, die deine Karten zerstören würde, daher geschieht seine Beschwörung von Stardust als Glied 2 oder höher und ist nicht das Letzte, was geschieht; „Bodenlose Fallgrube“ verpasst den Zeitpunkt."
+ "a": "No. Starlight Road is always chained to the card that would destroy your cards, so its Summon of Stardust happens at CL2 or higher and is not the last thing to happen; Bottomless Trap Hole misses the timing."
 },
 {
  "i": "i3ww",
@@ -49036,10 +48751,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Caius targets Legacy of Yata-Garasu and Legacy is chained, is Legacy still banished?",
  "s": "Caius's effect targets a Set Legacy of Yata-Garasu, which is activated in response.",
- "a": "Yes. An activated Legacy of Yata-Garasu stays on the field until the chain finishes resolving, so Caius (CL1) still banishes it. Likewise, Phoenix Wing Wind Blast can't return an activated Legacy; it just goes to the GY.",
- "qd": "Wenn Caius „Vermächtnis von Yata-Garasu“ als Ziel wählt und Legacy gekettet wird, wird Legacy trotzdem verbannt?",
- "sd": "Der Effekt von Caius wählt ein gesetztes „Vermächtnis von Yata-Garasu“ als Ziel, das als Antwort aktiviert wird.",
- "ad": "Ja. Ein aktiviertes „Vermächtnis von Yata-Garasu“ bleibt auf dem Feld, bis die Kette vollständig abgehandelt ist, daher verbannt Caius (Glied 1) es trotzdem. Ebenso kann „Windsturm der Phönixflügel“ ein aktiviertes Legacy nicht zurücklegen; es kommt einfach auf den Friedhof."
+ "a": "Yes. An activated Legacy of Yata-Garasu stays on the field until the chain finishes resolving, so Caius (CL1) still banishes it. Likewise, Phoenix Wing Wind Blast can't return an activated Legacy; it just goes to the GY."
 },
 {
  "i": "i3wx",
@@ -49047,10 +48759,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I have a DARK monster in hand, can I choose to discard my whole hand with Allure of Darkness?",
  "s": "Allure of Darkness resolves and a DARK monster is in hand.",
- "a": "No. If you have a DARK monster, you must banish one; you only discard your hand if you have none.",
- "qd": "Wenn ich ein FINSTERNIS-Monster auf der Hand habe, kann ich mich entscheiden, mit „Verlockung der Finsternis“ meine ganze Hand abzuwerfen?",
- "sd": "„Verlockung der Finsternis“ wird abgehandelt, und ein FINSTERNIS-Monster ist auf der Hand.",
- "ad": "Nein. Hast du ein FINSTERNIS-Monster, musst du eines verbannen; du wirfst deine Hand nur ab, wenn du keines hast."
+ "a": "No. If you have a DARK monster, you must banish one; you only discard your hand if you have none."
 },
 {
  "i": "i3wy",
@@ -49058,10 +48767,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Decree is activated while Glorious Illusion is attached, what happens to the equipped monster?",
  "s": "Glorious Illusion is negated by Royal Decree.",
- "a": "The monster stays on the field. Royal Decree negates Glorious Illusion's effects, which breaks its link to the monster as with Call of the Haunted; if Decree later leaves the field, Glorious Illusion stays without destroying the monster and keeps milling 2 in your End Phase.",
- "qd": "Wenn „Königlicher Erlass“ aktiviert wird, während „Prächtige Illusion“ angebracht ist, was passiert mit dem ausgerüsteten Monster?",
- "sd": "„Prächtige Illusion“ wird durch „Königlicher Erlass“ annulliert.",
- "ad": "Das Monster bleibt auf dem Feld. „Königlicher Erlass“ annulliert die Effekte von „Prächtige Illusion“, wodurch seine Verbindung zum Monster wie bei „Ruf der Gejagten“ getrennt wird; verlässt Decree später das Feld, bleibt „Prächtige Illusion“, ohne das Monster zu zerstören, und legt weiterhin in deiner End Phase 2 ab."
+ "a": "The monster stays on the field. Royal Decree negates Glorious Illusion's effects, which breaks its link to the monster as with Call of the Haunted; if Decree later leaves the field, Glorious Illusion stays without destroying the monster and keeps milling 2 in your End Phase."
 },
 {
  "i": "i3wz",
@@ -49069,10 +48775,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I use Hero Blast to add Neos Alius if Prohibition names Neos Alius?",
  "s": "Prohibition is naming Neos Alius and Hero Blast resolves.",
- "a": "Yes. You can add it to your hand, but Prohibition still prevents activating or Summoning it.",
- "qd": "Kann ich „Heldenexplosion“ einsetzen, um Neos Alius hinzuzufügen, wenn „Verbot“ Neos Alius nennt?",
- "sd": "„Verbot“ nennt Neos Alius, und „Heldenexplosion“ wird abgehandelt.",
- "ad": "Ja. Du kannst ihn deiner Hand hinzufügen, aber „Verbot“ verhindert weiterhin, dass er aktiviert oder beschworen wird."
+ "a": "Yes. You can add it to your hand, but Prohibition still prevents activating or Summoning it."
 },
 {
  "i": "i3x0",
@@ -49080,10 +48783,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Mystical Sheep #1 substitute for Bestiari to contact fuse Gyzarus?",
  "s": "A player wants to contact fuse Gyzarus without Bestiari.",
- "a": "No. Fusion substitutes cannot be used for contact fusion; Gyzarus requires Bestiari.",
- "qd": "Kann „Mystisches Schaf #1“ Bestiari für die Kontaktfusion von Gyzarus ersetzen?",
- "sd": "Ein Spieler will Gyzarus ohne Bestiari per Kontaktfusion beschwören.",
- "ad": "Nein. Fusionsersatz kann nicht für Kontaktfusionen verwendet werden; Gyzarus benötigt Bestiari."
+ "a": "No. Fusion substitutes cannot be used for contact fusion; Gyzarus requires Bestiari."
 },
 {
  "i": "i3x1",
@@ -49091,10 +48791,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Shura battles Ryko and Ryko's effect is negated by Stardust, does Shura still trigger?",
  "s": "Ryko is destroyed by battle and Stardust negates its effect.",
- "a": "No. Stardust destroys Ryko with its own effect in substep 6, so Ryko is not sent to the GY by battle in substep 7 and Shura's effect does not activate.",
- "qd": "Wenn Shura gegen Ryko kämpft und der Effekt von Ryko durch Stardust annulliert wird, wird Shura trotzdem ausgelöst?",
- "sd": "Ryko wird durch Kampf zerstört, und Stardust annulliert seinen Effekt.",
- "ad": "Nein. Stardust zerstört Ryko in Teilschritt 6 mit seinem eigenen Effekt, daher wird Ryko nicht in Teilschritt 7 durch Kampf auf den Friedhof gelegt, und der Effekt von Shura wird nicht aktiviert."
+ "a": "No. Stardust destroys Ryko with its own effect in substep 6, so Ryko is not sent to the GY by battle in substep 7 and Shura's effect does not activate."
 },
 {
  "i": "i3x2",
@@ -49102,10 +48799,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a monster Summoned by Emergency Teleport is set face-down, does it still get banished in the End Phase?",
  "s": "A Psychic monster is Summoned by Emergency Teleport and then Booked.",
- "a": "No. If the monster Summoned by Emergency Teleport is flipped face-down, 'banish it during the End Phase' no longer applies to it.",
- "qd": "Wenn ein durch „Notfallteleport“ beschworenes Monster verdeckt gesetzt wird, wird es in der End Phase trotzdem verbannt?",
- "sd": "Ein Psi-Monster wird durch „Notfallteleport“ beschworen und dann von „Buch des Mondes“ getroffen.",
- "ad": "Nein. Wird das durch „Notfallteleport“ beschworene Monster verdeckt gedreht, gilt „verbanne es in der End Phase“ nicht mehr dafür."
+ "a": "No. If the monster Summoned by Emergency Teleport is flipped face-down, 'banish it during the End Phase' no longer applies to it."
 },
 {
  "i": "i3x3",
@@ -49113,10 +48807,7 @@ window.EDFAQ={
  "t": [],
  "q": "If you activate face-up Royal Oppression's effect to negate Lumina's Special Summon and MST destroys Oppression in response, is the Summon negated?",
  "s": "Royal Oppression is face-up; its effect is activated against Lumina's effect and MST is chained to destroy it.",
- "a": "No. Royal Oppression is destroyed before its effect resolves, so it negates nothing and Lumina's effect Special Summons as normal.",
- "qd": "Wenn du den Effekt eines offenen „Unterdrückungsherrschaft“ aktivierst, um die Spezialbeschwörung von Lumina zu annullieren, und „Mystischer Raum-Taifun“ Oppression als Antwort zerstört, wird die Beschwörung annulliert?",
- "sd": "„Unterdrückungsherrschaft“ liegt offen; sein Effekt wird gegen den Effekt von Lumina aktiviert, und „Mystischer Raum-Taifun“ wird gekettet, um es zu zerstören.",
- "ad": "Nein. „Unterdrückungsherrschaft“ wird zerstört, bevor sein Effekt abgehandelt wird, daher annulliert es nichts, und der Effekt von Lumina beschwört normal als Spezialbeschwörung."
+ "a": "No. Royal Oppression is destroyed before its effect resolves, so it negates nothing and Lumina's effect Special Summons as normal."
 },
 {
  "i": "i3x4",
@@ -49124,10 +48815,7 @@ window.EDFAQ={
  "t": [],
  "q": "When do Snowman Eater and Ryko choose their targets in the Damage Step?",
  "s": "Both monsters are flipped by an attack.",
- "a": "They target when their effects activate in substep 6; there is no earlier target selection.",
- "qd": "Wann wählen „Schneemannfresser“ und Ryko im Damage Step ihre Ziele?",
- "sd": "Beide Monster werden durch einen Angriff aufgedeckt.",
- "ad": "Sie wählen ihre Ziele, wenn ihre Effekte in Teilschritt 6 aktiviert werden; eine frühere Zielauswahl gibt es nicht."
+ "a": "They target when their effects activate in substep 6; there is no earlier target selection."
 },
 {
  "i": "i3x5",
@@ -49135,10 +48823,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Ojama Country and it is chained by MST, does Black Garden still get removed?",
  "s": "Ojama Country's activation is negated by MST before it resolves.",
- "a": "No. If Ojama Country does not resolve, the previous Field Spell (Black Garden) remains on the field.",
- "qd": "Wenn ich „Ojama-Land“ aktiviere und „Mystischer Raum-Taifun“ daran gekettet wird, wird „Schwarzer Garten“ trotzdem entfernt?",
- "sd": "Die Aktivierung von „Ojama-Land“ wird durch „Mystischer Raum-Taifun“ verhindert, bevor sie abgehandelt wird.",
- "ad": "Nein. Wird „Ojama-Land“ nicht abgehandelt, bleibt der vorherige Spielfeldzauber („Schwarzer Garten“) auf dem Feld."
+ "a": "No. If Ojama Country does not resolve, the previous Field Spell (Black Garden) remains on the field."
 },
 {
  "i": "i3x6",
@@ -49146,10 +48831,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Drill Warrior returns from being banished and Skill Drain is chained, does it still add a monster?",
  "s": "Drill Warrior activates its effect while banished, then is Summoned.",
- "a": "Yes. The effect activates while banished, so Skill Drain does not negate it.",
- "qd": "Wenn „Bohrkrieger“ aus der Verbannung zurückkehrt und „Kräfte rauben“ gekettet wird, fügt er trotzdem ein Monster hinzu?",
- "sd": "„Bohrkrieger“ aktiviert seinen Effekt, während er verbannt ist, dann wird er beschworen.",
- "ad": "Ja. Der Effekt wird aktiviert, während er verbannt ist, daher annulliert „Kräfte rauben“ ihn nicht."
+ "a": "Yes. The effect activates while banished, so Skill Drain does not negate it."
 },
 {
  "i": "i3x7",
@@ -49157,10 +48839,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Legacy of Yata-Garasu to Caius's effect, can I still Summon Gorz afterward?",
  "s": "Legacy is chained and leaves the field before damage is taken.",
- "a": "Yes. Legacy will not stay on the field to prevent Gorz if the conditions are met.",
- "qd": "Wenn ich „Vermächtnis von Yata-Garasu“ an den Effekt von Caius kette, kann ich danach trotzdem Gorz beschwören?",
- "sd": "Legacy wird gekettet und verlässt das Feld, bevor Schaden erhalten wird.",
- "ad": "Ja. Legacy bleibt nicht auf dem Feld, um Gorz zu verhindern, wenn die Bedingungen erfüllt sind."
+ "a": "Yes. Legacy will not stay on the field to prevent Gorz if the conditions are met."
 },
 {
  "i": "i3x8",
@@ -49168,10 +48847,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Icarus Attack targets a monster and its equipped Machina Gearframe, are both destroyed?",
  "s": "Icarus Attack targets the equipped monster and Gearframe.",
- "a": "Yes, both are destroyed. Icarus Attack destroys both targets at the same time, so Gearframe can't be destroyed instead of the equipped monster.",
- "qd": "Wenn „Icarus-Angriff“ ein Monster und sein ausgerüstetes „Maschinenwesen Antriebsrahmen“ als Ziel wählt, werden beide zerstört?",
- "sd": "„Icarus-Angriff“ wählt das ausgerüstete Monster und Gearframe als Ziel.",
- "ad": "Ja, beide werden zerstört. „Icarus-Angriff“ zerstört beide Ziele gleichzeitig, daher kann Gearframe nicht anstelle des ausgerüsteten Monsters zerstört werden."
+ "a": "Yes, both are destroyed. Icarus Attack destroys both targets at the same time, so Gearframe can't be destroyed instead of the equipped monster."
 },
 {
  "i": "i3xa",
@@ -49179,10 +48855,7 @@ window.EDFAQ={
  "t": ["both-those-them"],
  "q": "If Cyber Valley targets itself and a Battle Fader Summoned by its own effect, do you still draw 2?",
  "s": "Cyber Valley's second effect banishes itself and another monster.",
- "a": "Yes. Cyber Valley banishes both targets, and Battle Fader (or Plaguespreader) is banished either way, so you draw 2. But if either target can't be banished (for example it is no longer face-up), neither is banished and you draw nothing.",
- "qd": "Wenn „Cybertal“ sich selbst und einen durch seinen eigenen Effekt beschworenen „Kampfausblender“ als Ziel wählt, ziehst du trotzdem 2?",
- "sd": "Der zweite Effekt von „Cybertal“ verbannt sich selbst und ein anderes Monster.",
- "ad": "Ja. „Cybertal“ verbannt beide Ziele, und „Kampfausblender“ (oder Plaguespreader) wird ohnehin verbannt, daher ziehst du 2. Kann aber eines der Ziele nicht verbannt werden (zum Beispiel weil es nicht mehr offen ist), wird keines verbannt, und du ziehst nichts."
+ "a": "Yes. Cyber Valley banishes both targets, and Battle Fader (or Plaguespreader) is banished either way, so you draw 2. But if either target can't be banished (for example it is no longer face-up), neither is banished and you draw nothing."
 },
 {
  "i": "i3xb",
@@ -49190,10 +48863,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Stardust tributes itself to negate Mirror Force, can Icarus Attack still target Stardust?",
  "s": "Stardust Dragon is no longer on the field after activating its negation.",
- "a": "No. Once Stardust tributes itself, it is no longer a valid target for Icarus Attack.",
- "qd": "Wenn Stardust sich selbst als Tribut anbietet, um „Spiegelkraft“ zu annullieren, kann „Icarus-Angriff“ Stardust trotzdem als Ziel wählen?",
- "sd": "„Sternenstaubdrache“ ist nach der Aktivierung seiner Annullierung nicht mehr auf dem Feld.",
- "ad": "Nein. Sobald Stardust sich selbst als Tribut angeboten hat, ist er kein gültiges Ziel mehr für „Icarus-Angriff“."
+ "a": "No. Once Stardust tributes itself, it is no longer a valid target for Icarus Attack."
 },
 {
  "i": "i3xd",
@@ -49201,10 +48871,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my Fortress is Brain Controlled and tributed for Caius, can Caius target the Gearframe that was equipped?",
  "s": "Machina Fortress is tributed, causing the equipped Gearframe to be destroyed by game mechanics.",
- "a": "No. Gearframe is destroyed immediately when Fortress is tributed, so it is not on the field to be targeted.",
- "qd": "Wenn mein Fortress mit „Gehirnkontrolle“ übernommen und für Caius als Tribut angeboten wird, kann Caius den Gearframe als Ziel wählen, der ausgerüstet war?",
- "sd": "„Maschinenwesen Festung“ wird als Tribut angeboten, wodurch der ausgerüstete Gearframe durch die Spielmechanik zerstört wird.",
- "ad": "Nein. Gearframe wird sofort zerstört, wenn Fortress als Tribut angeboten wird, daher ist er nicht auf dem Feld, um als Ziel gewählt zu werden."
+ "a": "No. Gearframe is destroyed immediately when Fortress is tributed, so it is not on the field to be targeted."
 },
 {
  "i": "i3xf",
@@ -49212,10 +48879,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does De-Fusion trigger Elemental HERO Absolute Zero's effect?",
  "s": "Absolute Zero leaves the field because De-Fusion resolves.",
- "a": "Yes. Absolute Zero leaves the field face-up, so its effect can activate.",
- "qd": "Löst De-Fusion den Effekt von „Elementar-HELD Absoluter Nullpunkt“ aus?",
- "sd": "Absolute Zero verlässt das Feld, weil De-Fusion abgehandelt wird.",
- "ad": "Ja. Absolute Zero verlässt das Feld offen, daher kann sein Effekt aktiviert werden."
+ "a": "Yes. Absolute Zero leaves the field face-up, so its effect can activate."
 },
 {
  "i": "i3xg",
@@ -49223,10 +48887,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Light and Darkness Dragon negate the activation of Mausoleum of the Emperor's effect?",
  "s": "Mausoleum's effect is activated while LADD is face-up.",
- "a": "No. Mausoleum's effect starts a chain, but Light and Darkness Dragon only negates the activation of Spell/Trap Cards and monster effects, not the effect of a face-up Continuous Spell, so Mausoleum resolves.",
- "qd": "Annulliert „Drache des Lichts und der Finsternis“ die Aktivierung des Effekts von „Mausoleum des Kaisers“?",
- "sd": "Der Effekt von Mausoleum wird aktiviert, während LaDD offen liegt.",
- "ad": "Nein. Der Effekt von Mausoleum beginnt eine Kette, aber „Drache des Lichts und der Finsternis“ annulliert nur die Aktivierung von Zauber-/Fallenkarten und Monstereffekten, nicht den Effekt einer offenen Permanenten Zauberkarte, daher wird Mausoleum abgehandelt."
+ "a": "No. Mausoleum's effect starts a chain, but Light and Darkness Dragon only negates the activation of Spell/Trap Cards and monster effects, not the effect of a face-up Continuous Spell, so Mausoleum resolves."
 },
 {
  "i": "i3xi",
@@ -49234,10 +48895,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Neo-Spacian Grand Mole attacks a face-down monster, do I get to see it?",
  "s": "Grand Mole attacks a set monster.",
- "a": "No, not if you use Grand Mole's effect. It happens at the start of the Damage Step (substep 1), before the Set monster is flipped face-up in substep 2, so it goes back to the hand face-down.",
- "qd": "Wenn „Neo-Weltraum Grand Mole“ ein verdecktes Monster angreift, darf ich es sehen?",
- "sd": "Grand Mole greift ein gesetztes Monster an.",
- "ad": "Nein, nicht wenn du den Effekt von Grand Mole nutzt. Er geschieht zu Beginn des Damage Step (Teilschritt 1), bevor das gesetzte Monster in Teilschritt 2 aufgedeckt wird, daher geht es verdeckt auf die Hand zurück."
+ "a": "No, not if you use Grand Mole's effect. It happens at the start of the Damage Step (substep 1), before the Set monster is flipped face-up in substep 2, so it goes back to the hand face-down."
 },
 {
  "i": "i3xk",
@@ -49245,10 +48903,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Phantom of Chaos copy the type and attribute of its target?",
  "s": "Phantom of Chaos removes a monster from the Graveyard to copy its effect.",
- "a": "No. It copies the name and effects, but it keeps its own type and attribute.",
- "qd": "Kopiert „Phantom des Chaos“ Typ und Attribut seines Ziels?",
- "sd": "„Phantom des Chaos“ entfernt ein Monster aus dem Friedhof, um dessen Effekt zu kopieren.",
- "ad": "Nein. Er kopiert Namen und Effekte, behält aber seinen eigenen Typ und sein eigenes Attribut."
+ "a": "No. It copies the name and effects, but it keeps its own type and attribute."
 },
 {
  "i": "i3xl",
@@ -49256,10 +48911,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why isn't tributing a monster a cost to activate Cocoon Veil?",
  "s": "A player reads Cocoon Veil's text and is unsure about costs.",
- "a": "Because it was ruled that way: Upper Deck ruled that Tributing a Chrysalis monster is part of Cocoon Veil's effect, not a cost. There is no deeper reason in the card text.",
- "qd": "Warum ist das Tributieren eines Monsters keine Kosten für die Aktivierung von „Kokonschleier“?",
- "sd": "Ein Spieler liest den Text von „Kokonschleier“ und ist unsicher wegen der Kosten.",
- "ad": "Weil es so entschieden wurde: Upper Deck hat entschieden, dass das Tributieren eines Chrysalis-Monsters Teil des Effekts von „Kokonschleier“ ist, keine Kosten. Einen tieferen Grund im Kartentext gibt es nicht."
+ "a": "Because it was ruled that way: Upper Deck ruled that Tributing a Chrysalis monster is part of Cocoon Veil's effect, not a cost. There is no deeper reason in the card text."
 },
 {
  "i": "i3xm",
@@ -49267,10 +48919,7 @@ window.EDFAQ={
  "t": ["battle-phase"],
  "q": "If Koa'ki Meiru Guardian negates Battle Fader, can the opponent chain a second Battle Fader?",
  "s": "Battle Fader is activated against a direct attack and Koa'ki Meiru Guardian is chained to negate it.",
- "a": "No. Only one trigger effect from the hand can be activated per chain, so only one Battle Fader per chain, and it can only respond to the initial attack declaration.",
- "qd": "Wenn „Koa'ki Meiru Wächter“ „Kampfausblender“ annulliert, kann der Gegner einen zweiten „Kampfausblender“ ketten?",
- "sd": "„Kampfausblender“ wird gegen einen direkten Angriff aktiviert, und „Koa'ki Meiru Wächter“ wird gekettet, um ihn zu annullieren.",
- "ad": "Nein. Pro Kette kann nur ein Triggereffekt von der Hand aktiviert werden, daher nur ein „Kampfausblender“ pro Kette, und er kann nur auf die ursprüngliche Angriffserklärung antworten."
+ "a": "No. Only one trigger effect from the hand can be activated per chain, so only one Battle Fader per chain, and it can only respond to the initial attack declaration."
 },
 {
  "i": "i3xo",
@@ -49278,10 +48927,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Destiny HERO - Plasma stop Gorz's effects?",
  "s": "Gorz is Special Summoned while Plasma is on the field.",
- "a": "Plasma does not stop Gorz from activating in the hand, but it negates Gorz's on-field effects, so no Token is Summoned.",
- "qd": "Stoppt „Schicksals-HELD - Plasma“ die Effekte von Gorz?",
- "sd": "Gorz wird als Spezialbeschwörung beschworen, während Plasma auf dem Feld ist.",
- "ad": "Plasma verhindert nicht, dass Gorz von der Hand aktiviert wird, aber er annulliert die Effekte von Gorz auf dem Feld, daher wird keine Spielmarke beschworen."
+ "a": "Plasma does not stop Gorz from activating in the hand, but it negates Gorz's on-field effects, so no Token is Summoned."
 },
 {
  "i": "i3xp",
@@ -49289,10 +48935,7 @@ window.EDFAQ={
  "t": [],
  "q": "With Macro Cosmos up, can D.D. Survivor be negated by Royal Oppression and try again later?",
  "s": "D.D. Survivor is banished and attempts to Special Summon itself in the End Phase.",
- "a": "Royal Oppression can negate D.D. Survivor's End Phase Summon, but then Survivor stays banished. It doesn't try again that End Phase or later unless it is banished face-up from the field again.",
- "qd": "Kann „D.D. Überlebender“ mit „Makrokosmos“ auf dem Feld durch „Unterdrückungsherrschaft“ annulliert werden und es später erneut versuchen?",
- "sd": "„D.D. Überlebender“ ist verbannt und versucht, sich in der End Phase als Spezialbeschwörung zu beschwören.",
- "ad": "„Unterdrückungsherrschaft“ kann die Beschwörung von „D.D. Überlebender“ in der End Phase annullieren, aber dann bleibt Survivor verbannt. Er versucht es weder in dieser End Phase noch später erneut, außer er wird wieder offen vom Feld verbannt."
+ "a": "Royal Oppression can negate D.D. Survivor's End Phase Summon, but then Survivor stays banished. It doesn't try again that End Phase or later unless it is banished face-up from the field again."
 },
 {
  "i": "i3xq",
@@ -49300,10 +48943,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Stygian Sergeants trigger if it destroys a Token by battle?",
  "s": "Stygian Sergeants destroys a Token in battle.",
- "a": "No. Tokens are not sent to the Graveyard, so it does not trigger.",
- "qd": "Wird „Stygische Unteroffiziere“ ausgelöst, wenn er eine Spielmarke durch Kampf zerstört?",
- "sd": "„Stygische Unteroffiziere“ zerstört im Kampf eine Spielmarke.",
- "ad": "Nein. Spielmarken werden nicht auf den Friedhof gelegt, daher wird er nicht ausgelöst."
+ "a": "No. Tokens are not sent to the Graveyard, so it does not trigger."
 },
 {
  "i": "i3xr",
@@ -49311,10 +48951,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent takes my Machina Fortress and it is destroyed by battle, who resolves its destruction effect?",
  "s": "Machina Fortress is controlled by the opponent when it is destroyed by battle.",
- "a": "The effect activates in the owner's Graveyard, so the owner resolves it and destroys a card the current opponent controls.",
- "qd": "Wenn mein Gegner meinen „Maschinenwesen Festung“ übernimmt und er durch Kampf zerstört wird, wer handelt seinen Zerstörungseffekt ab?",
- "sd": "„Maschinenwesen Festung“ wird vom Gegner kontrolliert, als er durch Kampf zerstört wird.",
- "ad": "Der Effekt wird im Friedhof des Besitzers aktiviert, daher handelt der Besitzer ihn ab und zerstört eine Karte, die der aktuelle Gegner kontrolliert."
+ "a": "The effect activates in the owner's Graveyard, so the owner resolves it and destroys a card the current opponent controls."
 },
 {
  "i": "i3xs",
@@ -49322,10 +48959,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Armory Arm's equipped monster trades by battle, does Armory Arm still inflict damage?",
  "s": "An equipped monster destroys another by battle and both are destroyed.",
- "a": "No. When both monsters are destroyed, Armory Arm leaves the field with its equipped monster at the start of substep 7, before its damage effect could activate, so no damage is inflicted.",
- "qd": "Wenn das ausgerüstete Monster von „Waffe aus der Waffenkammer“ sich im Kampf gegenseitig mit einem anderen zerstört, fügt „Waffe aus der Waffenkammer“ trotzdem Schaden zu?",
- "sd": "Ein ausgerüstetes Monster zerstört ein anderes durch Kampf, und beide werden zerstört.",
- "ad": "Nein. Werden beide Monster zerstört, verlässt „Waffe aus der Waffenkammer“ zu Beginn von Teilschritt 7 mit seinem ausgerüsteten Monster das Feld, bevor sein Schadenseffekt aktiviert werden könnte, daher wird kein Schaden zugefügt."
+ "a": "No. When both monsters are destroyed, Armory Arm leaves the field with its equipped monster at the start of substep 7, before its damage effect could activate, so no damage is inflicted."
 },
 {
  "i": "i3xt",
@@ -49333,10 +48967,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Crystal Seer resolves, do you reveal the two cards you look at?",
  "s": "Crystal Seer resolves its effect.",
- "a": "No. Only the controller looks at the cards; the opponent does not see them in Edison.",
- "qd": "Wenn „Kristallseher“ abgehandelt wird, legst du die zwei Karten offen, die du dir ansiehst?",
- "sd": "„Kristallseher“ handelt seinen Effekt ab.",
- "ad": "Nein. Nur der Beherrscher sieht sich die Karten an; der Gegner sieht sie in Edison nicht."
+ "a": "No. Only the controller looks at the cards; the opponent does not see them in Edison."
 },
 {
  "i": "i3xv",
@@ -49344,10 +48975,7 @@ window.EDFAQ={
  "t": ["target"],
  "q": "Does Bottomless Trap Hole target in Edison?",
  "s": "A player checks the pre-PSCT targeting rule for Bottomless.",
- "a": "No. Bottomless Trap Hole does not target; it destroys and banishes the Summoned monster(s) with 1500 or more ATK when it resolves.",
- "qd": "Wählt „Bodenlose Fallgrube“ in Edison ein Ziel?",
- "sd": "Ein Spieler prüft die Zielregel für Bottomless vor PSCT.",
- "ad": "Nein. „Bodenlose Fallgrube“ wählt kein Ziel; es zerstört und verbannt beim Abhandeln das/die beschworene(n) Monster mit 1500 oder mehr ATK."
+ "a": "No. Bottomless Trap Hole does not target; it destroys and banishes the Summoned monster(s) with 1500 or more ATK when it resolves."
 },
 {
  "i": "i3xw",
@@ -49355,10 +48983,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Gyzarus activates, Starlight Road is chained, and Icarus Attack is chained after, does Starlight Road still resolve?",
  "s": "Gyzarus targets two cards, SR is chained, then Icarus tributes Gyzarus and targets two more cards.",
- "a": "Starlight Road still negates Gyzarus's effect, but Gyzarus was already Tributed for Icarus Attack, so Road can't destroy it and Stardust Dragon can't be Special Summoned.",
- "qd": "Wenn Gyzarus aktiviert wird, „Straße zum Sternenlicht“ gekettet wird und danach „Icarus-Angriff“ gekettet wird, wird „Straße zum Sternenlicht“ trotzdem abgehandelt?",
- "sd": "Gyzarus wählt zwei Karten als Ziel, SR wird gekettet, dann bietet Icarus Gyzarus als Tribut an und wählt zwei weitere Karten als Ziel.",
- "ad": "„Straße zum Sternenlicht“ annulliert trotzdem den Effekt von Gyzarus, aber Gyzarus wurde bereits für „Icarus-Angriff“ als Tribut angeboten, daher kann Road ihn nicht zerstören, und „Sternenstaubdrache“ kann nicht als Spezialbeschwörung beschworen werden."
+ "a": "Starlight Road still negates Gyzarus's effect, but Gyzarus was already Tributed for Icarus Attack, so Road can't destroy it and Stardust Dragon can't be Special Summoned."
 },
 {
  "i": "i3xx",
@@ -49366,10 +48991,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Burial from a Different Dimension target your opponent's banished monsters?",
  "s": "Both players have monsters banished.",
- "a": "Yes. It can target any banished monsters, regardless of owner.",
- "qd": "Kann „Begräbnis aus einer anderen Dimension“ die verbannten Monster deines Gegners als Ziel wählen?",
- "sd": "Beide Spieler haben verbannte Monster.",
- "ad": "Ja. Es kann alle verbannten Monster als Ziel wählen, unabhängig vom Besitzer."
+ "a": "Yes. It can target any banished monsters, regardless of owner."
 },
 {
  "i": "i3xy",
@@ -49377,10 +48999,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can a Spell/Trap set by Dust Tornado be activated the same turn?",
  "s": "Dust Tornado resolves and sets a card.",
- "a": "Only some cards. Dust Tornado grants no exception: a Trap or Quick-Play Spell Set by it can't be activated that turn, while a Normal, Continuous or Equip Spell can be activated during your Main Phase as usual.",
- "qd": "Kann ein durch „Staubtornado“ gesetzter Zauber/eine gesetzte Falle im selben Spielzug aktiviert werden?",
- "sd": "„Staubtornado“ wird abgehandelt und setzt eine Karte.",
- "ad": "Nur manche Karten. „Staubtornado“ gewährt keine Ausnahme: Eine dadurch gesetzte Falle oder ein Schnellzauber kann in diesem Spielzug nicht aktiviert werden, während ein Normaler, Permanenter oder Ausrüstungszauber wie üblich in deiner Main Phase aktiviert werden kann."
+ "a": "Only some cards. Dust Tornado grants no exception: a Trap or Quick-Play Spell Set by it can't be activated that turn, while a Normal, Continuous or Equip Spell can be activated during your Main Phase as usual."
 },
 {
  "i": "i3y0",
@@ -49388,10 +49007,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Ehren attacks a face-down Ryko, what happens?",
  "s": "Ehren flips a set Ryko during battle.",
- "a": "Ryko is flipped face-up and shuffled into the Deck before damage calculation, but its Flip effect still activates in substep 6, so Ryko can destroy a card and mill 3.",
- "qd": "Wenn Ehren einen verdeckten Ryko angreift, was passiert?",
- "sd": "Ehren deckt im Kampf einen gesetzten Ryko auf.",
- "ad": "Ryko wird aufgedeckt und vor der Schadensberechnung ins Deck gemischt, aber sein Flipeffekt wird trotzdem in Teilschritt 6 aktiviert, daher kann Ryko eine Karte zerstören und 3 ablegen."
+ "a": "Ryko is flipped face-up and shuffled into the Deck before damage calculation, but its Flip effect still activates in substep 6, so Ryko can destroy a card and mill 3."
 },
 {
  "i": "i3y1",
@@ -49399,10 +49015,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression negate Gorz after an attack?",
  "s": "Gorz is activated during the Damage Step.",
- "a": "No. Royal Oppression cannot be activated during the Damage Step.",
- "qd": "Kann „Unterdrückungsherrschaft“ Gorz nach einem Angriff annullieren?",
- "sd": "Gorz wird im Damage Step aktiviert.",
- "ad": "Nein. „Unterdrückungsherrschaft“ kann im Damage Step nicht aktiviert werden."
+ "a": "No. Royal Oppression cannot be activated during the Damage Step."
 },
 {
  "i": "i3y2",
@@ -49410,10 +49023,7 @@ window.EDFAQ={
  "t": ["battle-phase"],
  "q": "If I chain Dimensional Prison and my opponent chains Imperial Iron Wall, can I activate another D-Prison?",
  "s": "D-Prison is activated and Iron Wall is chained.",
- "a": "Yes. The whole chain is answering the attack declaration, so you can chain a second Dimensional Prison to Imperial Iron Wall (CL3); it resolves before Iron Wall applies and banishes the attacker.",
- "qd": "Wenn ich „Dimensionsgefängnis“ kette und mein Gegner „Kaiserliche Eisenmauer“ kettet, kann ich ein weiteres D-Prison aktivieren?",
- "sd": "D-Prison wird aktiviert, und Iron Wall wird gekettet.",
- "ad": "Ja. Die ganze Kette antwortet auf die Angriffserklärung, daher kannst du ein zweites „Dimensionsgefängnis“ an „Kaiserliche Eisenmauer“ ketten (Glied 3); es wird abgehandelt, bevor Iron Wall gilt, und verbannt den Angreifer."
+ "a": "Yes. The whole chain is answering the attack declaration, so you can chain a second Dimensional Prison to Imperial Iron Wall (CL3); it resolves before Iron Wall applies and banishes the attacker."
 },
 {
  "i": "i3y3",
@@ -49421,10 +49031,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you have multiple chains in substep 3 of the Damage Step?",
  "s": "Players want to activate effects before damage calculation.",
- "a": "Yes. Multiple chains can occur before damage calculation; the single-chain restriction is only during damage calculation itself.",
- "qd": "Kann es in Teilschritt 3 des Damage Step mehrere Ketten geben?",
- "sd": "Spieler wollen vor der Schadensberechnung Effekte aktivieren.",
- "ad": "Ja. Vor der Schadensberechnung kann es mehrere Ketten geben; die Einschränkung auf eine Kette gilt nur während der Schadensberechnung selbst."
+ "a": "Yes. Multiple chains can occur before damage calculation; the single-chain restriction is only during damage calculation itself."
 },
 {
  "i": "i3y4",
@@ -49432,10 +49039,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ultimate Offering resolves multiple summons in one chain, how does Black Garden apply?",
  "s": "Multiple summons occur during a single chain.",
- "a": "Black Garden applies to each successful summon; its effects resolve after the chain ends, potentially creating multiple tokens.",
- "qd": "Wenn „Letztes Angebot“ in einer Kette mehrere Beschwörungen abhandelt, wie gilt „Schwarzer Garten“?",
- "sd": "In einer einzigen Kette finden mehrere Beschwörungen statt.",
- "ad": "„Schwarzer Garten“ gilt für jede erfolgreiche Beschwörung; seine Effekte werden nach dem Ende der Kette abgehandelt und können mehrere Spielmarken erzeugen."
+ "a": "Black Garden applies to each successful summon; its effects resolve after the chain ends, potentially creating multiple tokens."
 },
 {
  "i": "i3y5",
@@ -49443,10 +49047,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Giant Trunade return an equipped Armory Arm to the hand?",
  "s": "Armory Arm is equipped as a Spell.",
- "a": "Yes, Giant Trunade returns the equipped Armory Arm, since it is an Equip Spell on the field, but as a Synchro Monster it goes back to the Extra Deck, not the hand.",
- "qd": "Gibt „Riesen-Trunade“ ein ausgerüstetes „Waffe aus der Waffenkammer“ auf die Hand zurück?",
- "sd": "„Waffe aus der Waffenkammer“ ist als Zauber ausgerüstet.",
- "ad": "Ja, „Riesen-Trunade“ gibt das ausgerüstete „Waffe aus der Waffenkammer“ zurück, da es ein Ausrüstungszauber auf dem Feld ist, aber als Synchromonster kommt es ins Extra Deck zurück, nicht auf die Hand."
+ "a": "Yes, Giant Trunade returns the equipped Armory Arm, since it is an Equip Spell on the field, but as a Synchro Monster it goes back to the Extra Deck, not the hand."
 },
 {
  "i": "i3y6",
@@ -49454,10 +49055,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Cyber Dragon is Book of Mooned, can it still be used to summon Chimeratech Fortress Dragon?",
  "s": "Cyber Dragon is set face-down by Book of Moon.",
- "a": "Yes. You can use a face-down Cyber Dragon you control as material for Chimeratech Fortress Dragon; only face-down monsters your opponent controls can't be used.",
- "qd": "Wenn „Cyber Drache“ von „Buch des Mondes“ getroffen wird, kann er trotzdem für die Beschwörung von „Chimeratech-Festungsdrache“ verwendet werden?",
- "sd": "„Cyber Drache“ wird durch „Buch des Mondes“ verdeckt gesetzt.",
- "ad": "Ja. Du kannst einen verdeckten „Cyber Drache“, den du kontrollierst, als Material für „Chimeratech-Festungsdrache“ verwenden; nur verdeckte Monster, die dein Gegner kontrolliert, können nicht verwendet werden."
+ "a": "Yes. You can use a face-down Cyber Dragon you control as material for Chimeratech Fortress Dragon; only face-down monsters your opponent controls can't be used."
 },
 {
  "i": "i3y7",
@@ -49465,10 +49063,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Black Brutdrago's effect activate if Solemn Judgment negates its Synchro Summon?",
  "s": "Black Brutdrago's Synchro Summon is negated and it is destroyed by Solemn Judgment.",
- "a": "Yes. Solemn Judgment destroys Black Brutdrago, and its effect only needs it to be destroyed and sent to the GY, so you can Special Summon a Gemini monster from your GY.",
- "qd": "Wird der Effekt von „Schwarzer Brutdrago“ aktiviert, wenn „Feierliches Urteil“ seine Synchrobeschwörung annulliert?",
- "sd": "Die Synchrobeschwörung von „Schwarzer Brutdrago“ wird annulliert, und er wird durch „Feierliches Urteil“ zerstört.",
- "ad": "Ja. „Feierliches Urteil“ zerstört „Schwarzer Brutdrago“, und sein Effekt verlangt nur, dass er zerstört und auf den Friedhof gelegt wird, daher kannst du ein Zwillingsmonster aus deinem Friedhof als Spezialbeschwörung beschwören."
+ "a": "Yes. Solemn Judgment destroys Black Brutdrago, and its effect only needs it to be destroyed and sent to the GY, so you can Special Summon a Gemini monster from your GY."
 },
 {
  "i": "i3y8",
@@ -49476,10 +49071,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Heavy Storm is activated and chained by Call of the Haunted, can the turn player chain Starlight Road?",
  "s": "Heavy Storm threatens to destroy multiple cards and COTH is chained.",
- "a": "No. Starlight Road must be chained directly to the card that would destroy 2 or more of your cards; once Call of the Haunted is chained to Heavy Storm, Road can't be added as CL3.",
- "qd": "Wenn „Schwerer Sturm“ aktiviert und „Ruf der Gejagten“ daran gekettet wird, kann der Spieler am Zug „Straße zum Sternenlicht“ ketten?",
- "sd": "„Schwerer Sturm“ droht mehrere Karten zu zerstören, und COTH wird gekettet.",
- "ad": "Nein. „Straße zum Sternenlicht“ muss direkt an die Karte gekettet werden, die 2 oder mehr deiner Karten zerstören würde; sobald „Ruf der Gejagten“ an „Schwerer Sturm“ gekettet ist, kann Road nicht als Glied 3 hinzugefügt werden."
+ "a": "No. Starlight Road must be chained directly to the card that would destroy 2 or more of your cards; once Call of the Haunted is chained to Heavy Storm, Road can't be added as CL3."
 },
 {
  "i": "i3y9",
@@ -49487,10 +49079,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ryko targets Stardust and Stardust negates, does Stardust still return in the End Phase?",
  "s": "Stardust tributes itself to negate Ryko's effect.",
- "a": "Yes. Stardust will return in the End Phase after negating and destroying the effect.",
- "qd": "Wenn Ryko Stardust als Ziel wählt und Stardust annulliert, kehrt Stardust trotzdem in der End Phase zurück?",
- "sd": "Stardust bietet sich selbst als Tribut an, um den Effekt von Ryko zu annullieren.",
- "ad": "Ja. Stardust kehrt in der End Phase zurück, nachdem er den Effekt annulliert und zerstört hat."
+ "a": "Yes. Stardust will return in the End Phase after negating and destroying the effect."
 },
 {
  "i": "i3ya",
@@ -49498,10 +49087,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Does Gladiator Beast's Battle Archfiend Shield protect a Gladiator Beast from Ally of Justice Catastor?",
  "s": "Catastor battles a non-DARK Gladiator Beast equipped with Battle Archfiend Shield.",
- "a": "Yes. When Catastor's start-of-Damage-Step effect would destroy the equipped monster, Battle Archfiend Shield is destroyed instead, and the Damage Step then continues as normal.",
- "qd": "Schützt Battle Archfiend Shield ein Gladiatorungeheuer vor „Verbündeter der Gerechtigkeit Catastor“?",
- "sd": "Catastor kämpft gegen ein Nicht-FINSTERNIS-Gladiatorungeheuer, das mit Battle Archfiend Shield ausgerüstet ist.",
- "ad": "Ja. Wenn der Effekt von Catastor zu Beginn des Damage Step das ausgerüstete Monster zerstören würde, wird stattdessen Battle Archfiend Shield zerstört, und der Damage Step geht danach normal weiter."
+ "a": "Yes. When Catastor's start-of-Damage-Step effect would destroy the equipped monster, Battle Archfiend Shield is destroyed instead, and the Damage Step then continues as normal."
 },
 {
  "i": "i3yb",
@@ -49509,10 +49095,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Tuningware treat itself as Level 2 when revived by Debris Dragon or Junk Synchron?",
  "s": "Tuningware is Special Summoned from the Graveyard by a Tuner.",
- "a": "No. Tuningware is Level 1; treating it as Level 2 is an effect, and Debris Dragon and Junk Synchron negate the revived monster's effects, so it can only be used as Level 1.",
- "qd": "Kann „Abstimmgeschirr“ sich als Stufe 2 behandeln, wenn es durch „Trümmerdrache“ oder „Gerümpelsynchronisierer“ wiederbelebt wird?",
- "sd": "„Abstimmgeschirr“ wird durch einen Empfänger vom Friedhof als Spezialbeschwörung beschworen.",
- "ad": "Nein. „Abstimmgeschirr“ ist Stufe 1; die Behandlung als Stufe 2 ist ein Effekt, und „Trümmerdrache“ und „Gerümpelsynchronisierer“ annullieren die Effekte des wiederbelebten Monsters, daher kann es nur als Stufe 1 verwendet werden."
+ "a": "No. Tuningware is Level 1; treating it as Level 2 is an effect, and Debris Dragon and Junk Synchron negate the revived monster's effects, so it can only be used as Level 1."
 },
 {
  "i": "i3yc",
@@ -49520,10 +49103,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Herald of Orange Light negate a monster's piercing damage effect?",
  "s": "A monster with a piercing effect attacks a Defense Position monster.",
- "a": "No. Piercing damage is a continuous effect that does not activate, so Herald of Orange Light, which negates activations, can't respond to it.",
- "qd": "Kann „Herold des orangen Lichts“ den Durchschlag-Effekt eines Monsters annullieren?",
- "sd": "Ein Monster mit Durchschlag-Effekt greift ein Monster in Verteidigungsposition an.",
- "ad": "Nein. Durchschlag ist ein Dauereffekt, der nicht aktiviert wird, daher kann „Herold des orangen Lichts“, das Aktivierungen annulliert, nicht darauf antworten."
+ "a": "No. Piercing damage is a continuous effect that does not activate, so Herald of Orange Light, which negates activations, can't respond to it."
 },
 {
  "i": "i3yd",
@@ -49531,10 +49111,7 @@ window.EDFAQ={
  "t": ["changing-control"],
  "q": "If I take control of my opponent's Goblin Zombie and send it to the Graveyard, who gets the search?",
  "s": "Goblin Zombie is sent from the field to the Graveyard while you control it.",
- "a": "The owner does. Goblin Zombie goes to its owner's GY, so its owner activates the effect and searches, not the player who controlled it.",
- "qd": "Wenn ich die Kontrolle über den „Goblinzombie“ meines Gegners übernehme und ihn auf den Friedhof lege, wer erhält die Suche?",
- "sd": "„Goblinzombie“ wird vom Feld auf den Friedhof gelegt, während du ihn kontrollierst.",
- "ad": "Der Besitzer. „Goblinzombie“ kommt auf den Friedhof seines Besitzers, daher aktiviert sein Besitzer den Effekt und sucht, nicht der Spieler, der ihn kontrolliert hat."
+ "a": "The owner does. Goblin Zombie goes to its owner's GY, so its owner activates the effect and searches, not the player who controlled it."
 },
 {
  "i": "i3yf",
@@ -49542,10 +49119,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Botanical Lion gain 300 ATK from face-down Plant monsters you control?",
  "s": "A player has set Plant monsters on the field.",
- "a": "No. Botanical Lion counts only face-up Plant monsters you control; Set monsters have no properties, so they add no ATK.",
- "qd": "Erhält „Botanischer Löwe“ 300 ATK für verdeckte Pflanzen-Monster, die du kontrollierst?",
- "sd": "Ein Spieler hat Pflanzen-Monster auf dem Feld gesetzt.",
- "ad": "Nein. „Botanischer Löwe“ zählt nur offene Pflanzen-Monster, die du kontrollierst; gesetzte Monster haben keine Eigenschaften, daher fügen sie keine ATK hinzu."
+ "a": "No. Botanical Lion counts only face-up Plant monsters you control; Set monsters have no properties, so they add no ATK."
 },
 {
  "i": "i3yg",
@@ -49553,10 +49127,7 @@ window.EDFAQ={
  "t": [],
  "q": "If your opponent picks Goldd from your hand with your Dragged Down into the Grave, does Goldd's 'discarded by the opponent's card effect' part activate?",
  "s": "You activate Dragged Down into the Grave and your opponent chooses Goldd from your hand to discard.",
- "a": "Only partly. Goldd is still Special Summoned, since it was discarded by a card effect, but its destroy part doesn't apply: Dragged Down into the Grave is your own card, not your opponent's.",
- "qd": "Wenn dein Gegner mit deinem „Ins Grab hinabziehen“ Goldd aus deiner Hand wählt, wird der Teil „durch den Karteneffekt des Gegners abgeworfen“ von Goldd aktiviert?",
- "sd": "Du aktivierst „Ins Grab hinabziehen“, und dein Gegner wählt Goldd aus deiner Hand zum Abwerfen.",
- "ad": "Nur teilweise. Goldd wird trotzdem als Spezialbeschwörung beschworen, da er durch einen Karteneffekt abgeworfen wurde, aber sein Zerstörungsteil gilt nicht: „Ins Grab hinabziehen“ ist deine eigene Karte, nicht die deines Gegners."
+ "a": "Only partly. Goldd is still Special Summoned, since it was discarded by a card effect, but its destroy part doesn't apply: Dragged Down into the Grave is your own card, not your opponent's."
 },
 {
  "i": "i3yh",
@@ -49564,10 +49135,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ryko targets Trap Dustshoot and Dustshoot chains, does Dustshoot resolve before Ryko mills?",
  "s": "Ryko targets a set Trap Dustshoot.",
- "a": "Yes. Dustshoot resolves first as the chain link, and Ryko mills after its destruction resolves.",
- "qd": "Wenn Ryko „Bodenklappenfalle“ als Ziel wählt und Dustshoot gekettet wird, wird Dustshoot abgehandelt, bevor Ryko ablegt?",
- "sd": "Ryko wählt ein gesetztes „Bodenklappenfalle“ als Ziel.",
- "ad": "Ja. Dustshoot wird als Glied zuerst abgehandelt, und Ryko legt ab, nachdem seine Zerstörung abgehandelt ist."
+ "a": "Yes. Dustshoot resolves first as the chain link, and Ryko mills after its destruction resolves."
 },
 {
  "i": "i3yi",
@@ -49575,10 +49143,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Future Fusion reveal Evil Heroes just to send materials without being able to Summon?",
  "s": "A player wants to activate Future Fusion without a legal Fusion Summon.",
- "a": "No. You must be able to legally Summon the Fusion monster to activate Future Fusion.",
- "qd": "Kann „Zukunftsfusion“ Evil Heroes offenlegen, nur um Materialien zu legen, ohne beschwören zu können?",
- "sd": "Ein Spieler will „Zukunftsfusion“ ohne erlaubte Fusionsbeschwörung aktivieren.",
- "ad": "Nein. Du musst das Fusionsmonster ordnungsgemäß beschwören können, um „Zukunftsfusion“ zu aktivieren."
+ "a": "No. You must be able to legally Summon the Fusion monster to activate Future Fusion."
 },
 {
  "i": "i3yj",
@@ -49586,10 +49151,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a properly Synchro Summoned Stardust is destroyed, revived by Book of Life and then uses its effect, does it return in the End Phase?",
  "s": "Stardust was Synchro Summoned, destroyed by Torrential Tribute, later revived by Book of Life, then Tributes itself to negate.",
- "a": "Yes. Stardust was properly Synchro Summoned the first time, and it keeps that while in public zones, so it can return in the End Phase after using its effect even though Book of Life revived it.",
- "qd": "Wenn ein ordnungsgemäß als Synchrobeschwörung beschworener Stardust zerstört, durch „Buch des Lebens“ wiederbelebt wird und dann seinen Effekt einsetzt, kehrt er in der End Phase zurück?",
- "sd": "Stardust wurde als Synchrobeschwörung beschworen, durch „Reißender Tribut“ zerstört, später durch „Buch des Lebens“ wiederbelebt und bietet sich dann selbst als Tribut an, um zu annullieren.",
- "ad": "Ja. Stardust wurde beim ersten Mal ordnungsgemäß als Synchrobeschwörung beschworen, und das behält er in öffentlichen Zonen, daher kann er nach dem Einsatz seines Effekts in der End Phase zurückkehren, obwohl „Buch des Lebens“ ihn wiederbelebt hat."
+ "a": "Yes. Stardust was properly Synchro Summoned the first time, and it keeps that while in public zones, so it can return in the End Phase after using its effect even though Book of Life revived it."
 },
 {
  "i": "i3yk",
@@ -49597,10 +49159,7 @@ window.EDFAQ={
  "t": ["summon-negate"],
  "q": "Can I activate a set Royal Oppression to negate a summon that does not start a chain?",
  "s": "An inherent Special Summon occurs.",
- "a": "Yes. You can flip a Set Royal Oppression in response to an inherent Summon, but you must activate its effect right then (paying 800 LP); you can't flip it face-up without using it.",
- "qd": "Kann ich ein gesetztes „Unterdrückungsherrschaft“ aktivieren, um eine Beschwörung zu annullieren, die keine Kette beginnt?",
- "sd": "Eine eingebaute Spezialbeschwörung findet statt.",
- "ad": "Ja. Du kannst ein gesetztes „Unterdrückungsherrschaft“ als Antwort auf eine eingebaute Beschwörung aufdecken, musst seinen Effekt aber sofort aktivieren (800 LP bezahlen); du kannst es nicht aufdecken, ohne es zu nutzen."
+ "a": "Yes. You can flip a Set Royal Oppression in response to an inherent Summon, but you must activate its effect right then (paying 800 LP); you can't flip it face-up without using it."
 },
 {
  "i": "i3yl",
@@ -49608,10 +49167,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you activate Black Whirlwind if your Deck has no Blackwing with lower ATK than the Summoned one?",
  "s": "A Blackwing is Normal Summoned while Black Whirlwind is face-up, but no valid Blackwing remains in the Deck.",
- "a": "No. Black Whirlwind's effect can only be activated if your Deck has a Blackwing with less ATK than the Normal Summoned monster to add.",
- "qd": "Kannst du „Schwarzer Wirbelwind“ aktivieren, wenn dein Deck kein Blackwing mit weniger ATK als das beschworene hat?",
- "sd": "Ein Blackwing wird als Normalbeschwörung beschworen, während „Schwarzer Wirbelwind“ offen liegt, aber im Deck ist kein gültiges Blackwing mehr.",
- "ad": "Nein. Der Effekt von „Schwarzer Wirbelwind“ kann nur aktiviert werden, wenn dein Deck ein Blackwing mit weniger ATK als das als Normalbeschwörung beschworene Monster zum Hinzufügen hat."
+ "a": "No. Black Whirlwind's effect can only be activated if your Deck has a Blackwing with less ATK than the Normal Summoned monster to add."
 },
 {
  "i": "i3ym",
@@ -49619,10 +49175,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Overdrive Teleporter need to remain on the field for its effect to resolve?",
  "s": "Overdrive Teleporter's effect is activated and it leaves the field.",
- "a": "No. Its effect resolves even if it leaves the field after activation.",
- "qd": "Muss „Turboteleporter“ auf dem Feld bleiben, damit sein Effekt abgehandelt wird?",
- "sd": "Der Effekt von „Turboteleporter“ wird aktiviert, und er verlässt das Feld.",
- "ad": "Nein. Sein Effekt wird abgehandelt, auch wenn er nach der Aktivierung das Feld verlässt."
+ "a": "No. Its effect resolves even if it leaves the field after activation."
 },
 {
  "i": "i3yn",
@@ -49630,10 +49183,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Gorz be activated from Armory Arm's effect damage?",
  "s": "Armory Arm inflicts effect damage after battle.",
- "a": "Yes, if you take damage while controlling no cards, you can activate Gorz from that effect damage.",
- "qd": "Kann Gorz durch den Effektschaden von „Waffe aus der Waffenkammer“ aktiviert werden?",
- "sd": "„Waffe aus der Waffenkammer“ fügt nach einem Kampf Effektschaden zu.",
- "ad": "Ja, erhältst du Schaden, während du keine Karten kontrollierst, kannst du Gorz durch diesen Effektschaden aktivieren."
+ "a": "Yes, if you take damage while controlling no cards, you can activate Gorz from that effect damage."
 },
 {
  "i": "i3yo",
@@ -49641,10 +49191,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Dragon use its effect if it was Summoned by Starlight Road?",
  "s": "Stardust Dragon is Special Summoned by Starlight Road.",
- "a": "Yes. It can use its effect, but it is not treated as properly Synchro Summoned for revival purposes.",
- "qd": "Kann „Sternenstaubdrache“ seinen Effekt nutzen, wenn er durch „Straße zum Sternenlicht“ beschworen wurde?",
- "sd": "„Sternenstaubdrache“ wird durch „Straße zum Sternenlicht“ als Spezialbeschwörung beschworen.",
- "ad": "Ja. Er kann seinen Effekt nutzen, gilt aber für Wiederbelebungszwecke nicht als ordnungsgemäß als Synchrobeschwörung beschworen."
+ "a": "Yes. It can use its effect, but it is not treated as properly Synchro Summoned for revival purposes."
 },
 {
  "i": "i3yp",
@@ -49652,10 +49199,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Elemental HERO Stratos is Summoned with another HERO, you choose its destroy effect, and the opponent chains Torrential Tribute, does Stratos destroy anything?",
  "s": "You control Stratos and another HERO; Stratos's destroy-Spell/Trap option is CL1 and Torrential Tribute is CL2.",
- "a": "No. Torrential Tribute resolves first and destroys all monsters, and Stratos counts the other face-up HERO monsters you control when its effect resolves, so with none left it destroys nothing (not even the Torrential).",
- "qd": "Wenn „Elementar-HELD Stratos“ mit einem weiteren HELDEN beschworen wird, du seinen Zerstörungseffekt wählst und der Gegner „Reißender Tribut“ kettet, zerstört Stratos etwas?",
- "sd": "Du kontrollierst Stratos und einen weiteren HELDEN; die Option von Stratos, Zauber/Fallen zu zerstören, ist Glied 1, und „Reißender Tribut“ ist Glied 2.",
- "ad": "Nein. „Reißender Tribut“ wird zuerst abgehandelt und zerstört alle Monster, und Stratos zählt beim Abhandeln seines Effekts die anderen offenen HELDEN-Monster, die du kontrollierst; da keine mehr da sind, zerstört er nichts (nicht einmal das Torrential)."
+ "a": "No. Torrential Tribute resolves first and destroys all monsters, and Stratos counts the other face-up HERO monsters you control when its effect resolves, so with none left it destroys nothing (not even the Torrential)."
 },
 {
  "i": "i3yr",
@@ -49663,10 +49207,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Dimension Fortress Weapon stop Ryko, Lightsworn Hunter's Flip effect from activating?",
  "s": "Dimension Fortress Weapon is face-up and Ryko is flipped face-up.",
- "a": "No. Ryko's Flip effect is mandatory, so it still activates and resolves as much as it can: it destroys 1 card, but Dimension Fortress Weapon stops the top 3 cards from being sent to the GY (Dimension Fortress Weapon ruling).",
- "qd": "Verhindert „Dimensionsfestungswaffe“, dass der Flipeffekt von „Ryko, Lichtverpflichteter Jäger“ aktiviert wird?",
- "sd": "„Dimensionsfestungswaffe“ liegt offen, und Ryko wird aufgedeckt.",
- "ad": "Nein. Der Flipeffekt von Ryko ist verpflichtend, daher wird er trotzdem aktiviert und so weit wie möglich abgehandelt: Er zerstört 1 Karte, aber „Dimensionsfestungswaffe“ verhindert, dass die obersten 3 Karten auf den Friedhof gelegt werden (Ruling zu „Dimensionsfestungswaffe“)."
+ "a": "No. Ryko's Flip effect is mandatory, so it still activates and resolves as much as it can: it destroys 1 card, but Dimension Fortress Weapon stops the top 3 cards from being sent to the GY (Dimension Fortress Weapon ruling)."
 },
 {
  "i": "i3ys",
@@ -49674,10 +49215,7 @@ window.EDFAQ={
  "t": ["target"],
  "q": "Can Tytannial negate Armory Arm's equip effect?",
  "s": "Armory Arm is activated to equip to a Plant monster.",
- "a": "Yes. Armory Arm's equip effect targets the monster it equips to, so Tytannial can Tribute a face-up Plant to negate that activation and destroy Armory Arm, whichever monster is targeted.",
- "qd": "Kann Tytannial den Ausrüstungseffekt von „Waffe aus der Waffenkammer“ annullieren?",
- "sd": "„Waffe aus der Waffenkammer“ wird aktiviert, um an ein Pflanzen-Monster ausgerüstet zu werden.",
- "ad": "Ja. Der Ausrüstungseffekt von „Waffe aus der Waffenkammer“ wählt das Monster als Ziel, an das es ausgerüstet wird, daher kann Tytannial eine offene Pflanze als Tribut anbieten, um diese Aktivierung zu annullieren und „Waffe aus der Waffenkammer“ zu zerstören, egal welches Monster als Ziel gewählt wird."
+ "a": "Yes. Armory Arm's equip effect targets the monster it equips to, so Tytannial can Tribute a face-up Plant to negate that activation and destroy Armory Arm, whichever monster is targeted."
 },
 {
  "i": "i3yt",
@@ -49685,10 +49223,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Can Gemini Imps negate Don Zaloog's battle-damage discard, given that monster effects that negate activations can be used in the Damage Step?",
  "s": "Don Zaloog inflicts battle damage and its discard effect activates in the Damage Step.",
- "a": "No. Gemini Imps has its own ruling that it can't be activated during the Damage Step, so it can't answer Don Zaloog or Spirit Reaper. Other activation negators, such as Herald of Orange Light, still work in any substep.",
- "qd": "Kann „Zwillingsunholde“ das Abwerfen durch Kampfschaden von Don Zaloog annullieren, da Monstereffekte, die Aktivierungen annullieren, im Damage Step eingesetzt werden können?",
- "sd": "Don Zaloog fügt Kampfschaden zu, und sein Abwurf-Effekt wird im Damage Step aktiviert.",
- "ad": "Nein. „Zwillingsunholde“ hat ein eigenes Ruling, dass er im Damage Step nicht aktiviert werden kann, daher kann er nicht auf Don Zaloog oder „Geister-Sensenmann“ antworten. Andere Aktivierungs-Annullierer wie „Herold des orangen Lichts“ funktionieren weiterhin in jedem Teilschritt."
+ "a": "No. Gemini Imps has its own ruling that it can't be activated during the Damage Step, so it can't answer Don Zaloog or Spirit Reaper. Other activation negators, such as Herald of Orange Light, still work in any substep."
 },
 {
  "i": "i3yu",
@@ -49696,10 +49231,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you Special Summon Evil Dragon Ananta with no Reptiles on the field or in the Graveyard?",
  "s": "A player wants to Special Summon Ananta with zero Reptiles available.",
- "a": "No. You must have at least one Reptile to banish to Special Summon it.",
- "qd": "Kannst du „Böser Drache Ananta“ ohne Reptilien auf dem Feld oder im Friedhof als Spezialbeschwörung beschwören?",
- "sd": "Ein Spieler will Ananta ohne verfügbare Reptilien als Spezialbeschwörung beschwören.",
- "ad": "Nein. Du brauchst mindestens ein Reptil zum Verbannen, um ihn als Spezialbeschwörung zu beschwören."
+ "a": "No. You must have at least one Reptile to banish to Special Summon it."
 },
 {
  "i": "i3yv",
@@ -49707,10 +49239,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Zombie Master be activated with no valid target in the Graveyard?",
  "s": "A player wants to activate Zombie Master without a Zombie in the Graveyard.",
- "a": "No. You must have a legal target to activate Zombie Master.",
- "qd": "Kann „Zombiemeister“ ohne gültiges Ziel im Friedhof aktiviert werden?",
- "sd": "Ein Spieler will „Zombiemeister“ ohne Zombie im Friedhof aktivieren.",
- "ad": "Nein. Du brauchst ein gültiges Ziel, um „Zombiemeister“ zu aktivieren."
+ "a": "No. You must have a legal target to activate Zombie Master."
 },
 {
  "i": "i3yw",
@@ -49718,10 +49247,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you Summon Light and Darkness Dragon while Consecrated Light is face-up?",
  "s": "Consecrated Light is on the field.",
- "a": "Yes. Light and Darkness Dragon can be Summoned while Consecrated Light is face-up, but it can't attack (Consecrated Light ruling).",
- "qd": "Kannst du „Drache des Lichts und der Finsternis“ beschwören, während „Gesegnetes Licht“ offen liegt?",
- "sd": "„Gesegnetes Licht“ ist auf dem Feld.",
- "ad": "Ja. „Drache des Lichts und der Finsternis“ kann beschworen werden, während „Gesegnetes Licht“ offen liegt, aber er kann nicht angreifen (Ruling zu „Gesegnetes Licht“)."
+ "a": "Yes. Light and Darkness Dragon can be Summoned while Consecrated Light is face-up, but it can't attack (Consecrated Light ruling)."
 },
 {
  "i": "i3yx",
@@ -49729,10 +49255,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Plaguespreader is Summoned and Imperial Iron Wall is active, what happens when it leaves the field?",
  "s": "Plaguespreader would be banished when it leaves the field.",
- "a": "It cannot be banished while Imperial Iron Wall is active, so it is sent to the Graveyard instead.",
- "qd": "Wenn Plaguespreader beschworen wird und „Kaiserliche Eisenmauer“ aktiv ist, was passiert, wenn er das Feld verlässt?",
- "sd": "Plaguespreader würde verbannt, wenn er das Feld verlässt.",
- "ad": "Er kann nicht verbannt werden, solange „Kaiserliche Eisenmauer“ aktiv ist, daher wird er stattdessen auf den Friedhof gelegt."
+ "a": "It cannot be banished while Imperial Iron Wall is active, so it is sent to the Graveyard instead."
 },
 {
  "i": "i3yy",
@@ -49740,10 +49263,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Stardust Dragon Special Summons itself in the End Phase after using its negate effect, can you activate Bottomless Trap Hole on it?",
  "s": "Stardust Dragon Tributed itself earlier in the turn and is Special Summoned from the GY in the End Phase.",
- "a": "Yes, Bottomless can respond to that Summon, but Stardust can Tribute itself again to negate Bottomless, because its negate effect has no once-per-turn limit.",
- "qd": "Wenn „Sternenstaubdrache“ sich nach dem Einsatz seines Annullierungseffekts in der End Phase als Spezialbeschwörung beschwört, kannst du „Bodenlose Fallgrube“ auf ihn aktivieren?",
- "sd": "„Sternenstaubdrache“ hat sich früher im Spielzug selbst als Tribut angeboten und wird in der End Phase vom Friedhof als Spezialbeschwörung beschworen.",
- "ad": "Ja, Bottomless kann auf diese Beschwörung antworten, aber Stardust kann sich erneut als Tribut anbieten, um Bottomless zu annullieren, weil sein Annullierungseffekt keine Einmal-pro-Spielzug-Grenze hat."
+ "a": "Yes, Bottomless can respond to that Summon, but Stardust can Tribute itself again to negate Bottomless, because its negate effect has no once-per-turn limit."
 },
 {
  "i": "i3yz",
@@ -49751,10 +49271,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Oppression is CL1 against a Cyber Dragon Summon and the opponent chains Dust Tornado targeting it, can you use Royal Oppression's effect again at CL3?",
  "s": "Cyber Dragon is Special Summoned; Royal Oppression is CL1 and Dust Tornado targeting Oppression is CL2.",
- "a": "No. Royal Oppression's effect can only be used in direct response to a Special Summon or to an effect that would Special Summon. Dust Tornado doesn't Summon, so nothing can be negated at CL3, even with a second face-up Oppression.",
- "qd": "Wenn „Unterdrückungsherrschaft“ gegen eine Beschwörung von „Cyber Drache“ Glied 1 ist und der Gegner „Staubtornado“ mit Oppression als Ziel kettet, kannst du den Effekt von „Unterdrückungsherrschaft“ als Glied 3 erneut nutzen?",
- "sd": "„Cyber Drache“ wird als Spezialbeschwörung beschworen; „Unterdrückungsherrschaft“ ist Glied 1, und „Staubtornado“ mit Oppression als Ziel ist Glied 2.",
- "ad": "Nein. Der Effekt von „Unterdrückungsherrschaft“ kann nur direkt als Antwort auf eine Spezialbeschwörung oder einen Effekt eingesetzt werden, der als Spezialbeschwörung beschwören würde. „Staubtornado“ beschwört nicht, daher kann als Glied 3 nichts annulliert werden, selbst mit einem zweiten offenen Oppression."
+ "a": "No. Royal Oppression's effect can only be used in direct response to a Special Summon or to an effect that would Special Summon. Dust Tornado doesn't Summon, so nothing can be negated at CL3, even with a second face-up Oppression."
 },
 {
  "i": "i3z0",
@@ -49762,10 +49279,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Player 1 activates Honest during damage calculation, can Player 2 activate their own Honest after it resolves?",
  "s": "Both players control a LIGHT monster and hold Honest; Player 1 attacks and activates Honest in damage calculation (substep 4).",
- "a": "No. Damage calculation allows only one chain, so there is no window after Player 1's Honest resolves. Player 2 can only chain their Honest to it, and Player 1's Honest (CL1) resolves last, so the turn player who activates Honest first in substep 4 wins.",
- "qd": "Wenn Spieler 1 während der Schadensberechnung „Aufrichtig“ aktiviert, kann Spieler 2 sein eigenes „Aufrichtig“ aktivieren, nachdem es abgehandelt ist?",
- "sd": "Beide Spieler kontrollieren ein LICHT-Monster und haben „Aufrichtig“; Spieler 1 greift an und aktiviert „Aufrichtig“ in der Schadensberechnung (Teilschritt 4).",
- "ad": "Nein. Die Schadensberechnung erlaubt nur eine Kette, daher gibt es kein Fenster, nachdem das „Aufrichtig“ von Spieler 1 abgehandelt ist. Spieler 2 kann sein „Aufrichtig“ nur daran ketten, und das „Aufrichtig“ von Spieler 1 (Glied 1) wird zuletzt abgehandelt, daher gewinnt der Spieler am Zug, der in Teilschritt 4 zuerst „Aufrichtig“ aktiviert."
+ "a": "No. Damage calculation allows only one chain, so there is no window after Player 1's Honest resolves. Player 2 can only chain their Honest to it, and Player 1's Honest (CL1) resolves last, so the turn player who activates Honest first in substep 4 wins."
 },
 {
  "i": "i3z1",
@@ -49773,10 +49287,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Dragon negate Mystical Space Typhoon?",
  "s": "MST targets a card for destruction.",
- "a": "Yes. MST would destroy a card, so Stardust can negate and destroy it.",
- "qd": "Kann „Sternenstaubdrache“ „Mystischer Raum-Taifun“ annullieren?",
- "sd": "„Mystischer Raum-Taifun“ wählt eine Karte zur Zerstörung als Ziel.",
- "ad": "Ja. „Mystischer Raum-Taifun“ würde eine Karte zerstören, daher kann Stardust es annullieren und zerstören."
+ "a": "Yes. MST would destroy a card, so Stardust can negate and destroy it."
 },
 {
  "i": "i3z2",
@@ -49784,10 +49295,7 @@ window.EDFAQ={
  "t": ["segoc"],
  "q": "If you Tribute Dandylion for Caius the Shadow Monarch, can you put Caius's effect at CL1 to play around the opponent's Pulling the Rug?",
  "s": "Turn player Tribute Summons Caius using Dandylion; the opponent has Pulling the Rug Set.",
- "a": "No. Dandylion was sent to the GY before Caius's Summon succeeded, so by Early Trigger Dandylion is CL1 and Caius is CL2. You can't reorder them, and Pulling the Rug can be chained directly to Caius's effect.",
- "qd": "Wenn du „Löwenzahn-Löwe“ für „Caius der Schattenmonarch“ als Tribut anbietest, kannst du den Effekt von Caius als Glied 1 setzen, um „Boden unter den Füßen wegziehen“ des Gegners zu umgehen?",
- "sd": "Der Spieler am Zug beschwört Caius mit „Löwenzahn-Löwe“ als Tributbeschwörung; der Gegner hat „Boden unter den Füßen wegziehen“ gesetzt.",
- "ad": "Nein. „Löwenzahn-Löwe“ wurde auf den Friedhof gelegt, bevor die Beschwörung von Caius erfolgreich war, daher ist nach Early Trigger „Löwenzahn-Löwe“ Glied 1 und Caius Glied 2. Du kannst sie nicht umordnen, und „Boden unter den Füßen wegziehen“ kann direkt an den Effekt von Caius gekettet werden."
+ "a": "No. Dandylion was sent to the GY before Caius's Summon succeeded, so by Early Trigger Dandylion is CL1 and Caius is CL2. You can't reorder them, and Pulling the Rug can be chained directly to Caius's effect."
 },
 {
  "i": "i3z3",
@@ -49795,10 +49303,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "If you Summon Blackwing - Sirocco the Dawn while Black Garden is active, do you keep Ignition Effect Priority to use Sirocco's effect?",
  "s": "Black Garden is face-up; the turn player Normal Summons Sirocco in Main Phase 1.",
- "a": "No. Black Garden's trigger activates on the Summon and starts a chain as CL1, and ignition effects can't be added to a chain, so you lose Ignition Effect Priority for that Summon (priority.md).",
- "qd": "Wenn du „Schwarzflügel - Sirocco die Morgenröte“ beschwörst, während „Schwarzer Garten“ aktiv ist, behältst du die Priorität für Aktivierungseffekte, um den Effekt von Sirocco zu nutzen?",
- "sd": "„Schwarzer Garten“ liegt offen; der Spieler am Zug beschwört Sirocco in Main Phase 1 als Normalbeschwörung.",
- "ad": "Nein. Der Trigger von „Schwarzer Garten“ wird bei der Beschwörung aktiviert und beginnt eine Kette als Glied 1, und Aktivierungseffekte können nicht zu einer Kette hinzugefügt werden, daher verlierst du die Priorität für Aktivierungseffekte für diese Beschwörung (priority.md)."
+ "a": "No. Black Garden's trigger activates on the Summon and starts a chain as CL1, and ignition effects can't be added to a chain, so you lose Ignition Effect Priority for that Summon (priority.md)."
 },
 {
  "i": "i3z4",
@@ -49806,10 +49311,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Prohibition declares Elemental HERO Absolute Zero while it is already face-up on the field, does its effect activate when it leaves the field?",
  "s": "Absolute Zero is face-up; Prohibition resolves declaring it; later Absolute Zero is destroyed.",
- "a": "Yes. Prohibition doesn't affect cards that were already on the field when it resolved, so Absolute Zero's leave-the-field effect still activates, just as a declared Sangan on the field still searches. A copy Summoned after Prohibition resolved can't use its effect.",
- "qd": "Wenn „Verbot“ „Elementar-HELD Absoluter Nullpunkt“ nennt, während er bereits offen auf dem Feld liegt, wird sein Effekt aktiviert, wenn er das Feld verlässt?",
- "sd": "Absolute Zero liegt offen; „Verbot“ wird mit seinem Namen abgehandelt; später wird Absolute Zero zerstört.",
- "ad": "Ja. „Verbot“ betrifft keine Karten, die bereits auf dem Feld waren, als es abgehandelt wurde, daher wird der Effekt von Absolute Zero beim Verlassen des Feldes trotzdem aktiviert, genauso wie ein genannter Sangan auf dem Feld trotzdem sucht. Ein Exemplar, das nach dem Abhandeln von „Verbot“ beschworen wurde, kann seinen Effekt nicht nutzen."
+ "a": "Yes. Prohibition doesn't affect cards that were already on the field when it resolved, so Absolute Zero's leave-the-field effect still activates, just as a declared Sangan on the field still searches. A copy Summoned after Prohibition resolved can't use its effect."
 },
 {
  "i": "i3z5",
@@ -49817,10 +49319,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Oppression is flipped face-up to negate a Special Summon and the opponent chains Call of the Haunted, can that Royal Oppression negate Call of the Haunted too?",
  "s": "Royal Oppression was Set; it is activated in response to a Special Summon, then Call of the Haunted is chained.",
- "a": "No. A Royal Oppression activated in this chain hasn't finished resolving, so its effect can't be used again in the same chain; Call of the Haunted resolves normally. Only an Oppression that was already face-up before the chain could negate it.",
- "qd": "Wenn „Unterdrückungsherrschaft“ aufgedeckt wird, um eine Spezialbeschwörung zu annullieren, und der Gegner „Ruf der Gejagten“ kettet, kann dieses „Unterdrückungsherrschaft“ auch „Ruf der Gejagten“ annullieren?",
- "sd": "„Unterdrückungsherrschaft“ war gesetzt; es wird als Antwort auf eine Spezialbeschwörung aktiviert, dann wird „Ruf der Gejagten“ gekettet.",
- "ad": "Nein. Ein in dieser Kette aktiviertes „Unterdrückungsherrschaft“ ist noch nicht fertig abgehandelt, daher kann sein Effekt in derselben Kette nicht erneut genutzt werden; „Ruf der Gejagten“ wird normal abgehandelt. Nur ein Oppression, das schon vor der Kette offen lag, könnte es annullieren."
+ "a": "No. A Royal Oppression activated in this chain hasn't finished resolving, so its effect can't be used again in the same chain; Call of the Haunted resolves normally. Only an Oppression that was already face-up before the chain could negate it."
 },
 {
  "i": "i3z6",
@@ -49828,10 +49327,7 @@ window.EDFAQ={
  "t": ["summon-negate"],
  "q": "Can I Solemn Judgment a Dupe Frog Summoned by Substitoad?",
  "s": "Substitoad's effect resolves to Special Summon Dupe Frog.",
- "a": "No. Dupe Frog is Summoned during Substitoad's effect resolution, so there is no Summon negation window, and Solemn Judgment can't negate Substitoad's activation either because Substitoad's is a monster effect.",
- "qd": "Kann ich einen durch „Ersatzkröte“ beschworenen „Täuschungsfrosch“ mit „Feierliches Urteil“ annullieren?",
- "sd": "Der Effekt von „Ersatzkröte“ wird abgehandelt, um „Täuschungsfrosch“ als Spezialbeschwörung zu beschwören.",
- "ad": "Nein. „Täuschungsfrosch“ wird während des Abhandelns des Effekts von „Ersatzkröte“ beschworen, daher gibt es kein Fenster für die Annullierung von Beschwörungen, und „Feierliches Urteil“ kann auch die Aktivierung von „Ersatzkröte“ nicht annullieren, weil es ein Monstereffekt ist."
+ "a": "No. Dupe Frog is Summoned during Substitoad's effect resolution, so there is no Summon negation window, and Solemn Judgment can't negate Substitoad's activation either because Substitoad's is a monster effect."
 },
 {
  "i": "i3z7",
@@ -49839,10 +49335,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you send Elemental HERO Neos Alius from the Deck as the 'Neos' material for Elemental HERO Divine Neos with Future Fusion?",
  "s": "A player wants to use Future Fusion to send materials for Divine Neos.",
- "a": "Yes. Divine Neos needs at least 1 'Neos' monster, and Elemental HERO Neos Alius has 'Neos' in its name, so Future Fusion can send it from the Deck for that requirement. It doesn't have to be Elemental HERO Neos itself (Prisma, which names a specific material, is different).",
- "qd": "Kannst du „Elementar-HELD Another Neos“ mit „Zukunftsfusion“ als „Neos“-Material für „Elementar-HELD Divine Neos“ aus dem Deck legen?",
- "sd": "Ein Spieler will „Zukunftsfusion“ verwenden, um Materialien für Divine Neos zu legen.",
- "ad": "Ja. Divine Neos braucht mindestens 1 „Neos“-Monster, und „Elementar-HELD Another Neos“ hat „Neos“ im Namen, daher kann „Zukunftsfusion“ ihn für diese Anforderung aus dem Deck legen. Es muss nicht „Elementar-HELD Neos“ selbst sein (bei Prisma, das ein bestimmtes Material nennt, ist es anders)."
+ "a": "Yes. Divine Neos needs at least 1 'Neos' monster, and Elemental HERO Neos Alius has 'Neos' in its name, so Future Fusion can send it from the Deck for that requirement. It doesn't have to be Elemental HERO Neos itself (Prisma, which names a specific material, is different)."
 },
 {
  "i": "i3z8",
@@ -49850,10 +49343,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Kycoo destroys a monster by battle, can it banish that monster with its effect?",
  "s": "Kycoo inflicts battle damage and its effect is applied.",
- "a": "No. Kycoo's effect activates after damage calculation (substep 5) and targets at activation, but the monster it destroyed isn't sent to the GY until the end of the Damage Step (substep 7), so it can't be chosen.",
- "qd": "Wenn Kycoo ein Monster durch Kampf zerstört, kann er dieses Monster mit seinem Effekt verbannen?",
- "sd": "Kycoo fügt Kampfschaden zu, und sein Effekt wird angewendet.",
- "ad": "Nein. Der Effekt von Kycoo wird nach der Schadensberechnung (Teilschritt 5) aktiviert und wählt bei der Aktivierung Ziele, aber das von ihm zerstörte Monster wird erst am Ende des Damage Step (Teilschritt 7) auf den Friedhof gelegt, daher kann es nicht gewählt werden."
+ "a": "No. Kycoo's effect activates after damage calculation (substep 5) and targets at activation, but the monster it destroyed isn't sent to the GY until the end of the Damage Step (substep 7), so it can't be chosen."
 },
 {
  "i": "i3z9",
@@ -49861,10 +49351,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Caius banishes my only card and I take effect damage, can I Summon Gorz?",
  "s": "Caius resolves and its burn damage is applied.",
- "a": "Yes, if you control no cards when you take the damage, Gorz can be activated.",
- "qd": "Wenn Caius meine einzige Karte verbannt und ich Effektschaden erhalte, kann ich Gorz beschwören?",
- "sd": "Caius wird abgehandelt, und sein Schaden wird zugefügt.",
- "ad": "Ja, kontrollierst du beim Erhalten des Schadens keine Karten, kann Gorz aktiviert werden."
+ "a": "Yes, if you control no cards when you take the damage, Gorz can be activated."
 },
 {
  "i": "i3za",
@@ -49872,10 +49359,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dupe Frog is destroyed by battle, can it add another copy of itself?",
  "s": "Dupe Frog is sent from the field to the Graveyard.",
- "a": "No. Dupe Frog cannot add itself; it must add a different Frog monster.",
- "qd": "Wenn „Täuschungsfrosch“ durch Kampf zerstört wird, kann er ein weiteres Exemplar von sich selbst hinzufügen?",
- "sd": "„Täuschungsfrosch“ wird vom Feld auf den Friedhof gelegt.",
- "ad": "Nein. „Täuschungsfrosch“ kann sich nicht selbst hinzufügen; er muss ein anderes Frosch-Monster hinzufügen."
+ "a": "No. Dupe Frog cannot add itself; it must add a different Frog monster."
 },
 {
  "i": "i3zb",
@@ -49883,10 +49367,7 @@ window.EDFAQ={
  "t": [],
  "q": "If the opponent activates Bottomless Trap Hole on a Summon and you chain Trap Stun, can they chain a second Bottomless Trap Hole?",
  "s": "A monster was Summoned; Bottomless Trap Hole is CL1 and Trap Stun is CL2.",
- "a": "Yes. The chain is still responding to the Summon, so a second Bottomless can be CL3. It resolves before Trap Stun and destroys and banishes the monster; Trap Stun then negates only the first Bottomless.",
- "qd": "Wenn der Gegner „Bodenlose Fallgrube“ bei einer Beschwörung aktiviert und du „Fallenbetäubung“ kettest, kann er ein zweites „Bodenlose Fallgrube“ ketten?",
- "sd": "Ein Monster wurde beschworen; „Bodenlose Fallgrube“ ist Glied 1 und „Fallenbetäubung“ Glied 2.",
- "ad": "Ja. Die Kette antwortet noch auf die Beschwörung, daher kann ein zweites Bottomless Glied 3 sein. Es wird vor „Fallenbetäubung“ abgehandelt und zerstört und verbannt das Monster; „Fallenbetäubung“ annulliert dann nur das erste Bottomless."
+ "a": "Yes. The chain is still responding to the Summon, so a second Bottomless can be CL3. It resolves before Trap Stun and destroys and banishes the monster; Trap Stun then negates only the first Bottomless."
 },
 {
  "i": "i3zc",
@@ -49894,10 +49375,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Blackwing - Shura the Blue Flame attacks Ryko, Ryko activates to destroy Shura, and Dark Illusion is chained, does Shura's effect activate?",
  "s": "Shura attacks a Set Ryko; Ryko's Flip effect targets Shura and Dark Illusion is chained.",
- "a": "No. Dark Illusion destroys Ryko by its effect in substep 6, before Shura's 'destroys a monster by battle' trigger in substep 7, so Shura doesn't trigger.",
- "qd": "Wenn „Schwarzflügel - Shura die blaue Flamme“ Ryko angreift, Ryko aktiviert wird, um Shura zu zerstören, und „Finstere Illusion“ gekettet wird, wird der Effekt von Shura aktiviert?",
- "sd": "Shura greift einen gesetzten Ryko an; der Flipeffekt von Ryko wählt Shura als Ziel, und „Finstere Illusion“ wird gekettet.",
- "ad": "Nein. „Finstere Illusion“ zerstört Ryko in Teilschritt 6 durch seinen Effekt, vor dem „zerstört ein Monster durch Kampf“-Trigger von Shura in Teilschritt 7, daher wird Shura nicht ausgelöst."
+ "a": "No. Dark Illusion destroys Ryko by its effect in substep 6, before Shura's 'destroys a monster by battle' trigger in substep 7, so Shura doesn't trigger."
 },
 {
  "i": "i3zd",
@@ -49905,10 +49383,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Brain Control an Armory Arm and equip it to my monster, who takes the damage?",
  "s": "Armory Arm is equipped in your Spell/Trap Zone and its effect triggers.",
- "a": "Your opponent takes the damage, since you control Armory Arm when its effect resolves.",
- "qd": "Wenn ich ein „Waffe aus der Waffenkammer“ mit „Gehirnkontrolle“ übernehme und an mein Monster ausrüste, wer erhält den Schaden?",
- "sd": "„Waffe aus der Waffenkammer“ ist in deiner Zauber-/Fallenzone ausgerüstet, und sein Effekt wird ausgelöst.",
- "ad": "Dein Gegner erhält den Schaden, da du „Waffe aus der Waffenkammer“ kontrollierst, wenn sein Effekt abgehandelt wird."
+ "a": "Your opponent takes the damage, since you control Armory Arm when its effect resolves."
 },
 {
  "i": "i3ze",
@@ -49916,10 +49391,7 @@ window.EDFAQ={
  "t": [],
  "q": "If you Normal Summon an Alien and activate Alien Dog from your hand, can the opponent chain Bottomless Trap Hole, and which monster does it hit?",
  "s": "An Alien monster is Normal Summoned and Alien Dog's trigger activates from the hand as CL1.",
- "a": "Yes. Alien Dog's trigger is CL1 and Bottomless can be CL2, but Bottomless is responding to the Normal Summon, so it destroys only the initially Summoned Alien, not Alien Dog.",
- "qd": "Wenn du ein Alien als Normalbeschwörung beschwörst und „Außerirdischer Hund“ von deiner Hand aktivierst, kann der Gegner „Bodenlose Fallgrube“ ketten, und welches Monster trifft es?",
- "sd": "Ein Alien-Monster wird als Normalbeschwörung beschworen, und der Trigger von „Außerirdischer Hund“ wird als Glied 1 von der Hand aktiviert.",
- "ad": "Ja. Der Trigger von „Außerirdischer Hund“ ist Glied 1, und Bottomless kann Glied 2 sein, aber Bottomless antwortet auf die Normalbeschwörung, daher zerstört es nur das zuerst beschworene Alien, nicht „Außerirdischer Hund“."
+ "a": "Yes. Alien Dog's trigger is CL1 and Bottomless can be CL2, but Bottomless is responding to the Normal Summon, so it destroys only the initially Summoned Alien, not Alien Dog."
 },
 {
  "i": "i3zf",
@@ -49927,10 +49399,7 @@ window.EDFAQ={
  "t": ["end-of-turn-discard"],
  "q": "If I discard The White Stone of Legend for hand size, do I add Blue-Eyes?",
  "s": "The White Stone of Legend is discarded in the End Phase.",
- "a": "Yes. The White Stone of Legend's search is mandatory and activates even after the hand-size discard, so you add Blue-Eyes. The turn then ends after that chain, so you don't discard again even if you are back over 6 cards.",
- "qd": "Wenn ich „Der weiße Stein der Legende“ wegen der Handgröße abwerfe, füge ich Blue-Eyes hinzu?",
- "sd": "„Der weiße Stein der Legende“ wird in der End Phase abgeworfen.",
- "ad": "Ja. Die Suche von „Der weiße Stein der Legende“ ist verpflichtend und wird auch nach dem Abwerfen wegen der Handgröße aktiviert, daher fügst du Blue-Eyes hinzu. Der Spielzug endet dann nach dieser Kette, daher wirfst du nicht erneut ab, auch wenn du wieder über 6 Karten hast."
+ "a": "Yes. The White Stone of Legend's search is mandatory and activates even after the hand-size discard, so you add Blue-Eyes. The turn then ends after that chain, so you don't discard again even if you are back over 6 cards."
 },
 {
  "i": "i3zg",
@@ -49938,10 +49407,7 @@ window.EDFAQ={
  "t": [],
  "q": "If LADD negates Geartown's activation, does Geartown still Special Summon a monster?",
  "s": "Geartown's activation is negated and it is destroyed.",
- "a": "No. Light and Darkness Dragon negates Geartown's activation without destroying it, so Geartown is just sent to the GY and its 'when destroyed and sent to the GY' effect doesn't trigger. A negator that destroys, such as Solemn Judgment, would trigger it.",
- "qd": "Wenn LaDD die Aktivierung von „Antriebsstadt“ annulliert, beschwört „Antriebsstadt“ trotzdem ein Monster als Spezialbeschwörung?",
- "sd": "Die Aktivierung von „Antriebsstadt“ wird annulliert, und es wird zerstört.",
- "ad": "Nein. „Drache des Lichts und der Finsternis“ annulliert die Aktivierung von „Antriebsstadt“, ohne es zu zerstören, daher wird „Antriebsstadt“ nur auf den Friedhof gelegt, und sein Effekt „wenn zerstört und auf den Friedhof gelegt“ wird nicht ausgelöst. Ein zerstörender Annullierer wie „Feierliches Urteil“ würde ihn auslösen."
+ "a": "No. Light and Darkness Dragon negates Geartown's activation without destroying it, so Geartown is just sent to the GY and its 'when destroyed and sent to the GY' effect doesn't trigger. A negator that destroys, such as Solemn Judgment, would trigger it."
 },
 {
  "i": "i3zh",
@@ -49949,10 +49415,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dandylion is milled by Ryko during the Damage Step, does it activate?",
  "s": "Ryko destroys a card and then mills Dandylion in the Damage Step.",
- "a": "Yes. Dandylion activates when sent to the Graveyard by a card effect, even in the Damage Step.",
- "qd": "Wenn „Löwenzahn-Löwe“ im Damage Step durch Ryko abgelegt wird, wird er aktiviert?",
- "sd": "Ryko zerstört eine Karte und legt dann im Damage Step „Löwenzahn-Löwe“ ab.",
- "ad": "Ja. „Löwenzahn-Löwe“ wird aktiviert, wenn er durch einen Karteneffekt auf den Friedhof gelegt wird, auch im Damage Step."
+ "a": "Yes. Dandylion activates when sent to the Graveyard by a card effect, even in the Damage Step."
 },
 {
  "i": "i3zj",
@@ -49960,10 +49423,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Starlight Road's Stardust is set face-down and then flipped, does it still return with its effect?",
  "s": "Stardust tributed itself earlier and later was flipped face-down and back up.",
- "a": "No. A Stardust Dragon Summoned by Starlight Road was never properly Synchro Summoned, so its End Phase effect can't bring it back from the GY. Being flipped face-down by Book of Moon and back up doesn't change how it was Summoned.",
- "qd": "Wenn der Stardust von „Straße zum Sternenlicht“ verdeckt gesetzt und dann aufgedeckt wird, kehrt er trotzdem mit seinem Effekt zurück?",
- "sd": "Stardust hat sich früher selbst als Tribut angeboten und wurde später verdeckt und wieder aufgedeckt.",
- "ad": "Nein. Ein durch „Straße zum Sternenlicht“ beschworener „Sternenstaubdrache“ wurde nie ordnungsgemäß als Synchrobeschwörung beschworen, daher kann ihn sein Effekt in der End Phase nicht vom Friedhof zurückholen. Durch „Buch des Mondes“ verdeckt und wieder aufgedeckt zu werden ändert nichts daran, wie er beschworen wurde."
+ "a": "No. A Stardust Dragon Summoned by Starlight Road was never properly Synchro Summoned, so its End Phase effect can't bring it back from the GY. Being flipped face-down by Book of Moon and back up doesn't change how it was Summoned."
 },
 {
  "i": "i3zk",
@@ -49971,10 +49431,7 @@ window.EDFAQ={
  "t": [],
  "q": "If your Grandmaster of the Six Samurai equipped with Spirit of the Six Samurai is Brain Controlled and destroys one of your monsters by battle, do you draw from Spirit?",
  "s": "The opponent Brain Controls your Grandmaster with Spirit equipped and attacks one of your monsters with it.",
- "a": "No. Spirit's draw needs the equipped monster to destroy an opponent's monster by battle; the monster destroyed was yours, so you don't draw. Spirit stays under your control when the host is Brain Controlled (union-monsters.md rule 10), so the Brain Control player doesn't draw either.",
- "qd": "Wenn dein „Großmeister der Sechs Samurai“, ausgerüstet mit „Geist der Sechs Samurai“, mit „Gehirnkontrolle“ übernommen wird und eines deiner Monster durch Kampf zerstört, ziehst du durch Spirit?",
- "sd": "Der Gegner übernimmt deinen Grandmaster mit ausgerüstetem Spirit mit „Gehirnkontrolle“ und greift damit eines deiner Monster an.",
- "ad": "Nein. Das Ziehen von Spirit verlangt, dass das ausgerüstete Monster ein Monster des Gegners durch Kampf zerstört; das zerstörte Monster gehörte dir, daher ziehst du nicht. Spirit bleibt unter deiner Kontrolle, wenn der Träger mit „Gehirnkontrolle“ übernommen wird (union-monsters.md Regel 10), daher zieht auch der Spieler mit „Gehirnkontrolle“ nicht."
+ "a": "No. Spirit's draw needs the equipped monster to destroy an opponent's monster by battle; the monster destroyed was yours, so you don't draw. Spirit stays under your control when the host is Brain Controlled (union-monsters.md rule 10), so the Brain Control player doesn't draw either."
 },
 {
  "i": "i3zl",
@@ -49982,10 +49439,7 @@ window.EDFAQ={
  "t": ["segoc"],
  "q": "When multiple effects trigger at the same time, who resolves first?",
  "s": "Both players have effects that can activate simultaneously.",
- "a": "They form one chain: mandatory effects go on before optional ones, then the effect whose condition was met earlier goes first (Early Trigger), and only then the turn player's before the opponent's. The chain resolves last-in first-out, so CL1 resolves last.",
- "qd": "Wenn mehrere Effekte gleichzeitig ausgelöst werden, wer wird zuerst abgehandelt?",
- "sd": "Beide Spieler haben Effekte, die gleichzeitig aktiviert werden können.",
- "ad": "Sie bilden eine Kette: Verpflichtende Effekte kommen vor optionalen, dann kommt der Effekt zuerst, dessen Bedingung früher erfüllt wurde (Early Trigger), und erst dann die des Spielers am Zug vor denen des Gegners. Die Kette wird nach dem Prinzip „zuletzt hinein, zuerst heraus“ abgehandelt, daher wird Glied 1 zuletzt abgehandelt."
+ "a": "They form one chain: mandatory effects go on before optional ones, then the effect whose condition was met earlier goes first (Early Trigger), and only then the turn player's before the opponent's. The chain resolves last-in first-out, so CL1 resolves last."
 },
 {
  "i": "i3zm",
@@ -49993,10 +49447,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why can Blizzard plus Black Whirlwind play around Royal Oppression?",
  "s": "Blizzard's effect and Whirlwind's trigger would both activate on the Summon.",
- "a": "Blizzard and Black Whirlwind trigger together, so you can put Blizzard at CL1 and Whirlwind at CL2. Royal Oppression must be chained directly to an effect that would Special Summon, and Whirlwind's search doesn't, so Oppression can't be used and Blizzard's Summon resolves.",
- "qd": "Warum können Blizzard und „Schwarzer Wirbelwind“ zusammen „Unterdrückungsherrschaft“ umgehen?",
- "sd": "Der Effekt von Blizzard und der Trigger von Whirlwind würden beide bei der Beschwörung aktiviert.",
- "ad": "Blizzard und „Schwarzer Wirbelwind“ werden zusammen ausgelöst, daher kannst du Blizzard als Glied 1 und Whirlwind als Glied 2 setzen. „Unterdrückungsherrschaft“ muss direkt an einen Effekt gekettet werden, der als Spezialbeschwörung beschwören würde, und die Suche von Whirlwind tut das nicht, daher kann Oppression nicht eingesetzt werden, und die Beschwörung von Blizzard wird abgehandelt."
+ "a": "Blizzard and Black Whirlwind trigger together, so you can put Blizzard at CL1 and Whirlwind at CL2. Royal Oppression must be chained directly to an effect that would Special Summon, and Whirlwind's search doesn't, so Oppression can't be used and Blizzard's Summon resolves."
 },
 {
  "i": "i3zn",
@@ -50004,10 +49455,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I tribute a Kalut-boosted Shura for Deck Devastation Virus?",
  "s": "Shura is boosted by Kalut during the Damage Step.",
- "a": "Yes. Kalut's 1400 ATK lasts until the End Phase, so in Main Phase 2 the boosted Shura has 2000 or more ATK and can be Tributed for Deck Devastation Virus.",
- "qd": "Kann ich einen durch Kalut verstärkten Shura für „Deckverwüstungsvirus“ als Tribut anbieten?",
- "sd": "Shura wird im Damage Step durch Kalut verstärkt.",
- "ad": "Ja. Die 1400 ATK von Kalut halten bis zur End Phase, daher hat der verstärkte Shura in Main Phase 2 2000 oder mehr ATK und kann für „Deckverwüstungsvirus“ als Tribut angeboten werden."
+ "a": "Yes. Kalut's 1400 ATK lasts until the End Phase, so in Main Phase 2 the boosted Shura has 2000 or more ATK and can be Tributed for Deck Devastation Virus."
 },
 {
  "i": "i3zo",
@@ -50015,10 +49463,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does LADD negate Black Whirlwind when it is played or when it activates on a Normal Summon?",
  "s": "Black Whirlwind is face-up and a Blackwing is Normal Summoned.",
- "a": "Only when Black Whirlwind is first activated: LADD negates that card activation and Whirlwind goes to the GY. Once Whirlwind is face-up, its search is not a card activation, so LADD can't negate it.",
- "qd": "Annulliert LaDD „Schwarzer Wirbelwind“, wenn es ausgespielt wird, oder wenn es bei einer Normalbeschwörung aktiviert wird?",
- "sd": "„Schwarzer Wirbelwind“ liegt offen, und ein Blackwing wird als Normalbeschwörung beschworen.",
- "ad": "Nur wenn „Schwarzer Wirbelwind“ zum ersten Mal aktiviert wird: LaDD annulliert diese Kartenaktivierung, und Whirlwind kommt auf den Friedhof. Sobald Whirlwind offen liegt, ist seine Suche keine Kartenaktivierung, daher kann LaDD sie nicht annullieren."
+ "a": "Only when Black Whirlwind is first activated: LADD negates that card activation and Whirlwind goes to the GY. Once Whirlwind is face-up, its search is not a card activation, so LADD can't negate it."
 },
 {
  "i": "i3zp",
@@ -50026,10 +49471,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Gorz is Summoned under Skill Drain, does it still Summon a Token?",
  "s": "Gorz is Special Summoned while Skill Drain is face-up.",
- "a": "No. Gorz's Token effect activates on the field and is negated by Skill Drain.",
- "qd": "Wenn Gorz unter „Kräfte rauben“ beschworen wird, beschwört er trotzdem eine Spielmarke?",
- "sd": "Gorz wird als Spezialbeschwörung beschworen, während „Kräfte rauben“ offen liegt.",
- "ad": "Nein. Der Spielmarken-Effekt von Gorz wird auf dem Feld aktiviert und durch „Kräfte rauben“ annulliert."
+ "a": "No. Gorz's Token effect activates on the field and is negated by Skill Drain."
 },
 {
  "i": "i3zq",
@@ -50037,10 +49479,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "If the opponent Synchro Summons Brionac while you have Shiny Black \"C\" in the GY, can you destroy Brionac before it uses its effect?",
  "s": "The opponent Synchro Summons Brionac in their Main Phase; you have Shiny Black \"C\" in the GY.",
- "a": "No. The Synchro Summon doesn't start a chain, so the opponent has Ignition Effect Priority and activates Brionac's effect as CL1 first. Shiny Black \"C\" can only respond after that.",
- "qd": "Wenn der Gegner Brionac als Synchrobeschwörung beschwört, während du Shiny Black „C“ im Friedhof hast, kannst du Brionac zerstören, bevor er seinen Effekt nutzt?",
- "sd": "Der Gegner beschwört Brionac in seiner Main Phase als Synchrobeschwörung; du hast Shiny Black „C“ im Friedhof.",
- "ad": "Nein. Die Synchrobeschwörung beginnt keine Kette, daher hat der Gegner die Priorität für Aktivierungseffekte und aktiviert den Effekt von Brionac zuerst als Glied 1. Shiny Black „C“ kann erst danach antworten."
+ "a": "No. The Synchro Summon doesn't start a chain, so the opponent has Ignition Effect Priority and activates Brionac's effect as CL1 first. Shiny Black \"C\" can only respond after that."
 },
 {
  "i": "i3zr",
@@ -50048,10 +49487,7 @@ window.EDFAQ={
  "t": [],
  "q": "If your monster declares an attack and is then flipped face-down by Book of Moon, does Red Dragon Archfiend destroy it in your End Phase?",
  "s": "You control Red Dragon Archfiend; another monster of yours declared an attack and was then Booked face-down.",
- "a": "No. The monster still counts as having declared an attack this turn after being flipped face-down, so Red Dragon Archfiend's End Phase effect does not destroy it. The attack does not need to have reached damage calculation.",
- "qd": "Wenn dein Monster einen Angriff erklärt und dann durch „Buch des Mondes“ verdeckt gedreht wird, zerstört „Rotdrachen-Erzunterweltler“ es in deiner End Phase?",
- "sd": "Du kontrollierst „Rotdrachen-Erzunterweltler“; ein anderes deiner Monster hat einen Angriff erklärt und wurde dann durch „Buch des Mondes“ verdeckt gedreht.",
- "ad": "Nein. Das Monster zählt auch nach dem Verdecken als eines, das in diesem Spielzug einen Angriff erklärt hat, daher zerstört der Effekt von „Rotdrachen-Erzunterweltler“ in der End Phase es nicht. Der Angriff muss die Schadensberechnung nicht erreicht haben."
+ "a": "No. The monster still counts as having declared an attack this turn after being flipped face-down, so Red Dragon Archfiend's End Phase effect does not destroy it. The attack does not need to have reached damage calculation."
 },
 {
  "i": "i3zt",
@@ -50059,10 +49495,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Skull Lair be chained to other effects like a Quick Effect?",
  "s": "Skull Lair is face-up and a chain is started.",
- "a": "Yes. Skull Lair is a Continuous Trap with a Spell Speed 2 effect, so it can be chained.",
- "qd": "Kann „Totenkopfhöhle“ wie ein Schnelleffekt an andere Effekte gekettet werden?",
- "sd": "„Totenkopfhöhle“ liegt offen, und eine Kette wird begonnen.",
- "ad": "Ja. „Totenkopfhöhle“ ist eine Permanente Falle mit einem Effekt mit Zaubergeschwindigkeit 2, daher kann es gekettet werden."
+ "a": "Yes. Skull Lair is a Continuous Trap with a Spell Speed 2 effect, so it can be chained."
 },
 {
  "i": "i3zu",
@@ -50070,10 +49503,7 @@ window.EDFAQ={
  "t": ["target"],
  "q": "Can My Body as a Shield be used on the activation of Icarus Attack?",
  "s": "Icarus Attack would destroy a monster you control.",
- "a": "Yes, if Icarus Attack targets a monster. Icarus chooses its targets on activation, so My Body as a Shield can be chained when one of them is a monster; if Icarus targets only Spells/Traps, it can't.",
- "qd": "Kann „Mein Körper als Schutzschild“ auf die Aktivierung von „Icarus-Angriff“ eingesetzt werden?",
- "sd": "„Icarus-Angriff“ würde ein Monster zerstören, das du kontrollierst.",
- "ad": "Ja, wenn „Icarus-Angriff“ ein Monster als Ziel wählt. Icarus wählt seine Ziele bei der Aktivierung, daher kann „Mein Körper als Schutzschild“ gekettet werden, wenn eines davon ein Monster ist; wählt Icarus nur Zauber/Fallen als Ziel, geht es nicht."
+ "a": "Yes, if Icarus Attack targets a monster. Icarus chooses its targets on activation, so My Body as a Shield can be chained when one of them is a monster; if Icarus targets only Spells/Traps, it can't."
 },
 {
  "i": "i3zv",
@@ -50081,10 +49511,7 @@ window.EDFAQ={
  "t": ["summon-negate"],
  "q": "Can you use Solemn Judgment to negate the Summon of Dark Simorgh?",
  "s": "Dark Simorgh is being Special Summoned.",
- "a": "No. Dark Simorgh is Special Summoned by its own activated effect, so there is no Summon negation window for Solemn Judgment; it is the same as a monster Summoned by Monster Reborn.",
- "qd": "Kannst du „Feierliches Urteil“ einsetzen, um die Beschwörung von „Finsterer Simorgh“ zu annullieren?",
- "sd": "„Finsterer Simorgh“ wird als Spezialbeschwörung beschworen.",
- "ad": "Nein. „Finsterer Simorgh“ wird durch seinen eigenen aktivierten Effekt als Spezialbeschwörung beschworen, daher gibt es kein Fenster für die Annullierung von Beschwörungen für „Feierliches Urteil“; es ist dasselbe wie bei einem durch „Wiedergeburt“ beschworenen Monster."
+ "a": "No. Dark Simorgh is Special Summoned by its own activated effect, so there is no Summon negation window for Solemn Judgment; it is the same as a monster Summoned by Monster Reborn."
 },
 {
  "i": "i3zw",
@@ -50092,10 +49519,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do Reaper on the Nightmare and Spirit Reaper have the same self-destruction rule?",
  "s": "Spirit Reaper or Reaper on the Nightmare is face-up and is targeted by an effect.",
- "a": "Yes. Reaper on the Nightmare has the same self-destruction as Spirit Reaper: after an effect that targets it face-up on the field resolves, it is destroyed.",
- "qd": "Haben „Schnitter auf dem Nachtmahr“ und „Geister-Sensenmann“ dieselbe Selbstzerstörungsregel?",
- "sd": "„Geister-Sensenmann“ oder „Schnitter auf dem Nachtmahr“ liegt offen und wird von einem Effekt als Ziel gewählt.",
- "ad": "Ja. „Schnitter auf dem Nachtmahr“ hat dieselbe Selbstzerstörung wie „Geister-Sensenmann“: Nachdem ein Effekt abgehandelt wurde, der ihn offen auf dem Feld als Ziel wählt, wird er zerstört."
+ "a": "Yes. Reaper on the Nightmare has the same self-destruction as Spirit Reaper: after an effect that targets it face-up on the field resolves, it is destroyed."
 },
 {
  "i": "i3zx",
@@ -50103,10 +49527,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Is Red Dragon Archfiend's effect to destroy Defense Position monsters an activated effect that LADD can negate?",
  "s": "Red Dragon Archfiend attacks a Defense Position monster while Light and Darkness Dragon is face-up.",
- "a": "Yes. Red Dragon Archfiend's destroy-Defense-monsters effect is an activated trigger after damage calculation (substep 5), so Light and Darkness Dragon's mandatory effect negates it.",
- "qd": "Ist der Effekt von „Rotdrachen-Erzunterweltler“, Monster in Verteidigungsposition zu zerstören, ein aktivierter Effekt, den LaDD annullieren kann?",
- "sd": "„Rotdrachen-Erzunterweltler“ greift ein Monster in Verteidigungsposition an, während „Drache des Lichts und der Finsternis“ offen liegt.",
- "ad": "Ja. Der Effekt von „Rotdrachen-Erzunterweltler“, Verteidigungsmonster zu zerstören, ist ein aktivierter Trigger nach der Schadensberechnung (Teilschritt 5), daher annulliert der verpflichtende Effekt von „Drache des Lichts und der Finsternis“ ihn."
+ "a": "Yes. Red Dragon Archfiend's destroy-Defense-monsters effect is an activated trigger after damage calculation (substep 5), so Light and Darkness Dragon's mandatory effect negates it."
 },
 {
  "i": "i3zy",
@@ -50114,10 +49535,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Swap Frog return a Synchro monster you control due to Brain Control?",
  "s": "You control a Synchro monster taken with Brain Control.",
- "a": "No. Swap Frog's effect returns a monster you control to the hand as its cost, and a Synchro Monster can't go to the hand, so a Brain Controlled Synchro can't be used for it.",
- "qd": "Kann „Austauschfrosch“ ein Synchromonster zurückgeben, das du durch „Gehirnkontrolle“ kontrollierst?",
- "sd": "Du kontrollierst ein mit „Gehirnkontrolle“ übernommenes Synchromonster.",
- "ad": "Nein. Der Effekt von „Austauschfrosch“ gibt als Kosten ein Monster, das du kontrollierst, auf die Hand zurück, und ein Synchromonster kann nicht auf die Hand, daher kann ein mit „Gehirnkontrolle“ übernommenes Synchromonster dafür nicht verwendet werden."
+ "a": "No. Swap Frog's effect returns a monster you control to the hand as its cost, and a Synchro Monster can't go to the hand, so a Brain Controlled Synchro can't be used for it."
 },
 {
  "i": "i3zz",
@@ -50125,10 +49543,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Chimeratech Overdragon with Future Fusion wipe my board?",
  "s": "Future Fusion is activated for Chimeratech Overdragon.",
- "a": "Yes. Summoned by Future Fusion it is Fusion Summoned, so its trigger sends all other cards you control to the GY, including Future Fusion itself, and Future Fusion leaving the field then destroys Overdragon.",
- "qd": "Räumt „Chimeratech-Überdrache“ mit „Zukunftsfusion“ mein Feld ab?",
- "sd": "„Zukunftsfusion“ wird für „Chimeratech-Überdrache“ aktiviert.",
- "ad": "Ja. Durch „Zukunftsfusion“ beschworen, ist er als Fusionsbeschwörung beschworen, daher legt sein Trigger alle anderen Karten, die du kontrollierst, auf den Friedhof, einschließlich „Zukunftsfusion“ selbst, und dass „Zukunftsfusion“ das Feld verlässt, zerstört dann Overdragon."
+ "a": "Yes. Summoned by Future Fusion it is Fusion Summoned, so its trigger sends all other cards you control to the GY, including Future Fusion itself, and Future Fusion leaving the field then destroys Overdragon."
 },
 {
  "i": "i400",
@@ -50136,10 +49551,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is 'fail to find' legal in Edison?",
  "s": "A player wants to activate a search effect with no valid card left in the Deck.",
- "a": "No. You cannot activate an optional effect that you can't resolve, so you can't activate a search when no valid card is in your Deck.",
- "qd": "Ist „nichts finden“ in Edison erlaubt?",
- "sd": "Ein Spieler will einen Sucheffekt aktivieren, obwohl keine gültige Karte mehr im Deck ist.",
- "ad": "Nein. Du kannst keinen optionalen Effekt aktivieren, den du nicht abhandeln kannst, daher kannst du keine Suche aktivieren, wenn keine gültige Karte in deinem Deck ist."
+ "a": "No. You cannot activate an optional effect that you can't resolve, so you can't activate a search when no valid card is in your Deck."
 },
 {
  "i": "i401",
@@ -50147,10 +49559,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Prisma copies X-Head Cannon and Z-Metal Tank is equipped via Roll Out, what happens when Prisma's name resets?",
  "s": "Prisma loses the copied name at the End Phase.",
- "a": "Z-Metal Tank is no longer legally equipped and is destroyed by game mechanics.",
- "qd": "Wenn Prisma „X-Kopfkanone“ kopiert und „Z-Metallpanzer“ über Roll Out ausgerüstet ist, was passiert, wenn der Name von Prisma zurückgesetzt wird?",
- "sd": "Prisma verliert in der End Phase den kopierten Namen.",
- "ad": "„Z-Metallpanzer“ ist nicht mehr ordnungsgemäß ausgerüstet und wird durch die Spielmechanik zerstört."
+ "a": "Z-Metal Tank is no longer legally equipped and is destroyed by game mechanics."
 },
 {
  "i": "i402",
@@ -50158,10 +49567,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you activate two Miracle Fertilizers?",
  "s": "A player controls two copies of Miracle Fertilizer.",
- "a": "Yes. You can activate multiple copies if you meet their conditions.",
- "qd": "Kannst du zwei „Wunderdünger“ aktivieren?",
- "sd": "Ein Spieler kontrolliert zwei Exemplare von „Wunderdünger“.",
- "ad": "Ja. Du kannst mehrere Exemplare aktivieren, wenn du ihre Bedingungen erfüllst."
+ "a": "Yes. You can activate multiple copies if you meet their conditions."
 },
 {
  "i": "i403",
@@ -50169,10 +49575,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent Mind Controls my set Hamster and flips it, who gets the Special Summon?",
  "s": "Hamster is under the opponent's control when flipped.",
- "a": "The controller of Hamster at activation gets the Special Summon, so your opponent does.",
- "qd": "Wenn mein Gegner meinen gesetzten Hamster mit „Gedankenkontrolle“ übernimmt und ihn aufdeckt, wer erhält die Spezialbeschwörung?",
- "sd": "Hamster ist unter Kontrolle des Gegners, als er aufgedeckt wird.",
- "ad": "Der Beherrscher von Hamster bei der Aktivierung erhält die Spezialbeschwörung, also dein Gegner."
+ "a": "The controller of Hamster at activation gets the Special Summon, so your opponent does."
 },
 {
  "i": "i404",
@@ -50180,10 +49583,7 @@ window.EDFAQ={
  "t": [],
  "q": "How do Goyo Guardian and Machina Fortress effects resolve when Goyo destroys Fortress by battle?",
  "s": "Fortress is destroyed by battle with Goyo Guardian.",
- "a": "Both effects activate; Fortress is mandatory CL1 and Goyo is optional CL2, so Goyo can still Special Summon it if applicable.",
- "qd": "Wie werden die Effekte von „Goyowächter“ und „Maschinenwesen Festung“ abgehandelt, wenn Goyo Fortress durch Kampf zerstört?",
- "sd": "Fortress wird im Kampf durch „Goyowächter“ zerstört.",
- "ad": "Beide Effekte werden aktiviert; Fortress ist verpflichtend Glied 1 und Goyo optional Glied 2, daher kann Goyo ihn gegebenenfalls trotzdem als Spezialbeschwörung beschwören."
+ "a": "Both effects activate; Fortress is mandatory CL1 and Goyo is optional CL2, so Goyo can still Special Summon it if applicable."
 },
 {
  "i": "i405",
@@ -50191,10 +49591,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Brionac returns Re-Fusion to the hand, what happens to the equipped monster?",
  "s": "Re-Fusion leaves the field while a monster is equipped.",
- "a": "Nothing happens to the monster. Re-Fusion only banishes the equipped monster when Re-Fusion is destroyed; Brionac returns it to the hand instead, so the Fusion Monster stays on the field.",
- "qd": "Wenn Brionac „Re-Fusionierung“ auf die Hand zurückgibt, was passiert mit dem ausgerüsteten Monster?",
- "sd": "„Re-Fusionierung“ verlässt das Feld, während ein Monster ausgerüstet ist.",
- "ad": "Mit dem Monster passiert nichts. „Re-Fusionierung“ verbannt das ausgerüstete Monster nur, wenn „Re-Fusionierung“ zerstört wird; Brionac gibt es stattdessen auf die Hand zurück, daher bleibt das Fusionsmonster auf dem Feld."
+ "a": "Nothing happens to the monster. Re-Fusion only banishes the equipped monster when Re-Fusion is destroyed; Brionac returns it to the hand instead, so the Fusion Monster stays on the field."
 },
 {
  "i": "i406",
@@ -50202,10 +49599,7 @@ window.EDFAQ={
  "t": ["changing-control"],
  "q": "If the opponent Tributes their Absolute Zero for Enemy Controller to take your Stardust Dragon, can you use Stardust to negate Absolute Zero's effect?",
  "s": "The opponent activates Enemy Controller, Tributing Absolute Zero to take control of your Stardust Dragon.",
- "a": "No. Enemy Controller has already resolved and the opponent controls Stardust when Absolute Zero's effect activates, so you can't Tribute Stardust to negate it.",
- "qd": "Wenn der Gegner seinen Absolute Zero für „Feindkontrolle“ als Tribut anbietet, um deinen „Sternenstaubdrache“ zu übernehmen, kannst du Stardust nutzen, um den Effekt von Absolute Zero zu annullieren?",
- "sd": "Der Gegner aktiviert „Feindkontrolle“ und bietet Absolute Zero als Tribut an, um die Kontrolle über deinen „Sternenstaubdrache“ zu übernehmen.",
- "ad": "Nein. „Feindkontrolle“ ist bereits abgehandelt, und der Gegner kontrolliert Stardust, wenn der Effekt von Absolute Zero aktiviert wird, daher kannst du Stardust nicht als Tribut anbieten, um ihn zu annullieren."
+ "a": "No. Enemy Controller has already resolved and the opponent controls Stardust when Absolute Zero's effect activates, so you can't Tribute Stardust to negate it."
 },
 {
  "i": "i407",
@@ -50213,10 +49607,7 @@ window.EDFAQ={
  "t": [],
  "q": "If D.D.R. equips while Pole Position is active, does the monster die or does D.D.R. stay equipped?",
  "s": "A monster is Special Summoned and equipped by D.D.R.",
- "a": "The monster is Summoned and D.D.R. stays equipped to it, but while it is the highest-ATK monster under Pole Position it is unaffected by Spells, so D.D.R. does nothing to it. The monster is not destroyed.",
- "qd": "Wenn D.D.R. ausrüstet, während Pole Position aktiv ist, stirbt das Monster, oder bleibt D.D.R. ausgerüstet?",
- "sd": "Ein Monster wird als Spezialbeschwörung beschworen und von D.D.R. ausgerüstet.",
- "ad": "Das Monster wird beschworen, und D.D.R. bleibt daran ausgerüstet, aber solange es unter Pole Position das Monster mit den höchsten ATK ist, ist es von Zaubern nicht betroffen, daher bewirkt D.D.R. nichts. Das Monster wird nicht zerstört."
+ "a": "The monster is Summoned and D.D.R. stays equipped to it, but while it is the highest-ATK monster under Pole Position it is unaffected by Spells, so D.D.R. does nothing to it. The monster is not destroyed."
 },
 {
  "i": "i408",
@@ -50224,10 +49615,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Swords of Revealing Light flip monsters face-up and activate their Flip Effects?",
  "s": "Swords of Revealing Light resolves and flips monsters.",
- "a": "Yes. Monsters are flipped face-up and their Flip Effects can activate.",
- "qd": "Deckt „Verräterische Schwerter“ Monster auf und aktiviert ihre Flipeffekte?",
- "sd": "„Verräterische Schwerter“ wird abgehandelt und deckt Monster auf.",
- "ad": "Ja. Monster werden aufgedeckt, und ihre Flipeffekte können aktiviert werden."
+ "a": "Yes. Monsters are flipped face-up and their Flip Effects can activate."
 },
 {
  "i": "i409",
@@ -50235,10 +49623,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Garoth send 2 cards at the End Phase?",
  "s": "Garoth's End Phase effect is resolving.",
- "a": "No. Garoth has no End Phase effect of its own. Each time another Lightsworn monster's effect sends cards from your Deck to the GY, Garoth sends the top 2 cards to the GY and you draw 1 for each Lightsworn sent this way.",
- "qd": "Legt Garoth in der End Phase 2 Karten?",
- "sd": "Der Effekt von Garoth in der End Phase wird abgehandelt.",
- "ad": "Nein. Garoth hat keinen eigenen End-Phase-Effekt. Jedes Mal, wenn der Effekt eines anderen Lightsworn-Monsters Karten von deinem Deck auf den Friedhof legt, legt Garoth die obersten 2 Karten auf den Friedhof, und du ziehst 1 für jedes so gelegte Lightsworn-Monster."
+ "a": "No. Garoth has no End Phase effect of its own. Each time another Lightsworn monster's effect sends cards from your Deck to the GY, Garoth sends the top 2 cards to the GY and you draw 1 for each Lightsworn sent this way."
 },
 {
  "i": "i40b",
@@ -50246,10 +49631,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Wall of Thorns activate if the Plant monster you control is face-down?",
  "s": "A player controls a set Plant monster when an attack is declared.",
- "a": "No. You must control a face-up Plant monster to activate Wall of Thorns.",
- "qd": "Kann „Dornenmauer“ aktiviert werden, wenn das Pflanzen-Monster, das du kontrollierst, verdeckt ist?",
- "sd": "Ein Spieler kontrolliert ein gesetztes Pflanzen-Monster, als ein Angriff erklärt wird.",
- "ad": "Nein. Du musst ein offenes Pflanzen-Monster kontrollieren, um „Dornenmauer“ zu aktivieren."
+ "a": "No. You must control a face-up Plant monster to activate Wall of Thorns."
 },
 {
  "i": "i40c",
@@ -50257,10 +49639,7 @@ window.EDFAQ={
  "t": ["changing-control"],
  "q": "If my opponent takes my Drill Warrior with Autonomous Action Unit and uses its effect, who gets it back?",
  "s": "The opponent activates Drill Warrior's effect while controlling it.",
- "a": "It returns to its owner's field. Drill Warrior is your card, so in your next Standby Phase its effect Special Summons it to your side, even though the opponent banished it while controlling it with Autonomous Action Unit.",
- "qd": "Wenn mein Gegner meinen „Bohrkrieger“ mit „Autonome Eingreiftruppe“ übernimmt und seinen Effekt nutzt, wer erhält ihn zurück?",
- "sd": "Der Gegner aktiviert den Effekt von „Bohrkrieger“, während er ihn kontrolliert.",
- "ad": "Er kehrt auf das Feld seines Besitzers zurück. „Bohrkrieger“ ist deine Karte, daher beschwört sein Effekt ihn in deiner nächsten Standby Phase auf deine Seite, obwohl der Gegner ihn verbannt hat, während er ihn mit „Autonome Eingreiftruppe“ kontrollierte."
+ "a": "It returns to its owner's field. Drill Warrior is your card, so in your next Standby Phase its effect Special Summons it to your side, even though the opponent banished it while controlling it with Autonomous Action Unit."
 },
 {
  "i": "i40d",
@@ -50268,10 +49647,7 @@ window.EDFAQ={
  "t": [],
  "q": "If the attacked monster is tributed by Ultimate Offering to Summon another monster, does a replay occur?",
  "s": "An attack target leaves the field before damage calculation.",
- "a": "Yes. Removing the attack target before damage calculation causes a replay.",
- "qd": "Wenn das angegriffene Monster durch „Letztes Angebot“ als Tribut für die Beschwörung eines anderen Monsters angeboten wird, gibt es eine Angriffswiederholung?",
- "sd": "Ein Angriffsziel verlässt vor der Schadensberechnung das Feld.",
- "ad": "Ja. Wird das Angriffsziel vor der Schadensberechnung entfernt, gibt es eine Angriffswiederholung."
+ "a": "Yes. Removing the attack target before damage calculation causes a replay."
 },
 {
  "i": "i40e",
@@ -50279,10 +49655,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can my opponent activate Enemy Controller's second effect if their field is full?",
  "s": "A player wants to tribute a monster for Enemy Controller.",
- "a": "Yes. As long as they can tribute one monster, they can activate the effect regardless of field size.",
- "qd": "Kann mein Gegner den zweiten Effekt von „Feindkontrolle“ aktivieren, wenn sein Feld voll ist?",
- "sd": "Ein Spieler will ein Monster für „Feindkontrolle“ als Tribut anbieten.",
- "ad": "Ja. Solange er ein Monster als Tribut anbieten kann, kann er den Effekt unabhängig von der Feldgröße aktivieren."
+ "a": "Yes. As long as they can tribute one monster, they can activate the effect regardless of field size."
 },
 {
  "i": "i40f",
@@ -50290,10 +49663,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can LADD negate Gorz in the Damage Step?",
  "s": "Gorz activates in response to damage while LADD is on the field.",
- "a": "Yes. LADD can negate monster effect activations, including Gorz's activation in the Damage Step.",
- "qd": "Kann LaDD Gorz im Damage Step annullieren?",
- "sd": "Gorz wird als Antwort auf Schaden aktiviert, während LaDD auf dem Feld ist.",
- "ad": "Ja. LaDD kann Aktivierungen von Monstereffekten annullieren, einschließlich der Aktivierung von Gorz im Damage Step."
+ "a": "Yes. LADD can negate monster effect activations, including Gorz's activation in the Damage Step."
 },
 {
  "i": "i40g",
@@ -50301,10 +49671,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Exiled Force target in Edison?",
  "s": "A player checks whether Exiled Force targets.",
- "a": "Yes. Exiled Force is treated as targeting in Edison.",
- "qd": "Wählt „Truppen im Exil“ in Edison ein Ziel?",
- "sd": "Ein Spieler prüft, ob „Truppen im Exil“ ein Ziel wählt.",
- "ad": "Ja. „Truppen im Exil“ wird in Edison als Effekt mit Ziel behandelt."
+ "a": "Yes. Exiled Force is treated as targeting in Edison."
 },
 {
  "i": "i40h",
@@ -50312,10 +49679,7 @@ window.EDFAQ={
  "t": ["segoc"],
  "q": "When Blackwing - Blizzard the Far North is Normal Summoned with Black Whirlwind face-up, can the opponent use Pulling the Rug on Blizzard's effect?",
  "s": "Blizzard is Normal Summoned; Blizzard's effect and Black Whirlwind both trigger.",
- "a": "Not if the turn player puts Blizzard at CL1 and Whirlwind at CL2. Pulling the Rug must be chained directly to the Normal Summon trigger it negates, and the opponent can only respond to the newest link, Whirlwind's search.",
- "qd": "Wenn „Schwarzflügel - Blizzard der hohe Norden“ als Normalbeschwörung beschworen wird, während „Schwarzer Wirbelwind“ offen liegt, kann der Gegner „Boden unter den Füßen wegziehen“ auf den Effekt von Blizzard einsetzen?",
- "sd": "Blizzard wird als Normalbeschwörung beschworen; der Effekt von Blizzard und „Schwarzer Wirbelwind“ werden beide ausgelöst.",
- "ad": "Nicht, wenn der Spieler am Zug Blizzard als Glied 1 und Whirlwind als Glied 2 setzt. „Boden unter den Füßen wegziehen“ muss direkt an den Normalbeschwörungs-Trigger gekettet werden, den es annulliert, und der Gegner kann nur auf das neueste Glied antworten, die Suche von Whirlwind."
+ "a": "Not if the turn player puts Blizzard at CL1 and Whirlwind at CL2. Pulling the Rug must be chained directly to the Normal Summon trigger it negates, and the opponent can only respond to the newest link, Whirlwind's search."
 },
 {
  "i": "i40i",
@@ -50323,10 +49687,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do mandatory 'when' effects miss timing?",
  "s": "A player asks about mandatory triggers that say 'when'.",
- "a": "No. Mandatory effects do not miss timing; they activate at the first possible opportunity.",
- "qd": "Verpassen verpflichtende „wenn“-Effekte den Zeitpunkt?",
- "sd": "Ein Spieler fragt nach verpflichtenden Triggern, die „wenn“ sagen.",
- "ad": "Nein. Verpflichtende Effekte verpassen den Zeitpunkt nicht; sie werden bei der ersten möglichen Gelegenheit aktiviert."
+ "a": "No. Mandatory effects do not miss timing; they activate at the first possible opportunity."
 },
 {
  "i": "i40j",
@@ -50334,10 +49695,7 @@ window.EDFAQ={
  "t": ["trigger-location-recognition"],
  "q": "If The White Stone of Legend is discarded for Lightning Vortex and D.D. Crow banishes it in response, does White Stone's effect still activate?",
  "s": "CL1 Lightning Vortex (White Stone discarded as cost), CL2 D.D. Crow banishing White Stone from the GY.",
- "a": "Yes. In Edison a trigger whose condition was met still activates even if the card has left that location (the modern location rule came in 2020), so White Stone searches after the chain. Absolute Zero banished by Crow after being Tributed works the same way.",
- "qd": "Wenn „Der weiße Stein der Legende“ für „Blitzeinschlag“ abgeworfen wird und „D.D. Krähe“ ihn als Antwort verbannt, wird der Effekt von White Stone trotzdem aktiviert?",
- "sd": "Glied 1 „Blitzeinschlag“ (White Stone als Kosten abgeworfen), Glied 2 „D.D. Krähe“ verbannt White Stone aus dem Friedhof.",
- "ad": "Ja. In Edison wird ein Trigger, dessen Bedingung erfüllt wurde, trotzdem aktiviert, auch wenn die Karte diesen Ort verlassen hat (die moderne Ortsregel kam 2020), daher sucht White Stone nach der Kette. Ein Absolute Zero, der nach dem Tributieren durch Crow verbannt wird, funktioniert genauso."
+ "a": "Yes. In Edison a trigger whose condition was met still activates even if the card has left that location (the modern location rule came in 2020), so White Stone searches after the chain. Absolute Zero banished by Crow after being Tributed works the same way."
 },
 {
  "i": "i40k",
@@ -50345,10 +49703,7 @@ window.EDFAQ={
  "t": ["summon-negate"],
  "q": "Can Thunder King Rai-Oh negate Brionac's Summon or effect?",
  "s": "Brionac is Synchro Summoned and then activates its effect.",
- "a": "Thunder King Rai-Oh negates Brionac's Synchro Summon in the Summon negation window, before the Summon succeeds, so Brionac never gets to use its effect (and can't be revived later). Rai-Oh can't negate Brionac's bounce effect itself.",
- "qd": "Kann „Donnerkönig Rai-Oh“ die Beschwörung oder den Effekt von Brionac annullieren?",
- "sd": "Brionac wird als Synchrobeschwörung beschworen und aktiviert dann seinen Effekt.",
- "ad": "„Donnerkönig Rai-Oh“ annulliert die Synchrobeschwörung von Brionac im Fenster für die Annullierung von Beschwörungen, bevor die Beschwörung erfolgreich ist, daher kommt Brionac nie dazu, seinen Effekt zu nutzen (und kann später nicht wiederbelebt werden). Den Rückgabe-Effekt von Brionac selbst kann Rai-Oh nicht annullieren."
+ "a": "Thunder King Rai-Oh negates Brionac's Synchro Summon in the Summon negation window, before the Summon succeeds, so Brionac never gets to use its effect (and can't be revived later). Rai-Oh can't negate Brionac's bounce effect itself."
 },
 {
  "i": "i40m",
@@ -50356,10 +49711,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you Fusion Summon Rainbow Neos using King of the Swamp in place of the Rainbow Dragon material?",
  "s": "You want to use King of the Swamp and Neos Alius for Rainbow Neos.",
- "a": "No. King of the Swamp can only replace a specifically named Fusion Material, and Rainbow Neos's second material is a generic 'Ultimate Crystal' monster; Rainbow Neos also must be Fusion Summoned with the listed materials.",
- "qd": "Kannst du „Regenbogen-Neos“ mit „König des Sumpfes“ anstelle des Materials „Regenbogendrache“ als Fusionsbeschwörung beschwören?",
- "sd": "Du willst „König des Sumpfes“ und Neos Alius für „Regenbogen-Neos“ verwenden.",
- "ad": "Nein. „König des Sumpfes“ kann nur ein namentlich genanntes Fusionsmaterial ersetzen, und das zweite Material von „Regenbogen-Neos“ ist ein allgemeines „Ultimate Crystal“-Monster; außerdem muss „Regenbogen-Neos“ mit den aufgeführten Materialien als Fusionsbeschwörung beschworen werden."
+ "a": "No. King of the Swamp can only replace a specifically named Fusion Material, and Rainbow Neos's second material is a generic 'Ultimate Crystal' monster; Rainbow Neos also must be Fusion Summoned with the listed materials."
 },
 {
  "i": "i40n",
@@ -50367,10 +49719,7 @@ window.EDFAQ={
  "t": [],
  "q": "If LADD's Summon is negated by Solemn Judgment, does LADD still revive a monster?",
  "s": "Solemn negates LADD's Summon.",
- "a": "Yes. Solemn Judgment destroys LaDD, and its 'destroyed and sent to the GY' effect does not require it to have been on the field. It activates: target 1 monster in your GY, destroy all cards you control, then Special Summon that monster.",
- "qd": "Wenn die Beschwörung von LaDD durch „Feierliches Urteil“ annulliert wird, belebt LaDD trotzdem ein Monster wieder?",
- "sd": "Solemn annulliert die Beschwörung von LaDD.",
- "ad": "Ja. „Feierliches Urteil“ zerstört LaDD, und sein Effekt „zerstört und auf den Friedhof gelegt“ verlangt nicht, dass er auf dem Feld war. Er wird aktiviert: Wähle 1 Monster in deinem Friedhof als Ziel, zerstöre alle Karten, die du kontrollierst, und beschwöre dann dieses Monster als Spezialbeschwörung."
+ "a": "Yes. Solemn Judgment destroys LaDD, and its 'destroyed and sent to the GY' effect does not require it to have been on the field. It activates: target 1 monster in your GY, destroy all cards you control, then Special Summon that monster."
 },
 {
  "i": "i40o",
@@ -50378,10 +49727,7 @@ window.EDFAQ={
  "t": [],
  "q": "How does Royal Oppression interact with Machina Fortress's Summon procedure?",
  "s": "Machina Fortress attempts to Special Summon itself by its procedure.",
- "a": "Royal Oppression can negate Machina Fortress's Summon by its own procedure, like a Synchro or Cyber Dragon Summon. The discarded cards stay discarded, since they are the Summon's cost, and Fortress is destroyed and sent to the GY.",
- "qd": "Wie wirkt „Unterdrückungsherrschaft“ mit dem Beschwörungsverfahren von „Maschinenwesen Festung“ zusammen?",
- "sd": "„Maschinenwesen Festung“ versucht, sich durch sein Verfahren als Spezialbeschwörung zu beschwören.",
- "ad": "„Unterdrückungsherrschaft“ kann die Beschwörung von „Maschinenwesen Festung“ durch sein eigenes Verfahren annullieren, wie eine Synchrobeschwörung oder die Beschwörung von „Cyber Drache“. Die abgeworfenen Karten bleiben abgeworfen, da sie die Kosten der Beschwörung sind, und Fortress wird zerstört und auf den Friedhof gelegt."
+ "a": "Royal Oppression can negate Machina Fortress's Summon by its own procedure, like a Synchro or Cyber Dragon Summon. The discarded cards stay discarded, since they are the Summon's cost, and Fortress is destroyed and sent to the GY."
 },
 {
  "i": "i40q",
@@ -50389,10 +49735,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "If Spell Reclamation is chained to your Geartown and Geartown is later destroyed, do you get both Geartown back in hand and Geartown's Special Summon?",
  "s": "Spell Reclamation resolved chained to Geartown's activation; later Geartown is destroyed and sent to the GY.",
- "a": "No. Spell Reclamation returns Geartown to the hand when it is sent to the GY, so that return is the last thing to happen and Geartown's optional 'when destroyed' effect misses the timing. You only get Geartown back.",
- "qd": "Wenn „Zauberreklamation“ an dein „Antriebsstadt“ gekettet wird und „Antriebsstadt“ später zerstört wird, erhältst du sowohl „Antriebsstadt“ zurück auf die Hand als auch die Spezialbeschwörung von „Antriebsstadt“?",
- "sd": "„Zauberreklamation“ wurde an die Aktivierung von „Antriebsstadt“ gekettet abgehandelt; später wird „Antriebsstadt“ zerstört und auf den Friedhof gelegt.",
- "ad": "Nein. „Zauberreklamation“ gibt „Antriebsstadt“ auf die Hand zurück, wenn es auf den Friedhof gelegt wird, daher ist diese Rückgabe das Letzte, was geschieht, und der optionale „wenn zerstört“-Effekt von „Antriebsstadt“ verpasst den Zeitpunkt. Du erhältst nur „Antriebsstadt“ zurück."
+ "a": "No. Spell Reclamation returns Geartown to the hand when it is sent to the GY, so that return is the last thing to happen and Geartown's optional 'when destroyed' effect misses the timing. You only get Geartown back."
 },
 {
  "i": "i40s",
@@ -50400,10 +49743,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Gemini Imps negate Deck Devastation Virus?",
  "s": "Deck Devastation Virus is activated.",
- "a": "No. Gemini Imps only negates cards or effects that would make you discard; Deck Devastation Virus destroys cards in your hand and on the field, so Gemini Imps can't respond to it.",
- "qd": "Kann „Zwillingsunholde“ „Deckverwüstungsvirus“ annullieren?",
- "sd": "„Deckverwüstungsvirus“ wird aktiviert.",
- "ad": "Nein. „Zwillingsunholde“ annulliert nur Karten oder Effekte, die dich abwerfen lassen würden; „Deckverwüstungsvirus“ zerstört Karten auf deiner Hand und auf dem Feld, daher kann „Zwillingsunholde“ nicht darauf antworten."
+ "a": "No. Gemini Imps only negates cards or effects that would make you discard; Deck Devastation Virus destroys cards in your hand and on the field, so Gemini Imps can't respond to it."
 },
 {
  "i": "i40t",
@@ -50411,10 +49751,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Volcanic Counter only banish and inflict damage if there is another FIRE monster in the Graveyard?",
  "s": "Volcanic Counter's effect resolves with no other FIREs in the Graveyard.",
- "a": "No. Volcanic Counter always banishes itself when its effect resolves; only the damage needs another FIRE monster in your GY.",
- "qd": "Verbannt „Vulkanischer Gegenschlag“ nur und fügt nur Schaden zu, wenn ein anderes FEUER-Monster im Friedhof ist?",
- "sd": "Der Effekt von „Vulkanischer Gegenschlag“ wird ohne andere FEUER-Monster im Friedhof abgehandelt.",
- "ad": "Nein. „Vulkanischer Gegenschlag“ verbannt sich immer selbst, wenn sein Effekt abgehandelt wird; nur der Schaden braucht ein anderes FEUER-Monster in deinem Friedhof."
+ "a": "No. Volcanic Counter always banishes itself when its effect resolves; only the damage needs another FIRE monster in your GY."
 },
 {
  "i": "i40u",
@@ -50422,10 +49759,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I use Mausoleum and Ultimate Offering to Normal Summon in my opponent's turn?",
  "s": "Ultimate Offering is activated during the opponent's turn.",
- "a": "No. Mausoleum of the Emperor can only be used by the turn player in their Main Phase, and Ultimate Offering's Normal Summon happens during its own resolution, so you can't pay Mausoleum's LP instead of Tributes for it.",
- "qd": "Kann ich Mausoleum und „Letztes Angebot“ nutzen, um im Spielzug meines Gegners eine Normalbeschwörung durchzuführen?",
- "sd": "„Letztes Angebot“ wird im Spielzug des Gegners aktiviert.",
- "ad": "Nein. „Mausoleum des Kaisers“ kann nur vom Spieler am Zug in seiner Main Phase genutzt werden, und die Normalbeschwörung von „Letztes Angebot“ geschieht während seines eigenen Abhandelns, daher kannst du dafür nicht die LP von Mausoleum statt Tributen bezahlen."
+ "a": "No. Mausoleum of the Emperor can only be used by the turn player in their Main Phase, and Ultimate Offering's Normal Summon happens during its own resolution, so you can't pay Mausoleum's LP instead of Tributes for it."
 },
 {
  "i": "i40v",
@@ -50433,10 +49767,7 @@ window.EDFAQ={
  "t": [],
  "q": "If you activate Cyber Valley's effect targeting itself and another monster and Gemini Spark destroys Cyber Valley in response, is the other monster still banished?",
  "s": "Cyber Valley's second effect targets itself and another face-up monster; Gemini Spark is chained, destroying Cyber Valley.",
- "a": "No. Per Cyber Valley's ruling, if either target can't be banished, neither is banished and you draw nothing, so the other monster stays on the field.",
- "qd": "Wenn du den Effekt von „Cybertal“ mit sich selbst und einem anderen Monster als Ziel aktivierst und „Zwillingsfunke“ „Cybertal“ als Antwort zerstört, wird das andere Monster trotzdem verbannt?",
- "sd": "Der zweite Effekt von „Cybertal“ wählt sich selbst und ein anderes offenes Monster als Ziel; „Zwillingsfunke“ wird gekettet und zerstört „Cybertal“.",
- "ad": "Nein. Laut Ruling zu „Cybertal“ wird, wenn eines der Ziele nicht verbannt werden kann, keines verbannt, und du ziehst nichts, daher bleibt das andere Monster auf dem Feld."
+ "a": "No. Per Cyber Valley's ruling, if either target can't be banished, neither is banished and you draw nothing, so the other monster stays on the field."
 },
 {
  "i": "i40w",
@@ -50444,10 +49775,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Gale target a 0 ATK Token?",
  "s": "Gale activates its effect targeting a Token.",
- "a": "Yes. Tokens are monsters, and Gale can target them; their ATK/DEF remain 0.",
- "qd": "Kann Gale eine Spielmarke mit 0 ATK als Ziel wählen?",
- "sd": "Gale aktiviert seinen Effekt mit einer Spielmarke als Ziel.",
- "ad": "Ja. Spielmarken sind Monster, und Gale kann sie als Ziel wählen; ihre ATK/DEF bleiben 0."
+ "a": "Yes. Tokens are monsters, and Gale can target them; their ATK/DEF remain 0."
 },
 {
  "i": "i40x",
@@ -50455,10 +49783,7 @@ window.EDFAQ={
  "t": [],
  "q": "When the opponent activates Bottomless Trap Hole on your Cyber Dragon, can you respond by using it for a Chimeratech Fortress Dragon Fusion Summon?",
  "s": "Cyber Dragon is Summoned and the opponent activates Bottomless Trap Hole in the Summon response window.",
- "a": "No. Chimeratech Fortress Dragon's Summon is an inherent Summon that can only be done in an open game state, not in response to a card, so Bottomless resolves and banishes Cyber Dragon first.",
- "qd": "Wenn der Gegner „Bodenlose Fallgrube“ auf deinen „Cyber Drache“ aktiviert, kannst du antworten, indem du ihn für eine Fusionsbeschwörung von „Chimeratech-Festungsdrache“ verwendest?",
- "sd": "„Cyber Drache“ wird beschworen, und der Gegner aktiviert „Bodenlose Fallgrube“ im Antwortfenster der Beschwörung.",
- "ad": "Nein. Die Beschwörung von „Chimeratech-Festungsdrache“ ist eine eingebaute Beschwörung, die nur in einem offenen Spielzustand erfolgen kann, nicht als Antwort auf eine Karte, daher wird Bottomless zuerst abgehandelt und verbannt „Cyber Drache“."
+ "a": "No. Chimeratech Fortress Dragon's Summon is an inherent Summon that can only be done in an open game state, not in response to a card, so Bottomless resolves and banishes Cyber Dragon first."
 },
 {
  "i": "i40z",
@@ -50466,10 +49791,7 @@ window.EDFAQ={
  "t": [],
  "q": "If you flip Call of the Haunted for Elemental HERO Ocean in the opponent's End Phase, can the opponent remove Ocean before its Standby Phase effect activates?",
  "s": "Call of the Haunted Summons Ocean in the opponent's End Phase; the opponent has a Set Mystical Space Typhoon.",
- "a": "Yes. Ocean's effect only activates in your Standby Phase, so the opponent can act after Call resolves or in your Draw Phase, for example with MST on Call of the Haunted, before Ocean's effect activates.",
- "qd": "Wenn du „Ruf der Gejagten“ in der End Phase des Gegners für „Elementar-HELD Ocean“ aufdeckst, kann der Gegner Ocean entfernen, bevor sein Effekt in der Standby Phase aktiviert wird?",
- "sd": "„Ruf der Gejagten“ beschwört Ocean in der End Phase des Gegners; der Gegner hat „Mystischer Raum-Taifun“ gesetzt.",
- "ad": "Ja. Der Effekt von Ocean wird nur in deiner Standby Phase aktiviert, daher kann der Gegner nach dem Abhandeln von Call oder in deiner Draw Phase handeln, zum Beispiel mit „Mystischer Raum-Taifun“ auf „Ruf der Gejagten“, bevor der Effekt von Ocean aktiviert wird."
+ "a": "Yes. Ocean's effect only activates in your Standby Phase, so the opponent can act after Call resolves or in your Draw Phase, for example with MST on Call of the Haunted, before Ocean's effect activates."
 },
 {
  "i": "i410",
@@ -50477,10 +49799,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I target a Gorz Token with Forbidden Chalice?",
  "s": "A Gorz Token is on the field.",
- "a": "Yes. Tokens are monsters and can be targeted by Forbidden Chalice.",
- "qd": "Kann ich eine Spielmarke von Gorz mit „Verbotener Kelch“ als Ziel wählen?",
- "sd": "Eine Spielmarke von Gorz ist auf dem Feld.",
- "ad": "Ja. Spielmarken sind Monster und können von „Verbotener Kelch“ als Ziel gewählt werden."
+ "a": "Yes. Tokens are monsters and can be targeted by Forbidden Chalice."
 },
 {
  "i": "i411",
@@ -50488,10 +49807,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression negate a Synchro Summon that would allow chain blocking with Goblin Zombie?",
  "s": "A Synchro Summon is performed using Goblin Zombie.",
- "a": "Yes. Oppression can negate the Summon itself; chain blocking does not apply to summons.",
- "qd": "Kann „Unterdrückungsherrschaft“ eine Synchrobeschwörung annullieren, die mit „Goblinzombie“ eine Kettenblockade ermöglichen würde?",
- "sd": "Eine Synchrobeschwörung wird mit „Goblinzombie“ durchgeführt.",
- "ad": "Ja. Oppression kann die Beschwörung selbst annullieren; Kettenblockaden gelten nicht für Beschwörungen."
+ "a": "Yes. Oppression can negate the Summon itself; chain blocking does not apply to summons."
 },
 {
  "i": "i412",
@@ -50499,10 +49815,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "Can Jinzo - Returner activate if it is discarded for Snipe Hunter?",
  "s": "Jinzo - Returner is discarded as a cost.",
- "a": "No. Jinzo - Returner's effect is an optional 'when' trigger. It was discarded as Snipe Hunter's cost, so Snipe Hunter resolving is the last thing to happen and Returner misses the timing.",
- "qd": "Kann „Jinzo - Rückholer“ aktiviert werden, wenn er für „Jäger im Hinterhalt“ abgeworfen wird?",
- "sd": "„Jinzo - Rückholer“ wird als Kosten abgeworfen.",
- "ad": "Nein. Der Effekt von „Jinzo - Rückholer“ ist ein optionaler „wenn“-Trigger. Er wurde als Kosten von „Jäger im Hinterhalt“ abgeworfen, daher ist das Abhandeln von „Jäger im Hinterhalt“ das Letzte, was geschieht, und Returner verpasst den Zeitpunkt."
+ "a": "No. Jinzo - Returner's effect is an optional 'when' trigger. It was discarded as Snipe Hunter's cost, so Snipe Hunter resolving is the last thing to happen and Returner misses the timing."
 },
 {
  "i": "i413",
@@ -50510,10 +49823,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Tytannial negate Magical Hats?",
  "s": "Magical Hats is activated.",
- "a": "No. Tytannial can only negate activations that target a card on the field, and Magical Hats does not target.",
- "qd": "Kann Tytannial „Magische Hüte“ annullieren?",
- "sd": "„Magische Hüte“ wird aktiviert.",
- "ad": "Nein. Tytannial kann nur Aktivierungen annullieren, die eine Karte auf dem Feld als Ziel wählen, und „Magische Hüte“ wählt kein Ziel."
+ "a": "No. Tytannial can only negate activations that target a card on the field, and Magical Hats does not target."
 },
 {
  "i": "i414",
@@ -50521,10 +49831,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Doomcaliber Knight negate Vayu's effect in the Graveyard?",
  "s": "Vayu's effect is activated from the Graveyard.",
- "a": "Yes. Doomcaliber Knight's mandatory effect negates any monster effect activation, including Vayu's in the GY. Banishing Vayu and the target is part of the effect, not a cost, so both stay in the GY and Vayu can be activated again.",
- "qd": "Kann „Schädelsuchender Ritter“ den Effekt von Vayu im Friedhof annullieren?",
- "sd": "Der Effekt von Vayu wird aus dem Friedhof aktiviert.",
- "ad": "Ja. Der verpflichtende Effekt von „Schädelsuchender Ritter“ annulliert jede Aktivierung eines Monstereffekts, einschließlich der von Vayu im Friedhof. Das Verbannen von Vayu und dem Ziel ist Teil des Effekts, keine Kosten, daher bleiben beide im Friedhof, und Vayu kann erneut aktiviert werden."
+ "a": "Yes. Doomcaliber Knight's mandatory effect negates any monster effect activation, including Vayu's in the GY. Banishing Vayu and the target is part of the effect, not a cost, so both stay in the GY and Vayu can be activated again."
 },
 {
  "i": "i415",
@@ -50532,10 +49839,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do recruiter effects like Pyramid Turtle work under Necrovalley?",
  "s": "Pyramid Turtle is destroyed while Necrovalley is active.",
- "a": "Yes. Recruiter effects that Special Summon from the Deck are not stopped by Necrovalley.",
- "qd": "Funktionieren Rekrutierer-Effekte wie „Pyramidenschildkröte“ unter „Tal der Toten“?",
- "sd": "„Pyramidenschildkröte“ wird zerstört, während „Tal der Toten“ aktiv ist.",
- "ad": "Ja. Rekrutierer-Effekte, die aus dem Deck als Spezialbeschwörung beschwören, werden von „Tal der Toten“ nicht gestoppt."
+ "a": "Yes. Recruiter effects that Special Summon from the Deck are not stopped by Necrovalley."
 },
 {
  "i": "i417",
@@ -50543,10 +49847,7 @@ window.EDFAQ={
  "t": ["target"],
  "q": "Does Jinzo - Returner target a monster when it Special Summons?",
  "s": "Jinzo - Returner resolves in the Graveyard.",
- "a": "Yes. Jinzo - Returner's effect targets the Jinzo in your GY that it Special Summons.",
- "qd": "Wählt „Jinzo - Rückholer“ ein Monster als Ziel, wenn er als Spezialbeschwörung beschwört?",
- "sd": "„Jinzo - Rückholer“ wird im Friedhof abgehandelt.",
- "ad": "Ja. Der Effekt von „Jinzo - Rückholer“ wählt den Jinzo in deinem Friedhof als Ziel, den er als Spezialbeschwörung beschwört."
+ "a": "Yes. Jinzo - Returner's effect targets the Jinzo in your GY that it Special Summons."
 },
 {
  "i": "i418",
@@ -50554,10 +49855,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is the chain D-Prison CL1, Trap Stun CL2, Mirror Force CL3 legal?",
  "s": "An attack is declared and multiple traps are chained.",
- "a": "Yes, it is legal. Mirror Force (CL3) resolves first and destroys the attackers, then Trap Stun (CL2) negates all other Trap effects on the field, so Dimensional Prison (CL1) resolves with no effect.",
- "qd": "Ist die Kette D-Prison Glied 1, „Fallenbetäubung“ Glied 2, „Spiegelkraft“ Glied 3 erlaubt?",
- "sd": "Ein Angriff wird erklärt, und mehrere Fallen werden gekettet.",
- "ad": "Ja, sie ist erlaubt. „Spiegelkraft“ (Glied 3) wird zuerst abgehandelt und zerstört die Angreifer, dann annulliert „Fallenbetäubung“ (Glied 2) alle anderen Falleneffekte auf dem Feld, daher wird „Dimensionsgefängnis“ (Glied 1) ohne Wirkung abgehandelt."
+ "a": "Yes, it is legal. Mirror Force (CL3) resolves first and destroys the attackers, then Trap Stun (CL2) negates all other Trap effects on the field, so Dimensional Prison (CL1) resolves with no effect."
 },
 {
  "i": "i419",
@@ -50565,10 +49863,7 @@ window.EDFAQ={
  "t": ["modifiers"],
  "q": "How does Botanical Lion's ATK work with Black Garden?",
  "s": "Botanical Lion is Summoned while Black Garden is active.",
- "a": "Black Garden halves Botanical Lion's current ATK when it is Summoned, and after that its ATK no longer updates with the number of Plants; the halved value stays fixed.",
- "qd": "Wie funktionieren die ATK von „Botanischer Löwe“ mit „Schwarzer Garten“?",
- "sd": "„Botanischer Löwe“ wird beschworen, während „Schwarzer Garten“ aktiv ist.",
- "ad": "„Schwarzer Garten“ halbiert die aktuellen ATK von „Botanischer Löwe“ bei der Beschwörung, und danach aktualisieren sich seine ATK nicht mehr mit der Anzahl der Pflanzen; der halbierte Wert bleibt fest."
+ "a": "Black Garden halves Botanical Lion's current ATK when it is Summoned, and after that its ATK no longer updates with the number of Plants; the halved value stays fixed."
 },
 {
  "i": "i41a",
@@ -50576,10 +49871,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "Why do players usually wait for the opponent's Standby Phase to activate Trap Dustshoot instead of the Draw Phase?",
  "s": "Your opponent has drawn for their turn; you have a Set Trap Dustshoot.",
- "a": "Because the turn player holds priority in their Draw Phase and could activate a card first (such as MST on your Set Dustshoot). When they move to the Standby Phase they have passed that priority, so you can activate Dustshoot without asking and giving away information.",
- "qd": "Warum warten Spieler meist auf die Standby Phase des Gegners, um „Bodenklappenfalle“ zu aktivieren, statt auf die Draw Phase?",
- "sd": "Dein Gegner hat für seinen Spielzug gezogen; du hast „Bodenklappenfalle“ gesetzt.",
- "ad": "Weil der Spieler am Zug in seiner Draw Phase Priorität hat und zuerst eine Karte aktivieren könnte (wie „Mystischer Raum-Taifun“ auf dein gesetztes Dustshoot). Geht er in die Standby Phase, hat er diese Priorität abgegeben, daher kannst du Dustshoot aktivieren, ohne nachzufragen und dabei Informationen preiszugeben."
+ "a": "Because the turn player holds priority in their Draw Phase and could activate a card first (such as MST on your Set Dustshoot). When they move to the Standby Phase they have passed that priority, so you can activate Dustshoot without asking and giving away information."
 },
 {
  "i": "i41b",
@@ -50587,10 +49879,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you activate multiple Starlight Roads in response to the same effect?",
  "s": "An effect would destroy two or more of your cards.",
- "a": "No. Starlight Road must be chained directly to the card it negates. A second Road would be chained to the first Road rather than to Heavy Storm, so it can't be activated.",
- "qd": "Kannst du mehrere „Straße zum Sternenlicht“ als Antwort auf denselben Effekt aktivieren?",
- "sd": "Ein Effekt würde zwei oder mehr deiner Karten zerstören.",
- "ad": "Nein. „Straße zum Sternenlicht“ muss direkt an die Karte gekettet werden, die es annulliert. Eine zweite Road würde an die erste Road statt an „Schwerer Sturm“ gekettet, daher kann sie nicht aktiviert werden."
+ "a": "No. Starlight Road must be chained directly to the card it negates. A second Road would be chained to the first Road rather than to Heavy Storm, so it can't be activated."
 },
 {
  "i": "i41c",
@@ -50598,10 +49887,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can the opponent use Soul Exchange on your Vanity's Fiend and then Tribute it for Substitoad's effect?",
  "s": "You control Vanity's Fiend; the opponent controls Substitoad and activates Soul Exchange targeting Vanity's Fiend.",
- "a": "No. Soul Exchange lets them Tribute Vanity's Fiend, but Substitoad's effect is an attempt to Special Summon, and while Vanity's Fiend is face-up when the effect would be activated, neither player can do that. The Tribute is only Substitoad's cost.",
- "qd": "Kann der Gegner „Seelentausch“ auf deinen „Einbildungsunterweltler“ einsetzen und ihn dann für den Effekt von „Ersatzkröte“ als Tribut anbieten?",
- "sd": "Du kontrollierst „Einbildungsunterweltler“; der Gegner kontrolliert „Ersatzkröte“ und aktiviert „Seelentausch“ mit „Einbildungsunterweltler“ als Ziel.",
- "ad": "Nein. „Seelentausch“ erlaubt ihm, „Einbildungsunterweltler“ als Tribut anzubieten, aber der Effekt von „Ersatzkröte“ ist ein Versuch einer Spezialbeschwörung, und solange „Einbildungsunterweltler“ offen liegt, wenn der Effekt aktiviert würde, kann keiner der Spieler das tun. Der Tribut ist nur die Kosten von „Ersatzkröte“."
+ "a": "No. Soul Exchange lets them Tribute Vanity's Fiend, but Substitoad's effect is an attempt to Special Summon, and while Vanity's Fiend is face-up when the effect would be activated, neither player can do that. The Tribute is only Substitoad's cost."
 },
 {
  "i": "i41d",
@@ -50609,10 +49895,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Archfiend of Gilfer is equipped to a monster, does Pandemonium trigger when that monster is destroyed?",
  "s": "Archfiend of Gilfer is an Equip Spell when equipped.",
- "a": "No. While equipped it is treated as a Spell, so Pandemonium does not trigger.",
- "qd": "Wenn „Erzunterweltler von Gilfer“ an ein Monster ausgerüstet ist, wird „Pandämonium“ ausgelöst, wenn dieses Monster zerstört wird?",
- "sd": "„Erzunterweltler von Gilfer“ ist ausgerüstet ein Ausrüstungszauber.",
- "ad": "Nein. Solange er ausgerüstet ist, wird er als Zauber behandelt, daher wird „Pandämonium“ nicht ausgelöst."
+ "a": "No. While equipped it is treated as a Spell, so Pandemonium does not trigger."
 },
 {
  "i": "i41e",
@@ -50620,10 +49903,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Icarus Attack targets 1 Spell/Trap and 1 monster I control, can I chain My Body as a Shield to negate it?",
  "s": "Icarus Attack is activated targeting one monster and one Spell/Trap you control.",
- "a": "Yes. Icarus Attack would destroy a monster you control, so My Body as a Shield can be activated to negate and destroy it.",
- "qd": "Wenn „Icarus-Angriff“ 1 Zauber/Falle und 1 Monster, die ich kontrolliere, als Ziel wählt, kann ich „Mein Körper als Schutzschild“ ketten, um es zu annullieren?",
- "sd": "„Icarus-Angriff“ wird mit einem Monster und einem Zauber/einer Falle, die du kontrollierst, als Ziel aktiviert.",
- "ad": "Ja. „Icarus-Angriff“ würde ein Monster zerstören, das du kontrollierst, daher kann „Mein Körper als Schutzschild“ aktiviert werden, um es zu annullieren und zu zerstören."
+ "a": "Yes. Icarus Attack would destroy a monster you control, so My Body as a Shield can be activated to negate and destroy it."
 },
 {
  "i": "i41f",
@@ -50631,10 +49911,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Jinzo - Returner is sent to the GY, when does it activate, and do multiple copies both activate if discarded together?",
  "s": "Jinzo - Returner is sent to the GY by an effect (for example, Smashing Ground, Soul Taker, Torrential Tribute, Lightning Vortex, or Ryko milling).",
- "a": "Jinzo - Returner activates only if it was the last thing to happen when the effect resolved. If it is destroyed by Smashing Ground or Torrential Tribute, it can activate, and multiple copies sent simultaneously will all activate. If the last thing to happen is something else (such as gaining LP from Soul Taker) or it was sent as a cost, it will miss timing. If Ryko destroys a card and then mills Jinzo - Returner, the last thing to happen is the send to the GY, so it will activate.",
- "qd": "Wenn „Jinzo - Rückholer“ auf den Friedhof gelegt wird, wann wird er aktiviert, und werden mehrere Exemplare aktiviert, wenn sie zusammen abgeworfen werden?",
- "sd": "„Jinzo - Rückholer“ wird durch einen Effekt auf den Friedhof gelegt (zum Beispiel „Aufschlagen“, „Seelennehmer“, „Reißender Tribut“, „Blitzeinschlag“ oder durch Rykos Ablegen).",
- "ad": "„Jinzo - Rückholer“ wird nur aktiviert, wenn er das Letzte war, was beim Abhandeln des Effekts geschah. Wird er durch „Aufschlagen“ oder „Reißender Tribut“ zerstört, kann er aktiviert werden, und mehrere gleichzeitig gelegte Exemplare werden alle aktiviert. Ist das Letzte etwas anderes (wie LP-Gewinn durch „Seelennehmer“) oder wurde er als Kosten gelegt, verpasst er den Zeitpunkt. Zerstört Ryko eine Karte und legt dann „Jinzo - Rückholer“ ab, ist das Legen auf den Friedhof das Letzte, daher wird er aktiviert."
+ "a": "Jinzo - Returner activates only if it was the last thing to happen when the effect resolved. If it is destroyed by Smashing Ground or Torrential Tribute, it can activate, and multiple copies sent simultaneously will all activate. If the last thing to happen is something else (such as gaining LP from Soul Taker) or it was sent as a cost, it will miss timing. If Ryko destroys a card and then mills Jinzo - Returner, the last thing to happen is the send to the GY, so it will activate."
 },
 {
  "i": "i41g",
@@ -50642,10 +49919,7 @@ window.EDFAQ={
  "t": [],
  "q": "What is the correct chain order after I Brain Control Goblin Zombie and Tribute Summon Light and Darkness Dragon using it and my Sangan?",
  "s": "You take Goblin Zombie with Brain Control, then Tribute Summon Light and Darkness Dragon using Goblin Zombie and Sangan.",
- "a": "Sangan activates as Chain Link 1 and Goblin Zombie as Chain Link 2. Light and Darkness Dragon can then activate as Chain Link 3 to negate Goblin Zombie. This is the correct order for the triggers after the Tribute Summon.",
- "qd": "Was ist die richtige Kettenreihenfolge, nachdem ich „Goblinzombie“ mit „Gehirnkontrolle“ übernehme und „Drache des Lichts und der Finsternis“ damit und mit meinem Sangan als Tributbeschwörung beschwöre?",
- "sd": "Du übernimmst „Goblinzombie“ mit „Gehirnkontrolle“ und beschwörst dann „Drache des Lichts und der Finsternis“ mit „Goblinzombie“ und Sangan als Tributbeschwörung.",
- "ad": "Sangan wird als Glied 1 und „Goblinzombie“ als Glied 2 aktiviert. „Drache des Lichts und der Finsternis“ kann dann als Glied 3 aktiviert werden, um „Goblinzombie“ zu annullieren. Das ist die richtige Reihenfolge der Trigger nach der Tributbeschwörung."
+ "a": "Sangan activates as Chain Link 1 and Goblin Zombie as Chain Link 2. Light and Darkness Dragon can then activate as Chain Link 3 to negate Goblin Zombie. This is the correct order for the triggers after the Tribute Summon."
 },
 {
  "i": "i41h",
@@ -50653,10 +49927,7 @@ window.EDFAQ={
  "t": [],
  "q": "What is the activation condition of Royal Tribute?",
  "s": "You want to activate Royal Tribute while Necrovalley is on your side of the field.",
- "a": "Royal Tribute can only be activated while your own Necrovalley is active on the field. There is no separate requirement about having monsters in hand to activate it.",
- "qd": "Was ist die Aktivierungsbedingung von „Königlicher Tribut“?",
- "sd": "Du willst „Königlicher Tribut“ aktivieren, während „Tal der Toten“ auf deiner Spielfeldseite ist.",
- "ad": "„Königlicher Tribut“ kann nur aktiviert werden, während dein eigenes „Tal der Toten“ auf dem Feld aktiv ist. Eine eigene Bedingung, Monster auf der Hand zu haben, gibt es für die Aktivierung nicht."
+ "a": "Royal Tribute can only be activated while your own Necrovalley is active on the field. There is no separate requirement about having monsters in hand to activate it."
 },
 {
  "i": "i41i",
@@ -50664,10 +49935,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does the effect \"cannot be destroyed by battle with a DARK monster, and you take no battle damage from that battle\" only apply to battles with DARK monsters?",
  "s": "A monster with protection from battles with DARK monsters is involved in battle.",
- "a": "Yes. The protection and damage prevention only apply in battles against DARK monsters.",
- "qd": "Gilt der Effekt „kann nicht durch Kampf mit einem FINSTERNIS-Monster zerstört werden, und du erhältst keinen Kampfschaden aus diesem Kampf“ nur bei Kämpfen mit FINSTERNIS-Monstern?",
- "sd": "Ein Monster mit Schutz vor Kämpfen mit FINSTERNIS-Monstern ist an einem Kampf beteiligt.",
- "ad": "Ja. Der Schutz und die Schadensverhinderung gelten nur bei Kämpfen gegen FINSTERNIS-Monster."
+ "a": "Yes. The protection and damage prevention only apply in battles against DARK monsters."
 },
 {
  "i": "i41j",
@@ -50675,10 +49943,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression be activated again in the same chain it was flipped face-up?",
  "s": "Royal Oppression is flipped and activated in response to a summon, and Call of the Haunted is chained in the same chain.",
- "a": "No. Royal Oppression cannot be activated again in the same chain it was flipped because it has not resolved yet.",
- "qd": "Kann „Unterdrückungsherrschaft“ in derselben Kette, in der es aufgedeckt wurde, erneut aktiviert werden?",
- "sd": "„Unterdrückungsherrschaft“ wird als Antwort auf eine Beschwörung aufgedeckt und aktiviert, und „Ruf der Gejagten“ wird in derselben Kette gekettet.",
- "ad": "Nein. „Unterdrückungsherrschaft“ kann in derselben Kette, in der es aufgedeckt wurde, nicht erneut aktiviert werden, weil es noch nicht abgehandelt ist."
+ "a": "No. Royal Oppression cannot be activated again in the same chain it was flipped because it has not resolved yet."
 },
 {
  "i": "i41k",
@@ -50686,10 +49951,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Caius targets and banishes Battle Fader, does Caius deal 1000 damage?",
  "s": "Battle Fader was Special Summoned by its own effect and is then targeted by Caius.",
- "a": "No. Battle Fader is banished by its own effect when it leaves the field, so Caius did not banish it and no damage is dealt.",
- "qd": "Wenn Caius „Kampfausblender“ als Ziel wählt und verbannt, fügt Caius 1000 Schaden zu?",
- "sd": "„Kampfausblender“ wurde durch seinen eigenen Effekt als Spezialbeschwörung beschworen und wird dann von Caius als Ziel gewählt.",
- "ad": "Nein. „Kampfausblender“ wird durch seinen eigenen Effekt verbannt, wenn er das Feld verlässt, daher hat Caius ihn nicht verbannt, und es wird kein Schaden zugefügt."
+ "a": "No. Battle Fader is banished by its own effect when it leaves the field, so Caius did not banish it and no damage is dealt."
 },
 {
  "i": "i41l",
@@ -50697,10 +49959,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Legacy of Yata-Garasu be activated during the Damage Step to change Tragoedia's ATK?",
  "s": "During the Damage Step, Shura attacks Tragoedia and Kalut is activated to boost ATK.",
- "a": "No. Legacy of Yata-Garasu is a Normal Trap and cannot be activated in the Damage Step unless it directly affects ATK/DEF or specifically allows it; it does not qualify.",
- "qd": "Kann „Vermächtnis von Yata-Garasu“ im Damage Step aktiviert werden, um die ATK von „Tragödia“ zu ändern?",
- "sd": "Im Damage Step greift Shura „Tragödia“ an, und Kalut wird aktiviert, um die ATK zu erhöhen.",
- "ad": "Nein. „Vermächtnis von Yata-Garasu“ ist eine Normale Fallenkarte und kann im Damage Step nicht aktiviert werden, außer sie verändert direkt ATK/DEF oder erlaubt es ausdrücklich; das trifft auf sie nicht zu."
+ "a": "No. Legacy of Yata-Garasu is a Normal Trap and cannot be activated in the Damage Step unless it directly affects ATK/DEF or specifically allows it; it does not qualify."
 },
 {
  "i": "i41m",
@@ -50708,10 +49967,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Herald of Orange Light negate the Special Summon of Cyber Dragon from the hand?",
  "s": "An opponent attempts to Special Summon Cyber Dragon by its inherent Summon.",
- "a": "No. Herald of Orange Light negates monster effects that activate; Cyber Dragon's Summon is inherent and does not activate.",
- "qd": "Kann „Herold des orangen Lichts“ die Spezialbeschwörung von „Cyber Drache“ von der Hand annullieren?",
- "sd": "Ein Gegner versucht, „Cyber Drache“ durch seine eingebaute Beschwörung als Spezialbeschwörung zu beschwören.",
- "ad": "Nein. „Herold des orangen Lichts“ annulliert Monstereffekte, die aktiviert werden; die Beschwörung von „Cyber Drache“ ist eingebaut und wird nicht aktiviert."
+ "a": "No. Herald of Orange Light negates monster effects that activate; Cyber Dragon's Summon is inherent and does not activate."
 },
 {
  "i": "i41n",
@@ -50719,10 +49975,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Dark Armed Dragon banish for its effect under Necrovalley?",
  "s": "Dark Armed Dragon is on the field while Necrovalley is face-up.",
- "a": "No. Necrovalley prevents banishing cards from the GY, so Dark Armed Dragon cannot pay its cost.",
- "qd": "Kann „Finsterer bewaffneter Drache“ unter „Tal der Toten“ für seinen Effekt verbannen?",
- "sd": "„Finsterer bewaffneter Drache“ ist auf dem Feld, während „Tal der Toten“ offen liegt.",
- "ad": "Nein. „Tal der Toten“ verhindert das Verbannen von Karten aus dem Friedhof, daher kann „Finsterer bewaffneter Drache“ seine Kosten nicht bezahlen."
+ "a": "No. Necrovalley prevents banishing cards from the GY, so Dark Armed Dragon cannot pay its cost."
 },
 {
  "i": "i41o",
@@ -50730,10 +49983,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Torrential Tribute be activated on the same chain as Caius's effect?",
  "s": "Caius is Tribute Summoned and its effect is activated.",
- "a": "Yes. Torrential Tribute can be chained to Caius's effect. The chain is Caius as Chain Link 1 and Torrential Tribute as Chain Link 2.",
- "qd": "Kann „Reißender Tribut“ in derselben Kette wie der Effekt von Caius aktiviert werden?",
- "sd": "Caius wird als Tributbeschwörung beschworen, und sein Effekt wird aktiviert.",
- "ad": "Ja. „Reißender Tribut“ kann an den Effekt von Caius gekettet werden. Die Kette ist Caius als Glied 1 und „Reißender Tribut“ als Glied 2."
+ "a": "Yes. Torrential Tribute can be chained to Caius's effect. The chain is Caius as Chain Link 1 and Torrential Tribute as Chain Link 2."
 },
 {
  "i": "i41p",
@@ -50741,10 +49991,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I take Stardust Dragon with Brain Control and activate its effect, does it return to its owner in the End Phase?",
  "s": "You take control of Stardust Dragon with Brain Control and Tribute it to negate an effect.",
- "a": "Yes. When you Tribute the stolen Stardust it goes to its owner's GY, so in the End Phase its owner can Special Summon it from there to their own field.",
- "qd": "Wenn ich „Sternenstaubdrache“ mit „Gehirnkontrolle“ übernehme und seinen Effekt aktiviere, kehrt er in der End Phase zu seinem Besitzer zurück?",
- "sd": "Du übernimmst die Kontrolle über „Sternenstaubdrache“ mit „Gehirnkontrolle“ und bietest ihn als Tribut an, um einen Effekt zu annullieren.",
- "ad": "Ja. Bietest du den übernommenen Stardust als Tribut an, kommt er auf den Friedhof seines Besitzers, daher kann sein Besitzer ihn in der End Phase von dort auf sein eigenes Feld als Spezialbeschwörung beschwören."
+ "a": "Yes. When you Tribute the stolen Stardust it goes to its owner's GY, so in the End Phase its owner can Special Summon it from there to their own field."
 },
 {
  "i": "i41q",
@@ -50752,10 +49999,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I use priority to activate Card Trooper and also activate my own Torrential Tribute on its Summon?",
  "s": "Card Trooper is Normal Summoned and you want to use priority on the Summon.",
- "a": "You can activate Card Trooper's effect as Chain Link 1. Your opponent gets the first chance to respond as Chain Link 2, and if they do nothing you can chain your Torrential Tribute. If they do respond, you can still add Torrential as a later chain link.",
- "qd": "Kann ich Priorität nutzen, um „Kartenkavallerist“ zu aktivieren, und auch mein eigenes „Reißender Tribut“ bei seiner Beschwörung aktivieren?",
- "sd": "„Kartenkavallerist“ wird als Normalbeschwörung beschworen, und du willst bei der Beschwörung Priorität nutzen.",
- "ad": "Du kannst den Effekt von „Kartenkavallerist“ als Glied 1 aktivieren. Dein Gegner erhält die erste Gelegenheit, als Glied 2 zu antworten, und tut er nichts, kannst du dein „Reißender Tribut“ ketten. Antwortet er, kannst du Torrential trotzdem als späteres Glied hinzufügen."
+ "a": "You can activate Card Trooper's effect as Chain Link 1. Your opponent gets the first chance to respond as Chain Link 2, and if they do nothing you can chain your Torrential Tribute. If they do respond, you can still add Torrential as a later chain link."
 },
 {
  "i": "i41r",
@@ -50763,10 +50007,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I overpay when discarding monsters to Special Summon Machina Fortress?",
  "s": "You discard multiple Machine monsters to Special Summon Machina Fortress.",
- "a": "Yes, the total can go over 8 (for example a Level 7 and a Level 4 for 11), but every discarded card must be needed to reach 8: you cannot add an extra card when the others already total 8 or more, as with Ritual Tributes. The discard is a cost, so a discarded Jinzo - Returner misses the timing.",
- "qd": "Kann ich beim Abwerfen von Monstern für die Spezialbeschwörung von „Maschinenwesen Festung“ überbezahlen?",
- "sd": "Du wirfst mehrere Maschinen-Monster ab, um „Maschinenwesen Festung“ als Spezialbeschwörung zu beschwören.",
- "ad": "Ja, die Summe kann über 8 liegen (zum Beispiel Stufe 7 und Stufe 4 für 11), aber jede abgeworfene Karte muss nötig sein, um 8 zu erreichen: Du kannst keine weitere Karte hinzufügen, wenn die anderen bereits 8 oder mehr ergeben, wie bei Ritual-Tributen. Das Abwerfen sind Kosten, daher verpasst ein abgeworfener „Jinzo - Rückholer“ den Zeitpunkt."
+ "a": "Yes, the total can go over 8 (for example a Level 7 and a Level 4 for 11), but every discarded card must be needed to reach 8: you cannot add an extra card when the others already total 8 or more, as with Ritual Tributes. The discard is a cost, so a discarded Jinzo - Returner misses the timing."
 },
 {
  "i": "i41s",
@@ -50774,10 +50015,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Brionac returns Elemental HERO Absolute Zero to the hand, does Absolute Zero's effect activate?",
  "s": "Brionac's effect returns Absolute Zero to the hand.",
- "a": "Yes. Absolute Zero's effect activates when it leaves the field, even if it is returned to the hand.",
- "qd": "Wenn Brionac „Elementar-HELD Absoluter Nullpunkt“ auf die Hand zurückgibt, wird der Effekt von Absolute Zero aktiviert?",
- "sd": "Der Effekt von Brionac gibt Absolute Zero auf die Hand zurück.",
- "ad": "Ja. Der Effekt von Absolute Zero wird aktiviert, wenn er das Feld verlässt, auch wenn er auf die Hand zurückgegeben wird."
+ "a": "Yes. Absolute Zero's effect activates when it leaves the field, even if it is returned to the hand."
 },
 {
  "i": "i41t",
@@ -50785,10 +50023,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Doomcaliber Knight attacks a face-down Fossil Dyna with no Special Summoned monsters on the field, does Dyna's effect activate and get negated?",
  "s": "Doomcaliber Knight attacks a face-down Fossil Dyna while there are no Special Summoned monsters.",
- "a": "Yes. Fossil Dyna's mandatory effect activates on being flipped face-up, and Doomcaliber Knight can Tribute itself to negate that activation and destroy Fossil Dyna.",
- "qd": "Wenn „Schädelsuchender Ritter“ einen verdeckten Fossil Dyna angreift, während keine als Spezialbeschwörung beschworenen Monster auf dem Feld sind, wird der Effekt von Dyna aktiviert und annulliert?",
- "sd": "„Schädelsuchender Ritter“ greift einen verdeckten Fossil Dyna an, während keine als Spezialbeschwörung beschworenen Monster da sind.",
- "ad": "Ja. Der verpflichtende Effekt von Fossil Dyna wird beim Aufdecken aktiviert, und „Schädelsuchender Ritter“ kann sich selbst als Tribut anbieten, um diese Aktivierung zu annullieren und Fossil Dyna zu zerstören."
+ "a": "Yes. Fossil Dyna's mandatory effect activates on being flipped face-up, and Doomcaliber Knight can Tribute itself to negate that activation and destroy Fossil Dyna."
 },
 {
  "i": "i41u",
@@ -50796,10 +50031,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Mausoleum of the Emperor start a chain in Edison?",
  "s": "You activate Mausoleum of the Emperor to pay Life Points and Normal Summon a monster.",
- "a": "Yes. Mausoleum's effect activates and starts a chain.",
- "qd": "Beginnt „Mausoleum des Kaisers“ in Edison eine Kette?",
- "sd": "Du aktivierst „Mausoleum des Kaisers“, um Lebenspunkte zu bezahlen und ein Monster als Normalbeschwörung zu beschwören.",
- "ad": "Ja. Der Effekt von Mausoleum wird aktiviert und beginnt eine Kette."
+ "a": "Yes. Mausoleum's effect activates and starts a chain."
 },
 {
  "i": "i41v",
@@ -50807,10 +50039,7 @@ window.EDFAQ={
  "t": ["damage-step", "modifiers"],
  "q": "How does Gaia Plate the Earth Giant interact with Honest?",
  "s": "Gaia Plate battles a LIGHT monster and Honest is activated from the hand.",
- "a": "Gaia Plate halves the LIGHT monster's ATK at the start of damage calculation; Honest then adds Gaia Plate's ATK, and after the chain Gaia Plate's halving applies again to the new total. Only that halved value is compared (e.g. Sparkman 1600 -> 800 -> 3600 -> 1800).",
- "qd": "Wie wirkt „Gaia-Platte der Erdriese“ mit „Aufrichtig“ zusammen?",
- "sd": "Gaia Plate kämpft gegen ein LICHT-Monster, und „Aufrichtig“ wird von der Hand aktiviert.",
- "ad": "Gaia Plate halbiert die ATK des LICHT-Monsters zu Beginn der Schadensberechnung; „Aufrichtig“ addiert dann die ATK von Gaia Plate, und nach der Kette gilt die Halbierung von Gaia Plate erneut für die neue Summe. Nur dieser halbierte Wert wird verglichen (z. B. Sparkman 1600 -> 800 -> 3600 -> 1800)."
+ "a": "Gaia Plate halves the LIGHT monster's ATK at the start of damage calculation; Honest then adds Gaia Plate's ATK, and after the chain Gaia Plate's halving applies again to the new total. Only that halved value is compared (e.g. Sparkman 1600 -> 800 -> 3600 -> 1800)."
 },
 {
  "i": "i41w",
@@ -50818,10 +50047,7 @@ window.EDFAQ={
  "t": ["segoc", "damage-step"],
  "q": "If Absolute Zero attacks Shura and is destroyed, what happens next?",
  "s": "Absolute Zero battles Shura and is destroyed by battle.",
- "a": "Absolute Zero's mandatory effect and Shura's optional effect trigger in the same substep. Absolute Zero is Chain Link 1 and Shura is Chain Link 2. Shura resolves first to Special Summon a Blackwing, then Absolute Zero resolves and destroys other monsters.",
- "qd": "Wenn Absolute Zero Shura angreift und zerstört wird, was passiert dann?",
- "sd": "Absolute Zero kämpft gegen Shura und wird durch Kampf zerstört.",
- "ad": "Der verpflichtende Effekt von Absolute Zero und der optionale Effekt von Shura werden im selben Teilschritt ausgelöst. Absolute Zero ist Glied 1 und Shura Glied 2. Shura wird zuerst abgehandelt und beschwört ein Blackwing als Spezialbeschwörung, dann wird Absolute Zero abgehandelt und zerstört andere Monster."
+ "a": "Absolute Zero's mandatory effect and Shura's optional effect trigger in the same substep. Absolute Zero is Chain Link 1 and Shura is Chain Link 2. Shura resolves first to Special Summon a Blackwing, then Absolute Zero resolves and destroys other monsters."
 },
 {
  "i": "i41x",
@@ -50829,10 +50055,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Creature Swap Test Ape and then use Double Summon with another Test Ape, do any of the Test Ape effects miss timing?",
  "s": "Test Ape changes control via Creature Swap and later battles during the Battle Phase.",
- "a": "No. Effects that trigger from battle destruction do not miss timing, even if control changed earlier in the turn.",
- "qd": "Wenn ich „Versuchsaffe“ mit „Kreaturentausch“ tausche und dann „Doppelbeschwörung“ mit einem anderen „Versuchsaffe“ nutze, verpasst einer der Effekte von „Versuchsaffe“ den Zeitpunkt?",
- "sd": "„Versuchsaffe“ wechselt durch „Kreaturentausch“ den Beherrscher und kämpft später in der Battle Phase.",
- "ad": "Nein. Effekte, die durch Zerstörung durch Kampf ausgelöst werden, verpassen den Zeitpunkt nicht, auch wenn der Beherrscher früher im Spielzug gewechselt hat."
+ "a": "No. Effects that trigger from battle destruction do not miss timing, even if control changed earlier in the turn."
 },
 {
  "i": "i41y",
@@ -50840,10 +50063,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Lord British Space Fighter attack more than once with its first effect?",
  "s": "Lord British Space Fighter destroys a monster by battle and its effect to attack again applies.",
- "a": "Yes. \"It can attack again in a row\" allows repeated attacks until the condition is no longer met. Black Luster Soldier is different because it explicitly says \"once per turn.\"",
- "qd": "Kann „Raumjäger Lord British“ mit seinem ersten Effekt mehr als einmal angreifen?",
- "sd": "„Raumjäger Lord British“ zerstört ein Monster durch Kampf, und sein Effekt, erneut anzugreifen, gilt.",
- "ad": "Ja. „Er kann direkt hintereinander erneut angreifen“ erlaubt wiederholte Angriffe, bis die Bedingung nicht mehr erfüllt ist. Bei „Schwarz Glänzender Soldat“ ist es anders, weil dort ausdrücklich „einmal pro Spielzug“ steht."
+ "a": "Yes. \"It can attack again in a row\" allows repeated attacks until the condition is no longer met. Black Luster Soldier is different because it explicitly says \"once per turn.\""
 },
 {
  "i": "i41z",
@@ -50851,10 +50071,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Bottomless Trap Hole is activated on a Gemini monster and Super Double Summon is chained, does Bottomless still destroy it?",
  "s": "A Gemini monster is Summoned, Bottomless Trap Hole is activated, and Super Double Summon is chained.",
- "a": "Yes. Super Double Summon does not stop Bottomless from resolving. Bottomless checks the monster's ATK and will still destroy it if it is 1500 or more.",
- "qd": "Wenn „Bodenlose Fallgrube“ auf ein Zwillingsmonster aktiviert und „Super-Doppelbeschwörung“ gekettet wird, zerstört Bottomless es trotzdem?",
- "sd": "Ein Zwillingsmonster wird beschworen, „Bodenlose Fallgrube“ wird aktiviert, und „Super-Doppelbeschwörung“ wird gekettet.",
- "ad": "Ja. „Super-Doppelbeschwörung“ verhindert nicht, dass Bottomless abgehandelt wird. Bottomless prüft die ATK des Monsters und zerstört es trotzdem, wenn sie 1500 oder mehr betragen."
+ "a": "Yes. Super Double Summon does not stop Bottomless from resolving. Bottomless checks the monster's ATK and will still destroy it if it is 1500 or more."
 },
 {
  "i": "i420",
@@ -50862,10 +50079,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I draw many cards with Super Rejuvenation, do I still discard down to six cards in hand?",
  "s": "Super Rejuvenation resolves in the End Phase and you draw multiple cards.",
- "a": "Yes. Hand size is checked at the end of the turn, so you must discard down to six.",
- "qd": "Wenn ich mit „Superverjüngung“ viele Karten ziehe, werfe ich trotzdem auf sechs Handkarten ab?",
- "sd": "„Superverjüngung“ wird in der End Phase abgehandelt, und du ziehst mehrere Karten.",
- "ad": "Ja. Die Handgröße wird am Ende des Spielzugs geprüft, daher musst du auf sechs abwerfen."
+ "a": "Yes. Hand size is checked at the end of the turn, so you must discard down to six."
 },
 {
  "i": "i421",
@@ -50873,10 +50087,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent flips Royal Oppression to negate the Special Summon of Red-Eyes Darkness Metal Dragon, does REDMD's effect resolve?",
  "s": "REDMD is being Special Summoned and Royal Oppression is activated in the summon negation window.",
- "a": "No. The Summon is negated, so REDMD never hits the field and cannot activate its effect.",
- "qd": "Wenn mein Gegner „Unterdrückungsherrschaft“ aufdeckt, um die Spezialbeschwörung von „Rotäugiger finsterer Metalldrache“ zu annullieren, wird der Effekt von REDMD abgehandelt?",
- "sd": "REDMD wird als Spezialbeschwörung beschworen, und „Unterdrückungsherrschaft“ wird im Fenster für die Annullierung von Beschwörungen aktiviert.",
- "ad": "Nein. Die Beschwörung wird annulliert, daher erreicht REDMD nie das Feld und kann seinen Effekt nicht aktivieren."
+ "a": "No. The Summon is negated, so REDMD never hits the field and cannot activate its effect."
 },
 {
  "i": "i422",
@@ -50884,10 +50095,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is Lesser Fiend an Archfiend monster in Edison?",
  "s": "A player checks whether Lesser Fiend belongs to the Archfiend archetype.",
- "a": "Yes. Lesser Fiend is treated as an Archfiend monster.",
- "qd": "Ist „Geringerer Unterweltler“ in Edison ein Erzunterweltler-Monster?",
- "sd": "Ein Spieler prüft, ob „Geringerer Unterweltler“ zum Archetyp Erzunterweltler gehört.",
- "ad": "Ja. „Geringerer Unterweltler“ wird als Erzunterweltler-Monster behandelt."
+ "a": "Yes. Lesser Fiend is treated as an Archfiend monster."
 },
 {
  "i": "i423",
@@ -50895,10 +50103,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Trade-In is negated, do I still discard the monster as cost?",
  "s": "You activate Trade-In and your opponent responds with a negation.",
- "a": "Yes. Costs are paid on activation, before your opponent can respond, so the discard still happens even if Trade-In is negated.",
- "qd": "Wenn „Inzahlungnahme“ annulliert wird, werfe ich das Monster trotzdem als Kosten ab?",
- "sd": "Du aktivierst „Inzahlungnahme“, und dein Gegner antwortet mit einer Annullierung.",
- "ad": "Ja. Kosten werden bei der Aktivierung bezahlt, bevor dein Gegner antworten kann, daher findet das Abwerfen trotzdem statt, auch wenn „Inzahlungnahme“ annulliert wird."
+ "a": "Yes. Costs are paid on activation, before your opponent can respond, so the discard still happens even if Trade-In is negated."
 },
 {
  "i": "i424",
@@ -50906,10 +50111,7 @@ window.EDFAQ={
  "t": ["damage-step", "gemini"],
  "q": "Does Gemini Soldier's effect activate in the Damage Step, and if so, when?",
  "s": "Gemini Soldier battles a monster during the Battle Phase.",
- "a": "Yes. Once Gemini Summoned, Gemini Soldier's Summon effect activates after damage calculation (Damage Step substep 5) of a battle it was in.",
- "qd": "Wird der Effekt von „Zwillingssoldat“ im Damage Step aktiviert, und wenn ja, wann?",
- "sd": "„Zwillingssoldat“ kämpft in der Battle Phase gegen ein Monster.",
- "ad": "Ja. Sobald er als Zwillingsbeschwörung beschworen ist, wird der Effekt von „Zwillingssoldat“ nach der Schadensberechnung (Teilschritt 5 des Damage Step) eines Kampfes aktiviert, an dem er beteiligt war."
+ "a": "Yes. Once Gemini Summoned, Gemini Soldier's Summon effect activates after damage calculation (Damage Step substep 5) of a battle it was in."
 },
 {
  "i": "i425",
@@ -50917,10 +50119,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Consecrated Light be Tributed to Summon Caius in Edison?",
  "s": "Consecrated Light is on the field and you attempt to Tribute Summon Caius.",
- "a": "Yes. In Edison, you can Tribute Consecrated Light to Summon Caius (as ruled at SJC Edison).",
- "qd": "Kann „Gesegnetes Licht“ in Edison als Tribut angeboten werden, um Caius zu beschwören?",
- "sd": "„Gesegnetes Licht“ ist auf dem Feld, und du versuchst, Caius als Tributbeschwörung zu beschwören.",
- "ad": "Ja. In Edison kannst du „Gesegnetes Licht“ als Tribut anbieten, um Caius zu beschwören (so entschieden auf dem SJC Edison)."
+ "a": "Yes. In Edison, you can Tribute Consecrated Light to Summon Caius (as ruled at SJC Edison)."
 },
 {
  "i": "i426",
@@ -50928,10 +50127,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Black Whirlwind resolve if Torrential Tribute is chained to the Summon?",
  "s": "You Normal Summon a Blackwing with Black Whirlwind face-up, and Torrential Tribute is activated.",
- "a": "No. If the Summoned monster is no longer face-up on the field when Whirlwind resolves, it cannot check ATK, so Whirlwind does not resolve.",
- "qd": "Wird „Schwarzer Wirbelwind“ abgehandelt, wenn „Reißender Tribut“ an die Beschwörung gekettet wird?",
- "sd": "Du beschwörst ein Blackwing als Normalbeschwörung, während „Schwarzer Wirbelwind“ offen liegt, und „Reißender Tribut“ wird aktiviert.",
- "ad": "Nein. Ist das beschworene Monster beim Abhandeln von Whirlwind nicht mehr offen auf dem Feld, kann es die ATK nicht prüfen, daher wird Whirlwind nicht abgehandelt."
+ "a": "No. If the Summoned monster is no longer face-up on the field when Whirlwind resolves, it cannot check ATK, so Whirlwind does not resolve."
 },
 {
  "i": "i427",
@@ -50939,10 +50135,7 @@ window.EDFAQ={
  "t": ["segoc", "damage-step"],
  "q": "If Goyo Guardian destroys Colossal Fighter by battle, who gets Colossal Fighter?",
  "s": "Goyo Guardian and the opponent's Colossal Fighter battle; Colossal Fighter is destroyed and sent to the GY.",
- "a": "It depends on whose turn it is. Both optional effects activate in substep 7 and the turn player's goes on first. If Goyo's controller is the turn player, Goyo is CL1 and Colossal CL2: Colossal resolves first and can revive itself. If it is Colossal's controller's turn, Colossal is CL1 and Goyo CL2, so Goyo takes it.",
- "qd": "Wenn „Goyowächter“ „Kolossaler Kämpfer“ durch Kampf zerstört, wer erhält „Kolossaler Kämpfer“?",
- "sd": "„Goyowächter“ und der „Kolossaler Kämpfer“ des Gegners kämpfen; „Kolossaler Kämpfer“ wird zerstört und auf den Friedhof gelegt.",
- "ad": "Das hängt davon ab, wer am Zug ist. Beide optionalen Effekte werden in Teilschritt 7 aktiviert, und der des Spielers am Zug kommt zuerst. Ist der Beherrscher von Goyo am Zug, ist Goyo Glied 1 und Colossal Glied 2: Colossal wird zuerst abgehandelt und kann sich selbst wiederbeleben. Ist der Beherrscher von Colossal am Zug, ist Colossal Glied 1 und Goyo Glied 2, daher übernimmt Goyo ihn."
+ "a": "It depends on whose turn it is. Both optional effects activate in substep 7 and the turn player's goes on first. If Goyo's controller is the turn player, Goyo is CL1 and Colossal CL2: Colossal resolves first and can revive itself. If it is Colossal's controller's turn, Colossal is CL1 and Goyo CL2, so Goyo takes it."
 },
 {
  "i": "i428",
@@ -50950,10 +50143,7 @@ window.EDFAQ={
  "t": [],
  "q": "If two Gladiator Beasts battled, do their tag-out effects chain together?",
  "s": "Multiple Gladiator Beasts battle and reach the end of the Battle Phase.",
- "a": "No. Effects that activate at the end of a phase resolve in separate chains, so Gladiator Beast tag-out effects do not chain to each other.",
- "qd": "Wenn zwei Gladiatorungeheuer gekämpft haben, werden ihre Auswechsel-Effekte zusammen gekettet?",
- "sd": "Mehrere Gladiatorungeheuer kämpfen und erreichen das Ende der Battle Phase.",
- "ad": "Nein. Effekte, die am Ende einer Phase aktiviert werden, werden in getrennten Ketten abgehandelt, daher werden die Auswechsel-Effekte von Gladiatorungeheuern nicht aneinander gekettet."
+ "a": "No. Effects that activate at the end of a phase resolve in separate chains, so Gladiator Beast tag-out effects do not chain to each other."
 },
 {
  "i": "i429",
@@ -50961,10 +50151,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Royal Tribute require revealing hands in Edison, especially online?",
  "s": "Royal Tribute is activated in an online Edison match.",
- "a": "Officially, Royal Tribute requires hand verification, so hands are revealed. However, some online platforms (like Dueling Book ladder policy) do not require revealing; in paper Edison events, you should reveal.",
- "qd": "Verlangt „Königlicher Tribut“ in Edison das Offenlegen der Hände, besonders online?",
- "sd": "„Königlicher Tribut“ wird in einem Online-Edison-Match aktiviert.",
- "ad": "Offiziell verlangt „Königlicher Tribut“ eine Prüfung der Hand, daher werden die Hände offengelegt. Manche Online-Plattformen (wie die Ladder-Regeln von Dueling Book) verlangen das Offenlegen jedoch nicht; bei Edison-Turnieren am Tisch solltest du offenlegen."
+ "a": "Officially, Royal Tribute requires hand verification, so hands are revealed. However, some online platforms (like Dueling Book ladder policy) do not require revealing; in paper Edison events, you should reveal."
 },
 {
  "i": "i42a",
@@ -50972,10 +50159,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Prohibition prevent Blackwings from using Kalut?",
  "s": "Prohibition is activated and names Blackwing - Kalut the Moon Shadow.",
- "a": "Yes. The named card cannot be activated or used while Prohibition remains face-up.",
- "qd": "Kann „Verbot“ verhindern, dass Blackwings Kalut nutzen?",
- "sd": "„Verbot“ wird aktiviert und nennt „Schwarzflügel - Kalut der Mondschatten“.",
- "ad": "Ja. Die genannte Karte kann nicht aktiviert oder eingesetzt werden, solange „Verbot“ offen liegt."
+ "a": "Yes. The named card cannot be activated or used while Prohibition remains face-up."
 },
 {
  "i": "i42c",
@@ -50983,10 +50167,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Dragon be chained to Judgment Dragon's effect under Skill Drain?",
  "s": "Skill Drain is active and Judgment Dragon activates its destruction effect.",
- "a": "Yes. Stardust Dragon can activate because it Tributes itself as a cost; it negates the activation and destroys Judgment Dragon.",
- "qd": "Kann „Sternenstaubdrache“ unter „Kräfte rauben“ an den Effekt von „Urteilsdrache“ gekettet werden?",
- "sd": "„Kräfte rauben“ ist aktiv, und „Urteilsdrache“ aktiviert seinen Zerstörungseffekt.",
- "ad": "Ja. „Sternenstaubdrache“ kann aktiviert werden, weil er sich als Kosten selbst als Tribut anbietet; er annulliert die Aktivierung und zerstört „Urteilsdrache“."
+ "a": "Yes. Stardust Dragon can activate because it Tributes itself as a cost; it negates the activation and destroys Judgment Dragon."
 },
 {
  "i": "i42d",
@@ -50994,10 +50175,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does The White Stone of Legend still activate if there are no Blue-Eyes White Dragons left to add?",
  "s": "The White Stone of Legend is sent to the GY while all Blue-Eyes are already known.",
- "a": "Yes. The effect still activates and resolves as a fail-to-find.",
- "qd": "Wird „Der weiße Stein der Legende“ trotzdem aktiviert, wenn keine „Blauäugiger w. Drache“ mehr zum Hinzufügen übrig sind?",
- "sd": "„Der weiße Stein der Legende“ wird auf den Friedhof gelegt, während alle Blue-Eyes bereits bekannt sind.",
- "ad": "Ja. Der Effekt wird trotzdem aktiviert und ohne Fund abgehandelt."
+ "a": "Yes. The effect still activates and resolves as a fail-to-find."
 },
 {
  "i": "i42e",
@@ -51005,10 +50183,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate My Body as a Shield in response to Deck Devastation Virus destroying a set monster?",
  "s": "Deck Devastation Virus resolves and would destroy a face-down monster you control.",
- "a": "No. My Body as a Shield cannot be activated for a set monster in this situation.",
- "qd": "Kann ich „Mein Körper als Schutzschild“ als Antwort darauf aktivieren, dass „Deckverwüstungsvirus“ ein gesetztes Monster zerstört?",
- "sd": "„Deckverwüstungsvirus“ wird abgehandelt und würde ein verdecktes Monster zerstören, das du kontrollierst.",
- "ad": "Nein. „Mein Körper als Schutzschild“ kann in dieser Situation nicht für ein gesetztes Monster aktiviert werden."
+ "a": "No. My Body as a Shield cannot be activated for a set monster in this situation."
 },
 {
  "i": "i42f",
@@ -51016,10 +50191,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Shura destroys Absolute Zero, can Stardust Dragon negate Absolute Zero's effect?",
  "s": "Shura destroys Absolute Zero by battle and both effects trigger in the same chain.",
- "a": "No. Absolute Zero's mandatory effect is Chain Link 1 and Shura's optional effect can be Chain Link 2, which chain-blocks Stardust from responding to Absolute Zero.",
- "qd": "Wenn Shura Absolute Zero zerstört, kann „Sternenstaubdrache“ den Effekt von Absolute Zero annullieren?",
- "sd": "Shura zerstört Absolute Zero durch Kampf, und beide Effekte werden in derselben Kette ausgelöst.",
- "ad": "Nein. Der verpflichtende Effekt von Absolute Zero ist Glied 1, und der optionale Effekt von Shura kann Glied 2 sein, was Stardust per Kettenblockade daran hindert, auf Absolute Zero zu antworten."
+ "a": "No. Absolute Zero's mandatory effect is Chain Link 1 and Shura's optional effect can be Chain Link 2, which chain-blocks Stardust from responding to Absolute Zero."
 },
 {
  "i": "i42g",
@@ -51027,10 +50199,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Kaiser Colosseum is active, can a monster removed by Doom Lord return to the field?",
  "s": "Kaiser Colosseum is face-up and Doom Lord has banished an opponent's monster.",
- "a": "No. Returning the banished monster would violate Kaiser Colosseum's restriction, so it cannot be Special Summoned back.",
- "qd": "Wenn „Kolosseum des Kaisers“ aktiv ist, kann ein durch Doom Lord entferntes Monster aufs Feld zurückkehren?",
- "sd": "„Kolosseum des Kaisers“ liegt offen, und Doom Lord hat ein Monster des Gegners verbannt.",
- "ad": "Nein. Die Rückkehr des verbannten Monsters würde gegen die Einschränkung von „Kolosseum des Kaisers“ verstoßen, daher kann es nicht zurück als Spezialbeschwörung beschworen werden."
+ "a": "No. Returning the banished monster would violate Kaiser Colosseum's restriction, so it cannot be Special Summoned back."
 },
 {
  "i": "i42h",
@@ -51038,10 +50207,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Shura's effect activate if it attacks Reflect Bounder?",
  "s": "Shura attacks an Attack Position Reflect Bounder, which inflicts damage and then destroys itself after damage calculation.",
- "a": "No. Reflect Bounder is destroyed by its own effect after damage calculation, not by battle, so Shura's effect does not activate.",
- "qd": "Wird der Effekt von Shura aktiviert, wenn er „Reflektor-Lump“ angreift?",
- "sd": "Shura greift einen „Reflektor-Lump“ in Angriffsposition an, der Schaden zufügt und sich dann nach der Schadensberechnung selbst zerstört.",
- "ad": "Nein. „Reflektor-Lump“ wird nach der Schadensberechnung durch seinen eigenen Effekt zerstört, nicht durch Kampf, daher wird der Effekt von Shura nicht aktiviert."
+ "a": "No. Reflect Bounder is destroyed by its own effect after damage calculation, not by battle, so Shura's effect does not activate."
 },
 {
  "i": "i42i",
@@ -51049,10 +50215,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Burial from a Different Dimension targets multiple banished monsters and one is removed before resolution, does Burial still resolve?",
  "s": "Burial from a Different Dimension targets multiple banished monsters and one is removed by a chain.",
- "a": "Yes. Burial resolves as much as possible and returns the remaining targets. It does not require all targets to remain to resolve.",
- "qd": "Wenn „Begräbnis aus einer anderen Dimension“ mehrere verbannte Monster als Ziel wählt und eines vor dem Abhandeln entfernt wird, wird Burial trotzdem abgehandelt?",
- "sd": "„Begräbnis aus einer anderen Dimension“ wählt mehrere verbannte Monster als Ziel, und eines wird durch eine Kette entfernt.",
- "ad": "Ja. Burial wird so weit wie möglich abgehandelt und gibt die übrigen Ziele zurück. Es verlangt nicht, dass alle Ziele zum Abhandeln bleiben."
+ "a": "Yes. Burial resolves as much as possible and returns the remaining targets. It does not require all targets to remain to resolve."
 },
 {
  "i": "i42j",
@@ -51060,10 +50223,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Swap Frog's extra Normal Summon allow a Normal Set of a Frog monster?",
  "s": "Swap Frog grants an additional Normal Summon of a Frog monster.",
- "a": "No. The extra Normal Summon does not include Normal Sets unless the effect explicitly says \"Normal Summon/Set.\"",
- "qd": "Erlaubt die zusätzliche Normalbeschwörung von „Austauschfrosch“ ein normales Setzen eines Frosch-Monsters?",
- "sd": "„Austauschfrosch“ gewährt eine zusätzliche Normalbeschwörung eines Frosch-Monsters.",
- "ad": "Nein. Die zusätzliche Normalbeschwörung umfasst kein normales Setzen, außer der Effekt sagt ausdrücklich „Normalbeschwörung/Setzen“."
+ "a": "No. The extra Normal Summon does not include Normal Sets unless the effect explicitly says \"Normal Summon/Set.\""
 },
 {
  "i": "i42k",
@@ -51071,10 +50231,7 @@ window.EDFAQ={
  "t": [],
  "q": "Are Synchro monsters limited in Edison?",
  "s": "You are building an Extra Deck for Edison format.",
- "a": "Only certain Synchros are limited (Goyo Guardian, Black Rose Dragon, and Brionac). Most others can be played at up to three copies.",
- "qd": "Sind Synchromonster in Edison limitiert?",
- "sd": "Du stellst ein Extra Deck für das Edison-Format zusammen.",
- "ad": "Nur bestimmte Synchros sind limitiert („Goyowächter“, „Schwarzer Rosendrache“ und Brionac). Die meisten anderen können mit bis zu drei Exemplaren gespielt werden."
+ "a": "Only certain Synchros are limited (Goyo Guardian, Black Rose Dragon, and Brionac). Most others can be played at up to three copies."
 },
 {
  "i": "i42l",
@@ -51082,10 +50239,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Dragon negate Blaze Accelerator?",
  "s": "Blaze Accelerator is face-up and its effect to send a Pyro to destroy a card is activated.",
- "a": "Stardust cannot negate the activation of Blaze Accelerator itself, but it can negate the activation of its effect and destroy it.",
- "qd": "Kann „Sternenstaubdrache“ „Glutbeschleuniger“ annullieren?",
- "sd": "„Glutbeschleuniger“ liegt offen, und sein Effekt, einen Pyro zu legen, um eine Karte zu zerstören, wird aktiviert.",
- "ad": "Stardust kann die Aktivierung von „Glutbeschleuniger“ selbst nicht annullieren, aber er kann die Aktivierung seines Effekts annullieren und ihn zerstören."
+ "a": "Stardust cannot negate the activation of Blaze Accelerator itself, but it can negate the activation of its effect and destroy it."
 },
 {
  "i": "i42m",
@@ -51093,10 +50247,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I draw a small monster under Deck Devastation Virus, can I chain Raigeki Break before it is destroyed?",
  "s": "Deck Devastation Virus is resolving and you draw a monster with 1500 or less ATK.",
- "a": "No. The monster is destroyed immediately upon being drawn, before you can activate any effects.",
- "qd": "Wenn ich unter „Deckverwüstungsvirus“ ein kleines Monster ziehe, kann ich „Raigeki-Brecher“ ketten, bevor es zerstört wird?",
- "sd": "„Deckverwüstungsvirus“ wird abgehandelt, und du ziehst ein Monster mit 1500 oder weniger ATK.",
- "ad": "Nein. Das Monster wird sofort beim Ziehen zerstört, bevor du Effekte aktivieren kannst."
+ "a": "No. The monster is destroyed immediately upon being drawn, before you can activate any effects."
 },
 {
  "i": "i42o",
@@ -51104,10 +50255,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Dark Armed Dragon be Special Summoned by The Dark Creator or Red-Eyes Darkness Metal Dragon if it was properly Summoned first?",
  "s": "Dark Armed Dragon is in the GY after being properly Special Summoned earlier.",
- "a": "No. Dark Armed Dragon must be Special Summoned by its own condition and cannot be revived by other effects. Chaos Sorcerer can be revived by The Dark Creator because its text allows it.",
- "qd": "Kann „Finsterer bewaffneter Drache“ durch „Der finstere Schöpfer“ oder „Rotäugiger finsterer Metalldrache“ als Spezialbeschwörung beschworen werden, wenn er zuerst ordnungsgemäß beschworen wurde?",
- "sd": "„Finsterer bewaffneter Drache“ liegt im Friedhof, nachdem er früher ordnungsgemäß als Spezialbeschwörung beschworen wurde.",
- "ad": "Nein. „Finsterer bewaffneter Drache“ muss durch seine eigene Bedingung als Spezialbeschwörung beschworen werden und kann nicht durch andere Effekte wiederbelebt werden. „Chaos Hexer“ kann durch „Der finstere Schöpfer“ wiederbelebt werden, weil sein Text es erlaubt."
+ "a": "No. Dark Armed Dragon must be Special Summoned by its own condition and cannot be revived by other effects. Chaos Sorcerer can be revived by The Dark Creator because its text allows it."
 },
 {
  "i": "i42p",
@@ -51115,10 +50263,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Koa'ki Meiru Drago prevent Super-Nimble Mega Hamster from Special Summoning Ryko face-down?",
  "s": "Super-Nimble Mega Hamster resolves to Special Summon a monster from the Deck while Koa'ki Meiru Drago is face-up.",
- "a": "Yes. Hamster reveals the monster it will Special Summon, so if it is a LIGHT or DARK monster, Koa'ki Meiru Drago prevents the Summon even if it would be face-down.",
- "qd": "Verhindert „Drache von Koa'ki Meiru“, dass „Superflinker Megahamster“ Ryko verdeckt als Spezialbeschwörung beschwört?",
- "sd": "„Superflinker Megahamster“ wird abgehandelt, um ein Monster aus dem Deck als Spezialbeschwörung zu beschwören, während „Drache von Koa'ki Meiru“ offen liegt.",
- "ad": "Ja. Hamster legt das Monster offen, das er als Spezialbeschwörung beschwören wird, daher verhindert „Drache von Koa'ki Meiru“ die Beschwörung, wenn es ein LICHT- oder FINSTERNIS-Monster ist, auch wenn es verdeckt wäre."
+ "a": "Yes. Hamster reveals the monster it will Special Summon, so if it is a LIGHT or DARK monster, Koa'ki Meiru Drago prevents the Summon even if it would be face-down."
 },
 {
  "i": "i42q",
@@ -51126,10 +50271,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Wild Fire be activated if I only control a set Blaze Accelerator?",
  "s": "You control a set Blaze Accelerator and want to activate Wild Fire.",
- "a": "No. Wild Fire requires a face-up Blaze Accelerator to destroy.",
- "qd": "Kann „Wildes Feuer“ aktiviert werden, wenn ich nur einen gesetzten „Glutbeschleuniger“ kontrolliere?",
- "sd": "Du kontrollierst einen gesetzten „Glutbeschleuniger“ und willst „Wildes Feuer“ aktivieren.",
- "ad": "Nein. „Wildes Feuer“ braucht einen offenen „Glutbeschleuniger“ zum Zerstören."
+ "a": "No. Wild Fire requires a face-up Blaze Accelerator to destroy."
 },
 {
  "i": "i42r",
@@ -51137,10 +50279,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon negates a once-per-turn effect, can that same effect be activated again that turn?",
  "s": "Light and Darkness Dragon negates the activation of a once-per-turn monster effect.",
- "a": "No for soft once-per-turn effects like Gale or D.D. Scout Plane. You only get another attempt if the card says its activation is once per turn and the activation was negated. If it says you can only use the effect once per turn, you cannot use it again.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ einen einmal-pro-Spielzug-Effekt annulliert, kann derselbe Effekt in diesem Spielzug erneut aktiviert werden?",
- "sd": "„Drache des Lichts und der Finsternis“ annulliert die Aktivierung eines einmal-pro-Spielzug-Monstereffekts.",
- "ad": "Nein, bei „weichen“ einmal-pro-Spielzug-Effekten wie Gale oder „D.D. Spähflugzeug“. Du bekommst nur dann einen weiteren Versuch, wenn auf der Karte steht, dass ihre Aktivierung einmal pro Spielzug erfolgt, und die Aktivierung annulliert wurde. Steht dort, dass du den Effekt nur einmal pro Spielzug verwenden kannst, kannst du ihn nicht erneut verwenden."
+ "a": "No for soft once-per-turn effects like Gale or D.D. Scout Plane. You only get another attempt if the card says its activation is once per turn and the activation was negated. If it says you can only use the effect once per turn, you cannot use it again."
 },
 {
  "i": "i42s",
@@ -51148,10 +50287,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Dupe Frog miss timing if it is sent to the GY by Dark End Dragon?",
  "s": "Dark End Dragon sends Dupe Frog to the GY.",
- "a": "No. Dupe Frog's trigger does not miss timing in this case.",
- "qd": "Verpasst „Täuschungsfrosch“ den Zeitpunkt, wenn er durch „Finsternis End-Drache“ auf den Friedhof gelegt wird?",
- "sd": "„Finsternis End-Drache“ legt „Täuschungsfrosch“ auf den Friedhof.",
- "ad": "Nein. Der Trigger von „Täuschungsfrosch“ verpasst in diesem Fall nicht den Zeitpunkt."
+ "a": "No. Dupe Frog's trigger does not miss timing in this case."
 },
 {
  "i": "i42t",
@@ -51159,10 +50295,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Future Fusion is set to Summon Five-Headed Dragon but Vanity's Fiend is on the field when the Summon would occur, does the monster still Summon?",
  "s": "Future Fusion was activated and its Standby Phase Summon is about to occur while Vanity's Fiend is face-up.",
- "a": "No. The Fusion Monster cannot be Special Summoned while Vanity's Fiend is on the field, so Future Fusion remains face-up without Summoning it.",
- "qd": "Wenn mit „Zukunftsfusion“ „Fünfköpfiger Drache“ beschworen werden soll, aber „Einbildungsunterweltler“ im Moment der Beschwörung auf dem Spielfeld liegt, wird das Monster trotzdem beschworen?",
- "sd": "„Zukunftsfusion“ wurde aktiviert, und die Beschwörung in der Standby Phase steht an, während „Einbildungsunterweltler“ offen liegt.",
- "ad": "Nein. Das Fusionsmonster kann nicht als Spezialbeschwörung beschworen werden, solange „Einbildungsunterweltler“ auf dem Spielfeld liegt, daher bleibt „Zukunftsfusion“ offen liegen, ohne es zu beschwören."
+ "a": "No. The Fusion Monster cannot be Special Summoned while Vanity's Fiend is on the field, so Future Fusion remains face-up without Summoning it."
 },
 {
  "i": "i42u",
@@ -51170,10 +50303,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Doomcaliber Knight negate Jinzo - Returner in the End Phase?",
  "s": "Jinzo - Returner's trigger effect to Summon Jinzo would activate.",
- "a": "Yes. Doomcaliber Knight can negate Jinzo - Returner's trigger to Summon Jinzo. However, Jinzo being destroyed by Returner's End Phase effect does not start a chain, so that part cannot be negated.",
- "qd": "Kann „Schädelsuchender Ritter“ „Jinzo - Rückholer“ in der End Phase annullieren?",
- "sd": "Der Triggereffekt von „Jinzo - Rückholer“ zur Beschwörung von Jinzo würde aktiviert werden.",
- "ad": "Ja. „Schädelsuchender Ritter“ kann den Trigger von „Jinzo - Rückholer“ zur Beschwörung von Jinzo annullieren. Dass Jinzo durch den End-Phase-Effekt von Returner zerstört wird, startet jedoch keine Kette, daher kann dieser Teil nicht annulliert werden."
+ "a": "Yes. Doomcaliber Knight can negate Jinzo - Returner's trigger to Summon Jinzo. However, Jinzo being destroyed by Returner's End Phase effect does not start a chain, so that part cannot be negated."
 },
 {
  "i": "i42v",
@@ -51181,10 +50311,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Elemental HERO Absolute Zero trigger when it is equipped by Destiny HERO - Plasma, and when Plasma is destroyed?",
  "s": "Absolute Zero is equipped to Destiny HERO - Plasma.",
- "a": "It does not trigger when it becomes an Equip Card, but it will trigger when it leaves the field (for example, if Plasma is destroyed and Absolute Zero is sent to the GY).",
- "qd": "Wird „Elementar-HELD Absoluter Nullpunkt“ getriggert, wenn er von „Schicksals-HELD - Plasma“ ausgerüstet wird und wenn Plasma zerstört wird?",
- "sd": "Absolute Zero wird an „Schicksals-HELD - Plasma“ ausgerüstet.",
- "ad": "Er wird nicht getriggert, wenn er zu einer Ausrüstungskarte wird, aber er wird getriggert, wenn er das Spielfeld verlässt (zum Beispiel, wenn Plasma zerstört wird und Absolute Zero auf den Friedhof gelegt wird)."
+ "a": "It does not trigger when it becomes an Equip Card, but it will trigger when it leaves the field (for example, if Plasma is destroyed and Absolute Zero is sent to the GY)."
 },
 {
  "i": "i42w",
@@ -51192,10 +50319,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why does Salvage resolve if a target is removed by D.D. Crow but Pot of Avarice does not?",
  "s": "A card like D.D. Crow removes one of the targets before resolution.",
- "a": "In Edison, the rulings distinguish the two. Salvage resolves as long as at least one target remains, while Pot of Avarice requires all 5 targets to remain. This was a ruling/wording distinction in pre-PSCT eras.",
- "qd": "Warum wird „Reparieren“ abgehandelt, wenn ein Ziel durch „D.D. Krähe“ entfernt wird, „Topf der Trägheit“ aber nicht?",
- "sd": "Eine Karte wie „D.D. Krähe“ entfernt eines der Ziele vor der Abhandlung.",
- "ad": "In Edison unterscheiden die Rulings die beiden. „Reparieren“ wird abgehandelt, solange mindestens ein Ziel übrig bleibt, während „Topf der Trägheit“ verlangt, dass alle 5 Ziele übrig bleiben. Das war eine Unterscheidung in Rulings/Wortlaut in den Zeiten vor PSCT."
+ "a": "In Edison, the rulings distinguish the two. Salvage resolves as long as at least one target remains, while Pot of Avarice requires all 5 targets to remain. This was a ruling/wording distinction in pre-PSCT eras."
 },
 {
  "i": "i42x",
@@ -51203,10 +50327,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can King of the Swamp substitute for a material when using Dragon's Mirror?",
  "s": "Dragon's Mirror is used to Fusion Summon a Dragon Fusion Monster.",
- "a": "Yes, but only for a specifically named Fusion Material. It cannot replace generic requirements like \"2 Dragon-Type monsters.\"",
- "qd": "Kann „König des Sumpfes“ bei Verwendung von „Spiegel des Drachen“ als Ersatz für ein Material dienen?",
- "sd": "„Spiegel des Drachen“ wird verwendet, um ein Drachen-Fusionsmonster als Fusionsbeschwörung zu beschwören.",
- "ad": "Ja, aber nur für ein namentlich genanntes Fusionsmaterial. Allgemeine Anforderungen wie „2 Monster vom Typ Drache“ kann es nicht ersetzen."
+ "a": "Yes, but only for a specifically named Fusion Material. It cannot replace generic requirements like \"2 Dragon-Type monsters.\""
 },
 {
  "i": "i42y",
@@ -51214,10 +50335,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Phoenixian Cluster Amaryllis be Special Summoned by other effects (Call of the Haunted, Return from the Different Dimension) after being Summoned by its own effect?",
  "s": "Phoenixian Cluster Amaryllis was Special Summoned by its own effect and is now in the GY or banished.",
- "a": "No. Its PSCT says it cannot be Special Summoned except by its own effect or by Phoenixian Seed, so Call of the Haunted or Return from the Different Dimension cannot Summon it.",
- "qd": "Kann „Phönixianische Büschelamaryllis“ durch andere Effekte („Ruf der Gejagten“, „Rückkehr aus der anderen Dimension“) als Spezialbeschwörung beschworen werden, nachdem es durch seinen eigenen Effekt beschworen wurde?",
- "sd": "„Phönixianische Büschelamaryllis“ wurde durch seinen eigenen Effekt als Spezialbeschwörung beschworen und liegt jetzt im Friedhof oder ist verbannt.",
- "ad": "Nein. Laut PSCT kann es nur durch seinen eigenen Effekt oder durch „Phönixianischer Samen“ als Spezialbeschwörung beschworen werden, daher können „Ruf der Gejagten“ oder „Rückkehr aus der anderen Dimension“ es nicht beschwören."
+ "a": "No. Its PSCT says it cannot be Special Summoned except by its own effect or by Phoenixian Seed, so Call of the Haunted or Return from the Different Dimension cannot Summon it."
 },
 {
  "i": "i42z",
@@ -51225,10 +50343,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why do monsters revived by Debris Dragon or Fire Ant Ascator still trigger in the GY but not on the field?",
  "s": "A monster is Special Summoned by Debris Dragon or Fire Ant Ascator with its effects negated.",
- "a": "Their effects are negated only while they are on the field. Effects that activate in the GY (like Dandylion) can still activate. On-field effects that activate and tribute as a cost (like Armed Dragon LV5 or Lonefire Blossom) are still negated because those effects activated on the field.",
- "qd": "Warum werden durch „Trümmerdrache“ oder „Feuerameise Ascator“ wiederbelebte Monster im Friedhof noch getriggert, aber nicht auf dem Spielfeld?",
- "sd": "Ein Monster wird durch „Trümmerdrache“ oder „Feuerameise Ascator“ mit annullierten Effekten als Spezialbeschwörung beschworen.",
- "ad": "Ihre Effekte sind nur annulliert, solange sie auf dem Spielfeld liegen. Effekte, die im Friedhof aktiviert werden (wie „Löwenzahn-Löwe“), können weiterhin aktiviert werden. Effekte auf dem Spielfeld, die aktiviert werden und als Kosten das Monster selbst als Tribut anbieten (wie „Bewaffneter Drache LV5“ oder „Einzelfeuerblüte“), sind weiterhin annulliert, weil diese Effekte auf dem Spielfeld aktiviert wurden."
+ "a": "Their effects are negated only while they are on the field. Effects that activate in the GY (like Dandylion) can still activate. On-field effects that activate and tribute as a cost (like Armed Dragon LV5 or Lonefire Blossom) are still negated because those effects activated on the field."
 },
 {
  "i": "i430",
@@ -51236,10 +50351,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Gemini Spark targeting a set Mystical Space Typhoon and it chains, do I still destroy it and draw?",
  "s": "Gemini Spark targets a set Spell/Trap and that card chains in response.",
- "a": "Yes. Activated Spell/Traps stay on the field until the chain resolves, so Gemini Spark still destroys it and you draw a card.",
- "qd": "Wenn ich „Zwillingsfunke“ aktiviere und dabei ein gesetztes „Mystischer Raum-Taifun“ als Ziel wähle und es als Kette aktiviert wird, zerstöre ich es dann trotzdem und ziehe?",
- "sd": "„Zwillingsfunke“ wählt eine gesetzte Zauber-/Fallenkarte als Ziel, und diese Karte wird als Antwort in einer Kette aktiviert.",
- "ad": "Ja. Aktivierte Zauber-/Fallenkarten bleiben auf dem Spielfeld, bis die Kette abgehandelt ist, daher zerstört „Zwillingsfunke“ sie trotzdem und du ziehst eine Karte."
+ "a": "Yes. Activated Spell/Traps stay on the field until the chain resolves, so Gemini Spark still destroys it and you draw a card."
 },
 {
  "i": "i431",
@@ -51247,10 +50359,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Torrential Tribute on the Summon of Alien Dog from its effect?",
  "s": "Alien Dog is Special Summoned by its own effect and its on-summon effect would add A-Counters.",
- "a": "Yes, as long as the Summon was the last thing to happen. The A-Counter placement is a trigger that occurs in the Summon response window, so Torrential can be chained.",
- "qd": "Kann ich „Reißender Tribut“ auf die Beschwörung von „Außerirdischer Hund“ durch seinen eigenen Effekt aktivieren?",
- "sd": "„Außerirdischer Hund“ wird durch seinen eigenen Effekt als Spezialbeschwörung beschworen, und sein Beschwörungseffekt würde A-Zählmarken legen.",
- "ad": "Ja, solange die Beschwörung das Letzte war, was passiert ist. Das Legen der A-Zählmarken ist ein Trigger, der im Antwortfenster der Beschwörung auftritt, daher kann Torrential als Kette aktiviert werden."
+ "a": "Yes, as long as the Summon was the last thing to happen. The A-Counter placement is a trigger that occurs in the Summon response window, so Torrential can be chained."
 },
 {
  "i": "i432",
@@ -51258,10 +50367,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Armor Master is Summoned by Vayu and then flipped face-down by Book of Moon, does it regain its effect when flipped face-up?",
  "s": "Armor Master is flipped face-down by Book of Moon after being Synchro Summoned.",
- "a": "Yes. When flipped face-up, it will have its effects again.",
- "qd": "Wenn Armor Master mit Vayu beschworen und dann durch „Buch des Mondes“ verdeckt gedreht wird, erhält es seinen Effekt zurück, wenn es aufgedeckt wird?",
- "sd": "Armor Master wird nach seiner Synchrobeschwörung durch „Buch des Mondes“ verdeckt gedreht.",
- "ad": "Ja. Wenn es aufgedeckt wird, hat es seine Effekte wieder."
+ "a": "Yes. When flipped face-up, it will have its effects again."
 },
 {
  "i": "i433",
@@ -51269,10 +50375,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Armory Arm equips a monster and both monsters with 2800 ATK are destroyed in battle, does Armory Arm's burn effect apply?",
  "s": "Two monsters with equal ATK battle and are both destroyed while Armory Arm is equipped.",
- "a": "No. Armory Arm must remain on the field to apply its damage effect.",
- "qd": "Wenn „Waffe aus der Waffenkammer“ ein Monster ausrüstet und beide Monster mit 2800 ATK durch Kampf zerstört werden, wird der Schadenseffekt von „Waffe aus der Waffenkammer“ angewendet?",
- "sd": "Zwei Monster mit gleicher ATK kämpfen und werden beide zerstört, während „Waffe aus der Waffenkammer“ ausgerüstet ist.",
- "ad": "Nein. „Waffe aus der Waffenkammer“ muss auf dem Spielfeld bleiben, um seinen Schadenseffekt anzuwenden."
+ "a": "No. Armory Arm must remain on the field to apply its damage effect."
 },
 {
  "i": "i434",
@@ -51280,10 +50383,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Miracle Fusion, my opponent chains Royal Oppression, and I chain Gemini Spark, can I still use Neos Alius as material?",
  "s": "Miracle Fusion is activated with Neos Alius on the field, and a chain is built involving Oppression and Gemini Spark.",
- "a": "Yes. Fusion materials are chosen and banished on resolution, so you can still use Neos Alius if it is available when Miracle Fusion resolves.",
- "qd": "Wenn ich „Wunderfusion“ aktiviere, mein Gegner „Unterdrückungsherrschaft“ als Kette aktiviert und ich „Zwillingsfunke“ als Kette aktiviere, kann ich Neos Alius dann noch als Material verwenden?",
- "sd": "„Wunderfusion“ wird mit Neos Alius auf dem Spielfeld aktiviert, und es wird eine Kette mit Oppression und „Zwillingsfunke“ gebildet.",
- "ad": "Ja. Fusionsmaterialien werden bei der Abhandlung gewählt und verbannt, daher kannst du Neos Alius weiterhin verwenden, wenn es beim Abhandeln von „Wunderfusion“ verfügbar ist."
+ "a": "Yes. Fusion materials are chosen and banished on resolution, so you can still use Neos Alius if it is available when Miracle Fusion resolves."
 },
 {
  "i": "i435",
@@ -51291,10 +50391,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Call of the Haunted is chained as Chain Link 2 to Summon Stratos, does Stratos's effect activate?",
  "s": "Mystical Space Typhoon targets Call of the Haunted and Call is chained to Summon Stratos.",
- "a": "No. Stratos has a 'when' effect and will miss timing if it is Summoned at Chain Link 2 or higher.",
- "qd": "Wenn „Ruf der Gejagten“ als Glied 2 als Kette aktiviert wird, um Stratos zu beschwören, wird der Effekt von Stratos aktiviert?",
- "sd": "„Mystischer Raum-Taifun“ wählt „Ruf der Gejagten“ als Ziel, und Call wird als Kette aktiviert, um Stratos zu beschwören.",
- "ad": "Nein. Stratos hat einen „Wenn“-Effekt und verpasst den Zeitpunkt, wenn es als Glied 2 oder höher beschworen wird."
+ "a": "No. Stratos has a 'when' effect and will miss timing if it is Summoned at Chain Link 2 or higher."
 },
 {
  "i": "i437",
@@ -51302,10 +50399,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I take my opponent's Drill Warrior with Brain Control and activate its effect, which field does it return to?",
  "s": "Drill Warrior is controlled by Brain Control when its effect to banish itself is activated.",
- "a": "It returns to its original owner's field in the next Standby Phase, since ownership does not change.",
- "qd": "Wenn ich mit „Gehirnkontrolle“ den „Bohrkrieger“ meines Gegners übernehme und seinen Effekt aktiviere, auf welches Spielfeld kehrt er zurück?",
- "sd": "„Bohrkrieger“ wird durch „Gehirnkontrolle“ kontrolliert, als sein Effekt aktiviert wird, sich selbst zu verbannen.",
- "ad": "Er kehrt in der nächsten Standby Phase auf das Spielfeld seines ursprünglichen Besitzers zurück, da sich der Besitz nicht ändert."
+ "a": "It returns to its original owner's field in the next Standby Phase, since ownership does not change."
 },
 {
  "i": "i438",
@@ -51313,10 +50407,7 @@ window.EDFAQ={
  "t": [],
  "q": "Under Rivalry of Warlords, can I Tribute Summon my only monster for a monster of a different Type in Edison?",
  "s": "Rivalry of Warlords is face-up and you control only one monster.",
- "a": "Yes. In Edison, you are allowed to Tribute Summon a monster of a different Type in this situation (as ruled at SJC Edison).",
- "qd": "Kann ich unter „Rivalität der Kriegsherren“ in Edison mein einziges Monster als Tribut für eine Tributbeschwörung eines Monsters eines anderen Typs anbieten?",
- "sd": "„Rivalität der Kriegsherren“ liegt offen, und du kontrollierst nur ein Monster.",
- "ad": "Ja. In Edison darfst du in dieser Situation ein Monster eines anderen Typs als Tributbeschwörung beschwören (so beim SJC Edison entschieden)."
+ "a": "Yes. In Edison, you are allowed to Tribute Summon a monster of a different Type in this situation (as ruled at SJC Edison)."
 },
 {
  "i": "i439",
@@ -51324,10 +50415,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Absolute Zero gain ATK from a WATER monster equipped to Plasma or Relinquished?",
  "s": "A WATER monster is equipped to Plasma/Relinquished in the Spell/Trap Zone.",
- "a": "No. Equipped monsters are treated as Spell Cards in the Spell/Trap Zone, so they do not count for Absolute Zero's ATK boost.",
- "qd": "Erhält Absolute Zero ATK durch ein WASSER-Monster, das an Plasma oder „Aufgegeben“ ausgerüstet ist?",
- "sd": "Ein WASSER-Monster ist an Plasma/„Aufgegeben“ in der Zauber- und Fallenkartenzone ausgerüstet.",
- "ad": "Nein. Ausgerüstete Monster werden als Zauberkarten in der Zauber- und Fallenkartenzone behandelt, daher zählen sie nicht für die ATK-Erhöhung von Absolute Zero."
+ "a": "No. Equipped monsters are treated as Spell Cards in the Spell/Trap Zone, so they do not count for Absolute Zero's ATK boost."
 },
 {
  "i": "i43a",
@@ -51335,10 +50423,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is Summoned Skull treated as an Archfiend monster in Edison?",
  "s": "A player checks Summoned Skull's archetype status.",
- "a": "Yes. Summoned Skull is treated as an Archfiend monster.",
- "qd": "Wird „Herbeigerufener Totenkopf“ in Edison als Erzunterweltler-Monster behandelt?",
- "sd": "Ein Spieler prüft, ob „Herbeigerufener Totenkopf“ zum Archetyp gehört.",
- "ad": "Ja. „Herbeigerufener Totenkopf“ wird als Erzunterweltler-Monster behandelt."
+ "a": "Yes. Summoned Skull is treated as an Archfiend monster."
 },
 {
  "i": "i43b",
@@ -51346,10 +50431,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I discard Jinzo - Returner to Special Summon Machina Fortress, does Returner still activate?",
  "s": "Jinzo - Returner is discarded as part of the cost to Special Summon Machina Fortress.",
- "a": "No. It misses timing because the last thing to happen is the Summon of Machina Fortress.",
- "qd": "Wenn ich „Jinzo - Rückholer“ abwerfe, um „Maschinenwesen Festung“ als Spezialbeschwörung zu beschwören, wird Returner trotzdem aktiviert?",
- "sd": "„Jinzo - Rückholer“ wird als Teil der Kosten abgeworfen, um „Maschinenwesen Festung“ als Spezialbeschwörung zu beschwören.",
- "ad": "Nein. Er verpasst den Zeitpunkt, weil das Letzte, was passiert, die Beschwörung von „Maschinenwesen Festung“ ist."
+ "a": "No. It misses timing because the last thing to happen is the Summon of Machina Fortress."
 },
 {
  "i": "i43c",
@@ -51357,10 +50439,7 @@ window.EDFAQ={
  "t": [],
  "q": "How does a 0 ATK monster battle another 0 ATK monster in Edison?",
  "s": "Two 0 ATK monsters battle each other.",
- "a": "They are both destroyed by battle in Edison (equal ATK results in both being destroyed).",
- "qd": "Wie kämpft in Edison ein Monster mit 0 ATK gegen ein anderes Monster mit 0 ATK?",
- "sd": "Zwei Monster mit 0 ATK kämpfen gegeneinander.",
- "ad": "In Edison werden beide durch Kampf zerstört (gleiche ATK führt dazu, dass beide zerstört werden)."
+ "a": "They are both destroyed by battle in Edison (equal ATK results in both being destroyed)."
 },
 {
  "i": "i43d",
@@ -51368,10 +50447,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Doomcaliber Knight negate Koa'ki Meiru Guardian's End Phase maintenance cost?",
  "s": "Koa'ki Meiru Guardian's End Phase maintenance check occurs while Doomcaliber Knight is on the field.",
- "a": "No. Maintenance costs do not activate or start a chain, so Doomcaliber Knight cannot negate them.",
- "qd": "Kann „Schädelsuchender Ritter“ die Erhaltungskosten von „Koa'ki Meiru Wächter“ in der End Phase annullieren?",
- "sd": "Die Prüfung der Erhaltungskosten von „Koa'ki Meiru Wächter“ in der End Phase erfolgt, während „Schädelsuchender Ritter“ auf dem Spielfeld liegt.",
- "ad": "Nein. Erhaltungskosten werden nicht aktiviert und starten keine Kette, daher kann „Schädelsuchender Ritter“ sie nicht annullieren."
+ "a": "No. Maintenance costs do not activate or start a chain, so Doomcaliber Knight cannot negate them."
 },
 {
  "i": "i43e",
@@ -51379,10 +50455,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Elemental HERO Prisma send Rainbow Dragon to the GY by revealing Rainbow Neos in Edison?",
  "s": "Elemental HERO Prisma reveals Rainbow Neos to copy its name.",
- "a": "No. Prisma can only send Elemental HERO Neos to the GY, not Rainbow Dragon.",
- "qd": "Kann „Elementar-HELD Prisma“ in Edison „Regenbogendrache“ auf den Friedhof legen, indem es „Regenbogen-Neos“ vorzeigt?",
- "sd": "„Elementar-HELD Prisma“ zeigt „Regenbogen-Neos“ vor, um seinen Namen zu kopieren.",
- "ad": "Nein. Prisma kann nur „Elementar-HELD Neos“ auf den Friedhof legen, nicht „Regenbogendrache“."
+ "a": "No. Prisma can only send Elemental HERO Neos to the GY, not Rainbow Dragon."
 },
 {
  "i": "i43f",
@@ -51390,10 +50463,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Dupe Frog miss timing when destroyed by Shura in battle?",
  "s": "Shura destroys Dupe Frog by battle.",
- "a": "No. Effects that trigger from being destroyed by battle do not miss timing.",
- "qd": "Verpasst „Täuschungsfrosch“ den Zeitpunkt, wenn er durch Shura im Kampf zerstört wird?",
- "sd": "Shura zerstört „Täuschungsfrosch“ durch Kampf.",
- "ad": "Nein. Effekte, die durch Zerstörung durch Kampf getriggert werden, verpassen nicht den Zeitpunkt."
+ "a": "No. Effects that trigger from being destroyed by battle do not miss timing."
 },
 {
  "i": "i43g",
@@ -51401,10 +50471,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I control two Black Whirlwind and Normal Summon a Blackwing, does the second Whirlwind miss timing?",
  "s": "A Blackwing is Normal Summoned while two copies of Black Whirlwind are face-up.",
- "a": "No. Both Whirlwinds trigger off the same Summon and resolve in the same chain.",
- "qd": "Wenn ich zwei „Schwarzer Wirbelwind“ kontrolliere und ein Blackwing-Monster als Normalbeschwörung beschwöre, verpasst der zweite Whirlwind den Zeitpunkt?",
- "sd": "Ein Blackwing-Monster wird als Normalbeschwörung beschworen, während zwei Exemplare von „Schwarzer Wirbelwind“ offen liegen.",
- "ad": "Nein. Beide Whirlwinds werden durch dieselbe Beschwörung getriggert und in derselben Kette abgehandelt."
+ "a": "No. Both Whirlwinds trigger off the same Summon and resolve in the same chain."
 },
 {
  "i": "i43h",
@@ -51412,10 +50479,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Machina Gearframe is activated without a valid target and I chain Pulling the Rug, what happens?",
  "s": "Machina Gearframe is activated with no valid add target and Pulling the Rug is chained.",
- "a": "The activation was illegal, so the game state is rewound to before the activation.",
- "qd": "Wenn „Maschinenwesen Antriebsrahmen“ ohne gültiges Ziel aktiviert wird und ich „Boden unter den Füßen wegziehen“ als Kette aktiviere, was passiert?",
- "sd": "„Maschinenwesen Antriebsrahmen“ wird ohne gültige Karte zum Hinzufügen aktiviert, und „Boden unter den Füßen wegziehen“ wird als Kette aktiviert.",
- "ad": "Die Aktivierung war unzulässig, daher wird der Spielzustand auf den Zeitpunkt vor der Aktivierung zurückgesetzt."
+ "a": "The activation was illegal, so the game state is rewound to before the activation."
 },
 {
  "i": "i43i",
@@ -51423,10 +50487,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Burial from a Different Dimension returns Jinzo - Returner to the GY, does Returner activate?",
  "s": "Burial from a Different Dimension returns Jinzo - Returner from banished to the GY.",
- "a": "No. This return does not trigger Jinzo - Returner's effect in Edison.",
- "qd": "Wenn „Begräbnis aus einer anderen Dimension“ „Jinzo - Rückholer“ auf den Friedhof zurücklegt, wird Returner aktiviert?",
- "sd": "„Begräbnis aus einer anderen Dimension“ legt „Jinzo - Rückholer“ aus dem Verbannt-Bereich auf den Friedhof zurück.",
- "ad": "Nein. Diese Rückkehr triggert in Edison den Effekt von „Jinzo - Rückholer“ nicht."
+ "a": "No. This return does not trigger Jinzo - Returner's effect in Edison."
 },
 {
  "i": "i43j",
@@ -51434,10 +50495,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Crusader of Endymion's Gemini Summon is negated by Solemn Judgment, does Defender protect it from being destroyed?",
  "s": "Crusader of Endymion attempts a Gemini Summon and Solemn Judgment negates the Summon.",
- "a": "No. If the Gemini Summon is negated, the monster is not treated as being on the field for the Summon, so Defender does not prevent its destruction.",
- "qd": "Wenn die Zwillingsbeschwörung von „Kreuzritter von Endymion“ durch „Feierliches Urteil“ annulliert wird, schützt Defender es vor der Zerstörung?",
- "sd": "„Kreuzritter von Endymion“ soll als Zwillingsbeschwörung beschworen werden, und „Feierliches Urteil“ annulliert die Beschwörung.",
- "ad": "Nein. Wenn die Zwillingsbeschwörung annulliert wird, wird das Monster für die Beschwörung nicht als auf dem Spielfeld behandelt, daher verhindert Defender seine Zerstörung nicht."
+ "a": "No. If the Gemini Summon is negated, the monster is not treated as being on the field for the Summon, so Defender does not prevent its destruction."
 },
 {
  "i": "i43k",
@@ -51445,10 +50503,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Treacherous Trap Hole targets two monsters and only one remains on resolution, is the remaining monster destroyed?",
  "s": "Treacherous Trap Hole resolves with only one of its two targets still on the field.",
- "a": "Yes. Treacherous Trap Hole destroys the remaining target.",
- "qd": "Wenn „Heimtückische Fallgrube“ zwei Monster als Ziel wählt und bei der Abhandlung nur noch eines übrig ist, wird das verbleibende Monster zerstört?",
- "sd": "„Heimtückische Fallgrube“ wird abgehandelt, während nur noch eines seiner beiden Ziele auf dem Spielfeld liegt.",
- "ad": "Ja. „Heimtückische Fallgrube“ zerstört das verbleibende Ziel."
+ "a": "Yes. Treacherous Trap Hole destroys the remaining target."
 },
 {
  "i": "i43l",
@@ -51456,10 +50511,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can My Body as a Shield be activated during the Damage Step in Edison?",
  "s": "A destruction effect is activated during the Damage Step and you want to chain My Body as a Shield.",
- "a": "No. My Body as a Shield cannot be activated in the Damage Step in Edison.",
- "qd": "Kann „Mein Körper als Schutzschild“ in Edison während des Damage Step aktiviert werden?",
- "sd": "Ein Zerstörungseffekt wird während des Damage Step aktiviert, und du willst „Mein Körper als Schutzschild“ als Kette aktivieren.",
- "ad": "Nein. „Mein Körper als Schutzschild“ kann in Edison nicht im Damage Step aktiviert werden."
+ "a": "No. My Body as a Shield cannot be activated in the Damage Step in Edison."
 },
 {
  "i": "i43m",
@@ -51467,10 +50519,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Mermaid Archer equips Substitoad, does Substitoad's continuous effect still protect Frogs?",
  "s": "Substitoad is equipped to Mermaid Archer and is in the Spell/Trap Zone.",
- "a": "No. While equipped, Substitoad is treated as a Spell Card and its monster continuous effect does not apply.",
- "qd": "Wenn „Armbrustschützen-Meerjungfrau“ „Ersatzkröte“ ausrüstet, schützt der Dauereffekt von „Ersatzkröte“ dann noch Frösche?",
- "sd": "„Ersatzkröte“ ist an „Armbrustschützen-Meerjungfrau“ ausgerüstet und liegt in der Zauber- und Fallenkartenzone.",
- "ad": "Nein. Solange „Ersatzkröte“ ausgerüstet ist, wird es als Zauberkarte behandelt, und sein Monster-Dauereffekt wird nicht angewendet."
+ "a": "No. While equipped, Substitoad is treated as a Spell Card and its monster continuous effect does not apply."
 },
 {
  "i": "i43n",
@@ -51478,10 +50527,7 @@ window.EDFAQ={
  "t": [],
  "q": "When is the latest I can activate Compulsory Evacuation Device on Koa'ki Meiru Drago before Future Fusion Summons Five-Headed Dragon?",
  "s": "Future Fusion is set to Summon Five-Headed Dragon in the Standby Phase while Koa'ki Meiru Drago is on the field.",
- "a": "You can activate Compulsory Evacuation Device in the Standby Phase before Future Fusion's Summon occurs, since the Summon does not start a chain and the turn player chooses the order of non-chain effects in the phase.",
- "qd": "Wann kann ich „Zwangsevakuierungsgerät“ spätestens auf „Drache von Koa'ki Meiru“ aktivieren, bevor „Zukunftsfusion“ „Fünfköpfiger Drache“ beschwört?",
- "sd": "„Zukunftsfusion“ soll „Fünfköpfiger Drache“ in der Standby Phase beschwören, während „Drache von Koa'ki Meiru“ auf dem Spielfeld liegt.",
- "ad": "Du kannst „Zwangsevakuierungsgerät“ in der Standby Phase aktivieren, bevor die Beschwörung durch „Zukunftsfusion“ erfolgt, da die Beschwörung keine Kette startet und der Spieler am Zug die Reihenfolge von Effekten ohne Kette in dieser Phase bestimmt."
+ "a": "You can activate Compulsory Evacuation Device in the Standby Phase before Future Fusion's Summon occurs, since the Summon does not start a chain and the turn player chooses the order of non-chain effects in the phase."
 },
 {
  "i": "i43o",
@@ -51489,10 +50535,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why does Brionac, Dragon of the Ice Barrier target in Edison?",
  "s": "Brionac's effect is activated to return cards to the hand.",
- "a": "Because effects that selected cards were treated as targeting at the time; almost every such effect targets in Edison, so Brionac targets the cards it returns, even though similarly worded later cards do not.",
- "qd": "Warum wählt „Brionac, Drache der Eisbarriere“ in Edison Ziele?",
- "sd": "Der Effekt von Brionac wird aktiviert, um Karten auf die Hand zurückzugeben.",
- "ad": "Weil Effekte, die Karten auswählten, damals als Effekte mit Ziel behandelt wurden; fast jeder solche Effekt wählt in Edison Ziele, daher wählt Brionac die Karten, die es zurückgibt, als Ziel, auch wenn ähnlich formulierte spätere Karten das nicht tun."
+ "a": "Because effects that selected cards were treated as targeting at the time; almost every such effect targets in Edison, so Brionac targets the cards it returns, even though similarly worded later cards do not."
 },
 {
  "i": "i43p",
@@ -51500,10 +50543,7 @@ window.EDFAQ={
  "t": [],
  "q": "Under Kaiser Colosseum, if I Brain Control the only opposing monster and my opponent later Special Summons Tragoedia, do they get their monster back?",
  "s": "Kaiser Colosseum is face-up and Brain Control takes the opponent's only monster.",
- "a": "Yes. Kaiser Colosseum only applies while its controller controls 1+ monster, and once the Brain Controlled monster returns you control no monsters, so nothing stops your opponent from getting it back.",
- "qd": "Wenn ich unter „Kolosseum des Kaisers“ mit „Gehirnkontrolle“ das einzige gegnerische Monster übernehme und mein Gegner später „Tragödia“ als Spezialbeschwörung beschwört, bekommt er sein Monster zurück?",
- "sd": "„Kolosseum des Kaisers“ liegt offen, und „Gehirnkontrolle“ übernimmt das einzige Monster des Gegners.",
- "ad": "Ja. „Kolosseum des Kaisers“ wird nur angewendet, solange sein Kontrolleur 1 oder mehr Monster kontrolliert, und sobald das per „Gehirnkontrolle“ übernommene Monster zurückkehrt, kontrollierst du keine Monster, daher hindert nichts deinen Gegner daran, es zurückzubekommen."
+ "a": "Yes. Kaiser Colosseum only applies while its controller controls 1+ monster, and once the Brain Controlled monster returns you control no monsters, so nothing stops your opponent from getting it back."
 },
 {
  "i": "i43q",
@@ -51511,10 +50551,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Solemn Judgment negate the Special Summon of Red-Eyes Darkness Metal Dragon from the hand, and does Book of Moon stop Battle Fader?",
  "s": "REDMD is being Special Summoned by banishing a Dragon, and Battle Fader is activated on an attack.",
- "a": "Yes, Solemn Judgment can negate REDMD's inherent Summon. Book of Moon on the attacking monster does not stop Battle Fader; the attack was already declared, so Fader still Summons and ends the Battle Phase.",
- "qd": "Kann „Feierliches Urteil“ die Spezialbeschwörung von „Rotäugiger finsterer Metalldrache“ aus der Hand annullieren, und stoppt „Buch des Mondes“ „Kampfausblender“?",
- "sd": "REDMD wird als Spezialbeschwörung beschworen, indem ein Drache verbannt wird, und „Kampfausblender“ wird bei einem Angriff aktiviert.",
- "ad": "Ja, „Feierliches Urteil“ kann die inhärente Beschwörung von REDMD annullieren. „Buch des Mondes“ auf das angreifende Monster stoppt „Kampfausblender“ nicht; der Angriff wurde bereits deklariert, daher beschwört Fader sich trotzdem und beendet die Battle Phase."
+ "a": "Yes, Solemn Judgment can negate REDMD's inherent Summon. Book of Moon on the attacking monster does not stop Battle Fader; the attack was already declared, so Fader still Summons and ends the Battle Phase."
 },
 {
  "i": "i43r",
@@ -51522,10 +50559,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Destructotron targets a set Royal Oppression and Oppression is chained, is it still destroyed?",
  "s": "Destructotron targets a face-down Royal Oppression and the target is flipped/activated in response.",
- "a": "No. Destructotron destroys \"that target,\" and it must still be a set Spell/Trap on resolution; once activated, it is no longer set.",
- "qd": "Wenn „Zerstörungs-Tron“ ein gesetztes „Unterdrückungsherrschaft“ als Ziel wählt und Oppression als Kette aktiviert wird, wird es trotzdem zerstört?",
- "sd": "„Zerstörungs-Tron“ wählt ein verdecktes „Unterdrückungsherrschaft“ als Ziel, und das Ziel wird als Antwort aufgedeckt/aktiviert.",
- "ad": "Nein. „Zerstörungs-Tron“ zerstört „dieses Ziel“, und es muss bei der Abhandlung noch eine gesetzte Zauber-/Fallenkarte sein; sobald sie aktiviert ist, ist sie nicht mehr gesetzt."
+ "a": "No. Destructotron destroys \"that target,\" and it must still be a set Spell/Trap on resolution; once activated, it is no longer set."
 },
 {
  "i": "i43s",
@@ -51533,10 +50567,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Dust Tornado set a Field Spell, even if I already control one, and will Geartown trigger if it is destroyed by game mechanics?",
  "s": "Dust Tornado resolves after destroying a Spell/Trap and you set a Field Spell from your hand.",
- "a": "Yes, you can set a Field Spell even if you already control one, and if the previous Field Spell is Geartown, it will trigger when it is destroyed by game mechanics.",
- "qd": "Kann „Staubtornado“ einen Spielfeldzauber setzen, selbst wenn ich bereits einen kontrolliere, und wird „Antriebsstadt“ getriggert, wenn es durch die Spielmechanik zerstört wird?",
- "sd": "„Staubtornado“ wird abgehandelt, nachdem eine Zauber-/Fallenkarte zerstört wurde, und du setzt einen Spielfeldzauber aus deiner Hand.",
- "ad": "Ja, du kannst einen Spielfeldzauber setzen, selbst wenn du bereits einen kontrollierst, und wenn der vorherige Spielfeldzauber „Antriebsstadt“ ist, wird er getriggert, wenn er durch die Spielmechanik zerstört wird."
+ "a": "Yes, you can set a Field Spell even if you already control one, and if the previous Field Spell is Geartown, it will trigger when it is destroyed by game mechanics."
 },
 {
  "i": "i43t",
@@ -51544,10 +50575,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does D.D. Crow stop Magical Stone Excavation from adding its target to hand?",
  "s": "Magical Stone Excavation targets a card in the GY and D.D. Crow is chained.",
- "a": "Yes. If the target is removed, it is no longer the same card, so the effect cannot add it to hand. This same logic applies to other targeted effects like Call of the Haunted or Chaos Sorcerer.",
- "qd": "Verhindert „D.D. Krähe“, dass „Magische Steinausgrabung“ sein Ziel auf die Hand hinzufügt?",
- "sd": "„Magische Steinausgrabung“ wählt eine Karte im Friedhof als Ziel, und „D.D. Krähe“ wird als Kette aktiviert.",
- "ad": "Ja. Wenn das Ziel entfernt wird, ist es nicht mehr dieselbe Karte, daher kann der Effekt sie nicht auf die Hand hinzufügen. Dieselbe Logik gilt für andere Effekte mit Ziel wie „Ruf der Gejagten“ oder „Chaos Hexer“."
+ "a": "Yes. If the target is removed, it is no longer the same card, so the effect cannot add it to hand. This same logic applies to other targeted effects like Call of the Haunted or Chaos Sorcerer."
 },
 {
  "i": "i43v",
@@ -51555,10 +50583,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a face-down Minefieldriller is attacked and destroyed by battle, does it trigger in Edison?",
  "s": "A face-down Minefieldriller is attacked, flipped face-up by the attack, and destroyed by battle.",
- "a": "No. Per its Edison ruling, a face-down Minefieldriller that is flipped face-up by the attack and then destroyed does not activate its effect; it needed to be a face-up card you control when it left the field.",
- "qd": "Wenn ein verdeckter „Minenfeld-Bohrer“ angegriffen und durch Kampf zerstört wird, wird er in Edison getriggert?",
- "sd": "Ein verdeckter „Minenfeld-Bohrer“ wird angegriffen, durch den Angriff aufgedeckt und durch Kampf zerstört.",
- "ad": "Nein. Laut seinem Edison-Ruling aktiviert ein verdeckter „Minenfeld-Bohrer“, der durch den Angriff aufgedeckt und dann zerstört wird, seinen Effekt nicht; er hätte eine offene Karte unter deiner Kontrolle sein müssen, als er das Spielfeld verließ."
+ "a": "No. Per its Edison ruling, a face-down Minefieldriller that is flipped face-up by the attack and then destroyed does not activate its effect; it needed to be a face-up card you control when it left the field."
 },
 {
  "i": "i43w",
@@ -51566,10 +50591,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Fulhelmknight attacks a face-down Ryko and is destroyed, can its effect be negated by Forbidden Chalice?",
  "s": "Fulhelmknight is destroyed by Ryko during battle and its effect would activate afterward.",
- "a": "No. Fulhelmknight's effect activates in the GY after it is destroyed, and Forbidden Chalice only negates effects that activate or apply on the field. This holds even if Chalice was used on Fulhelmknight before damage calculation, the same as a Chaliced Sangan still searching.",
- "qd": "Wenn Fulhelmknight einen verdeckten Ryko angreift und zerstört wird, kann sein Effekt durch „Verbotener Kelch“ annulliert werden?",
- "sd": "Fulhelmknight wird während des Kampfes durch Ryko zerstört, und sein Effekt würde danach aktiviert werden.",
- "ad": "Nein. Der Effekt von Fulhelmknight wird im Friedhof aktiviert, nachdem er zerstört wurde, und „Verbotener Kelch“ annulliert nur Effekte, die auf dem Spielfeld aktiviert oder angewendet werden. Das gilt auch, wenn Chalice vor der Schadensberechnung auf Fulhelmknight verwendet wurde, genauso wie ein mit Chalice belegter Sangan trotzdem suchen darf."
+ "a": "No. Fulhelmknight's effect activates in the GY after it is destroyed, and Forbidden Chalice only negates effects that activate or apply on the field. This holds even if Chalice was used on Fulhelmknight before damage calculation, the same as a Chaliced Sangan still searching."
 },
 {
  "i": "i43x",
@@ -51577,10 +50599,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a piercing monster attacks Ryko and Ryko's effect is negated by Herald of Orange Light, is the damage piercing or treated as a direct attack?",
  "s": "A piercing monster attacks a face-down Ryko and Herald of Orange Light negates Ryko's Flip Effect.",
- "a": "The damage is still calculated as piercing damage against the defending monster. Ryko's effect activates after damage calculation, so negating it does not change the battle damage, and no replay occurs in the Damage Step.",
- "qd": "Wenn ein Monster mit Durchschlag Ryko angreift und der Effekt von Ryko durch „Herold des orangen Lichts“ annulliert wird, ist der Schaden Durchschlagschaden oder wird er als direkter Angriff behandelt?",
- "sd": "Ein Monster mit Durchschlag greift einen verdeckten Ryko an, und „Herold des orangen Lichts“ annulliert den Flippeffekt von Ryko.",
- "ad": "Der Schaden wird weiterhin als Durchschlagschaden gegen das verteidigende Monster berechnet. Der Effekt von Ryko wird nach der Schadensberechnung aktiviert, daher ändert seine Annullierung den Kampfschaden nicht, und im Damage Step gibt es keine Angriffswiederholung."
+ "a": "The damage is still calculated as piercing damage against the defending monster. Ryko's effect activates after damage calculation, so negating it does not change the battle damage, and no replay occurs in the Damage Step."
 },
 {
  "i": "i43y",
@@ -51588,10 +50607,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "If Cross Porter is sent from the hand to the GY as a cost (for Dark Grepher or Neo-Spacian Aqua Dolphin), does its effect miss the timing?",
  "s": "Cross Porter is sent to the GY as a cost for a card like Dark Grepher or Neo-Spacian Aqua Dolphin.",
- "a": "Yes. Cross Porter is an optional \"when\" effect, so if it is sent as a cost it misses timing and does not activate.",
- "qd": "Wenn „Querteleportierer“ als Kosten aus der Hand auf den Friedhof gelegt wird (für „Finsterer Grepher“ oder „Neo-Weltraum Aqua Dolphin“), verpasst sein Effekt den Zeitpunkt?",
- "sd": "„Querteleportierer“ wird als Kosten für eine Karte wie „Finsterer Grepher“ oder „Neo-Weltraum Aqua Dolphin“ auf den Friedhof gelegt.",
- "ad": "Ja. „Querteleportierer“ hat einen optionalen „Wenn“-Effekt, daher verpasst er den Zeitpunkt, wenn er als Kosten gelegt wird, und wird nicht aktiviert."
+ "a": "Yes. Cross Porter is an optional \"when\" effect, so if it is sent as a cost it misses timing and does not activate."
 },
 {
  "i": "i440",
@@ -51599,10 +50615,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Vayu cannot Special Summon a Synchro monster when it resolves, does it still banish itself and its target?",
  "s": "Vayu activates in the GY but the Synchro Summon cannot be completed.",
- "a": "Yes. The Ancient Prophecy ruling indicates Vayu still banishes itself and its target even if the Synchro Summon cannot be completed.",
- "qd": "Wenn Vayu bei der Abhandlung kein Synchromonster als Spezialbeschwörung beschwören kann, verbannt es sich und sein Ziel trotzdem?",
- "sd": "Vayu wird im Friedhof aktiviert, aber die Synchrobeschwörung kann nicht durchgeführt werden.",
- "ad": "Ja. Das Ruling zu Ancient Prophecy zeigt, dass Vayu sich und sein Ziel trotzdem verbannt, selbst wenn die Synchrobeschwörung nicht durchgeführt werden kann."
+ "a": "Yes. The Ancient Prophecy ruling indicates Vayu still banishes itself and its target even if the Synchro Summon cannot be completed."
 },
 {
  "i": "i442",
@@ -51610,10 +50623,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Mark of the Rose targets Spirit Reaper and Dust Tornado is chained, what happens to Reaper?",
  "s": "Mark of the Rose targets Spirit Reaper and Dust Tornado is chained to the activation.",
- "a": "Spirit Reaper is still targeted by Mark of the Rose, so it is destroyed by its own effect.",
- "qd": "Wenn „Mal der Rose“ „Geister-Sensenmann“ als Ziel wählt und „Staubtornado“ als Kette aktiviert wird, was passiert mit Reaper?",
- "sd": "„Mal der Rose“ wählt „Geister-Sensenmann“ als Ziel, und „Staubtornado“ wird als Kette auf die Aktivierung aktiviert.",
- "ad": "„Geister-Sensenmann“ wurde weiterhin von „Mal der Rose“ als Ziel gewählt, daher wird er durch seinen eigenen Effekt zerstört."
+ "a": "Spirit Reaper is still targeted by Mark of the Rose, so it is destroyed by its own effect."
 },
 {
  "i": "i443",
@@ -51621,10 +50631,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I control two Light and Darkness Dragons and my opponent activates an effect, how do the negations resolve?",
  "s": "Two Light and Darkness Dragons are face-up when an effect is activated.",
- "a": "You choose the order they go on the chain. Only the one directly chained to the activation will resolve; the later one resolves without effect and does not lose ATK/DEF.",
- "qd": "Wenn ich zwei Light and Darkness Dragons kontrolliere und mein Gegner einen Effekt aktiviert, wie werden die Annullierungen abgehandelt?",
- "sd": "Zwei Light and Darkness Dragons liegen offen, als ein Effekt aktiviert wird.",
- "ad": "Du bestimmst die Reihenfolge, in der sie in die Kette kommen. Nur derjenige, der direkt auf die Aktivierung als Kette aktiviert wurde, wird abgehandelt; der spätere wird ohne Wirkung abgehandelt und verliert keine ATK/DEF."
+ "a": "You choose the order they go on the chain. Only the one directly chained to the activation will resolve; the later one resolves without effect and does not lose ATK/DEF."
 },
 {
  "i": "i444",
@@ -51632,10 +50639,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Can Solemn Judgment be activated in the Damage Step to negate Shrink?",
  "s": "Shrink is activated in the Damage Step (before damage calculation) and you want to chain Solemn Judgment.",
- "a": "Yes. Counter Traps like Solemn Judgment can be activated in any Damage Step substep, so it can negate Shrink. A Normal Trap could not be used there.",
- "qd": "Kann „Feierliches Urteil“ im Damage Step aktiviert werden, um „Schrumpfen“ zu annullieren?",
- "sd": "„Schrumpfen“ wird im Damage Step (vor der Schadensberechnung) aktiviert, und du willst „Feierliches Urteil“ als Kette aktivieren.",
- "ad": "Ja. Konterfallen wie „Feierliches Urteil“ können in jedem Teilschritt des Damage Step aktiviert werden, daher können sie „Schrumpfen“ annullieren. Eine normale Falle könnte dort nicht verwendet werden."
+ "a": "Yes. Counter Traps like Solemn Judgment can be activated in any Damage Step substep, so it can negate Shrink. A Normal Trap could not be used there."
 },
 {
  "i": "i445",
@@ -51643,10 +50647,7 @@ window.EDFAQ={
  "t": [],
  "q": "What kinds of effects can Pulling the Rug negate?",
  "s": "A monster is Normal Summoned and its effect activates on Summon.",
- "a": "Pulling the Rug only negates effects that activate when a monster is Normal Summoned (like Stratos, Diva, or Armageddon Knight). It cannot negate ignition effects like Judgment Dragon or Dark Armed Dragon, even with priority.",
- "qd": "Welche Arten von Effekten kann „Boden unter den Füßen wegziehen“ annullieren?",
- "sd": "Ein Monster wird als Normalbeschwörung beschworen, und sein Effekt wird bei der Beschwörung aktiviert.",
- "ad": "„Boden unter den Füßen wegziehen“ annulliert nur Effekte, die aktiviert werden, wenn ein Monster als Normalbeschwörung beschworen wird (wie Stratos, Diva oder „Armageddonritter“). Es kann keine Aktivierungseffekte wie „Urteilsdrache“ oder „Finsterer bewaffneter Drache“ annullieren, auch nicht mit Priorität."
+ "a": "Pulling the Rug only negates effects that activate when a monster is Normal Summoned (like Stratos, Diva, or Armageddon Knight). It cannot negate ignition effects like Judgment Dragon or Dark Armed Dragon, even with priority."
 },
 {
  "i": "i446",
@@ -51654,10 +50655,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Phoenixian Cluster Amaryllis's End Phase effect to Special Summon itself from the GY start a chain, and can D.D. Crow be chained to it?",
  "s": "Phoenixian Cluster Amaryllis activates its effect in the GY during your End Phase to Special Summon itself.",
- "a": "Yes. Its ③ is an activated effect that starts a chain, with banishing a Plant from your GY as the cost, so your opponent can chain D.D. Crow to banish Amaryllis and the Summon fails.",
- "qd": "Startet der End-Phase-Effekt von „Phönixianische Büschelamaryllis“, sich selbst aus dem Friedhof als Spezialbeschwörung zu beschwören, eine Kette, und kann „D.D. Krähe“ darauf als Kette aktiviert werden?",
- "sd": "„Phönixianische Büschelamaryllis“ aktiviert während deiner End Phase seinen Effekt im Friedhof, um sich selbst als Spezialbeschwörung zu beschwören.",
- "ad": "Ja. Sein ③ ist ein aktivierter Effekt, der eine Kette startet, mit dem Verbannen einer Pflanze aus deinem Friedhof als Kosten, daher kann dein Gegner „D.D. Krähe“ als Kette aktivieren, um Amaryllis zu verbannen, und die Beschwörung schlägt fehl."
+ "a": "Yes. Its ③ is an activated effect that starts a chain, with banishing a Plant from your GY as the cost, so your opponent can chain D.D. Crow to banish Amaryllis and the Summon fails."
 },
 {
  "i": "i447",
@@ -51665,10 +50663,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does The End of Anubis stop Vayu from activating in the GY?",
  "s": "The End of Anubis is face-up while Vayu would activate in the GY.",
- "a": "Yes. The End of Anubis negates effects that activate in the GY, so Vayu cannot activate.",
- "qd": "Verhindert „Das Ende von Anubis“, dass Vayu im Friedhof aktiviert wird?",
- "sd": "„Das Ende von Anubis“ liegt offen, während Vayu im Friedhof aktiviert würde.",
- "ad": "Ja. „Das Ende von Anubis“ annulliert Effekte, die im Friedhof aktiviert werden, daher kann Vayu nicht aktiviert werden."
+ "a": "Yes. The End of Anubis negates effects that activate in the GY, so Vayu cannot activate."
 },
 {
  "i": "i448",
@@ -51676,10 +50671,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression negate Mystic Tomato's Special Summon during the Damage Step?",
  "s": "Mystic Tomato is destroyed by battle and its effect would Special Summon during the Damage Step.",
- "a": "No. Royal Oppression cannot be used during the Damage Step, so it cannot negate Tomato's Summon there.",
- "qd": "Kann „Unterdrückungsherrschaft“ die Spezialbeschwörung von „Mystische Tomate“ während des Damage Step annullieren?",
- "sd": "„Mystische Tomate“ wird durch Kampf zerstört, und sein Effekt würde während des Damage Step eine Spezialbeschwörung durchführen.",
- "ad": "Nein. „Unterdrückungsherrschaft“ kann während des Damage Step nicht verwendet werden, daher kann es die Beschwörung von Tomato dort nicht annullieren."
+ "a": "No. Royal Oppression cannot be used during the Damage Step, so it cannot negate Tomato's Summon there."
 },
 {
  "i": "i449",
@@ -51687,10 +50679,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Return from the Different Dimension resolves, must I Summon all banished monsters I can?",
  "s": "Return from the Different Dimension resolves with multiple banished monsters and limited zones.",
- "a": "Yes. You must Special Summon as many as possible to the available zones; you cannot choose to summon fewer.",
- "qd": "Muss ich beim Abhandeln von „Rückkehr aus der anderen Dimension“ alle verbannten Monster beschwören, die ich kann?",
- "sd": "„Rückkehr aus der anderen Dimension“ wird mit mehreren verbannten Monstern und begrenzten Zonen abgehandelt.",
- "ad": "Ja. Du musst so viele wie möglich in die verfügbaren Zonen als Spezialbeschwörung beschwören; du kannst nicht wählen, weniger zu beschwören."
+ "a": "Yes. You must Special Summon as many as possible to the available zones; you cannot choose to summon fewer."
 },
 {
  "i": "i44a",
@@ -51698,10 +50687,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Swap Frog return an Extra Deck monster like Absolute Zero to the hand as a cost?",
  "s": "Swap Frog attempts to return a Fusion Monster to the hand as a cost.",
- "a": "No. Extra Deck monsters cannot exist in the hand, so they cannot be returned to the hand for costs.",
- "qd": "Kann „Austauschfrosch“ ein Extra-Deck-Monster wie Absolute Zero als Kosten auf die Hand zurückgeben?",
- "sd": "„Austauschfrosch“ versucht, ein Fusionsmonster als Kosten auf die Hand zurückzugeben.",
- "ad": "Nein. Extra-Deck-Monster können nicht in der Hand existieren, daher können sie nicht als Kosten auf die Hand zurückgegeben werden."
+ "a": "No. Extra Deck monsters cannot exist in the hand, so they cannot be returned to the hand for costs."
 },
 {
  "i": "i44b",
@@ -51709,10 +50695,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression be chained to negate the Special Summon of Stardust Dragon/Assault Mode?",
  "s": "Stardust Dragon/Assault Mode would be Special Summoned by its effect.",
- "a": "Yes. Royal Oppression can negate that Special Summon.",
- "qd": "Kann „Unterdrückungsherrschaft“ als Kette aktiviert werden, um die Spezialbeschwörung von „Sternenstaubdrache/Angriffsmodus“ zu annullieren?",
- "sd": "„Sternenstaubdrache/Angriffsmodus“ würde durch seinen Effekt als Spezialbeschwörung beschworen werden.",
- "ad": "Ja. „Unterdrückungsherrschaft“ kann diese Spezialbeschwörung annullieren."
+ "a": "Yes. Royal Oppression can negate that Special Summon."
 },
 {
  "i": "i44c",
@@ -51720,10 +50703,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Unifrog attacks directly and Skill Drain is flipped, does a replay occur?",
  "s": "Unifrog declares a direct attack and Skill Drain is activated in the Battle Step.",
- "a": "Yes. The attack targets change, causing a replay in the Battle Step (not the Damage Step).",
- "qd": "Wenn „Einhornfrosch“ direkt angreift und „Kräfte rauben“ aufgedeckt wird, gibt es eine Angriffswiederholung?",
- "sd": "„Einhornfrosch“ deklariert einen direkten Angriff, und „Kräfte rauben“ wird im Battle Step aktiviert.",
- "ad": "Ja. Die Angriffsziele ändern sich, was zu einer Angriffswiederholung im Battle Step führt (nicht im Damage Step)."
+ "a": "Yes. The attack targets change, causing a replay in the Battle Step (not the Damage Step)."
 },
 {
  "i": "i44d",
@@ -51731,10 +50711,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I use Burial from a Different Dimension to reuse Necro Gardna in the same Battle Phase?",
  "s": "Necro Gardna is in the GY and Burial from a Different Dimension is set during multiple attacks.",
- "a": "Yes. You can activate Burial between attacks, return Necro Gardna, and then activate Gardna on the next attack before the Damage Step.",
- "qd": "Kann ich „Begräbnis aus einer anderen Dimension“ verwenden, um „Todeswache“ in derselben Battle Phase erneut zu nutzen?",
- "sd": "„Todeswache“ liegt im Friedhof, und „Begräbnis aus einer anderen Dimension“ ist bei mehreren Angriffen gesetzt.",
- "ad": "Ja. Du kannst Burial zwischen den Angriffen aktivieren, „Todeswache“ zurücklegen und dann Gardna beim nächsten Angriff vor dem Damage Step aktivieren."
+ "a": "Yes. You can activate Burial between attacks, return Necro Gardna, and then activate Gardna on the next attack before the Damage Step."
 },
 {
  "i": "i44e",
@@ -51742,10 +50719,7 @@ window.EDFAQ={
  "t": [],
  "q": "Are ?/? monsters in hand destroyed by Deck Devastation Virus in Edison?",
  "s": "Deck Devastation Virus resolves while ?/? monsters are in the hand.",
- "a": "Yes. In Edison, ?/? monsters in hand are treated as 0 ATK and are destroyed by Deck Devastation Virus.",
- "qd": "Werden ?/?-Monster in der Hand in Edison durch „Deckverwüstungsvirus“ zerstört?",
- "sd": "„Deckverwüstungsvirus“ wird abgehandelt, während ?/?-Monster in der Hand sind.",
- "ad": "Ja. In Edison werden ?/?-Monster in der Hand als 0 ATK behandelt und durch „Deckverwüstungsvirus“ zerstört."
+ "a": "Yes. In Edison, ?/? monsters in hand are treated as 0 ATK and are destroyed by Deck Devastation Virus."
 },
 {
  "i": "i44f",
@@ -51753,10 +50727,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is Koa'ki Meiru Drago's maintenance cost mandatory, and does Evil HERO Dark Gaia's attack effect still activate if there are no Defense Position monsters?",
  "s": "Koa'ki Meiru Drago's End Phase maintenance check occurs and Dark Gaia declares an attack with no Defense Position monsters on the field.",
- "a": "Yes, the maintenance is mandatory, but you can choose not to reveal a Dragon even if you have one, and Drago is then destroyed. Dark Gaia's effect is optional: although the 2010 printing has no \"you can\", it was ruled optional at the time, so you choose whether to activate it when it declares an attack.",
- "qd": "Sind die Erhaltungskosten von „Drache von Koa'ki Meiru“ verpflichtend, und wird der Angriffseffekt von „Böser HELD Dark Gaia“ trotzdem aktiviert, wenn es keine Monster in Verteidigungsposition gibt?",
- "sd": "Die Prüfung der Erhaltungskosten von „Drache von Koa'ki Meiru“ in der End Phase erfolgt, und Dark Gaia deklariert einen Angriff, ohne dass Monster in Verteidigungsposition auf dem Spielfeld liegen.",
- "ad": "Ja, die Erhaltung ist verpflichtend, aber du kannst wählen, keinen Drachen vorzuzeigen, auch wenn du einen hast, und Drago wird dann zerstört. Der Effekt von Dark Gaia ist optional: Obwohl der Druck von 2010 kein „du kannst“ enthält, wurde er damals als optional entschieden, daher wählst du, ob du ihn aktivierst, wenn er einen Angriff deklariert."
+ "a": "Yes, the maintenance is mandatory, but you can choose not to reveal a Dragon even if you have one, and Drago is then destroyed. Dark Gaia's effect is optional: although the 2010 printing has no \"you can\", it was ruled optional at the time, so you choose whether to activate it when it declares an attack."
 },
 {
  "i": "i44g",
@@ -51764,10 +50735,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is Mausoleum of the Emperor's effect considered a Tribute Summon in Edison?",
  "s": "Mausoleum of the Emperor is activated to Normal Summon a high-level monster without Tributing.",
- "a": "No. You are still Normal Summoning, but Mausoleum's effect replaces the Tribute requirement with an LP payment; it is not a Tribute Summon.",
- "qd": "Gilt der Effekt von „Mausoleum des Kaisers“ in Edison als Tributbeschwörung?",
- "sd": "„Mausoleum des Kaisers“ wird aktiviert, um ein Monster mit hoher Stufe ohne Tribut als Normalbeschwörung zu beschwören.",
- "ad": "Nein. Du führst weiterhin eine Normalbeschwörung durch, aber der Effekt von Mausoleum ersetzt die Tributanforderung durch das Bezahlen von LP; es ist keine Tributbeschwörung."
+ "a": "No. You are still Normal Summoning, but Mausoleum's effect replaces the Tribute requirement with an LP payment; it is not a Tribute Summon."
 },
 {
  "i": "i44h",
@@ -51775,10 +50743,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression be flipped and used to negate inherent Summons like Judgment Dragon or Dark Armed Dragon?",
  "s": "An opponent attempts an inherent Special Summon and Royal Oppression is face-down.",
- "a": "Yes. You can flip Royal Oppression and immediately use its effect to negate that Summon.",
- "qd": "Kann „Unterdrückungsherrschaft“ aufgedeckt und verwendet werden, um inhärente Beschwörungen wie „Urteilsdrache“ oder „Finsterer bewaffneter Drache“ zu annullieren?",
- "sd": "Ein Gegner versucht eine inhärente Spezialbeschwörung, und „Unterdrückungsherrschaft“ liegt verdeckt.",
- "ad": "Ja. Du kannst „Unterdrückungsherrschaft“ aufdecken und seinen Effekt sofort verwenden, um diese Beschwörung zu annullieren."
+ "a": "Yes. You can flip Royal Oppression and immediately use its effect to negate that Summon."
 },
 {
  "i": "i44i",
@@ -51786,10 +50751,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I have 1 card left in my Deck and resolve Precious Cards from Beyond, do I lose?",
  "s": "Precious Cards from Beyond resolves and you must draw 2 cards with only 1 left in the Deck.",
- "a": "Yes. You lose immediately when you are required to draw but cannot.",
- "qd": "Wenn ich noch 1 Karte im Deck habe und „Wertvolle Karten aus dem Jenseits“ abhandle, verliere ich?",
- "sd": "„Wertvolle Karten aus dem Jenseits“ wird abgehandelt, und du musst 2 Karten ziehen, hast aber nur noch 1 im Deck.",
- "ad": "Ja. Du verlierst sofort, wenn du ziehen musst, es aber nicht kannst."
+ "a": "Yes. You lose immediately when you are required to draw but cannot."
 },
 {
  "i": "i44k",
@@ -51797,10 +50759,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Koa'ki Meiru Drago be used as Synchro Material for a LIGHT or DARK monster?",
  "s": "Koa'ki Meiru Drago is on the field and you attempt to Synchro Summon a LIGHT/DARK monster.",
- "a": "No. Drago prevents its controller from Special Summoning LIGHT or DARK monsters, so it cannot be used to make one.",
- "qd": "Kann „Drache von Koa'ki Meiru“ als Synchromaterial für ein LICHT- oder FINSTERNIS-Monster verwendet werden?",
- "sd": "„Drache von Koa'ki Meiru“ liegt auf dem Spielfeld, und du versuchst, ein LICHT-/FINSTERNIS-Monster als Synchrobeschwörung zu beschwören.",
- "ad": "Nein. Drago verhindert, dass sein Kontrolleur LICHT- oder FINSTERNIS-Monster als Spezialbeschwörung beschwört, daher kann er nicht verwendet werden, um eines zu beschwören."
+ "a": "No. Drago prevents its controller from Special Summoning LIGHT or DARK monsters, so it cannot be used to make one."
 },
 {
  "i": "i44l",
@@ -51808,10 +50767,7 @@ window.EDFAQ={
  "t": [],
  "q": "If your attack with Stardust Dragon is stopped by Phoenix Wing Wind Blast (discarding Dandylion) and Dandylion Summons 2 Fluff Tokens, can you activate Torrential Tribute?",
  "s": "You attack with Stardust Dragon; your opponent activates Phoenix Wing Wind Blast discarding Dandylion, Stardust returns to the Extra Deck, and Dandylion Summons 2 Fluff Tokens.",
- "a": "Yes. Phoenix Wing Wind Blast cannot be used in the Damage Step, so you are still in the Battle Step, and Torrential Tribute can respond to the Tokens' Summon.",
- "qd": "Wenn dein Angriff mit „Sternenstaubdrache“ durch „Windsturm der Phönixflügel“ (Abwerfen von „Löwenzahn-Löwe“) gestoppt wird und „Löwenzahn-Löwe“ 2 Fluff-Spielmarken beschwört, kannst du „Reißender Tribut“ aktivieren?",
- "sd": "Du greifst mit „Sternenstaubdrache“ an; dein Gegner aktiviert „Windsturm der Phönixflügel“ und wirft dabei „Löwenzahn-Löwe“ ab, Stardust kehrt ins Extra Deck zurück, und „Löwenzahn-Löwe“ beschwört 2 Fluff-Spielmarken.",
- "ad": "Ja. „Windsturm der Phönixflügel“ kann nicht im Damage Step verwendet werden, daher bist du noch im Battle Step, und „Reißender Tribut“ kann auf die Beschwörung der Spielmarken antworten."
+ "a": "Yes. Phoenix Wing Wind Blast cannot be used in the Damage Step, so you are still in the Battle Step, and Torrential Tribute can respond to the Tokens' Summon."
 },
 {
  "i": "i44m",
@@ -51819,10 +50775,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Limit Reverse to summon Fire Trooper, does its \"when Summoned\" effect activate?",
  "s": "Limit Reverse is chained to another effect and Summons Fire Trooper as Chain Link 2.",
- "a": "No. Fire Trooper's optional \"when\" effect misses timing if it is Summoned at Chain Link 2 or higher.",
- "qd": "Wenn ich „Beschränkungsumkehr“ als Kette aktiviere, um „Feuersoldat“ zu beschwören, wird sein „wenn beschworen“-Effekt aktiviert?",
- "sd": "„Beschränkungsumkehr“ wird als Kette auf einen anderen Effekt aktiviert und beschwört „Feuersoldat“ als Glied 2.",
- "ad": "Nein. Der optionale „Wenn“-Effekt von „Feuersoldat“ verpasst den Zeitpunkt, wenn er als Glied 2 oder höher beschworen wird."
+ "a": "No. Fire Trooper's optional \"when\" effect misses timing if it is Summoned at Chain Link 2 or higher."
 },
 {
  "i": "i44n",
@@ -51830,10 +50783,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Bottomless Trap Hole be activated on Gren Maju Da Eiza's Normal Summon?",
  "s": "Gren Maju Da Eiza is Normal Summoned with its ATK at 1500 or higher.",
- "a": "Yes. Bottomless can be activated if Gren Maju has 1500 or more ATK on Summon.",
- "qd": "Kann „Bodenlose Fallgrube“ bei der Normalbeschwörung von Gren Maju Da Eiza aktiviert werden?",
- "sd": "Gren Maju Da Eiza wird mit 1500 oder mehr ATK als Normalbeschwörung beschworen.",
- "ad": "Ja. Bottomless kann aktiviert werden, wenn Gren Maju bei der Beschwörung 1500 oder mehr ATK hat."
+ "a": "Yes. Bottomless can be activated if Gren Maju has 1500 or more ATK on Summon."
 },
 {
  "i": "i44o",
@@ -51841,10 +50791,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ehren attacks a Defense Position monster and returns it to the Deck, can Sword Master activate afterward?",
  "s": "Ehren attacks and its effect resolves before damage calculation.",
- "a": "No. Damage calculation is not reached, so Sword Master cannot activate.",
- "qd": "Wenn Ehren ein Monster in Verteidigungsposition angreift und es ins Deck zurückgibt, kann „Schwertmeister“ danach aktiviert werden?",
- "sd": "Ehren greift an, und sein Effekt wird vor der Schadensberechnung abgehandelt.",
- "ad": "Nein. Die Schadensberechnung wird nicht erreicht, daher kann „Schwertmeister“ nicht aktiviert werden."
+ "a": "No. Damage calculation is not reached, so Sword Master cannot activate."
 },
 {
  "i": "i44p",
@@ -51852,10 +50799,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Stardust Dragon/Assault Mode tributes itself to avoid Plasma's effect, does it return in the End Phase?",
  "s": "Plasma activates to take Stardust Dragon/Assault Mode and it tributes itself as a cost.",
- "a": "Yes. It will return in the End Phase because it was tributed for its own effect before Plasma could apply, and Plasma will be destroyed if its effect was negated.",
- "qd": "Wenn „Sternenstaubdrache/Angriffsmodus“ sich selbst als Tribut anbietet, um dem Effekt von Plasma zu entgehen, kehrt er in der End Phase zurück?",
- "sd": "Plasma wird aktiviert, um „Sternenstaubdrache/Angriffsmodus“ zu nehmen, und er bietet sich selbst als Kosten als Tribut an.",
- "ad": "Ja. Er kehrt in der End Phase zurück, weil er für seinen eigenen Effekt als Tribut angeboten wurde, bevor Plasma angewendet werden konnte, und Plasma wird zerstört, wenn sein Effekt annulliert wurde."
+ "a": "Yes. It will return in the End Phase because it was tributed for its own effect before Plasma could apply, and Plasma will be destroyed if its effect was negated."
 },
 {
  "i": "i44q",
@@ -51863,10 +50807,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Kalut is negated in the Damage Step and Koa'ki Meiru Guardian is tributed, can the attack be redeclared?",
  "s": "In the Damage Step, the attack target Koa'ki Meiru Guardian is Tributed to negate the attacking Blackwing's Kalut.",
- "a": "No. Replays only happen when attack targets change in the Battle Step, not the Damage Step, so the attack simply doesn't happen.",
- "qd": "Wenn Kalut im Damage Step annulliert wird und „Koa'ki Meiru Wächter“ als Tribut angeboten wird, kann der Angriff neu deklariert werden?",
- "sd": "Im Damage Step wird das Angriffsziel „Koa'ki Meiru Wächter“ als Tribut angeboten, um Kalut des angreifenden Blackwing-Monsters zu annullieren.",
- "ad": "Nein. Angriffswiederholungen gibt es nur, wenn sich die Angriffsziele im Battle Step ändern, nicht im Damage Step, daher findet der Angriff einfach nicht statt."
+ "a": "No. Replays only happen when attack targets change in the Battle Step, not the Damage Step, so the attack simply doesn't happen."
 },
 {
  "i": "i44r",
@@ -51874,10 +50815,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Call of the Haunted Special Summon Koa'ki Meiru Maximus?",
  "s": "Koa'ki Meiru Maximus is in the GY and Call of the Haunted is activated.",
- "a": "Only if Maximus was properly Special Summoned first. It is a semi-Nomi monster and cannot be revived otherwise.",
- "qd": "Kann „Ruf der Gejagten“ „Maximus von Koa'ki Meiru“ als Spezialbeschwörung beschwören?",
- "sd": "„Maximus von Koa'ki Meiru“ liegt im Friedhof, und „Ruf der Gejagten“ wird aktiviert.",
- "ad": "Nur wenn Maximus zuvor ordnungsgemäß als Spezialbeschwörung beschworen wurde. Er ist ein Semi-Nomi-Monster und kann sonst nicht wiederbelebt werden."
+ "a": "Only if Maximus was properly Special Summoned first. It is a semi-Nomi monster and cannot be revived otherwise."
 },
 {
  "i": "i44s",
@@ -51885,10 +50823,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "Does Cross Porter's effect miss the timing if it is used as Synchro Material (for Junk Warrior)?",
  "s": "Cross Porter is sent to the GY as Synchro Material for Junk Warrior.",
- "a": "Yes. Cross Porter's optional \"when\" effect misses timing when it is sent as Synchro Material.",
- "qd": "Verpasst der Effekt von „Querteleportierer“ den Zeitpunkt, wenn er als Synchromaterial (für „Gerümpelkrieger“) verwendet wird?",
- "sd": "„Querteleportierer“ wird als Synchromaterial für „Gerümpelkrieger“ auf den Friedhof gelegt.",
- "ad": "Ja. Der optionale „Wenn“-Effekt von „Querteleportierer“ verpasst den Zeitpunkt, wenn er als Synchromaterial gelegt wird."
+ "a": "Yes. Cross Porter's optional \"when\" effect misses timing when it is sent as Synchro Material."
 },
 {
  "i": "i44t",
@@ -51896,10 +50831,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Imperial Iron Wall is chained to Allure of Darkness, do you discard your hand?",
  "s": "Allure of Darkness is activated and Imperial Iron Wall is chained.",
- "a": "No. You can reveal a DARK monster instead of banishing. If Iron Wall was already face-up, you could not activate Allure at all.",
- "qd": "Wenn „Kaiserliche Eisenmauer“ als Kette auf „Verlockung der Finsternis“ aktiviert wird, wirfst du deine Hand ab?",
- "sd": "„Verlockung der Finsternis“ wird aktiviert, und „Kaiserliche Eisenmauer“ wird als Kette aktiviert.",
- "ad": "Nein. Du kannst stattdessen ein FINSTERNIS-Monster vorzeigen, anstatt es zu verbannen. Wäre Iron Wall bereits offen gewesen, hättest du Allure gar nicht aktivieren können."
+ "a": "No. You can reveal a DARK monster instead of banishing. If Iron Wall was already face-up, you could not activate Allure at all."
 },
 {
  "i": "i44u",
@@ -51907,10 +50839,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon destroys the field and cannot Special Summon a monster, do other effects miss timing?",
  "s": "Light and Darkness Dragon resolves its effect but has no valid target to Summon.",
- "a": "No. Effects only miss timing if the Summon happens and is the last thing to occur. If no monster is Summoned, they do not miss timing for that reason.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ das Spielfeld zerstört und kein Monster als Spezialbeschwörung beschwören kann, verpassen andere Effekte den Zeitpunkt?",
- "sd": "„Drache des Lichts und der Finsternis“ handelt seinen Effekt ab, hat aber kein gültiges Ziel zum Beschwören.",
- "ad": "Nein. Effekte verpassen den Zeitpunkt nur, wenn die Beschwörung stattfindet und das Letzte ist, was passiert. Wird kein Monster beschworen, verpassen sie aus diesem Grund nicht den Zeitpunkt."
+ "a": "No. Effects only miss timing if the Summon happens and is the last thing to occur. If no monster is Summoned, they do not miss timing for that reason."
 },
 {
  "i": "i44v",
@@ -51918,10 +50847,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Elemental HERO Absolute Zero is returned to the Extra Deck by Compulsory Evacuation Device, does its effect activate?",
  "s": "Absolute Zero is face-up and is returned to the Extra Deck by Compulsory Evacuation Device.",
- "a": "Yes. Absolute Zero's effect activates when it leaves the field while face-up.",
- "qd": "Wenn „Elementar-HELD Absoluter Nullpunkt“ durch „Zwangsevakuierungsgerät“ ins Extra Deck zurückgegeben wird, wird sein Effekt aktiviert?",
- "sd": "Absolute Zero liegt offen und wird durch „Zwangsevakuierungsgerät“ ins Extra Deck zurückgegeben.",
- "ad": "Ja. Der Effekt von Absolute Zero wird aktiviert, wenn er das Spielfeld verlässt, während er offen liegt."
+ "a": "Yes. Absolute Zero's effect activates when it leaves the field while face-up."
 },
 {
  "i": "i44w",
@@ -51929,10 +50855,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Debris Dragon revives Ryko and I flip it face-down, can Ryko's effect be used after it is flipped face-up again?",
  "s": "Ryko is Special Summoned by Debris Dragon and then flipped face-down by Book of Moon.",
- "a": "Yes. Flipping it face-down removes the lingering negation, so it can use its effect once flipped face-up again.",
- "qd": "Wenn „Trümmerdrache“ Ryko wiederbelebt und ich ihn verdeckt drehe, kann der Effekt von Ryko verwendet werden, nachdem er wieder aufgedeckt wurde?",
- "sd": "Ryko wird durch „Trümmerdrache“ als Spezialbeschwörung beschworen und dann durch „Buch des Mondes“ verdeckt gedreht.",
- "ad": "Ja. Das Verdecktdrehen entfernt die fortbestehende Annullierung, daher kann er seinen Effekt verwenden, sobald er wieder aufgedeckt wird."
+ "a": "Yes. Flipping it face-down removes the lingering negation, so it can use its effect once flipped face-up again."
 },
 {
  "i": "i44x",
@@ -51940,10 +50863,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Magical Citadel of Endymion is on the field with counters and my opponent activates another Field Spell, can Citadel protect itself?",
  "s": "A new Field Spell is activated while Magical Citadel of Endymion is face-up with counters.",
- "a": "No. It is destroyed by game mechanics when the new Field Spell resolves, and its protection effect does not apply.",
- "qd": "Wenn „Magische Zitadelle von Endymion“ mit Zählmarken auf dem Spielfeld liegt und mein Gegner einen anderen Spielfeldzauber aktiviert, kann Citadel sich selbst schützen?",
- "sd": "Ein neuer Spielfeldzauber wird aktiviert, während „Magische Zitadelle von Endymion“ mit Zählmarken offen liegt.",
- "ad": "Nein. Sie wird durch die Spielmechanik zerstört, wenn der neue Spielfeldzauber abgehandelt wird, und ihr Schutzeffekt wird nicht angewendet."
+ "a": "No. It is destroyed by game mechanics when the new Field Spell resolves, and its protection effect does not apply."
 },
 {
  "i": "i44y",
@@ -51951,10 +50871,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Spirit Reaper is attacked, flipped, and then Forbidden Chalice is used on it, is it destroyed by battle or by its own effect?",
  "s": "Spirit Reaper is flipped face-up during an attack and Forbidden Chalice is activated on it.",
- "a": "It is destroyed by battle. Chalice negates Reaper's effect before it would apply.",
- "qd": "Wenn „Geister-Sensenmann“ angegriffen, aufgedeckt und dann „Verbotener Kelch“ auf ihn verwendet wird, wird er durch Kampf oder durch seinen eigenen Effekt zerstört?",
- "sd": "„Geister-Sensenmann“ wird während eines Angriffs aufgedeckt, und „Verbotener Kelch“ wird auf ihn aktiviert.",
- "ad": "Er wird durch Kampf zerstört. Chalice annulliert den Effekt von Reaper, bevor er angewendet würde."
+ "a": "It is destroyed by battle. Chalice negates Reaper's effect before it would apply."
 },
 {
  "i": "i44z",
@@ -51962,10 +50879,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Doomcaliber Knight respond to Spirit Reaper's self-destruction effect?",
  "s": "Spirit Reaper would be destroyed by its own effect after being targeted.",
- "a": "No. Spirit Reaper's self-destruction does not start a chain, so Doomcaliber Knight cannot respond.",
- "qd": "Kann „Schädelsuchender Ritter“ auf den Selbstzerstörungseffekt von „Geister-Sensenmann“ antworten?",
- "sd": "„Geister-Sensenmann“ würde durch seinen eigenen Effekt zerstört werden, nachdem er als Ziel gewählt wurde.",
- "ad": "Nein. Die Selbstzerstörung von „Geister-Sensenmann“ startet keine Kette, daher kann „Schädelsuchender Ritter“ nicht antworten."
+ "a": "No. Spirit Reaper's self-destruction does not start a chain, so Doomcaliber Knight cannot respond."
 },
 {
  "i": "i450",
@@ -51973,10 +50887,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you chain Gravity Bind to an attack declaration?",
  "s": "An attack is declared and Gravity Bind is activated in response.",
- "a": "Yes. The attack stops once Gravity Bind resolves.",
- "qd": "Kann man „Schwerkraftbindung“ als Kette auf eine Angriffsdeklaration aktivieren?",
- "sd": "Ein Angriff wird deklariert, und „Schwerkraftbindung“ wird als Antwort aktiviert.",
- "ad": "Ja. Der Angriff stoppt, sobald „Schwerkraftbindung“ abgehandelt ist."
+ "a": "Yes. The attack stops once Gravity Bind resolves."
 },
 {
  "i": "i451",
@@ -51984,10 +50895,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "How does damage calculation work when Gaia Plate battles Clear Vice Dragon in both directions?",
  "s": "Gaia Plate and Clear Vice Dragon battle, with each card attacking in separate scenarios.",
- "a": "If Gaia Plate attacks Clear Vice Dragon, Clear Vice's ATK-doubling does not apply (only when it attacks), so Gaia Plate's 2800 ATK destroys Clear Vice. If Clear Vice attacks Gaia Plate, Clear Vice first becomes 5600 ATK, then Gaia Plate halves it to 2800 during damage calculation, so both are destroyed.",
- "qd": "Wie funktioniert die Schadensberechnung, wenn Gaia Plate in beide Richtungen gegen „Freier lasterhafter Drache“ kämpft?",
- "sd": "Gaia Plate und „Freier lasterhafter Drache“ kämpfen, wobei jede Karte in getrennten Szenarien angreift.",
- "ad": "Greift Gaia Plate „Freier lasterhafter Drache“ an, wird die ATK-Verdopplung von Clear Vice nicht angewendet (nur wenn er angreift), daher zerstören die 2800 ATK von Gaia Plate Clear Vice. Greift Clear Vice Gaia Plate an, hat Clear Vice zuerst 5600 ATK, dann halbiert Gaia Plate sie während der Schadensberechnung auf 2800, daher werden beide zerstört."
+ "a": "If Gaia Plate attacks Clear Vice Dragon, Clear Vice's ATK-doubling does not apply (only when it attacks), so Gaia Plate's 2800 ATK destroys Clear Vice. If Clear Vice attacks Gaia Plate, Clear Vice first becomes 5600 ATK, then Gaia Plate halves it to 2800 during damage calculation, so both are destroyed."
 },
 {
  "i": "i452",
@@ -51995,10 +50903,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Morphtronic Slingen's Attack Position effect target in Edison?",
  "s": "Morphtronic Slingen activates its effect to destroy a card by tributing a Morphtronic monster.",
- "a": "Yes. In Edison, the effect targets the card it will destroy.",
- "qd": "Wählt der Effekt in Angriffsposition von „Morphtronische Schleuder“ in Edison ein Ziel?",
- "sd": "„Morphtronische Schleuder“ aktiviert seinen Effekt, um eine Karte zu zerstören, indem ein Morphtronic-Monster als Tribut angeboten wird.",
- "ad": "Ja. In Edison wählt der Effekt die Karte, die er zerstören wird, als Ziel."
+ "a": "Yes. In Edison, the effect targets the card it will destroy."
 },
 {
  "i": "i453",
@@ -52006,10 +50911,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Super Rejuvenation makes me draw more cards than I have in my Deck, do I lose even if I would draw into Exodia?",
  "s": "Super Rejuvenation resolves and you are required to draw more cards than remain in your Deck.",
- "a": "Yes. You lose as soon as you are required to draw and cannot; Exodia does not win mid-resolution of a single effect.",
- "qd": "Wenn ich durch „Superverjüngung“ mehr Karten ziehen muss, als ich im Deck habe, verliere ich dann, selbst wenn ich Exodia ziehen würde?",
- "sd": "„Superverjüngung“ wird abgehandelt, und du musst mehr Karten ziehen, als noch in deinem Deck sind.",
- "ad": "Ja. Du verlierst, sobald du ziehen musst und es nicht kannst; Exodia gewinnt nicht mitten in der Abhandlung eines einzelnen Effekts."
+ "a": "Yes. You lose as soon as you are required to draw and cannot; Exodia does not win mid-resolution of a single effect."
 },
 {
  "i": "i454",
@@ -52017,10 +50919,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon destroys the field and Special Summons a monster, does Geartown miss timing?",
  "s": "Light and Darkness Dragon resolves its effect to destroy all cards and Special Summon a monster.",
- "a": "Yes, if LADD successfully Special Summons a monster, that Summon is the last thing to happen and Geartown will miss timing. If no monster is Summoned, Geartown does not miss timing for that reason.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ das Spielfeld zerstört und ein Monster als Spezialbeschwörung beschwört, verpasst „Antriebsstadt“ den Zeitpunkt?",
- "sd": "„Drache des Lichts und der Finsternis“ handelt seinen Effekt ab, alle Karten zu zerstören und ein Monster als Spezialbeschwörung zu beschwören.",
- "ad": "Ja, wenn LADD erfolgreich ein Monster als Spezialbeschwörung beschwört, ist diese Beschwörung das Letzte, was passiert, und „Antriebsstadt“ verpasst den Zeitpunkt. Wird kein Monster beschworen, verpasst „Antriebsstadt“ aus diesem Grund nicht den Zeitpunkt."
+ "a": "Yes, if LADD successfully Special Summons a monster, that Summon is the last thing to happen and Geartown will miss timing. If no monster is Summoned, Geartown does not miss timing for that reason."
 },
 {
  "i": "i455",
@@ -52028,10 +50927,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Brain Control Nitro Warrior and attack, does it gain its ATK boost?",
  "s": "Nitro Warrior is controlled by Brain Control during the Battle Phase.",
- "a": "Not from Brain Control itself. Nitro Warrior only gains ATK when you activate a Spell Card while you control it.",
- "qd": "Wenn ich „Nitrokrieger“ mit „Gehirnkontrolle“ übernehme und angreife, erhält er seine ATK-Erhöhung?",
- "sd": "„Nitrokrieger“ wird während der Battle Phase durch „Gehirnkontrolle“ kontrolliert.",
- "ad": "Nicht durch „Gehirnkontrolle“ selbst. „Nitrokrieger“ erhält nur ATK, wenn du eine Zauberkarte aktivierst, während du ihn kontrollierst."
+ "a": "Not from Brain Control itself. Nitro Warrior only gains ATK when you activate a Spell Card while you control it."
 },
 {
  "i": "i456",
@@ -52039,10 +50935,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dark Bribe negates Dimensional Prison activated on your attack declaration, can you activate Van'Dalgyon the Dark Dragon Lord after the chain resolves?",
  "s": "Player A declares an attack, Player B activates Dimensional Prison, and Player A negates it with Dark Bribe.",
- "a": "Yes. Only one chain can be built in the attack declaration window, but any number of chains can follow in the Battle Step before the Damage Step, so Van'Dalgyon activates and resolves there.",
- "qd": "Wenn „Finstere Bestechung“ ein auf deine Angriffsdeklaration aktiviertes „Dimensionsgefängnis“ annulliert, kannst du „Van'Dalgyon der finstere Drachenherrscher“ aktivieren, nachdem die Kette abgehandelt ist?",
- "sd": "Spieler A deklariert einen Angriff, Spieler B aktiviert „Dimensionsgefängnis“, und Spieler A annulliert es mit „Finstere Bestechung“.",
- "ad": "Ja. Im Fenster der Angriffsdeklaration kann nur eine Kette gebildet werden, aber im Battle Step vor dem Damage Step können beliebig viele Ketten folgen, daher wird Van'Dalgyon dort aktiviert und abgehandelt."
+ "a": "Yes. Only one chain can be built in the attack declaration window, but any number of chains can follow in the Battle Step before the Damage Step, so Van'Dalgyon activates and resolves there."
 },
 {
  "i": "i457",
@@ -52050,10 +50943,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Dragon activate its effect in the Damage Step?",
  "s": "An effect that would destroy cards is activated during the Damage Step.",
- "a": "Yes. Stardust Dragon can activate in the Damage Step because it negates activations.",
- "qd": "Kann „Sternenstaubdrache“ seinen Effekt im Damage Step aktivieren?",
- "sd": "Ein Effekt, der Karten zerstören würde, wird während des Damage Step aktiviert.",
- "ad": "Ja. „Sternenstaubdrache“ kann im Damage Step aktiviert werden, weil er Aktivierungen annulliert."
+ "a": "Yes. Stardust Dragon can activate in the Damage Step because it negates activations."
 },
 {
  "i": "i458",
@@ -52061,10 +50951,7 @@ window.EDFAQ={
  "t": [],
  "q": "After a Ritual Summon of Relinquished, do I have priority to use its equip effect before my opponent responds?",
  "s": "Relinquished is successfully Ritual Summoned and the opponent has a quick response.",
- "a": "Yes. The turn player has priority to activate Relinquished's effect as Chain Link 1. If the opponent chains removal and Relinquished leaves the field, the targeted monster is sent to the GY.",
- "qd": "Habe ich nach einer Ritualbeschwörung von „Aufgegeben“ Priorität, seinen Ausrüstungseffekt zu verwenden, bevor mein Gegner antwortet?",
- "sd": "„Aufgegeben“ wird erfolgreich als Ritualbeschwörung beschworen, und der Gegner hat eine schnelle Antwort.",
- "ad": "Ja. Der Spieler am Zug hat Priorität, den Effekt von „Aufgegeben“ als Glied 1 zu aktivieren. Aktiviert der Gegner ein Entfernen als Kette und „Aufgegeben“ verlässt das Spielfeld, wird das als Ziel gewählte Monster auf den Friedhof gelegt."
+ "a": "Yes. The turn player has priority to activate Relinquished's effect as Chain Link 1. If the opponent chains removal and Relinquished leaves the field, the targeted monster is sent to the GY."
 },
 {
  "i": "i459",
@@ -52072,10 +50959,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a Six Samurai sacrifices another Six Samurai to protect the attacker from Catastor, does the attack still proceed?",
  "s": "A Six Samurai attacks Ally of Justice Catastor and another Samurai can be sent to protect it.",
- "a": "Catastor's effect only applies once. If the protection effect is used, the battle continues and damage is calculated normally.",
- "qd": "Wenn ein Six-Samurai-Monster ein anderes Six-Samurai-Monster opfert, um den Angreifer vor Catastor zu schützen, wird der Angriff trotzdem fortgesetzt?",
- "sd": "Ein Six-Samurai-Monster greift „Verbündeter der Gerechtigkeit Catastor“ an, und ein anderes Samurai-Monster kann zum Schutz gelegt werden.",
- "ad": "Der Effekt von Catastor wird nur einmal angewendet. Wird der Schutzeffekt verwendet, geht der Kampf weiter, und der Schaden wird normal berechnet."
+ "a": "Catastor's effect only applies once. If the protection effect is used, the battle continues and damage is calculated normally."
 },
 {
  "i": "i45a",
@@ -52083,10 +50967,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate a new Magical Citadel of Endymion, do I move counters from the old one?",
  "s": "A new copy of Magical Citadel of Endymion is activated while another is on the field.",
- "a": "No. The old Magical Citadel of Endymion is destroyed by game mechanics before the new one resolves, so its Spell Counters are not moved to the new copy.",
- "qd": "Wenn ich eine neue „Magische Zitadelle von Endymion“ aktiviere, verschiebe ich die Zählmarken von der alten?",
- "sd": "Ein neues Exemplar von „Magische Zitadelle von Endymion“ wird aktiviert, während ein anderes auf dem Spielfeld liegt.",
- "ad": "Nein. Die alte „Magische Zitadelle von Endymion“ wird durch die Spielmechanik zerstört, bevor die neue abgehandelt wird, daher werden ihre Zauberzählmarken nicht auf das neue Exemplar verschoben."
+ "a": "No. The old Magical Citadel of Endymion is destroyed by game mechanics before the new one resolves, so its Spell Counters are not moved to the new copy."
 },
 {
  "i": "i45b",
@@ -52094,10 +50975,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Bottomless Trap Hole be activated when Dimensional Alchemist uses priority to activate its effect?",
  "s": "Dimensional Alchemist is Summoned and its effect is activated as Chain Link 1.",
- "a": "No. Bottomless cannot be chained because Alchemist is not 1500 ATK or more at that moment due to its effect activating as CL1.",
- "qd": "Kann „Bodenlose Fallgrube“ aktiviert werden, wenn „Dimensionsalchemist“ seine Priorität nutzt, um seinen Effekt zu aktivieren?",
- "sd": "„Dimensionsalchemist“ wird beschworen, und sein Effekt wird als Glied 1 aktiviert.",
- "ad": "Nein. Bottomless kann nicht als Kette aktiviert werden, weil Alchemist in diesem Moment keine 1500 oder mehr ATK hat, da sein Effekt als Glied 1 aktiviert wird."
+ "a": "No. Bottomless cannot be chained because Alchemist is not 1500 ATK or more at that moment due to its effect activating as CL1."
 },
 {
  "i": "i45c",
@@ -52105,10 +50983,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Vayu resolve if D.D. Crow is chained to it?",
  "s": "Vayu activates in the GY and D.D. Crow is chained to banish a target.",
- "a": "No. If the target is removed, Vayu cannot resolve properly.",
- "qd": "Wird Vayu abgehandelt, wenn „D.D. Krähe“ darauf als Kette aktiviert wird?",
- "sd": "Vayu wird im Friedhof aktiviert, und „D.D. Krähe“ wird als Kette aktiviert, um ein Ziel zu verbannen.",
- "ad": "Nein. Wenn das Ziel entfernt wird, kann Vayu nicht ordnungsgemäß abgehandelt werden."
+ "a": "No. If the target is removed, Vayu cannot resolve properly."
 },
 {
  "i": "i45d",
@@ -52116,10 +50991,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon attacks, you activate Scrap-Iron Scarecrow, LaDD negates it as Chain Link 2, and you chain Dimensional Prison on LaDD as Chain Link 3, is Scarecrow Set again?",
  "s": "LaDD attacks; CL1 Scrap-Iron Scarecrow, CL2 LaDD's negation, CL3 Dimensional Prison targeting LaDD.",
- "a": "Yes. LaDD is banished, so its negation (which needs it to lose exactly 500 ATK/DEF) does nothing and Scarecrow resolves. It cannot negate the banished attacker's attack, but its 'also, after that' clause still Sets it.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ angreift, du „Eisenschrott-Vogelscheuche“ aktivierst, LaDD es als Glied 2 annulliert und du „Dimensionsgefängnis“ auf LaDD als Glied 3 aktivierst, wird Scarecrow wieder gesetzt?",
- "sd": "LaDD greift an; Glied 1 „Eisenschrott-Vogelscheuche“, Glied 2 Annullierung von LaDD, Glied 3 „Dimensionsgefängnis“ mit LaDD als Ziel.",
- "ad": "Ja. LaDD wird verbannt, daher bewirkt seine Annullierung (die verlangt, dass er genau 500 ATK/DEF verliert) nichts, und Scarecrow wird abgehandelt. Es kann den Angriff des verbannten Angreifers nicht annullieren, aber seine „außerdem, danach“-Klausel setzt es trotzdem."
+ "a": "Yes. LaDD is banished, so its negation (which needs it to lose exactly 500 ATK/DEF) does nothing and Scarecrow resolves. It cannot negate the banished attacker's attack, but its 'also, after that' clause still Sets it."
 },
 {
  "i": "i45e",
@@ -52127,10 +50999,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Forbidden Chalice work on Caius the Shadow Monarch?",
  "s": "Caius is on the field and Forbidden Chalice is activated targeting it.",
- "a": "Yes. Chalice can negate Caius's effects and increase its ATK.",
- "qd": "Wirkt „Verbotener Kelch“ auf „Caius der Schattenmonarch“?",
- "sd": "Caius liegt auf dem Spielfeld, und „Verbotener Kelch“ wird mit ihm als Ziel aktiviert.",
- "ad": "Ja. Chalice kann die Effekte von Caius annullieren und seine ATK erhöhen."
+ "a": "Yes. Chalice can negate Caius's effects and increase its ATK."
 },
 {
  "i": "i45f",
@@ -52138,10 +51007,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Special Summon Grandmaster, do I have priority to activate Yaichi before Torrential Tribute?",
  "s": "Grandmaster is Special Summoned while Yaichi is face-up.",
- "a": "Yes. The turn player has priority to activate Yaichi. However, Yaichi must still resolve with a face-up Six Samurai on the field, so if Torrential resolves and clears the field, Yaichi will not destroy the target.",
- "qd": "Wenn ich Grandmaster als Spezialbeschwörung beschwöre, habe ich Priorität, Yaichi vor „Reißender Tribut“ zu aktivieren?",
- "sd": "Grandmaster wird als Spezialbeschwörung beschworen, während Yaichi offen liegt.",
- "ad": "Ja. Der Spieler am Zug hat Priorität, Yaichi zu aktivieren. Yaichi muss jedoch weiterhin mit einem offenen Six-Samurai-Monster auf dem Spielfeld abgehandelt werden, daher zerstört Yaichi das Ziel nicht, wenn Torrential abgehandelt wird und das Spielfeld räumt."
+ "a": "Yes. The turn player has priority to activate Yaichi. However, Yaichi must still resolve with a face-up Six Samurai on the field, so if Torrential resolves and clears the field, Yaichi will not destroy the target."
 },
 {
  "i": "i45g",
@@ -52149,10 +51015,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a Gladiator Beast is negated, can it still tag out?",
  "s": "A Gladiator Beast's effects are negated but it attempts to tag out.",
- "a": "It can still pay the cost to shuffle into the Deck, but it will not Special Summon a replacement from the Deck.",
- "qd": "Wenn ein Gladiator Beast annulliert wird, kann es trotzdem ausgewechselt werden?",
- "sd": "Die Effekte eines Gladiator Beast sind annulliert, aber es versucht, ausgewechselt zu werden.",
- "ad": "Es kann die Kosten weiterhin bezahlen und ins Deck gemischt werden, aber es beschwört keinen Ersatz aus dem Deck als Spezialbeschwörung."
+ "a": "It can still pay the cost to shuffle into the Deck, but it will not Special Summon a replacement from the Deck."
 },
 {
  "i": "i45h",
@@ -52160,10 +51023,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can two copies of Kalut be used on the same attack to give +2800 ATK?",
  "s": "A Blackwing attacks and two Kaluts are activated from hand.",
- "a": "Yes. Multiple Kaluts can be chained on the same attack.",
- "qd": "Können zwei Exemplare von Kalut beim selben Angriff verwendet werden, um +2800 ATK zu geben?",
- "sd": "Ein Blackwing-Monster greift an, und zwei Kaluts werden aus der Hand aktiviert.",
- "ad": "Ja. Mehrere Kaluts können beim selben Angriff als Kette aktiviert werden."
+ "a": "Yes. Multiple Kaluts can be chained on the same attack."
 },
 {
  "i": "i45i",
@@ -52171,10 +51031,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I set a monster the turn I activate Hidden Armory?",
  "s": "Hidden Armory is activated and you want to Normal Set a monster that turn.",
- "a": "No. Hidden Armory prevents you from Normal Summoning or Setting a monster that turn.",
- "qd": "Kann ich in dem Spielzug, in dem ich „Versteckte Waffenkammer“ aktiviere, ein Monster setzen?",
- "sd": "„Versteckte Waffenkammer“ wird aktiviert, und du willst in diesem Spielzug ein Monster als Normalbeschwörung setzen.",
- "ad": "Nein. „Versteckte Waffenkammer“ verhindert, dass du in diesem Spielzug ein Monster als Normalbeschwörung beschwörst oder setzt."
+ "a": "No. Hidden Armory prevents you from Normal Summoning or Setting a monster that turn."
 },
 {
  "i": "i45j",
@@ -52182,10 +51039,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Card Trooper's Summon is negated by Solemn Judgment, can its effect activate?",
  "s": "Card Trooper's Summon is negated by Solemn Judgment.",
- "a": "No. Because the Summon is negated, Card Trooper is not successfully Summoned and its effect cannot activate.",
- "qd": "Wenn die Beschwörung von „Kartenkavallerist“ durch „Feierliches Urteil“ annulliert wird, kann sein Effekt aktiviert werden?",
- "sd": "Die Beschwörung von „Kartenkavallerist“ wird durch „Feierliches Urteil“ annulliert.",
- "ad": "Nein. Weil die Beschwörung annulliert wird, wird „Kartenkavallerist“ nicht erfolgreich beschworen, und sein Effekt kann nicht aktiviert werden."
+ "a": "No. Because the Summon is negated, Card Trooper is not successfully Summoned and its effect cannot activate."
 },
 {
  "i": "i45k",
@@ -52193,10 +51047,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Sirocco activate its effect if it is the only Blackwing on the field, and does it gain ATK?",
  "s": "Sirocco is the only Blackwing on the field and its effect is activated.",
- "a": "Yes, it can be activated, but it gains no ATK because there is no other Blackwing to count.",
- "qd": "Kann Sirocco seinen Effekt aktivieren, wenn er das einzige Blackwing-Monster auf dem Spielfeld ist, und erhält er ATK?",
- "sd": "Sirocco ist das einzige Blackwing-Monster auf dem Spielfeld, und sein Effekt wird aktiviert.",
- "ad": "Ja, er kann aktiviert werden, erhält aber keine ATK, weil es kein anderes Blackwing-Monster gibt, das gezählt werden kann."
+ "a": "Yes, it can be activated, but it gains no ATK because there is no other Blackwing to count."
 },
 {
  "i": "i45l",
@@ -52204,10 +51055,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Compulsory Evacuation Device be activated during the Damage Step to avoid Kalut?",
  "s": "Kalut is activated during damage calculation and you want to respond with Compulsory Evacuation Device.",
- "a": "No. Compulsory Evacuation Device cannot be activated in the Damage Step.",
- "qd": "Kann „Zwangsevakuierungsgerät“ während des Damage Step aktiviert werden, um Kalut auszuweichen?",
- "sd": "Kalut wird während der Schadensberechnung aktiviert, und du willst mit „Zwangsevakuierungsgerät“ antworten.",
- "ad": "Nein. „Zwangsevakuierungsgerät“ kann nicht im Damage Step aktiviert werden."
+ "a": "No. Compulsory Evacuation Device cannot be activated in the Damage Step."
 },
 {
  "i": "i45m",
@@ -52215,10 +51063,7 @@ window.EDFAQ={
  "t": [],
  "q": "How does Morphing Jar #2 resolve while Fossil Dyna is face-up?",
  "s": "Morphing Jar #2 is flipped face-up while Fossil Dyna is on the field.",
- "a": "Morphing Jar #2 shuffles all monsters into the Deck first. By the time Special Summons would occur, Fossil Dyna is no longer on the field, so the Special Summons proceed as normal.",
- "qd": "Wie wird „Verwandlungskrug #2“ abgehandelt, während Fossil Dyna offen liegt?",
- "sd": "„Verwandlungskrug #2“ wird aufgedeckt, während Fossil Dyna auf dem Spielfeld liegt.",
- "ad": "„Verwandlungskrug #2“ mischt zuerst alle Monster ins Deck. Wenn die Spezialbeschwörungen stattfinden würden, liegt Fossil Dyna nicht mehr auf dem Spielfeld, daher laufen die Spezialbeschwörungen normal ab."
+ "a": "Morphing Jar #2 shuffles all monsters into the Deck first. By the time Special Summons would occur, Fossil Dyna is no longer on the field, so the Special Summons proceed as normal."
 },
 {
  "i": "i45n",
@@ -52226,10 +51071,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Bottomless Trap Hole is chained to Dark Grepher, do its effects still resolve?",
  "s": "Dark Grepher is Summoned and Bottomless Trap Hole is activated.",
- "a": "Yes. You discard 1 DARK as the cost when activating, and Grepher's effect still resolves and sends a DARK from the Deck even though Bottomless removed Grepher.",
- "qd": "Wenn „Bodenlose Fallgrube“ als Kette auf „Finsterer Grepher“ aktiviert wird, werden seine Effekte trotzdem abgehandelt?",
- "sd": "„Finsterer Grepher“ wird beschworen, und „Bodenlose Fallgrube“ wird aktiviert.",
- "ad": "Ja. Du wirfst bei der Aktivierung 1 FINSTERNIS-Monster als Kosten ab, und der Effekt von Grepher wird trotzdem abgehandelt und legt ein FINSTERNIS-Monster aus dem Deck, obwohl Bottomless Grepher entfernt hat."
+ "a": "Yes. You discard 1 DARK as the cost when activating, and Grepher's effect still resolves and sends a DARK from the Deck even though Bottomless removed Grepher."
 },
 {
  "i": "i45o",
@@ -52237,10 +51079,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Starlight Road be activated in response to Magical Hats?",
  "s": "Magical Hats resolves and sets cards that will be destroyed if they are not Hats.",
- "a": "No. The destruction is a condition of Magical Hats, not an activated effect that would destroy multiple cards, so Starlight Road cannot be used.",
- "qd": "Kann „Straße zum Sternenlicht“ als Antwort auf „Magische Hüte“ aktiviert werden?",
- "sd": "„Magische Hüte“ wird abgehandelt und setzt Karten, die zerstört werden, wenn sie keine Hüte sind.",
- "ad": "Nein. Die Zerstörung ist eine Bedingung von „Magische Hüte“, kein aktivierter Effekt, der mehrere Karten zerstören würde, daher kann „Straße zum Sternenlicht“ nicht verwendet werden."
+ "a": "No. The destruction is a condition of Magical Hats, not an activated effect that would destroy multiple cards, so Starlight Road cannot be used."
 },
 {
  "i": "i45p",
@@ -52248,10 +51087,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Sirocco gain ATK from a face-down Blackwing monster?",
  "s": "A face-down Blackwing is on the field while Sirocco's effect is activated.",
- "a": "No. Face-down monsters are not treated as Blackwings for Sirocco's effect.",
- "qd": "Erhält Sirocco ATK durch ein verdecktes Blackwing-Monster?",
- "sd": "Ein verdecktes Blackwing-Monster liegt auf dem Spielfeld, während der Effekt von Sirocco aktiviert wird.",
- "ad": "Nein. Verdeckte Monster werden für den Effekt von Sirocco nicht als Blackwing-Monster behandelt."
+ "a": "No. Face-down monsters are not treated as Blackwings for Sirocco's effect."
 },
 {
  "i": "i45q",
@@ -52259,10 +51095,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dark Armed Dragon is Special Summoned and I chain Book of Moon, can it still activate its effect?",
  "s": "Dark Armed Dragon is Summoned and Book of Moon is chained to flip it face-down.",
- "a": "Yes. The turn player can activate Dark Armed Dragon's effect as Chain Link 1, and Book of Moon as Chain Link 2 does not stop the activation.",
- "qd": "Wenn „Finsterer bewaffneter Drache“ als Spezialbeschwörung beschworen wird und ich „Buch des Mondes“ als Kette aktiviere, kann er seinen Effekt trotzdem aktivieren?",
- "sd": "„Finsterer bewaffneter Drache“ wird beschworen, und „Buch des Mondes“ wird als Kette aktiviert, um ihn verdeckt zu drehen.",
- "ad": "Ja. Der Spieler am Zug kann den Effekt von „Finsterer bewaffneter Drache“ als Glied 1 aktivieren, und „Buch des Mondes“ als Glied 2 verhindert die Aktivierung nicht."
+ "a": "Yes. The turn player can activate Dark Armed Dragon's effect as Chain Link 1, and Book of Moon as Chain Link 2 does not stop the activation."
 },
 {
  "i": "i45r",
@@ -52270,10 +51103,7 @@ window.EDFAQ={
  "t": [],
  "q": "Under Skill Drain, what happens to Debris Dragon's effect and its Synchro Material restrictions, and why is Vayu's 'cannot be used as Synchro Material' negated?",
  "s": "Skill Drain is face-up; Debris Dragon is Normal Summoned and Blackwing - Vayu the Emblem of Honor is face-up on the field.",
- "a": "Debris Dragon's Summon effect does not resolve while it stays face-up under Skill Drain, but its Synchro Material restrictions are conditions and still apply. Vayu's 'cannot be used as Synchro Material' is a continuous effect, so Skill Drain negates it. Skill Drain does not affect Vayu's GY effect.",
- "qd": "Was passiert unter „Kräfte rauben“ mit dem Effekt von „Trümmerdrache“ und seinen Einschränkungen als Synchromaterial, und warum wird Vayus „kann nicht als Synchromaterial verwendet werden“ annulliert?",
- "sd": "„Kräfte rauben“ liegt offen; „Trümmerdrache“ wird als Normalbeschwörung beschworen, und „Schwarzflügel - Vayu das Symbol der Ehre“ liegt offen auf dem Spielfeld.",
- "ad": "Der Beschwörungseffekt von „Trümmerdrache“ wird nicht abgehandelt, solange er unter „Kräfte rauben“ offen bleibt, aber seine Einschränkungen als Synchromaterial sind Bedingungen und gelten weiterhin. Vayus „kann nicht als Synchromaterial verwendet werden“ ist ein Dauereffekt, daher annulliert „Kräfte rauben“ ihn. „Kräfte rauben“ beeinflusst den Friedhofseffekt von Vayu nicht."
+ "a": "Debris Dragon's Summon effect does not resolve while it stays face-up under Skill Drain, but its Synchro Material restrictions are conditions and still apply. Vayu's 'cannot be used as Synchro Material' is a continuous effect, so Skill Drain negates it. Skill Drain does not affect Vayu's GY effect."
 },
 {
  "i": "i45t",
@@ -52281,10 +51111,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I discard Volcanic Shell for Quickdraw Synchron, can I use Shell's effect with priority?",
  "s": "Quickdraw Synchron is Summoned by discarding Volcanic Shell.",
- "a": "Yes. Quickdraw's Summon is a successful Summon when the chain resolves, so you can use Shell's effect with priority, but D.D. Crow can still be chained to stop it.",
- "qd": "Wenn ich „Vulkanische Hülle“ für „Schnellziehsynchron“ abwerfe, kann ich den Effekt von Shell mit Priorität verwenden?",
- "sd": "„Schnellziehsynchron“ wird beschworen, indem „Vulkanische Hülle“ abgeworfen wird.",
- "ad": "Ja. Die Beschwörung von Quickdraw ist eine erfolgreiche Beschwörung, wenn die Kette abgehandelt ist, daher kannst du den Effekt von Shell mit Priorität verwenden, aber „D.D. Krähe“ kann trotzdem als Kette aktiviert werden, um ihn zu stoppen."
+ "a": "Yes. Quickdraw's Summon is a successful Summon when the chain resolves, so you can use Shell's effect with priority, but D.D. Crow can still be chained to stop it."
 },
 {
  "i": "i45v",
@@ -52292,10 +51119,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Revived King Ha Des stop Vayu if it destroys Vayu by battle?",
  "s": "Vayu is destroyed by battle by Revived King Ha Des.",
- "a": "Yes. Ha Des negates the effects of monsters it destroys by battle, so Vayu will not activate.",
- "qd": "Stoppt „Auferstandener König Ha Des“ Vayu, wenn er Vayu durch Kampf zerstört?",
- "sd": "Vayu wird durch „Auferstandener König Ha Des“ durch Kampf zerstört.",
- "ad": "Ja. Ha Des annulliert die Effekte von Monstern, die er durch Kampf zerstört, daher wird Vayu nicht aktiviert."
+ "a": "Yes. Ha Des negates the effects of monsters it destroys by battle, so Vayu will not activate."
 },
 {
  "i": "i45w",
@@ -52303,10 +51127,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is the Quick Effect of A-Team: Trap Disposal Unit optional in Edison?",
  "s": "A-Team: Trap Disposal Unit's Quick Effect would activate on the field.",
- "a": "Yes. It is optional; older wordings for similar cards like Dark Balter reflect this.",
- "qd": "Ist der Schnelleffekt von „A-Team: Fallenräumkommando“ in Edison optional?",
- "sd": "Der Schnelleffekt von „A-Team: Fallenräumkommando“ würde auf dem Spielfeld aktiviert werden.",
- "ad": "Ja. Er ist optional; ältere Formulierungen ähnlicher Karten wie Dark Balter spiegeln das wider."
+ "a": "Yes. It is optional; older wordings for similar cards like Dark Balter reflect this."
 },
 {
  "i": "i45x",
@@ -52314,10 +51135,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Oppression negates Stardust Dragon's End Phase revival, can Stardust try again that End Phase?",
  "s": "Stardust Dragon's End Phase effect to return is negated by Royal Oppression.",
- "a": "No. If Oppression negates the activation, Stardust cannot activate again in the same End Phase.",
- "qd": "Wenn „Unterdrückungsherrschaft“ die Wiederbelebung von „Sternenstaubdrache“ in der End Phase annulliert, kann Stardust es in dieser End Phase erneut versuchen?",
- "sd": "Der End-Phase-Effekt von „Sternenstaubdrache“, zurückzukehren, wird durch „Unterdrückungsherrschaft“ annulliert.",
- "ad": "Nein. Wenn Oppression die Aktivierung annulliert, kann Stardust in derselben End Phase nicht erneut aktiviert werden."
+ "a": "No. If Oppression negates the activation, Stardust cannot activate again in the same End Phase."
 },
 {
  "i": "i45z",
@@ -52325,10 +51143,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Chain Material be used to Fusion Summon Elemental HERO Absolute Zero?",
  "s": "Chain Material is active and you attempt to Fusion Summon Absolute Zero.",
- "a": "Yes. The materials are listed by type/attribute, not named, so Chain Material can be used.",
- "qd": "Kann „Kettenmaterial“ verwendet werden, um „Elementar-HELD Absoluter Nullpunkt“ als Fusionsbeschwörung zu beschwören?",
- "sd": "„Kettenmaterial“ ist aktiv, und du versuchst, Absolute Zero als Fusionsbeschwörung zu beschwören.",
- "ad": "Ja. Die Materialien sind nach Typ/Eigenschaft aufgeführt, nicht namentlich, daher kann „Kettenmaterial“ verwendet werden."
+ "a": "Yes. The materials are listed by type/attribute, not named, so Chain Material can be used."
 },
 {
  "i": "i460",
@@ -52336,10 +51151,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression be activated multiple times in the same chain?",
  "s": "Royal Oppression is flipped face-up and its effect is used.",
- "a": "If it is being flipped face-up, it cannot be activated multiple times in that same chain because it has not resolved. If it is already face-up, it can be used multiple times in a chain.",
- "qd": "Kann „Unterdrückungsherrschaft“ in derselben Kette mehrmals aktiviert werden?",
- "sd": "„Unterdrückungsherrschaft“ wird aufgedeckt, und sein Effekt wird verwendet.",
- "ad": "Wenn es gerade aufgedeckt wird, kann es in derselben Kette nicht mehrmals aktiviert werden, weil es noch nicht abgehandelt wurde. Liegt es bereits offen, kann es in einer Kette mehrmals verwendet werden."
+ "a": "If it is being flipped face-up, it cannot be activated multiple times in that same chain because it has not resolved. If it is already face-up, it can be used multiple times in a chain."
 },
 {
  "i": "i461",
@@ -52347,10 +51159,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you chain block Oppression when Summoning Black Rose Dragon with Debris Dragon and Dandylion?",
  "s": "Debris Dragon and Dandylion are used to Synchro Summon Black Rose Dragon.",
- "a": "No. Oppression can negate the Summon in the Summon negation window before any Dandylion triggers resolve.",
- "qd": "Kann man Oppression per Kettenblock umgehen, wenn man „Schwarzer Rosendrache“ mit „Trümmerdrache“ und „Löwenzahn-Löwe“ beschwört?",
- "sd": "„Trümmerdrache“ und „Löwenzahn-Löwe“ werden verwendet, um „Schwarzer Rosendrache“ als Synchrobeschwörung zu beschwören.",
- "ad": "Nein. Oppression kann die Beschwörung im Fenster für die Annullierung von Beschwörungen annullieren, bevor Trigger von „Löwenzahn-Löwe“ abgehandelt werden."
+ "a": "No. Oppression can negate the Summon in the Summon negation window before any Dandylion triggers resolve."
 },
 {
  "i": "i464",
@@ -52358,10 +51167,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my Ryko is attacked and mills Jinzo - Returner, can I Special Summon Jinzo?",
  "s": "Ryko is attacked, flips, and its effect sends Jinzo - Returner to the GY during resolution.",
- "a": "Yes. Jinzo - Returner can activate when it is sent to the GY by an effect, so it can resolve and Special Summon Jinzo.",
- "qd": "Wenn mein Ryko angegriffen wird und „Jinzo - Rückholer“ ablegt, kann ich Jinzo als Spezialbeschwörung beschwören?",
- "sd": "Ryko wird angegriffen, aufgedeckt, und sein Effekt legt „Jinzo - Rückholer“ während der Abhandlung auf den Friedhof.",
- "ad": "Ja. „Jinzo - Rückholer“ kann aktiviert werden, wenn er durch einen Effekt auf den Friedhof gelegt wird, daher kann er abgehandelt werden und Jinzo als Spezialbeschwörung beschwören."
+ "a": "Yes. Jinzo - Returner can activate when it is sent to the GY by an effect, so it can resolve and Special Summon Jinzo."
 },
 {
  "i": "i465",
@@ -52369,10 +51175,7 @@ window.EDFAQ={
  "t": [],
  "q": "If your opponent's Elemental HERO Ocean attacks your Vayu, you Tribute Vayu for Icarus Attack, Starlight Road Summons Stardust Dragon, and Stardust then attacks over your Shura, can Ocean attack you directly?",
  "s": "Ocean attacks your Vayu; you chain Icarus Attack Tributing Vayu, your opponent chains Starlight Road and Summons Stardust Dragon. You still control Shura.",
- "a": "No. Ocean already declared its attack; when Vayu left the field it could only attack Shura or stop attacking, so it can't wait and attack directly after Stardust destroys Shura.",
- "qd": "Wenn der „Elementar-HELD Ocean“ deines Gegners deinen Vayu angreift, du Vayu für „Icarus-Angriff“ als Tribut anbietest, „Straße zum Sternenlicht“ „Sternenstaubdrache“ beschwört und Stardust dann deinen Shura überwindet, kann Ocean dich direkt angreifen?",
- "sd": "Ocean greift deinen Vayu an; du aktivierst „Icarus-Angriff“ als Kette und bietest Vayu als Tribut an, dein Gegner aktiviert „Straße zum Sternenlicht“ als Kette und beschwört „Sternenstaubdrache“. Du kontrollierst weiterhin Shura.",
- "ad": "Nein. Ocean hat seinen Angriff bereits deklariert; als Vayu das Spielfeld verließ, konnte er nur Shura angreifen oder den Angriff abbrechen, daher kann er nicht abwarten und direkt angreifen, nachdem Stardust Shura zerstört hat."
+ "a": "No. Ocean already declared its attack; when Vayu left the field it could only attack Shura or stop attacking, so it can't wait and attack directly after Stardust destroys Shura."
 },
 {
  "i": "i466",
@@ -52380,10 +51183,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Skill Drain or Destiny HERO - Plasma is face-up, can Stardust Dragon still negate an effect by tributing itself?",
  "s": "Skill Drain or Destiny HERO - Plasma is face-up on the field, and Stardust Dragon is attempting to activate its effect that tributes itself as a cost.",
- "a": "Yes. Stardust Dragon tributes itself as a cost, so it is no longer face-up on the field when its effect resolves. Skill Drain and Plasma only negate the effects of face-up monsters, so Stardust's effect still resolves normally.",
- "qd": "Wenn „Kräfte rauben“ oder „Schicksals-HELD - Plasma“ offen liegt, kann „Sternenstaubdrache“ trotzdem einen Effekt annullieren, indem er sich selbst als Tribut anbietet?",
- "sd": "„Kräfte rauben“ oder „Schicksals-HELD - Plasma“ liegt offen auf dem Spielfeld, und „Sternenstaubdrache“ versucht, seinen Effekt zu aktivieren, bei dem er sich selbst als Kosten als Tribut anbietet.",
- "ad": "Ja. „Sternenstaubdrache“ bietet sich selbst als Kosten als Tribut an, daher liegt er nicht mehr offen auf dem Spielfeld, wenn sein Effekt abgehandelt wird. „Kräfte rauben“ und Plasma annullieren nur die Effekte offener Monster, daher wird der Effekt von Stardust normal abgehandelt."
+ "a": "Yes. Stardust Dragon tributes itself as a cost, so it is no longer face-up on the field when its effect resolves. Skill Drain and Plasma only negate the effects of face-up monsters, so Stardust's effect still resolves normally."
 },
 {
  "i": "i467",
@@ -52391,10 +51191,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Battle Fader is Special Summoned by its own effect and then returned to the hand by Brionac, is it banished or returned to hand?",
  "s": "Battle Fader is Special Summoned by its own effect, then Brionac returns it to the hand.",
- "a": "It is banished instead of returning to the hand, because Battle Fader was Summoned by its own effect and must be banished when it leaves the field.",
- "qd": "Wenn „Kampfausblender“ durch seinen eigenen Effekt als Spezialbeschwörung beschworen und dann durch Brionac auf die Hand zurückgegeben wird, wird er verbannt oder auf die Hand zurückgegeben?",
- "sd": "„Kampfausblender“ wird durch seinen eigenen Effekt als Spezialbeschwörung beschworen, dann gibt Brionac ihn auf die Hand zurück.",
- "ad": "Er wird verbannt, statt auf die Hand zurückzukehren, weil „Kampfausblender“ durch seinen eigenen Effekt beschworen wurde und verbannt werden muss, wenn er das Spielfeld verlässt."
+ "a": "It is banished instead of returning to the hand, because Battle Fader was Summoned by its own effect and must be banished when it leaves the field."
 },
 {
  "i": "i468",
@@ -52402,10 +51199,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Armory Arm is equipped to my opponent's monster and I crash Colossal Fighter, does Colossal Fighter revive and does the burn still apply?",
  "s": "Armory Arm is equipped to your opponent's monster and you crash Colossal Fighter into it in battle.",
- "a": "Yes. Colossal Fighter can revive itself after being destroyed by battle, and Armory Arm still inflicts its burn damage when the equipped monster destroys a monster by battle.",
- "qd": "Wenn „Waffe aus der Waffenkammer“ an das Monster meines Gegners ausgerüstet ist und ich „Kolossaler Kämpfer“ hineinlaufen lasse, belebt sich „Kolossaler Kämpfer“ wieder und wird der Schaden trotzdem zugefügt?",
- "sd": "„Waffe aus der Waffenkammer“ ist an das Monster deines Gegners ausgerüstet, und du lässt „Kolossaler Kämpfer“ im Kampf hineinlaufen.",
- "ad": "Ja. „Kolossaler Kämpfer“ kann sich selbst wiederbeleben, nachdem er durch Kampf zerstört wurde, und „Waffe aus der Waffenkammer“ fügt trotzdem seinen Schaden zu, wenn das ausgerüstete Monster ein Monster durch Kampf zerstört."
+ "a": "Yes. Colossal Fighter can revive itself after being destroyed by battle, and Armory Arm still inflicts its burn damage when the equipped monster destroys a monster by battle."
 },
 {
  "i": "i469",
@@ -52413,10 +51207,7 @@ window.EDFAQ={
  "t": [],
  "q": "After I declare an attack with Caius, if my opponent chains Book of Moon on Vanity's Fiend, can they still activate Battle Fader?",
  "s": "You control Vanity's Fiend and Caius. You declare an attack with Caius, and your opponent chains Book of Moon targeting Vanity's Fiend, then tries to activate Battle Fader after the attack declaration.",
- "a": "No. Battle Fader must be activated in response to the attack declaration itself; if that window is already used for another manual chain, Battle Fader cannot be activated afterward.",
- "qd": "Nachdem ich mit Caius einen Angriff deklariert habe: Wenn mein Gegner „Buch des Mondes“ auf „Einbildungsunterweltler“ als Kette aktiviert, kann er danach noch „Kampfausblender“ aktivieren?",
- "sd": "Du kontrollierst „Einbildungsunterweltler“ und Caius. Du deklarierst einen Angriff mit Caius, und dein Gegner aktiviert „Buch des Mondes“ mit „Einbildungsunterweltler“ als Ziel als Kette und versucht dann nach der Angriffsdeklaration, „Kampfausblender“ zu aktivieren.",
- "ad": "Nein. „Kampfausblender“ muss als Antwort auf die Angriffsdeklaration selbst aktiviert werden; wurde dieses Fenster bereits für eine andere manuelle Kette genutzt, kann „Kampfausblender“ danach nicht mehr aktiviert werden."
+ "a": "No. Battle Fader must be activated in response to the attack declaration itself; if that window is already used for another manual chain, Battle Fader cannot be activated afterward."
 },
 {
  "i": "i46b",
@@ -52424,10 +51215,7 @@ window.EDFAQ={
  "t": [],
  "q": "How does Shrink interact with a monster that gains ATK from its own effect, like Dimensional Alchemist?",
  "s": "Shrink is used on Dimensional Alchemist, before or after its ATK gain resolved.",
- "a": "You halve the monster's original ATK for Shrink, then apply the ATK increase or decrease. The order of application does not change that Shrink uses original ATK as the base.",
- "qd": "Wie interagiert „Schrumpfen“ mit einem Monster, das durch seinen eigenen Effekt ATK erhält, wie „Dimensionsalchemist“?",
- "sd": "„Schrumpfen“ wird auf „Dimensionsalchemist“ verwendet, vor oder nachdem seine ATK-Erhöhung abgehandelt wurde.",
- "ad": "Für „Schrumpfen“ halbierst du die ursprüngliche ATK des Monsters und wendest dann die ATK-Erhöhung oder -Senkung an. Die Reihenfolge der Anwendung ändert nichts daran, dass „Schrumpfen“ die ursprüngliche ATK als Grundlage verwendet."
+ "a": "You halve the monster's original ATK for Shrink, then apply the ATK increase or decrease. The order of application does not change that Shrink uses original ATK as the base."
 },
 {
  "i": "i46c",
@@ -52435,10 +51223,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Starlight Road be activated if one of the cards that would be destroyed is in my hand?",
  "s": "An effect would destroy multiple cards, but one of the cards that would be destroyed is in your hand rather than on the field.",
- "a": "No. Starlight Road only counts cards you control on the field; cards in your hand are not controlled, so it is not live in that scenario.",
- "qd": "Kann „Straße zum Sternenlicht“ aktiviert werden, wenn eine der Karten, die zerstört würden, in meiner Hand ist?",
- "sd": "Ein Effekt würde mehrere Karten zerstören, aber eine der Karten, die zerstört würden, ist in deiner Hand statt auf dem Spielfeld.",
- "ad": "Nein. „Straße zum Sternenlicht“ zählt nur Karten auf dem Spielfeld, die du kontrollierst; Karten in deiner Hand werden nicht kontrolliert, daher ist es in diesem Szenario nicht aktivierbar."
+ "a": "No. Starlight Road only counts cards you control on the field; cards in your hand are not controlled, so it is not live in that scenario."
 },
 {
  "i": "i46d",
@@ -52446,10 +51231,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Tribute Summon Caius targeting a Six Samurai monster, can I banish it?",
  "s": "You Tribute Summon Caius the Shadow Monarch and target a Six Samurai monster with its effect.",
- "a": "Yes. Caius can target and banish the monster as usual.",
- "qd": "Wenn ich Caius als Tributbeschwörung beschwöre und ein Six-Samurai-Monster als Ziel wähle, kann ich es verbannen?",
- "sd": "Du beschwörst „Caius der Schattenmonarch“ als Tributbeschwörung und wählst mit seinem Effekt ein Six-Samurai-Monster als Ziel.",
- "ad": "Ja. Caius kann das Monster wie üblich als Ziel wählen und verbannen."
+ "a": "Yes. Caius can target and banish the monster as usual."
 },
 {
  "i": "i46e",
@@ -52457,10 +51239,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Shrink to Light and Darkness Dragon after it has negated effects, what ATK does it have on resolution and after Shrink ends?",
  "s": "LADD (2800 ATK) is Summoned; your opponent chains Legacy of Yata-Garasu (CL1), LADD negates it (CL2), they chain Bottomless Trap Hole (CL3), and Shrink targeting LADD is chained as CL4.",
- "a": "900 ATK on resolution, and 2300 ATK when Shrink stops applying. Shrink halves LADD's original ATK and the ATK LADD lost from its own negation is then subtracted; when Shrink ends it returns to 2800 and that loss is reapplied.",
- "qd": "Wenn ich „Schrumpfen“ als Kette auf „Drache des Lichts und der Finsternis“ aktiviere, nachdem er Effekte annulliert hat, welche ATK hat er bei der Abhandlung und nach dem Ende von „Schrumpfen“?",
- "sd": "LADD (2800 ATK) wird beschworen; dein Gegner aktiviert „Vermächtnis von Yata-Garasu“ als Kette (Glied 1), LADD annulliert es (Glied 2), er aktiviert „Bodenlose Fallgrube“ als Kette (Glied 3), und „Schrumpfen“ mit LADD als Ziel wird als Glied 4 aktiviert.",
- "ad": "900 ATK bei der Abhandlung und 2300 ATK, wenn „Schrumpfen“ nicht mehr angewendet wird. „Schrumpfen“ halbiert die ursprüngliche ATK von LADD, und dann wird die ATK abgezogen, die LADD durch seine eigene Annullierung verloren hat; wenn „Schrumpfen“ endet, kehrt er auf 2800 zurück, und dieser Verlust wird erneut angewendet."
+ "a": "900 ATK on resolution, and 2300 ATK when Shrink stops applying. Shrink halves LADD's original ATK and the ATK LADD lost from its own negation is then subtracted; when Shrink ends it returns to 2800 and that loss is reapplied."
 },
 {
  "i": "i46f",
@@ -52468,10 +51247,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Zanji is equipped with Spirit of the Six Samurai and would be destroyed by battle, can I destroy another Six Samurai instead?",
  "s": "The Six Samurai - Zanji is equipped with Spirit of the Six Samurai and would be destroyed by battle.",
- "a": "No. The equip's replacement effect must be used if applicable; you cannot choose to destroy a different Six Samurai instead.",
- "qd": "Wenn Zanji mit „Geist der Sechs Samurai“ ausgerüstet ist und durch Kampf zerstört würde, kann ich stattdessen ein anderes Six-Samurai-Monster zerstören?",
- "sd": "„Die Sechs Samurai - Zanji“ ist mit „Geist der Sechs Samurai“ ausgerüstet und würde durch Kampf zerstört werden.",
- "ad": "Nein. Der Ersatzeffekt der Ausrüstungskarte muss verwendet werden, wenn er anwendbar ist; du kannst nicht wählen, stattdessen ein anderes Six-Samurai-Monster zu zerstören."
+ "a": "No. The equip's replacement effect must be used if applicable; you cannot choose to destroy a different Six Samurai instead."
 },
 {
  "i": "i46g",
@@ -52479,10 +51255,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I tribute Consecrated Light to Special Summon Destiny HERO - Plasma?",
  "s": "Consecrated Light is on your field and you want to Special Summon Destiny HERO - Plasma by tributing monsters.",
- "a": "No. Consecrated Light cannot be used as a tribute for Plasma's Special Summon in Edison rulings; it only allows tributing for Tribute Summons.",
- "qd": "Kann ich „Gesegnetes Licht“ als Tribut anbieten, um „Schicksals-HELD - Plasma“ als Spezialbeschwörung zu beschwören?",
- "sd": "„Gesegnetes Licht“ liegt auf deinem Spielfeld, und du willst „Schicksals-HELD - Plasma“ als Spezialbeschwörung beschwören, indem du Monster als Tribut anbietest.",
- "ad": "Nein. „Gesegnetes Licht“ kann nach den Edison-Rulings nicht als Tribut für die Spezialbeschwörung von Plasma verwendet werden; es erlaubt nur, für Tributbeschwörungen als Tribut angeboten zu werden."
+ "a": "No. Consecrated Light cannot be used as a tribute for Plasma's Special Summon in Edison rulings; it only allows tributing for Tribute Summons."
 },
 {
  "i": "i46h",
@@ -52490,10 +51263,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Pineapple Blast and chain Winged Rhynos to return itself to hand, does Pineapple Blast still destroy both opponent monsters?",
  "s": "You control Winged Rhynos, activate Pineapple Blast, then chain Winged Rhynos to return itself to the hand before Pineapple Blast resolves.",
- "a": "Yes. Pineapple Blast counts your monsters on resolution and destroys monsters until your opponent controls the same number as you; if you control none, all of your opponent's monsters are destroyed.",
- "qd": "Wenn ich „Explosionsgranate“ aktiviere und „Geflügeltes Nashorn“ als Kette aktiviere, um ihn auf die Hand zurückzugeben, zerstört „Explosionsgranate“ trotzdem beide gegnerischen Monster?",
- "sd": "Du kontrollierst „Geflügeltes Nashorn“, aktivierst „Explosionsgranate“ und aktivierst dann „Geflügeltes Nashorn“ als Kette, um ihn auf die Hand zurückzugeben, bevor „Explosionsgranate“ abgehandelt wird.",
- "ad": "Ja. „Explosionsgranate“ zählt deine Monster bei der Abhandlung und zerstört Monster, bis dein Gegner dieselbe Anzahl kontrolliert wie du; kontrollierst du keine, werden alle Monster deines Gegners zerstört."
+ "a": "Yes. Pineapple Blast counts your monsters on resolution and destroys monsters until your opponent controls the same number as you; if you control none, all of your opponent's monsters are destroyed."
 },
 {
  "i": "i46i",
@@ -52501,10 +51271,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "If Gemini Spark (CL1) destroys one Dupe Frog and you chain Hero Blast (CL2) to destroy another, do both Dupe Frogs miss the timing?",
  "s": "Gemini Spark targets a Dupe Frog as Chain Link 1, and Hero Blast is chained as Chain Link 2 to destroy a second Dupe Frog.",
- "a": "No, only the second one does. The Dupe Frog destroyed by Hero Blast at CL2 misses the timing; the one destroyed by Gemini Spark at CL1 does not, because Gemini Spark's destroy and draw happen at the same time.",
- "qd": "Wenn „Zwillingsfunke“ (Glied 1) einen „Täuschungsfrosch“ zerstört und du „Heldenexplosion“ (Glied 2) als Kette aktivierst, um einen anderen zu zerstören, verpassen beide Dupe Frogs den Zeitpunkt?",
- "sd": "„Zwillingsfunke“ wählt als Glied 1 einen „Täuschungsfrosch“ als Ziel, und „Heldenexplosion“ wird als Glied 2 als Kette aktiviert, um einen zweiten „Täuschungsfrosch“ zu zerstören.",
- "ad": "Nein, nur der zweite. Der von „Heldenexplosion“ als Glied 2 zerstörte „Täuschungsfrosch“ verpasst den Zeitpunkt; der von „Zwillingsfunke“ als Glied 1 zerstörte nicht, weil das Zerstören und Ziehen von „Zwillingsfunke“ gleichzeitig passieren."
+ "a": "No, only the second one does. The Dupe Frog destroyed by Hero Blast at CL2 misses the timing; the one destroyed by Gemini Spark at CL1 does not, because Gemini Spark's destroy and draw happen at the same time."
 },
 {
  "i": "i46k",
@@ -52512,10 +51279,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I tribute Goblin Zombie for Caius while my opponent controls Thunder King Rai-Oh, does Goblin Zombie still activate?",
  "s": "You Tribute Summon Caius the Shadow Monarch using Goblin Zombie while your opponent controls Thunder King Rai-Oh.",
- "a": "Yes. Goblin Zombie is a mandatory trigger and will activate as Chain Link 1; Caius will be Chain Link 2. If Rai-Oh is no longer on the field when Goblin Zombie resolves, you can search normally.",
- "qd": "Wenn ich „Goblinzombie“ für Caius als Tribut anbiete, während mein Gegner „Donnerkönig Rai-Oh“ kontrolliert, wird „Goblinzombie“ trotzdem aktiviert?",
- "sd": "Du beschwörst „Caius der Schattenmonarch“ als Tributbeschwörung mit „Goblinzombie“, während dein Gegner „Donnerkönig Rai-Oh“ kontrolliert.",
- "ad": "Ja. „Goblinzombie“ ist ein verpflichtender Trigger und wird als Glied 1 aktiviert; Caius wird Glied 2. Liegt Rai-Oh nicht mehr auf dem Spielfeld, wenn „Goblinzombie“ abgehandelt wird, kannst du normal suchen."
+ "a": "Yes. Goblin Zombie is a mandatory trigger and will activate as Chain Link 1; Caius will be Chain Link 2. If Rai-Oh is no longer on the field when Goblin Zombie resolves, you can search normally."
 },
 {
  "i": "i46n",
@@ -52523,10 +51287,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Black Brutdrago's Summon is negated by Solemn Judgment, can its effect Special Summon a Gemini monster from the GY?",
  "s": "Black Brutdrago's Synchro Summon is negated and it is destroyed by Solemn Judgment.",
- "a": "Yes. Black Brutdrago is destroyed and sent to the GY, which is all its ② needs, so you can target a Gemini in your GY and Special Summon it. Card Trooper differs because its effect requires that you control it.",
- "qd": "Wenn die Beschwörung von „Schwarzer Brutdrago“ durch „Feierliches Urteil“ annulliert wird, kann sein Effekt ein Zwillingsmonster aus dem Friedhof als Spezialbeschwörung beschwören?",
- "sd": "Die Synchrobeschwörung von „Schwarzer Brutdrago“ wird annulliert, und er wird durch „Feierliches Urteil“ zerstört.",
- "ad": "Ja. „Schwarzer Brutdrago“ wird zerstört und auf den Friedhof gelegt, was alles ist, was sein ② braucht, daher kannst du ein Zwillingsmonster in deinem Friedhof als Ziel wählen und es als Spezialbeschwörung beschwören. „Kartenkavallerist“ ist anders, weil sein Effekt verlangt, dass du ihn kontrollierst."
+ "a": "Yes. Black Brutdrago is destroyed and sent to the GY, which is all its ② needs, so you can target a Gemini in your GY and Special Summon it. Card Trooper differs because its effect requires that you control it."
 },
 {
  "i": "i46r",
@@ -52534,10 +51295,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Quickdraw Synchron trigger Dark World effects when it is used?",
  "s": "Quickdraw Synchron is used and a card is discarded as part of the action.",
- "a": "No. Quickdraw Synchron's effect sends the other monster from your hand to the GY on resolution, as part of the effect, not as a cost. Sending is not discarding, so Dark World monsters' 'discarded' effects do not trigger.",
- "qd": "Triggert „Schnellziehsynchron“ Dark-World-Effekte, wenn es verwendet wird?",
- "sd": "„Schnellziehsynchron“ wird verwendet, und eine Karte wird als Teil der Aktion abgeworfen.",
- "ad": "Nein. Der Effekt von „Schnellziehsynchron“ legt das andere Monster bei der Abhandlung als Teil des Effekts aus deiner Hand auf den Friedhof, nicht als Kosten. Legen ist kein Abwerfen, daher werden die „abgeworfen“-Effekte von Dark-World-Monstern nicht getriggert."
+ "a": "No. Quickdraw Synchron's effect sends the other monster from your hand to the GY on resolution, as part of the effect, not as a cost. Sending is not discarding, so Dark World monsters' 'discarded' effects do not trigger."
 },
 {
  "i": "i46s",
@@ -52545,10 +51303,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Barbaros and Precious Cards From Beyond trigger together, can Stardust Dragon negate Barbaros's destruction effect?",
  "s": "Beast King Barbaros is Tribute Summoned while Precious Cards From Beyond is active, so both effects trigger at the same time.",
- "a": "It depends on chain order. If Barbaros is Chain Link 2 and Precious Cards is Chain Link 1, Stardust can chain to Barbaros. If Precious Cards is Chain Link 2, Stardust cannot chain because it must be directly after the effect it negates.",
- "qd": "Wenn Barbaros und Precious Cards From Beyond gemeinsam getriggert werden, kann „Sternenstaubdrache“ den Zerstörungseffekt von Barbaros annullieren?",
- "sd": "„Ungeheuerkönig Barbaros“ wird als Tributbeschwörung beschworen, während Precious Cards From Beyond aktiv ist, daher werden beide Effekte gleichzeitig getriggert.",
- "ad": "Das hängt von der Reihenfolge der Kette ab. Ist Barbaros Glied 2 und Precious Cards Glied 1, kann Stardust als Kette auf Barbaros aktiviert werden. Ist Precious Cards Glied 2, kann Stardust nicht als Kette aktiviert werden, weil er direkt nach dem Effekt kommen muss, den er annulliert."
+ "a": "It depends on chain order. If Barbaros is Chain Link 2 and Precious Cards is Chain Link 1, Stardust can chain to Barbaros. If Precious Cards is Chain Link 2, Stardust cannot chain because it must be directly after the effect it negates."
 },
 {
  "i": "i46t",
@@ -52556,10 +51311,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Synchro Summon Black Rose Dragon using Sangan, can I make Black Rose Chain Link 1 and Sangan Chain Link 2?",
  "s": "Sangan is sent to the GY as Synchro Material for Black Rose Dragon, and Black Rose Dragon's on-summon effect is available.",
- "a": "No. In Edison, the early trigger rule and SEGOC require Sangan to be Chain Link 1 as a mandatory trigger; Black Rose Dragon must be Chain Link 2.",
- "qd": "Wenn ich „Schwarzer Rosendrache“ mit Sangan als Synchrobeschwörung beschwöre, kann ich Black Rose zu Glied 1 und Sangan zu Glied 2 machen?",
- "sd": "Sangan wird als Synchromaterial für „Schwarzer Rosendrache“ auf den Friedhof gelegt, und der Beschwörungseffekt von „Schwarzer Rosendrache“ ist verfügbar.",
- "ad": "Nein. In Edison verlangen die frühe Trigger-Regel und SEGOC, dass Sangan als verpflichtender Trigger Glied 1 ist; „Schwarzer Rosendrache“ muss Glied 2 sein."
+ "a": "No. In Edison, the early trigger rule and SEGOC require Sangan to be Chain Link 1 as a mandatory trigger; Black Rose Dragon must be Chain Link 2."
 },
 {
  "i": "i46u",
@@ -52567,10 +51319,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Rescue Cat need to be able to send itself to the GY to activate?",
  "s": "Rescue Cat is on the field and its effect is being activated.",
- "a": "Yes. Sending itself to the GY is a cost, so it must be able to be sent in order to activate and resolve its effect.",
- "qd": "Muss „Rettungskatze“ sich selbst auf den Friedhof legen können, um aktiviert zu werden?",
- "sd": "„Rettungskatze“ liegt auf dem Spielfeld, und sein Effekt wird aktiviert.",
- "ad": "Ja. Das Legen auf den Friedhof sind Kosten, daher muss es gelegt werden können, um seinen Effekt zu aktivieren und abzuhandeln."
+ "a": "Yes. Sending itself to the GY is a cost, so it must be able to be sent in order to activate and resolve its effect."
 },
 {
  "i": "i46v",
@@ -52578,10 +51327,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Beckoning Light on attack declaration and then banish Necro Gardna to negate the attack?",
  "s": "Your opponent declares an attack while you have Beckoning Light and Necro Gardna available.",
- "a": "Yes. You can activate Beckoning Light at attack declaration and then use Necro Gardna's effect before the Damage Step to negate that attack.",
- "qd": "Kann ich „Lockendes Licht“ bei der Angriffsdeklaration aktivieren und dann „Todeswache“ verbannen, um den Angriff zu annullieren?",
- "sd": "Dein Gegner deklariert einen Angriff, während dir „Lockendes Licht“ und „Todeswache“ zur Verfügung stehen.",
- "ad": "Ja. Du kannst „Lockendes Licht“ bei der Angriffsdeklaration aktivieren und dann vor dem Damage Step den Effekt von „Todeswache“ verwenden, um diesen Angriff zu annullieren."
+ "a": "Yes. You can activate Beckoning Light at attack declaration and then use Necro Gardna's effect before the Damage Step to negate that attack."
 },
 {
  "i": "i46w",
@@ -52589,10 +51335,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "After Substitoad Special Summons Treeborn Frog from the Deck in your Main Phase, do you keep priority to activate Substitoad again before your opponent can respond?",
  "s": "During your Main Phase, Substitoad Tributes a monster to Special Summon Treeborn Frog from the Deck.",
- "a": "Yes. After the successful Summon you have Ignition Effect Priority, so you can activate Substitoad again (for example Tributing Treeborn) as Chain Link 1. This does not apply when Treeborn revives itself in the Standby Phase, where Substitoad can't be used.",
- "qd": "Nachdem „Ersatzkröte“ in deiner Main Phase „Baumfrosch“ aus dem Deck als Spezialbeschwörung beschworen hat, behältst du die Priorität, „Ersatzkröte“ erneut zu aktivieren, bevor dein Gegner antworten kann?",
- "sd": "Während deiner Main Phase bietet „Ersatzkröte“ ein Monster als Tribut an, um „Baumfrosch“ aus dem Deck als Spezialbeschwörung zu beschwören.",
- "ad": "Ja. Nach der erfolgreichen Beschwörung hast du die Priorität für Aktivierungseffekte, daher kannst du „Ersatzkröte“ erneut aktivieren (zum Beispiel mit Treeborn als Tribut) als Glied 1. Das gilt nicht, wenn Treeborn sich in der Standby Phase selbst wiederbelebt, wo „Ersatzkröte“ nicht verwendet werden kann."
+ "a": "Yes. After the successful Summon you have Ignition Effect Priority, so you can activate Substitoad again (for example Tributing Treeborn) as Chain Link 1. This does not apply when Treeborn revives itself in the Standby Phase, where Substitoad can't be used."
 },
 {
  "i": "i46z",
@@ -52600,10 +51343,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Mirror Force is chained to an attack and I chain Solemn Judgment, can the opponent then activate Battle Fader?",
  "s": "An attack is declared. Mirror Force is activated, Solemn Judgment is chained to negate it, and then the opponent attempts to activate Battle Fader.",
- "a": "No. Battle Fader must be activated in the attack declaration window; once a manual chain has already been used for that window, Battle Fader cannot be activated afterward.",
- "qd": "Nachdem „Spiegelkraft“ als Kette auf einen Angriff aktiviert wurde und ich „Feierliches Urteil“ als Kette aktiviere, kann der Gegner dann „Kampfausblender“ aktivieren?",
- "sd": "Ein Angriff wird deklariert. „Spiegelkraft“ wird aktiviert, „Feierliches Urteil“ wird als Kette aktiviert, um es zu annullieren, und dann versucht der Gegner, „Kampfausblender“ zu aktivieren.",
- "ad": "Nein. „Kampfausblender“ muss im Fenster der Angriffsdeklaration aktiviert werden; wurde für dieses Fenster bereits eine manuelle Kette verwendet, kann „Kampfausblender“ danach nicht mehr aktiviert werden."
+ "a": "No. Battle Fader must be activated in the attack declaration window; once a manual chain has already been used for that window, Battle Fader cannot be activated afterward."
 },
 {
  "i": "i470",
@@ -52611,10 +51351,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Elemental HERO Prisma or King of the Swamp substitute for generic Fusion materials (like any WATER) ?",
  "s": "You are Fusion Summoning a monster that lists a generic material requirement.",
- "a": "No. Both Prisma and King of the Swamp only substitute for specifically named materials, not generic types like any WATER monster.",
- "qd": "Können „Elementar-HELD Prisma“ oder „König des Sumpfes“ allgemeine Fusionsmaterialien ersetzen (wie ein beliebiges WASSER-Monster)?",
- "sd": "Du beschwörst ein Monster als Fusionsbeschwörung, das eine allgemeine Materialanforderung aufführt.",
- "ad": "Nein. Sowohl Prisma als auch „König des Sumpfes“ ersetzen nur namentlich genannte Materialien, keine allgemeinen Typen wie ein beliebiges WASSER-Monster."
+ "a": "No. Both Prisma and King of the Swamp only substitute for specifically named materials, not generic types like any WATER monster."
 },
 {
  "i": "i471",
@@ -52622,10 +51359,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Ehren, Lightsworn Monk attacks a Defense Position Archlord Kristya, does Kristya go to the top of the Deck instead of being shuffled?",
  "s": "Ehren, Lightsworn Monk attacks Archlord Kristya in Defense Position.",
- "a": "No. Ehren shuffles the attacked monster into the Deck in Damage Step substep 3; Kristya is never sent to the GY, so its 'return to the top of the Deck instead' replacement does not apply and it is shuffled in.",
- "qd": "Wenn „Ehren, Lichtverpflichteter Mönch“ „Erzherrscher Kristya“ in Verteidigungsposition angreift, kommt Kristya oben auf das Deck, statt gemischt zu werden?",
- "sd": "„Ehren, Lichtverpflichteter Mönch“ greift „Erzherrscher Kristya“ in Verteidigungsposition an.",
- "ad": "Nein. Ehren mischt das angegriffene Monster im Teilschritt 3 des Damage Step ins Deck; Kristya wird nie auf den Friedhof gelegt, daher wird ihr Ersatz „stattdessen oben auf das Deck zurücklegen“ nicht angewendet, und sie wird ins Deck gemischt."
+ "a": "No. Ehren shuffles the attacked monster into the Deck in Damage Step substep 3; Kristya is never sent to the GY, so its 'return to the top of the Deck instead' replacement does not apply and it is shuffled in."
 },
 {
  "i": "i472",
@@ -52633,10 +51367,7 @@ window.EDFAQ={
  "t": ["target"],
  "q": "If the monster you meant to revive with Gigaplant is banished from the GY before the effect resolves, must you Special Summon from your hand instead?",
  "s": "Gemini-Summoned Gigaplant activates its effect; your opponent chains a card that banishes the Insect/Plant in your GY.",
- "a": "Yes, if you can. Gigaplant's effect does not target: you choose the Insect or Plant when it resolves, from hand or GY. If a valid monster is in your hand you must Summon it; if there is none anywhere, nothing is Summoned.",
- "qd": "Wenn das Monster, das du mit „Gigapflanze“ wiederbeleben wolltest, aus dem Friedhof verbannt wird, bevor der Effekt abgehandelt wird, musst du stattdessen aus deiner Hand als Spezialbeschwörung beschwören?",
- "sd": "Per Zwillingsbeschwörung beschworener „Gigapflanze“ aktiviert seinen Effekt; dein Gegner aktiviert als Kette eine Karte, die das Insekt/die Pflanze in deinem Friedhof verbannt.",
- "ad": "Ja, wenn du kannst. Der Effekt von „Gigapflanze“ wählt kein Ziel: Du wählst das Insekt oder die Pflanze bei der Abhandlung, aus Hand oder Friedhof. Ist ein gültiges Monster in deiner Hand, musst du es beschwören; gibt es nirgends eines, wird nichts beschworen."
+ "a": "Yes, if you can. Gigaplant's effect does not target: you choose the Insect or Plant when it resolves, from hand or GY. If a valid monster is in your hand you must Summon it; if there is none anywhere, nothing is Summoned."
 },
 {
  "i": "i473",
@@ -52644,10 +51375,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Machine Tokens be used as materials to Summon Chimeratech Fortress Dragon?",
  "s": "You attempt to use Machine Tokens as Fusion Materials for Chimeratech Fortress Dragon.",
- "a": "No. Tokens cannot be used because they are not sent to the GY as materials, and Chimeratech Fortress Dragon requires actual Machine monsters.",
- "qd": "Können Machine-Spielmarken als Materialien verwendet werden, um „Chimeratech-Festungsdrache“ zu beschwören?",
- "sd": "Du versuchst, Machine-Spielmarken als Fusionsmaterialien für „Chimeratech-Festungsdrache“ zu verwenden.",
- "ad": "Nein. Spielmarken können nicht verwendet werden, weil sie nicht als Materialien auf den Friedhof gelegt werden, und „Chimeratech-Festungsdrache“ braucht echte Maschinen-Monster."
+ "a": "No. Tokens cannot be used because they are not sent to the GY as materials, and Chimeratech Fortress Dragon requires actual Machine monsters."
 },
 {
  "i": "i475",
@@ -52655,10 +51383,7 @@ window.EDFAQ={
  "t": ["missing-timing", "conjunctions"],
  "q": "If I tribute Fortune Lady Light for Magical Dimension, does she miss timing?",
  "s": "You tribute Fortune Lady Light to activate Magical Dimension and Special Summon a monster.",
- "a": "It depends on the optional destruction. The Tribute and the Special Summon are simultaneous ('and if you do'), so if you destroy nothing, Fortune Lady Light leaving is part of the last thing to happen and she can activate. If you use the 'then' destruction, it happens last and she misses the timing.",
- "qd": "Wenn ich „Schicksalsdame Licht“ für „Magieartige Dimension“ als Tribut anbiete, verpasst sie den Zeitpunkt?",
- "sd": "Du bietest „Schicksalsdame Licht“ als Tribut an, um „Magieartige Dimension“ zu aktivieren und ein Monster als Spezialbeschwörung zu beschwören.",
- "ad": "Das hängt von der optionalen Zerstörung ab. Der Tribut und die Spezialbeschwörung erfolgen gleichzeitig („und falls du das tust“), daher ist das Verlassen von „Schicksalsdame Licht“ Teil des Letzten, was passiert, wenn du nichts zerstörst, und sie kann aktiviert werden. Nutzt du die „dann“-Zerstörung, passiert diese zuletzt, und sie verpasst den Zeitpunkt."
+ "a": "It depends on the optional destruction. The Tribute and the Special Summon are simultaneous ('and if you do'), so if you destroy nothing, Fortune Lady Light leaving is part of the last thing to happen and she can activate. If you use the 'then' destruction, it happens last and she misses the timing."
 },
 {
  "i": "i476",
@@ -52666,10 +51391,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Swallow Flip destroy Gorz, and is the ruling the same in Edison?",
  "s": "Gorz the Emissary of Darkness is on the field, and you have Swallow Flip set.",
- "a": "Yes. Swallow Flip can destroy Gorz in Edison just as it can in other formats.",
- "qd": "Kann „Schwalbenstreich“ Gorz zerstören, und ist das Ruling in Edison dasselbe?",
- "sd": "„Gorz der Gesandte der Finsternis“ liegt auf dem Spielfeld, und du hast „Schwalbenstreich“ gesetzt.",
- "ad": "Ja. „Schwalbenstreich“ kann Gorz in Edison genauso zerstören wie in anderen Formaten."
+ "a": "Yes. Swallow Flip can destroy Gorz in Edison just as it can in other formats."
 },
 {
  "i": "i478",
@@ -52677,10 +51399,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can my opponent destroy Elemental HERO Ocean in my Standby Phase before its effect activates, and does the effect still resolve if Ocean is destroyed in response?",
  "s": "It is your Standby Phase and Elemental HERO Ocean is face-up on your field; your opponent wants to destroy it.",
- "a": "Once the Standby Phase begins, the turn player has priority, so Ocean's effect can be activated as Chain Link 1 before the opponent can use a fast effect on it. If Ocean is destroyed in response, its effect still resolves; Ocean does not need to stay on the field. To stop it, the opponent has to remove Ocean earlier, such as in the Draw Phase.",
- "qd": "Kann mein Gegner „Elementar-HELD Ocean“ in meiner Standby Phase zerstören, bevor sein Effekt aktiviert wird, und wird der Effekt trotzdem abgehandelt, wenn Ocean als Antwort zerstört wird?",
- "sd": "Es ist deine Standby Phase, und „Elementar-HELD Ocean“ liegt offen auf deinem Spielfeld; dein Gegner will ihn zerstören.",
- "ad": "Sobald die Standby Phase beginnt, hat der Spieler am Zug Priorität, daher kann der Effekt von Ocean als Glied 1 aktiviert werden, bevor der Gegner einen schnellen Effekt auf ihn verwenden kann. Wird Ocean als Antwort zerstört, wird sein Effekt trotzdem abgehandelt; Ocean muss nicht auf dem Spielfeld bleiben. Um ihn zu stoppen, muss der Gegner Ocean früher entfernen, etwa in der Draw Phase."
+ "a": "Once the Standby Phase begins, the turn player has priority, so Ocean's effect can be activated as Chain Link 1 before the opponent can use a fast effect on it. If Ocean is destroyed in response, its effect still resolves; Ocean does not need to stay on the field. To stop it, the opponent has to remove Ocean earlier, such as in the Draw Phase."
 },
 {
  "i": "i479",
@@ -52688,10 +51407,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Royal Tribute resolves, do I have to show my hand?",
  "s": "Royal Tribute resolves and both players discard monsters from hand.",
- "a": "In real-life play you should reveal your hand to confirm the discard. DuelingBook policy typically does not require revealing your hand unless a card instructs it.",
- "qd": "Muss ich nach der Abhandlung von „Königlicher Tribut“ meine Hand zeigen?",
- "sd": "„Königlicher Tribut“ wird abgehandelt, und beide Spieler werfen Monster aus der Hand ab.",
- "ad": "Im echten Spiel solltest du deine Hand vorzeigen, um das Abwerfen zu bestätigen. Die DuelingBook-Richtlinien verlangen in der Regel nicht, deine Hand vorzuzeigen, sofern eine Karte das nicht anweist."
+ "a": "In real-life play you should reveal your hand to confirm the discard. DuelingBook policy typically does not require revealing your hand unless a card instructs it."
 },
 {
  "i": "i47a",
@@ -52699,10 +51415,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Gladiator Beast War Chariot negate the end phase mill effect of a Lightsworn monster?",
  "s": "A Lightsworn monster's end phase mill effect is activating and you have Gladiator Beast War Chariot set.",
- "a": "Yes. War Chariot can negate the effect of the Lightsworn monster.",
- "qd": "Kann „Gladiatorungeheuer-Streitwagen“ den End-Phase-Ablegeeffekt eines Lightsworn-Monsters annullieren?",
- "sd": "Der End-Phase-Ablegeeffekt eines Lightsworn-Monsters wird aktiviert, und du hast „Gladiatorungeheuer-Streitwagen“ gesetzt.",
- "ad": "Ja. War Chariot kann den Effekt des Lightsworn-Monsters annullieren."
+ "a": "Yes. War Chariot can negate the effect of the Lightsworn monster."
 },
 {
  "i": "i47b",
@@ -52710,10 +51423,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Brain Control target?",
  "s": "Brain Control is activated to take control of a monster.",
- "a": "Yes. Brain Control targets the monster it will take.",
- "qd": "Wählt „Gehirnkontrolle“ ein Ziel?",
- "sd": "„Gehirnkontrolle“ wird aktiviert, um die Kontrolle über ein Monster zu übernehmen.",
- "ad": "Ja. „Gehirnkontrolle“ wählt das Monster, das es übernimmt, als Ziel."
+ "a": "Yes. Brain Control targets the monster it will take."
 },
 {
  "i": "i47c",
@@ -52721,10 +51431,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon negates Krebons, can Krebons activate again in the same battle?",
  "s": "Light and Darkness Dragon attacks Krebons, and Krebons' effect is negated by Light and Darkness Dragon.",
- "a": "No. Krebons cannot chain to Light and Darkness Dragon, and once the chain resolves the activation condition is no longer met, so it cannot be activated again for that attack.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ Krebons annulliert, kann Krebons im selben Kampf erneut aktiviert werden?",
- "sd": "„Drache des Lichts und der Finsternis“ greift Krebons an, und der Effekt von Krebons wird durch „Drache des Lichts und der Finsternis“ annulliert.",
- "ad": "Nein. Krebons kann nicht als Kette auf „Drache des Lichts und der Finsternis“ aktiviert werden, und sobald die Kette abgehandelt ist, ist die Aktivierungsbedingung nicht mehr erfüllt, daher kann er für diesen Angriff nicht erneut aktiviert werden."
+ "a": "No. Krebons cannot chain to Light and Darkness Dragon, and once the chain resolves the activation condition is no longer met, so it cannot be activated again for that attack."
 },
 {
  "i": "i47d",
@@ -52732,10 +51439,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is King Tiger Wanghu vs Treeborn Frog an infinite loop, and what happens if a player repeats it?",
  "s": "Treeborn Frog is repeatedly Special Summoned while King Tiger Wanghu is face-up on the field.",
- "a": "It is not a mandatory infinite loop because Treeborn Frog's Summon is optional. The player must stop; repeatedly performing the loop without progress can be ruled as slow play.",
- "qd": "Ist „Königstiger Wanghu“ gegen „Baumfrosch“ eine Endlosschleife, und was passiert, wenn ein Spieler sie wiederholt?",
- "sd": "„Baumfrosch“ wird wiederholt als Spezialbeschwörung beschworen, während „Königstiger Wanghu“ offen auf dem Spielfeld liegt.",
- "ad": "Es ist keine verpflichtende Endlosschleife, weil die Beschwörung von „Baumfrosch“ optional ist. Der Spieler muss aufhören; die Schleife wiederholt ohne Fortschritt durchzuführen, kann als Spielverzögerung gewertet werden."
+ "a": "It is not a mandatory infinite loop because Treeborn Frog's Summon is optional. The player must stop; repeatedly performing the loop without progress can be ruled as slow play."
 },
 {
  "i": "i47e",
@@ -52743,10 +51447,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Tragoedia be Special Summoned while Power Filter is on the field?",
  "s": "Power Filter is face-up and Tragoedia would be Special Summoned from the hand.",
- "a": "Yes. Power Filter's ruling lets monsters with ? ATK be Special Summoned, so Tragoedia can still be Special Summoned from the hand.",
- "qd": "Kann „Tragödia“ als Spezialbeschwörung beschworen werden, während „Kraftfilter“ auf dem Spielfeld liegt?",
- "sd": "„Kraftfilter“ liegt offen, und „Tragödia“ würde aus der Hand als Spezialbeschwörung beschworen werden.",
- "ad": "Ja. Laut dem Ruling zu „Kraftfilter“ können Monster mit ? ATK als Spezialbeschwörung beschworen werden, daher kann „Tragödia“ trotzdem aus der Hand als Spezialbeschwörung beschworen werden."
+ "a": "Yes. Power Filter's ruling lets monsters with ? ATK be Special Summoned, so Tragoedia can still be Special Summoned from the hand."
 },
 {
  "i": "i47f",
@@ -52754,10 +51455,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Power Filter prevent Special Summoning monsters with ? ATK?",
  "s": "Power Filter is face-up and a monster with ? ATK would be Special Summoned.",
- "a": "No. Monsters with ? ATK can still be Special Summoned under Power Filter.",
- "qd": "Verhindert „Kraftfilter“, dass Monster mit ? ATK als Spezialbeschwörung beschworen werden?",
- "sd": "„Kraftfilter“ liegt offen, und ein Monster mit ? ATK würde als Spezialbeschwörung beschworen werden.",
- "ad": "Nein. Monster mit ? ATK können unter „Kraftfilter“ weiterhin als Spezialbeschwörung beschworen werden."
+ "a": "No. Monsters with ? ATK can still be Special Summoned under Power Filter."
 },
 {
  "i": "i47g",
@@ -52765,10 +51463,7 @@ window.EDFAQ={
  "t": ["segoc", "damage-step"],
  "q": "If Shura destroys Mystic Tomato by battle, can Shura be Chain Link 1?",
  "s": "Blackwing - Shura the Blue Flame destroys Mystic Tomato by battle.",
- "a": "Yes, if Shura is the turn player's attacker. Shura's and Mystic Tomato's effects are both optional triggers at the end of the Damage Step, so the turn player's Shura is Chain Link 1 and the opponent's Tomato is Chain Link 2. Against a mandatory recruiter like Goblin Zombie, Shura would be CL2.",
- "qd": "Wenn Shura „Mystische Tomate“ durch Kampf zerstört, kann Shura Glied 1 sein?",
- "sd": "„Schwarzflügel - Shura die blaue Flamme“ zerstört „Mystische Tomate“ durch Kampf.",
- "ad": "Ja, wenn Shura der Angreifer des Spielers am Zug ist. Die Effekte von Shura und „Mystische Tomate“ sind beide optionale Trigger am Ende des Damage Step, daher ist Shura des Spielers am Zug Glied 1 und Tomato des Gegners Glied 2. Gegen einen verpflichtenden Beschwörer wie „Goblinzombie“ wäre Shura Glied 2."
+ "a": "Yes, if Shura is the turn player's attacker. Shura's and Mystic Tomato's effects are both optional triggers at the end of the Damage Step, so the turn player's Shura is Chain Link 1 and the opponent's Tomato is Chain Link 2. Against a mandatory recruiter like Goblin Zombie, Shura would be CL2."
 },
 {
  "i": "i47h",
@@ -52776,10 +51471,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I use my opponent's Absolute Zero as Super Polymerization material, does Absolute Zero still trigger and destroy my monsters?",
  "s": "You activate Super Polymerization using your opponent's Elemental HERO Absolute Zero as material to Fusion Summon.",
- "a": "Yes. Absolute Zero triggers when it leaves the field and will destroy the opponent's monsters (yours in this case), including the Fusion you just Summoned if it is still on the field.",
- "qd": "Wenn ich den Absolute Zero meines Gegners als Material für „Superpolymerisation“ verwende, wird Absolute Zero trotzdem getriggert und zerstört meine Monster?",
- "sd": "Du aktivierst „Superpolymerisation“ und verwendest den „Elementar-HELD Absoluter Nullpunkt“ deines Gegners als Material für eine Fusionsbeschwörung.",
- "ad": "Ja. Absolute Zero wird getriggert, wenn er das Spielfeld verlässt, und zerstört die Monster des Gegners (in diesem Fall deine), einschließlich der gerade beschworenen Fusion, wenn sie noch auf dem Spielfeld liegt."
+ "a": "Yes. Absolute Zero triggers when it leaves the field and will destroy the opponent's monsters (yours in this case), including the Fusion you just Summoned if it is still on the field."
 },
 {
  "i": "i47i",
@@ -52787,10 +51479,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Normal Summon Blizzard and activate Black Whirlwind as Chain Link 2, can my opponent activate Pulling the Rug?",
  "s": "Blackwing - Blizzard the Far North is Normal Summoned, its effect activates, and Black Whirlwind is activated as Chain Link 2.",
- "a": "No. Pulling the Rug must be chained directly to the Normal Summon trigger it negates (Blizzard's effect). With Black Whirlwind as Chain Link 2, the only thing you could respond to is Whirlwind, which Pulling the Rug cannot negate.",
- "qd": "Wenn ich Blizzard als Normalbeschwörung beschwöre und „Schwarzer Wirbelwind“ als Glied 2 aktiviere, kann mein Gegner „Boden unter den Füßen wegziehen“ aktivieren?",
- "sd": "„Schwarzflügel - Blizzard der hohe Norden“ wird als Normalbeschwörung beschworen, sein Effekt wird aktiviert, und „Schwarzer Wirbelwind“ wird als Glied 2 aktiviert.",
- "ad": "Nein. „Boden unter den Füßen wegziehen“ muss direkt als Kette auf den Normalbeschwörungs-Trigger aktiviert werden, den es annulliert (den Effekt von Blizzard). Mit „Schwarzer Wirbelwind“ als Glied 2 könnte man nur noch auf Whirlwind antworten, das „Boden unter den Füßen wegziehen“ nicht annullieren kann."
+ "a": "No. Pulling the Rug must be chained directly to the Normal Summon trigger it negates (Blizzard's effect). With Black Whirlwind as Chain Link 2, the only thing you could respond to is Whirlwind, which Pulling the Rug cannot negate."
 },
 {
  "i": "i47l",
@@ -52798,10 +51487,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a monster Summoned by Rescue Cat is set by Book of Moon, is it still destroyed in the End Phase?",
  "s": "A monster Summoned by Rescue Cat is turned face-down by Book of Moon.",
- "a": "No. The Rescue Cat destruction condition applies to those monsters while they remain face-up. If they are set, they are not destroyed in the End Phase.",
- "qd": "Wenn ein durch „Rettungskatze“ beschworenes Monster durch „Buch des Mondes“ verdeckt gedreht wird, wird es in der End Phase trotzdem zerstört?",
- "sd": "Ein durch „Rettungskatze“ beschworenes Monster wird durch „Buch des Mondes“ verdeckt gedreht.",
- "ad": "Nein. Die Zerstörungsbedingung von „Rettungskatze“ gilt für diese Monster, solange sie offen bleiben. Sind sie verdeckt, werden sie in der End Phase nicht zerstört."
+ "a": "No. The Rescue Cat destruction condition applies to those monsters while they remain face-up. If they are set, they are not destroyed in the End Phase."
 },
 {
  "i": "i47m",
@@ -52809,10 +51495,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Dimensional Prison and my opponent chains Trap Stun, can I chain Mirror Force?",
  "s": "An attack is declared. You activate Dimensional Prison, your opponent chains Trap Stun, and you consider chaining Mirror Force.",
- "a": "Yes. Mirror Force can be chained and will resolve before Trap Stun, so it will still destroy attacking monsters. Trap Stun will then resolve and negate Dimensional Prison.",
- "qd": "Wenn ich „Dimensionsgefängnis“ aktiviere und mein Gegner „Fallenbetäubung“ als Kette aktiviert, kann ich „Spiegelkraft“ als Kette aktivieren?",
- "sd": "Ein Angriff wird deklariert. Du aktivierst „Dimensionsgefängnis“, dein Gegner aktiviert „Fallenbetäubung“ als Kette, und du überlegst, „Spiegelkraft“ als Kette zu aktivieren.",
- "ad": "Ja. „Spiegelkraft“ kann als Kette aktiviert werden und wird vor „Fallenbetäubung“ abgehandelt, daher zerstört es trotzdem angreifende Monster. Dann wird „Fallenbetäubung“ abgehandelt und annulliert „Dimensionsgefängnis“."
+ "a": "Yes. Mirror Force can be chained and will resolve before Trap Stun, so it will still destroy attacking monsters. Trap Stun will then resolve and negate Dimensional Prison."
 },
 {
  "i": "i47n",
@@ -52820,10 +51503,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Normal Summoning Gale with Black Whirlwind and searching Vayu, can I use Gale's effect immediately with priority?",
  "s": "Black Whirlwind resolves after you Normal Summon Blackwing - Gale the Whirlwind and search Blackwing - Vayu the Emblem of Honor.",
- "a": "No. You cannot use Gale's ignition effect in the same chain or before returning to an open game state. You must wait until both players pass priority.",
- "qd": "Kann ich nach der Normalbeschwörung von Gale mit „Schwarzer Wirbelwind“ und der Suche nach Vayu den Effekt von Gale sofort mit Priorität verwenden?",
- "sd": "„Schwarzer Wirbelwind“ wird abgehandelt, nachdem du „Schwarzflügel - Gale der Wirbelwind“ als Normalbeschwörung beschworen und „Schwarzflügel - Vayu das Symbol der Ehre“ gesucht hast.",
- "ad": "Nein. Du kannst den Aktivierungseffekt von Gale nicht in derselben Kette oder vor der Rückkehr zu einem offenen Spielzustand verwenden. Du musst warten, bis beide Spieler die Priorität abgeben."
+ "a": "No. You cannot use Gale's ignition effect in the same chain or before returning to an open game state. You must wait until both players pass priority."
 },
 {
  "i": "i47o",
@@ -52831,10 +51511,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can an ignition effect ever be Chain Link 2?",
  "s": "A player wants to activate an ignition effect in the middle of an existing chain.",
- "a": "No. Ignition effects are Spell Speed 1 and can only be activated as Chain Link 1: in an open game state, or with Ignition Effect Priority right after a Summon that doesn't start a chain.",
- "qd": "Kann ein Aktivierungseffekt jemals Glied 2 sein?",
- "sd": "Ein Spieler will einen Aktivierungseffekt mitten in einer bestehenden Kette aktivieren.",
- "ad": "Nein. Aktivierungseffekte haben Zaubergeschwindigkeit 1 und können nur als Glied 1 aktiviert werden: in einem offenen Spielzustand oder mit Priorität für Aktivierungseffekte direkt nach einer Beschwörung, die keine Kette startet."
+ "a": "No. Ignition effects are Spell Speed 1 and can only be activated as Chain Link 1: in an open game state, or with Ignition Effect Priority right after a Summon that doesn't start a chain."
 },
 {
  "i": "i47p",
@@ -52842,10 +51519,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Scapegoat Tokens be tributed to Special Summon Destiny HERO - Plasma?",
  "s": "You control Scapegoat Tokens and attempt to Special Summon Destiny HERO - Plasma by tributing monsters.",
- "a": "Yes. Tokens can be tributed for Plasma's Special Summon.",
- "qd": "Können „Sündenbock“-Spielmarken als Tribut angeboten werden, um „Schicksals-HELD - Plasma“ als Spezialbeschwörung zu beschwören?",
- "sd": "Du kontrollierst „Sündenbock“-Spielmarken und versuchst, „Schicksals-HELD - Plasma“ als Spezialbeschwörung zu beschwören, indem du Monster als Tribut anbietest.",
- "ad": "Ja. Spielmarken können für die Spezialbeschwörung von Plasma als Tribut angeboten werden."
+ "a": "Yes. Tokens can be tributed for Plasma's Special Summon."
 },
 {
  "i": "i47q",
@@ -52853,10 +51527,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Return from the Different Dimension is activated and Imperial Iron Wall is chained, what happens to the monsters at the End Phase?",
  "s": "Return from the Different Dimension is activated and Imperial Iron Wall is chained in response.",
- "a": "Return resolves and the monsters stay on the field. At the End Phase they are not banished or sent to the GY because Imperial Iron Wall prevents banishing.",
- "qd": "Wenn „Rückkehr aus der anderen Dimension“ aktiviert und „Kaiserliche Eisenmauer“ als Kette aktiviert wird, was passiert in der End Phase mit den Monstern?",
- "sd": "„Rückkehr aus der anderen Dimension“ wird aktiviert, und „Kaiserliche Eisenmauer“ wird als Antwort als Kette aktiviert.",
- "ad": "Return wird abgehandelt, und die Monster bleiben auf dem Spielfeld. In der End Phase werden sie weder verbannt noch auf den Friedhof gelegt, weil „Kaiserliche Eisenmauer“ das Verbannen verhindert."
+ "a": "Return resolves and the monsters stay on the field. At the End Phase they are not banished or sent to the GY because Imperial Iron Wall prevents banishing."
 },
 {
  "i": "i47r",
@@ -52864,10 +51535,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Dragon negate Magical Hats?",
  "s": "Magical Hats is activated during the Battle Phase while Stardust Dragon is on the field.",
- "a": "No. Magical Hats does not have an effect that destroys a card at activation, so Stardust Dragon cannot negate it.",
- "qd": "Kann „Sternenstaubdrache“ „Magische Hüte“ annullieren?",
- "sd": "„Magische Hüte“ wird während der Battle Phase aktiviert, während „Sternenstaubdrache“ auf dem Spielfeld liegt.",
- "ad": "Nein. „Magische Hüte“ hat keinen Effekt, der bei der Aktivierung eine Karte zerstört, daher kann „Sternenstaubdrache“ es nicht annullieren."
+ "a": "No. Magical Hats does not have an effect that destroys a card at activation, so Stardust Dragon cannot negate it."
 },
 {
  "i": "i47s",
@@ -52875,10 +51543,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Batteryman Industrial Strength be Special Summoned from the GY by its effect?",
  "s": "Batteryman Industrial Strength's effect would attempt to Special Summon itself.",
- "a": "No. Its effect only allows Special Summoning from the hand; it does not mention the GY.",
- "qd": "Kann „Batteriemann Industrielle Kraft“ durch seinen Effekt aus dem Friedhof als Spezialbeschwörung beschworen werden?",
- "sd": "Der Effekt von „Batteriemann Industrielle Kraft“ würde versuchen, sich selbst als Spezialbeschwörung zu beschwören.",
- "ad": "Nein. Sein Effekt erlaubt nur die Spezialbeschwörung aus der Hand; der Friedhof wird nicht erwähnt."
+ "a": "No. Its effect only allows Special Summoning from the hand; it does not mention the GY."
 },
 {
  "i": "i47t",
@@ -52886,10 +51551,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Kycoo attacks directly and my opponent chains Call of the Haunted to Summon a monster, can Kycoo attack again after Sirocco attacks?",
  "s": "Kycoo the Ghost Destroyer declares a direct attack. Your opponent chains Call of the Haunted to Summon a monster. You then attack over it with Blackwing - Sirocco the Dawn.",
- "a": "No. Kycoo's direct attack is interrupted by the new monster. You would need to immediately redeclare the attack if possible; otherwise Kycoo cannot attack again that turn.",
- "qd": "Wenn Kycoo direkt angreift und mein Gegner „Ruf der Gejagten“ als Kette aktiviert, um ein Monster zu beschwören, kann Kycoo erneut angreifen, nachdem Sirocco angegriffen hat?",
- "sd": "„Kycoo, Geistzerstörer“ deklariert einen direkten Angriff. Dein Gegner aktiviert „Ruf der Gejagten“ als Kette, um ein Monster zu beschwören. Du überwindest es dann mit „Schwarzflügel - Sirocco die Morgenröte“.",
- "ad": "Nein. Der direkte Angriff von Kycoo wird durch das neue Monster unterbrochen. Du müsstest den Angriff sofort neu deklarieren, wenn möglich; andernfalls kann Kycoo in diesem Spielzug nicht erneut angreifen."
+ "a": "No. Kycoo's direct attack is interrupted by the new monster. You would need to immediately redeclare the attack if possible; otherwise Kycoo cannot attack again that turn."
 },
 {
  "i": "i47u",
@@ -52897,10 +51559,7 @@ window.EDFAQ={
  "t": [],
  "q": "If two identical floaters destroy each other, whose effect resolves first?",
  "s": "Two monsters with the same mandatory floating effect are destroyed at the same time.",
- "a": "The turn player's trigger is Chain Link 1 and the opponent's is Chain Link 2, so the opponent's effect resolves first.",
- "qd": "Wenn zwei identische Floater sich gegenseitig zerstören, wessen Effekt wird zuerst abgehandelt?",
- "sd": "Zwei Monster mit demselben verpflichtenden Floater-Effekt werden gleichzeitig zerstört.",
- "ad": "Der Trigger des Spielers am Zug ist Glied 1 und der des Gegners Glied 2, daher wird der Effekt des Gegners zuerst abgehandelt."
+ "a": "The turn player's trigger is Chain Link 1 and the opponent's is Chain Link 2, so the opponent's effect resolves first."
 },
 {
  "i": "i47v",
@@ -52908,10 +51567,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Torrential Tribute be activated when Gorz is Summoned by its effect?",
  "s": "Gorz the Emissary of Darkness is Summoned by its own effect after battle damage.",
- "a": "No. Gorz is Summoned during the Damage Step, and Torrential Tribute cannot be activated in the Damage Step.",
- "qd": "Kann „Reißender Tribut“ aktiviert werden, wenn Gorz durch seinen Effekt beschworen wird?",
- "sd": "„Gorz der Gesandte der Finsternis“ wird nach Kampfschaden durch seinen eigenen Effekt beschworen.",
- "ad": "Nein. Gorz wird während des Damage Step beschworen, und „Reißender Tribut“ kann nicht im Damage Step aktiviert werden."
+ "a": "No. Gorz is Summoned during the Damage Step, and Torrential Tribute cannot be activated in the Damage Step."
 },
 {
  "i": "i47w",
@@ -52919,10 +51575,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Can you chain My Body as a Shield to Fossil Dyna Pachycephalo's flip effect?",
  "s": "Fossil Dyna Pachycephalo is flipped face-up and its effect would destroy all Special Summoned monsters, including yours.",
- "a": "Yes, unless it was flipped by an attack. If Fossil Dyna is Flip Summoned or flipped by an effect, My Body as a Shield can negate its destruction effect. If it was attacked while Set, the flip effect activates in Damage Step substep 6 and My Body as a Shield cannot be activated in the Damage Step.",
- "qd": "Kann man „Mein Körper als Schutzschild“ als Kette auf den Flippeffekt von „Fossiler Pachycephalosaurier“ aktivieren?",
- "sd": "„Fossiler Pachycephalosaurier“ wird aufgedeckt, und sein Effekt würde alle als Spezialbeschwörung beschworenen Monster zerstören, einschließlich deiner.",
- "ad": "Ja, es sei denn, er wurde durch einen Angriff aufgedeckt. Wird Fossil Dyna als Flippbeschwörung beschworen oder durch einen Effekt aufgedeckt, kann „Mein Körper als Schutzschild“ seinen Zerstörungseffekt annullieren. Wurde er gesetzt angegriffen, wird der Flippeffekt im Teilschritt 6 des Damage Step aktiviert, und „Mein Körper als Schutzschild“ kann nicht im Damage Step aktiviert werden."
+ "a": "Yes, unless it was flipped by an attack. If Fossil Dyna is Flip Summoned or flipped by an effect, My Body as a Shield can negate its destruction effect. If it was attacked while Set, the flip effect activates in Damage Step substep 6 and My Body as a Shield cannot be activated in the Damage Step."
 },
 {
  "i": "i47x",
@@ -52930,10 +51583,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Urnight reveals Iron Core, can the same Iron Core be revealed again to activate Iron Core Luster in response to Compulsory Evacuation Device?",
  "s": "Koa'ki Meiru Urnight reveals Iron Core of Koa'ki Meiru to activate its effect, and Compulsory Evacuation Device is chained.",
- "a": "Yes. Revealing Iron Core for Urnight is a cost that is finished once it is shown. The card is hidden again afterward, so it can be revealed again as Iron Core Luster's cost. The Respect Play / Ceremonial Bell ruling only applies while the hand stays revealed.",
- "qd": "Wenn Urnight Iron Core vorzeigt, kann derselbe Iron Core erneut vorgezeigt werden, um „Glanz des Eisenkerns“ als Antwort auf „Zwangsevakuierungsgerät“ zu aktivieren?",
- "sd": "„Urritter von Koa'ki Meiru“ zeigt „Eisenkern von Koa'ki Meiru“ vor, um seinen Effekt zu aktivieren, und „Zwangsevakuierungsgerät“ wird als Kette aktiviert.",
- "ad": "Ja. Das Vorzeigen von Iron Core für Urnight sind Kosten, die abgeschlossen sind, sobald er gezeigt wurde. Die Karte ist danach wieder verborgen, daher kann sie erneut als Kosten für „Glanz des Eisenkerns“ vorgezeigt werden. Das Ruling zu „Ritterliches Spiel“ / „Zeremonienglocke“ gilt nur, solange die Hand aufgedeckt bleibt."
+ "a": "Yes. Revealing Iron Core for Urnight is a cost that is finished once it is shown. The card is hidden again afterward, so it can be revealed again as Iron Core Luster's cost. The Respect Play / Ceremonial Bell ruling only applies while the hand stays revealed."
 },
 {
  "i": "i47y",
@@ -52941,10 +51591,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate a Field Spell while my opponent has one, can they chain MST to destroy mine and keep theirs?",
  "s": "A new Field Spell is activated while the opponent already controls a Field Spell, and MST is chained to the new Field Spell.",
- "a": "Yes. The new Field Spell must resolve to replace the old one. If it is destroyed before resolving, the old Field Spell remains.",
- "qd": "Wenn ich einen Spielfeldzauber aktiviere, während mein Gegner einen hat, kann er MST als Kette aktivieren, um meinen zu zerstören und seinen zu behalten?",
- "sd": "Ein neuer Spielfeldzauber wird aktiviert, während der Gegner bereits einen Spielfeldzauber kontrolliert, und MST wird als Kette auf den neuen Spielfeldzauber aktiviert.",
- "ad": "Ja. Der neue Spielfeldzauber muss abgehandelt werden, um den alten zu ersetzen. Wird er vor der Abhandlung zerstört, bleibt der alte Spielfeldzauber liegen."
+ "a": "Yes. The new Field Spell must resolve to replace the old one. If it is destroyed before resolving, the old Field Spell remains."
 },
 {
  "i": "i47z",
@@ -52952,10 +51599,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I tribute Botanical Girl for Pollinosis, does Botanical Girl trigger?",
  "s": "Botanical Girl is tributed to activate Pollinosis.",
- "a": "No. Botanical Girl is a when, you can effect and tributing as a cost means the last thing to happen is not its send to the GY, so it misses timing.",
- "qd": "Wenn ich „Botanisches Mädchen“ für „Heuschnupfen“ als Tribut anbiete, wird „Botanisches Mädchen“ getriggert?",
- "sd": "„Botanisches Mädchen“ wird als Tribut angeboten, um „Heuschnupfen“ zu aktivieren.",
- "ad": "Nein. „Botanisches Mädchen“ hat einen „Wenn …, kannst du“-Effekt, und weil das Anbieten als Tribut Kosten sind, ist das Letzte, was passiert, nicht ihr Legen auf den Friedhof, daher verpasst sie den Zeitpunkt."
+ "a": "No. Botanical Girl is a when, you can effect and tributing as a cost means the last thing to happen is not its send to the GY, so it misses timing."
 },
 {
  "i": "i480",
@@ -52963,10 +51607,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ryko flips in the Damage Step and targets my set Icarus Attack, can I chain Icarus Attack?",
  "s": "Ryko is flipped by battle in the Damage Step and targets your set Icarus Attack.",
- "a": "No. Icarus Attack cannot be activated in the Damage Step, so it cannot be chained to Ryko there.",
- "qd": "Wenn Ryko im Damage Step aufgedeckt wird und mein gesetztes „Icarus-Angriff“ als Ziel wählt, kann ich „Icarus-Angriff“ als Kette aktivieren?",
- "sd": "Ryko wird im Damage Step durch Kampf aufgedeckt und wählt dein gesetztes „Icarus-Angriff“ als Ziel.",
- "ad": "Nein. „Icarus-Angriff“ kann nicht im Damage Step aktiviert werden, daher kann es dort nicht als Kette auf Ryko aktiviert werden."
+ "a": "No. Icarus Attack cannot be activated in the Damage Step, so it cannot be chained to Ryko there."
 },
 {
  "i": "i481",
@@ -52974,10 +51615,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Vayu in the GY and my opponent chains Call of the Haunted to Summon Consecrated Light, does Vayu still banish itself?",
  "s": "Blackwing - Vayu the Emblem of Honor is activated in the GY, and Call of the Haunted chains to Summon Consecrated Light.",
- "a": "Yes. Vayu will still banish itself on resolution, but it will not Special Summon the Synchro if Consecrated Light prevents the Summon.",
- "qd": "Wenn ich Vayu im Friedhof aktiviere und mein Gegner „Ruf der Gejagten“ als Kette aktiviert, um „Gesegnetes Licht“ zu beschwören, verbannt Vayu sich trotzdem?",
- "sd": "„Schwarzflügel - Vayu das Symbol der Ehre“ wird im Friedhof aktiviert, und „Ruf der Gejagten“ wird als Kette aktiviert, um „Gesegnetes Licht“ zu beschwören.",
- "ad": "Ja. Vayu verbannt sich bei der Abhandlung trotzdem, beschwört aber das Synchromonster nicht als Spezialbeschwörung, wenn „Gesegnetes Licht“ die Beschwörung verhindert."
+ "a": "Yes. Vayu will still banish itself on resolution, but it will not Special Summon the Synchro if Consecrated Light prevents the Summon."
 },
 {
  "i": "i482",
@@ -52985,10 +51623,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Malicious Edge attacks over set Giant Kozaky, does the opponent take only piercing damage or also Giant Kozaky's effect damage?",
  "s": "Malicious Edge attacks and destroys a face-down Giant Kozaky by battle.",
- "a": "Only the piercing damage applies. Giant Kozaky does not inflict additional damage when it is destroyed by battle.",
- "qd": "Wenn Malicious Edge einen gesetzten „Gigant Kozaky“ überwindet, erhält der Gegner nur Durchschlagschaden oder auch den Effektschaden von „Gigant Kozaky“?",
- "sd": "Malicious Edge greift an und zerstört einen verdeckten „Gigant Kozaky“ durch Kampf.",
- "ad": "Nur der Durchschlagschaden wird angewendet. „Gigant Kozaky“ fügt keinen zusätzlichen Schaden zu, wenn er durch Kampf zerstört wird."
+ "a": "Only the piercing damage applies. Giant Kozaky does not inflict additional damage when it is destroyed by battle."
 },
 {
  "i": "i483",
@@ -52996,10 +51631,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Debris Dragon Special Summons Reptilianne Gardna, will Gardna still get its effect when destroyed?",
  "s": "Debris Dragon Special Summons Reptilianne Gardna with its effects negated on the field.",
- "a": "Yes. Debris Dragon only negates effects while the monster is face-up on the field; Reptilianne Gardna can still trigger its effect when destroyed and sent to the GY.",
- "qd": "Wenn „Trümmerdrache“ „Reptilianische Wache“ als Spezialbeschwörung beschwört, erhält Gardna trotzdem seinen Effekt, wenn er zerstört wird?",
- "sd": "„Trümmerdrache“ beschwört „Reptilianische Wache“ als Spezialbeschwörung, mit auf dem Spielfeld annullierten Effekten.",
- "ad": "Ja. „Trümmerdrache“ annulliert Effekte nur, solange das Monster offen auf dem Spielfeld liegt; „Reptilianische Wache“ kann seinen Effekt trotzdem triggern, wenn er zerstört und auf den Friedhof gelegt wird."
+ "a": "Yes. Debris Dragon only negates effects while the monster is face-up on the field; Reptilianne Gardna can still trigger its effect when destroyed and sent to the GY."
 },
 {
  "i": "i484",
@@ -53007,10 +51639,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is X-Saber Pashuul legal in Edison if it was released in Duel Terminal 1?",
  "s": "A player wants to use X-Saber Pashuul and is checking Edison legality.",
- "a": "No. Duel Terminal cards were not legal in Edison until they received a regular booster/set print like Hidden Arsenal.",
- "qd": "Ist „X-Säbel-Pashuul“ in Edison erlaubt, wenn er in Duel Terminal 1 erschienen ist?",
- "sd": "Ein Spieler will „X-Säbel-Pashuul“ verwenden und prüft, ob er in Edison erlaubt ist.",
- "ad": "Nein. Duel-Terminal-Karten waren in Edison erst erlaubt, wenn sie einen regulären Booster-/Set-Druck erhielten, wie etwa Hidden Arsenal."
+ "a": "No. Duel Terminal cards were not legal in Edison until they received a regular booster/set print like Hidden Arsenal."
 },
 {
  "i": "i485",
@@ -53018,10 +51647,7 @@ window.EDFAQ={
  "t": [],
  "q": "Are cards released after the Edison cutoff date legal even if they were available as promos?",
  "s": "A player is checking legality for promo or prize cards released after the Edison cutoff date.",
- "a": "No. The Edison card pool ends with The Shining Darkness; cards first released after that (for example the Darklord prize cards of May 2010) are not legal, even if they appeared during the March 2010 banlist period.",
- "qd": "Sind Karten, die nach dem Edison-Stichtag erschienen sind, erlaubt, auch wenn sie als Promos verfügbar waren?",
- "sd": "Ein Spieler prüft, ob Promo- oder Preiskarten erlaubt sind, die nach dem Edison-Stichtag erschienen sind.",
- "ad": "Nein. Der Edison-Kartenpool endet mit The Shining Darkness; Karten, die erst danach erschienen sind (zum Beispiel die Darklord-Preiskarten vom Mai 2010), sind nicht erlaubt, selbst wenn sie während der Bannlistenperiode März 2010 auftauchten."
+ "a": "No. The Edison card pool ends with The Shining Darkness; cards first released after that (for example the Darklord prize cards of May 2010) are not legal, even if they appeared during the March 2010 banlist period."
 },
 {
  "i": "i486",
@@ -53029,10 +51655,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Rivalry or Gozen is face-up and I take a monster with Brain Control that does not match my type/attribute, what happens?",
  "s": "Rivalry of Warlords or Gozen Match is face-up, and you take control of an incompatible monster with Brain Control.",
- "a": "You take control of the monster, then it is immediately sent to the GY by game mechanics because it does not match the required type or attribute.",
- "qd": "Wenn Rivalry oder Gozen offen liegt und ich mit „Gehirnkontrolle“ ein Monster übernehme, das nicht zu meinem Typ/meiner Eigenschaft passt, was passiert?",
- "sd": "„Rivalität der Kriegsherren“ oder „Gozen-Match“ liegt offen, und du übernimmst mit „Gehirnkontrolle“ die Kontrolle über ein unpassendes Monster.",
- "ad": "Du übernimmst die Kontrolle über das Monster, dann wird es sofort durch die Spielmechanik auf den Friedhof gelegt, weil es nicht zum erforderlichen Typ oder zur erforderlichen Eigenschaft passt."
+ "a": "You take control of the monster, then it is immediately sent to the GY by game mechanics because it does not match the required type or attribute."
 },
 {
  "i": "i487",
@@ -53040,10 +51663,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Light and Darkness Dragon attacks a face-down Nimble Hamster, what happens to Hamster's effect?",
  "s": "Light and Darkness Dragon destroys a face-down Nimble Hamster by battle.",
- "a": "Super-Nimble Mega Hamster's Flip effect activates in Damage Step substep 6 (Flip effects always activate in Edison), and Light and Darkness Dragon must negate it: its once-per-chain negation is mandatory, and LaDD loses 500 ATK/DEF.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ einen verdeckten Nimble Hamster angreift, was passiert mit dem Effekt des Hamsters?",
- "sd": "„Drache des Lichts und der Finsternis“ zerstört einen verdeckten Nimble Hamster durch Kampf.",
- "ad": "Der Flippeffekt von „Superflinker Megahamster“ wird im Teilschritt 6 des Damage Step aktiviert (Flippeffekte werden in Edison immer aktiviert), und „Drache des Lichts und der Finsternis“ muss ihn annullieren: Seine Annullierung einmal pro Kette ist verpflichtend, und LaDD verliert 500 ATK/DEF."
+ "a": "Super-Nimble Mega Hamster's Flip effect activates in Damage Step substep 6 (Flip effects always activate in Edison), and Light and Darkness Dragon must negate it: its once-per-chain negation is mandatory, and LaDD loses 500 ATK/DEF."
 },
 {
  "i": "i488",
@@ -53051,10 +51671,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you contact fuse Gladiator Beast monsters that are face-down?",
  "s": "You control face-down Gladiator Beast monsters and want to perform a contact Fusion Summon.",
- "a": "Yes. You can use face-down Gladiator Beast monsters, but you must reveal them to confirm legality.",
- "qd": "Kann man verdeckte Gladiator-Beast-Monster per Kontaktfusion beschwören?",
- "sd": "Du kontrollierst verdeckte Gladiator-Beast-Monster und willst eine Kontaktfusion durchführen.",
- "ad": "Ja. Du kannst verdeckte Gladiator-Beast-Monster verwenden, musst sie aber vorzeigen, um die Zulässigkeit zu bestätigen."
+ "a": "Yes. You can use face-down Gladiator Beast monsters, but you must reveal them to confirm legality."
 },
 {
  "i": "i489",
@@ -53062,10 +51679,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I let Kalut resolve and then activate Honest in the same Damage Step?",
  "s": "During the Damage Step, Kalut is activated in substep 4.",
- "a": "No. There can be only one manual chain in Damage Step substep 4. If you want to use Honest, you must chain it to Kalut.",
- "qd": "Kann ich Kalut abhandeln lassen und dann im selben Damage Step „Aufrichtig“ aktivieren?",
- "sd": "Während des Damage Step wird Kalut im Teilschritt 4 aktiviert.",
- "ad": "Nein. Im Teilschritt 4 des Damage Step kann es nur eine manuelle Kette geben. Willst du „Aufrichtig“ verwenden, musst du es als Kette auf Kalut aktivieren."
+ "a": "No. There can be only one manual chain in Damage Step substep 4. If you want to use Honest, you must chain it to Kalut."
 },
 {
  "i": "i48a",
@@ -53073,10 +51687,7 @@ window.EDFAQ={
  "t": [],
  "q": "When can ATK/DEF modifiers like Kalut or Honest be activated in the Damage Step?",
  "s": "A battle reaches Damage Step substep 4 and a player wants to use an ATK/DEF modifier.",
- "a": "They can be activated up to and including substep 4, but only one manual chain can be made there, so you must chain your modifier immediately or not use it.",
- "qd": "Wann können ATK/DEF-Modifikatoren wie Kalut oder „Aufrichtig“ im Damage Step aktiviert werden?",
- "sd": "Ein Kampf erreicht Teilschritt 4 des Damage Step, und ein Spieler will einen ATK/DEF-Modifikator verwenden.",
- "ad": "Sie können bis einschließlich Teilschritt 4 aktiviert werden, aber dort kann nur eine manuelle Kette gebildet werden, daher musst du deinen Modifikator sofort als Kette aktivieren oder ihn nicht verwenden."
+ "a": "They can be activated up to and including substep 4, but only one manual chain can be made there, so you must chain your modifier immediately or not use it."
 },
 {
  "i": "i48b",
@@ -53084,10 +51695,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Imperial Iron Wall stop Dimensional Prison?",
  "s": "Imperial Iron Wall is face-up when an opponent's monster declares an attack.",
- "a": "Yes. While Imperial Iron Wall is face-up, Dimensional Prison cannot be activated at all because its effect would banish. If Iron Wall is chained to Dimensional Prison, Prison resolves without banishing the attacker.",
- "qd": "Stoppt „Kaiserliche Eisenmauer“ „Dimensionsgefängnis“?",
- "sd": "„Kaiserliche Eisenmauer“ liegt offen, als ein Monster des Gegners einen Angriff deklariert.",
- "ad": "Ja. Solange „Kaiserliche Eisenmauer“ offen liegt, kann „Dimensionsgefängnis“ gar nicht aktiviert werden, weil sein Effekt verbannen würde. Wird Iron Wall als Kette auf „Dimensionsgefängnis“ aktiviert, wird Prison abgehandelt, ohne den Angreifer zu verbannen."
+ "a": "Yes. While Imperial Iron Wall is face-up, Dimensional Prison cannot be activated at all because its effect would banish. If Iron Wall is chained to Dimensional Prison, Prison resolves without banishing the attacker."
 },
 {
  "i": "i48c",
@@ -53095,10 +51703,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent uses Drill Warrior's effect, can I chain Fiendish Chain to stop it before they discard?",
  "s": "Drill Warrior is activated and you respond with Fiendish Chain.",
- "a": "Yes. The discard is part of Drill Warrior's effect, not a cost. If you chain Fiendish Chain, the effect is negated and no discard is made.",
- "qd": "Wenn mein Gegner den Effekt von „Bohrkrieger“ verwendet, kann ich „Teuflische Kette“ als Kette aktivieren, um ihn zu stoppen, bevor er abwirft?",
- "sd": "„Bohrkrieger“ wird aktiviert, und du antwortest mit „Teuflische Kette“.",
- "ad": "Ja. Das Abwerfen ist Teil des Effekts von „Bohrkrieger“, keine Kosten. Aktivierst du „Teuflische Kette“ als Kette, wird der Effekt annulliert und nichts abgeworfen."
+ "a": "Yes. The discard is part of Drill Warrior's effect, not a cost. If you chain Fiendish Chain, the effect is negated and no discard is made."
 },
 {
  "i": "i48d",
@@ -53106,10 +51711,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can My Body as a Shield be activated in the Damage Step?",
  "s": "A card effect would destroy a monster during the Damage Step.",
- "a": "No. My Body as a Shield can't be activated during the Damage Step.",
- "qd": "Kann „Mein Körper als Schutzschild“ im Damage Step aktiviert werden?",
- "sd": "Ein Karteneffekt würde während des Damage Step ein Monster zerstören.",
- "ad": "Nein. „Mein Körper als Schutzschild“ kann während des Damage Step nicht aktiviert werden."
+ "a": "No. My Body as a Shield can't be activated during the Damage Step."
 },
 {
  "i": "i48e",
@@ -53117,10 +51719,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you attack with a monster that was pumped by Blackwing - Sirocco the Dawn?",
  "s": "A monster has its ATK increased by Blackwing - Sirocco the Dawn.",
- "a": "Yes. The monster targeted by Sirocco's effect can attack; Sirocco's restriction only stops your other monsters from attacking that turn.",
- "qd": "Kann man mit einem Monster angreifen, das durch „Schwarzflügel - Sirocco die Morgenröte“ verstärkt wurde?",
- "sd": "Die ATK eines Monsters werden durch „Schwarzflügel - Sirocco die Morgenröte“ erhöht.",
- "ad": "Ja. Das vom Effekt von Sirocco als Ziel gewählte Monster kann angreifen; die Einschränkung von Sirocco hindert nur deine anderen Monster daran, in diesem Spielzug anzugreifen."
+ "a": "Yes. The monster targeted by Sirocco's effect can attack; Sirocco's restriction only stops your other monsters from attacking that turn."
 },
 {
  "i": "i48f",
@@ -53128,10 +51727,7 @@ window.EDFAQ={
  "t": ["summon-negate"],
  "q": "If your opponent activates Solemn Judgment on your Synchro Summon and you chain your own Solemn Judgment, can your opponent still activate Torrential Tribute afterward?",
  "s": "You Synchro Summon Goyo Guardian; your opponent activates Solemn Judgment and you chain Solemn Judgment to it.",
- "a": "Yes. Your Solemn negates theirs, so the Summon succeeds; the Summon negation window comes before the Summon response window, and your opponent can activate Torrential Tribute there.",
- "qd": "Wenn dein Gegner „Feierliches Urteil“ auf deine Synchrobeschwörung aktiviert und du dein eigenes „Feierliches Urteil“ als Kette aktivierst, kann dein Gegner danach noch „Reißender Tribut“ aktivieren?",
- "sd": "Du beschwörst „Goyowächter“ als Synchrobeschwörung; dein Gegner aktiviert „Feierliches Urteil“, und du aktivierst „Feierliches Urteil“ darauf als Kette.",
- "ad": "Ja. Dein Solemn annulliert seines, daher gelingt die Beschwörung; das Fenster für die Annullierung von Beschwörungen kommt vor dem Antwortfenster der Beschwörung, und dein Gegner kann dort „Reißender Tribut“ aktivieren."
+ "a": "Yes. Your Solemn negates theirs, so the Summon succeeds; the Summon negation window comes before the Summon response window, and your opponent can activate Torrential Tribute there."
 },
 {
  "i": "i48h",
@@ -53139,10 +51735,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Special Summoning a monster, do you choose its battle position before the opponent can negate the Summon with Solemn Judgment?",
  "s": "A player attempts to Special Summon a monster while the opponent has Solemn Judgment.",
- "a": "Yes. You declare the battle position as part of the Summon attempt, before the opponent has a chance to negate the Summon.",
- "qd": "Wählt man bei einer Spezialbeschwörung die Kampfposition, bevor der Gegner die Beschwörung mit „Feierliches Urteil“ annullieren kann?",
- "sd": "Ein Spieler versucht, ein Monster als Spezialbeschwörung zu beschwören, während der Gegner „Feierliches Urteil“ hat.",
- "ad": "Ja. Du deklarierst die Kampfposition als Teil des Beschwörungsversuchs, bevor der Gegner die Möglichkeit hat, die Beschwörung zu annullieren."
+ "a": "Yes. You declare the battle position as part of the Summon attempt, before the opponent has a chance to negate the Summon."
 },
 {
  "i": "i48i",
@@ -53150,10 +51743,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Intercept on a Tribute Summon like Caius, does Caius still get to activate its effect?",
  "s": "Caius the Shadow Monarch is Tribute Summoned and its effect activates; Intercept is chained to it.",
- "a": "Yes. Intercept is chained to the effect but does not prevent the effect from being activated; it will still resolve unless it is negated.",
- "qd": "Wenn ich „Abfangen“ auf eine Tributbeschwörung wie Caius aktiviere, kann Caius seinen Effekt trotzdem aktivieren?",
- "sd": "„Caius der Schattenmonarch“ wird als Tributbeschwörung beschworen, und sein Effekt wird aktiviert; „Abfangen“ wird darauf als Kette aktiviert.",
- "ad": "Ja. „Abfangen“ wird als Kette auf den Effekt aktiviert, verhindert aber nicht, dass der Effekt aktiviert wird; er wird trotzdem abgehandelt, sofern er nicht annulliert wird."
+ "a": "Yes. Intercept is chained to the effect but does not prevent the effect from being activated; it will still resolve unless it is negated."
 },
 {
  "i": "i48j",
@@ -53161,10 +51751,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I take control of a Gladiator Beast and attack, can I use its tag-out effect?",
  "s": "You take control of a Gladiator Beast and it battles.",
- "a": "You can only activate the tag-out effect if you have a legal Gladiator Beast target in your Deck. If you do, the monster returns to its owner's Deck and you Special Summon a Gladiator Beast.",
- "qd": "Wenn ich die Kontrolle über ein Gladiator Beast übernehme und angreife, kann ich seinen Auswechsel-Effekt verwenden?",
- "sd": "Du übernimmst die Kontrolle über ein Gladiator Beast, und es kämpft.",
- "ad": "Du kannst den Auswechsel-Effekt nur aktivieren, wenn du ein zulässiges Gladiator Beast in deinem Deck hast. Ist das der Fall, kehrt das Monster ins Deck seines Besitzers zurück, und du beschwörst ein Gladiator Beast als Spezialbeschwörung."
+ "a": "You can only activate the tag-out effect if you have a legal Gladiator Beast target in your Deck. If you do, the monster returns to its owner's Deck and you Special Summon a Gladiator Beast."
 },
 {
  "i": "i48l",
@@ -53172,10 +51759,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do you only discard for hand size at the end of your own turn?",
  "s": "A player has more than six cards in hand at the end of a turn.",
- "a": "Yes. You only discard for hand size at the end of your own turn.",
- "qd": "Wirft man nur am Ende des eigenen Spielzugs wegen der Handkartengrenze ab?",
- "sd": "Ein Spieler hat am Ende eines Spielzugs mehr als sechs Karten in der Hand.",
- "ad": "Ja. Du wirfst nur am Ende deines eigenen Spielzugs wegen der Handkartengrenze ab."
+ "a": "Yes. You only discard for hand size at the end of your own turn."
 },
 {
  "i": "i48m",
@@ -53183,10 +51767,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Oppression is already face-up, can it be activated multiple times in the same chain?",
  "s": "Royal Oppression is face-up and multiple Special Summons are being attempted in one chain.",
- "a": "Yes, a face-up Royal Oppression can be activated multiple times in the same chain. If it was flipped in response, it can only be activated once in that chain.",
- "qd": "Wenn „Unterdrückungsherrschaft“ bereits offen liegt, kann es in derselben Kette mehrmals aktiviert werden?",
- "sd": "„Unterdrückungsherrschaft“ liegt offen, und in einer Kette werden mehrere Spezialbeschwörungen versucht.",
- "ad": "Ja, ein offenes „Unterdrückungsherrschaft“ kann in derselben Kette mehrmals aktiviert werden. Wurde es als Antwort aufgedeckt, kann es in dieser Kette nur einmal aktiviert werden."
+ "a": "Yes, a face-up Royal Oppression can be activated multiple times in the same chain. If it was flipped in response, it can only be activated once in that chain."
 },
 {
  "i": "i48n",
@@ -53194,10 +51775,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent replaces my Geartown with their Field Spell, does Geartown still trigger?",
  "s": "Your opponent activates a new Field Spell while you control Geartown.",
- "a": "Yes. When the opponent's Field Spell resolves, your Geartown is destroyed afterward, so its destruction is the last thing to happen and it can trigger. If you replace your own Geartown, it misses timing.",
- "qd": "Wenn mein Gegner mein „Antriebsstadt“ durch seinen Spielfeldzauber ersetzt, wird „Antriebsstadt“ trotzdem getriggert?",
- "sd": "Dein Gegner aktiviert einen neuen Spielfeldzauber, während du „Antriebsstadt“ kontrollierst.",
- "ad": "Ja. Wenn der Spielfeldzauber des Gegners abgehandelt wird, wird dein „Antriebsstadt“ danach zerstört, daher ist seine Zerstörung das Letzte, was passiert, und es kann getriggert werden. Ersetzt du dein eigenes „Antriebsstadt“, verpasst es den Zeitpunkt."
+ "a": "Yes. When the opponent's Field Spell resolves, your Geartown is destroyed afterward, so its destruction is the last thing to happen and it can trigger. If you replace your own Geartown, it misses timing."
 },
 {
  "i": "i48o",
@@ -53205,10 +51783,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "Can you activate Elemental HERO Ocean's effect in the summon response window?",
  "s": "A monster is Summoned and the game is still in the summon response window.",
- "a": "No. Ocean's effect is a phase-dependent trigger (activated 'during your Standby Phase'), not an ignition effect, so Ignition Effect Priority does not cover it. It can only be activated in an open game state, after both players pass in the Summon response window.",
- "qd": "Kann man den Effekt von „Elementar-HELD Ocean“ im Antwortfenster der Beschwörung aktivieren?",
- "sd": "Ein Monster wird beschworen, und das Spiel befindet sich noch im Antwortfenster der Beschwörung.",
- "ad": "Nein. Der Effekt von Ocean ist ein phasenabhängiger Trigger (aktiviert „während deiner Standby Phase“), kein Aktivierungseffekt, daher deckt die Priorität für Aktivierungseffekte ihn nicht ab. Er kann nur in einem offenen Spielzustand aktiviert werden, nachdem beide Spieler im Antwortfenster der Beschwörung gepasst haben."
+ "a": "No. Ocean's effect is a phase-dependent trigger (activated 'during your Standby Phase'), not an ignition effect, so Ignition Effect Priority does not cover it. It can only be activated in an open game state, after both players pass in the Summon response window."
 },
 {
  "i": "i48q",
@@ -53216,10 +51791,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent activates Bottomless Trap Hole on my Armed Wing, can I chain Torrential Tribute?",
  "s": "Blackwing - Armed Wing is Summoned and Bottomless Trap Hole is activated in the summon response window.",
- "a": "Yes, you can chain Torrential Tribute unless a counter trap is already in the chain.",
- "qd": "Wenn mein Gegner „Bodenlose Fallgrube“ auf meinen Armed Wing aktiviert, kann ich „Reißender Tribut“ als Kette aktivieren?",
- "sd": "Blackwing - Armed Wing wird beschworen, und „Bodenlose Fallgrube“ wird im Antwortfenster der Beschwörung aktiviert.",
- "ad": "Ja, du kannst „Reißender Tribut“ als Kette aktivieren, sofern nicht bereits eine Konterfalle in der Kette ist."
+ "a": "Yes, you can chain Torrential Tribute unless a counter trap is already in the chain."
 },
 {
  "i": "i48r",
@@ -53227,10 +51799,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Royal Oppression to Lonefire Blossom's effect, can my opponent chain My Body as a Shield?",
  "s": "Lonefire Blossom activates and is tributed for its effect, and Royal Oppression is chained to negate the Special Summon.",
- "a": "No. My Body as a Shield cannot be used because Royal Oppression does not destroy a monster you control, and Lonefire is no longer on the field.",
- "qd": "Wenn ich „Unterdrückungsherrschaft“ als Kette auf den Effekt von „Einzelfeuerblüte“ aktiviere, kann mein Gegner „Mein Körper als Schutzschild“ als Kette aktivieren?",
- "sd": "„Einzelfeuerblüte“ wird aktiviert und für seinen Effekt als Tribut angeboten, und „Unterdrückungsherrschaft“ wird als Kette aktiviert, um die Spezialbeschwörung zu annullieren.",
- "ad": "Nein. „Mein Körper als Schutzschild“ kann nicht verwendet werden, weil „Unterdrückungsherrschaft“ kein Monster zerstört, das du kontrollierst, und Lonefire nicht mehr auf dem Spielfeld liegt."
+ "a": "No. My Body as a Shield cannot be used because Royal Oppression does not destroy a monster you control, and Lonefire is no longer on the field."
 },
 {
  "i": "i48s",
@@ -53238,10 +51807,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Assault Mode negate Kalut or Honest?",
  "s": "Kalut or Honest is activated during battle while Stardust Assault Mode is on the field.",
- "a": "Yes. Stardust Assault Mode can negate the activation of those monster effects.",
- "qd": "Kann Stardust Assault Mode Kalut oder „Aufrichtig“ annullieren?",
- "sd": "Kalut oder „Aufrichtig“ wird während eines Kampfes aktiviert, während Stardust Assault Mode auf dem Spielfeld liegt.",
- "ad": "Ja. Stardust Assault Mode kann die Aktivierung dieser Monstereffekte annullieren."
+ "a": "Yes. Stardust Assault Mode can negate the activation of those monster effects."
 },
 {
  "i": "i48t",
@@ -53249,10 +51815,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Battle Fader is Chain Link 1 and Light and Darkness Dragon is Chain Link 2, can I chain a second Battle Fader?",
  "s": "An attack is declared, Battle Fader is activated, and Light and Darkness Dragon chains to negate it.",
- "a": "No. Battle Fader is a trigger effect that must be Chain Link 1, so you cannot chain another Battle Fader to the same attack declaration.",
- "qd": "Wenn „Kampfausblender“ Glied 1 und „Drache des Lichts und der Finsternis“ Glied 2 ist, kann ich einen zweiten „Kampfausblender“ als Kette aktivieren?",
- "sd": "Ein Angriff wird deklariert, „Kampfausblender“ wird aktiviert, und „Drache des Lichts und der Finsternis“ wird als Kette aktiviert, um ihn zu annullieren.",
- "ad": "Nein. „Kampfausblender“ ist ein Triggereffekt, der Glied 1 sein muss, daher kannst du keinen weiteren „Kampfausblender“ als Kette auf dieselbe Angriffsdeklaration aktivieren."
+ "a": "No. Battle Fader is a trigger effect that must be Chain Link 1, so you cannot chain another Battle Fader to the same attack declaration."
 },
 {
  "i": "i48u",
@@ -53260,10 +51823,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Red-Eyes Darkness Metal Dragon Special Summon a Five-Headed Dragon from the GY that was Fusion Summoned with Future Fusion?",
  "s": "Five-Headed Dragon was Fusion Summoned by Future Fusion and is now in the GY.",
- "a": "No. Five-Headed Dragon can only be Special Summoned by Fusion Summon, so REDMD can't Summon it even after it was properly Fusion Summoned.",
- "qd": "Kann „Rotäugiger finsterer Metalldrache“ einen „Fünfköpfiger Drache“ aus dem Friedhof als Spezialbeschwörung beschwören, der mit „Zukunftsfusion“ als Fusionsbeschwörung beschworen wurde?",
- "sd": "„Fünfköpfiger Drache“ wurde durch „Zukunftsfusion“ als Fusionsbeschwörung beschworen und liegt jetzt im Friedhof.",
- "ad": "Nein. „Fünfköpfiger Drache“ kann nur durch Fusionsbeschwörung als Spezialbeschwörung beschworen werden, daher kann REDMD ihn nicht beschwören, selbst nachdem er ordnungsgemäß als Fusionsbeschwörung beschworen wurde."
+ "a": "No. Five-Headed Dragon can only be Special Summoned by Fusion Summon, so REDMD can't Summon it even after it was properly Fusion Summoned."
 },
 {
  "i": "i48v",
@@ -53271,10 +51831,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Revived King Ha Des negate Ryko's Flip Effect when it destroys Ryko by battle?",
  "s": "Revived King Ha Des destroys Ryko by battle.",
- "a": "Yes. Ha Des negates the effects of monsters destroyed by battle with your Zombies, including Flip effects: Ryko's Flip effect still activates in substep 6 but is negated, so nothing is destroyed or milled.",
- "qd": "Annulliert „Auferstandener König Ha Des“ den Flippeffekt von Ryko, wenn er Ryko durch Kampf zerstört?",
- "sd": "„Auferstandener König Ha Des“ zerstört Ryko durch Kampf.",
- "ad": "Ja. Ha Des annulliert die Effekte von Monstern, die von deinen Zombies durch Kampf zerstört werden, einschließlich Flippeffekten: Der Flippeffekt von Ryko wird im Teilschritt 6 trotzdem aktiviert, aber annulliert, daher wird nichts zerstört oder abgelegt."
+ "a": "Yes. Ha Des negates the effects of monsters destroyed by battle with your Zombies, including Flip effects: Ryko's Flip effect still activates in substep 6 but is negated, so nothing is destroyed or milled."
 },
 {
  "i": "i48w",
@@ -53282,10 +51839,7 @@ window.EDFAQ={
  "t": [],
  "q": "If two Volcanic Counters are in your GY and there is no other FIRE monster there when you take battle damage, does one of them inflict damage?",
  "s": "You take battle damage with 2 Volcanic Counter and no other FIRE monster in your GY.",
- "a": "No, neither inflicts damage. Both mandatory effects activate and each banishes its Volcanic Counter, then checks for a FIRE monster other than 'Volcanic Counter' in your GY; the other copy does not count. If a non-Counter FIRE monster were there, both would deal damage, since it is not used up.",
- "qd": "Wenn zwei „Vulkanischer Gegenschlag“ in deinem Friedhof liegen und dort kein anderes FEUER-Monster ist, wenn du Kampfschaden erhältst, fügt einer von ihnen Schaden zu?",
- "sd": "Du erhältst Kampfschaden mit 2 „Vulkanischer Gegenschlag“ und keinem anderen FEUER-Monster in deinem Friedhof.",
- "ad": "Nein, keiner fügt Schaden zu. Beide verpflichtenden Effekte werden aktiviert, und jeder verbannt seinen „Vulkanischer Gegenschlag“ und prüft dann, ob ein anderes FEUER-Monster als „Volcanic Counter“ in deinem Friedhof liegt; das andere Exemplar zählt nicht. Läge dort ein FEUER-Monster, das kein Counter ist, würden beide Schaden zufügen, da es nicht verbraucht wird."
+ "a": "No, neither inflicts damage. Both mandatory effects activate and each banishes its Volcanic Counter, then checks for a FIRE monster other than 'Volcanic Counter' in your GY; the other copy does not count. If a non-Counter FIRE monster were there, both would deal damage, since it is not used up."
 },
 {
  "i": "i48x",
@@ -53293,10 +51847,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I have multiple Zeta Reticulant in the GY, do they each create a token when I banish an opponent's monster?",
  "s": "An opponent's monster is banished while multiple copies of Zeta Reticulant are in your GY.",
- "a": "Yes. Each copy can trigger and create a token.",
- "qd": "Wenn ich mehrere „Zetaretikulant“ im Friedhof habe, erzeugt jeder eine Spielmarke, wenn ich ein Monster des Gegners verbanne?",
- "sd": "Ein Monster des Gegners wird verbannt, während mehrere Exemplare von „Zetaretikulant“ in deinem Friedhof liegen.",
- "ad": "Ja. Jedes Exemplar kann getriggert werden und eine Spielmarke erzeugen."
+ "a": "Yes. Each copy can trigger and create a token."
 },
 {
  "i": "i48z",
@@ -53304,10 +51855,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Can Royal Oppression be activated in response to Gemini Soldier's effect after damage calculation?",
  "s": "Gemini Soldier's effect triggers after damage calculation.",
- "a": "No. Gemini Soldier's Special Summon happens after damage calculation, which is still the Damage Step, and Royal Oppression cannot be activated or have its effect used in the Damage Step.",
- "qd": "Kann „Unterdrückungsherrschaft“ als Antwort auf den Effekt von „Zwillingssoldat“ nach der Schadensberechnung aktiviert werden?",
- "sd": "Der Effekt von „Zwillingssoldat“ wird nach der Schadensberechnung getriggert.",
- "ad": "Nein. Die Spezialbeschwörung von „Zwillingssoldat“ erfolgt nach der Schadensberechnung, was noch im Damage Step ist, und „Unterdrückungsherrschaft“ kann im Damage Step weder aktiviert noch sein Effekt verwendet werden."
+ "a": "No. Gemini Soldier's Special Summon happens after damage calculation, which is still the Damage Step, and Royal Oppression cannot be activated or have its effect used in the Damage Step."
 },
 {
  "i": "i490",
@@ -53315,10 +51863,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Mind Crush during the Damage Step to stop Gorz or Tragoedia?",
  "s": "Battle damage is dealt and Gorz or Tragoedia would be activated in the Damage Step.",
- "a": "No. Mind Crush cannot be activated in the Damage Step.",
- "qd": "Kann ich „Geisteszersetzung“ während des Damage Step aktivieren, um Gorz oder „Tragödia“ zu stoppen?",
- "sd": "Kampfschaden wird zugefügt, und Gorz oder „Tragödia“ würde im Damage Step aktiviert werden.",
- "ad": "Nein. „Geisteszersetzung“ kann nicht im Damage Step aktiviert werden."
+ "a": "No. Mind Crush cannot be activated in the Damage Step."
 },
 {
  "i": "i491",
@@ -53326,10 +51871,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Ally of Justice Catastor's effect trigger if Catastor is face-down when it battles?",
  "s": "A face-down Ally of Justice Catastor battles a monster.",
- "a": "No. Catastor's effect activates at the start of the Damage Step while it is face-up; if it is face-down then, it does not trigger.",
- "qd": "Wird der Effekt von „Verbündeter der Gerechtigkeit Catastor“ getriggert, wenn Catastor beim Kampf verdeckt liegt?",
- "sd": "Ein verdeckter „Verbündeter der Gerechtigkeit Catastor“ kämpft gegen ein Monster.",
- "ad": "Nein. Der Effekt von Catastor wird zu Beginn des Damage Step aktiviert, während er offen liegt; liegt er dann verdeckt, wird er nicht getriggert."
+ "a": "No. Catastor's effect activates at the start of the Damage Step while it is face-up; if it is face-down then, it does not trigger."
 },
 {
  "i": "i492",
@@ -53337,10 +51879,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dandylion is used as Synchro Material for Black Rose Dragon and Black Rose activates its effect, do the Tokens still appear?",
  "s": "Dandylion is used as material for Black Rose Dragon and Black Rose activates its destruction effect on Summon.",
- "a": "Yes. Dandylion is Chain Link 1 and Black Rose is Chain Link 2. Black Rose resolves first, then Dandylion resolves and Summons the Tokens afterward.",
- "qd": "Wenn „Löwenzahn-Löwe“ als Synchromaterial für „Schwarzer Rosendrache“ verwendet wird und Black Rose seinen Effekt aktiviert, erscheinen die Spielmarken trotzdem?",
- "sd": "„Löwenzahn-Löwe“ wird als Material für „Schwarzer Rosendrache“ verwendet, und Black Rose aktiviert bei der Beschwörung seinen Zerstörungseffekt.",
- "ad": "Ja. „Löwenzahn-Löwe“ ist Glied 1 und Black Rose Glied 2. Black Rose wird zuerst abgehandelt, dann wird „Löwenzahn-Löwe“ abgehandelt und beschwört danach die Spielmarken."
+ "a": "Yes. Dandylion is Chain Link 1 and Black Rose is Chain Link 2. Black Rose resolves first, then Dandylion resolves and Summons the Tokens afterward."
 },
 {
  "i": "i493",
@@ -53348,10 +51887,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Skill Drain negate Hand of Nephthys or Flying Kamakiri #1?",
  "s": "Skill Drain is face-up and Hand of Nephthys or Flying Kamakiri #1 activates.",
- "a": "No. Both effects resolve in the GY after the monster leaves the field, so Skill Drain does not negate them.",
- "qd": "Annulliert „Kräfte rauben“ „Nephthys Butlerin“ oder „Fliegender Kamakiri #1“?",
- "sd": "„Kräfte rauben“ liegt offen, und „Nephthys Butlerin“ oder „Fliegender Kamakiri #1“ wird aktiviert.",
- "ad": "Nein. Beide Effekte werden im Friedhof abgehandelt, nachdem das Monster das Spielfeld verlassen hat, daher annulliert „Kräfte rauben“ sie nicht."
+ "a": "No. Both effects resolve in the GY after the monster leaves the field, so Skill Drain does not negate them."
 },
 {
  "i": "i494",
@@ -53359,10 +51895,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Gorz be activated if your own Volcanic Counter effect triggered from taking battle damage?",
  "s": "You take battle damage, Volcanic Counter triggers, and you want to activate Gorz.",
- "a": "Yes. Gorz can be activated and will chain to the Volcanic Counter effect.",
- "qd": "Kann Gorz aktiviert werden, wenn dein eigener Volcanic-Counter-Effekt durch erhaltenen Kampfschaden getriggert wurde?",
- "sd": "Du erhältst Kampfschaden, „Vulkanischer Gegenschlag“ wird getriggert, und du willst Gorz aktivieren.",
- "ad": "Ja. Gorz kann aktiviert werden und wird als Kette auf den Effekt von „Vulkanischer Gegenschlag“ aktiviert."
+ "a": "Yes. Gorz can be activated and will chain to the Volcanic Counter effect."
 },
 {
  "i": "i495",
@@ -53370,10 +51903,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I take my opponent's Fortune Lady Light and tribute it for Substitoad, does its effect miss timing?",
  "s": "Fortune Lady Light is tributed to activate Substitoad's effect.",
- "a": "Yes. Fortune Lady Light is a when, you can effect and misses timing because the last thing to happen is Substitoad's Summon.",
- "qd": "Wenn ich die „Schicksalsdame Licht“ meines Gegners übernehme und sie für „Ersatzkröte“ als Tribut anbiete, verpasst ihr Effekt den Zeitpunkt?",
- "sd": "„Schicksalsdame Licht“ wird als Tribut angeboten, um den Effekt von „Ersatzkröte“ zu aktivieren.",
- "ad": "Ja. „Schicksalsdame Licht“ hat einen „Wenn …, kannst du“-Effekt und verpasst den Zeitpunkt, weil das Letzte, was passiert, die Beschwörung durch „Ersatzkröte“ ist."
+ "a": "Yes. Fortune Lady Light is a when, you can effect and misses timing because the last thing to happen is Substitoad's Summon."
 },
 {
  "i": "i496",
@@ -53381,10 +51911,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can D.D. Crow make Black Whirlwind miss timing after I Normal Summon Shura?",
  "s": "Blackwing - Shura the Blue Flame is Normal Summoned and Black Whirlwind activates.",
- "a": "No. Once Black Whirlwind is activated, it does not miss timing. D.D. Crow cannot retroactively stop its activation.",
- "qd": "Kann „D.D. Krähe“ „Schwarzer Wirbelwind“ den Zeitpunkt verpassen lassen, nachdem ich Shura als Normalbeschwörung beschworen habe?",
- "sd": "„Schwarzflügel - Shura die blaue Flamme“ wird als Normalbeschwörung beschworen, und „Schwarzer Wirbelwind“ wird aktiviert.",
- "ad": "Nein. Sobald „Schwarzer Wirbelwind“ aktiviert ist, verpasst es nicht den Zeitpunkt. „D.D. Krähe“ kann seine Aktivierung nicht rückwirkend stoppen."
+ "a": "No. Once Black Whirlwind is activated, it does not miss timing. D.D. Crow cannot retroactively stop its activation."
 },
 {
  "i": "i497",
@@ -53392,10 +51919,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Destiny HERO - Plasma targets an opponent's monster with its equip effect and your opponent chains Bottomless Trap Hole or Raigeki Break to remove Plasma, what happens to the target?",
  "s": "Destiny HERO - Plasma activates its equip effect targeting an opponent's monster; a card is chained that removes Plasma.",
- "a": "The targeted monster is still sent to the GY. Per Plasma's ruling, if Plasma leaves the field or is flipped face-down before its effect resolves, the effect still applies and the target goes to the GY instead of being equipped.",
- "qd": "Wenn „Schicksals-HELD - Plasma“ mit seinem Ausrüstungseffekt ein Monster des Gegners als Ziel wählt und dein Gegner „Bodenlose Fallgrube“ oder „Raigeki-Brecher“ als Kette aktiviert, um Plasma zu entfernen, was passiert mit dem Ziel?",
- "sd": "„Schicksals-HELD - Plasma“ aktiviert seinen Ausrüstungseffekt mit einem Monster des Gegners als Ziel; als Kette wird eine Karte aktiviert, die Plasma entfernt.",
- "ad": "Das als Ziel gewählte Monster wird trotzdem auf den Friedhof gelegt. Laut dem Ruling zu Plasma wird der Effekt trotzdem angewendet, wenn Plasma vor der Abhandlung seines Effekts das Spielfeld verlässt oder verdeckt gedreht wird, und das Ziel kommt auf den Friedhof, statt ausgerüstet zu werden."
+ "a": "The targeted monster is still sent to the GY. Per Plasma's ruling, if Plasma leaves the field or is flipped face-down before its effect resolves, the effect still applies and the target goes to the GY instead of being equipped."
 },
 {
  "i": "i498",
@@ -53403,10 +51927,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If a chain resolves with Ryko and D.D. Warrior Lady, when does Zeta Reticulant create its token?",
  "s": "A chain involving Ryko and D.D. Warrior Lady resolves, and a monster is banished.",
- "a": "After that chain. Zeta Reticulant's mandatory effect triggers when Ryko is banished by D.D. Warrior Lady and starts a new chain once the substep 6 chain finishes. That is still in the Damage Step, so the Eva Token is Summoned there.",
- "qd": "Wenn eine Kette mit Ryko und „D.D. Kriegerin“ abgehandelt wird, wann erzeugt „Zetaretikulant“ seine Spielmarke?",
- "sd": "Eine Kette mit Ryko und „D.D. Kriegerin“ wird abgehandelt, und ein Monster wird verbannt.",
- "ad": "Nach dieser Kette. Der verpflichtende Effekt von „Zetaretikulant“ wird getriggert, wenn Ryko durch „D.D. Kriegerin“ verbannt wird, und startet eine neue Kette, sobald die Kette aus Teilschritt 6 beendet ist. Das ist noch im Damage Step, daher wird die Eva-Spielmarke dort beschworen."
+ "a": "After that chain. Zeta Reticulant's mandatory effect triggers when Ryko is banished by D.D. Warrior Lady and starts a new chain once the substep 6 chain finishes. That is still in the Damage Step, so the Eva Token is Summoned there."
 },
 {
  "i": "i49a",
@@ -53414,10 +51935,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Fiendish Chain be used to stop a Flip Effect that is activated by being attacked?",
  "s": "A face-down monster is attacked and its Flip Effect would activate during the Damage Step.",
- "a": "Only if the monster is flipped outside the Damage Step. When a Set monster is attacked, its Flip effect activates in Damage Step substep 6 and Fiendish Chain cannot be activated then; if it is Flip Summoned or flipped by an effect, you can chain Fiendish Chain.",
- "qd": "Kann „Teuflische Kette“ verwendet werden, um einen Flippeffekt zu stoppen, der dadurch aktiviert wird, dass das Monster angegriffen wird?",
- "sd": "Ein verdecktes Monster wird angegriffen, und sein Flippeffekt würde während des Damage Step aktiviert werden.",
- "ad": "Nur wenn das Monster außerhalb des Damage Step aufgedeckt wird. Wird ein gesetztes Monster angegriffen, wird sein Flippeffekt im Teilschritt 6 des Damage Step aktiviert, und „Teuflische Kette“ kann dann nicht aktiviert werden; wird es als Flippbeschwörung beschworen oder durch einen Effekt aufgedeckt, kannst du „Teuflische Kette“ als Kette aktivieren."
+ "a": "Only if the monster is flipped outside the Damage Step. When a Set monster is attacked, its Flip effect activates in Damage Step substep 6 and Fiendish Chain cannot be activated then; if it is Flip Summoned or flipped by an effect, you can chain Fiendish Chain."
 },
 {
  "i": "i49b",
@@ -53425,10 +51943,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can De-Synchro resolve if one of the Synchro Materials was a Token?",
  "s": "A Synchro Monster was Summoned using a Token and De-Synchro is activated.",
- "a": "Yes, De-Synchro can be activated and the Synchro Monster returns to the Extra Deck. But it must Special Summon all of the materials, so if one was a Token (or a material left the GY), none of them are Summoned.",
- "qd": "Kann „Desynchro“ abgehandelt werden, wenn eines der Synchromaterialien eine Spielmarke war?",
- "sd": "Ein Synchromonster wurde mit einer Spielmarke beschworen, und „Desynchro“ wird aktiviert.",
- "ad": "Ja, „Desynchro“ kann aktiviert werden, und das Synchromonster kehrt ins Extra Deck zurück. Es muss aber alle Materialien als Spezialbeschwörung beschwören, daher wird keines davon beschworen, wenn eines eine Spielmarke war (oder ein Material den Friedhof verlassen hat)."
+ "a": "Yes, De-Synchro can be activated and the Synchro Monster returns to the Extra Deck. But it must Special Summon all of the materials, so if one was a Token (or a material left the GY), none of them are Summoned."
 },
 {
  "i": "i49c",
@@ -53436,10 +51951,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Thunder King Rai-Oh negate Substitoad's effect to Special Summon from the Deck?",
  "s": "Substitoad activates its effect to Special Summon a Frog from the Deck while Thunder King Rai-Oh is on the field.",
- "a": "No. Rai-Oh only negates inherent Special Summons, not Special Summons that happen by card effect.",
- "qd": "Kann „Donnerkönig Rai-Oh“ den Effekt von „Ersatzkröte“ annullieren, aus dem Deck als Spezialbeschwörung zu beschwören?",
- "sd": "„Ersatzkröte“ aktiviert seinen Effekt, einen Frosch aus dem Deck als Spezialbeschwörung zu beschwören, während „Donnerkönig Rai-Oh“ auf dem Spielfeld liegt.",
- "ad": "Nein. Rai-Oh annulliert nur inhärente Spezialbeschwörungen, keine Spezialbeschwörungen durch Karteneffekte."
+ "a": "No. Rai-Oh only negates inherent Special Summons, not Special Summons that happen by card effect."
 },
 {
  "i": "i49d",
@@ -53447,10 +51959,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can a Token ever be Set face-down by an effect?",
  "s": "An effect would set a Token.",
- "a": "No. Tokens cannot be Set.",
- "qd": "Kann eine Spielmarke jemals durch einen Effekt verdeckt gesetzt werden?",
- "sd": "Ein Effekt würde eine Spielmarke setzen.",
- "ad": "Nein. Spielmarken können nicht gesetzt werden."
+ "a": "No. Tokens cannot be Set."
 },
 {
  "i": "i49f",
@@ -53458,10 +51967,7 @@ window.EDFAQ={
  "t": [],
  "q": "If D.D. Warrior Lady battles a face-down Ryko and banishes it, does Ryko still resolve its effect?",
  "s": "D.D. Warrior Lady destroys Ryko by battle and banishes it.",
- "a": "Yes. Ryko was flipped face-up and its Flip Effect activates and resolves even if it is banished by D.D. Warrior Lady.",
- "qd": "Wenn „D.D. Kriegerin“ gegen einen verdeckten Ryko kämpft und ihn verbannt, wird der Effekt von Ryko trotzdem abgehandelt?",
- "sd": "„D.D. Kriegerin“ zerstört Ryko durch Kampf und verbannt ihn.",
- "ad": "Ja. Ryko wurde aufgedeckt, und sein Flippeffekt wird aktiviert und abgehandelt, selbst wenn er durch „D.D. Kriegerin“ verbannt wird."
+ "a": "Yes. Ryko was flipped face-up and its Flip Effect activates and resolves even if it is banished by D.D. Warrior Lady."
 },
 {
  "i": "i49g",
@@ -53469,10 +51975,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Lyla is Summoned and my opponent chains Bottomless Trap Hole, does Lyla still destroy a Spell/Trap?",
  "s": "Lyla is Summoned, activates its effect, and is removed by Bottomless Trap Hole before it can change battle position.",
- "a": "No. Lyla must change to Defense Position to resolve its effect, so if it is removed before that, the destruction does not occur.",
- "qd": "Wenn Lyla beschworen wird und mein Gegner „Bodenlose Fallgrube“ als Kette aktiviert, zerstört Lyla trotzdem eine Zauber-/Fallenkarte?",
- "sd": "Lyla wird beschworen, aktiviert ihren Effekt und wird durch „Bodenlose Fallgrube“ entfernt, bevor sie ihre Kampfposition ändern kann.",
- "ad": "Nein. Lyla muss in die Verteidigungsposition wechseln, um ihren Effekt abzuhandeln, daher findet die Zerstörung nicht statt, wenn sie vorher entfernt wird."
+ "a": "No. Lyla must change to Defense Position to resolve its effect, so if it is removed before that, the destruction does not occur."
 },
 {
  "i": "i49h",
@@ -53480,10 +51983,7 @@ window.EDFAQ={
  "t": [],
  "q": "What are the activation requirements for Card of Sanctity in Edison?",
  "s": "A player wants to activate Card of Sanctity during Edison-format play.",
- "a": "You must have at least one card in hand or on the field. You do not need both, but you cannot activate it if you have neither.",
- "qd": "Was sind in Edison die Aktivierungsvoraussetzungen für „Karten der Heiligkeit“?",
- "sd": "Ein Spieler will „Karten der Heiligkeit“ in einem Spiel im Edison-Format aktivieren.",
- "ad": "Du musst mindestens eine Karte in der Hand oder auf dem Spielfeld haben. Du brauchst nicht beides, kannst sie aber nicht aktivieren, wenn du keines von beiden hast."
+ "a": "You must have at least one card in hand or on the field. You do not need both, but you cannot activate it if you have neither."
 },
 {
  "i": "i49i",
@@ -53491,10 +51991,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Bottomless Trap Hole banishes a Crystal Beast, does it still place itself in the Spell/Trap Zone?",
  "s": "Crystal Beast Mammoth is removed by Bottomless Trap Hole.",
- "a": "No. Crystal Beasts only move to the Spell/Trap Zone when they would be sent to the GY; being banished prevents that.",
- "qd": "Wenn „Bodenlose Fallgrube“ ein Crystal Beast verbannt, legt es sich trotzdem in die Zauber- und Fallenkartenzone?",
- "sd": "Crystal Beast Mammoth wird durch „Bodenlose Fallgrube“ entfernt.",
- "ad": "Nein. Crystal Beasts wechseln nur in die Zauber- und Fallenkartenzone, wenn sie auf den Friedhof gelegt würden; das Verbannen verhindert das."
+ "a": "No. Crystal Beasts only move to the Spell/Trap Zone when they would be sent to the GY; being banished prevents that."
 },
 {
  "i": "i49m",
@@ -53502,10 +51999,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Goyo Guardian Special Summon a Synchro Monster that was Summoned by Vayu?",
  "s": "Goyo Guardian destroys a Synchro Monster that was Summoned by Vayu's effect.",
- "a": "No. Monsters Summoned by Vayu were not properly Synchro Summoned, so Goyo Guardian cannot Special Summon them.",
- "qd": "Kann „Goyowächter“ ein Synchromonster als Spezialbeschwörung beschwören, das durch Vayu beschworen wurde?",
- "sd": "„Goyowächter“ zerstört ein Synchromonster, das durch den Effekt von Vayu beschworen wurde.",
- "ad": "Nein. Durch Vayu beschworene Monster wurden nicht ordnungsgemäß als Synchrobeschwörung beschworen, daher kann „Goyowächter“ sie nicht als Spezialbeschwörung beschwören."
+ "a": "No. Monsters Summoned by Vayu were not properly Synchro Summoned, so Goyo Guardian cannot Special Summon them."
 },
 {
  "i": "i49n",
@@ -53513,10 +52007,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Stardust negates Ryko's effect after Shura attacked it, does Shura still Summon from the Deck?",
  "s": "Shura destroys Ryko by battle, Ryko's effect is activated, and Stardust Dragon negates and destroys Ryko.",
- "a": "No. Shura must be the monster that sends Ryko to the GY. If Stardust destroys it instead, Shura's effect does not trigger.",
- "qd": "Wenn Stardust den Effekt von Ryko annulliert, nachdem Shura ihn angegriffen hat, beschwört Shura trotzdem aus dem Deck?",
- "sd": "Shura zerstört Ryko durch Kampf, der Effekt von Ryko wird aktiviert, und „Sternenstaubdrache“ annulliert und zerstört Ryko.",
- "ad": "Nein. Shura muss das Monster sein, das Ryko auf den Friedhof legt. Zerstört Stardust ihn stattdessen, wird der Effekt von Shura nicht getriggert."
+ "a": "No. Shura must be the monster that sends Ryko to the GY. If Stardust destroys it instead, Shura's effect does not trigger."
 },
 {
  "i": "i49o",
@@ -53524,10 +52015,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent takes my monster with Mark of the Rose and I flip it face-down with Book of Moon, does it return to me?",
  "s": "Your opponent controls your monster via Mark of the Rose and you flip it face-down with Book of Moon.",
- "a": "No. Changing it to face-down does not end the control change; your opponent keeps it.",
- "qd": "Wenn mein Gegner mit „Mal der Rose“ mein Monster übernimmt und ich es mit „Buch des Mondes“ verdeckt drehe, kehrt es zu mir zurück?",
- "sd": "Dein Gegner kontrolliert dein Monster über „Mal der Rose“, und du drehst es mit „Buch des Mondes“ verdeckt.",
- "ad": "Nein. Das Verdecktdrehen beendet den Kontrollwechsel nicht; dein Gegner behält es."
+ "a": "No. Changing it to face-down does not end the control change; your opponent keeps it."
 },
 {
  "i": "i49p",
@@ -53535,10 +52023,7 @@ window.EDFAQ={
  "t": ["changing-control"],
  "q": "If I take a monster with Snatch Steal and flip it face-down with Book of Moon, do I keep control of it?",
  "s": "Snatch Steal is equipped to a monster you control and you flip that monster face-down.",
- "a": "Yes. Per Snatch Steal's ruling, if the monster you control with Snatch Steal is flipped face-down, it stays under your control and does not return to your opponent, even after it is flipped face-up again.",
- "qd": "Wenn ich mit „Schnappstahl“ ein Monster übernehme und es mit „Buch des Mondes“ verdeckt drehe, behalte ich die Kontrolle darüber?",
- "sd": "„Schnappstahl“ ist an ein Monster ausgerüstet, das du kontrollierst, und du drehst dieses Monster verdeckt.",
- "ad": "Ja. Laut dem Ruling zu „Schnappstahl“ bleibt das Monster, das du mit „Schnappstahl“ kontrollierst, unter deiner Kontrolle und kehrt nicht zu deinem Gegner zurück, wenn es verdeckt gedreht wird, auch nicht, nachdem es wieder aufgedeckt wurde."
+ "a": "Yes. Per Snatch Steal's ruling, if the monster you control with Snatch Steal is flipped face-down, it stays under your control and does not return to your opponent, even after it is flipped face-up again."
 },
 {
  "i": "i49q",
@@ -53546,10 +52031,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Brionac destroy Spirit Reaper with its effect?",
  "s": "Brionac targets Spirit Reaper with its bounce effect.",
- "a": "No. Spirit Reaper is returned to the hand on resolution and is not destroyed by Brionac.",
- "qd": "Kann Brionac „Geister-Sensenmann“ mit seinem Effekt zerstören?",
- "sd": "Brionac wählt „Geister-Sensenmann“ mit seinem Effekt, auf die Hand zurückzugeben, als Ziel.",
- "ad": "Nein. „Geister-Sensenmann“ wird bei der Abhandlung auf die Hand zurückgegeben und nicht durch Brionac zerstört."
+ "a": "No. Spirit Reaper is returned to the hand on resolution and is not destroyed by Brionac."
 },
 {
  "i": "i49r",
@@ -53557,10 +52039,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Null and Void be activated in response to Allure of Darkness?",
  "s": "Allure of Darkness is activated to draw and then banish a DARK monster.",
- "a": "No. Null and Void only responds to effects that draw a card and do nothing else.",
- "qd": "Kann Null and Void als Antwort auf „Verlockung der Finsternis“ aktiviert werden?",
- "sd": "„Verlockung der Finsternis“ wird aktiviert, um zu ziehen und dann ein FINSTERNIS-Monster zu verbannen.",
- "ad": "Nein. Null and Void antwortet nur auf Effekte, die eine Karte ziehen und sonst nichts tun."
+ "a": "No. Null and Void only responds to effects that draw a card and do nothing else."
 },
 {
  "i": "i49s",
@@ -53568,10 +52047,7 @@ window.EDFAQ={
  "t": ["summon-negate"],
  "q": "If the Flip Summon of Elemental HERO Absolute Zero is negated by Solemn Judgment, does its effect trigger?",
  "s": "Absolute Zero was flipped face-down (e.g. by Book of Moon) and its Flip Summon is negated by Solemn Judgment.",
- "a": "No. A monster whose Summon is negated was never on the field, so it never 'leaves the field' and Absolute Zero does not trigger. Its Fusion Summon by a Fusion Spell cannot be negated by Solemn Judgment at all; only a Flip Summon can.",
- "qd": "Wenn die Flippbeschwörung von „Elementar-HELD Absoluter Nullpunkt“ durch „Feierliches Urteil“ annulliert wird, wird sein Effekt getriggert?",
- "sd": "Absolute Zero wurde verdeckt gedreht (z. B. durch „Buch des Mondes“), und seine Flippbeschwörung wird durch „Feierliches Urteil“ annulliert.",
- "ad": "Nein. Ein Monster, dessen Beschwörung annulliert wird, war nie auf dem Spielfeld, daher „verlässt es nie das Spielfeld“, und Absolute Zero wird nicht getriggert. Seine Fusionsbeschwörung durch einen Fusionszauber kann durch „Feierliches Urteil“ gar nicht annulliert werden; nur eine Flippbeschwörung kann es."
+ "a": "No. A monster whose Summon is negated was never on the field, so it never 'leaves the field' and Absolute Zero does not trigger. Its Fusion Summon by a Fusion Spell cannot be negated by Solemn Judgment at all; only a Flip Summon can."
 },
 {
  "i": "i49t",
@@ -53579,10 +52055,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you negate the Summon of Absolute Zero with Solemn Judgment?",
  "s": "Absolute Zero is being Fusion Summoned by a Fusion Spell such as Miracle Fusion.",
- "a": "No. You cannot negate a Summon that happens during the resolution of a chain. You must negate the activation of the Fusion Spell instead.",
- "qd": "Kann man die Beschwörung von Absolute Zero mit „Feierliches Urteil“ annullieren?",
- "sd": "Absolute Zero wird durch einen Fusionszauber wie „Wunderfusion“ als Fusionsbeschwörung beschworen.",
- "ad": "Nein. Eine Beschwörung, die während der Abhandlung einer Kette erfolgt, kann nicht annulliert werden. Du musst stattdessen die Aktivierung des Fusionszaubers annullieren."
+ "a": "No. You cannot negate a Summon that happens during the resolution of a chain. You must negate the activation of the Fusion Spell instead."
 },
 {
  "i": "i49u",
@@ -53590,10 +52063,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Return from the Different Dimension Special Summon Absolute Zero that was banished by Dimensional Prison?",
  "s": "Absolute Zero was banished by Dimensional Prison and Return from the Different Dimension resolves.",
- "a": "No. Absolute Zero must be Fusion Summoned and cannot be Special Summoned by Return from the Different Dimension.",
- "qd": "Kann „Rückkehr aus der anderen Dimension“ einen Absolute Zero als Spezialbeschwörung beschwören, der durch „Dimensionsgefängnis“ verbannt wurde?",
- "sd": "Absolute Zero wurde durch „Dimensionsgefängnis“ verbannt, und „Rückkehr aus der anderen Dimension“ wird abgehandelt.",
- "ad": "Nein. Absolute Zero muss als Fusionsbeschwörung beschworen werden und kann nicht durch „Rückkehr aus der anderen Dimension“ als Spezialbeschwörung beschworen werden."
+ "a": "No. Absolute Zero must be Fusion Summoned and cannot be Special Summoned by Return from the Different Dimension."
 },
 {
  "i": "i49v",
@@ -53601,10 +52071,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a monster says it must be Fusion Summoned, can it be Special Summoned by other effects later?",
  "s": "A Fusion Monster with a must be Fusion Summoned clause is in the GY or banished and another effect would Special Summon it.",
- "a": "No. 'Must be Fusion Summoned' (Absolute Zero, Five-Headed Dragon) means it can only ever be Special Summoned by Fusion Summon, even if it was properly Summoned before. Only a 'must first be' monster can be revived by other effects after it was properly Summoned.",
- "qd": "Wenn auf einem Monster steht, dass es als Fusionsbeschwörung beschworen werden muss, kann es später durch andere Effekte als Spezialbeschwörung beschworen werden?",
- "sd": "Ein Fusionsmonster mit einer „muss als Fusionsbeschwörung beschworen werden“-Klausel liegt im Friedhof oder ist verbannt, und ein anderer Effekt würde es als Spezialbeschwörung beschwören.",
- "ad": "Nein. „Muss als Fusionsbeschwörung beschworen werden“ (Absolute Zero, „Fünfköpfiger Drache“) bedeutet, dass es immer nur durch Fusionsbeschwörung als Spezialbeschwörung beschworen werden kann, selbst wenn es zuvor ordnungsgemäß beschworen wurde. Nur ein „muss zuerst … werden“-Monster kann durch andere Effekte wiederbelebt werden, nachdem es ordnungsgemäß beschworen wurde."
+ "a": "No. 'Must be Fusion Summoned' (Absolute Zero, Five-Headed Dragon) means it can only ever be Special Summoned by Fusion Summon, even if it was properly Summoned before. Only a 'must first be' monster can be revived by other effects after it was properly Summoned."
 },
 {
  "i": "i49w",
@@ -53612,10 +52079,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "Does Stumbling start a chain when it changes a monster to Defense Position?",
  "s": "A monster is Summoned while Stumbling is face-up.",
- "a": "Yes. Stumbling's position change is a mandatory trigger that starts a chain as soon as a monster is successfully Summoned, before optional triggers or Traps like Trap Hole, and it takes precedence over Ignition Effect Priority.",
- "qd": "Startet „Stolpern“ eine Kette, wenn es ein Monster in die Verteidigungsposition ändert?",
- "sd": "Ein Monster wird beschworen, während „Stolpern“ offen liegt.",
- "ad": "Ja. Der Positionswechsel von „Stolpern“ ist ein verpflichtender Trigger, der eine Kette startet, sobald ein Monster erfolgreich beschworen wurde, vor optionalen Triggern oder Fallen wie „Fallgrube“, und er hat Vorrang vor der Priorität für Aktivierungseffekte."
+ "a": "Yes. Stumbling's position change is a mandatory trigger that starts a chain as soon as a monster is successfully Summoned, before optional triggers or Traps like Trap Hole, and it takes precedence over Ignition Effect Priority."
 },
 {
  "i": "i49x",
@@ -53623,10 +52087,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do Rainbow Neos's effects resolve on the field even if it is sent to the GY as a cost?",
  "s": "Rainbow Neos activates one of its ignition effects that sends a card as a cost.",
- "a": "Yes. Rainbow Neos's effects activate and resolve on the field. Sending it or other cards as a cost does not prevent resolution unless the effect is negated.",
- "qd": "Werden die Effekte von „Regenbogen-Neos“ auf dem Spielfeld abgehandelt, selbst wenn er als Kosten auf den Friedhof gelegt wird?",
- "sd": "„Regenbogen-Neos“ aktiviert einen seiner Aktivierungseffekte, bei dem als Kosten eine Karte gelegt wird.",
- "ad": "Ja. Die Effekte von „Regenbogen-Neos“ werden auf dem Spielfeld aktiviert und abgehandelt. Ihn oder andere Karten als Kosten zu legen, verhindert die Abhandlung nicht, sofern der Effekt nicht annulliert wird."
+ "a": "Yes. Rainbow Neos's effects activate and resolve on the field. Sending it or other cards as a cost does not prevent resolution unless the effect is negated."
 },
 {
  "i": "i49y",
@@ -53634,10 +52095,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Can Tragoedia be activated when taking damage from Koa'ki Meiru Drago in Edison?",
  "s": "Koa'ki Meiru Drago attacks and is destroyed by battle, and you take battle damage.",
- "a": "No. Drago stops both players from Special Summoning LIGHT and DARK monsters, and a monster destroyed by battle keeps applying its continuous effects until substep 6. Tragoedia (DARK) activates in substep 5, so it cannot be Summoned.",
- "qd": "Kann „Tragödia“ in Edison aktiviert werden, wenn man Schaden von „Drache von Koa'ki Meiru“ erhält?",
- "sd": "„Drache von Koa'ki Meiru“ greift an und wird durch Kampf zerstört, und du erhältst Kampfschaden.",
- "ad": "Nein. Drago hindert beide Spieler daran, LICHT- und FINSTERNIS-Monster als Spezialbeschwörung zu beschwören, und ein durch Kampf zerstörtes Monster wendet seine Dauereffekte bis Teilschritt 6 weiter an. „Tragödia“ (FINSTERNIS) wird im Teilschritt 5 aktiviert, daher kann es nicht beschworen werden."
+ "a": "No. Drago stops both players from Special Summoning LIGHT and DARK monsters, and a monster destroyed by battle keeps applying its continuous effects until substep 6. Tragoedia (DARK) activates in substep 5, so it cannot be Summoned."
 },
 {
  "i": "i49z",
@@ -53645,10 +52103,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Six Samurai Irou attacks a face-down Ryko, does Ryko activate its Flip Effect?",
  "s": "Six Samurai Irou attacks a face-down Ryko.",
- "a": "No. Irou's effect applies before the monster is flipped face-up, so Ryko is not flipped and its effect does not activate.",
- "qd": "Wenn Six Samurai Irou einen verdeckten Ryko angreift, aktiviert Ryko seinen Flippeffekt?",
- "sd": "Six Samurai Irou greift einen verdeckten Ryko an.",
- "ad": "Nein. Der Effekt von Irou wird angewendet, bevor das Monster aufgedeckt wird, daher wird Ryko nicht aufgedeckt, und sein Effekt wird nicht aktiviert."
+ "a": "No. Irou's effect applies before the monster is flipped face-up, so Ryko is not flipped and its effect does not activate."
 },
 {
  "i": "i4a0",
@@ -53656,10 +52111,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Necro Gardna to Dark Gaia's attack, does Dark Gaia's effect to flip monsters still resolve?",
  "s": "Evil HERO Dark Gaia declares an attack and Necro Gardna is chained.",
- "a": "Yes. Necro Gardna negates the attack, but Dark Gaia's effect still resolves and flips the opponent's monsters to Attack Position.",
- "qd": "Wenn ich „Todeswache“ als Kette auf den Angriff von Dark Gaia aktiviere, wird der Effekt von Dark Gaia, Monster zu drehen, trotzdem abgehandelt?",
- "sd": "„Böser HELD Dark Gaia“ deklariert einen Angriff, und „Todeswache“ wird als Kette aktiviert.",
- "ad": "Ja. „Todeswache“ annulliert den Angriff, aber der Effekt von Dark Gaia wird trotzdem abgehandelt und dreht die Monster des Gegners in Angriffsposition."
+ "a": "Yes. Necro Gardna negates the attack, but Dark Gaia's effect still resolves and flips the opponent's monsters to Attack Position."
 },
 {
  "i": "i4a1",
@@ -53667,10 +52119,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Dark Armed Dragon attack and then use its effect during the Battle Phase?",
  "s": "Dark Armed Dragon declares an attack and the controller wants to activate its effect afterward.",
- "a": "No. Dark Armed Dragon's effect is an ignition effect and can only be activated in the Main Phase.",
- "qd": "Kann „Finsterer bewaffneter Drache“ angreifen und dann während der Battle Phase seinen Effekt verwenden?",
- "sd": "„Finsterer bewaffneter Drache“ deklariert einen Angriff, und sein Kontrolleur will danach seinen Effekt aktivieren.",
- "ad": "Nein. Der Effekt von „Finsterer bewaffneter Drache“ ist ein Aktivierungseffekt und kann nur in der Main Phase aktiviert werden."
+ "a": "No. Dark Armed Dragon's effect is an ignition effect and can only be activated in the Main Phase."
 },
 {
  "i": "i4a2",
@@ -53678,10 +52127,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I target a face-down card with Snipe Hunter and my opponent chains Skill Drain, do I still roll the die?",
  "s": "Snipe Hunter activates its effect and Skill Drain is chained.",
- "a": "No. Skill Drain negates Snipe Hunter's effect on resolution, so you do not roll and nothing is destroyed. The discard cost is still paid.",
- "qd": "Wenn ich mit „Jäger im Hinterhalt“ eine verdeckte Karte als Ziel wähle und mein Gegner „Kräfte rauben“ als Kette aktiviert, würfle ich trotzdem?",
- "sd": "„Jäger im Hinterhalt“ aktiviert seinen Effekt, und „Kräfte rauben“ wird als Kette aktiviert.",
- "ad": "Nein. „Kräfte rauben“ annulliert den Effekt von „Jäger im Hinterhalt“ bei der Abhandlung, daher würfelst du nicht, und nichts wird zerstört. Die Abwurfkosten sind trotzdem bezahlt."
+ "a": "No. Skill Drain negates Snipe Hunter's effect on resolution, so you do not roll and nothing is destroyed. The discard cost is still paid."
 },
 {
  "i": "i4a3",
@@ -53689,10 +52135,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Blue Thunder T-45 destroys a monster by battle and is then destroyed by a triggered effect, does Blue Thunder still Summon a token?",
  "s": "Blue Thunder T-45 destroys a monster by battle and then leaves the field before its effect resolves.",
- "a": "Yes. As long as it destroyed a monster by battle, its token Summon effect will still activate and resolve.",
- "qd": "Wenn „Blauer Donner T-45“ ein Monster durch Kampf zerstört und dann durch einen getriggerten Effekt zerstört wird, beschwört Blue Thunder trotzdem eine Spielmarke?",
- "sd": "„Blauer Donner T-45“ zerstört ein Monster durch Kampf und verlässt dann das Spielfeld, bevor sein Effekt abgehandelt wird.",
- "ad": "Ja. Solange er ein Monster durch Kampf zerstört hat, wird sein Effekt zur Beschwörung einer Spielmarke trotzdem aktiviert und abgehandelt."
+ "a": "Yes. As long as it destroyed a monster by battle, its token Summon effect will still activate and resolve."
 },
 {
  "i": "i4a4",
@@ -53700,10 +52143,7 @@ window.EDFAQ={
  "t": [],
  "q": "When I Summon Card Trooper, can my opponent activate Solemn Judgment before I use its effect?",
  "s": "Card Trooper is Normal Summoned and the opponent has Solemn Judgment set.",
- "a": "Yes. Solemn Judgment can be activated to negate the Summon before Card Trooper's effect can be activated.",
- "qd": "Wenn ich „Kartenkavallerist“ beschwöre, kann mein Gegner „Feierliches Urteil“ aktivieren, bevor ich seinen Effekt verwende?",
- "sd": "„Kartenkavallerist“ wird als Normalbeschwörung beschworen, und der Gegner hat „Feierliches Urteil“ gesetzt.",
- "ad": "Ja. „Feierliches Urteil“ kann aktiviert werden, um die Beschwörung zu annullieren, bevor der Effekt von „Kartenkavallerist“ aktiviert werden kann."
+ "a": "Yes. Solemn Judgment can be activated to negate the Summon before Card Trooper's effect can be activated."
 },
 {
  "i": "i4a6",
@@ -53711,10 +52151,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I negate Light and Darkness Dragon's Summon with Solemn Judgment, does its destruction effect still trigger?",
  "s": "Light and Darkness Dragon's Summon is negated and it is destroyed by Solemn Judgment.",
- "a": "Yes. Light and Darkness Dragon triggers when it is destroyed and sent to the GY, even if its Summon was negated.",
- "qd": "Wenn ich die Beschwörung von „Drache des Lichts und der Finsternis“ mit „Feierliches Urteil“ annulliere, wird sein Zerstörungseffekt trotzdem getriggert?",
- "sd": "Die Beschwörung von „Drache des Lichts und der Finsternis“ wird annulliert, und er wird durch „Feierliches Urteil“ zerstört.",
- "ad": "Ja. „Drache des Lichts und der Finsternis“ wird getriggert, wenn er zerstört und auf den Friedhof gelegt wird, selbst wenn seine Beschwörung annulliert wurde."
+ "a": "Yes. Light and Darkness Dragon triggers when it is destroyed and sent to the GY, even if its Summon was negated."
 },
 {
  "i": "i4a7",
@@ -53722,10 +52159,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent Summons Judgment Dragon and I activate Bottomless Trap Hole, can they still use Judgment Dragon's effect first?",
  "s": "Judgment Dragon is Summoned, and you activate Bottomless Trap Hole in the summon response window.",
- "a": "Yes. The turn player has priority to activate Judgment Dragon's ignition effect before Bottomless Trap Hole resolves, and the effect still resolves even if Judgment Dragon is banished.",
- "qd": "Wenn mein Gegner „Urteilsdrache“ beschwört und ich „Bodenlose Fallgrube“ aktiviere, kann er den Effekt von „Urteilsdrache“ trotzdem zuerst verwenden?",
- "sd": "„Urteilsdrache“ wird beschworen, und du aktivierst „Bodenlose Fallgrube“ im Antwortfenster der Beschwörung.",
- "ad": "Ja. Der Spieler am Zug hat Priorität, den Aktivierungseffekt von „Urteilsdrache“ zu aktivieren, bevor „Bodenlose Fallgrube“ abgehandelt wird, und der Effekt wird trotzdem abgehandelt, selbst wenn „Urteilsdrache“ verbannt wird."
+ "a": "Yes. The turn player has priority to activate Judgment Dragon's ignition effect before Bottomless Trap Hole resolves, and the effect still resolves even if Judgment Dragon is banished."
 },
 {
  "i": "i4a8",
@@ -53733,10 +52167,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Airknight Parshath inflicts battle damage and you draw, can Tethys, Goddess of Light activate in the Damage Step?",
  "s": "Airknight Parshath inflicts battle damage and its effect lets you draw a card while Tethys, Goddess of Light is face-up.",
- "a": "Yes. In Edison, Tethys can activate during the Damage Step when you draw, so it can trigger off Airknight Parshath's draw.",
- "qd": "Wenn „Parshath, der Luftritter“ Kampfschaden zufügt und du ziehst, kann „Tethys, Göttin des Lichts“ im Damage Step aktiviert werden?",
- "sd": "„Parshath, der Luftritter“ fügt Kampfschaden zu, und sein Effekt lässt dich eine Karte ziehen, während „Tethys, Göttin des Lichts“ offen liegt.",
- "ad": "Ja. In Edison kann Tethys während des Damage Step aktiviert werden, wenn du ziehst, daher kann sie durch das Ziehen von „Parshath, der Luftritter“ getriggert werden."
+ "a": "Yes. In Edison, Tethys can activate during the Damage Step when you draw, so it can trigger off Airknight Parshath's draw."
 },
 {
  "i": "i4ac",
@@ -53744,10 +52175,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression negate the Synchro Summon created by Blackwing - Vayu the Emblem of Honor?",
  "s": "Vayu banishes itself and Blackwing - Sirocco the Dawn from the GY to Special Summon a Synchro monster while Royal Oppression is face-up.",
- "a": "No, the Special Summon has no negation window because it is done by Vayu's effect, not a Synchro Summon. You must chain Royal Oppression to Vayu's activation; then nothing is banished or Summoned, but Vayu is not once per turn and banishes as part of the effect, so it can simply be activated again.",
- "qd": "Kann „Unterdrückungsherrschaft“ die durch „Schwarzflügel - Vayu das Symbol der Ehre“ erzeugte Synchrobeschwörung annullieren?",
- "sd": "Vayu verbannt sich und „Schwarzflügel - Sirocco die Morgenröte“ aus dem Friedhof, um ein Synchromonster als Spezialbeschwörung zu beschwören, während „Unterdrückungsherrschaft“ offen liegt.",
- "ad": "Nein, die Spezialbeschwörung hat kein Annullierungsfenster, weil sie durch den Effekt von Vayu erfolgt, nicht als Synchrobeschwörung. Du musst „Unterdrückungsherrschaft“ als Kette auf die Aktivierung von Vayu aktivieren; dann wird nichts verbannt oder beschworen, aber Vayu ist nicht einmal pro Spielzug und verbannt als Teil des Effekts, daher kann er einfach erneut aktiviert werden."
+ "a": "No, the Special Summon has no negation window because it is done by Vayu's effect, not a Synchro Summon. You must chain Royal Oppression to Vayu's activation; then nothing is banished or Summoned, but Vayu is not once per turn and banishes as part of the effect, so it can simply be activated again."
 },
 {
  "i": "i4ad",
@@ -53755,10 +52183,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Updraft remove a counter as a cost or on resolution?",
  "s": "Updraft is activated while it has a counter to remove.",
- "a": "As a cost. Updraft removes all Fog Counters when it is activated (its Japanese text reads 'activate by removing'), so if Updraft is negated the counters stay removed. It inflicts 300 damage for each counter removed when it resolves.",
- "qd": "Entfernt „Aufwind“ eine Zählmarke als Kosten oder bei der Abhandlung?",
- "sd": "„Aufwind“ wird aktiviert, während es eine Zählmarke zum Entfernen hat.",
- "ad": "Als Kosten. „Aufwind“ entfernt alle Nebelzählmarken, wenn es aktiviert wird (sein japanischer Text lautet „aktiviere, indem du … entfernst“), daher bleiben die Zählmarken entfernt, wenn „Aufwind“ annulliert wird. Bei der Abhandlung fügt es 300 Schaden für jede entfernte Zählmarke zu."
+ "a": "As a cost. Updraft removes all Fog Counters when it is activated (its Japanese text reads 'activate by removing'), so if Updraft is negated the counters stay removed. It inflicts 300 damage for each counter removed when it resolves."
 },
 {
  "i": "i4ae",
@@ -53766,10 +52191,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Gemini Spark by tributing my opponent's Elemental HERO Neos Alius?",
  "s": "You want to use Gemini Spark and consider tributing an opponent's monster.",
- "a": "No. Gemini Spark requires you to tribute a monster you control unless the card explicitly allows using an opponent's monster.",
- "qd": "Kann ich „Zwillingsfunke“ aktivieren, indem ich den „Elementar-HELD Another Neos“ meines Gegners als Tribut anbiete?",
- "sd": "Du willst „Zwillingsfunke“ verwenden und überlegst, ein Monster des Gegners als Tribut anzubieten.",
- "ad": "Nein. „Zwillingsfunke“ verlangt, dass du ein Monster als Tribut anbietest, das du kontrollierst, sofern die Karte nicht ausdrücklich erlaubt, ein Monster des Gegners zu verwenden."
+ "a": "No. Gemini Spark requires you to tribute a monster you control unless the card explicitly allows using an opponent's monster."
 },
 {
  "i": "i4af",
@@ -53777,10 +52199,7 @@ window.EDFAQ={
  "t": [],
  "q": "If the Synchro Summon of XX-Saber Hyunlei is negated by Solemn Judgment, can it be Special Summoned later by a revival card?",
  "s": "XX-Saber Hyunlei's Synchro Summon is negated by Solemn Judgment, so it never properly hits the field.",
- "a": "No. Extra Deck monsters must be properly Summoned first before they can be revived. If the Synchro Summon was negated, it cannot be Special Summoned later.",
- "qd": "Wenn die Synchrobeschwörung von „XX-Säbel-Hyunlei“ durch „Feierliches Urteil“ annulliert wird, kann er später durch eine Wiederbelebungskarte als Spezialbeschwörung beschworen werden?",
- "sd": "Die Synchrobeschwörung von „XX-Säbel-Hyunlei“ wird durch „Feierliches Urteil“ annulliert, daher erreicht er nie ordnungsgemäß das Spielfeld.",
- "ad": "Nein. Extra-Deck-Monster müssen zuerst ordnungsgemäß beschworen werden, bevor sie wiederbelebt werden können. Wurde die Synchrobeschwörung annulliert, kann er später nicht als Spezialbeschwörung beschworen werden."
+ "a": "No. Extra Deck monsters must be properly Summoned first before they can be revived. If the Synchro Summon was negated, it cannot be Special Summoned later."
 },
 {
  "i": "i4ag",
@@ -53788,10 +52207,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Vanity's Fiend is destroyed by battle and I take damage, can I Special Summon Tragoedia from my hand?",
  "s": "Vanity's Fiend is destroyed by battle and you take battle damage in the same Damage Step.",
- "a": "No. A monster destroyed by battle keeps applying its continuous effects until Damage Step substep 6, and Tragoedia activates in substep 5, so Vanity's Fiend still prevents the Special Summon.",
- "qd": "Wenn „Einbildungsunterweltler“ durch Kampf zerstört wird und ich Schaden erhalte, kann ich „Tragödia“ aus meiner Hand als Spezialbeschwörung beschwören?",
- "sd": "„Einbildungsunterweltler“ wird durch Kampf zerstört, und du erhältst im selben Damage Step Kampfschaden.",
- "ad": "Nein. Ein durch Kampf zerstörtes Monster wendet seine Dauereffekte bis Teilschritt 6 des Damage Step weiter an, und „Tragödia“ wird im Teilschritt 5 aktiviert, daher verhindert „Einbildungsunterweltler“ die Spezialbeschwörung weiterhin."
+ "a": "No. A monster destroyed by battle keeps applying its continuous effects until Damage Step substep 6, and Tragoedia activates in substep 5, so Vanity's Fiend still prevents the Special Summon."
 },
 {
  "i": "i4ah",
@@ -53799,10 +52215,7 @@ window.EDFAQ={
  "t": ["changing-control"],
  "q": "If my opponent takes control of my Elemental HERO Absolute Zero and I destroy it, does their field get wiped?",
  "s": "Your opponent controls your Elemental HERO Absolute Zero when it leaves the field.",
- "a": "Yes. Absolute Zero's effect is activated by its owner (you), wherever it ends up, so it destroys all monsters your opponent controls, the player who stole it.",
- "qd": "Wenn mein Gegner die Kontrolle über meinen „Elementar-HELD Absoluter Nullpunkt“ übernimmt und ich ihn zerstöre, wird sein Spielfeld geräumt?",
- "sd": "Dein Gegner kontrolliert deinen „Elementar-HELD Absoluter Nullpunkt“, als er das Spielfeld verlässt.",
- "ad": "Ja. Der Effekt von Absolute Zero wird von seinem Besitzer (dir) aktiviert, wo auch immer er landet, daher zerstört er alle Monster, die dein Gegner kontrolliert, also der Spieler, der ihn übernommen hat."
+ "a": "Yes. Absolute Zero's effect is activated by its owner (you), wherever it ends up, so it destroys all monsters your opponent controls, the player who stole it."
 },
 {
  "i": "i4ai",
@@ -53810,10 +52223,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Herald of Orange Light during Damage Calculation?",
  "s": "A monster effect is activated during the Damage Step and you have Herald of Orange Light in hand.",
- "a": "Yes. Herald of Orange Light can be activated in the Damage Step, including during Damage Calculation, because it negates a monster effect.",
- "qd": "Kann ich „Herold des orangen Lichts“ während der Schadensberechnung aktivieren?",
- "sd": "Ein Monstereffekt wird während des Damage Step aktiviert, und du hast „Herold des orangen Lichts“ in der Hand.",
- "ad": "Ja. „Herold des orangen Lichts“ kann im Damage Step aktiviert werden, auch während der Schadensberechnung, weil es einen Monstereffekt annulliert."
+ "a": "Yes. Herald of Orange Light can be activated in the Damage Step, including during Damage Calculation, because it negates a monster effect."
 },
 {
  "i": "i4aj",
@@ -53821,10 +52231,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Magic Planter targeting Call of the Haunted that is attached to a monster, when is the monster destroyed?",
  "s": "Call of the Haunted is equipped to a monster and Magic Planter is activated targeting it.",
- "a": "Call of the Haunted is sent to the GY as the cost for Magic Planter, so its continuous effect ends immediately and the monster is destroyed before the draw resolves.",
- "qd": "Wenn ich „Magischer Pflanzer“ mit einem „Ruf der Gejagten“ als Ziel aktiviere, das an ein Monster gebunden ist, wann wird das Monster zerstört?",
- "sd": "„Ruf der Gejagten“ ist an ein Monster ausgerüstet, und „Magischer Pflanzer“ wird mit ihm als Ziel aktiviert.",
- "ad": "„Ruf der Gejagten“ wird als Kosten für „Magischer Pflanzer“ auf den Friedhof gelegt, daher endet sein Dauereffekt sofort, und das Monster wird zerstört, bevor das Ziehen abgehandelt wird."
+ "a": "Call of the Haunted is sent to the GY as the cost for Magic Planter, so its continuous effect ends immediately and the monster is destroyed before the draw resolves."
 },
 {
  "i": "i4ak",
@@ -53832,10 +52239,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do Lightsworn monsters still mill at the End Phase while Light-Imprisoning Mirror is face-up?",
  "s": "Light-Imprisoning Mirror is active while a Lightsworn monster would activate its End Phase mill effect.",
- "a": "No. The End Phase mill is an activated effect of a LIGHT monster, so Light-Imprisoning Mirror negates it.",
- "qd": "Legen Lightsworn-Monster in der End Phase weiterhin ab, während „Lichteinsperrender Spiegel“ offen liegt?",
- "sd": "„Lichteinsperrender Spiegel“ ist aktiv, während ein Lightsworn-Monster seinen End-Phase-Ablegeeffekt aktivieren würde.",
- "ad": "Nein. Das Ablegen in der End Phase ist ein aktivierter Effekt eines LICHT-Monsters, daher annulliert „Lichteinsperrender Spiegel“ ihn."
+ "a": "No. The End Phase mill is an activated effect of a LIGHT monster, so Light-Imprisoning Mirror negates it."
 },
 {
  "i": "i4al",
@@ -53843,10 +52247,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ryko targets Banisher of the Radiance, does Ryko's mill go to the GY or get banished?",
  "s": "Ryko is flipped and targets Banisher of the Radiance for destruction.",
- "a": "Ryko destroys Banisher first, then mills. Since Banisher is no longer face-up when the mill happens, the milled cards go to the GY.",
- "qd": "Wenn Ryko „Verbanner des Strahlens“ als Ziel wählt, kommen die von Ryko abgelegten Karten auf den Friedhof oder werden sie verbannt?",
- "sd": "Ryko wird aufgedeckt und wählt „Verbanner des Strahlens“ zur Zerstörung als Ziel.",
- "ad": "Ryko zerstört zuerst Banisher und legt dann ab. Da Banisher beim Ablegen nicht mehr offen liegt, kommen die abgelegten Karten auf den Friedhof."
+ "a": "Ryko destroys Banisher first, then mills. Since Banisher is no longer face-up when the mill happens, the milled cards go to the GY."
 },
 {
  "i": "i4am",
@@ -53854,10 +52255,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent banishes Necro Gardna from the GY, does Zeta Reticulant in my GY summon tokens?",
  "s": "Necro Gardna is banished from the GY to activate its effect while Zeta Reticulant is in the GY.",
- "a": "No. Zeta Reticulant only triggers when a card your opponent controls on the field is removed from play, not when a card is banished from the GY.",
- "qd": "Wenn mein Gegner „Todeswache“ aus dem Friedhof verbannt, beschwört „Zetaretikulant“ in meinem Friedhof Spielmarken?",
- "sd": "„Todeswache“ wird aus dem Friedhof verbannt, um seinen Effekt zu aktivieren, während „Zetaretikulant“ im Friedhof liegt.",
- "ad": "Nein. „Zetaretikulant“ wird nur getriggert, wenn eine Karte, die dein Gegner auf dem Spielfeld kontrolliert, aus dem Spiel entfernt wird, nicht wenn eine Karte aus dem Friedhof verbannt wird."
+ "a": "No. Zeta Reticulant only triggers when a card your opponent controls on the field is removed from play, not when a card is banished from the GY."
 },
 {
  "i": "i4an",
@@ -53865,10 +52263,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Imperial Iron Wall to Dark Armed Dragon's effect, does the effect still resolve?",
  "s": "Dark Armed Dragon activates its effect by banishing a DARK monster, and Imperial Iron Wall is chained.",
- "a": "Yes. The banish is the activation cost, so the effect is already activated and will resolve even if Iron Wall is chained. If Iron Wall is already face-up, Dark Armed Dragon cannot activate the effect.",
- "qd": "Wenn ich „Kaiserliche Eisenmauer“ als Kette auf den Effekt von „Finsterer bewaffneter Drache“ aktiviere, wird der Effekt trotzdem abgehandelt?",
- "sd": "„Finsterer bewaffneter Drache“ aktiviert seinen Effekt, indem er ein FINSTERNIS-Monster verbannt, und „Kaiserliche Eisenmauer“ wird als Kette aktiviert.",
- "ad": "Ja. Das Verbannen sind die Aktivierungskosten, daher ist der Effekt bereits aktiviert und wird abgehandelt, selbst wenn Iron Wall als Kette aktiviert wird. Liegt Iron Wall bereits offen, kann „Finsterer bewaffneter Drache“ den Effekt nicht aktivieren."
+ "a": "Yes. The banish is the activation cost, so the effect is already activated and will resolve even if Iron Wall is chained. If Iron Wall is already face-up, Dark Armed Dragon cannot activate the effect."
 },
 {
  "i": "i4ao",
@@ -53876,10 +52271,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Imperial Iron Wall is face-up, can my opponent chain Mystical Space Typhoon to remove it and then use Bottomless Trap Hole or Dimensional Prison on the same Summon or attack?",
  "s": "A monster is Summoned or an attack is declared while Imperial Iron Wall is face-up, and the opponent considers chaining MST to remove it.",
- "a": "No. The Summon or attack window has already been reached, and removing Iron Wall at that point does not reopen it. Bottomless or Dimensional Prison would need to be used in their proper window.",
- "qd": "Wenn „Kaiserliche Eisenmauer“ offen liegt, kann mein Gegner „Mystischer Raum-Taifun“ als Kette aktivieren, um es zu entfernen, und dann „Bodenlose Fallgrube“ oder „Dimensionsgefängnis“ auf dieselbe Beschwörung oder denselben Angriff verwenden?",
- "sd": "Ein Monster wird beschworen oder ein Angriff deklariert, während „Kaiserliche Eisenmauer“ offen liegt, und der Gegner überlegt, MST als Kette zu aktivieren, um es zu entfernen.",
- "ad": "Nein. Das Fenster der Beschwörung oder des Angriffs ist bereits erreicht, und das Entfernen von Iron Wall zu diesem Zeitpunkt öffnet es nicht erneut. Bottomless oder „Dimensionsgefängnis“ müssten in ihrem eigentlichen Fenster verwendet werden."
+ "a": "No. The Summon or attack window has already been reached, and removing Iron Wall at that point does not reopen it. Bottomless or Dimensional Prison would need to be used in their proper window."
 },
 {
  "i": "i4ap",
@@ -53887,10 +52279,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ally of Justice Catastor attacks a face-down monster like Ryko, does Catastor's effect activate?",
  "s": "Catastor attacks a face-down monster during the Battle Phase.",
- "a": "No. Face-down monsters have no Attribute, so Catastor's effect does not trigger.",
- "qd": "Wenn „Verbündeter der Gerechtigkeit Catastor“ ein verdecktes Monster wie Ryko angreift, wird der Effekt von Catastor aktiviert?",
- "sd": "Catastor greift während der Battle Phase ein verdecktes Monster an.",
- "ad": "Nein. Verdeckte Monster haben keine Eigenschaft, daher wird der Effekt von Catastor nicht getriggert."
+ "a": "No. Face-down monsters have no Attribute, so Catastor's effect does not trigger."
 },
 {
  "i": "i4aq",
@@ -53898,10 +52287,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ryko mills Cross Porter, does Cross Porter activate?",
  "s": "Ryko destroys a card and then mills cards, including Cross Porter.",
- "a": "Yes. Cross Porter was sent to the GY by an effect as the last thing to happen, so it can activate.",
- "qd": "Wenn Ryko „Querteleportierer“ ablegt, wird „Querteleportierer“ aktiviert?",
- "sd": "Ryko zerstört eine Karte und legt dann Karten ab, darunter „Querteleportierer“.",
- "ad": "Ja. „Querteleportierer“ wurde als Letztes durch einen Effekt auf den Friedhof gelegt, daher kann er aktiviert werden."
+ "a": "Yes. Cross Porter was sent to the GY by an effect as the last thing to happen, so it can activate."
 },
 {
  "i": "i4ar",
@@ -53909,10 +52295,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Divine Wrath negate Armory Arm's damage effect while it is equipped to a monster?",
  "s": "Armory Arm is equipped to a monster and its damage effect would apply.",
- "a": "No. While equipped, Armory Arm is treated as a Spell, and its effect does not activate as a monster effect that Divine Wrath can negate.",
- "qd": "Kann „Göttlicher Zorn“ den Schadenseffekt von „Waffe aus der Waffenkammer“ annullieren, während es an ein Monster ausgerüstet ist?",
- "sd": "„Waffe aus der Waffenkammer“ ist an ein Monster ausgerüstet, und sein Schadenseffekt würde angewendet werden.",
- "ad": "Nein. Solange es ausgerüstet ist, wird „Waffe aus der Waffenkammer“ als Zauberkarte behandelt, und sein Effekt wird nicht als Monstereffekt aktiviert, den „Göttlicher Zorn“ annullieren kann."
+ "a": "No. While equipped, Armory Arm is treated as a Spell, and its effect does not activate as a monster effect that Divine Wrath can negate."
 },
 {
  "i": "i4as",
@@ -53920,10 +52303,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon negates the activation of a Continuous Spell/Trap, is that card destroyed?",
  "s": "A Continuous Spell/Trap is activated and Light and Darkness Dragon negates it.",
- "a": "The activation is negated and the card is sent to the GY. It does not count as being destroyed for effects that require destruction.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ die Aktivierung einer Permanenten Zauber-/Fallenkarte annulliert, wird diese Karte zerstört?",
- "sd": "Eine Permanente Zauber-/Fallenkarte wird aktiviert, und „Drache des Lichts und der Finsternis“ annulliert sie.",
- "ad": "Die Aktivierung wird annulliert, und die Karte wird auf den Friedhof gelegt. Sie gilt für Effekte, die eine Zerstörung verlangen, nicht als zerstört."
+ "a": "The activation is negated and the card is sent to the GY. It does not count as being destroyed for effects that require destruction."
 },
 {
  "i": "i4au",
@@ -53931,10 +52311,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Foolish Burial sends Destiny HERO - Malicious, can my opponent chain D.D. Crow before Malicious activates, and how is it different from Substitoad Summoning a monster?",
  "s": "Foolish Burial sends Malicious to the GY, and separately Substitoad resolves to Special Summon a monster.",
- "a": "After Foolish Burial resolves, the turn player only has priority to activate fast effects, so the opponent can chain D.D. Crow before Malicious can activate. When a monster is Summoned, the turn player has ignition effect priority in the summon response window, so they can activate effects before the opponent can respond with cards like Torrential Tribute.",
- "qd": "Nachdem „Törichtes Begräbnis“ „Schicksals-HELD - Malicious“ gelegt hat, kann mein Gegner „D.D. Krähe“ als Kette aktivieren, bevor Malicious aktiviert wird, und wie unterscheidet sich das davon, dass „Ersatzkröte“ ein Monster beschwört?",
- "sd": "„Törichtes Begräbnis“ legt Malicious auf den Friedhof, und separat wird „Ersatzkröte“ abgehandelt, um ein Monster als Spezialbeschwörung zu beschwören.",
- "ad": "Nachdem „Törichtes Begräbnis“ abgehandelt ist, hat der Spieler am Zug nur Priorität, schnelle Effekte zu aktivieren, daher kann der Gegner „D.D. Krähe“ als Kette aktivieren, bevor Malicious aktiviert werden kann. Wird ein Monster beschworen, hat der Spieler am Zug im Antwortfenster der Beschwörung die Priorität für Aktivierungseffekte, daher kann er Effekte aktivieren, bevor der Gegner mit Karten wie „Reißender Tribut“ antworten kann."
+ "a": "After Foolish Burial resolves, the turn player only has priority to activate fast effects, so the opponent can chain D.D. Crow before Malicious can activate. When a monster is Summoned, the turn player has ignition effect priority in the summon response window, so they can activate effects before the opponent can respond with cards like Torrential Tribute."
 },
 {
  "i": "i4av",
@@ -53942,10 +52319,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Ancient Fairy Dragon's effect cause Geartown to miss timing?",
  "s": "Ancient Fairy Dragon destroys your Field Spell and then adds a Field Spell from your Deck to your hand.",
- "a": "Yes. Ancient Fairy Dragon destroys the Field Spell and then adds another card, so the destruction is not the last thing to happen and Geartown will miss timing.",
- "qd": "Lässt der Effekt von „Antiker Feendrache“ „Antriebsstadt“ den Zeitpunkt verpassen?",
- "sd": "„Antiker Feendrache“ zerstört deinen Spielfeldzauber und fügt dann einen Spielfeldzauber aus deinem Deck deiner Hand hinzu.",
- "ad": "Ja. „Antiker Feendrache“ zerstört den Spielfeldzauber und fügt dann eine andere Karte hinzu, daher ist die Zerstörung nicht das Letzte, was passiert, und „Antriebsstadt“ verpasst den Zeitpunkt."
+ "a": "Yes. Ancient Fairy Dragon destroys the Field Spell and then adds another card, so the destruction is not the last thing to happen and Geartown will miss timing."
 },
 {
  "i": "i4aw",
@@ -53953,10 +52327,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Divine Wrath negate Gorz the Emissary of Darkness?",
  "s": "Gorz's effect activates in response to taking battle damage.",
- "a": "Yes. Divine Wrath can negate activated monster effects like Gorz. Gorz is destroyed and sent to the GY, and its effect does not resolve.",
- "qd": "Kann „Göttlicher Zorn“ „Gorz der Gesandte der Finsternis“ annullieren?",
- "sd": "Der Effekt von Gorz wird als Antwort auf erhaltenen Kampfschaden aktiviert.",
- "ad": "Ja. „Göttlicher Zorn“ kann aktivierte Monstereffekte wie Gorz annullieren. Gorz wird zerstört und auf den Friedhof gelegt, und sein Effekt wird nicht abgehandelt."
+ "a": "Yes. Divine Wrath can negate activated monster effects like Gorz. Gorz is destroyed and sent to the GY, and its effect does not resolve."
 },
 {
  "i": "i4ax",
@@ -53964,10 +52335,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Scrap Iron Scarecrow is destroyed after activating, does it still set itself?",
  "s": "Scrap Iron Scarecrow is activated and then destroyed before it resolves.",
- "a": "The negate resolves, but it cannot set itself because it is no longer on the field.",
- "qd": "Wenn Scrap Iron Scarecrow nach der Aktivierung zerstört wird, setzt es sich trotzdem?",
- "sd": "Scrap Iron Scarecrow wird aktiviert und dann zerstört, bevor es abgehandelt wird.",
- "ad": "Die Annullierung wird abgehandelt, aber es kann sich nicht selbst setzen, weil es nicht mehr auf dem Spielfeld liegt."
+ "a": "The negate resolves, but it cannot set itself because it is no longer on the field."
 },
 {
  "i": "i4ay",
@@ -53975,10 +52343,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Goyo Guardian destroys Archlord Kristya by battle, can Goyo Special Summon it?",
  "s": "Goyo Guardian destroys Archlord Kristya by battle.",
- "a": "No. Archlord Kristya is returned to the top of the Deck instead of going to the GY, so Goyo Guardian cannot take it.",
- "qd": "Wenn „Goyowächter“ „Erzherrscher Kristya“ durch Kampf zerstört, kann Goyo sie als Spezialbeschwörung beschwören?",
- "sd": "„Goyowächter“ zerstört „Erzherrscher Kristya“ durch Kampf.",
- "ad": "Nein. „Erzherrscher Kristya“ wird stattdessen oben auf das Deck zurückgelegt, statt auf den Friedhof zu kommen, daher kann „Goyowächter“ sie nicht nehmen."
+ "a": "No. Archlord Kristya is returned to the top of the Deck instead of going to the GY, so Goyo Guardian cannot take it."
 },
 {
  "i": "i4az",
@@ -53986,10 +52351,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Super-Nimble Mega Hamster is flipped and its controller does not intend to use the effect, can Herald of Orange Light still negate it?",
  "s": "Your opponent's Super-Nimble Mega Hamster is flipped face-up and you have Herald of Orange Light in hand.",
- "a": "Yes. In Edison Flip effects always activate (you choose whether to Summon on resolution), so Hamster's effect is activated and Herald of Orange Light can negate it and destroy Hamster, just as Light and Darkness Dragon would be forced to.",
- "qd": "Wenn „Superflinker Megahamster“ aufgedeckt wird und sein Kontrolleur den Effekt nicht verwenden will, kann „Herold des orangen Lichts“ ihn trotzdem annullieren?",
- "sd": "Der „Superflinker Megahamster“ deines Gegners wird aufgedeckt, und du hast „Herold des orangen Lichts“ in der Hand.",
- "ad": "Ja. In Edison werden Flippeffekte immer aktiviert (du wählst bei der Abhandlung, ob du beschwörst), daher wird der Effekt des Hamsters aktiviert, und „Herold des orangen Lichts“ kann ihn annullieren und den Hamster zerstören, genauso wie „Drache des Lichts und der Finsternis“ es tun müsste."
+ "a": "Yes. In Edison Flip effects always activate (you choose whether to Summon on resolution), so Hamster's effect is activated and Herald of Orange Light can negate it and destroy Hamster, just as Light and Darkness Dragon would be forced to."
 },
 {
  "i": "i4b1",
@@ -53997,10 +52359,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent asks to go to the Damage Step, can I respond 'before Damage Step' and use Book of Moon or Compulsory Evacuation Device to play around Kalut?",
  "s": "A battle is about to enter the Damage Step and you suspect Blackwing - Kalut the Moon Shadow.",
- "a": "Yes. Both players must agree to enter the Damage Step, so you can act before it begins. You can activate Book of Moon or Compulsory Evacuation Device at that point.",
- "qd": "Wenn mein Gegner in den Damage Step gehen will, kann ich „vor dem Damage Step“ antworten und „Buch des Mondes“ oder „Zwangsevakuierungsgerät“ verwenden, um Kalut zu umspielen?",
- "sd": "Ein Kampf steht kurz davor, in den Damage Step zu gehen, und du vermutest „Schwarzflügel - Kalut der Mondschatten“.",
- "ad": "Ja. Beide Spieler müssen zustimmen, in den Damage Step zu gehen, daher kannst du handeln, bevor er beginnt. Du kannst „Buch des Mondes“ oder „Zwangsevakuierungsgerät“ zu diesem Zeitpunkt aktivieren."
+ "a": "Yes. Both players must agree to enter the Damage Step, so you can act before it begins. You can activate Book of Moon or Compulsory Evacuation Device at that point."
 },
 {
  "i": "i4b2",
@@ -54008,10 +52367,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Goyo Guardian destroys Phoenixian Cluster Amaryllis by battle, can Goyo Special Summon it?",
  "s": "Goyo Guardian destroys Phoenixian Cluster Amaryllis by battle.",
- "a": "No. Phoenixian Cluster Amaryllis cannot be Special Summoned by Goyo Guardian due to its own restriction.",
- "qd": "Wenn „Goyowächter“ „Phönixianische Büschelamaryllis“ durch Kampf zerstört, kann Goyo es als Spezialbeschwörung beschwören?",
- "sd": "„Goyowächter“ zerstört „Phönixianische Büschelamaryllis“ durch Kampf.",
- "ad": "Nein. „Phönixianische Büschelamaryllis“ kann wegen seiner eigenen Einschränkung nicht durch „Goyowächter“ als Spezialbeschwörung beschworen werden."
+ "a": "No. Phoenixian Cluster Amaryllis cannot be Special Summoned by Goyo Guardian due to its own restriction."
 },
 {
  "i": "i4b3",
@@ -54019,10 +52375,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can D.D. Crow stop Gigantes from Special Summoning itself?",
  "s": "Gigantes is being Special Summoned by banishing an EARTH monster from the GY.",
- "a": "No. Gigantes does not start a chain; the banish and the Special Summon happen together, so there is no window to chain D.D. Crow.",
- "qd": "Kann „D.D. Krähe“ verhindern, dass Gigantes sich selbst als Spezialbeschwörung beschwört?",
- "sd": "Gigantes wird als Spezialbeschwörung beschworen, indem ein ERDE-Monster aus dem Friedhof verbannt wird.",
- "ad": "Nein. Gigantes startet keine Kette; das Verbannen und die Spezialbeschwörung passieren zusammen, daher gibt es kein Fenster, um „D.D. Krähe“ als Kette zu aktivieren."
+ "a": "No. Gigantes does not start a chain; the banish and the Special Summon happen together, so there is no window to chain D.D. Crow."
 },
 {
  "i": "i4b4",
@@ -54030,10 +52383,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "Does ignition effect priority after a Summon exist in Edison?",
  "s": "A monster is successfully Summoned during a turn.",
- "a": "Yes. In Edison, the turn player has ignition effect priority in the summon response window before the opponent can respond, which is a key difference from modern rules.",
- "qd": "Gibt es in Edison die Priorität für Aktivierungseffekte nach einer Beschwörung?",
- "sd": "Ein Monster wird während eines Spielzugs erfolgreich beschworen.",
- "ad": "Ja. In Edison hat der Spieler am Zug im Antwortfenster der Beschwörung die Priorität für Aktivierungseffekte, bevor der Gegner antworten kann; das ist ein wichtiger Unterschied zu den modernen Regeln."
+ "a": "Yes. In Edison, the turn player has ignition effect priority in the summon response window before the opponent can respond, which is a key difference from modern rules."
 },
 {
  "i": "i4b5",
@@ -54041,10 +52391,7 @@ window.EDFAQ={
  "t": ["segoc", "damage-step"],
  "q": "When Neo-Spacian Grand Mole battles Ally of Justice Catastor, does Grand Mole still bounce the monsters?",
  "s": "Neo-Spacian Grand Mole battles Ally of Justice Catastor during the Battle Phase.",
- "a": "Yes, regardless of turn player. Both trigger at the start of the Damage Step: Catastor's mandatory effect is Chain Link 1 and Grand Mole's optional effect is Chain Link 2, so Grand Mole resolves first and returns both monsters before Catastor can destroy anything.",
- "qd": "Wenn „Neo-Weltraum Grand Mole“ gegen „Verbündeter der Gerechtigkeit Catastor“ kämpft, gibt Grand Mole die Monster trotzdem zurück?",
- "sd": "„Neo-Weltraum Grand Mole“ kämpft während der Battle Phase gegen „Verbündeter der Gerechtigkeit Catastor“.",
- "ad": "Ja, unabhängig vom Spieler am Zug. Beide werden zu Beginn des Damage Step getriggert: Der verpflichtende Effekt von Catastor ist Glied 1 und der optionale Effekt von Grand Mole Glied 2, daher wird Grand Mole zuerst abgehandelt und gibt beide Monster zurück, bevor Catastor etwas zerstören kann."
+ "a": "Yes, regardless of turn player. Both trigger at the start of the Damage Step: Catastor's mandatory effect is Chain Link 1 and Grand Mole's optional effect is Chain Link 2, so Grand Mole resolves first and returns both monsters before Catastor can destroy anything."
 },
 {
  "i": "i4b6",
@@ -54052,10 +52399,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a monster is Summoned and I activate Bottomless Trap Hole, can my opponent chain Trap Stun and then I chain another Bottomless?",
  "s": "A monster is Summoned and Bottomless Trap Hole is activated as Chain Link 1, followed by Trap Stun.",
- "a": "Yes. You can chain another Bottomless as Chain Link 3 in the same summon response window. It will resolve first and banish the monster; Trap Stun then resolves, and the original Bottomless resolves without effect.",
- "qd": "Wenn ein Monster beschworen wird und ich „Bodenlose Fallgrube“ aktiviere, kann mein Gegner „Fallenbetäubung“ als Kette aktivieren und ich dann ein weiteres Bottomless als Kette aktivieren?",
- "sd": "Ein Monster wird beschworen, und „Bodenlose Fallgrube“ wird als Glied 1 aktiviert, gefolgt von „Fallenbetäubung“.",
- "ad": "Ja. Du kannst im selben Antwortfenster der Beschwörung ein weiteres Bottomless als Glied 3 aktivieren. Es wird zuerst abgehandelt und verbannt das Monster; dann wird „Fallenbetäubung“ abgehandelt, und das ursprüngliche Bottomless wird ohne Wirkung abgehandelt."
+ "a": "Yes. You can chain another Bottomless as Chain Link 3 in the same summon response window. It will resolve first and banish the monster; Trap Stun then resolves, and the original Bottomless resolves without effect."
 },
 {
  "i": "i4b7",
@@ -54063,10 +52407,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "If Call of the Haunted Special Summons Koa'ki Meiru Gravirose in the Standby Phase, can you activate Gravirose's Standby Phase effect before your opponent can respond to the Summon?",
  "s": "Call of the Haunted resolves in your Standby Phase and Special Summons Koa'ki Meiru Gravirose; the opponent has Bottomless Trap Hole set.",
- "a": "No. Ignition Effect Priority covers only Ignition Effects; Gravirose's Standby Phase effect is a phase-dependent trigger, which can only be activated in an open game state, so the opponent can respond to the Summon first.",
- "qd": "Wenn „Ruf der Gejagten“ „Gravirose von Koa'ki Meiru“ in der Standby Phase als Spezialbeschwörung beschwört, kannst du den Standby-Phase-Effekt von Gravirose aktivieren, bevor dein Gegner auf die Beschwörung antworten kann?",
- "sd": "„Ruf der Gejagten“ wird in deiner Standby Phase abgehandelt und beschwört „Gravirose von Koa'ki Meiru“ als Spezialbeschwörung; der Gegner hat „Bodenlose Fallgrube“ gesetzt.",
- "ad": "Nein. Die Priorität für Aktivierungseffekte gilt nur für Aktivierungseffekte; der Standby-Phase-Effekt von Gravirose ist ein phasenabhängiger Trigger, der nur in einem offenen Spielzustand aktiviert werden kann, daher kann der Gegner zuerst auf die Beschwörung antworten."
+ "a": "No. Ignition Effect Priority covers only Ignition Effects; Gravirose's Standby Phase effect is a phase-dependent trigger, which can only be activated in an open game state, so the opponent can respond to the Summon first."
 },
 {
  "i": "i4b8",
@@ -54074,10 +52415,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do mandatory trigger effects have to activate when their condition is met?",
  "s": "A mandatory trigger condition is met during play.",
- "a": "Yes. If it is legal to activate, a mandatory trigger effect must activate.",
- "qd": "Müssen verpflichtende Triggereffekte aktiviert werden, wenn ihre Bedingung erfüllt ist?",
- "sd": "Während des Spiels ist eine verpflichtende Trigger-Bedingung erfüllt.",
- "ad": "Ja. Wenn die Aktivierung zulässig ist, muss ein verpflichtender Triggereffekt aktiviert werden."
+ "a": "Yes. If it is legal to activate, a mandatory trigger effect must activate."
 },
 {
  "i": "i4b9",
@@ -54085,10 +52423,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Rescue Cat's effect and my opponent chains Torrential Tribute, does Rescue Cat still resolve?",
  "s": "Rescue Cat is Normal Summoned and sends itself to the GY as the cost of its effect with ignition priority; Torrential Tribute is chained.",
- "a": "Yes. Rescue Cat already left the field as the cost, so Torrential Tribute (CL2) destroys the other monsters first, then Rescue Cat's effect (CL1) resolves and Special Summons 2 Level 3 or lower Beasts from the Deck.",
- "qd": "Wenn ich den Effekt von „Rettungskatze“ aktiviere und mein Gegner „Reißender Tribut“ als Kette aktiviert, wird „Rettungskatze“ trotzdem abgehandelt?",
- "sd": "„Rettungskatze“ wird als Normalbeschwörung beschworen und legt sich mit Priorität für Aktivierungseffekte als Kosten seines Effekts selbst auf den Friedhof; „Reißender Tribut“ wird als Kette aktiviert.",
- "ad": "Ja. „Rettungskatze“ hat das Spielfeld bereits als Kosten verlassen, daher zerstört „Reißender Tribut“ (Glied 2) zuerst die anderen Monster, dann wird der Effekt von „Rettungskatze“ (Glied 1) abgehandelt und beschwört 2 Ungeheuer der Stufe 3 oder niedriger aus dem Deck als Spezialbeschwörung."
+ "a": "Yes. Rescue Cat already left the field as the cost, so Torrential Tribute (CL2) destroys the other monsters first, then Rescue Cat's effect (CL1) resolves and Special Summons 2 Level 3 or lower Beasts from the Deck."
 },
 {
  "i": "i4ba",
@@ -54096,10 +52431,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Caius the Shadow Monarch is Summoned and targets a set card, can Bottomless Trap Hole be chained, and what happens?",
  "s": "Caius the Shadow Monarch is Summoned and its mandatory effect targets a set card.",
- "a": "Yes. Bottomless can be chained as Chain Link 2. Bottomless will banish Caius, then Caius's effect resolves and banishes the targeted card.",
- "qd": "Wenn „Caius der Schattenmonarch“ beschworen wird und eine gesetzte Karte als Ziel wählt, kann „Bodenlose Fallgrube“ als Kette aktiviert werden, und was passiert?",
- "sd": "„Caius der Schattenmonarch“ wird beschworen, und sein verpflichtender Effekt wählt eine gesetzte Karte als Ziel.",
- "ad": "Ja. Bottomless kann als Glied 2 aktiviert werden. Bottomless verbannt Caius, dann wird der Effekt von Caius abgehandelt und verbannt die als Ziel gewählte Karte."
+ "a": "Yes. Bottomless can be chained as Chain Link 2. Bottomless will banish Caius, then Caius's effect resolves and banishes the targeted card."
 },
 {
  "i": "i4bb",
@@ -54107,10 +52439,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Dragon negate Widespread Dud's destruction effect?",
  "s": "Widespread Dud is face-up and its effect would destroy a monster.",
- "a": "No. Widespread Dud's effect is continuous and does not start a chain, so Stardust Dragon cannot negate it.",
- "qd": "Kann „Sternenstaubdrache“ den Zerstörungseffekt von „Ferngesteuerter Blindgänger“ annullieren?",
- "sd": "„Ferngesteuerter Blindgänger“ liegt offen, und sein Effekt würde ein Monster zerstören.",
- "ad": "Nein. Der Effekt von „Ferngesteuerter Blindgänger“ ist ein Dauereffekt und startet keine Kette, daher kann „Sternenstaubdrache“ ihn nicht annullieren."
+ "a": "No. Widespread Dud's effect is continuous and does not start a chain, so Stardust Dragon cannot negate it."
 },
 {
  "i": "i4bc",
@@ -54118,10 +52447,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Summon Lyla and activate her effect, and my opponent chains Bottomless Trap Hole, does Lyla still destroy a card?",
  "s": "Lyla is Summoned and her effect is activated to destroy a Spell/Trap.",
- "a": "No. Lyla's effect still resolves, but she has been banished and cannot change to Defense Position, and her PSCT only destroys the target 'if you do', so nothing is destroyed.",
- "qd": "Wenn ich Lyla beschwöre und ihren Effekt aktiviere und mein Gegner „Bodenlose Fallgrube“ als Kette aktiviert, zerstört Lyla trotzdem eine Karte?",
- "sd": "Lyla wird beschworen, und ihr Effekt wird aktiviert, um eine Zauber-/Fallenkarte zu zerstören.",
- "ad": "Nein. Der Effekt von Lyla wird trotzdem abgehandelt, aber sie wurde verbannt und kann nicht in die Verteidigungsposition wechseln, und laut PSCT zerstört sie das Ziel nur „falls du das tust“, daher wird nichts zerstört."
+ "a": "No. Lyla's effect still resolves, but she has been banished and cannot change to Defense Position, and her PSCT only destroys the target 'if you do', so nothing is destroyed."
 },
 {
  "i": "i4bd",
@@ -54129,10 +52455,7 @@ window.EDFAQ={
  "t": ["segoc"],
  "q": "If your opponent's Blackwing - Shura the Blue Flame destroys your XX-Saber Emmersblade by battle, whose effect resolves first?",
  "s": "It is your opponent's turn; Shura destroys Emmersblade by battle and both optional triggers activate at the end of the Damage Step.",
- "a": "Your Emmersblade resolves first. Both are optional triggers met at the same time, so SEGOC puts the turn player's Shura at CL1 and Emmersblade at CL2, and the chain resolves backwards.",
- "qd": "Wenn die „Schwarzflügel - Shura die blaue Flamme“ deines Gegners deinen „XX-Säbel-Emmersklinge“ durch Kampf zerstört, wessen Effekt wird zuerst abgehandelt?",
- "sd": "Es ist der Spielzug deines Gegners; Shura zerstört Emmersblade durch Kampf, und beide optionalen Trigger werden am Ende des Damage Step aktiviert.",
- "ad": "Dein Emmersblade wird zuerst abgehandelt. Beide sind optionale Trigger, deren Bedingung gleichzeitig erfüllt ist, daher setzt SEGOC Shura des Spielers am Zug auf Glied 1 und Emmersblade auf Glied 2, und die Kette wird rückwärts abgehandelt."
+ "a": "Your Emmersblade resolves first. Both are optional triggers met at the same time, so SEGOC puts the turn player's Shura at CL1 and Emmersblade at CL2, and the chain resolves backwards."
 },
 {
  "i": "i4be",
@@ -54140,10 +52463,7 @@ window.EDFAQ={
  "t": [],
  "q": "When I attack with Dark Magician and have Magician's Circle set, can I activate it before my opponent uses Mirror Force?",
  "s": "You declare an attack with Dark Magician while Magician's Circle is set.",
- "a": "Yes. In the attack declaration window, the turn player has priority to activate Spell Speed 2 cards, so you can activate Magician's Circle before your opponent responds with Mirror Force.",
- "qd": "Wenn ich mit „Dunkler Magier“ angreife und „Kreis der Magier“ gesetzt habe, kann ich es aktivieren, bevor mein Gegner „Spiegelkraft“ verwendet?",
- "sd": "Du deklarierst einen Angriff mit „Dunkler Magier“, während „Kreis der Magier“ gesetzt ist.",
- "ad": "Ja. Im Fenster der Angriffsdeklaration hat der Spieler am Zug Priorität, Karten mit Zaubergeschwindigkeit 2 zu aktivieren, daher kannst du „Kreis der Magier“ aktivieren, bevor dein Gegner mit „Spiegelkraft“ antwortet."
+ "a": "Yes. In the attack declaration window, the turn player has priority to activate Spell Speed 2 cards, so you can activate Magician's Circle before your opponent responds with Mirror Force."
 },
 {
  "i": "i4bf",
@@ -54151,10 +52471,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent uses Vayu to Special Summon a Synchro, can I pay 800 to negate the Summon with Royal Oppression?",
  "s": "Vayu activates in the GY to Special Summon a Synchro monster.",
- "a": "No. The Synchro is Summoned by Vayu's effect, so Royal Oppression must be chained to Vayu's effect itself. If it is, Vayu and its target stay in the GY (banishing is not a cost) and Vayu can be activated again.",
- "qd": "Wenn mein Gegner Vayu verwendet, um ein Synchromonster als Spezialbeschwörung zu beschwören, kann ich 800 bezahlen, um die Beschwörung mit „Unterdrückungsherrschaft“ zu annullieren?",
- "sd": "Vayu wird im Friedhof aktiviert, um ein Synchromonster als Spezialbeschwörung zu beschwören.",
- "ad": "Nein. Das Synchromonster wird durch den Effekt von Vayu beschworen, daher muss „Unterdrückungsherrschaft“ als Kette auf den Effekt von Vayu selbst aktiviert werden. Geschieht das, bleiben Vayu und sein Ziel im Friedhof (das Verbannen sind keine Kosten), und Vayu kann erneut aktiviert werden."
+ "a": "No. The Synchro is Summoned by Vayu's effect, so Royal Oppression must be chained to Vayu's effect itself. If it is, Vayu and its target stay in the GY (banishing is not a cost) and Vayu can be activated again."
 },
 {
  "i": "i4bg",
@@ -54162,10 +52479,7 @@ window.EDFAQ={
  "t": [],
  "q": "I attack directly with Kycoo the Ghost Destroyer and my opponent activates Gorz. Can I chain Herald of Orange Light to negate Gorz?",
  "s": "Kycoo inflicts direct battle damage and Gorz activates from the hand.",
- "a": "Yes. Herald of Orange Light can be chained to Gorz's activation to negate it and destroy Gorz.",
- "qd": "Ich greife mit „Kycoo, Geistzerstörer“ direkt an, und mein Gegner aktiviert Gorz. Kann ich „Herold des orangen Lichts“ als Kette aktivieren, um Gorz zu annullieren?",
- "sd": "Kycoo fügt direkten Kampfschaden zu, und Gorz wird aus der Hand aktiviert.",
- "ad": "Ja. „Herold des orangen Lichts“ kann als Kette auf die Aktivierung von Gorz aktiviert werden, um sie zu annullieren und Gorz zu zerstören."
+ "a": "Yes. Herald of Orange Light can be chained to Gorz's activation to negate it and destroy Gorz."
 },
 {
  "i": "i4bh",
@@ -54173,10 +52487,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "Can Torrential Tribute or Bottomless Trap Hole respond to a monster Summoned at Chain Link 2 or higher by Ultimate Offering?",
  "s": "Ultimate Offering is activated as part of a chain and Special Summons a monster on resolution.",
- "a": "No. A Summon made by an effect resolving at Chain Link 2 or higher is not the last thing to happen when the chain ends, so there is no Summon response window for Torrential Tribute or Bottomless Trap Hole. A Summon by Ultimate Offering at CL1 can still be responded to.",
- "qd": "Können „Reißender Tribut“ oder „Bodenlose Fallgrube“ auf ein Monster antworten, das durch „Letztes Angebot“ als Glied 2 oder höher beschworen wurde?",
- "sd": "„Letztes Angebot“ wird als Teil einer Kette aktiviert und beschwört bei der Abhandlung ein Monster als Spezialbeschwörung.",
- "ad": "Nein. Eine Beschwörung durch einen Effekt, der als Glied 2 oder höher abgehandelt wird, ist nicht das Letzte, was passiert, wenn die Kette endet, daher gibt es kein Antwortfenster der Beschwörung für „Reißender Tribut“ oder „Bodenlose Fallgrube“. Auf eine Beschwörung durch „Letztes Angebot“ als Glied 1 kann weiterhin geantwortet werden."
+ "a": "No. A Summon made by an effect resolving at Chain Link 2 or higher is not the last thing to happen when the chain ends, so there is no Summon response window for Torrential Tribute or Bottomless Trap Hole. A Summon by Ultimate Offering at CL1 can still be responded to."
 },
 {
  "i": "i4bi",
@@ -54184,10 +52495,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can either player use Ultimate Offering while it is face-up?",
  "s": "Ultimate Offering is face-up on the field.",
- "a": "No. Only Ultimate Offering's controller can use it, during their own Main Phase or the opponent's Battle Phase, paying 500 LP each time. Unlike Royal Oppression, it is not usable by either player.",
- "qd": "Kann jeder Spieler „Letztes Angebot“ verwenden, solange es offen liegt?",
- "sd": "„Letztes Angebot“ liegt offen auf dem Spielfeld.",
- "ad": "Nein. Nur der Kontrolleur von „Letztes Angebot“ kann es verwenden, während seiner eigenen Main Phase oder der Battle Phase des Gegners, und zahlt jedes Mal 500 LP. Anders als „Unterdrückungsherrschaft“ ist es nicht für beide Spieler verwendbar."
+ "a": "No. Only Ultimate Offering's controller can use it, during their own Main Phase or the opponent's Battle Phase, paying 500 LP each time. Unlike Royal Oppression, it is not usable by either player."
 },
 {
  "i": "i4bj",
@@ -54195,10 +52503,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Plaguespreader Zombie's effect while Imperial Iron Wall is face-up?",
  "s": "Plaguespreader Zombie is in the GY and Imperial Iron Wall is face-up.",
- "a": "Yes. You can activate it, because its effect itself does not banish anything. While Imperial Iron Wall is face-up, Plaguespreader is not banished when it leaves the field. It goes where it was going instead (GY if destroyed or Tributed).",
- "qd": "Kann ich den Effekt von „Seuchenverbreitender Zombie“ aktivieren, während „Kaiserliche Eisenmauer“ offen liegt?",
- "sd": "„Seuchenverbreitender Zombie“ liegt im Friedhof, und „Kaiserliche Eisenmauer“ liegt offen.",
- "ad": "Ja. Du kannst ihn aktivieren, weil sein Effekt selbst nichts verbannt. Solange „Kaiserliche Eisenmauer“ offen liegt, wird Plaguespreader nicht verbannt, wenn er das Spielfeld verlässt. Er geht stattdessen dorthin, wohin er gehen würde (Friedhof, wenn er zerstört oder als Tribut angeboten wird)."
+ "a": "Yes. You can activate it, because its effect itself does not banish anything. While Imperial Iron Wall is face-up, Plaguespreader is not banished when it leaves the field. It goes where it was going instead (GY if destroyed or Tributed)."
 },
 {
  "i": "i4bl",
@@ -54206,10 +52511,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Bottomless Trap Hole be used on Uria, Lord of Searing Flames when it is Summoned?",
  "s": "Uria is Summoned and its continuous effect sets its ATK based on Traps in the GY.",
- "a": "Yes, if Uria has 1500 or more ATK from its Continuous Trap count when the Summon succeeds. But if the turn player uses ignition priority for Uria's destroy effect, Bottomless cannot be chained, because Spell/Trap Cards cannot be activated in response to that effect's activation.",
- "qd": "Kann „Bodenlose Fallgrube“ auf „Uria, Herr der reißenden Flammen“ verwendet werden, wenn er beschworen wird?",
- "sd": "Uria wird beschworen, und sein Dauereffekt legt seine ATK anhand der Fallen im Friedhof fest.",
- "ad": "Ja, wenn Uria durch die Anzahl der Permanenten Fallen 1500 oder mehr ATK hat, wenn die Beschwörung gelingt. Nutzt der Spieler am Zug aber die Priorität für Aktivierungseffekte für den Zerstörungseffekt von Uria, kann Bottomless nicht als Kette aktiviert werden, weil als Antwort auf die Aktivierung dieses Effekts keine Zauber-/Fallenkarten aktiviert werden können."
+ "a": "Yes, if Uria has 1500 or more ATK from its Continuous Trap count when the Summon succeeds. But if the turn player uses ignition priority for Uria's destroy effect, Bottomless cannot be chained, because Spell/Trap Cards cannot be activated in response to that effect's activation."
 },
 {
  "i": "i4bm",
@@ -54217,10 +52519,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Thunder King Rai-Oh negate the Special Summon of Red-Eyes Darkness Metal Dragon from the hand?",
  "s": "An opponent Special Summons Red-Eyes Darkness Metal Dragon from the hand while Thunder King Rai-Oh is face-up.",
- "a": "Yes. Rai-Oh can negate that Summon. It cannot negate the monster Red-Eyes Darkness Metal Dragon later Special Summons with its effect.",
- "qd": "Kann „Donnerkönig Rai-Oh“ die Spezialbeschwörung von „Rotäugiger finsterer Metalldrache“ aus der Hand annullieren?",
- "sd": "Ein Gegner beschwört „Rotäugiger finsterer Metalldrache“ aus der Hand als Spezialbeschwörung, während „Donnerkönig Rai-Oh“ offen liegt.",
- "ad": "Ja. Rai-Oh kann diese Beschwörung annullieren. Er kann nicht das Monster annullieren, das „Rotäugiger finsterer Metalldrache“ später mit seinem Effekt als Spezialbeschwörung beschwört."
+ "a": "Yes. Rai-Oh can negate that Summon. It cannot negate the monster Red-Eyes Darkness Metal Dragon later Special Summons with its effect."
 },
 {
  "i": "i4bn",
@@ -54228,10 +52527,7 @@ window.EDFAQ={
  "t": [],
  "q": "When I activate Hero Blast, can I choose not to destroy a monster to avoid Stardust Dragon?",
  "s": "Hero Blast is activated targeting a HERO monster in your GY while the opponent controls Stardust Dragon and a monster with lower ATK than the target.",
- "a": "No. Hero Blast's destruction is mandatory: if the opponent controls a monster with ATK less than or equal to the target's ATK, you must destroy one, so Stardust Dragon can negate Hero Blast.",
- "qd": "Wenn ich „Heldenexplosion“ aktiviere, kann ich wählen, kein Monster zu zerstören, um „Sternenstaubdrache“ zu umgehen?",
- "sd": "„Heldenexplosion“ wird mit einem HERO-Monster in deinem Friedhof als Ziel aktiviert, während der Gegner „Sternenstaubdrache“ und ein Monster mit niedrigerer ATK als das Ziel kontrolliert.",
- "ad": "Nein. Die Zerstörung durch „Heldenexplosion“ ist verpflichtend: Kontrolliert der Gegner ein Monster mit ATK kleiner oder gleich der ATK des Ziels, musst du eines zerstören, daher kann „Sternenstaubdrache“ „Heldenexplosion“ annullieren."
+ "a": "No. Hero Blast's destruction is mandatory: if the opponent controls a monster with ATK less than or equal to the target's ATK, you must destroy one, so Stardust Dragon can negate Hero Blast."
 },
 {
  "i": "i4bo",
@@ -54239,10 +52535,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Magician's Circle always cause an attack replay?",
  "s": "Magician's Circle resolves during an attack, and only the turn player Special Summons a Spellcaster.",
- "a": "No. A replay only happens if the number of legal attack targets changes. If only the turn player Summons and the opponent does not, there is no replay.",
- "qd": "Verursacht „Kreis der Magier“ immer eine Angriffswiederholung?",
- "sd": "„Kreis der Magier“ wird während eines Angriffs abgehandelt, und nur der Spieler am Zug beschwört einen Hexer als Spezialbeschwörung.",
- "ad": "Nein. Eine Angriffswiederholung gibt es nur, wenn sich die Anzahl der zulässigen Angriffsziele ändert. Beschwört nur der Spieler am Zug und der Gegner nicht, gibt es keine Angriffswiederholung."
+ "a": "No. A replay only happens if the number of legal attack targets changes. If only the turn player Summons and the opponent does not, there is no replay."
 },
 {
  "i": "i4bq",
@@ -54250,10 +52543,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Hero Blast has no monster to destroy, can Stardust Dragon negate it?",
  "s": "Hero Blast targets an Elemental HERO in the GY, but the opponent controls no monster with ATK less than or equal to the target's.",
- "a": "No. Hero Blast only adds the HERO to the hand, and per its ruling Stardust Dragon can chain to it only if a monster on the field would be destroyed.",
- "qd": "Wenn „Heldenexplosion“ kein Monster zum Zerstören hat, kann „Sternenstaubdrache“ es annullieren?",
- "sd": "„Heldenexplosion“ wählt einen Elemental HERO im Friedhof als Ziel, aber der Gegner kontrolliert kein Monster mit ATK kleiner oder gleich der des Ziels.",
- "ad": "Nein. „Heldenexplosion“ fügt den HERO nur der Hand hinzu, und laut seinem Ruling kann „Sternenstaubdrache“ nur dann als Kette darauf aktiviert werden, wenn ein Monster auf dem Spielfeld zerstört würde."
+ "a": "No. Hero Blast only adds the HERO to the hand, and per its ruling Stardust Dragon can chain to it only if a monster on the field would be destroyed."
 },
 {
  "i": "i4bs",
@@ -54261,10 +52551,7 @@ window.EDFAQ={
  "t": ["battle-phase"],
  "q": "After I declare an attack, can I activate Deck Devastation Virus if my opponent does nothing?",
  "s": "You declare an attack with Caius the Shadow Monarch while you have Deck Devastation Virus set.",
- "a": "Yes. After the attack declaration chain (or both players passing), the Battle Step continues and you can activate Deck Devastation Virus before entering the Damage Step; both players must pass before the Damage Step begins.",
- "qd": "Kann ich nach der Deklaration eines Angriffs „Deckverwüstungsvirus“ aktivieren, wenn mein Gegner nichts tut?",
- "sd": "Du deklarierst einen Angriff mit „Caius der Schattenmonarch“, während du „Deckverwüstungsvirus“ gesetzt hast.",
- "ad": "Ja. Nach der Kette der Angriffsdeklaration (oder nachdem beide Spieler gepasst haben) geht der Battle Step weiter, und du kannst „Deckverwüstungsvirus“ aktivieren, bevor ihr in den Damage Step geht; beide Spieler müssen passen, bevor der Damage Step beginnt."
+ "a": "Yes. After the attack declaration chain (or both players passing), the Battle Step continues and you can activate Deck Devastation Virus before entering the Damage Step; both players must pass before the Damage Step begins."
 },
 {
  "i": "i4bt",
@@ -54272,10 +52559,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I flip Ryko with no cards left in my Deck, do I lose immediately?",
  "s": "Ryko is flipped while your Deck has 0 cards remaining.",
- "a": "No. Milling is not drawing. Ryko resolves as much as possible and you only lose when you are required to draw and cannot.",
- "qd": "Wenn ich Ryko aufdecke, ohne dass noch Karten in meinem Deck sind, verliere ich sofort?",
- "sd": "Ryko wird aufgedeckt, während dein Deck 0 Karten hat.",
- "ad": "Nein. Ablegen ist kein Ziehen. Ryko wird so weit wie möglich abgehandelt, und du verlierst nur, wenn du ziehen musst und es nicht kannst."
+ "a": "No. Milling is not drawing. Ryko resolves as much as possible and you only lose when you are required to draw and cannot."
 },
 {
  "i": "i4bv",
@@ -54283,10 +52567,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why can Ryko be flipped with no cards in Deck, but Reinforcement of the Army cannot be activated without a target?",
  "s": "Ryko would mill with an empty Deck, while Reinforcement of the Army has no valid target in Deck.",
- "a": "Ryko's effect is mandatory and resolves as much as possible, even if it mills 0. Reinforcement of the Army is optional and cannot be activated without a legal target.",
- "qd": "Warum kann Ryko ohne Karten im Deck aufgedeckt werden, „Verstärkung für die Armee“ aber nicht ohne Ziel aktiviert werden?",
- "sd": "Ryko würde mit einem leeren Deck ablegen, während „Verstärkung für die Armee“ kein gültiges Ziel im Deck hat.",
- "ad": "Der Effekt von Ryko ist verpflichtend und wird so weit wie möglich abgehandelt, auch wenn er 0 Karten ablegt. „Verstärkung für die Armee“ ist optional und kann ohne zulässiges Ziel nicht aktiviert werden."
+ "a": "Ryko's effect is mandatory and resolves as much as possible, even if it mills 0. Reinforcement of the Army is optional and cannot be activated without a legal target."
 },
 {
  "i": "i4bw",
@@ -54294,10 +52575,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent responds to Dark Armed Dragon's Summon with Royal Oppression, can I chain Deck Devastation Virus by tributing it?",
  "s": "Dark Armed Dragon is being Summoned and the opponent activates Royal Oppression to negate the Summon.",
- "a": "No. The monster is not successfully Summoned, so you cannot tribute it for Deck Devastation Virus.",
- "qd": "Wenn mein Gegner auf die Beschwörung von „Finsterer bewaffneter Drache“ mit „Unterdrückungsherrschaft“ antwortet, kann ich „Deckverwüstungsvirus“ als Kette aktivieren, indem ich ihn als Tribut anbiete?",
- "sd": "„Finsterer bewaffneter Drache“ wird beschworen, und der Gegner aktiviert „Unterdrückungsherrschaft“, um die Beschwörung zu annullieren.",
- "ad": "Nein. Das Monster wird nicht erfolgreich beschworen, daher kannst du es nicht für „Deckverwüstungsvirus“ als Tribut anbieten."
+ "a": "No. The monster is not successfully Summoned, so you cannot tribute it for Deck Devastation Virus."
 },
 {
  "i": "i4bx",
@@ -54305,10 +52583,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Mind Crush, can I verify my opponent's hand to see if they had multiple copies?",
  "s": "Mind Crush is activated, a named card is discarded, and the opponent does not reveal their hand.",
- "a": "No. Per the SJC Edison Mind Crush ruling, if your opponent discarded at least 1 copy they do not reveal their hand; they only reveal it if nothing was discarded. Ask the head judge whether an event uses this historical ruling.",
- "qd": "Kann ich nach „Geisteszersetzung“ die Hand meines Gegners überprüfen, um zu sehen, ob er mehrere Exemplare hatte?",
- "sd": "„Geisteszersetzung“ wird aktiviert, eine genannte Karte wird abgeworfen, und der Gegner deckt seine Hand nicht auf.",
- "ad": "Nein. Laut dem Mind-Crush-Ruling vom SJC Edison deckt dein Gegner seine Hand nicht auf, wenn er mindestens 1 Exemplar abgeworfen hat; er deckt sie nur auf, wenn nichts abgeworfen wurde. Frag den Head Judge, ob ein Turnier dieses historische Ruling verwendet."
+ "a": "No. Per the SJC Edison Mind Crush ruling, if your opponent discarded at least 1 copy they do not reveal their hand; they only reveal it if nothing was discarded. Ask the head judge whether an event uses this historical ruling."
 },
 {
  "i": "i4by",
@@ -54316,10 +52591,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Gladiator Beast War Chariot be chained to Caius while Shadow-Imprisoning Mirror is face-up?",
  "s": "Caius activates its effect while Shadow-Imprisoning Mirror is face-up and War Chariot is set.",
- "a": "Yes. Shadow-Imprisoning Mirror only negates effects on resolution. War Chariot can still negate the activation.",
- "qd": "Kann „Gladiatorungeheuer-Streitwagen“ als Kette auf Caius aktiviert werden, während „Schatteneinsperrender Spiegel“ offen liegt?",
- "sd": "Caius aktiviert seinen Effekt, während „Schatteneinsperrender Spiegel“ offen liegt und War Chariot gesetzt ist.",
- "ad": "Ja. „Schatteneinsperrender Spiegel“ annulliert Effekte nur bei der Abhandlung. War Chariot kann die Aktivierung trotzdem annullieren."
+ "a": "Yes. Shadow-Imprisoning Mirror only negates effects on resolution. War Chariot can still negate the activation."
 },
 {
  "i": "i4bz",
@@ -54327,10 +52599,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Sangan miss timing if it is used as Synchro or Tribute material?",
  "s": "Sangan is sent to the GY as material for a Summon.",
- "a": "No. Sangan is a mandatory when trigger, so it does not miss timing in Edison.",
- "qd": "Verpasst Sangan den Zeitpunkt, wenn er als Synchro- oder Tributmaterial verwendet wird?",
- "sd": "Sangan wird als Material für eine Beschwörung auf den Friedhof gelegt.",
- "ad": "Nein. Sangan ist ein verpflichtender „Wenn“-Trigger, daher verpasst er in Edison nicht den Zeitpunkt."
+ "a": "No. Sangan is a mandatory when trigger, so it does not miss timing in Edison."
 },
 {
  "i": "i4c1",
@@ -54338,10 +52607,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can My Body as a Shield be activated in response to Royal Oppression?",
  "s": "Royal Oppression is activated to negate an effect that would destroy a monster on the field.",
- "a": "Yes, if Royal Oppression would destroy a monster on the field. If it is negating a Summon before the monster is on the field, My Body as a Shield cannot be used.",
- "qd": "Kann „Mein Körper als Schutzschild“ als Antwort auf „Unterdrückungsherrschaft“ aktiviert werden?",
- "sd": "„Unterdrückungsherrschaft“ wird aktiviert, um einen Effekt zu annullieren, der ein Monster auf dem Spielfeld zerstören würde.",
- "ad": "Ja, wenn „Unterdrückungsherrschaft“ ein Monster auf dem Spielfeld zerstören würde. Annulliert es eine Beschwörung, bevor das Monster auf dem Spielfeld ist, kann „Mein Körper als Schutzschild“ nicht verwendet werden."
+ "a": "Yes, if Royal Oppression would destroy a monster on the field. If it is negating a Summon before the monster is on the field, My Body as a Shield cannot be used."
 },
 {
  "i": "i4c2",
@@ -54349,10 +52615,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Debris Dragon's effect targets Dandylion and your opponent chains Chain Disappearance to banish Debris Dragon, is Dandylion still Special Summoned?",
  "s": "Debris Dragon is Normal Summoned and its effect targets Dandylion in the GY; the opponent chains Chain Disappearance to the Summon.",
- "a": "Yes. Chain Disappearance banishes the Summoned Debris Dragon, not the Dandylion in the GY. Debris Dragon's effect does not require Debris to stay on the field, so it still resolves and Special Summons Dandylion.",
- "qd": "Wenn der Effekt von „Trümmerdrache“ „Löwenzahn-Löwe“ als Ziel wählt und dein Gegner „Kettenverschwinden“ als Kette aktiviert, um „Trümmerdrache“ zu verbannen, wird „Löwenzahn-Löwe“ trotzdem als Spezialbeschwörung beschworen?",
- "sd": "„Trümmerdrache“ wird als Normalbeschwörung beschworen, und sein Effekt wählt „Löwenzahn-Löwe“ im Friedhof als Ziel; der Gegner aktiviert „Kettenverschwinden“ als Kette auf die Beschwörung.",
- "ad": "Ja. „Kettenverschwinden“ verbannt den beschworenen „Trümmerdrache“, nicht den „Löwenzahn-Löwe“ im Friedhof. Der Effekt von „Trümmerdrache“ verlangt nicht, dass Debris auf dem Spielfeld bleibt, daher wird er trotzdem abgehandelt und beschwört „Löwenzahn-Löwe“ als Spezialbeschwörung."
+ "a": "Yes. Chain Disappearance banishes the Summoned Debris Dragon, not the Dandylion in the GY. Debris Dragon's effect does not require Debris to stay on the field, so it still resolves and Special Summons Dandylion."
 },
 {
  "i": "i4c3",
@@ -54360,10 +52623,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Trap Stun is chained to Tuner's Scheme, what happens to the monster it took?",
  "s": "Tuner's Scheme is controlling a stolen Synchro Monster and Trap Stun resolves.",
- "a": "Tuners' Scheme is negated while Trap Stun applies, so the monster returns to its original controller until the negation ends.",
- "qd": "Wenn „Fallenbetäubung“ als Kette auf „Empfänger-Komplott“ aktiviert wird, was passiert mit dem übernommenen Monster?",
- "sd": "„Empfänger-Komplott“ kontrolliert ein übernommenes Synchromonster, und „Fallenbetäubung“ wird abgehandelt.",
- "ad": "Tuners' Scheme ist annulliert, solange „Fallenbetäubung“ angewendet wird, daher kehrt das Monster zu seinem ursprünglichen Kontrolleur zurück, bis die Annullierung endet."
+ "a": "Tuners' Scheme is negated while Trap Stun applies, so the monster returns to its original controller until the negation ends."
 },
 {
  "i": "i4c5",
@@ -54371,10 +52631,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Summon Shura with Black Whirlwind active and it is hit by Bottomless Trap Hole, do I still search?",
  "s": "Shura is Normal Summoned under Black Whirlwind and Bottomless Trap Hole is chained.",
- "a": "No. Black Whirlwind triggers on the Summon and Bottomless Trap Hole is chained to it. Bottomless banishes Shura first, so Whirlwind cannot check Shura's ATK and resolves without effect.",
- "qd": "Wenn ich Shura beschwöre, während „Schwarzer Wirbelwind“ aktiv ist, und er von „Bodenlose Fallgrube“ getroffen wird, suche ich trotzdem?",
- "sd": "Shura wird unter „Schwarzer Wirbelwind“ als Normalbeschwörung beschworen, und „Bodenlose Fallgrube“ wird als Kette aktiviert.",
- "ad": "Nein. „Schwarzer Wirbelwind“ wird durch die Beschwörung getriggert, und „Bodenlose Fallgrube“ wird darauf als Kette aktiviert. Bottomless verbannt Shura zuerst, daher kann Whirlwind die ATK von Shura nicht prüfen und wird ohne Wirkung abgehandelt."
+ "a": "No. Black Whirlwind triggers on the Summon and Bottomless Trap Hole is chained to it. Bottomless banishes Shura first, so Whirlwind cannot check Shura's ATK and resolves without effect."
 },
 {
  "i": "i4c6",
@@ -54382,10 +52639,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Plasma activates to equip a monster and I chain Bottomless Trap Hole, does the equipped monster still leave the field?",
  "s": "Destiny HERO - Plasma is Summoned and activates its effect to equip an opponent's monster, and Bottomless Trap Hole is chained.",
- "a": "Yes. Plasma's effect still resolves; since Plasma is gone, the targeted monster is sent to the GY instead of being equipped (Plasma ruling).",
- "qd": "Wenn Plasma aktiviert wird, um ein Monster auszurüsten, und ich „Bodenlose Fallgrube“ als Kette aktiviere, verlässt das ausgerüstete Monster trotzdem das Spielfeld?",
- "sd": "„Schicksals-HELD - Plasma“ wird beschworen und aktiviert seinen Effekt, um ein Monster des Gegners auszurüsten, und „Bodenlose Fallgrube“ wird als Kette aktiviert.",
- "ad": "Ja. Der Effekt von Plasma wird trotzdem abgehandelt; da Plasma weg ist, wird das als Ziel gewählte Monster auf den Friedhof gelegt, statt ausgerüstet zu werden (Ruling zu Plasma)."
+ "a": "Yes. Plasma's effect still resolves; since Plasma is gone, the targeted monster is sent to the GY instead of being equipped (Plasma ruling)."
 },
 {
  "i": "i4c7",
@@ -54393,10 +52647,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I use Pulling the Rug on Caius Summoned by Ultimate Offering?",
  "s": "Caius is Summoned by Ultimate Offering and its effect activates.",
- "a": "Yes. Pulling the Rug can be chained to Caius's on-summon effect, regardless of whether the Summon was at Chain Link 1 or higher.",
- "qd": "Kann ich „Boden unter den Füßen wegziehen“ auf Caius verwenden, der durch „Letztes Angebot“ beschworen wurde?",
- "sd": "Caius wird durch „Letztes Angebot“ beschworen, und sein Effekt wird aktiviert.",
- "ad": "Ja. „Boden unter den Füßen wegziehen“ kann als Kette auf den Beschwörungseffekt von Caius aktiviert werden, unabhängig davon, ob die Beschwörung als Glied 1 oder höher erfolgte."
+ "a": "Yes. Pulling the Rug can be chained to Caius's on-summon effect, regardless of whether the Summon was at Chain Link 1 or higher."
 },
 {
  "i": "i4c9",
@@ -54404,10 +52655,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Heavy Storm is Chain Link 1 and Starlight Road is Chain Link 2, can Torrential Tribute respond to Stardust's Summon?",
  "s": "Starlight Road Special Summons Stardust Dragon as Chain Link 2.",
- "a": "No. Summons that occur at Chain Link 2 or higher do not create a summon response window, so Torrential Tribute cannot be activated.",
- "qd": "Wenn „Schwerer Sturm“ Glied 1 und „Straße zum Sternenlicht“ Glied 2 ist, kann „Reißender Tribut“ auf die Beschwörung von Stardust antworten?",
- "sd": "„Straße zum Sternenlicht“ beschwört „Sternenstaubdrache“ als Glied 2 als Spezialbeschwörung.",
- "ad": "Nein. Beschwörungen als Glied 2 oder höher erzeugen kein Antwortfenster der Beschwörung, daher kann „Reißender Tribut“ nicht aktiviert werden."
+ "a": "No. Summons that occur at Chain Link 2 or higher do not create a summon response window, so Torrential Tribute cannot be activated."
 },
 {
  "i": "i4ca",
@@ -54415,10 +52663,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Goyo Guardian Special Summon Stardust Dragon that was Summoned by Starlight Road?",
  "s": "Stardust Dragon was Special Summoned by Starlight Road and then destroyed by battle by Goyo Guardian.",
- "a": "No. Stardust was not properly Synchro Summoned, so it cannot be Special Summoned by Goyo Guardian.",
- "qd": "Kann „Goyowächter“ einen „Sternenstaubdrache“ als Spezialbeschwörung beschwören, der durch „Straße zum Sternenlicht“ beschworen wurde?",
- "sd": "„Sternenstaubdrache“ wurde durch „Straße zum Sternenlicht“ als Spezialbeschwörung beschworen und dann von „Goyowächter“ durch Kampf zerstört.",
- "ad": "Nein. Stardust wurde nicht ordnungsgemäß als Synchrobeschwörung beschworen, daher kann er nicht durch „Goyowächter“ als Spezialbeschwörung beschworen werden."
+ "a": "No. Stardust was not properly Synchro Summoned, so it cannot be Special Summoned by Goyo Guardian."
 },
 {
  "i": "i4cb",
@@ -54426,10 +52671,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Hero Blast before my opponent makes any play in Main Phase 1?",
  "s": "It is your opponent's Main Phase 1 after Treeborn Frog has returned in the Standby Phase.",
- "a": "No. In an open game state, the turn player has priority to act first. You can only activate Hero Blast after they pass priority or take an action that opens a response window.",
- "qd": "Kann ich „Heldenexplosion“ aktivieren, bevor mein Gegner in Main Phase 1 etwas spielt?",
- "sd": "Es ist die Main Phase 1 deines Gegners, nachdem „Baumfrosch“ in der Standby Phase zurückgekehrt ist.",
- "ad": "Nein. In einem offenen Spielzustand hat der Spieler am Zug Priorität, zuerst zu handeln. Du kannst „Heldenexplosion“ erst aktivieren, nachdem er die Priorität abgegeben oder eine Aktion durchgeführt hat, die ein Antwortfenster öffnet."
+ "a": "No. In an open game state, the turn player has priority to act first. You can only activate Hero Blast after they pass priority or take an action that opens a response window."
 },
 {
  "i": "i4cd",
@@ -54437,10 +52679,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Book of Moon the attacking monster and the battle does not reach damage calculation, can the Gladiator Beast still tag out?",
  "s": "A Gladiator Beast is attacked, and Book of Moon is activated to stop the battle before damage calculation.",
- "a": "No. Gladiator Beast effects require the battle to reach damage calculation. If the battle is stopped early, it cannot tag out.",
- "qd": "Wenn ich „Buch des Mondes“ auf das angreifende Monster spiele und der Kampf die Schadensberechnung nicht erreicht, kann das Gladiator Beast trotzdem ausgewechselt werden?",
- "sd": "Ein Gladiator Beast wird angegriffen, und „Buch des Mondes“ wird aktiviert, um den Kampf vor der Schadensberechnung zu stoppen.",
- "ad": "Nein. Gladiator-Beast-Effekte verlangen, dass der Kampf die Schadensberechnung erreicht. Wird der Kampf vorher gestoppt, kann es nicht ausgewechselt werden."
+ "a": "No. Gladiator Beast effects require the battle to reach damage calculation. If the battle is stopped early, it cannot tag out."
 },
 {
  "i": "i4ce",
@@ -54448,10 +52687,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Blizzard is Chain Link 1, Whirlwind Chain Link 2, and Dust Tornado Chain Link 3, can I Bottomless the Blizzard Summon?",
  "s": "Blizzard is Normal Summoned and its effect starts a chain with Whirlwind and Dust Tornado added.",
- "a": "Yes. Because Blizzard is Chain Link 1, the last thing to happen after the chain resolves is the Special Summon, so Bottomless Trap Hole can be used.",
- "qd": "Wenn Blizzard Glied 1, Whirlwind Glied 2 und „Staubtornado“ Glied 3 ist, kann ich Bottomless auf die Beschwörung durch Blizzard spielen?",
- "sd": "Blizzard wird als Normalbeschwörung beschworen, und sein Effekt startet eine Kette, zu der Whirlwind und „Staubtornado“ hinzukommen.",
- "ad": "Ja. Weil Blizzard Glied 1 ist, ist das Letzte, was nach der Abhandlung der Kette passiert, die Spezialbeschwörung, daher kann „Bodenlose Fallgrube“ verwendet werden."
+ "a": "Yes. Because Blizzard is Chain Link 1, the last thing to happen after the chain resolves is the Special Summon, so Bottomless Trap Hole can be used."
 },
 {
  "i": "i4cf",
@@ -54459,10 +52695,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I negate Beast King Barbaros with Fiendish Chain and then send Fiendish Chain with Magic Planter, does Barbaros return to 3000 ATK?",
  "s": "Beast King Barbaros is Summoned without Tributing and Fiendish Chain is later removed by Magic Planter.",
- "a": "Yes, it stays at 3000. While Fiendish Chain negates its effects a no-Tribute Barbaros has 3000 ATK (Barbaros ruling), and it does not go back to 1900 when Fiendish Chain leaves the field.",
- "qd": "Wenn ich „Ungeheuerkönig Barbaros“ mit „Teuflische Kette“ annulliere und dann „Teuflische Kette“ mit „Magischer Pflanzer“ lege, kehrt Barbaros auf 3000 ATK zurück?",
- "sd": "„Ungeheuerkönig Barbaros“ wird ohne Tribut beschworen, und „Teuflische Kette“ wird später durch „Magischer Pflanzer“ entfernt.",
- "ad": "Ja, er bleibt bei 3000. Solange „Teuflische Kette“ seine Effekte annulliert, hat ein ohne Tribut beschworener Barbaros 3000 ATK (Ruling zu Barbaros), und er fällt nicht auf 1900 zurück, wenn „Teuflische Kette“ das Spielfeld verlässt."
+ "a": "Yes, it stays at 3000. While Fiendish Chain negates its effects a no-Tribute Barbaros has 3000 ATK (Barbaros ruling), and it does not go back to 1900 when Fiendish Chain leaves the field."
 },
 {
  "i": "i4cg",
@@ -54470,10 +52703,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Drill Warrior activates its banish effect and I chain Book of Moon, does the effect still banish it?",
  "s": "Drill Warrior activates its effect to banish itself in Main Phase 1, and Book of Moon is chained.",
- "a": "Yes. The effect resolves and Drill Warrior is banished even if it is Booked in the chain.",
- "qd": "Wenn „Bohrkrieger“ seinen Verbannungseffekt aktiviert und ich „Buch des Mondes“ als Kette aktiviere, verbannt der Effekt ihn trotzdem?",
- "sd": "„Bohrkrieger“ aktiviert in Main Phase 1 seinen Effekt, sich selbst zu verbannen, und „Buch des Mondes“ wird als Kette aktiviert.",
- "ad": "Ja. Der Effekt wird abgehandelt, und „Bohrkrieger“ wird verbannt, selbst wenn er in der Kette von „Buch des Mondes“ getroffen wird."
+ "a": "Yes. The effect resolves and Drill Warrior is banished even if it is Booked in the chain."
 },
 {
  "i": "i4ch",
@@ -54481,10 +52711,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I plan to Special Summon Quickdraw Synchron but Hand Destruction makes me discard my only other monsters, can I still Summon it?",
  "s": "Quickdraw Synchron is in hand and Hand Destruction resolves, leaving you with no other monsters to discard.",
- "a": "No. Quickdraw Synchron's effect requires another monster in hand to discard. If you have none, its effect cannot be activated.",
- "qd": "Wenn ich „Schnellziehsynchron“ als Spezialbeschwörung beschwören will, aber „Handzerstörung“ mich meine einzigen anderen Monster abwerfen lässt, kann ich es trotzdem beschwören?",
- "sd": "„Schnellziehsynchron“ ist in der Hand, und „Handzerstörung“ wird abgehandelt, sodass du keine anderen Monster zum Abwerfen hast.",
- "ad": "Nein. Der Effekt von „Schnellziehsynchron“ verlangt ein anderes Monster in der Hand zum Abwerfen. Hast du keines, kann sein Effekt nicht aktiviert werden."
+ "a": "No. Quickdraw Synchron's effect requires another monster in hand to discard. If you have none, its effect cannot be activated."
 },
 {
  "i": "i4ci",
@@ -54492,10 +52719,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Book of Moon is chained to Drill Warrior's banish effect, will it still return in the next Standby Phase?",
  "s": "Drill Warrior activates its effect, and Book of Moon is chained to it.",
- "a": "Yes. It will still be banished by its effect and will return in the next Standby Phase as usual.",
- "qd": "Wenn „Buch des Mondes“ als Kette auf den Verbannungseffekt von „Bohrkrieger“ aktiviert wird, kehrt er trotzdem in der nächsten Standby Phase zurück?",
- "sd": "„Bohrkrieger“ aktiviert seinen Effekt, und „Buch des Mondes“ wird darauf als Kette aktiviert.",
- "ad": "Ja. Er wird trotzdem durch seinen Effekt verbannt und kehrt wie üblich in der nächsten Standby Phase zurück."
+ "a": "Yes. It will still be banished by its effect and will return in the next Standby Phase as usual."
 },
 {
  "i": "i4cj",
@@ -54503,10 +52727,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I tribute Poison Draw Frog as a cost for Substitoad, do I draw a card?",
  "s": "Poison Draw Frog is tributed as the activation cost for Substitoad.",
- "a": "No. Poison Draw Frog is an optional when effect and it misses timing when used as a cost.",
- "qd": "Wenn ich „Giftziehfrosch“ als Kosten für „Ersatzkröte“ als Tribut anbiete, ziehe ich eine Karte?",
- "sd": "„Giftziehfrosch“ wird als Aktivierungskosten für „Ersatzkröte“ als Tribut angeboten.",
- "ad": "Nein. „Giftziehfrosch“ hat einen optionalen „Wenn“-Effekt und verpasst den Zeitpunkt, wenn er als Kosten verwendet wird."
+ "a": "No. Poison Draw Frog is an optional when effect and it misses timing when used as a cost."
 },
 {
  "i": "i4ck",
@@ -54514,10 +52735,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my only monster is destroyed by battle and I take damage in that battle, can I activate Gorz?",
  "s": "Your monster is destroyed by battle and you take battle damage in the same Damage Step.",
- "a": "No. At the time you take damage, you still controlled a monster (until the end of the Damage Step), so Gorz cannot be activated.",
- "qd": "Wenn mein einziges Monster durch Kampf zerstört wird und ich in diesem Kampf Schaden erhalte, kann ich Gorz aktivieren?",
- "sd": "Dein Monster wird durch Kampf zerstört, und du erhältst im selben Damage Step Kampfschaden.",
- "ad": "Nein. Zu dem Zeitpunkt, als du Schaden erhältst, kontrollierst du noch ein Monster (bis zum Ende des Damage Step), daher kann Gorz nicht aktiviert werden."
+ "a": "No. At the time you take damage, you still controlled a monster (until the end of the Damage Step), so Gorz cannot be activated."
 },
 {
  "i": "i4cl",
@@ -54525,10 +52743,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Unifrog target and when does its effect activate?",
  "s": "Unifrog attacks directly and you want to use its effect.",
- "a": "Yes, it targets. It activates after damage calculation (substep 5 of the Damage Step) and requires a successful direct attack.",
- "qd": "Wählt „Einhornfrosch“ ein Ziel, und wann wird sein Effekt aktiviert?",
- "sd": "„Einhornfrosch“ greift direkt an, und du willst seinen Effekt verwenden.",
- "ad": "Ja, er wählt ein Ziel. Er wird nach der Schadensberechnung aktiviert (Teilschritt 5 des Damage Step) und verlangt einen erfolgreichen direkten Angriff."
+ "a": "Yes, it targets. It activates after damage calculation (substep 5 of the Damage Step) and requires a successful direct attack."
 },
 {
  "i": "i4cm",
@@ -54536,10 +52751,7 @@ window.EDFAQ={
  "t": [],
  "q": "If D.D. Crow banishes one of the 4 Pyros targeted by Royal Firestorm Guards, does Royal Firestorm Guards still draw?",
  "s": "Royal Firestorm Guards is Normal Summoned and targets 4 Pyros in the GY; D.D. Crow is chained to banish one of them.",
- "a": "No. Royal Firestorm Guards must shuffle all 4 targets into the Deck; if one is gone, none are shuffled and no cards are drawn (card ruling).",
- "qd": "Wenn „D.D. Krähe“ einen der 4 Pyro, die „Königliche Feuersturmwache“ als Ziel gewählt hat, verbannt, zieht „Königliche Feuersturmwache“ trotzdem?",
- "sd": "„Königliche Feuersturmwache“ wird als Normalbeschwörung beschworen und wählt 4 Pyro im Friedhof als Ziel; „D.D. Krähe“ wird als Kette aktiviert, um einen davon zu verbannen.",
- "ad": "Nein. „Königliche Feuersturmwache“ muss alle 4 Ziele ins Deck mischen; fehlt eines, wird keines gemischt, und es werden keine Karten gezogen (Karten-Ruling)."
+ "a": "No. Royal Firestorm Guards must shuffle all 4 targets into the Deck; if one is gone, none are shuffled and no cards are drawn (card ruling)."
 },
 {
  "i": "i4cn",
@@ -54547,10 +52759,7 @@ window.EDFAQ={
  "t": ["changing-control"],
  "q": "If I take Phoenixian Cluster Amaryllis with Brain Control and attack, who takes the 800 damage?",
  "s": "You control Phoenixian Cluster Amaryllis due to Brain Control and it is destroyed after it attacks.",
- "a": "Neither player takes damage. A stolen Amaryllis goes to its owner's GY, and its owner did not control it when it was destroyed, so its 'If this card you control is destroyed and sent to the GY' effect does not activate.",
- "qd": "Wenn ich „Phönixianische Büschelamaryllis“ mit „Gehirnkontrolle“ übernehme und angreife, wer erhält die 800 Schaden?",
- "sd": "Du kontrollierst „Phönixianische Büschelamaryllis“ durch „Gehirnkontrolle“, und es wird nach seinem Angriff zerstört.",
- "ad": "Keiner der Spieler erhält Schaden. Eine übernommene Amaryllis kommt auf den Friedhof ihres Besitzers, und ihr Besitzer kontrollierte sie nicht, als sie zerstört wurde, daher wird ihr Effekt „Falls diese Karte, die du kontrollierst, zerstört und auf den Friedhof gelegt wird“ nicht aktiviert."
+ "a": "Neither player takes damage. A stolen Amaryllis goes to its owner's GY, and its owner did not control it when it was destroyed, so its 'If this card you control is destroyed and sent to the GY' effect does not activate."
 },
 {
  "i": "i4co",
@@ -54558,10 +52767,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Trap Dustshoot, can a player write down the opponent's hand?",
  "s": "Trap Dustshoot reveals a hand during a duel.",
- "a": "No. At official Konami events you may not write down cards you saw with Trap Dustshoot or Mind Crush.",
- "qd": "Darf ein Spieler nach „Bodenklappenfalle“ die Hand des Gegners aufschreiben?",
- "sd": "„Bodenklappenfalle“ deckt während eines Duells eine Hand auf.",
- "ad": "Nein. Bei offiziellen Konami-Turnieren darfst du Karten, die du durch „Bodenklappenfalle“ oder „Geisteszersetzung“ gesehen hast, nicht aufschreiben."
+ "a": "No. At official Konami events you may not write down cards you saw with Trap Dustshoot or Mind Crush."
 },
 {
  "i": "i4cp",
@@ -54569,10 +52775,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I discard two copies of Machina Fortress to Special Summon one Machina Fortress from my hand?",
  "s": "You have two Machina Fortress in hand and want to Special Summon one by discarding Machines.",
- "a": "Yes. You can discard Machina Fortress itself plus another Machine to meet the discard requirement and Special Summon it.",
- "qd": "Kann ich zwei Exemplare von „Maschinenwesen Festung“ abwerfen, um eine „Maschinenwesen Festung“ aus meiner Hand als Spezialbeschwörung zu beschwören?",
- "sd": "Du hast zwei „Maschinenwesen Festung“ in der Hand und willst eine als Spezialbeschwörung beschwören, indem du Maschinen abwirfst.",
- "ad": "Ja. Du kannst „Maschinenwesen Festung“ selbst plus eine weitere Maschine abwerfen, um die Abwurfanforderung zu erfüllen und sie als Spezialbeschwörung zu beschwören."
+ "a": "Yes. You can discard Machina Fortress itself plus another Machine to meet the discard requirement and Special Summon it."
 },
 {
  "i": "i4cq",
@@ -54580,10 +52783,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Debris Dragon revives Vortex Trooper and it is destroyed, do you still draw?",
  "s": "Vortex Trooper was Special Summoned by Debris Dragon and is destroyed.",
- "a": "Yes. Debris Dragon only negates the revived monster's effects on the field; it does not banish it. Vortex Trooper's 'If this card is destroyed: Draw 1 card' activates after it has left the field, so you draw.",
- "qd": "Wenn „Trümmerdrache“ „Wirbelkavallerist“ wiederbelebt und dieser zerstört wird, ziehst du trotzdem?",
- "sd": "„Wirbelkavallerist“ wurde durch „Trümmerdrache“ als Spezialbeschwörung beschworen und wird zerstört.",
- "ad": "Ja. „Trümmerdrache“ annulliert die Effekte des wiederbelebten Monsters nur auf dem Spielfeld; er verbannt es nicht. Das „Falls diese Karte zerstört wird: Ziehe 1 Karte“ von „Wirbelkavallerist“ wird aktiviert, nachdem er das Spielfeld verlassen hat, daher ziehst du."
+ "a": "Yes. Debris Dragon only negates the revived monster's effects on the field; it does not banish it. Vortex Trooper's 'If this card is destroyed: Draw 1 card' activates after it has left the field, so you draw."
 },
 {
  "i": "i4cr",
@@ -54591,10 +52791,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Light and Darkness Dragon negate a Continuous Spell that is already face-up on the field?",
  "s": "Valhalla, Hall of the Fallen is already face-up when Light and Darkness Dragon is on the field.",
- "a": "No. Light and Darkness Dragon only negates activations, not effects of Spell/Traps that are already face-up.",
- "qd": "Kann „Drache des Lichts und der Finsternis“ einen Permanenten Zauber annullieren, der bereits offen auf dem Spielfeld liegt?",
- "sd": "„Walhalla, Halle der Gefallenen“ liegt bereits offen, während „Drache des Lichts und der Finsternis“ auf dem Spielfeld liegt.",
- "ad": "Nein. „Drache des Lichts und der Finsternis“ annulliert nur Aktivierungen, nicht die Effekte von Zauber-/Fallenkarten, die bereits offen liegen."
+ "a": "No. Light and Darkness Dragon only negates activations, not effects of Spell/Traps that are already face-up."
 },
 {
  "i": "i4cs",
@@ -54602,10 +52799,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can an Evil HERO summoned by Dark Calling be targeted by Book of Moon?",
  "s": "Evil HERO Dark Gaia is Summoned by Dark Calling and an opponent activates Book of Moon.",
- "a": "Yes. Dark Calling does not grant targeting protection; only Dark Fusion does.",
- "qd": "Kann ein durch „Finsterer Zauberruf“ beschworener Evil HERO von „Buch des Mondes“ als Ziel gewählt werden?",
- "sd": "„Böser HELD Dark Gaia“ wird durch „Finsterer Zauberruf“ beschworen, und ein Gegner aktiviert „Buch des Mondes“.",
- "ad": "Ja. „Finsterer Zauberruf“ gewährt keinen Schutz davor, als Ziel gewählt zu werden; das tut nur „Finstere Fusion“."
+ "a": "Yes. Dark Calling does not grant targeting protection; only Dark Fusion does."
 },
 {
  "i": "i4ct",
@@ -54613,10 +52807,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you activate Vortex Trooper's Normal Summon effect with only 1 card in hand?",
  "s": "Vortex Trooper is Normal Summoned while you have only 1 card in hand.",
- "a": "No. Vortex Trooper's effect shuffles 2 cards from your hand into the Deck, then draws 2, so you need 2 cards in hand to activate it.",
- "qd": "Kann man den Normalbeschwörungseffekt von „Wirbelkavallerist“ mit nur 1 Karte in der Hand aktivieren?",
- "sd": "„Wirbelkavallerist“ wird als Normalbeschwörung beschworen, während du nur 1 Karte in der Hand hast.",
- "ad": "Nein. Der Effekt von „Wirbelkavallerist“ mischt 2 Karten aus deiner Hand ins Deck und zieht dann 2, daher brauchst du 2 Karten in der Hand, um ihn zu aktivieren."
+ "a": "No. Vortex Trooper's effect shuffles 2 cards from your hand into the Deck, then draws 2, so you need 2 cards in hand to activate it."
 },
 {
  "i": "i4cu",
@@ -54624,10 +52815,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Jinzo leaves the field and Call of the Haunted is later returned to the hand, what happens to the summoned monster?",
  "s": "Call of the Haunted is active under Jinzo, then Jinzo leaves the field, and later Giant Trunade returns Call of the Haunted to the hand.",
- "a": "Once Jinzo leaves, Call of the Haunted applies again. If Call of the Haunted leaves the field afterward, the monster it Summoned is destroyed.",
- "qd": "Wenn Jinzo das Spielfeld verlässt und „Ruf der Gejagten“ später auf die Hand zurückgegeben wird, was passiert mit dem beschworenen Monster?",
- "sd": "„Ruf der Gejagten“ ist unter Jinzo aktiv, dann verlässt Jinzo das Spielfeld, und später gibt „Riesen-Trunade“ „Ruf der Gejagten“ auf die Hand zurück.",
- "ad": "Sobald Jinzo weg ist, wird „Ruf der Gejagten“ wieder angewendet. Verlässt „Ruf der Gejagten“ danach das Spielfeld, wird das Monster zerstört, das es beschworen hat."
+ "a": "Once Jinzo leaves, Call of the Haunted applies again. If Call of the Haunted leaves the field afterward, the monster it Summoned is destroyed."
 },
 {
  "i": "i4cv",
@@ -54635,10 +52823,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "If Cyber Valley banishes Fortune Lady Light with its second effect, can Fortune Lady Light's effect activate?",
  "s": "Cyber Valley's second effect targets itself and Fortune Lady Light; both are banished, then you draw 2.",
- "a": "No. Cyber Valley banishes both monsters, then draws 2, so the draw is the last thing to happen and Fortune Lady Light's optional 'when' effect misses the timing.",
- "qd": "Wenn „Cybertal“ mit seinem zweiten Effekt „Schicksalsdame Licht“ verbannt, kann der Effekt von „Schicksalsdame Licht“ aktiviert werden?",
- "sd": "Der zweite Effekt von „Cybertal“ wählt sich selbst und „Schicksalsdame Licht“ als Ziel; beide werden verbannt, dann ziehst du 2.",
- "ad": "Nein. „Cybertal“ verbannt beide Monster und zieht dann 2, daher ist das Ziehen das Letzte, was passiert, und der optionale „Wenn“-Effekt von „Schicksalsdame Licht“ verpasst den Zeitpunkt."
+ "a": "No. Cyber Valley banishes both monsters, then draws 2, so the draw is the last thing to happen and Fortune Lady Light's optional 'when' effect misses the timing."
 },
 {
  "i": "i4cw",
@@ -54646,10 +52831,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Reinforcement of the Army if I have no Warrior monsters in my Deck?",
  "s": "Reinforcement of the Army is in hand but there are no valid targets in the Deck.",
- "a": "No. A card cannot be activated if its effect could not do anything; with no Warrior in your Deck, Reinforcement of the Army has nothing to add.",
- "qd": "Kann ich „Verstärkung für die Armee“ aktivieren, wenn ich keine Krieger-Monster in meinem Deck habe?",
- "sd": "„Verstärkung für die Armee“ ist in der Hand, aber es gibt keine gültigen Ziele im Deck.",
- "ad": "Nein. Eine Karte kann nicht aktiviert werden, wenn ihr Effekt nichts bewirken könnte; ohne Krieger in deinem Deck hat „Verstärkung für die Armee“ nichts hinzuzufügen."
+ "a": "No. A card cannot be activated if its effect could not do anything; with no Warrior in your Deck, Reinforcement of the Army has nothing to add."
 },
 {
  "i": "i4cy",
@@ -54657,10 +52839,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Catastor attacks a face-down D.D. Warrior Lady, does Catastor's effect activate?",
  "s": "Catastor attacks a face-down monster during the Battle Phase.",
- "a": "No. Catastor's effect is checked at the start of the Damage Step, before the Set monster is flipped face-up, so it does not activate against a Set monster (Catastor ruling). Separately, D.D. Warrior Lady's effect is negated under Light-Imprisoning Mirror.",
- "qd": "Wenn Catastor eine verdeckte „D.D. Kriegerin“ angreift, wird der Effekt von Catastor aktiviert?",
- "sd": "Catastor greift während der Battle Phase ein verdecktes Monster an.",
- "ad": "Nein. Der Effekt von Catastor wird zu Beginn des Damage Step geprüft, bevor das gesetzte Monster aufgedeckt wird, daher wird er gegen ein gesetztes Monster nicht aktiviert (Ruling zu Catastor). Unabhängig davon ist der Effekt von „D.D. Kriegerin“ unter „Lichteinsperrender Spiegel“ annulliert."
+ "a": "No. Catastor's effect is checked at the start of the Damage Step, before the Set monster is flipped face-up, so it does not activate against a Set monster (Catastor ruling). Separately, D.D. Warrior Lady's effect is negated under Light-Imprisoning Mirror."
 },
 {
  "i": "i4cz",
@@ -54668,10 +52847,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Summon Dimensional Alchemist and both players pass priority, can I still activate Torrential Tribute?",
  "s": "Dimensional Alchemist is successfully Summoned and both players pass priority in the summon response window.",
- "a": "No. Once both players pass priority, the summon response window closes and you can no longer activate Torrential Tribute for that Summon.",
- "qd": "Wenn ich „Dimensionsalchemist“ beschwöre und beide Spieler die Priorität abgeben, kann ich dann noch „Reißender Tribut“ aktivieren?",
- "sd": "„Dimensionsalchemist“ wird erfolgreich beschworen, und beide Spieler geben im Antwortfenster der Beschwörung die Priorität ab.",
- "ad": "Nein. Sobald beide Spieler die Priorität abgeben, schließt sich das Antwortfenster der Beschwörung, und du kannst „Reißender Tribut“ für diese Beschwörung nicht mehr aktivieren."
+ "a": "No. Once both players pass priority, the summon response window closes and you can no longer activate Torrential Tribute for that Summon."
 },
 {
  "i": "i4d0",
@@ -54679,10 +52855,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can a Gladiator Beast shuffle itself back if there is no monster in the Deck it can Special Summon?",
  "s": "A Gladiator Beast has battled and would tag out, but there are no valid targets left in the Deck.",
- "a": "No. If it cannot Special Summon a valid Gladiator Beast, it cannot activate the tag-out effect.",
- "qd": "Kann ein Gladiator Beast sich selbst zurückmischen, wenn im Deck kein Monster ist, das es als Spezialbeschwörung beschwören kann?",
- "sd": "Ein Gladiator Beast hat gekämpft und würde ausgewechselt, aber es sind keine gültigen Ziele mehr im Deck.",
- "ad": "Nein. Kann es kein gültiges Gladiator Beast als Spezialbeschwörung beschwören, kann es den Auswechsel-Effekt nicht aktivieren."
+ "a": "No. If it cannot Special Summon a valid Gladiator Beast, it cannot activate the tag-out effect."
 },
 {
  "i": "i4d1",
@@ -54690,10 +52863,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I Synchro Summon Trident Dragion using Debris Dragon, Dandylion, and tokens?",
  "s": "You control Debris Dragon, Dandylion, and multiple tokens and want to Summon Trident Dragion.",
- "a": "No. Trident Dragion requires Dragon-Type non-Tuners, so Dandylion and tokens cannot be used.",
- "qd": "Kann ich „Dreiköpfiger Drache“ mit „Trümmerdrache“, „Löwenzahn-Löwe“ und Spielmarken als Synchrobeschwörung beschwören?",
- "sd": "Du kontrollierst „Trümmerdrache“, „Löwenzahn-Löwe“ und mehrere Spielmarken und willst „Dreiköpfiger Drache“ beschwören.",
- "ad": "Nein. „Dreiköpfiger Drache“ verlangt Nicht-Empfänger vom Typ Drache, daher können „Löwenzahn-Löwe“ und Spielmarken nicht verwendet werden."
+ "a": "No. Trident Dragion requires Dragon-Type non-Tuners, so Dandylion and tokens cannot be used."
 },
 {
  "i": "i4d2",
@@ -54701,10 +52871,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Synchro Summon Brionac using The White Stone of Legend, does Stone's mandatory effect stop Brionac from using priority?",
  "s": "The White Stone of Legend is sent to the GY as Synchro Material for Brionac.",
- "a": "Yes. The White Stone's mandatory trigger activates first, so there is a chain to resolve before Brionac can use an ignition effect.",
- "qd": "Wenn ich Brionac mit „Der weiße Stein der Legende“ als Synchrobeschwörung beschwöre, hindert der verpflichtende Effekt des Steins Brionac daran, die Priorität zu nutzen?",
- "sd": "„Der weiße Stein der Legende“ wird als Synchromaterial für Brionac auf den Friedhof gelegt.",
- "ad": "Ja. Der verpflichtende Trigger von The White Stone wird zuerst aktiviert, daher muss eine Kette abgehandelt werden, bevor Brionac einen Aktivierungseffekt verwenden kann."
+ "a": "Yes. The White Stone's mandatory trigger activates first, so there is a chain to resolve before Brionac can use an ignition effect."
 },
 {
  "i": "i4d3",
@@ -54712,10 +52879,7 @@ window.EDFAQ={
  "t": [],
  "q": "If D.D. Warrior Lady attacks Revived King Ha Des and is destroyed, does her effect resolve?",
  "s": "D.D. Warrior Lady battles and is destroyed by Revived King Ha Des.",
- "a": "No. Revived King Ha Des negates the effects of monsters it destroys by battle, so her effect is negated.",
- "qd": "Wenn „D.D. Kriegerin“ „Auferstandener König Ha Des“ angreift und zerstört wird, wird ihr Effekt abgehandelt?",
- "sd": "„D.D. Kriegerin“ kämpft und wird durch „Auferstandener König Ha Des“ zerstört.",
- "ad": "Nein. „Auferstandener König Ha Des“ annulliert die Effekte von Monstern, die er durch Kampf zerstört, daher ist ihr Effekt annulliert."
+ "a": "No. Revived King Ha Des negates the effects of monsters it destroys by battle, so her effect is negated."
 },
 {
  "i": "i4d4",
@@ -54723,10 +52887,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I take control of Goyo Guardian and it destroys my opponent's monster by battle, can I Special Summon that monster?",
  "s": "Goyo Guardian is under your control due to Brain Control and destroys an opponent's monster by battle.",
- "a": "Yes. Goyo Guardian can Special Summon the destroyed monster to your side because it destroyed an opponent's monster while you controlled it.",
- "qd": "Wenn ich die Kontrolle über „Goyowächter“ übernehme und er das Monster meines Gegners durch Kampf zerstört, kann ich dieses Monster als Spezialbeschwörung beschwören?",
- "sd": "„Goyowächter“ ist durch „Gehirnkontrolle“ unter deiner Kontrolle und zerstört ein Monster des Gegners durch Kampf.",
- "ad": "Ja. „Goyowächter“ kann das zerstörte Monster auf deine Seite als Spezialbeschwörung beschwören, weil er ein Monster des Gegners zerstört hat, während du ihn kontrolliert hast."
+ "a": "Yes. Goyo Guardian can Special Summon the destroyed monster to your side because it destroyed an opponent's monster while you controlled it."
 },
 {
  "i": "i4d6",
@@ -54734,10 +52895,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Mobius targets Geartown and Return from the Different Dimension is chained, does Geartown still trigger?",
  "s": "Mobius the Frost Monarch targets a set Geartown and a set Return from the Different Dimension, and Return is chained.",
- "a": "Yes. Geartown is destroyed by Mobius on resolution, and its effect triggers after the chain resolves.",
- "qd": "Wenn Mobius „Antriebsstadt“ als Ziel wählt und „Rückkehr aus der anderen Dimension“ als Kette aktiviert wird, wird „Antriebsstadt“ trotzdem getriggert?",
- "sd": "„Möbius der Frostmonarch“ wählt ein gesetztes „Antriebsstadt“ und ein gesetztes „Rückkehr aus der anderen Dimension“ als Ziel, und Return wird als Kette aktiviert.",
- "ad": "Ja. „Antriebsstadt“ wird bei der Abhandlung durch Mobius zerstört, und sein Effekt wird getriggert, nachdem die Kette abgehandelt ist."
+ "a": "Yes. Geartown is destroyed by Mobius on resolution, and its effect triggers after the chain resolves."
 },
 {
  "i": "i4d7",
@@ -54745,10 +52903,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dandylion is used as Ritual Material, do the tokens appear before or after the Ritual Summon?",
  "s": "Dandylion is sent to the GY during the resolution of a Ritual Spell.",
- "a": "The Ritual Summon happens first during the resolution. Dandylion then triggers and creates tokens in the summon response window after the Ritual Monster is on the field.",
- "qd": "Wenn „Löwenzahn-Löwe“ als Ritualmaterial verwendet wird, erscheinen die Spielmarken vor oder nach der Ritualbeschwörung?",
- "sd": "„Löwenzahn-Löwe“ wird während der Abhandlung eines Ritualzaubers auf den Friedhof gelegt.",
- "ad": "Die Ritualbeschwörung erfolgt zuerst während der Abhandlung. „Löwenzahn-Löwe“ wird dann getriggert und erzeugt die Spielmarken im Antwortfenster der Beschwörung, nachdem das Ritualmonster auf dem Spielfeld ist."
+ "a": "The Ritual Summon happens first during the resolution. Dandylion then triggers and creates tokens in the summon response window after the Ritual Monster is on the field."
 },
 {
  "i": "i4d8",
@@ -54756,10 +52911,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Torrential Tribute is Chain Link 1, does Machina Peacekeeper miss timing?",
  "s": "A monster is Summoned and Torrential Tribute is activated as Chain Link 1, destroying Machina Peacekeeper.",
- "a": "No. Because Torrential Tribute is Chain Link 1, the destruction is the last thing to happen, so Peacekeeper can activate.",
- "qd": "Wenn „Reißender Tribut“ Glied 1 ist, verpasst „Maschinenwesen Friedensstifter“ den Zeitpunkt?",
- "sd": "Ein Monster wird beschworen, und „Reißender Tribut“ wird als Glied 1 aktiviert und zerstört „Maschinenwesen Friedensstifter“.",
- "ad": "Nein. Weil „Reißender Tribut“ Glied 1 ist, ist die Zerstörung das Letzte, was passiert, daher kann Peacekeeper aktiviert werden."
+ "a": "No. Because Torrential Tribute is Chain Link 1, the destruction is the last thing to happen, so Peacekeeper can activate."
 },
 {
  "i": "i4d9",
@@ -54767,10 +52919,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ryko is destroyed by Revived King Ha Des, does Ryko's effect resolve?",
  "s": "Ryko is flipped and destroyed by battle with Revived King Ha Des.",
- "a": "No. Revived King Ha Des negates the effects of monsters it destroys by battle, so Ryko's effect is negated.",
- "qd": "Wenn Ryko durch „Auferstandener König Ha Des“ zerstört wird, wird der Effekt von Ryko abgehandelt?",
- "sd": "Ryko wird aufgedeckt und im Kampf durch „Auferstandener König Ha Des“ zerstört.",
- "ad": "Nein. „Auferstandener König Ha Des“ annulliert die Effekte von Monstern, die er durch Kampf zerstört, daher ist der Effekt von Ryko annulliert."
+ "a": "No. Revived King Ha Des negates the effects of monsters it destroys by battle, so Ryko's effect is negated."
 },
 {
  "i": "i4da",
@@ -54778,10 +52927,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Limiter Removal if I control no Machine monsters?",
  "s": "Limiter Removal is in hand but you control no Machines.",
- "a": "No. It would have no effect, so it cannot be activated.",
- "qd": "Kann ich „Begrenzer-Entferner“ aktivieren, wenn ich keine Maschinen-Monster kontrolliere?",
- "sd": "„Begrenzer-Entferner“ ist in der Hand, aber du kontrollierst keine Maschinen.",
- "ad": "Nein. Es hätte keine Wirkung, daher kann es nicht aktiviert werden."
+ "a": "No. It would have no effect, so it cannot be activated."
 },
 {
  "i": "i4db",
@@ -54789,10 +52935,7 @@ window.EDFAQ={
  "t": ["life-points-costs"],
  "q": "If Phantom of Chaos copies Sky Scourge Norleras, do you still pay 1000 LP to use its effect?",
  "s": "Phantom of Chaos banishes Sky Scourge Norleras from the GY and gains its effect.",
- "a": "Yes. Phantom of Chaos gains Norleras's effect as written, including its cost, so you must pay 1000 LP to activate it.",
- "qd": "Wenn „Phantom des Chaos“ „Himmelsplage Nohrellas“ kopiert, bezahlst du trotzdem 1000 LP, um seinen Effekt zu verwenden?",
- "sd": "„Phantom des Chaos“ verbannt „Himmelsplage Nohrellas“ aus dem Friedhof und erhält seinen Effekt.",
- "ad": "Ja. „Phantom des Chaos“ erhält den Effekt von Norleras so, wie er geschrieben ist, einschließlich seiner Kosten, daher musst du 1000 LP bezahlen, um ihn zu aktivieren."
+ "a": "Yes. Phantom of Chaos gains Norleras's effect as written, including its cost, so you must pay 1000 LP to activate it."
 },
 {
  "i": "i4dc",
@@ -54800,10 +52943,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Substitoad or tribute Vanity's Fiend to Special Summon while Vanity's Fiend is face-up?",
  "s": "Vanity's Fiend is face-up and you want to use Substitoad to Special Summon from the Deck.",
- "a": "No. Vanity's Fiend prevents Special Summons, so Substitoad cannot be activated for a Special Summon while it is face-up.",
- "qd": "Kann ich „Ersatzkröte“ aktivieren oder „Einbildungsunterweltler“ als Tribut anbieten, um als Spezialbeschwörung zu beschwören, während „Einbildungsunterweltler“ offen liegt?",
- "sd": "„Einbildungsunterweltler“ liegt offen, und du willst „Ersatzkröte“ verwenden, um aus dem Deck als Spezialbeschwörung zu beschwören.",
- "ad": "Nein. „Einbildungsunterweltler“ verhindert Spezialbeschwörungen, daher kann „Ersatzkröte“ für eine Spezialbeschwörung nicht aktiviert werden, solange er offen liegt."
+ "a": "No. Vanity's Fiend prevents Special Summons, so Substitoad cannot be activated for a Special Summon while it is face-up."
 },
 {
  "i": "i4dd",
@@ -54811,10 +52951,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Dupe Frog miss timing if it is destroyed by Torrential Tribute?",
  "s": "Torrential Tribute is activated as Chain Link 1 and destroys Dupe Frog.",
- "a": "No. The destruction is the last thing to happen, so Dupe Frog can activate.",
- "qd": "Verpasst „Täuschungsfrosch“ den Zeitpunkt, wenn er durch „Reißender Tribut“ zerstört wird?",
- "sd": "„Reißender Tribut“ wird als Glied 1 aktiviert und zerstört „Täuschungsfrosch“.",
- "ad": "Nein. Die Zerstörung ist das Letzte, was passiert, daher kann „Täuschungsfrosch“ aktiviert werden."
+ "a": "No. The destruction is the last thing to happen, so Dupe Frog can activate."
 },
 {
  "i": "i4de",
@@ -54822,10 +52959,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can My Body as a Shield respond to Royal Oppression negating Lonefire Blossom's effect?",
  "s": "Lonefire Blossom Tributes itself to activate its effect and Royal Oppression is used to negate it.",
- "a": "No. Lonefire Blossom Tributed itself as the cost, so Royal Oppression would not destroy a card on the field. If Lonefire Tributed another Plant instead, My Body as a Shield could be chained to Royal Oppression.",
- "qd": "Kann „Mein Körper als Schutzschild“ darauf antworten, dass „Unterdrückungsherrschaft“ den Effekt von „Einzelfeuerblüte“ annulliert?",
- "sd": "„Einzelfeuerblüte“ bietet sich selbst als Tribut an, um seinen Effekt zu aktivieren, und „Unterdrückungsherrschaft“ wird verwendet, um ihn zu annullieren.",
- "ad": "Nein. „Einzelfeuerblüte“ hat sich selbst als Kosten als Tribut angeboten, daher würde „Unterdrückungsherrschaft“ keine Karte auf dem Spielfeld zerstören. Hätte Lonefire stattdessen eine andere Pflanze als Tribut angeboten, könnte „Mein Körper als Schutzschild“ als Kette auf „Unterdrückungsherrschaft“ aktiviert werden."
+ "a": "No. Lonefire Blossom Tributed itself as the cost, so Royal Oppression would not destroy a card on the field. If Lonefire Tributed another Plant instead, My Body as a Shield could be chained to Royal Oppression."
 },
 {
  "i": "i4df",
@@ -54833,10 +52967,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Bottomless Trap Hole be used on the Summon of Jinzo?",
  "s": "Jinzo is Normal Summoned and its effect would negate traps once it is on the field.",
- "a": "No. Traps cannot be activated once Jinzo is successfully Summoned. You must negate the Summon with a card like Solemn Judgment.",
- "qd": "Kann „Bodenlose Fallgrube“ auf die Beschwörung von Jinzo verwendet werden?",
- "sd": "Jinzo wird als Normalbeschwörung beschworen, und sein Effekt würde Fallen annullieren, sobald er auf dem Spielfeld ist.",
- "ad": "Nein. Fallen können nicht aktiviert werden, sobald Jinzo erfolgreich beschworen wurde. Du musst die Beschwörung mit einer Karte wie „Feierliches Urteil“ annullieren."
+ "a": "No. Traps cannot be activated once Jinzo is successfully Summoned. You must negate the Summon with a card like Solemn Judgment."
 },
 {
  "i": "i4dg",
@@ -54844,10 +52975,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Stratos uses its destruction effect, can my opponent wait until targets are chosen to chain a Spell/Trap?",
  "s": "Elemental HERO Stratos activates its effect to destroy Spell/Traps.",
- "a": "No. Stratos does not target on activation. Opponents must chain to the activation before targets are chosen.",
- "qd": "Wenn Stratos seinen Zerstörungseffekt verwendet, kann mein Gegner warten, bis die Ziele gewählt sind, um eine Zauber-/Fallenkarte als Kette zu aktivieren?",
- "sd": "„Elementar-HELD Stratos“ aktiviert seinen Effekt, um Zauber-/Fallenkarten zu zerstören.",
- "ad": "Nein. Stratos wählt bei der Aktivierung keine Ziele. Gegner müssen als Kette auf die Aktivierung antworten, bevor Karten gewählt werden."
+ "a": "No. Stratos does not target on activation. Opponents must chain to the activation before targets are chosen."
 },
 {
  "i": "i4dh",
@@ -54855,10 +52983,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a recruiter and Tragoedia trigger in the same battle, do they form one chain?",
  "s": "A battle causes Tragoedia to trigger and a recruiter to trigger as well.",
- "a": "No. Tragoedia activates in substep 5, while recruiters activate at the end of the Damage Step (substep 7). They resolve in separate chains.",
- "qd": "Wenn ein Beschwörer-Monster und „Tragödia“ im selben Kampf getriggert werden, bilden sie eine Kette?",
- "sd": "Ein Kampf führt dazu, dass „Tragödia“ getriggert wird und ebenso ein Beschwörer-Monster.",
- "ad": "Nein. „Tragödia“ wird im Teilschritt 5 aktiviert, während Beschwörer-Monster am Ende des Damage Step (Teilschritt 7) aktiviert werden. Sie werden in getrennten Ketten abgehandelt."
+ "a": "No. Tragoedia activates in substep 5, while recruiters activate at the end of the Damage Step (substep 7). They resolve in separate chains."
 },
 {
  "i": "i4di",
@@ -54866,10 +52991,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Karma Cut targets a face-up monster and Book of Moon is chained, does Karma Cut still banish it?",
  "s": "Karma Cut targets a face-up monster and Book of Moon is chained to set it.",
- "a": "No. Karma Cut requires a face-up target. If the monster is set face-down, Karma Cut resolves without effect.",
- "qd": "Wenn „Schicksalsschlag“ ein offenes Monster als Ziel wählt und „Buch des Mondes“ als Kette aktiviert wird, verbannt „Schicksalsschlag“ es trotzdem?",
- "sd": "„Schicksalsschlag“ wählt ein offenes Monster als Ziel, und „Buch des Mondes“ wird als Kette aktiviert, um es verdeckt zu drehen.",
- "ad": "Nein. „Schicksalsschlag“ verlangt ein offenes Ziel. Wird das Monster verdeckt gedreht, wird „Schicksalsschlag“ ohne Wirkung abgehandelt."
+ "a": "No. Karma Cut requires a face-up target. If the monster is set face-down, Karma Cut resolves without effect."
 },
 {
  "i": "i4dj",
@@ -54877,10 +52999,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Catastor attacks a face-down recruiter like Giant Rat, does the recruiter still get its effect?",
  "s": "Ally of Justice Catastor attacks a face-down recruiter in battle.",
- "a": "Yes. Catastor's effect does not activate against face-down monsters, so the recruiter is destroyed by battle and can activate its effect.",
- "qd": "Wenn Catastor ein verdecktes Beschwörer-Monster wie „Riesenratte“ angreift, erhält das Beschwörer-Monster trotzdem seinen Effekt?",
- "sd": "„Verbündeter der Gerechtigkeit Catastor“ greift im Kampf ein verdecktes Beschwörer-Monster an.",
- "ad": "Ja. Der Effekt von Catastor wird gegen verdeckte Monster nicht aktiviert, daher wird das Beschwörer-Monster durch Kampf zerstört und kann seinen Effekt aktivieren."
+ "a": "Yes. Catastor's effect does not activate against face-down monsters, so the recruiter is destroyed by battle and can activate its effect."
 },
 {
  "i": "i4dk",
@@ -54888,10 +53007,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Dupe Frog miss timing if it is used as Synchro or Tribute material?",
  "s": "Dupe Frog is sent to the GY as material for a Summon.",
- "a": "Yes. Dupe Frog is an optional when effect, so it misses timing when used as material for another Summon.",
- "qd": "Verpasst „Täuschungsfrosch“ den Zeitpunkt, wenn er als Synchro- oder Tributmaterial verwendet wird?",
- "sd": "„Täuschungsfrosch“ wird als Material für eine Beschwörung auf den Friedhof gelegt.",
- "ad": "Ja. „Täuschungsfrosch“ hat einen optionalen „Wenn“-Effekt, daher verpasst er den Zeitpunkt, wenn er als Material für eine andere Beschwörung verwendet wird."
+ "a": "Yes. Dupe Frog is an optional when effect, so it misses timing when used as material for another Summon."
 },
 {
  "i": "i4dl",
@@ -54899,10 +53015,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Phoenixian Cluster Amaryllis is equipped with Armory Arm and attacks, does Armory Arm inflict damage?",
  "s": "Phoenixian Cluster Amaryllis attacks while equipped with Armory Arm.",
- "a": "No. Amaryllis destroys itself after damage calculation before Armory Arm's effect can trigger, so no burn damage is inflicted.",
- "qd": "Wenn „Phönixianische Büschelamaryllis“ mit „Waffe aus der Waffenkammer“ ausgerüstet ist und angreift, fügt „Waffe aus der Waffenkammer“ Schaden zu?",
- "sd": "„Phönixianische Büschelamaryllis“ greift an, während es mit „Waffe aus der Waffenkammer“ ausgerüstet ist.",
- "ad": "Nein. Amaryllis zerstört sich nach der Schadensberechnung selbst, bevor der Effekt von „Waffe aus der Waffenkammer“ getriggert werden kann, daher wird kein Schaden zugefügt."
+ "a": "No. Amaryllis destroys itself after damage calculation before Armory Arm's effect can trigger, so no burn damage is inflicted."
 },
 {
  "i": "i4dm",
@@ -54910,10 +53023,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Decree is destroyed and there is no response, can I activate traps immediately afterward?",
  "s": "Royal Decree is removed from the field by a card like Mystical Space Typhoon.",
- "a": "Yes. After the chain resolves and the game state is open, the turn player has priority to activate traps.",
- "qd": "Wenn „Königlicher Erlass“ zerstört wird und niemand antwortet, kann ich direkt danach Fallen aktivieren?",
- "sd": "„Königlicher Erlass“ wird durch eine Karte wie „Mystischer Raum-Taifun“ vom Spielfeld entfernt.",
- "ad": "Ja. Nachdem die Kette abgehandelt ist und der Spielzustand offen ist, hat der Spieler am Zug Priorität, Fallen zu aktivieren."
+ "a": "Yes. After the chain resolves and the game state is open, the turn player has priority to activate traps."
 },
 {
  "i": "i4dn",
@@ -54921,10 +53031,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I target 5 cards with Soul Release and my opponent returns 2 of them to hand with Beckoning Light, does Soul Release fizzle?",
  "s": "Soul Release targets 5 cards in the GY and Beckoning Light returns 2 of them to the hand.",
- "a": "Soul Release still resolves and banishes the remaining legal targets.",
- "qd": "Wenn ich mit „Seelenerlöser“ 5 Karten als Ziel wähle und mein Gegner 2 davon mit „Lockendes Licht“ auf die Hand zurückgibt, verpufft „Seelenerlöser“?",
- "sd": "„Seelenerlöser“ wählt 5 Karten im Friedhof als Ziel, und „Lockendes Licht“ gibt 2 davon auf die Hand zurück.",
- "ad": "„Seelenerlöser“ wird trotzdem abgehandelt und verbannt die verbleibenden zulässigen Ziele."
+ "a": "Soul Release still resolves and banishes the remaining legal targets."
 },
 {
  "i": "i4do",
@@ -54932,10 +53039,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do I get to look through my opponent's Deck when Nobleman of Crossout resolves?",
  "s": "Nobleman of Crossout is activated and resolves.",
- "a": "Online, no: on Duelingbook the Deck is not revealed. In real-life play the Deck is briefly shown to verify the copies were banished, and any Deck that is accessed is shuffled afterward.",
- "qd": "Darf ich das Deck meines Gegners durchsehen, wenn „Adliger der Auslöschung“ abgehandelt wird?",
- "sd": "„Adliger der Auslöschung“ wird aktiviert und abgehandelt.",
- "ad": "Online nicht: Auf Duelingbook wird das Deck nicht aufgedeckt. Im echten Spiel wird das Deck kurz gezeigt, um zu bestätigen, dass die Exemplare verbannt wurden, und jedes Deck, auf das zugegriffen wurde, wird danach gemischt."
+ "a": "Online, no: on Duelingbook the Deck is not revealed. In real-life play the Deck is briefly shown to verify the copies were banished, and any Deck that is accessed is shuffled afterward."
 },
 {
  "i": "i4dp",
@@ -54943,10 +53047,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Fiendish Chain be activated while Skill Drain is face-up?",
  "s": "Skill Drain is face-up and you want to activate Fiendish Chain.",
- "a": "Yes. Fiendish Chain can still be activated and will apply its continuous effect.",
- "qd": "Kann „Teuflische Kette“ aktiviert werden, während „Kräfte rauben“ offen liegt?",
- "sd": "„Kräfte rauben“ liegt offen, und du willst „Teuflische Kette“ aktivieren.",
- "ad": "Ja. „Teuflische Kette“ kann trotzdem aktiviert werden und wendet seinen Dauereffekt an."
+ "a": "Yes. Fiendish Chain can still be activated and will apply its continuous effect."
 },
 {
  "i": "i4dq",
@@ -54954,10 +53055,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Shining Angel is destroyed by Iron Chain Dragon, do you mill first or search first?",
  "s": "Shining Angel is destroyed by battle with Iron Chain Dragon.",
- "a": "You mill first from Iron Chain Dragon's effect, then Shining Angel resolves and searches.",
- "qd": "Wenn „Glänzender Elf“ durch „Eisenketten-Drache“ zerstört wird, legst du zuerst ab oder suchst du zuerst?",
- "sd": "„Glänzender Elf“ wird im Kampf durch „Eisenketten-Drache“ zerstört.",
- "ad": "Du legst zuerst durch den Effekt von „Eisenketten-Drache“ ab, dann wird „Glänzender Elf“ abgehandelt und sucht."
+ "a": "You mill first from Iron Chain Dragon's effect, then Shining Angel resolves and searches."
 },
 {
  "i": "i4dr",
@@ -54965,10 +53063,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Bottomless Trap Hole be used on a monster Summoned by a recruiter or by Hero Signal?",
  "s": "A monster is Special Summoned during the Damage Step by a recruiter or Hero Signal.",
- "a": "No. Those Summons occur during the Damage Step, when Bottomless Trap Hole cannot be activated.",
- "qd": "Kann „Bodenlose Fallgrube“ auf ein Monster verwendet werden, das durch ein Beschwörer-Monster oder „Heldensignal“ beschworen wurde?",
- "sd": "Ein Monster wird während des Damage Step durch ein Beschwörer-Monster oder „Heldensignal“ als Spezialbeschwörung beschworen.",
- "ad": "Nein. Diese Beschwörungen erfolgen während des Damage Step, in dem „Bodenlose Fallgrube“ nicht aktiviert werden kann."
+ "a": "No. Those Summons occur during the Damage Step, when Bottomless Trap Hole cannot be activated."
 },
 {
  "i": "i4ds",
@@ -54976,10 +53071,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dimensional Prison is activated on attack declaration and I chain Solemn Judgment, can my opponent activate another Dimensional Prison after the chain resolves?",
  "s": "An attack is declared and a chain is built with Dimensional Prison and Solemn Judgment.",
- "a": "No. Only one chain can be built in the attack declaration window. After it resolves, that window has closed.",
- "qd": "Wenn „Dimensionsgefängnis“ bei der Angriffsdeklaration aktiviert wird und ich „Feierliches Urteil“ als Kette aktiviere, kann mein Gegner nach der Abhandlung der Kette ein weiteres „Dimensionsgefängnis“ aktivieren?",
- "sd": "Ein Angriff wird deklariert, und eine Kette mit „Dimensionsgefängnis“ und „Feierliches Urteil“ wird gebildet.",
- "ad": "Nein. Im Fenster der Angriffsdeklaration kann nur eine Kette gebildet werden. Nachdem sie abgehandelt ist, ist dieses Fenster geschlossen."
+ "a": "No. Only one chain can be built in the attack declaration window. After it resolves, that window has closed."
 },
 {
  "i": "i4dt",
@@ -54987,10 +53079,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon negates Scrap-Iron Scarecrow's activation, does Scrap-Iron Scarecrow go to the GY?",
  "s": "Scrap-Iron Scarecrow is activated against an attack and Light and Darkness Dragon negates the activation.",
- "a": "Yes. Its activation is negated, so Scrap-Iron Scarecrow's effect never sets it face-down again, and it is sent to the GY like any negated Trap.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ die Aktivierung von „Eisenschrott-Vogelscheuche“ annulliert, kommt „Eisenschrott-Vogelscheuche“ auf den Friedhof?",
- "sd": "„Eisenschrott-Vogelscheuche“ wird gegen einen Angriff aktiviert, und „Drache des Lichts und der Finsternis“ annulliert die Aktivierung.",
- "ad": "Ja. Seine Aktivierung wird annulliert, daher setzt der Effekt von „Eisenschrott-Vogelscheuche“ es nie wieder verdeckt, und es wird wie jede annullierte Falle auf den Friedhof gelegt."
+ "a": "Yes. Its activation is negated, so Scrap-Iron Scarecrow's effect never sets it face-down again, and it is sent to the GY like any negated Trap."
 },
 {
  "i": "i4du",
@@ -54998,10 +53087,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon is destroyed while Koa'ki Meiru Drago is face-up, can it still target a LIGHT or DARK monster to Summon?",
  "s": "Light and Darkness Dragon is destroyed and its effect activates while Koa'ki Meiru Drago is on the field.",
- "a": "Yes. The effect is mandatory and you can choose a LIGHT or DARK target in the GY. If Drago is destroyed by the effect, its restriction no longer applies at resolution.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ zerstört wird, während „Drache von Koa'ki Meiru“ offen liegt, kann er trotzdem ein LICHT- oder FINSTERNIS-Monster zur Beschwörung als Ziel wählen?",
- "sd": "„Drache des Lichts und der Finsternis“ wird zerstört, und sein Effekt wird aktiviert, während „Drache von Koa'ki Meiru“ auf dem Spielfeld liegt.",
- "ad": "Ja. Der Effekt ist verpflichtend, und du kannst ein LICHT- oder FINSTERNIS-Ziel im Friedhof wählen. Wird Drago durch den Effekt zerstört, gilt seine Einschränkung bei der Abhandlung nicht mehr."
+ "a": "Yes. The effect is mandatory and you can choose a LIGHT or DARK target in the GY. If Drago is destroyed by the effect, its restriction no longer applies at resolution."
 },
 {
  "i": "i4dv",
@@ -55009,10 +53095,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Oppression negates Light and Darkness Dragon's effect, does it still destroy the field?",
  "s": "Light and Darkness Dragon's destruction-and-Summon effect is activated and Royal Oppression is chained.",
- "a": "No. Royal Oppression negates Light and Darkness Dragon's effect, so neither the destruction nor the Special Summon happens.",
- "qd": "Wenn „Unterdrückungsherrschaft“ den Effekt von „Drache des Lichts und der Finsternis“ annulliert, zerstört er trotzdem das Spielfeld?",
- "sd": "Der Zerstörungs- und Beschwörungseffekt von „Drache des Lichts und der Finsternis“ wird aktiviert, und „Unterdrückungsherrschaft“ wird als Kette aktiviert.",
- "ad": "Nein. „Unterdrückungsherrschaft“ annulliert den Effekt von „Drache des Lichts und der Finsternis“, daher finden weder die Zerstörung noch die Spezialbeschwörung statt."
+ "a": "No. Royal Oppression negates Light and Darkness Dragon's effect, so neither the destruction nor the Special Summon happens."
 },
 {
  "i": "i4dw",
@@ -55020,10 +53103,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Drill Warrior returns from its own effect in the Standby Phase, can Bottomless Trap Hole be used?",
  "s": "Drill Warrior Special Summons itself from banished and then adds a card from the GY.",
- "a": "No. The last thing to happen is the add to hand, so Bottomless Trap Hole misses timing. Compulsory Evacuation Device can still be used later in the open game state.",
- "qd": "Wenn „Bohrkrieger“ in der Standby Phase durch seinen eigenen Effekt zurückkehrt, kann „Bodenlose Fallgrube“ verwendet werden?",
- "sd": "„Bohrkrieger“ beschwört sich selbst aus dem Verbannt-Bereich als Spezialbeschwörung und fügt dann eine Karte aus dem Friedhof hinzu.",
- "ad": "Nein. Das Letzte, was passiert, ist das Hinzufügen zur Hand, daher verpasst „Bodenlose Fallgrube“ den Zeitpunkt. „Zwangsevakuierungsgerät“ kann später im offenen Spielzustand trotzdem verwendet werden."
+ "a": "No. The last thing to happen is the add to hand, so Bottomless Trap Hole misses timing. Compulsory Evacuation Device can still be used later in the open game state."
 },
 {
  "i": "i4dx",
@@ -55031,10 +53111,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Goyo Guardian destroys a face-down Vanity's Fiend, can Goyo Special Summon it?",
  "s": "Goyo Guardian destroys Vanity's Fiend by battle.",
- "a": "No. Vanity's Fiend cannot be Special Summoned by any means, so Goyo Guardian cannot take it.",
- "qd": "Wenn „Goyowächter“ einen verdeckten „Einbildungsunterweltler“ zerstört, kann Goyo ihn als Spezialbeschwörung beschwören?",
- "sd": "„Goyowächter“ zerstört „Einbildungsunterweltler“ durch Kampf.",
- "ad": "Nein. „Einbildungsunterweltler“ kann auf keine Weise als Spezialbeschwörung beschworen werden, daher kann „Goyowächter“ ihn nicht nehmen."
+ "a": "No. Vanity's Fiend cannot be Special Summoned by any means, so Goyo Guardian cannot take it."
 },
 {
  "i": "i4dy",
@@ -55042,10 +53119,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Dimensional Alchemist's second effect target?",
  "s": "Dimensional Alchemist activates its effect to return a banished monster.",
- "a": "Yes. Dimensional Alchemist's second effect targets.",
- "qd": "Wählt der zweite Effekt von „Dimensionsalchemist“ ein Ziel?",
- "sd": "„Dimensionsalchemist“ aktiviert seinen Effekt, um ein verbanntes Monster zurückzugeben.",
- "ad": "Ja. Der zweite Effekt von „Dimensionsalchemist“ wählt ein Ziel."
+ "a": "Yes. Dimensional Alchemist's second effect targets."
 },
 {
  "i": "i4dz",
@@ -55053,10 +53127,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Debris Dragon be used with more than two materials to Synchro Summon Stardust Dragon?",
  "s": "Debris Dragon is used as the Tuner and you have multiple non-Tuners available.",
- "a": "Yes. Debris Dragon can be used with any number of non-Tuners for a Dragon Synchro like Stardust, as long as none of the other materials is Level 4.",
- "qd": "Kann „Trümmerdrache“ mit mehr als zwei Materialien verwendet werden, um „Sternenstaubdrache“ als Synchrobeschwörung zu beschwören?",
- "sd": "„Trümmerdrache“ wird als Empfänger verwendet, und du hast mehrere Nicht-Empfänger verfügbar.",
- "ad": "Ja. „Trümmerdrache“ kann mit beliebig vielen Nicht-Empfängern für ein Drachen-Synchromonster wie Stardust verwendet werden, solange keines der anderen Materialien Stufe 4 hat."
+ "a": "Yes. Debris Dragon can be used with any number of non-Tuners for a Dragon Synchro like Stardust, as long as none of the other materials is Level 4."
 },
 {
  "i": "i4e0",
@@ -55064,10 +53135,7 @@ window.EDFAQ={
  "t": [],
  "q": "How does Pole Position interact with a monster that is unaffected by Trap effects?",
  "s": "Pole Position is face-up and the highest-ATK monster is unaffected by Trap effects.",
- "a": "Pole Position does not apply to it: the monster is still affected by Spell effects, and it is not destroyed when Pole Position leaves the field.",
- "qd": "Wie interagiert Pole Position mit einem Monster, das von Fallen-Effekten nicht betroffen ist?",
- "sd": "Pole Position liegt offen, und das Monster mit der höchsten ATK ist von Fallen-Effekten nicht betroffen.",
- "ad": "Pole Position wird darauf nicht angewendet: Das Monster ist weiterhin von Zaubereffekten betroffen, und es wird nicht zerstört, wenn Pole Position das Spielfeld verlässt."
+ "a": "Pole Position does not apply to it: the monster is still affected by Spell effects, and it is not destroyed when Pole Position leaves the field."
 },
 {
  "i": "i4e1",
@@ -55075,10 +53143,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Stardust Dragon negates Absolute Zero's effect, can Stardust return in the End Phase?",
  "s": "Stardust Dragon tributes itself to negate Absolute Zero's destruction effect.",
- "a": "Yes. Stardust's effect can bring it back in the End Phase because it was properly Synchro Summoned.",
- "qd": "Wenn „Sternenstaubdrache“ den Effekt von Absolute Zero annulliert, kann Stardust in der End Phase zurückkehren?",
- "sd": "„Sternenstaubdrache“ bietet sich selbst als Tribut an, um den Zerstörungseffekt von Absolute Zero zu annullieren.",
- "ad": "Ja. Der Effekt von Stardust kann ihn in der End Phase zurückbringen, weil er ordnungsgemäß als Synchrobeschwörung beschworen wurde."
+ "a": "Yes. Stardust's effect can bring it back in the End Phase because it was properly Synchro Summoned."
 },
 {
  "i": "i4e2",
@@ -55086,10 +53151,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Kuraz destroys Minefieldriller and a Field Spell, can Minefieldriller still add a Field Spell back?",
  "s": "Kuraz destroys Minefieldriller and a Field Spell simultaneously.",
- "a": "Yes. Minefieldriller triggers when destroyed and can add a Field Spell, including the one just destroyed, because it is in the GY when the effect resolves.",
- "qd": "Wenn Kuraz „Minenfeld-Bohrer“ und einen Spielfeldzauber zerstört, kann „Minenfeld-Bohrer“ trotzdem einen Spielfeldzauber zurückholen?",
- "sd": "Kuraz zerstört „Minenfeld-Bohrer“ und einen Spielfeldzauber gleichzeitig.",
- "ad": "Ja. „Minenfeld-Bohrer“ wird getriggert, wenn er zerstört wird, und kann einen Spielfeldzauber hinzufügen, auch den gerade zerstörten, weil dieser im Friedhof liegt, wenn der Effekt abgehandelt wird."
+ "a": "Yes. Minefieldriller triggers when destroyed and can add a Field Spell, including the one just destroyed, because it is in the GY when the effect resolves."
 },
 {
  "i": "i4e3",
@@ -55097,10 +53159,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Cross Porter is discarded as the cost for Neo-Spacian Aqua Dolphin's effect, can Cross Porter's effect activate?",
  "s": "Cross Porter is discarded to pay Aqua Dolphin's activation cost.",
- "a": "No. Cross Porter is an optional when effect and misses timing when discarded as a cost.",
- "qd": "Wenn „Querteleportierer“ als Kosten für den Effekt von „Neo-Weltraum Aqua Dolphin“ abgeworfen wird, kann der Effekt von „Querteleportierer“ aktiviert werden?",
- "sd": "„Querteleportierer“ wird abgeworfen, um die Aktivierungskosten von Aqua Dolphin zu bezahlen.",
- "ad": "Nein. „Querteleportierer“ hat einen optionalen „Wenn“-Effekt und verpasst den Zeitpunkt, wenn er als Kosten abgeworfen wird."
+ "a": "No. Cross Porter is an optional when effect and misses timing when discarded as a cost."
 },
 {
  "i": "i4e4",
@@ -55108,10 +53167,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I control my opponent's Ryko, can I target it with its own effect?",
  "s": "Ryko is flipped while you control it due to a control change.",
- "a": "Yes. Ryko can target any card on the field, including itself.",
- "qd": "Wenn ich den Ryko meines Gegners kontrolliere, kann ich ihn mit seinem eigenen Effekt als Ziel wählen?",
- "sd": "Ryko wird aufgedeckt, während du ihn durch einen Kontrollwechsel kontrollierst.",
- "ad": "Ja. Ryko kann jede Karte auf dem Spielfeld als Ziel wählen, auch sich selbst."
+ "a": "Yes. Ryko can target any card on the field, including itself."
 },
 {
  "i": "i4e5",
@@ -55119,10 +53175,7 @@ window.EDFAQ={
  "t": [],
  "q": "After attack declaration, can I activate Mind Crush to call Kalut before entering the Damage Step?",
  "s": "An attack is declared and the opponent asks to move to the Damage Step.",
- "a": "Yes. Both players must pass priority before entering the Damage Step, so you can activate Mind Crush in the attack declaration window.",
- "qd": "Kann ich nach der Angriffsdeklaration „Geisteszersetzung“ aktivieren, um Kalut zu nennen, bevor wir in den Damage Step gehen?",
- "sd": "Ein Angriff wird deklariert, und der Gegner will in den Damage Step wechseln.",
- "ad": "Ja. Beide Spieler müssen die Priorität abgeben, bevor der Damage Step beginnt, daher kannst du „Geisteszersetzung“ im Fenster der Angriffsdeklaration aktivieren."
+ "a": "Yes. Both players must pass priority before entering the Damage Step, so you can activate Mind Crush in the attack declaration window."
 },
 {
  "i": "i4e6",
@@ -55130,10 +53183,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is sending the cards in your Spell & Trap Zone to the GY a cost for Counter Gem?",
  "s": "You activate Counter Gem with other cards in your Spell & Trap Zone.",
- "a": "Yes. Sending all cards in your Spell & Trap Zone to the GY is the cost of Counter Gem, so it happens on activation, before any response.",
- "qd": "Ist das Legen der Karten in deiner Zauber- und Fallenkartenzone auf den Friedhof Kosten für „Konter-Edelstein“?",
- "sd": "Du aktivierst „Konter-Edelstein“, während andere Karten in deiner Zauber- und Fallenkartenzone liegen.",
- "ad": "Ja. Alle Karten in deiner Zauber- und Fallenkartenzone auf den Friedhof zu legen, sind die Kosten von „Konter-Edelstein“, daher passiert das bei der Aktivierung, vor jeder Antwort."
+ "a": "Yes. Sending all cards in your Spell & Trap Zone to the GY is the cost of Counter Gem, so it happens on activation, before any response."
 },
 {
  "i": "i4e7",
@@ -55141,10 +53191,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Substitoad tribute Light and Darkness Dragon with more than 800 ATK?",
  "s": "Light and Darkness Dragon is face-up and you want to activate Substitoad by tributing it.",
- "a": "Yes. Tributing is a cost, so you can tribute Light and Darkness Dragon and it will not negate Substitoad's activation.",
- "qd": "Kann „Ersatzkröte“ „Drache des Lichts und der Finsternis“ mit mehr als 800 ATK als Tribut anbieten?",
- "sd": "„Drache des Lichts und der Finsternis“ liegt offen, und du willst „Ersatzkröte“ aktivieren, indem du ihn als Tribut anbietest.",
- "ad": "Ja. Das Anbieten als Tribut sind Kosten, daher kannst du „Drache des Lichts und der Finsternis“ als Tribut anbieten, und er annulliert die Aktivierung von „Ersatzkröte“ nicht."
+ "a": "Yes. Tributing is a cost, so you can tribute Light and Darkness Dragon and it will not negate Substitoad's activation."
 },
 {
  "i": "i4e9",
@@ -55152,10 +53199,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Temperance is activated, do later ATK boosts like Honest or Kalut change the battle damage?",
  "s": "Arcana Force XIV - Temperance is activated during the Damage Step and ATK-modifying effects are used.",
- "a": "No. Temperance sets battle damage to 0 for that battle, regardless of later ATK changes.",
- "qd": "Wenn Temperance aktiviert wird, ändern spätere ATK-Erhöhungen wie „Aufrichtig“ oder Kalut den Kampfschaden?",
- "sd": "„Arkane Macht XIV - Mäßigung“ wird während des Damage Step aktiviert, und ATK-verändernde Effekte werden verwendet.",
- "ad": "Nein. Temperance setzt den Kampfschaden für diesen Kampf auf 0, unabhängig von späteren ATK-Änderungen."
+ "a": "No. Temperance sets battle damage to 0 for that battle, regardless of later ATK changes."
 },
 {
  "i": "i4ec",
@@ -55163,10 +53207,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Elemental HERO Prisma copies Neos and is then set by Book of Moon, does Wrath of Neos still resolve?",
  "s": "Prisma copies Neos, Wrath of Neos is activated, and Prisma is flipped face-down by Book of Moon.",
- "a": "No. Wrath of Neos requires a face-up Neos on the field to resolve. If the target is face-down or no longer a valid Neos, the effect does not resolve.",
- "qd": "Wenn „Elementar-HELD Prisma“ Neos kopiert und dann durch „Buch des Mondes“ verdeckt gedreht wird, wird „Neos' Zorn“ trotzdem abgehandelt?",
- "sd": "Prisma kopiert Neos, „Neos' Zorn“ wird aktiviert, und Prisma wird durch „Buch des Mondes“ verdeckt gedreht.",
- "ad": "Nein. „Neos' Zorn“ braucht einen offenen Neos auf dem Spielfeld, um abgehandelt zu werden. Ist das Ziel verdeckt oder kein gültiger Neos mehr, wird der Effekt nicht abgehandelt."
+ "a": "No. Wrath of Neos requires a face-up Neos on the field to resolve. If the target is face-down or no longer a valid Neos, the effect does not resolve."
 },
 {
  "i": "i4ee",
@@ -55174,10 +53215,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I contact Fusion for Chimeratech Fortress Dragon using a face-down Cyber Dragon I control?",
  "s": "You control a face-down Cyber Dragon and want to contact Fusion into Chimeratech Fortress Dragon.",
- "a": "Yes. As long as you control the required materials, they can be used even if they are face-down.",
- "qd": "Kann ich „Chimeratech-Festungsdrache“ per Kontaktfusion mit einem verdeckten „Cyber Drache“ beschwören, den ich kontrolliere?",
- "sd": "Du kontrollierst einen verdeckten „Cyber Drache“ und willst per Kontaktfusion „Chimeratech-Festungsdrache“ beschwören.",
- "ad": "Ja. Solange du die benötigten Materialien kontrollierst, können sie verwendet werden, auch wenn sie verdeckt liegen."
+ "a": "Yes. As long as you control the required materials, they can be used even if they are face-down."
 },
 {
  "i": "i4ef",
@@ -55185,10 +53223,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do ATK/DEF changes reset if my monster is Book of Mooned and then flipped back up?",
  "s": "A monster has its ATK/DEF modified, then it is set by Book of Moon and later flipped face-up.",
- "a": "Yes. When a monster is flipped face-down and then face-up, it forgets prior stat changes and returns to its original values unless a new effect applies.",
- "qd": "Werden ATK/DEF-Änderungen zurückgesetzt, wenn mein Monster von „Buch des Mondes“ getroffen und dann wieder aufgedeckt wird?",
- "sd": "Die ATK/DEF eines Monsters werden verändert, dann wird es durch „Buch des Mondes“ verdeckt gedreht und später aufgedeckt.",
- "ad": "Ja. Wird ein Monster verdeckt und dann wieder aufgedeckt, vergisst es frühere Werteänderungen und kehrt zu seinen ursprünglichen Werten zurück, sofern kein neuer Effekt angewendet wird."
+ "a": "Yes. When a monster is flipped face-down and then face-up, it forgets prior stat changes and returns to its original values unless a new effect applies."
 },
 {
  "i": "i4eg",
@@ -55196,10 +53231,7 @@ window.EDFAQ={
  "t": [],
  "q": "If D.D. Survivor's return effect is negated, will it keep trying to return again that End Phase?",
  "s": "D.D. Survivor is banished and its return effect is negated by Gladiator Beast War Chariot.",
- "a": "No. If the effect is negated, it does not keep reactivating that End Phase.",
- "qd": "Wenn der Rückkehreffekt von „D.D. Überlebender“ annulliert wird, versucht er in dieser End Phase immer wieder zurückzukehren?",
- "sd": "„D.D. Überlebender“ ist verbannt, und sein Rückkehreffekt wird durch „Gladiatorungeheuer-Streitwagen“ annulliert.",
- "ad": "Nein. Wird der Effekt annulliert, wird er in dieser End Phase nicht erneut aktiviert."
+ "a": "No. If the effect is negated, it does not keep reactivating that End Phase."
 },
 {
  "i": "i4eh",
@@ -55207,10 +53239,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Defender, the Magical Knight is Summoned, can it save itself from Bottomless Trap Hole with its counter?",
  "s": "Defender, the Magical Knight is Normal Summoned and Bottomless Trap Hole is chained.",
- "a": "Its counter is not placed until its on-summon effect resolves, so it cannot use that counter yet. If you already had another Spell Counter on the field, it could use that instead.",
- "qd": "Wenn „Verteidiger, der magische Ritter“ beschworen wird, kann er sich mit seiner Zählmarke vor „Bodenlose Fallgrube“ retten?",
- "sd": "„Verteidiger, der magische Ritter“ wird als Normalbeschwörung beschworen, und „Bodenlose Fallgrube“ wird als Kette aktiviert.",
- "ad": "Seine Zählmarke wird erst gelegt, wenn sein Beschwörungseffekt abgehandelt ist, daher kann er diese Zählmarke noch nicht verwenden. Hättest du bereits eine andere Zauberzählmarke auf dem Spielfeld, könnte er stattdessen diese verwenden."
+ "a": "Its counter is not placed until its on-summon effect resolves, so it cannot use that counter yet. If you already had another Spell Counter on the field, it could use that instead."
 },
 {
  "i": "i4ei",
@@ -55218,10 +53247,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Revived King Ha Des's Synchro Summon is negated by Royal Oppression, can it be revived later?",
  "s": "Revived King Ha Des has its Synchro Summon negated by Royal Oppression.",
- "a": "No. It was not properly Synchro Summoned, so it cannot be Special Summoned later by revival effects.",
- "qd": "Wenn die Synchrobeschwörung von „Auferstandener König Ha Des“ durch „Unterdrückungsherrschaft“ annulliert wird, kann er später wiederbelebt werden?",
- "sd": "Die Synchrobeschwörung von „Auferstandener König Ha Des“ wird durch „Unterdrückungsherrschaft“ annulliert.",
- "ad": "Nein. Er wurde nicht ordnungsgemäß als Synchrobeschwörung beschworen, daher kann er später nicht durch Wiederbelebungseffekte als Spezialbeschwörung beschworen werden."
+ "a": "No. It was not properly Synchro Summoned, so it cannot be Special Summoned later by revival effects."
 },
 {
  "i": "i4ej",
@@ -55229,10 +53255,7 @@ window.EDFAQ={
  "t": [],
  "q": "Are my traps still negated by Royal Decree while I control Splendid Venus?",
  "s": "Splendid Venus and Royal Decree are both face-up on the field.",
- "a": "No. Splendid Venus prevents trap effects from being negated, so your traps can still be activated and resolve.",
- "qd": "Werden meine Fallen durch „Königlicher Erlass“ weiterhin annulliert, während ich „Famose Venus“ kontrolliere?",
- "sd": "„Famose Venus“ und „Königlicher Erlass“ liegen beide offen auf dem Spielfeld.",
- "ad": "Nein. „Famose Venus“ verhindert, dass Effekte von Fallen annulliert werden, daher können deine Fallen trotzdem aktiviert und abgehandelt werden."
+ "a": "No. Splendid Venus prevents trap effects from being negated, so your traps can still be activated and resolve."
 },
 {
  "i": "i4ek",
@@ -55240,10 +53263,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is tributing for Substitoad a cost or part of the effect?",
  "s": "You activate Substitoad to Special Summon a Frog from your Deck.",
- "a": "Tributing is the cost to activate Substitoad, so it happens immediately on activation.",
- "qd": "Ist das Anbieten als Tribut für „Ersatzkröte“ Kosten oder Teil des Effekts?",
- "sd": "Du aktivierst „Ersatzkröte“, um einen Frosch aus deinem Deck als Spezialbeschwörung zu beschwören.",
- "ad": "Das Anbieten als Tribut sind die Kosten für die Aktivierung von „Ersatzkröte“, daher passiert es sofort bei der Aktivierung."
+ "a": "Tributing is the cost to activate Substitoad, so it happens immediately on activation."
 },
 {
  "i": "i4el",
@@ -55251,10 +53271,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "When your opponent enters Main Phase 1 with Treeborn Frog on the field, can you Compulsory Evacuation Device it before they can Tribute it?",
  "s": "Treeborn Frog Summoned itself in the opponent's Standby Phase and they move to Main Phase 1; you have Compulsory Evacuation Device set.",
- "a": "No. The turn player holds priority at the start of Main Phase 1, so they can Tribute Treeborn Frog for a Tribute Summon before you get a chance to activate Compulsory Evacuation Device.",
- "qd": "Wenn dein Gegner mit „Baumfrosch“ auf dem Spielfeld in Main Phase 1 geht, kannst du ihn mit „Zwangsevakuierungsgerät“ entfernen, bevor er ihn als Tribut anbieten kann?",
- "sd": "„Baumfrosch“ hat sich in der Standby Phase des Gegners selbst beschworen, und er wechselt in Main Phase 1; du hast „Zwangsevakuierungsgerät“ gesetzt.",
- "ad": "Nein. Der Spieler am Zug hat zu Beginn der Main Phase 1 Priorität, daher kann er „Baumfrosch“ für eine Tributbeschwörung als Tribut anbieten, bevor du die Möglichkeit hast, „Zwangsevakuierungsgerät“ zu aktivieren."
+ "a": "No. The turn player holds priority at the start of Main Phase 1, so they can Tribute Treeborn Frog for a Tribute Summon before you get a chance to activate Compulsory Evacuation Device."
 },
 {
  "i": "i4em",
@@ -55262,10 +53279,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Swap Frog return Elemental HERO Absolute Zero to the hand as a cost?",
  "s": "You activate Swap Frog's effect and want to return Absolute Zero to the hand.",
- "a": "No. Extra Deck monsters cannot be returned to the hand as a cost because they return to the Extra Deck instead.",
- "qd": "Kann „Austauschfrosch“ „Elementar-HELD Absoluter Nullpunkt“ als Kosten auf die Hand zurückgeben?",
- "sd": "Du aktivierst den Effekt von „Austauschfrosch“ und willst Absolute Zero auf die Hand zurückgeben.",
- "ad": "Nein. Extra-Deck-Monster können nicht als Kosten auf die Hand zurückgegeben werden, weil sie stattdessen ins Extra Deck zurückkehren."
+ "a": "No. Extra Deck monsters cannot be returned to the hand as a cost because they return to the Extra Deck instead."
 },
 {
  "i": "i4en",
@@ -55273,10 +53287,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I repeatedly activate Lyla's destruction effect to drain Light and Darkness Dragon?",
  "s": "Lyla is face-up and you want to activate her Spell/Trap destruction effect multiple times.",
- "a": "Yes. Lyla's first effect is not once per turn and she only changes to Defense Position when it resolves. If Light and Darkness Dragon negates it, Lyla stays in Attack Position and can activate again, and each negation costs LADD 500 ATK/DEF.",
- "qd": "Kann ich den Zerstörungseffekt von Lyla wiederholt aktivieren, um „Drache des Lichts und der Finsternis“ auszuzehren?",
- "sd": "Lyla liegt offen, und du willst ihren Effekt zur Zerstörung von Zauber-/Fallenkarten mehrmals aktivieren.",
- "ad": "Ja. Der erste Effekt von Lyla ist nicht einmal pro Spielzug, und sie wechselt nur in die Verteidigungsposition, wenn er abgehandelt wird. Annulliert „Drache des Lichts und der Finsternis“ ihn, bleibt Lyla in Angriffsposition und kann erneut aktiviert werden, und jede Annullierung kostet LADD 500 ATK/DEF."
+ "a": "Yes. Lyla's first effect is not once per turn and she only changes to Defense Position when it resolves. If Light and Darkness Dragon negates it, Lyla stays in Attack Position and can activate again, and each negation costs LADD 500 ATK/DEF."
 },
 {
  "i": "i4eo",
@@ -55284,10 +53295,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you Tribute Consecrated Light to Summon a DARK monster?",
  "s": "Consecrated Light is on the field and you want to Tribute Summon a DARK monster.",
- "a": "Yes. In Edison rulings, Consecrated Light does not prevent Tribute Summoning a DARK monster using it as tribute.",
- "qd": "Kann man „Gesegnetes Licht“ als Tribut anbieten, um ein FINSTERNIS-Monster zu beschwören?",
- "sd": "„Gesegnetes Licht“ liegt auf dem Spielfeld, und du willst ein FINSTERNIS-Monster als Tributbeschwörung beschwören.",
- "ad": "Ja. Nach den Edison-Rulings verhindert „Gesegnetes Licht“ nicht, ein FINSTERNIS-Monster als Tributbeschwörung zu beschwören, wenn es selbst als Tribut verwendet wird."
+ "a": "Yes. In Edison rulings, Consecrated Light does not prevent Tribute Summoning a DARK monster using it as tribute."
 },
 {
  "i": "i4ep",
@@ -55295,10 +53303,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Light and Darkness Dragon attacks and your opponent activates D.D. Crow, can they chain Mirror Force to it?",
  "s": "Light and Darkness Dragon declares an attack; your opponent activates D.D. Crow in response and chains Mirror Force.",
- "a": "Yes. Mirror Force can be chained in that chain built in response to the attack declaration, and it can destroy Light and Darkness Dragon.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ angreift und dein Gegner „D.D. Krähe“ aktiviert, kann er „Spiegelkraft“ darauf als Kette aktivieren?",
- "sd": "„Drache des Lichts und der Finsternis“ deklariert einen Angriff; dein Gegner aktiviert als Antwort „D.D. Krähe“ und aktiviert „Spiegelkraft“ als Kette.",
- "ad": "Ja. „Spiegelkraft“ kann in dieser Kette, die als Antwort auf die Angriffsdeklaration gebildet wurde, als Kette aktiviert werden und kann „Drache des Lichts und der Finsternis“ zerstören."
+ "a": "Yes. Mirror Force can be chained in that chain built in response to the attack declaration, and it can destroy Light and Darkness Dragon."
 },
 {
  "i": "i4eq",
@@ -55306,10 +53311,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "Can ATK-modifying monster effects like Honest only be activated during Damage Calculation?",
  "s": "A LIGHT monster you control is battling and Honest is in your hand.",
- "a": "No. Honest can be activated in any Damage Step substep up to and including Damage Calculation (substeps 1-4). Damage Calculation is the last chance, and only one chain can be built there.",
- "qd": "Können ATK-verändernde Monstereffekte wie „Aufrichtig“ nur während der Schadensberechnung aktiviert werden?",
- "sd": "Ein LICHT-Monster, das du kontrollierst, kämpft, und „Aufrichtig“ ist in deiner Hand.",
- "ad": "Nein. „Aufrichtig“ kann in jedem Teilschritt des Damage Step bis einschließlich der Schadensberechnung (Teilschritte 1–4) aktiviert werden. Die Schadensberechnung ist die letzte Gelegenheit, und dort kann nur eine Kette gebildet werden."
+ "a": "No. Honest can be activated in any Damage Step substep up to and including Damage Calculation (substeps 1-4). Damage Calculation is the last chance, and only one chain can be built there."
 },
 {
  "i": "i4es",
@@ -55317,10 +53319,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Inferno Reckless Summon resolves, can the opponent choose a monster that cannot be Special Summoned, and when is a deck check done?",
  "s": "Inferno Reckless Summon resolves and the opponent must choose 1 of their face-up monsters.",
- "a": "They cannot choose a monster that cannot be Special Summoned (card ruling). A deck check only applies if they chose a Main Deck monster and Summoned fewer than all legal copies; it is never done on Duelingbook.",
- "qd": "Wenn „Infernomissachtende Beschwörung“ abgehandelt wird, kann der Gegner ein Monster wählen, das nicht als Spezialbeschwörung beschworen werden kann, und wann wird ein Deck-Check durchgeführt?",
- "sd": "„Infernomissachtende Beschwörung“ wird abgehandelt, und der Gegner muss 1 seiner offenen Monster wählen.",
- "ad": "Er kann kein Monster wählen, das nicht als Spezialbeschwörung beschworen werden kann (Karten-Ruling). Ein Deck-Check gilt nur, wenn er ein Main-Deck-Monster gewählt und weniger als alle zulässigen Exemplare beschworen hat; auf Duelingbook wird er nie durchgeführt."
+ "a": "They cannot choose a monster that cannot be Special Summoned (card ruling). A deck check only applies if they chose a Main Deck monster and Summoned fewer than all legal copies; it is never done on Duelingbook."
 },
 {
  "i": "i4et",
@@ -55328,10 +53327,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon's effect resolves with no cards to destroy, does it still Special Summon a monster from the GY?",
  "s": "Light and Darkness Dragon's effect activates, but there are no cards to destroy on the field.",
- "a": "Yes. It still resolves and can Special Summon a monster from the GY if there is a valid target.",
- "qd": "Wenn der Effekt von „Drache des Lichts und der Finsternis“ abgehandelt wird, ohne dass es Karten zu zerstören gibt, beschwört er trotzdem ein Monster aus dem Friedhof als Spezialbeschwörung?",
- "sd": "Der Effekt von „Drache des Lichts und der Finsternis“ wird aktiviert, aber es gibt keine Karten auf dem Spielfeld zu zerstören.",
- "ad": "Ja. Er wird trotzdem abgehandelt und kann ein Monster aus dem Friedhof als Spezialbeschwörung beschwören, wenn es ein gültiges Ziel gibt."
+ "a": "Yes. It still resolves and can Special Summon a monster from the GY if there is a valid target."
 },
 {
  "i": "i4eu",
@@ -55339,10 +53335,7 @@ window.EDFAQ={
  "t": [],
  "q": "If you flip Royal Oppression face-up in a chain, can you use its effect again later in that same chain?",
  "s": "CL1 Future Fusion, CL2 your Royal Oppression is flipped face-up, CL3 your opponent chains Call of the Haunted.",
- "a": "No. Until the Royal Oppression card itself has finished resolving, its effect cannot be activated again in that chain, so you cannot negate the Call of the Haunted with it (card ruling).",
- "qd": "Wenn du „Unterdrückungsherrschaft“ in einer Kette aufdeckst, kannst du seinen Effekt später in derselben Kette erneut verwenden?",
- "sd": "Glied 1 „Zukunftsfusion“, Glied 2 dein „Unterdrückungsherrschaft“ wird aufgedeckt, Glied 3 dein Gegner aktiviert „Ruf der Gejagten“ als Kette.",
- "ad": "Nein. Bis die Karte „Unterdrückungsherrschaft“ selbst vollständig abgehandelt ist, kann ihr Effekt in dieser Kette nicht erneut aktiviert werden, daher kannst du „Ruf der Gejagten“ damit nicht annullieren (Karten-Ruling)."
+ "a": "No. Until the Royal Oppression card itself has finished resolving, its effect cannot be activated again in that chain, so you cannot negate the Call of the Haunted with it (card ruling)."
 },
 {
  "i": "i4ev",
@@ -55350,10 +53343,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Cyber Valley's effect is activated and Torrential Tribute is chained, do you still draw?",
  "s": "Cyber Valley's effect is activated to banish itself and another monster, and Torrential Tribute is chained.",
- "a": "No. The monsters are destroyed before they can be banished, so Cyber Valley's effect does not resolve to draw cards.",
- "qd": "Wenn der Effekt von „Cybertal“ aktiviert und „Reißender Tribut“ als Kette aktiviert wird, ziehst du trotzdem?",
- "sd": "Der Effekt von „Cybertal“ wird aktiviert, um sich selbst und ein anderes Monster zu verbannen, und „Reißender Tribut“ wird als Kette aktiviert.",
- "ad": "Nein. Die Monster werden zerstört, bevor sie verbannt werden können, daher wird der Effekt von „Cybertal“ nicht abgehandelt, um Karten zu ziehen."
+ "a": "No. The monsters are destroyed before they can be banished, so Cyber Valley's effect does not resolve to draw cards."
 },
 {
  "i": "i4ew",
@@ -55361,10 +53351,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Scapegoat causes a replay, can the attacker change the order of its attacks?",
  "s": "An attack is declared and Scapegoat is activated, creating a replay.",
- "a": "No. On the replay, the attacking monster may choose a new target or stop attacking; if it stops, it cannot declare an attack later in that Battle Phase, so the attack order cannot be changed.",
- "qd": "Wenn „Sündenbock“ eine Angriffswiederholung verursacht, kann der Angreifer die Reihenfolge seiner Angriffe ändern?",
- "sd": "Ein Angriff wird deklariert, und „Sündenbock“ wird aktiviert, was eine Angriffswiederholung erzeugt.",
- "ad": "Nein. Bei der Angriffswiederholung kann das angreifende Monster ein neues Ziel wählen oder den Angriff abbrechen; bricht es ab, kann es in dieser Battle Phase später keinen Angriff deklarieren, daher kann die Angriffsreihenfolge nicht geändert werden."
+ "a": "No. On the replay, the attacking monster may choose a new target or stop attacking; if it stops, it cannot declare an attack later in that Battle Phase, so the attack order cannot be changed."
 },
 {
  "i": "i4f0",
@@ -55372,10 +53359,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Drill Warrior's priority effect dodge Bottomless Trap Hole?",
  "s": "Drill Warrior is Summoned and the turn player activates its ignition effect, with Bottomless Trap Hole chained.",
- "a": "No. Using either effect with ignition priority just makes it CL1, and Bottomless Trap Hole can be chained. The ATK halving happens on resolution (not as a cost), so Drill still has enough ATK for Bottomless; with the banish effect you still discard, but Bottomless banishes Drill first.",
- "qd": "Kann der Prioritätseffekt von „Bohrkrieger“ „Bodenlose Fallgrube“ ausweichen?",
- "sd": "„Bohrkrieger“ wird beschworen, und der Spieler am Zug aktiviert seinen Aktivierungseffekt, wobei „Bodenlose Fallgrube“ als Kette aktiviert wird.",
- "ad": "Nein. Einen der beiden Effekte mit Priorität für Aktivierungseffekte zu verwenden, macht ihn nur zu Glied 1, und „Bodenlose Fallgrube“ kann als Kette aktiviert werden. Das Halbieren der ATK geschieht bei der Abhandlung (nicht als Kosten), daher hat Drill noch genug ATK für Bottomless; beim Verbannungseffekt wirfst du trotzdem ab, aber Bottomless verbannt Drill zuerst."
+ "a": "No. Using either effect with ignition priority just makes it CL1, and Bottomless Trap Hole can be chained. The ATK halving happens on resolution (not as a cost), so Drill still has enough ATK for Bottomless; with the banish effect you still discard, but Bottomless banishes Drill first."
 },
 {
  "i": "i4f1",
@@ -55383,10 +53367,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Deck Devastation Virus resolves, does Mind Crush still need to declare a card name?",
  "s": "A player resolves Deck Devastation Virus, then activates Mind Crush.",
- "a": "Yes. Mind Crush always requires you to declare a card name, even if you already know the opponent's hand from Deck Devastation Virus.",
- "qd": "Muss man bei „Geisteszersetzung“ nach der Abhandlung von „Deckverwüstungsvirus“ trotzdem einen Kartennamen nennen?",
- "sd": "Ein Spieler handelt „Deckverwüstungsvirus“ ab und aktiviert dann „Geisteszersetzung“.",
- "ad": "Ja. „Geisteszersetzung“ verlangt immer, dass du einen Kartennamen nennst, auch wenn du die Hand des Gegners bereits durch „Deckverwüstungsvirus“ kennst."
+ "a": "Yes. Mind Crush always requires you to declare a card name, even if you already know the opponent's hand from Deck Devastation Virus."
 },
 {
  "i": "i4f2",
@@ -55394,10 +53375,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I banish Light and Darkness Dragon's target with D.D. Crow, does LADD still wipe the field?",
  "s": "Light and Darkness Dragon's effect is activated and its target is banished by D.D. Crow.",
- "a": "Yes. The destruction effect does not depend on the target remaining in the GY, so it still resolves.",
- "qd": "Wenn ich das Ziel von „Drache des Lichts und der Finsternis“ mit „D.D. Krähe“ verbanne, räumt LADD trotzdem das Spielfeld?",
- "sd": "Der Effekt von „Drache des Lichts und der Finsternis“ wird aktiviert, und sein Ziel wird durch „D.D. Krähe“ verbannt.",
- "ad": "Ja. Der Zerstörungseffekt hängt nicht davon ab, dass das Ziel im Friedhof bleibt, daher wird er trotzdem abgehandelt."
+ "a": "Yes. The destruction effect does not depend on the target remaining in the GY, so it still resolves."
 },
 {
  "i": "i4f5",
@@ -55405,10 +53383,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can multiple chains be built during Damage Calculation?",
  "s": "Players are in Damage Calculation and want to activate multiple effects.",
- "a": "No. Only one chain can be built during Damage Calculation.",
- "qd": "Können während der Schadensberechnung mehrere Ketten gebildet werden?",
- "sd": "Die Spieler sind in der Schadensberechnung und wollen mehrere Effekte aktivieren.",
- "ad": "Nein. Während der Schadensberechnung kann nur eine Kette gebildet werden."
+ "a": "No. Only one chain can be built during Damage Calculation."
 },
 {
  "i": "i4f6",
@@ -55416,10 +53391,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Pot of Avarice is activated, should targets be chosen before the opponent responds?",
  "s": "Pot of Avarice is activated and the opponent may want to chain D.D. Crow.",
- "a": "Yes. Targets are declared on activation. Only after targets are chosen does the opponent get a response window.",
- "qd": "Sollten bei der Aktivierung von „Topf der Trägheit“ die Ziele gewählt werden, bevor der Gegner antwortet?",
- "sd": "„Topf der Trägheit“ wird aktiviert, und der Gegner will eventuell „D.D. Krähe“ als Kette aktivieren.",
- "ad": "Ja. Ziele werden bei der Aktivierung deklariert. Erst nachdem die Ziele gewählt sind, erhält der Gegner ein Antwortfenster."
+ "a": "Yes. Targets are declared on activation. Only after targets are chosen does the opponent get a response window."
 },
 {
  "i": "i4f9",
@@ -55427,10 +53399,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Flamvell Firedog attacks and destroys Exploder Dragon, does Flamvell Firedog's effect still activate?",
  "s": "Flamvell Firedog destroys Exploder Dragon by battle; both effects trigger at the end of the Damage Step.",
- "a": "Yes. Both effects trigger; Exploder Dragon is Chain Link 1 and Flamvell Dog is Chain Link 2, so Flamvell Dog still resolves.",
- "qd": "Wenn „Flamvell-Feuerhund“ angreift und „Explodierdrache“ zerstört, wird der Effekt von „Flamvell-Feuerhund“ trotzdem aktiviert?",
- "sd": "„Flamvell-Feuerhund“ zerstört „Explodierdrache“ durch Kampf; beide Effekte werden am Ende des Damage Step getriggert.",
- "ad": "Ja. Beide Effekte werden getriggert; „Explodierdrache“ ist Glied 1 und Flamvell Dog Glied 2, daher wird Flamvell Dog trotzdem abgehandelt."
+ "a": "Yes. Both effects trigger; Exploder Dragon is Chain Link 1 and Flamvell Dog is Chain Link 2, so Flamvell Dog still resolves."
 },
 {
  "i": "i4fa",
@@ -55438,10 +53407,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Brionac is Synchro Summoned, does the turn player have priority to use its effect before the opponent can respond?",
  "s": "Brionac is successfully Synchro Summoned.",
- "a": "Yes. In Edison, the turn player has ignition effect priority on a successful Summon before the opponent can respond.",
- "qd": "Hat der Spieler am Zug nach der Synchrobeschwörung von Brionac Priorität, seinen Effekt zu verwenden, bevor der Gegner antworten kann?",
- "sd": "Brionac wird erfolgreich als Synchrobeschwörung beschworen.",
- "ad": "Ja. In Edison hat der Spieler am Zug bei einer erfolgreichen Beschwörung die Priorität für Aktivierungseffekte, bevor der Gegner antworten kann."
+ "a": "Yes. In Edison, the turn player has ignition effect priority on a successful Summon before the opponent can respond."
 },
 {
  "i": "i4fc",
@@ -55449,10 +53415,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Absolute Zero is removed by Infernity Force, does the Special Summoned monster get destroyed by Absolute Zero?",
  "s": "Infernity Force negates an attack and Special Summons a monster, and Absolute Zero leaves the field.",
- "a": "Yes. Absolute Zero activates after leaving the field and will destroy monsters on the field, including the monster Summoned by Infernity Force.",
- "qd": "Wenn Absolute Zero durch „Ewig infernale Macht“ entfernt wird, wird das als Spezialbeschwörung beschworene Monster von Absolute Zero zerstört?",
- "sd": "„Ewig infernale Macht“ annulliert einen Angriff und beschwört ein Monster als Spezialbeschwörung, und Absolute Zero verlässt das Spielfeld.",
- "ad": "Ja. Absolute Zero wird aktiviert, nachdem er das Spielfeld verlassen hat, und zerstört Monster auf dem Spielfeld, einschließlich des durch „Ewig infernale Macht“ beschworenen Monsters."
+ "a": "Yes. Absolute Zero activates after leaving the field and will destroy monsters on the field, including the monster Summoned by Infernity Force."
 },
 {
  "i": "i4fd",
@@ -55460,10 +53423,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do Pot of Avarice targets need to be chosen before a response like Solemn Judgment?",
  "s": "Pot of Avarice is activated and the opponent is deciding whether to respond.",
- "a": "Yes. Pot of Avarice targets are chosen on activation, and responses occur after the targets are declared.",
- "qd": "Müssen die Ziele von „Topf der Trägheit“ vor einer Antwort wie „Feierliches Urteil“ gewählt werden?",
- "sd": "„Topf der Trägheit“ wird aktiviert, und der Gegner entscheidet, ob er antwortet.",
- "ad": "Ja. Die Ziele von „Topf der Trägheit“ werden bei der Aktivierung gewählt, und Antworten erfolgen, nachdem die Ziele deklariert wurden."
+ "a": "Yes. Pot of Avarice targets are chosen on activation, and responses occur after the targets are declared."
 },
 {
  "i": "i4fe",
@@ -55471,10 +53431,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can My Body as a Shield be activated during the Damage Step?",
  "s": "A Damage Step is occurring and a monster effect or battle is about to destroy a monster.",
- "a": "No. My Body as a Shield cannot be activated during the Damage Step.",
- "qd": "Kann „Mein Körper als Schutzschild“ während des Damage Step aktiviert werden?",
- "sd": "Ein Damage Step läuft, und ein Monstereffekt oder Kampf steht kurz davor, ein Monster zu zerstören.",
- "ad": "Nein. „Mein Körper als Schutzschild“ kann während des Damage Step nicht aktiviert werden."
+ "a": "No. My Body as a Shield cannot be activated during the Damage Step."
 },
 {
  "i": "i4ff",
@@ -55482,10 +53439,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Necro Gardna be used on a redeclared attack?",
  "s": "An attack is redeclared after a replay, and Necro Gardna is in the GY.",
- "a": "Yes. Necro Gardna can be activated any time before the Damage Step, including on a redeclared attack.",
- "qd": "Kann „Todeswache“ auf einen neu deklarierten Angriff verwendet werden?",
- "sd": "Nach einer Angriffswiederholung wird ein Angriff neu deklariert, und „Todeswache“ liegt im Friedhof.",
- "ad": "Ja. „Todeswache“ kann jederzeit vor dem Damage Step aktiviert werden, auch bei einem neu deklarierten Angriff."
+ "a": "Yes. Necro Gardna can be activated any time before the Damage Step, including on a redeclared attack."
 },
 {
  "i": "i4fg",
@@ -55493,10 +53447,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Oppression negates Destiny HERO - Malicious, is the banish still paid?",
  "s": "Malicious is activated in the GY and Royal Oppression is chained.",
- "a": "Yes. Banishing Malicious is the cost to activate its effect, so it remains banished even if the effect is negated.",
- "qd": "Wenn „Unterdrückungsherrschaft“ „Schicksals-HELD - Malicious“ annulliert, bleibt das Verbannen bezahlt?",
- "sd": "Malicious wird im Friedhof aktiviert, und „Unterdrückungsherrschaft“ wird als Kette aktiviert.",
- "ad": "Ja. Das Verbannen von Malicious sind die Kosten für die Aktivierung seines Effekts, daher bleibt er verbannt, auch wenn der Effekt annulliert wird."
+ "a": "Yes. Banishing Malicious is the cost to activate its effect, so it remains banished even if the effect is negated."
 },
 {
  "i": "i4fh",
@@ -55504,10 +53455,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ehren attacks a face-down Absolute Zero, does Absolute Zero's effect activate when it is returned to the Extra Deck?",
  "s": "Ehren attacks a face-down Absolute Zero and returns it to the Extra Deck.",
- "a": "Yes. The monster is flipped face-up before Ehren's effect resolves, so Absolute Zero leaves the field face-up and its effect triggers.",
- "qd": "Wenn Ehren einen verdeckten Absolute Zero angreift, wird der Effekt von Absolute Zero aktiviert, wenn er ins Extra Deck zurückgegeben wird?",
- "sd": "Ehren greift einen verdeckten Absolute Zero an und gibt ihn ins Extra Deck zurück.",
- "ad": "Ja. Das Monster wird aufgedeckt, bevor der Effekt von Ehren abgehandelt wird, daher verlässt Absolute Zero das Spielfeld offen, und sein Effekt wird getriggert."
+ "a": "Yes. The monster is flipped face-up before Ehren's effect resolves, so Absolute Zero leaves the field face-up and its effect triggers."
 },
 {
  "i": "i4fj",
@@ -55515,10 +53463,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Magical Hats sets Geartown and it is destroyed by battle, does Geartown trigger?",
  "s": "Magical Hats sets Geartown and it is destroyed by battle.",
- "a": "Yes. Geartown was destroyed and sent to the GY, so its effect triggers.",
- "qd": "Wenn „Magische Hüte“ „Antriebsstadt“ setzt und es durch Kampf zerstört wird, wird „Antriebsstadt“ getriggert?",
- "sd": "„Magische Hüte“ setzt „Antriebsstadt“, und es wird durch Kampf zerstört.",
- "ad": "Ja. „Antriebsstadt“ wurde zerstört und auf den Friedhof gelegt, daher wird sein Effekt getriggert."
+ "a": "Yes. Geartown was destroyed and sent to the GY, so its effect triggers."
 },
 {
  "i": "i4fk",
@@ -55526,10 +53471,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I negate Caius's effect with Herald of Orange Light, can my opponent still activate Torrential Tribute?",
  "s": "Caius is Tribute Summoned and Herald of Orange Light negates its effect.",
- "a": "Yes. It is still the summon response window, so Torrential Tribute can be activated.",
- "qd": "Wenn ich den Effekt von Caius mit „Herold des orangen Lichts“ annulliere, kann mein Gegner trotzdem „Reißender Tribut“ aktivieren?",
- "sd": "Caius wird als Tributbeschwörung beschworen, und „Herold des orangen Lichts“ annulliert seinen Effekt.",
- "ad": "Ja. Es ist immer noch das Antwortfenster der Beschwörung, daher kann „Reißender Tribut“ aktiviert werden."
+ "a": "Yes. It is still the summon response window, so Torrential Tribute can be activated."
 },
 {
  "i": "i4fl",
@@ -55537,10 +53479,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a monster leaves the field before damage calculation, does damage calculation still occur?",
  "s": "A battling monster leaves the field before damage calculation.",
- "a": "No. If a monster leaves the field before damage calculation, damage calculation does not occur.",
- "qd": "Wenn ein Monster das Spielfeld vor der Schadensberechnung verlässt, findet die Schadensberechnung trotzdem statt?",
- "sd": "Ein kämpfendes Monster verlässt das Spielfeld vor der Schadensberechnung.",
- "ad": "Nein. Verlässt ein Monster das Spielfeld vor der Schadensberechnung, findet die Schadensberechnung nicht statt."
+ "a": "No. If a monster leaves the field before damage calculation, damage calculation does not occur."
 },
 {
  "i": "i4fn",
@@ -55548,10 +53487,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Dimension Hole on Fortune Lady Light, does her effect trigger?",
  "s": "Fortune Lady Light is banished by Dimension Hole.",
- "a": "Yes. Fortune Lady Light's effect triggers when it leaves the field by a card effect, so it will Special Summon a Fortune Lady from the Deck.",
- "qd": "Wenn ich Dimension Hole auf „Schicksalsdame Licht“ aktiviere, wird ihr Effekt getriggert?",
- "sd": "„Schicksalsdame Licht“ wird durch Dimension Hole verbannt.",
- "ad": "Ja. Der Effekt von „Schicksalsdame Licht“ wird getriggert, wenn sie das Spielfeld durch einen Karteneffekt verlässt, daher beschwört sie eine Fortune Lady aus dem Deck als Spezialbeschwörung."
+ "a": "Yes. Fortune Lady Light's effect triggers when it leaves the field by a card effect, so it will Special Summon a Fortune Lady from the Deck."
 },
 {
  "i": "i4fo",
@@ -55559,10 +53495,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I take Archlord Kristya with Brain Control and Tribute it, does it return to the top of its owner's Deck?",
  "s": "Archlord Kristya is Tributed while under your control.",
- "a": "Yes. Kristya's effect is a replacement effect: if it would be sent from the field to the GY, it is returned to the top of its owner's Deck instead, whoever controls it.",
- "qd": "Wenn ich „Erzherrscher Kristya“ mit „Gehirnkontrolle“ übernehme und als Tribut anbiete, kehrt sie oben auf das Deck ihres Besitzers zurück?",
- "sd": "„Erzherrscher Kristya“ wird als Tribut angeboten, während sie unter deiner Kontrolle ist.",
- "ad": "Ja. Der Effekt von Kristya ist ein Ersatzeffekt: Würde sie vom Spielfeld auf den Friedhof gelegt, wird sie stattdessen oben auf das Deck ihres Besitzers zurückgelegt, egal wer sie kontrolliert."
+ "a": "Yes. Kristya's effect is a replacement effect: if it would be sent from the field to the GY, it is returned to the top of its owner's Deck instead, whoever controls it."
 },
 {
  "i": "i4fp",
@@ -55570,10 +53503,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Destiny HERO - Plasma's equip effect targets a monster and Plasma leaves the field before resolution, what happens?",
  "s": "Plasma activates its effect to equip a monster, then is removed before the chain resolves.",
- "a": "The targeted monster is still sent to the GY when the effect resolves, even if Plasma is no longer face-up.",
- "qd": "Wenn der Ausrüstungseffekt von „Schicksals-HELD - Plasma“ ein Monster als Ziel wählt und Plasma vor der Abhandlung das Spielfeld verlässt, was passiert?",
- "sd": "Plasma aktiviert seinen Effekt, um ein Monster auszurüsten, und wird dann entfernt, bevor die Kette abgehandelt ist.",
- "ad": "Das als Ziel gewählte Monster wird trotzdem auf den Friedhof gelegt, wenn der Effekt abgehandelt wird, auch wenn Plasma nicht mehr offen liegt."
+ "a": "The targeted monster is still sent to the GY when the effect resolves, even if Plasma is no longer face-up."
 },
 {
  "i": "i4fq",
@@ -55581,10 +53511,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Six Samurai - Irou attacks a face-down Fossil Dyna, does Irou destroy it before it flips?",
  "s": "Irou attacks a face-down Defense Position monster.",
- "a": "Yes. Irou destroys the face-down monster at the start of the Damage Step, so Fossil Dyna does not flip face-up.",
- "qd": "Wenn Six Samurai - Irou einen verdeckten Fossil Dyna angreift, zerstört Irou ihn, bevor er aufgedeckt wird?",
- "sd": "Irou greift ein verdecktes Monster in Verteidigungsposition an.",
- "ad": "Ja. Irou zerstört das verdeckte Monster zu Beginn des Damage Step, daher wird Fossil Dyna nicht aufgedeckt."
+ "a": "Yes. Irou destroys the face-down monster at the start of the Damage Step, so Fossil Dyna does not flip face-up."
 },
 {
  "i": "i4fs",
@@ -55592,10 +53519,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a mandatory trigger like Black Garden activates, can I still use ignition priority effects like Lonefire Blossom first?",
  "s": "A monster is Summoned while Black Garden is face-up and a player wants to use an ignition effect immediately.",
- "a": "No. Mandatory trigger effects activate first. Ignition effects can be used only after that chain resolves and the game state is open.",
- "qd": "Wenn ein verpflichtender Trigger wie „Schwarzer Garten“ aktiviert wird, kann ich trotzdem zuerst Effekte mit Priorität für Aktivierungseffekte wie „Einzelfeuerblüte“ verwenden?",
- "sd": "Ein Monster wird beschworen, während „Schwarzer Garten“ offen liegt, und ein Spieler will sofort einen Aktivierungseffekt verwenden.",
- "ad": "Nein. Verpflichtende Triggereffekte werden zuerst aktiviert. Aktivierungseffekte können erst verwendet werden, nachdem diese Kette abgehandelt ist und der Spielzustand offen ist."
+ "a": "No. Mandatory trigger effects activate first. Ignition effects can be used only after that chain resolves and the game state is open."
 },
 {
  "i": "i4ft",
@@ -55603,10 +53527,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Gladiator Beast War Chariot be activated in response to Ally of Justice Catastor's effect?",
  "s": "Catastor's effect activates at the start of the Damage Step; you control a face-up Gladiator Beast and have War Chariot Set.",
- "a": "Yes. Catastor's effect is an activated trigger effect, and War Chariot is a Counter Trap, so it can negate it even in the Damage Step as long as you control a face-up Gladiator Beast.",
- "qd": "Kann „Gladiatorungeheuer-Streitwagen“ als Antwort auf den Effekt von „Verbündeter der Gerechtigkeit Catastor“ aktiviert werden?",
- "sd": "Der Effekt von Catastor wird zu Beginn des Damage Step aktiviert; du kontrollierst ein offenes Gladiator Beast und hast War Chariot gesetzt.",
- "ad": "Ja. Der Effekt von Catastor ist ein aktivierter Triggereffekt, und War Chariot ist eine Konterfalle, daher kann sie ihn sogar im Damage Step annullieren, solange du ein offenes Gladiator Beast kontrollierst."
+ "a": "Yes. Catastor's effect is an activated trigger effect, and War Chariot is a Counter Trap, so it can negate it even in the Damage Step as long as you control a face-up Gladiator Beast."
 },
 {
  "i": "i4fu",
@@ -55614,10 +53535,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Substitoad while Vanity's Fiend is face-up?",
  "s": "Vanity's Fiend is on the field and you want to use Substitoad to Special Summon a Frog.",
- "a": "No. Vanity's Fiend prevents Special Summons, so Substitoad cannot be activated for its effect.",
- "qd": "Kann ich „Ersatzkröte“ aktivieren, während „Einbildungsunterweltler“ offen liegt?",
- "sd": "„Einbildungsunterweltler“ liegt auf dem Spielfeld, und du willst „Ersatzkröte“ verwenden, um einen Frosch als Spezialbeschwörung zu beschwören.",
- "ad": "Nein. „Einbildungsunterweltler“ verhindert Spezialbeschwörungen, daher kann „Ersatzkröte“ für seinen Effekt nicht aktiviert werden."
+ "a": "No. Vanity's Fiend prevents Special Summons, so Substitoad cannot be activated for its effect."
 },
 {
  "i": "i4fv",
@@ -55625,10 +53543,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Goblin Zombie is tributed for Caius while Thunder King Rai-Oh is face-up, does Goblin Zombie still search?",
  "s": "Goblin Zombie is sent to the GY as tribute for Caius while Thunder King Rai-Oh is face-up.",
- "a": "Yes. Goblin Zombie is mandatory and still activates. If Rai-Oh is removed by Caius, the search will resolve.",
- "qd": "Wenn „Goblinzombie“ für Caius als Tribut angeboten wird, während „Donnerkönig Rai-Oh“ offen liegt, sucht „Goblinzombie“ trotzdem?",
- "sd": "„Goblinzombie“ wird als Tribut für Caius auf den Friedhof gelegt, während „Donnerkönig Rai-Oh“ offen liegt.",
- "ad": "Ja. „Goblinzombie“ ist verpflichtend und wird trotzdem aktiviert. Wird Rai-Oh durch Caius entfernt, wird die Suche abgehandelt."
+ "a": "Yes. Goblin Zombie is mandatory and still activates. If Rai-Oh is removed by Caius, the search will resolve."
 },
 {
  "i": "i4fw",
@@ -55636,10 +53551,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Lord British Space Fighter attacks and is destroyed by Ryko's effect, does its battle effect still activate?",
  "s": "Lord British Space Fighter attacks and Ryko later destroys it with its effect.",
- "a": "Yes. Lord British's effect only needs it to have destroyed a monster by battle, so it triggers at the end of the Damage Step (substep 7) even though Ryko destroyed it after damage calculation.",
- "qd": "Wenn „Raumjäger Lord British“ angreift und durch den Effekt von Ryko zerstört wird, wird sein Kampfeffekt trotzdem aktiviert?",
- "sd": "„Raumjäger Lord British“ greift an, und Ryko zerstört ihn später mit seinem Effekt.",
- "ad": "Ja. Der Effekt von Lord British verlangt nur, dass er ein Monster durch Kampf zerstört hat, daher wird er am Ende des Damage Step (Teilschritt 7) getriggert, obwohl Ryko ihn nach der Schadensberechnung zerstört hat."
+ "a": "Yes. Lord British's effect only needs it to have destroyed a monster by battle, so it triggers at the end of the Damage Step (substep 7) even though Ryko destroyed it after damage calculation."
 },
 {
  "i": "i4fx",
@@ -55647,10 +53559,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Morphtronic Accelerator destroys Geartown, does Geartown trigger?",
  "s": "Morphtronic Accelerator resolves, destroying Geartown and drawing a card.",
- "a": "Yes. The destruction and draw are simultaneous in Edison rulings, so Geartown triggers.",
- "qd": "Wenn „Morphtronischer Beschleuniger“ „Antriebsstadt“ zerstört, wird „Antriebsstadt“ getriggert?",
- "sd": "„Morphtronischer Beschleuniger“ wird abgehandelt, zerstört „Antriebsstadt“ und zieht eine Karte.",
- "ad": "Ja. Zerstörung und Ziehen erfolgen nach den Edison-Rulings gleichzeitig, daher wird „Antriebsstadt“ getriggert."
+ "a": "Yes. The destruction and draw are simultaneous in Edison rulings, so Geartown triggers."
 },
 {
  "i": "i4fy",
@@ -55658,10 +53567,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do I need to control another Frog only to activate Unifrog, or also to resolve it?",
  "s": "Unifrog attacks directly and another Frog leaves the field before Unifrog's effect resolves.",
- "a": "Probably only to activate. There is no Edison ruling, but Edison-accurate PSCT treats controlling another Frog as an activation condition, so the effect should still resolve if that Frog leaves the field before resolution.",
- "qd": "Muss ich einen anderen Frosch nur zur Aktivierung von „Einhornfrosch“ kontrollieren oder auch zur Abhandlung?",
- "sd": "„Einhornfrosch“ greift direkt an, und ein anderer Frosch verlässt das Spielfeld, bevor der Effekt von „Einhornfrosch“ abgehandelt wird.",
- "ad": "Wahrscheinlich nur zur Aktivierung. Es gibt kein Edison-Ruling, aber der Edison-genaue PSCT behandelt die Kontrolle über einen anderen Frosch als Aktivierungsbedingung, daher sollte der Effekt trotzdem abgehandelt werden, wenn dieser Frosch vor der Abhandlung das Spielfeld verlässt."
+ "a": "Probably only to activate. There is no Edison ruling, but Edison-accurate PSCT treats controlling another Frog as an activation condition, so the effect should still resolve if that Frog leaves the field before resolution."
 },
 {
  "i": "i4fz",
@@ -55669,10 +53575,7 @@ window.EDFAQ={
  "t": [],
  "q": "How does Light and Darkness Dragon interact with Ultimate Offering?",
  "s": "Ultimate Offering is either already face-up or is being activated while Light and Darkness Dragon is on the field.",
- "a": "If Ultimate Offering is already face-up, LADD cannot negate its effects. If you activate Ultimate Offering while LADD is on the field, LADD can negate the activation and it will be sent to the GY.",
- "qd": "Wie interagiert „Drache des Lichts und der Finsternis“ mit „Letztes Angebot“?",
- "sd": "„Letztes Angebot“ liegt entweder bereits offen oder wird aktiviert, während „Drache des Lichts und der Finsternis“ auf dem Spielfeld liegt.",
- "ad": "Liegt „Letztes Angebot“ bereits offen, kann LADD seine Effekte nicht annullieren. Aktivierst du „Letztes Angebot“, während LADD auf dem Spielfeld liegt, kann LADD die Aktivierung annullieren, und es wird auf den Friedhof gelegt."
+ "a": "If Ultimate Offering is already face-up, LADD cannot negate its effects. If you activate Ultimate Offering while LADD is on the field, LADD can negate the activation and it will be sent to the GY."
 },
 {
  "i": "i4g1",
@@ -55680,10 +53583,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Elemental HERO Prisma copies a name and is later negated by Fiendish Chain, does it keep the copied name?",
  "s": "Prisma uses its effect to copy a Fusion Material's name, then Fiendish Chain negates its effects.",
- "a": "Yes. Prisma keeps the copied name even if its effects are later negated.",
- "qd": "Wenn „Elementar-HELD Prisma“ einen Namen kopiert und später durch „Teuflische Kette“ annulliert wird, behält es den kopierten Namen?",
- "sd": "Prisma verwendet seinen Effekt, um den Namen eines Fusionsmaterials zu kopieren, dann annulliert „Teuflische Kette“ seine Effekte.",
- "ad": "Ja. Prisma behält den kopierten Namen, auch wenn seine Effekte später annulliert werden."
+ "a": "Yes. Prisma keeps the copied name even if its effects are later negated."
 },
 {
  "i": "i4g2",
@@ -55691,10 +53591,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Forbidden Chalice to save Dark Gaia from Bottomless Trap Hole, what ATK does Dark Gaia end with?",
  "s": "Dark Gaia is Summoned by Dark Calling, Bottomless Trap Hole is activated, and Forbidden Chalice is chained.",
- "a": "While Chalice applies, Dark Gaia's ATK-setting effect is negated, so it has 400 ATK (0 + 400). After Chalice ends, its ATK stays 0 (Dani).",
- "qd": "Wenn ich „Verbotener Kelch“ als Kette aktiviere, um Dark Gaia vor „Bodenlose Fallgrube“ zu retten, mit welcher ATK endet Dark Gaia?",
- "sd": "Dark Gaia wird durch „Finsterer Zauberruf“ beschworen, „Bodenlose Fallgrube“ wird aktiviert, und „Verbotener Kelch“ wird als Kette aktiviert.",
- "ad": "Solange Chalice angewendet wird, ist der ATK-festlegende Effekt von Dark Gaia annulliert, daher hat er 400 ATK (0 + 400). Nachdem Chalice endet, bleibt seine ATK bei 0 (Dani)."
+ "a": "While Chalice applies, Dark Gaia's ATK-setting effect is negated, so it has 400 ATK (0 + 400). After Chalice ends, its ATK stays 0 (Dani)."
 },
 {
  "i": "i4g3",
@@ -55702,10 +53599,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Quickdraw Synchron repeatedly activate its effect to drain Light and Darkness Dragon without discarding?",
  "s": "Light and Darkness Dragon is on the field and Quickdraw Synchron attempts to Special Summon itself from the hand.",
- "a": "Yes. In Edison rulings, Quickdraw's discard is part of the effect, so LADD negates it before the discard happens. You can repeat the activation to lower LADD's ATK/DEF.",
- "qd": "Kann „Schnellziehsynchron“ seinen Effekt wiederholt aktivieren, um „Drache des Lichts und der Finsternis“ auszuzehren, ohne abzuwerfen?",
- "sd": "„Drache des Lichts und der Finsternis“ liegt auf dem Spielfeld, und „Schnellziehsynchron“ versucht, sich selbst aus der Hand als Spezialbeschwörung zu beschwören.",
- "ad": "Ja. Nach den Edison-Rulings ist das Abwerfen von Quickdraw Teil des Effekts, daher annulliert LADD ihn, bevor das Abwerfen stattfindet. Du kannst die Aktivierung wiederholen, um die ATK/DEF von LADD zu senken."
+ "a": "Yes. In Edison rulings, Quickdraw's discard is part of the effect, so LADD negates it before the discard happens. You can repeat the activation to lower LADD's ATK/DEF."
 },
 {
  "i": "i4g4",
@@ -55713,10 +53607,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Koa'ki Meiru Powerhand attacks into Ryko, does it negate Ryko's effect?",
  "s": "Powerhand attacks a face-down Ryko, Lightsworn Hunter.",
- "a": "Yes. Ryko is LIGHT, and Powerhand negates the effects of a LIGHT or DARK monster it battles during that Battle Phase while Powerhand is on the field, so Ryko's flip effect is negated.",
- "qd": "Wenn „Krafthand von Koa'ki Meiru“ Ryko angreift, annulliert es den Effekt von Ryko?",
- "sd": "Powerhand greift einen verdeckten „Ryko, Lichtverpflichteter Jäger“ an.",
- "ad": "Ja. Ryko ist LICHT, und Powerhand annulliert die Effekte eines LICHT- oder FINSTERNIS-Monsters, gegen das es in dieser Battle Phase kämpft, solange Powerhand auf dem Spielfeld liegt, daher ist der Flippeffekt von Ryko annulliert."
+ "a": "Yes. Ryko is LIGHT, and Powerhand negates the effects of a LIGHT or DARK monster it battles during that Battle Phase while Powerhand is on the field, so Ryko's flip effect is negated."
 },
 {
  "i": "i4g5",
@@ -55724,10 +53615,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Limit Reverse is protected by Imperial Custom and the revived monster changes battle position, what is destroyed?",
  "s": "Limit Reverse is face-up with Imperial Custom on the field, and the revived Sangan is switched to Defense Position.",
- "a": "Limit Reverse is not destroyed because Imperial Custom protects it, but the monster is still destroyed by Limit Reverse's condition.",
- "qd": "Wenn „Beschränkungsumkehr“ durch „Kaiserlicher Brauch“ geschützt ist und das wiederbelebte Monster seine Kampfposition ändert, was wird zerstört?",
- "sd": "„Beschränkungsumkehr“ liegt offen, während „Kaiserlicher Brauch“ auf dem Spielfeld liegt, und der wiederbelebte Sangan wird in Verteidigungsposition gewechselt.",
- "ad": "„Beschränkungsumkehr“ wird nicht zerstört, weil „Kaiserlicher Brauch“ es schützt, aber das Monster wird durch die Bedingung von „Beschränkungsumkehr“ trotzdem zerstört."
+ "a": "Limit Reverse is not destroyed because Imperial Custom protects it, but the monster is still destroyed by Limit Reverse's condition."
 },
 {
  "i": "i4g7",
@@ -55735,10 +53623,7 @@ window.EDFAQ={
  "t": [],
  "q": "What happens if Non-Fusion Area is chained to Miracle Fusion or Future Fusion?",
  "s": "Non-Fusion Area is activated in response to a Fusion Spell.",
- "a": "Miracle Fusion resolves but cannot Fusion Summon, so nothing is Summoned. Future Fusion still reveals the Fusion Monster and sends its materials when it resolves; only its 2nd Standby Phase Fusion Summon is stopped, if Non-Fusion Area still applies then.",
- "qd": "Was passiert, wenn „Nichtfusions-Gebiet“ als Kette auf „Wunderfusion“ oder „Zukunftsfusion“ aktiviert wird?",
- "sd": "„Nichtfusions-Gebiet“ wird als Antwort auf einen Fusionszauber aktiviert.",
- "ad": "„Wunderfusion“ wird abgehandelt, kann aber keine Fusionsbeschwörung durchführen, daher wird nichts beschworen. „Zukunftsfusion“ zeigt das Fusionsmonster trotzdem vor und legt seine Materialien, wenn es abgehandelt wird; nur seine Fusionsbeschwörung in der 2. Standby Phase wird verhindert, falls „Nichtfusions-Gebiet“ dann noch angewendet wird."
+ "a": "Miracle Fusion resolves but cannot Fusion Summon, so nothing is Summoned. Future Fusion still reveals the Fusion Monster and sends its materials when it resolves; only its 2nd Standby Phase Fusion Summon is stopped, if Non-Fusion Area still applies then."
 },
 {
  "i": "i4g8",
@@ -55746,10 +53631,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a monster declares an attack and is then flipped face-down by Book of Moon, does Red Dragon Archfiend's End Phase effect still treat it as having declared an attack?",
  "s": "You control Red Dragon Archfiend and another monster; that monster declares an attack and is flipped face-down by Book of Moon.",
- "a": "Yes. The monster still declared an attack this turn, so Red Dragon Archfiend's End Phase effect does not destroy it.",
- "qd": "Wenn ein Monster einen Angriff deklariert und dann durch „Buch des Mondes“ verdeckt gedreht wird, behandelt der End-Phase-Effekt von „Rotdrachen-Erzunterweltler“ es trotzdem so, als hätte es einen Angriff deklariert?",
- "sd": "Du kontrollierst „Rotdrachen-Erzunterweltler“ und ein anderes Monster; dieses Monster deklariert einen Angriff und wird durch „Buch des Mondes“ verdeckt gedreht.",
- "ad": "Ja. Das Monster hat in diesem Spielzug trotzdem einen Angriff deklariert, daher zerstört der End-Phase-Effekt von „Rotdrachen-Erzunterweltler“ es nicht."
+ "a": "Yes. The monster still declared an attack this turn, so Red Dragon Archfiend's End Phase effect does not destroy it."
 },
 {
  "i": "i4g9",
@@ -55757,10 +53639,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Neo-Spacian Grand Mole returns a Gladiator Beast Fusion monster equipped with Gladiator Beast's Battle Manica, does Manica return to the hand?",
  "s": "A Gladiator Beast Fusion monster equipped with Gladiator Beast's Battle Manica battles Neo-Spacian Grand Mole, and Grand Mole's effect returns both monsters.",
- "a": "Yes. A Fusion monster that would go to the hand goes back to the Extra Deck, and a monster returned to the Extra Deck counts as returned to the Deck. Manica, Gladius and Halberd all say 'returned from your side of the field to the Deck', so Manica is sent to the GY and returns to your hand.",
- "qd": "Wenn „Neo-Weltraum Grand Mole“ ein Gladiator-Beast-Fusionsmonster zurückgibt, das mit „Kampfarmschutz der Gladiatorungeheuer“ ausgerüstet ist, kehrt Manica auf die Hand zurück?",
- "sd": "Ein Gladiator-Beast-Fusionsmonster, das mit „Kampfarmschutz der Gladiatorungeheuer“ ausgerüstet ist, kämpft gegen „Neo-Weltraum Grand Mole“, und der Effekt von Grand Mole gibt beide Monster zurück.",
- "ad": "Ja. Ein Fusionsmonster, das auf die Hand kommen würde, kehrt ins Extra Deck zurück, und ein ins Extra Deck zurückgegebenes Monster gilt als ins Deck zurückgegeben. Manica, Gladius und Halberd sagen alle „von deiner Spielfeldseite ins Deck zurückgegeben“, daher wird Manica auf den Friedhof gelegt und kehrt auf deine Hand zurück."
+ "a": "Yes. A Fusion monster that would go to the hand goes back to the Extra Deck, and a monster returned to the Extra Deck counts as returned to the Deck. Manica, Gladius and Halberd all say 'returned from your side of the field to the Deck', so Manica is sent to the GY and returns to your hand."
 },
 {
  "i": "i4ga",
@@ -55768,10 +53647,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Bottomless Trap Hole be used if Call of the Haunted or Return from the Different Dimension is Chain Link 2 or higher?",
  "s": "A monster is Special Summoned by Call of the Haunted or Return from the Different Dimension as Chain Link 2 or higher.",
- "a": "No. Bottomless Trap Hole will miss timing because the Summon was not the last thing to happen.",
- "qd": "Kann „Bodenlose Fallgrube“ verwendet werden, wenn „Ruf der Gejagten“ oder „Rückkehr aus der anderen Dimension“ Glied 2 oder höher ist?",
- "sd": "Ein Monster wird durch „Ruf der Gejagten“ oder „Rückkehr aus der anderen Dimension“ als Glied 2 oder höher als Spezialbeschwörung beschworen.",
- "ad": "Nein. „Bodenlose Fallgrube“ verpasst den Zeitpunkt, weil die Beschwörung nicht das Letzte war, was passiert ist."
+ "a": "No. Bottomless Trap Hole will miss timing because the Summon was not the last thing to happen."
 },
 {
  "i": "i4gb",
@@ -55779,10 +53655,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Light and Darkness Dragon negate Gorz or Tragoedia in the hand?",
  "s": "Gorz or Tragoedia activates from the hand and Light and Darkness Dragon is on the field.",
- "a": "Yes. LADD can negate their activations, and they remain in the hand because they were not on the field to be destroyed.",
- "qd": "Kann „Drache des Lichts und der Finsternis“ Gorz oder „Tragödia“ in der Hand annullieren?",
- "sd": "Gorz oder „Tragödia“ wird aus der Hand aktiviert, und „Drache des Lichts und der Finsternis“ liegt auf dem Spielfeld.",
- "ad": "Ja. LADD kann ihre Aktivierungen annullieren, und sie bleiben in der Hand, weil sie nicht auf dem Spielfeld waren, um zerstört zu werden."
+ "a": "Yes. LADD can negate their activations, and they remain in the hand because they were not on the field to be destroyed."
 },
 {
  "i": "i4gc",
@@ -55790,10 +53663,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Simorgh, Bird of Ancestry let you Normal Summon Level 5/6 WIND monsters without Tribute, and is it mandatory?",
  "s": "Simorgh, Bird of Ancestry is face-up while you Normal Summon a Level 5 or 6 WIND monster.",
- "a": "Yes, and it is not optional. While Simorgh is face-up, Level 5-6 WIND monsters are Normal Summoned or Set without Tributing (not Tribute Summons), and Level 7+ WIND monsters need 1 less Tribute, for both players.",
- "qd": "Erlaubt „Simorgh, Vogel der Ahnen“, WIND-Monster der Stufe 5/6 ohne Tribut als Normalbeschwörung zu beschwören, und ist das verpflichtend?",
- "sd": "„Simorgh, Vogel der Ahnen“ liegt offen, während du ein WIND-Monster der Stufe 5 oder 6 als Normalbeschwörung beschwörst.",
- "ad": "Ja, und es ist nicht optional. Solange Simorgh offen liegt, werden WIND-Monster der Stufe 5–6 ohne Tribut als Normalbeschwörung beschworen oder gesetzt (keine Tributbeschwörungen), und WIND-Monster der Stufe 7 oder höher brauchen 1 Tribut weniger, für beide Spieler."
+ "a": "Yes, and it is not optional. While Simorgh is face-up, Level 5-6 WIND monsters are Normal Summoned or Set without Tributing (not Tribute Summons), and Level 7+ WIND monsters need 1 less Tribute, for both players."
 },
 {
  "i": "i4gd",
@@ -55801,10 +53671,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Limiter Removal be used after Gorz triggers to increase the damage?",
  "s": "An attack is declared and Gorz is about to trigger after damage calculation.",
- "a": "No. Limiter Removal must be used before damage calculation. Gorz triggers after damage calculation, so it is too late.",
- "qd": "Kann „Begrenzer-Entferner“ verwendet werden, nachdem Gorz getriggert wurde, um den Schaden zu erhöhen?",
- "sd": "Ein Angriff wird deklariert, und Gorz steht kurz davor, nach der Schadensberechnung getriggert zu werden.",
- "ad": "Nein. „Begrenzer-Entferner“ muss vor der Schadensberechnung verwendet werden. Gorz wird nach der Schadensberechnung getriggert, daher ist es zu spät."
+ "a": "No. Limiter Removal must be used before damage calculation. Gorz triggers after damage calculation, so it is too late."
 },
 {
  "i": "i4ge",
@@ -55812,10 +53679,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Mind Control Koa'ki Meiru Drago, does it return at the End Phase or get destroyed?",
  "s": "Koa'ki Meiru Drago is controlled with Mind Control until the End Phase.",
- "a": "Your choice, as turn player. If Mind Control's return is applied first, Drago goes back to its owner; if Drago's maintenance is applied first, you can pay it or not pay and destroy Drago. Its owner pays only in their own End Phase.",
- "qd": "Wenn ich „Drache von Koa'ki Meiru“ mit „Gedankenkontrolle“ übernehme, kehrt er in der End Phase zurück oder wird er zerstört?",
- "sd": "„Drache von Koa'ki Meiru“ wird mit „Gedankenkontrolle“ bis zur End Phase kontrolliert.",
- "ad": "Das entscheidest du als Spieler am Zug. Wird zuerst die Rückkehr durch „Gedankenkontrolle“ angewendet, geht Drago zu seinem Besitzer zurück; wird zuerst die Erhaltung von Drago angewendet, kannst du sie bezahlen oder nicht bezahlen und Drago zerstören. Sein Besitzer bezahlt nur in seiner eigenen End Phase."
+ "a": "Your choice, as turn player. If Mind Control's return is applied first, Drago goes back to its owner; if Drago's maintenance is applied first, you can pay it or not pay and destroy Drago. Its owner pays only in their own End Phase."
 },
 {
  "i": "i4gf",
@@ -55823,10 +53687,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Dragon negate the effects of Tytannial or Heraklinos that destroy a Spell/Trap?",
  "s": "Tytannial or Heraklinos activates an effect that will destroy a Spell/Trap on the field.",
- "a": "Yes. In Edison rulings, Stardust Dragon can negate effects that would destroy a card on the field in this situation.",
- "qd": "Kann „Sternenstaubdrache“ die Effekte von Tytannial oder Heraklinos annullieren, die eine Zauber-/Fallenkarte zerstören?",
- "sd": "Tytannial oder Heraklinos aktiviert einen Effekt, der eine Zauber-/Fallenkarte auf dem Spielfeld zerstören wird.",
- "ad": "Ja. Nach den Edison-Rulings kann „Sternenstaubdrache“ in dieser Situation Effekte annullieren, die eine Karte auf dem Spielfeld zerstören würden."
+ "a": "Yes. In Edison rulings, Stardust Dragon can negate effects that would destroy a card on the field in this situation."
 },
 {
  "i": "i4gg",
@@ -55834,10 +53695,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ryko activates in the Damage Step, can I chain a Spell/Trap like Legacy of Yata-Garasu?",
  "s": "Ryko is flipped and its effect activates during the Damage Step.",
- "a": "No. Only certain cards (like Counter Traps and specific damage-step-legal effects) can be activated in the Damage Step.",
- "qd": "Wenn Ryko im Damage Step aktiviert wird, kann ich eine Zauber-/Fallenkarte wie „Vermächtnis von Yata-Garasu“ als Kette aktivieren?",
- "sd": "Ryko wird aufgedeckt, und sein Effekt wird während des Damage Step aktiviert.",
- "ad": "Nein. Nur bestimmte Karten (wie Konterfallen und bestimmte im Damage Step zulässige Effekte) können im Damage Step aktiviert werden."
+ "a": "No. Only certain cards (like Counter Traps and specific damage-step-legal effects) can be activated in the Damage Step."
 },
 {
  "i": "i4gh",
@@ -55845,10 +53703,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Armory Arm is equipped to Spirit Reaper and Reaper is destroyed by its own effect, what happens to Armory Arm?",
  "s": "Spirit Reaper is equipped with Armory Arm and then leaves the field.",
- "a": "Armory Arm is sent to the GY immediately when the equipped monster leaves the field.",
- "qd": "Wenn „Waffe aus der Waffenkammer“ an „Geister-Sensenmann“ ausgerüstet ist und Reaper durch seinen eigenen Effekt zerstört wird, was passiert mit „Waffe aus der Waffenkammer“?",
- "sd": "„Geister-Sensenmann“ ist mit „Waffe aus der Waffenkammer“ ausgerüstet und verlässt dann das Spielfeld.",
- "ad": "„Waffe aus der Waffenkammer“ wird sofort auf den Friedhof gelegt, wenn das ausgerüstete Monster das Spielfeld verlässt."
+ "a": "Armory Arm is sent to the GY immediately when the equipped monster leaves the field."
 },
 {
  "i": "i4gi",
@@ -55856,10 +53711,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I use Enemy Controller twice in one turn on the same monster if it returns in the End Phase?",
  "s": "Enemy Controller takes a monster and it returns at the End Phase, then Enemy Controller is activated again.",
- "a": "Yes. Once control returns, you may activate Enemy Controller again if you can pay the cost.",
- "qd": "Kann ich „Feindkontrolle“ in einem Spielzug zweimal auf dasselbe Monster verwenden, wenn es in der End Phase zurückkehrt?",
- "sd": "„Feindkontrolle“ übernimmt ein Monster, und es kehrt in der End Phase zurück, dann wird „Feindkontrolle“ erneut aktiviert.",
- "ad": "Ja. Sobald die Kontrolle zurückkehrt, darfst du „Feindkontrolle“ erneut aktivieren, wenn du die Kosten bezahlen kannst."
+ "a": "Yes. Once control returns, you may activate Enemy Controller again if you can pay the cost."
 },
 {
  "i": "i4gj",
@@ -55867,10 +53719,7 @@ window.EDFAQ={
  "t": [],
  "q": "If XX-Saber Hyunlei is Summoned while Level Limit - Area B is face-up, is it forced to Defense Position?",
  "s": "Level Limit - Area B is face-up and XX-Saber Hyunlei is Synchro Summoned.",
- "a": "Yes. Level Limit applies immediately on Summon, so Hyunlei is turned to Defense Position before its effect resolves.",
- "qd": "Wenn „XX-Säbel-Hyunlei“ beschworen wird, während „Stufenbeschränkung - Gebiet B“ offen liegt, wird er in die Verteidigungsposition gezwungen?",
- "sd": "„Stufenbeschränkung - Gebiet B“ liegt offen, und „XX-Säbel-Hyunlei“ wird als Synchrobeschwörung beschworen.",
- "ad": "Ja. Level Limit wird sofort bei der Beschwörung angewendet, daher wird Hyunlei in Verteidigungsposition gedreht, bevor sein Effekt abgehandelt wird."
+ "a": "Yes. Level Limit applies immediately on Summon, so Hyunlei is turned to Defense Position before its effect resolves."
 },
 {
  "i": "i4gk",
@@ -55878,10 +53727,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Cold Wave stop a Level Limit - Area B that is already face-up?",
  "s": "Level Limit - Area B is face-up and Cold Wave is activated.",
- "a": "No. Cold Wave stops activating new Spell/Trap effects, but it does not turn off already face-up continuous effects.",
- "qd": "Stoppt „Kalte Welle“ ein „Stufenbeschränkung - Gebiet B“, das bereits offen liegt?",
- "sd": "„Stufenbeschränkung - Gebiet B“ liegt offen, und „Kalte Welle“ wird aktiviert.",
- "ad": "Nein. „Kalte Welle“ verhindert die Aktivierung neuer Zauber-/Fallen-Effekte, schaltet aber bereits offen liegende Dauereffekte nicht ab."
+ "a": "No. Cold Wave stops activating new Spell/Trap effects, but it does not turn off already face-up continuous effects."
 },
 {
  "i": "i4gl",
@@ -55889,10 +53735,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Mask of Restrict prevent Synchro Summoning?",
  "s": "Mask of Restrict is face-up and a player wants to Synchro Summon.",
- "a": "No. Mask of Restrict only prevents Tributing for Summons or effects; it does not affect Synchro Summons.",
- "qd": "Verhindert „Maske der Beschränkung“ Synchrobeschwörungen?",
- "sd": "„Maske der Beschränkung“ liegt offen, und ein Spieler will eine Synchrobeschwörung durchführen.",
- "ad": "Nein. „Maske der Beschränkung“ verhindert nur das Anbieten als Tribut für Beschwörungen oder Effekte; Synchrobeschwörungen sind davon nicht betroffen."
+ "a": "No. Mask of Restrict only prevents Tributing for Summons or effects; it does not affect Synchro Summons."
 },
 {
  "i": "i4gm",
@@ -55900,10 +53743,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Diamond Dude sends Trade-In or Lightning Vortex, do I activate them next turn without paying their costs?",
  "s": "Diamond Dude sends a Spell to the GY and its effect is set to be used next turn.",
- "a": "Yes. Diamond Dude lets you activate that Spell next turn without paying its activation cost.",
- "qd": "Wenn Diamond Dude „Inzahlungnahme“ oder „Blitzeinschlag“ legt, aktiviere ich sie im nächsten Spielzug, ohne ihre Kosten zu bezahlen?",
- "sd": "Diamond Dude legt einen Zauber auf den Friedhof, und sein Effekt soll im nächsten Spielzug verwendet werden.",
- "ad": "Ja. Diamond Dude lässt dich diesen Zauber im nächsten Spielzug aktivieren, ohne seine Aktivierungskosten zu bezahlen."
+ "a": "Yes. Diamond Dude lets you activate that Spell next turn without paying its activation cost."
 },
 {
  "i": "i4gn",
@@ -55911,10 +53751,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Imperial Iron Wall to Dimensional Prison, can my opponent chain another Dimensional Prison?",
  "s": "An attack is declared and Dimensional Prison is activated as Chain Link 1 with Imperial Iron Wall as Chain Link 2.",
- "a": "Yes, and it works. The second Dimensional Prison is Chain Link 3 and resolves before Imperial Iron Wall (CL2) applies, so it banishes the attacker; the first Dimensional Prison (CL1) then cannot banish.",
- "qd": "Wenn ich „Kaiserliche Eisenmauer“ als Kette auf „Dimensionsgefängnis“ aktiviere, kann mein Gegner ein weiteres „Dimensionsgefängnis“ als Kette aktivieren?",
- "sd": "Ein Angriff wird deklariert, und „Dimensionsgefängnis“ wird als Glied 1 mit „Kaiserliche Eisenmauer“ als Glied 2 aktiviert.",
- "ad": "Ja, und es funktioniert. Das zweite „Dimensionsgefängnis“ ist Glied 3 und wird abgehandelt, bevor „Kaiserliche Eisenmauer“ (Glied 2) angewendet wird, daher verbannt es den Angreifer; das erste „Dimensionsgefängnis“ (Glied 1) kann dann nicht verbannen."
+ "a": "Yes, and it works. The second Dimensional Prison is Chain Link 3 and resolves before Imperial Iron Wall (CL2) applies, so it banishes the attacker; the first Dimensional Prison (CL1) then cannot banish."
 },
 {
  "i": "i4go",
@@ -55922,10 +53759,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Starlight Road if only one card I control would be destroyed?",
  "s": "An effect would destroy a single card you control.",
- "a": "No. Starlight Road requires that two or more of your cards would be destroyed.",
- "qd": "Kann ich „Straße zum Sternenlicht“ aktivieren, wenn nur eine Karte, die ich kontrolliere, zerstört würde?",
- "sd": "Ein Effekt würde eine einzelne Karte zerstören, die du kontrollierst.",
- "ad": "Nein. „Straße zum Sternenlicht“ verlangt, dass zwei oder mehr deiner Karten zerstört würden."
+ "a": "No. Starlight Road requires that two or more of your cards would be destroyed."
 },
 {
  "i": "i4gp",
@@ -55933,10 +53767,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do when sent to the GY effects activate on monsters Special Summoned by Debris Dragon?",
  "s": "A monster Special Summoned by Debris Dragon is later sent to the GY.",
- "a": "Yes. Debris Dragon only negates effects while the monster is on the field, so sent to GY triggers can still activate when it goes to the GY.",
- "qd": "Werden „wenn auf den Friedhof gelegt“-Effekte bei Monstern aktiviert, die durch „Trümmerdrache“ als Spezialbeschwörung beschworen wurden?",
- "sd": "Ein durch „Trümmerdrache“ als Spezialbeschwörung beschworenes Monster wird später auf den Friedhof gelegt.",
- "ad": "Ja. „Trümmerdrache“ annulliert Effekte nur, solange das Monster auf dem Spielfeld liegt, daher können „auf den Friedhof gelegt“-Trigger trotzdem aktiviert werden, wenn es auf den Friedhof kommt."
+ "a": "Yes. Debris Dragon only negates effects while the monster is on the field, so sent to GY triggers can still activate when it goes to the GY."
 },
 {
  "i": "i4gq",
@@ -55944,10 +53775,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Gigantes was properly Summoned and later banished, can it be Special Summoned from banished?",
  "s": "Gigantes is properly Summoned, then banished, and a player wants to revive it from banished.",
- "a": "Yes. Properly Summoned monsters that have a Summoning condition like Gigantes can be revived from the banished zone, but not if they were never properly Summoned.",
- "qd": "Wenn Gigantes ordnungsgemäß beschworen und später verbannt wurde, kann er aus dem Verbannt-Bereich als Spezialbeschwörung beschworen werden?",
- "sd": "Gigantes wird ordnungsgemäß beschworen, dann verbannt, und ein Spieler will ihn aus dem Verbannt-Bereich wiederbeleben.",
- "ad": "Ja. Ordnungsgemäß beschworene Monster mit einer Beschwörungsbedingung wie Gigantes können aus dem Verbannt-Bereich wiederbelebt werden, aber nicht, wenn sie nie ordnungsgemäß beschworen wurden."
+ "a": "Yes. Properly Summoned monsters that have a Summoning condition like Gigantes can be revived from the banished zone, but not if they were never properly Summoned."
 },
 {
  "i": "i4gr",
@@ -55955,10 +53783,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a Synchro Summon is negated by Royal Oppression, does Goblin Zombie still trigger?",
  "s": "Goblin Zombie is used as Synchro Material and Royal Oppression negates the Summon.",
- "a": "Yes. Goblin Zombie was still sent to the GY as material, so its mandatory trigger can activate after the summon negation window.",
- "qd": "Wenn eine Synchrobeschwörung durch „Unterdrückungsherrschaft“ annulliert wird, wird „Goblinzombie“ trotzdem getriggert?",
- "sd": "„Goblinzombie“ wird als Synchromaterial verwendet, und „Unterdrückungsherrschaft“ annulliert die Beschwörung.",
- "ad": "Ja. „Goblinzombie“ wurde trotzdem als Material auf den Friedhof gelegt, daher kann sein verpflichtender Trigger nach dem Fenster für die Annullierung von Beschwörungen aktiviert werden."
+ "a": "Yes. Goblin Zombie was still sent to the GY as material, so its mandatory trigger can activate after the summon negation window."
 },
 {
  "i": "i4gs",
@@ -55966,10 +53791,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Double Summon allow an extra Normal Set in Edison?",
  "s": "Double Summon is activated and you want to use the extra Normal Summon or Set.",
- "a": "Yes. It grants an additional Normal Summon or Set.",
- "qd": "Erlaubt „Doppelbeschwörung“ in Edison ein zusätzliches Normales Setzen?",
- "sd": "„Doppelbeschwörung“ wird aktiviert, und du willst die zusätzliche Normalbeschwörung oder das zusätzliche Setzen verwenden.",
- "ad": "Ja. Es gewährt eine zusätzliche Normalbeschwörung oder ein zusätzliches Setzen."
+ "a": "Yes. It grants an additional Normal Summon or Set."
 },
 {
  "i": "i4gt",
@@ -55977,10 +53799,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Tytannial negate Mirror Force, Torrential Tribute, or Creature Swap?",
  "s": "Those cards are activated while Tytannial is on the field.",
- "a": "No. Tytannial only negates effects that target, and these cards do not target.",
- "qd": "Kann Tytannial „Spiegelkraft“, „Reißender Tribut“ oder „Kreaturentausch“ annullieren?",
- "sd": "Diese Karten werden aktiviert, während Tytannial auf dem Spielfeld liegt.",
- "ad": "Nein. Tytannial annulliert nur Effekte, die ein Ziel wählen, und diese Karten wählen kein Ziel."
+ "a": "No. Tytannial only negates effects that target, and these cards do not target."
 },
 {
  "i": "i4gw",
@@ -55988,10 +53807,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Gladiator Beast War Chariot negate Jain's ATK boost in the Damage Step?",
  "s": "Jain is battling and its ATK boost is applying in the Damage Step.",
- "a": "No. Jain's ATK boost is a continuous effect and does not activate, so War Chariot cannot negate it.",
- "qd": "Kann „Gladiatorungeheuer-Streitwagen“ die ATK-Erhöhung von Jain im Damage Step annullieren?",
- "sd": "Jain kämpft, und seine ATK-Erhöhung wird im Damage Step angewendet.",
- "ad": "Nein. Die ATK-Erhöhung von Jain ist ein Dauereffekt und wird nicht aktiviert, daher kann War Chariot sie nicht annullieren."
+ "a": "No. Jain's ATK boost is a continuous effect and does not activate, so War Chariot cannot negate it."
 },
 {
  "i": "i4gx",
@@ -55999,10 +53815,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a Gladiator Beast tags out and I negate the effect with Herald of Orange Light, can they still use War Chariot?",
  "s": "A Gladiator Beast is returned to the Deck as a cost and its effect is negated by Herald of Orange Light.",
- "a": "No. The Gladiator Beast is no longer on the field, so it cannot be used to activate War Chariot.",
- "qd": "Wenn ein Gladiator Beast ausgewechselt wird und ich den Effekt mit „Herold des orangen Lichts“ annulliere, kann der Gegner trotzdem War Chariot verwenden?",
- "sd": "Ein Gladiator Beast wird als Kosten ins Deck zurückgegeben, und sein Effekt wird durch „Herold des orangen Lichts“ annulliert.",
- "ad": "Nein. Das Gladiator Beast liegt nicht mehr auf dem Spielfeld, daher kann es nicht verwendet werden, um War Chariot zu aktivieren."
+ "a": "No. The Gladiator Beast is no longer on the field, so it cannot be used to activate War Chariot."
 },
 {
  "i": "i4gy",
@@ -56010,10 +53823,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I chain block Gladiator Beast War Chariot by ordering Blizzard and Black Whirlwind?",
  "s": "Blizzard is Summoned with Black Whirlwind active and both effects would trigger.",
- "a": "Yes. You can make Blizzard Chain Link 1 and Whirlwind Chain Link 2 so Chariot cannot be chained to Blizzard's effect.",
- "qd": "Kann ich „Gladiatorungeheuer-Streitwagen“ per Kettenblock umgehen, indem ich Blizzard und „Schwarzer Wirbelwind“ anordne?",
- "sd": "Blizzard wird beschworen, während „Schwarzer Wirbelwind“ aktiv ist, und beide Effekte würden getriggert.",
- "ad": "Ja. Du kannst Blizzard zu Glied 1 und Whirlwind zu Glied 2 machen, sodass Chariot nicht als Kette auf den Effekt von Blizzard aktiviert werden kann."
+ "a": "Yes. You can make Blizzard Chain Link 1 and Whirlwind Chain Link 2 so Chariot cannot be chained to Blizzard's effect."
 },
 {
  "i": "i4gz",
@@ -56021,10 +53831,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Koa'ki Meiru Rooklord target?",
  "s": "Rooklord activates its effect to destroy a card.",
- "a": "Yes. It targets, even though the old text does not use modern targeting wording.",
- "qd": "Wählt „Turmherr von Koa'ki Meiru“ ein Ziel?",
- "sd": "Rooklord aktiviert seinen Effekt, um eine Karte zu zerstören.",
- "ad": "Ja. Er wählt ein Ziel, auch wenn der alte Text keine moderne Ziel-Formulierung verwendet."
+ "a": "Yes. It targets, even though the old text does not use modern targeting wording."
 },
 {
  "i": "i4h0",
@@ -56032,10 +53839,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a Gladiator Beast destroyed a monster by battle, can it still tag out if D - Fortune ends the Battle Phase?",
  "s": "A Gladiator Beast wins a battle and later D - Fortune resolves, ending the Battle Phase.",
- "a": "Yes. The end of the Battle Phase still occurs, so the Gladiator Beast can activate its tag-out effect if the battle reached damage calculation.",
- "qd": "Wenn ein Gladiator Beast ein Monster durch Kampf zerstört hat, kann es trotzdem ausgewechselt werden, wenn „D - Geschick“ die Battle Phase beendet?",
- "sd": "Ein Gladiator Beast gewinnt einen Kampf, und später wird „D - Geschick“ abgehandelt und beendet die Battle Phase.",
- "ad": "Ja. Das Ende der Battle Phase findet trotzdem statt, daher kann das Gladiator Beast seinen Auswechsel-Effekt aktivieren, wenn der Kampf die Schadensberechnung erreicht hat."
+ "a": "Yes. The end of the Battle Phase still occurs, so the Gladiator Beast can activate its tag-out effect if the battle reached damage calculation."
 },
 {
  "i": "i4h1",
@@ -56043,10 +53847,7 @@ window.EDFAQ={
  "t": [],
  "q": "While Skill Drain is face-up, can Double-Edged Sword Technique Special Summon two Grandmasters of the Six Samurai?",
  "s": "Two Grandmasters are Special Summoned while Skill Drain is face-up.",
- "a": "No. Skill Drain negates Grandmaster's 'only control 1' rule only while it is face-up on the field. The cards in the GY still apply it, so you cannot Summon a second Grandmaster or two at once. If two Grandmasters somehow end up face-up under Skill Drain (both flipped face-up), neither is destroyed until Skill Drain leaves.",
- "qd": "Kann „Technik des zweischneidigen Schwerts“ zwei Grandmasters of the Six Samurai als Spezialbeschwörung beschwören, während „Kräfte rauben“ offen liegt?",
- "sd": "Zwei Grandmasters werden als Spezialbeschwörung beschworen, während „Kräfte rauben“ offen liegt.",
- "ad": "Nein. „Kräfte rauben“ annulliert die „kontrolliere nur 1“-Regel von Grandmaster nur, solange er offen auf dem Spielfeld liegt. Die Karten im Friedhof wenden sie weiterhin an, daher kannst du keinen zweiten Grandmaster beschwören, und auch nicht zwei auf einmal. Liegen zwei Grandmasters auf irgendeine Weise unter „Kräfte rauben“ offen (beide aufgedeckt), wird keiner zerstört, bis „Kräfte rauben“ das Spielfeld verlässt."
+ "a": "No. Skill Drain negates Grandmaster's 'only control 1' rule only while it is face-up on the field. The cards in the GY still apply it, so you cannot Summon a second Grandmaster or two at once. If two Grandmasters somehow end up face-up under Skill Drain (both flipped face-up), neither is destroyed until Skill Drain leaves."
 },
 {
  "i": "i4h2",
@@ -56054,10 +53855,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dark Grepher sends Jinzo - Returner from the Deck to the GY, does it activate?",
  "s": "Dark Grepher's effect sends Jinzo - Returner from the Deck to the GY.",
- "a": "Yes. Because it is sent by an effect, Jinzo - Returner can activate. If it was discarded as a cost, it would miss timing.",
- "qd": "Wenn „Finsterer Grepher“ „Jinzo - Rückholer“ aus dem Deck auf den Friedhof legt, wird er aktiviert?",
- "sd": "Der Effekt von „Finsterer Grepher“ legt „Jinzo - Rückholer“ aus dem Deck auf den Friedhof.",
- "ad": "Ja. Weil er durch einen Effekt gelegt wird, kann „Jinzo - Rückholer“ aktiviert werden. Wäre er als Kosten abgeworfen worden, würde er den Zeitpunkt verpassen."
+ "a": "Yes. Because it is sent by an effect, Jinzo - Returner can activate. If it was discarded as a cost, it would miss timing."
 },
 {
  "i": "i4h3",
@@ -56065,10 +53863,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Brain Control my opponent's Alius, can they chain Gemini Spark targeting Brain Control?",
  "s": "Brain Control is activated and the opponent wants to respond with Gemini Spark.",
- "a": "Yes. Brain Control is on the field during the chain, so it is a legal target for Gemini Spark.",
- "qd": "Wenn ich den Alius meines Gegners mit „Gehirnkontrolle“ übernehme, kann er „Zwillingsfunke“ mit „Gehirnkontrolle“ als Ziel als Kette aktivieren?",
- "sd": "„Gehirnkontrolle“ wird aktiviert, und der Gegner will mit „Zwillingsfunke“ antworten.",
- "ad": "Ja. „Gehirnkontrolle“ liegt während der Kette auf dem Spielfeld, daher ist es ein zulässiges Ziel für „Zwillingsfunke“."
+ "a": "Yes. Brain Control is on the field during the chain, so it is a legal target for Gemini Spark."
 },
 {
  "i": "i4h4",
@@ -56076,10 +53871,7 @@ window.EDFAQ={
  "t": [],
  "q": "After a monster returns at the End Phase from Brain Control, can I use Enemy Controller on it in the same End Phase?",
  "s": "A monster returns to its owner at the End Phase after Brain Control, and Enemy Controller is available.",
- "a": "Yes. Once it returns, you may activate Enemy Controller if you can pay the cost.",
- "qd": "Nachdem ein Monster in der End Phase von „Gehirnkontrolle“ zurückkehrt, kann ich in derselben End Phase „Feindkontrolle“ darauf verwenden?",
- "sd": "Ein Monster kehrt nach „Gehirnkontrolle“ in der End Phase zu seinem Besitzer zurück, und „Feindkontrolle“ ist verfügbar.",
- "ad": "Ja. Sobald es zurückkehrt, darfst du „Feindkontrolle“ aktivieren, wenn du die Kosten bezahlen kannst."
+ "a": "Yes. Once it returns, you may activate Enemy Controller if you can pay the cost."
 },
 {
  "i": "i4h5",
@@ -56087,10 +53879,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Colossal Fighter's revival effect activate in the Damage Step, and can it be stopped by D.D. Crow?",
  "s": "Colossal Fighter is destroyed by battle and its effect would activate during the Damage Step.",
- "a": "It activates in the Damage Step, so D.D. Crow cannot be chained to it in that timing.",
- "qd": "Wird der Wiederbelebungseffekt von „Kolossaler Kämpfer“ im Damage Step aktiviert, und kann „D.D. Krähe“ ihn stoppen?",
- "sd": "„Kolossaler Kämpfer“ wird durch Kampf zerstört, und sein Effekt würde während des Damage Step aktiviert werden.",
- "ad": "Er wird im Damage Step aktiviert, daher kann „D.D. Krähe“ zu diesem Zeitpunkt nicht darauf als Kette aktiviert werden."
+ "a": "It activates in the Damage Step, so D.D. Crow cannot be chained to it in that timing."
 },
 {
  "i": "i4h6",
@@ -56098,10 +53887,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Goblin Zombie is used to Synchro Summon Black Rose Dragon, does Goblin Zombie have to be Chain Link 1?",
  "s": "Goblin Zombie is sent to the GY as Synchro Material for Black Rose Dragon and its effect triggers.",
- "a": "Yes. Goblin Zombie is a mandatory trigger and will be Chain Link 1. If Black Rose Dragon's effect is activated, it will be Chain Link 2, which can make optional when effects miss timing.",
- "qd": "Wenn „Goblinzombie“ verwendet wird, um „Schwarzer Rosendrache“ als Synchrobeschwörung zu beschwören, muss „Goblinzombie“ Glied 1 sein?",
- "sd": "„Goblinzombie“ wird als Synchromaterial für „Schwarzer Rosendrache“ auf den Friedhof gelegt, und sein Effekt wird getriggert.",
- "ad": "Ja. „Goblinzombie“ ist ein verpflichtender Trigger und wird Glied 1. Wird der Effekt von „Schwarzer Rosendrache“ aktiviert, wird er Glied 2, was optionale „Wenn“-Effekte den Zeitpunkt verpassen lassen kann."
+ "a": "Yes. Goblin Zombie is a mandatory trigger and will be Chain Link 1. If Black Rose Dragon's effect is activated, it will be Chain Link 2, which can make optional when effects miss timing."
 },
 {
  "i": "i4h7",
@@ -56109,10 +53895,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Herald of Orange Light negate Light and Darkness Dragon, and can LADD negate Ultimate Offering that is already face-up?",
  "s": "Light and Darkness Dragon is on the field while Ultimate Offering is face-up, and Herald of Orange Light is in hand.",
- "a": "Herald of Orange Light can negate LADD's activated effect. LADD can only negate the activation of a Spell/Trap, not the effects of one already face-up, so Ultimate Offering can be used.",
- "qd": "Kann „Herold des orangen Lichts“ „Drache des Lichts und der Finsternis“ annullieren, und kann LADD ein bereits offenes „Letztes Angebot“ annullieren?",
- "sd": "„Drache des Lichts und der Finsternis“ liegt auf dem Spielfeld, während „Letztes Angebot“ offen liegt, und „Herold des orangen Lichts“ ist in der Hand.",
- "ad": "„Herold des orangen Lichts“ kann den aktivierten Effekt von LADD annullieren. LADD kann nur die Aktivierung einer Zauber-/Fallenkarte annullieren, nicht die Effekte einer bereits offenen, daher kann „Letztes Angebot“ verwendet werden."
+ "a": "Herald of Orange Light can negate LADD's activated effect. LADD can only negate the activation of a Spell/Trap, not the effects of one already face-up, so Ultimate Offering can be used."
 },
 {
  "i": "i4h8",
@@ -56120,10 +53903,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you activate a second Super Rejuvenation in the End Phase after drawing from the first?",
  "s": "Super Rejuvenation resolves in the End Phase and draws cards.",
- "a": "Yes. You can activate another copy in a new chain in the same End Phase to draw again.",
- "qd": "Kann man in der End Phase ein zweites „Superverjüngung“ aktivieren, nachdem man durch das erste gezogen hat?",
- "sd": "„Superverjüngung“ wird in der End Phase abgehandelt und zieht Karten.",
- "ad": "Ja. Du kannst in derselben End Phase ein weiteres Exemplar in einer neuen Kette aktivieren, um erneut zu ziehen."
+ "a": "Yes. You can activate another copy in a new chain in the same End Phase to draw again."
 },
 {
  "i": "i4h9",
@@ -56131,10 +53911,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Spirit Reaper is targeted by Dark End Dragon but Dark End is removed before resolution, does Reaper still destroy itself?",
  "s": "Dark End Dragon activates its effect targeting Spirit Reaper, then Dark End is removed.",
- "a": "Yes. Spirit Reaper destroys itself after resolving an effect that targeted it, even if Dark End's effect does nothing because Dark End left the field. Only negating the activation of the targeting effect would save it.",
- "qd": "Wenn „Geister-Sensenmann“ von „Finsternis End-Drache“ als Ziel gewählt wird, Dark End aber vor der Abhandlung entfernt wird, zerstört Reaper sich trotzdem?",
- "sd": "„Finsternis End-Drache“ aktiviert seinen Effekt mit „Geister-Sensenmann“ als Ziel, dann wird Dark End entfernt.",
- "ad": "Ja. „Geister-Sensenmann“ zerstört sich selbst, nachdem ein Effekt abgehandelt wurde, der ihn als Ziel gewählt hat, auch wenn der Effekt von Dark End nichts bewirkt, weil Dark End das Spielfeld verlassen hat. Nur die Annullierung der Aktivierung des Effekts mit Ziel würde ihn retten."
+ "a": "Yes. Spirit Reaper destroys itself after resolving an effect that targeted it, even if Dark End's effect does nothing because Dark End left the field. Only negating the activation of the targeting effect would save it."
 },
 {
  "i": "i4ha",
@@ -56142,10 +53919,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is Divine Knight Ishzark's effect continuous or a trigger effect?",
  "s": "Divine Knight Ishzark destroys a monster by battle.",
- "a": "It is a trigger effect that activates after it destroys a monster by battle.",
- "qd": "Ist der Effekt von „Göttlicher Ritter Ishzark“ ein Dauereffekt oder ein Triggereffekt?",
- "sd": "„Göttlicher Ritter Ishzark“ zerstört ein Monster durch Kampf.",
- "ad": "Es ist ein Triggereffekt, der aktiviert wird, nachdem er ein Monster durch Kampf zerstört hat."
+ "a": "It is a trigger effect that activates after it destroys a monster by battle."
 },
 {
  "i": "i4hb",
@@ -56153,10 +53927,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Ultimate Offering be activated multiple times in one chain to make Bottomless Trap Hole miss timing?",
  "s": "Ultimate Offering is face-up and a player pays life points multiple times to chain several Summons.",
- "a": "Yes. If the last chain link resolves without a Summon, the Summon is not the last thing to happen and Bottomless Trap Hole will miss timing.",
- "qd": "Kann „Letztes Angebot“ in einer Kette mehrmals aktiviert werden, um „Bodenlose Fallgrube“ den Zeitpunkt verpassen zu lassen?",
- "sd": "„Letztes Angebot“ liegt offen, und ein Spieler bezahlt mehrmals Lebenspunkte, um mehrere Beschwörungen als Kette zu aktivieren.",
- "ad": "Ja. Wird das letzte Glied ohne Beschwörung abgehandelt, ist die Beschwörung nicht das Letzte, was passiert, und „Bodenlose Fallgrube“ verpasst den Zeitpunkt."
+ "a": "Yes. If the last chain link resolves without a Summon, the Summon is not the last thing to happen and Bottomless Trap Hole will miss timing."
 },
 {
  "i": "i4hc",
@@ -56164,10 +53935,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression be used when Nimble Hamster is flipped, even if the player does not want to use the effect?",
  "s": "Nimble Hamster is Flip Summoned.",
- "a": "Yes. Flip effects in Edison are mandatory, so the effect activates and can be negated by Royal Oppression.",
- "qd": "Kann „Unterdrückungsherrschaft“ verwendet werden, wenn Nimble Hamster aufgedeckt wird, selbst wenn der Spieler den Effekt nicht verwenden will?",
- "sd": "Nimble Hamster wird als Flippbeschwörung beschworen.",
- "ad": "Ja. Flippeffekte sind in Edison verpflichtend, daher wird der Effekt aktiviert und kann von „Unterdrückungsherrschaft“ annulliert werden."
+ "a": "Yes. Flip effects in Edison are mandatory, so the effect activates and can be negated by Royal Oppression."
 },
 {
  "i": "i4he",
@@ -56175,10 +53943,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Caius targets Spirit Reaper and I chain Pulling the Rug, does Spirit Reaper still destroy itself?",
  "s": "Caius activates its effect targeting Spirit Reaper and Pulling the Rug negates the activation.",
- "a": "No. If the activation is negated, Spirit Reaper was not successfully targeted by a resolving effect, so it does not destroy itself.",
- "qd": "Wenn Caius „Geister-Sensenmann“ als Ziel wählt und ich „Boden unter den Füßen wegziehen“ als Kette aktiviere, zerstört „Geister-Sensenmann“ sich trotzdem?",
- "sd": "Caius aktiviert seinen Effekt mit „Geister-Sensenmann“ als Ziel, und „Boden unter den Füßen wegziehen“ annulliert die Aktivierung.",
- "ad": "Nein. Wird die Aktivierung annulliert, wurde „Geister-Sensenmann“ nicht erfolgreich von einem abgehandelten Effekt als Ziel gewählt, daher zerstört er sich nicht selbst."
+ "a": "No. If the activation is negated, Spirit Reaper was not successfully targeted by a resolving effect, so it does not destroy itself."
 },
 {
  "i": "i4hf",
@@ -56186,10 +53951,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Batteryman Industrial Strength target Judgment of Thunder and let it chain in the same chain?",
  "s": "Industrial Strength is Summoned and targets a set Judgment of Thunder in the summon response window.",
- "a": "Yes. Industrial Strength is an ignition effect (Chain Link 1) and Judgment of Thunder is a Normal Trap (Chain Link 2).",
- "qd": "Kann „Batteriemann Industrielle Kraft“ „Urteil des Donners“ als Ziel wählen und es in derselben Kette als Kette aktivieren lassen?",
- "sd": "Industrial Strength wird beschworen und wählt im Antwortfenster der Beschwörung ein gesetztes „Urteil des Donners“ als Ziel.",
- "ad": "Ja. Industrial Strength ist ein Aktivierungseffekt (Glied 1), und „Urteil des Donners“ ist eine normale Falle (Glied 2)."
+ "a": "Yes. Industrial Strength is an ignition effect (Chain Link 1) and Judgment of Thunder is a Normal Trap (Chain Link 2)."
 },
 {
  "i": "i4hg",
@@ -56197,10 +53959,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you activate a Trap or Quick-Play Spell set by Dust Tornado the same turn it was set?",
  "s": "Dust Tornado resolves and sets a Spell/Trap from the hand.",
- "a": "No. Traps and Quick-Play Spells cannot be activated the turn they are set, even if set by an effect.",
- "qd": "Kann man eine durch „Staubtornado“ gesetzte Falle oder einen Schnellzauber im selben Spielzug aktivieren, in dem sie gesetzt wurde?",
- "sd": "„Staubtornado“ wird abgehandelt und setzt eine Zauber-/Fallenkarte aus der Hand.",
- "ad": "Nein. Fallen und Schnellzauber können nicht in dem Spielzug aktiviert werden, in dem sie gesetzt wurden, auch wenn sie durch einen Effekt gesetzt wurden."
+ "a": "No. Traps and Quick-Play Spells cannot be activated the turn they are set, even if set by an effect."
 },
 {
  "i": "i4hh",
@@ -56208,10 +53967,7 @@ window.EDFAQ={
  "t": [],
  "q": "If both players pass priority during Damage Calculation, can the turn player activate another effect like Honest afterward?",
  "s": "Players are in Damage Calculation and both pass priority.",
- "a": "No. Once both players pass in Damage Calculation, no further chains can be added in that step.",
- "qd": "Wenn beide Spieler während der Schadensberechnung die Priorität abgeben, kann der Spieler am Zug danach noch einen weiteren Effekt wie „Aufrichtig“ aktivieren?",
- "sd": "Die Spieler sind in der Schadensberechnung, und beide geben die Priorität ab.",
- "ad": "Nein. Sobald beide Spieler in der Schadensberechnung passen, können in diesem Schritt keine weiteren Ketten hinzugefügt werden."
+ "a": "No. Once both players pass in Damage Calculation, no further chains can be added in that step."
 },
 {
  "i": "i4hi",
@@ -56219,10 +53975,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Super Rejuvenation would draw more cards than are left in the Deck, what happens?",
  "s": "Super Rejuvenation resolves when the player has fewer cards in Deck than the number they must draw.",
- "a": "The player draws as much as possible and then loses by deck out when they cannot draw the required number of cards.",
- "qd": "Wenn „Superverjüngung“ mehr Karten ziehen würde, als noch im Deck sind, was passiert?",
- "sd": "„Superverjüngung“ wird abgehandelt, während der Spieler weniger Karten im Deck hat, als er ziehen muss.",
- "ad": "Der Spieler zieht so viele wie möglich und verliert dann durch leeres Deck, wenn er die erforderliche Anzahl Karten nicht ziehen kann."
+ "a": "The player draws as much as possible and then loses by deck out when they cannot draw the required number of cards."
 },
 {
  "i": "i4hj",
@@ -56230,10 +53983,7 @@ window.EDFAQ={
  "t": [],
  "q": "How does X-Saber Airbellum discard work when Ceremonial Bell keeps both hands revealed?",
  "s": "Ceremonial Bell is face-up and Airbellum inflicts battle damage.",
- "a": "Airbellum still discards a random card. Players should randomize the discard (for example, numbering the hand and rolling a die).",
- "qd": "Wie funktioniert das Abwerfen durch „X-Säbel Airbellum“, wenn „Zeremonienglocke“ beide Hände aufgedeckt hält?",
- "sd": "„Zeremonienglocke“ liegt offen, und Airbellum fügt Kampfschaden zu.",
- "ad": "Airbellum wirft trotzdem eine zufällige Karte ab. Die Spieler sollten das Abwerfen zufällig bestimmen (zum Beispiel die Handkarten nummerieren und würfeln)."
+ "a": "Airbellum still discards a random card. Players should randomize the discard (for example, numbering the hand and rolling a die)."
 },
 {
  "i": "i4hk",
@@ -56241,10 +53991,7 @@ window.EDFAQ={
  "t": [],
  "q": "If LADD's negation is chained to Torrential Tribute but LADD is destroyed before resolution, is Torrential still negated?",
  "s": "Torrential Tribute is Chain Link 1, LADD is Chain Link 2, and Gemini Spark destroys LADD on Chain Link 3.",
- "a": "No. LADD is no longer on the field to apply its negation, so Torrential Tribute resolves normally.",
- "qd": "Wenn die Annullierung von LADD als Kette auf „Reißender Tribut“ aktiviert wird, LADD aber vor der Abhandlung zerstört wird, ist Torrential trotzdem annulliert?",
- "sd": "„Reißender Tribut“ ist Glied 1, LADD ist Glied 2, und „Zwillingsfunke“ zerstört LADD als Glied 3.",
- "ad": "Nein. LADD liegt nicht mehr auf dem Spielfeld, um seine Annullierung anzuwenden, daher wird „Reißender Tribut“ normal abgehandelt."
+ "a": "No. LADD is no longer on the field to apply its negation, so Torrential Tribute resolves normally."
 },
 {
  "i": "i4hl",
@@ -56252,10 +53999,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Miracle Fusion use HERO monsters that are equipped to Plasma or Relinquished?",
  "s": "HERO monsters are equipped to Plasma or Relinquished in the Spell/Trap Zone.",
- "a": "No. Equipped monsters are treated as Equip Spells, not monsters, so they cannot be used as Fusion Material.",
- "qd": "Kann „Wunderfusion“ HERO-Monster verwenden, die an Plasma oder „Aufgegeben“ ausgerüstet sind?",
- "sd": "HERO-Monster sind an Plasma oder „Aufgegeben“ in der Zauber- und Fallenkartenzone ausgerüstet.",
- "ad": "Nein. Ausgerüstete Monster werden als Ausrüstungszauber behandelt, nicht als Monster, daher können sie nicht als Fusionsmaterial verwendet werden."
+ "a": "No. Equipped monsters are treated as Equip Spells, not monsters, so they cannot be used as Fusion Material."
 },
 {
  "i": "i4ho",
@@ -56263,10 +54007,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Dimensional Prison is negated by Solemn Judgment, can another Spell/Trap like Raigeki Break be activated before the Damage Step?",
  "s": "An attack is declared and a chain resolves in the attack declaration window.",
- "a": "Yes. After that chain resolves, there is still a Battle Step window before the Damage Step where additional fast effects can be activated.",
- "qd": "Nachdem „Dimensionsgefängnis“ durch „Feierliches Urteil“ annulliert wurde, kann vor dem Damage Step noch eine weitere Zauber-/Fallenkarte wie „Raigeki-Brecher“ aktiviert werden?",
- "sd": "Ein Angriff wird deklariert, und im Fenster der Angriffsdeklaration wird eine Kette abgehandelt.",
- "ad": "Ja. Nachdem diese Kette abgehandelt ist, gibt es vor dem Damage Step noch ein Fenster im Battle Step, in dem weitere schnelle Effekte aktiviert werden können."
+ "a": "Yes. After that chain resolves, there is still a Battle Step window before the Damage Step where additional fast effects can be activated."
 },
 {
  "i": "i4hq",
@@ -56274,10 +54015,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Light and Darkness Dragon negate the Special Summon of The Tricky?",
  "s": "The Tricky is being Special Summoned by its inherent Summoning condition.",
- "a": "No. The Tricky's Summon does not start a chain, so LADD cannot negate it.",
- "qd": "Kann „Drache des Lichts und der Finsternis“ die Spezialbeschwörung von „Der Trickreiche“ annullieren?",
- "sd": "„Der Trickreiche“ wird durch seine inhärente Beschwörungsbedingung als Spezialbeschwörung beschworen.",
- "ad": "Nein. Die Beschwörung von „Der Trickreiche“ startet keine Kette, daher kann LADD sie nicht annullieren."
+ "a": "No. The Tricky's Summon does not start a chain, so LADD cannot negate it."
 },
 {
  "i": "i4hr",
@@ -56285,10 +54023,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Bottomless Trap Hole is chained to The Dark Creator's effect, does the effect still resolve?",
  "s": "The Dark Creator activates its effect and is banished by Bottomless Trap Hole.",
- "a": "Yes. The effect still resolves to Special Summon the targeted monster because it was already activated with its cost paid.",
- "qd": "Wenn „Bodenlose Fallgrube“ als Kette auf den Effekt von „Der finstere Schöpfer“ aktiviert wird, wird der Effekt trotzdem abgehandelt?",
- "sd": "„Der finstere Schöpfer“ aktiviert seinen Effekt und wird durch „Bodenlose Fallgrube“ verbannt.",
- "ad": "Ja. Der Effekt wird trotzdem abgehandelt und beschwört das als Ziel gewählte Monster als Spezialbeschwörung, weil er bereits mit bezahlten Kosten aktiviert wurde."
+ "a": "Yes. The effect still resolves to Special Summon the targeted monster because it was already activated with its cost paid."
 },
 {
  "i": "i4hs",
@@ -56296,10 +54031,7 @@ window.EDFAQ={
  "t": [],
  "q": "If LADD negates Lonefire Blossom's effect, is the tribute still paid?",
  "s": "Lonefire Blossom is tributed to activate its effect and LADD negates it.",
- "a": "Yes. The tribute is the cost, so it is still paid even though the effect is negated.",
- "qd": "Wenn LADD den Effekt von „Einzelfeuerblüte“ annulliert, ist der Tribut trotzdem bezahlt?",
- "sd": "„Einzelfeuerblüte“ wird als Tribut angeboten, um seinen Effekt zu aktivieren, und LADD annulliert ihn.",
- "ad": "Ja. Der Tribut sind die Kosten, daher ist er trotzdem bezahlt, auch wenn der Effekt annulliert wird."
+ "a": "Yes. The tribute is the cost, so it is still paid even though the effect is negated."
 },
 {
  "i": "i4hu",
@@ -56307,10 +54039,7 @@ window.EDFAQ={
  "t": [],
  "q": "During the End Phase, can I choose not to reveal for Koa'ki Meiru Drago's maintenance cost and let it be destroyed?",
  "s": "Koa'ki Meiru Drago is face-up during the End Phase.",
- "a": "Yes. You may choose not to reveal a Dragon and Drago will be destroyed.",
- "qd": "Kann ich während der End Phase wählen, für die Erhaltungskosten von „Drache von Koa'ki Meiru“ nichts vorzuzeigen und ihn zerstören zu lassen?",
- "sd": "„Drache von Koa'ki Meiru“ liegt während der End Phase offen.",
- "ad": "Ja. Du kannst wählen, keinen Drachen vorzuzeigen, und Drago wird zerstört."
+ "a": "Yes. You may choose not to reveal a Dragon and Drago will be destroyed."
 },
 {
  "i": "i4hv",
@@ -56318,10 +54047,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dark End Dragon targets a monster and Macro Cosmos is chained, what happens to the targeted monster?",
  "s": "Dark End Dragon's effect targets a monster and Macro Cosmos is activated.",
- "a": "The targeted monster is banished when Dark End's effect resolves because Macro Cosmos replaces sending to the GY.",
- "qd": "Wenn „Finsternis End-Drache“ ein Monster als Ziel wählt und „Makrokosmos“ als Kette aktiviert wird, was passiert mit dem als Ziel gewählten Monster?",
- "sd": "Der Effekt von „Finsternis End-Drache“ wählt ein Monster als Ziel, und „Makrokosmos“ wird aktiviert.",
- "ad": "Das als Ziel gewählte Monster wird verbannt, wenn der Effekt von Dark End abgehandelt wird, weil „Makrokosmos“ das Legen auf den Friedhof ersetzt."
+ "a": "The targeted monster is banished when Dark End's effect resolves because Macro Cosmos replaces sending to the GY."
 },
 {
  "i": "i4hw",
@@ -56329,10 +54055,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Doomcaliber Knight negates Card Trooper's effect and destroys it, do you still draw a card?",
  "s": "Card Trooper activates its effect and is destroyed by Doomcaliber Knight.",
- "a": "Yes. Card Trooper's draw effect triggers when it is destroyed and sent to the GY, even if its activation was negated.",
- "qd": "Wenn „Schädelsuchender Ritter“ den Effekt von „Kartenkavallerist“ annulliert und ihn zerstört, ziehst du trotzdem eine Karte?",
- "sd": "„Kartenkavallerist“ aktiviert seinen Effekt und wird durch „Schädelsuchender Ritter“ zerstört.",
- "ad": "Ja. Der Zieheffekt von „Kartenkavallerist“ wird getriggert, wenn er zerstört und auf den Friedhof gelegt wird, selbst wenn seine Aktivierung annulliert wurde."
+ "a": "Yes. Card Trooper's draw effect triggers when it is destroyed and sent to the GY, even if its activation was negated."
 },
 {
  "i": "i4hx",
@@ -56340,10 +54063,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Dragon negate Ryko's effect in the Damage Step?",
  "s": "Ryko is flipped in battle and its effect activates during the Damage Step.",
- "a": "Yes. Stardust Dragon can negate activated effects in the Damage Step.",
- "qd": "Kann „Sternenstaubdrache“ den Effekt von Ryko im Damage Step annullieren?",
- "sd": "Ryko wird im Kampf aufgedeckt, und sein Effekt wird während des Damage Step aktiviert.",
- "ad": "Ja. „Sternenstaubdrache“ kann im Damage Step aktivierte Effekte annullieren."
+ "a": "Yes. Stardust Dragon can negate activated effects in the Damage Step."
 },
 {
  "i": "i4hy",
@@ -56351,10 +54071,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Card Destruction discard or send to the GY?",
  "s": "Card Destruction resolves.",
- "a": "It discards. The errata explicitly uses discard wording.",
- "qd": "Wirft „Kartenzerstörung“ ab oder legt es auf den Friedhof?",
- "sd": "„Kartenzerstörung“ wird abgehandelt.",
- "ad": "Es wirft ab. Die Errata verwendet ausdrücklich die Formulierung „abwerfen“."
+ "a": "It discards. The errata explicitly uses discard wording."
 },
 {
  "i": "i4hz",
@@ -56362,10 +54079,7 @@ window.EDFAQ={
  "t": [],
  "q": "After the attack declaration window passes, can I still use Book of Moon before the Damage Step?",
  "s": "An attack is declared and no chain is started in the attack declaration window.",
- "a": "Yes. There is a Battle Step window after attack declaration and before the Damage Step where you can use Book of Moon.",
- "qd": "Kann ich, nachdem das Fenster der Angriffsdeklaration vorbei ist, vor dem Damage Step noch „Buch des Mondes“ verwenden?",
- "sd": "Ein Angriff wird deklariert, und im Fenster der Angriffsdeklaration wird keine Kette gestartet.",
- "ad": "Ja. Nach der Angriffsdeklaration und vor dem Damage Step gibt es ein Fenster im Battle Step, in dem du „Buch des Mondes“ verwenden kannst."
+ "a": "Yes. There is a Battle Step window after attack declaration and before the Damage Step where you can use Book of Moon."
 },
 {
  "i": "i4i0",
@@ -56373,10 +54087,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do Monarchs always have priority to activate their effects on Summon?",
  "s": "Caius the Shadow Monarch is Tribute Summoned.",
- "a": "Caius's effect is a mandatory trigger and will activate immediately as Chain Link 1 after its Summon.",
- "qd": "Haben Monarchen immer Priorität, ihre Effekte bei der Beschwörung zu aktivieren?",
- "sd": "„Caius der Schattenmonarch“ wird als Tributbeschwörung beschworen.",
- "ad": "Der Effekt von Caius ist ein verpflichtender Trigger und wird nach seiner Beschwörung sofort als Glied 1 aktiviert."
+ "a": "Caius's effect is a mandatory trigger and will activate immediately as Chain Link 1 after its Summon."
 },
 {
  "i": "i4i2",
@@ -56384,10 +54095,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Swallow Flip negate Gorz's effect when Gorz is Special Summoned in the Damage Step?",
  "s": "Gorz is Special Summoned after damage calculation and its token effect activates in the Damage Step.",
- "a": "Yes. Gorz's effect activates because it was Special Summoned, which Swallow Flip can negate, and Swallow Flip is a Counter Trap, so it can be activated in the Damage Step.",
- "qd": "Kann „Schwalbenstreich“ den Effekt von Gorz annullieren, wenn Gorz im Damage Step als Spezialbeschwörung beschworen wird?",
- "sd": "Gorz wird nach der Schadensberechnung als Spezialbeschwörung beschworen, und sein Spielmarkeneffekt wird im Damage Step aktiviert.",
- "ad": "Ja. Der Effekt von Gorz wird aktiviert, weil er als Spezialbeschwörung beschworen wurde, was „Schwalbenstreich“ annullieren kann, und „Schwalbenstreich“ ist eine Konterfalle, daher kann es im Damage Step aktiviert werden."
+ "a": "Yes. Gorz's effect activates because it was Special Summoned, which Swallow Flip can negate, and Swallow Flip is a Counter Trap, so it can be activated in the Damage Step."
 },
 {
  "i": "i4i3",
@@ -56395,10 +54103,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Elemental HERO Prisma send Treeborn Frog by revealing Elemental HERO Absolute Zero?",
  "s": "Prisma is activated and Absolute Zero is revealed.",
- "a": "No. Prisma can only send a monster whose name is specifically listed as Fusion Material on the revealed Fusion monster.",
- "qd": "Kann „Elementar-HELD Prisma“ „Baumfrosch“ legen, indem es „Elementar-HELD Absoluter Nullpunkt“ vorzeigt?",
- "sd": "Prisma wird aktiviert, und Absolute Zero wird vorgezeigt.",
- "ad": "Nein. Prisma kann nur ein Monster legen, dessen Name auf dem vorgezeigten Fusionsmonster ausdrücklich als Fusionsmaterial aufgeführt ist."
+ "a": "No. Prisma can only send a monster whose name is specifically listed as Fusion Material on the revealed Fusion monster."
 },
 {
  "i": "i4i4",
@@ -56406,10 +54111,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Shadow-Imprisoning Mirror is chained to Vayu's effect, are the monsters still banished?",
  "s": "Vayu activates in the GY and Shadow-Imprisoning Mirror is chained.",
- "a": "No. The banish is part of the effect, not a cost. If the effect is negated, the monsters are not banished.",
- "qd": "Wenn „Schatteneinsperrender Spiegel“ als Kette auf den Effekt von Vayu aktiviert wird, werden die Monster trotzdem verbannt?",
- "sd": "Vayu wird im Friedhof aktiviert, und „Schatteneinsperrender Spiegel“ wird als Kette aktiviert.",
- "ad": "Nein. Das Verbannen ist Teil des Effekts, keine Kosten. Wird der Effekt annulliert, werden die Monster nicht verbannt."
+ "a": "No. The banish is part of the effect, not a cost. If the effect is negated, the monsters are not banished."
 },
 {
  "i": "i4i5",
@@ -56417,10 +54119,7 @@ window.EDFAQ={
  "t": [],
  "q": "After a chain resolves, does the turn player have priority to act first?",
  "s": "Solemn Judgment resolves and the chain ends.",
- "a": "Yes. After a chain resolves, the turn player gets priority to activate a fast effect before the opponent can act.",
- "qd": "Hat der Spieler am Zug nach der Abhandlung einer Kette Priorität, zuerst zu handeln?",
- "sd": "„Feierliches Urteil“ wird abgehandelt, und die Kette endet.",
- "ad": "Ja. Nachdem eine Kette abgehandelt ist, erhält der Spieler am Zug die Priorität, einen schnellen Effekt zu aktivieren, bevor der Gegner handeln kann."
+ "a": "Yes. After a chain resolves, the turn player gets priority to activate a fast effect before the opponent can act."
 },
 {
  "i": "i4i6",
@@ -56428,10 +54127,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is D.D. Crow legal in Edison format?",
  "s": "A player is checking whether D.D. Crow is part of the Edison card pool.",
- "a": "Yes. D.D. Crow is legal in Edison format.",
- "qd": "Ist „D.D. Krähe“ im Edison-Format erlaubt?",
- "sd": "Ein Spieler prüft, ob „D.D. Krähe“ zum Edison-Kartenpool gehört.",
- "ad": "Ja. „D.D. Krähe“ ist im Edison-Format erlaubt."
+ "a": "Yes. D.D. Crow is legal in Edison format."
 },
 {
  "i": "i4i7",
@@ -56439,10 +54135,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "Can Rise of the Snake Deity be activated in the Damage Step or if the monster is destroyed at Chain Link 2?",
  "s": "Your face-up Vennominon the King of Poisonous Snakes is destroyed by a card effect as Chain Link 2 or higher, or during the Damage Step.",
- "a": "No. Rise of the Snake Deity is a 'When' trap, so Vennominon's destruction must be the last thing to happen (destroyed at Chain Link 1); if it is destroyed at CL2 or higher it misses the timing, and the card cannot be activated in the Damage Step.",
- "qd": "Kann „Aufstieg der Schlangengottheit“ im Damage Step aktiviert werden oder wenn das Monster als Glied 2 zerstört wird?",
- "sd": "Dein offener „Vennominon der König der giftigen Schlangen“ wird durch einen Karteneffekt als Glied 2 oder höher oder während des Damage Step zerstört.",
- "ad": "Nein. „Aufstieg der Schlangengottheit“ ist eine „Wenn“-Falle, daher muss die Zerstörung von Vennominon das Letzte sein, was passiert (zerstört als Glied 1); wird er als Glied 2 oder höher zerstört, verpasst sie den Zeitpunkt, und die Karte kann nicht im Damage Step aktiviert werden."
+ "a": "No. Rise of the Snake Deity is a 'When' trap, so Vennominon's destruction must be the last thing to happen (destroyed at Chain Link 1); if it is destroyed at CL2 or higher it misses the timing, and the card cannot be activated in the Damage Step."
 },
 {
  "i": "i4i8",
@@ -56450,10 +54143,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you Tribute Consecrated Light to Tribute Summon Caius in Edison?",
  "s": "Consecrated Light is on the field and a player wants to Tribute Summon Caius.",
- "a": "Yes. Edison rulings allow Tribute Summoning DARK monsters using Consecrated Light as tribute.",
- "qd": "Kann man in Edison „Gesegnetes Licht“ als Tribut anbieten, um Caius als Tributbeschwörung zu beschwören?",
- "sd": "„Gesegnetes Licht“ liegt auf dem Spielfeld, und ein Spieler will Caius als Tributbeschwörung beschwören.",
- "ad": "Ja. Die Edison-Rulings erlauben, FINSTERNIS-Monster als Tributbeschwörung zu beschwören, wenn „Gesegnetes Licht“ als Tribut verwendet wird."
+ "a": "Yes. Edison rulings allow Tribute Summoning DARK monsters using Consecrated Light as tribute."
 },
 {
  "i": "i4i9",
@@ -56461,10 +54151,7 @@ window.EDFAQ={
  "t": [],
  "q": "If D.D. Warrior Lady activates after battle, is she still considered destroyed by battle?",
  "s": "D.D. Warrior Lady battles and activates her effect after damage calculation.",
- "a": "Yes. She was destroyed by battle before her effect activates, so she is still considered destroyed by battle.",
- "qd": "Wenn „D.D. Kriegerin“ nach dem Kampf aktiviert wird, gilt sie trotzdem als durch Kampf zerstört?",
- "sd": "„D.D. Kriegerin“ kämpft und aktiviert ihren Effekt nach der Schadensberechnung.",
- "ad": "Ja. Sie wurde durch Kampf zerstört, bevor ihr Effekt aktiviert wird, daher gilt sie weiterhin als durch Kampf zerstört."
+ "a": "Yes. She was destroyed by battle before her effect activates, so she is still considered destroyed by battle."
 },
 {
  "i": "i4ia",
@@ -56472,10 +54159,7 @@ window.EDFAQ={
  "t": [],
  "q": "When I Summon Swap Frog, do I have to declare priority before my opponent can Torrential Tribute?",
  "s": "Swap Frog is Normal Summoned.",
- "a": "Yes. You must either use priority to activate an ignition effect or pass priority. If you pass, your opponent can activate Torrential Tribute.",
- "qd": "Wenn ich „Austauschfrosch“ beschwöre, muss ich die Priorität erklären, bevor mein Gegner „Reißender Tribut“ spielen kann?",
- "sd": "„Austauschfrosch“ wird als Normalbeschwörung beschworen.",
- "ad": "Ja. Du musst entweder die Priorität nutzen, um einen Aktivierungseffekt zu aktivieren, oder die Priorität abgeben. Gibst du sie ab, kann dein Gegner „Reißender Tribut“ aktivieren."
+ "a": "Yes. You must either use priority to activate an ignition effect or pass priority. If you pass, your opponent can activate Torrential Tribute."
 },
 {
  "i": "i4ib",
@@ -56483,10 +54167,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Black Rose Dragon uses its effect, can I chain Return from the Different Dimension to keep the returned monsters?",
  "s": "Black Rose Dragon is Summoned and its effect is activated to destroy all cards.",
- "a": "No. The returned monsters will still be destroyed by Black Rose Dragon's effect.",
- "qd": "Wenn „Schwarzer Rosendrache“ seinen Effekt verwendet, kann ich „Rückkehr aus der anderen Dimension“ als Kette aktivieren, um die zurückgekehrten Monster zu behalten?",
- "sd": "„Schwarzer Rosendrache“ wird beschworen, und sein Effekt wird aktiviert, um alle Karten zu zerstören.",
- "ad": "Nein. Die zurückgekehrten Monster werden trotzdem durch den Effekt von „Schwarzer Rosendrache“ zerstört."
+ "a": "No. The returned monsters will still be destroyed by Black Rose Dragon's effect."
 },
 {
  "i": "i4ic",
@@ -56494,10 +54175,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can the opponent chain to Lava Golem's Summon before the tributes happen?",
  "s": "Lava Golem is being Special Summoned by tributing two monsters.",
- "a": "No. The tributes are part of the Summon procedure. Even if the Summon is negated, the tributes are still paid.",
- "qd": "Kann der Gegner als Kette auf die Beschwörung von „Lava-Golem“ antworten, bevor die Tribute erfolgen?",
- "sd": "„Lava-Golem“ wird als Spezialbeschwörung beschworen, indem zwei Monster als Tribut angeboten werden.",
- "ad": "Nein. Die Tribute sind Teil des Beschwörungsverfahrens. Selbst wenn die Beschwörung annulliert wird, sind die Tribute bezahlt."
+ "a": "No. The tributes are part of the Summon procedure. Even if the Summon is negated, the tributes are still paid."
 },
 {
  "i": "i4id",
@@ -56505,10 +54183,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Solemn Judgment negate monsters Special Summoned by Rescue Cat's effect?",
  "s": "Rescue Cat's effect resolves to Special Summon monsters from the Deck.",
- "a": "No. Solemn Judgment can only negate Summons that do not start a chain. Rescue Cat's Summons happen during a chain.",
- "qd": "Kann „Feierliches Urteil“ Monster annullieren, die durch den Effekt von „Rettungskatze“ als Spezialbeschwörung beschworen werden?",
- "sd": "Der Effekt von „Rettungskatze“ wird abgehandelt, um Monster aus dem Deck als Spezialbeschwörung zu beschwören.",
- "ad": "Nein. „Feierliches Urteil“ kann nur Beschwörungen annullieren, die keine Kette starten. Die Beschwörungen von „Rettungskatze“ erfolgen während einer Kette."
+ "a": "No. Solemn Judgment can only negate Summons that do not start a chain. Rescue Cat's Summons happen during a chain."
 },
 {
  "i": "i4ie",
@@ -56516,10 +54191,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Test Tiger targets Gladiator Beast Equeste but the opponent takes Equeste with Enemy Controller, does the tag still happen?",
  "s": "Test Tiger activates targeting Equeste, and Equeste is taken by Enemy Controller before resolution.",
- "a": "No. On resolution you must control a face-up Gladiator Beast to shuffle it back; if you do not, the effect resolves without that tag.",
- "qd": "Wenn „Versuchstiger“ „Gladiatorungeheuer Equeste“ als Ziel wählt, der Gegner Equeste aber mit „Feindkontrolle“ übernimmt, findet das Auswechseln trotzdem statt?",
- "sd": "„Versuchstiger“ wird mit Equeste als Ziel aktiviert, und Equeste wird vor der Abhandlung durch „Feindkontrolle“ übernommen.",
- "ad": "Nein. Bei der Abhandlung musst du ein offenes Gladiator Beast kontrollieren, um es zurückzumischen; ist das nicht der Fall, wird der Effekt ohne dieses Auswechseln abgehandelt."
+ "a": "No. On resolution you must control a face-up Gladiator Beast to shuffle it back; if you do not, the effect resolves without that tag."
 },
 {
  "i": "i4if",
@@ -56527,10 +54199,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Call of the Haunted is negated by Royal Decree and Heavy Storm later destroys both, does the monster die?",
  "s": "Call of the Haunted is face-up with its monster, Royal Decree is activated, then Heavy Storm destroys both.",
- "a": "No. Because Call of the Haunted was negated when it left the field, the monster remains on the field.",
- "qd": "Wenn „Ruf der Gejagten“ durch „Königlicher Erlass“ annulliert ist und „Schwerer Sturm“ später beide zerstört, stirbt das Monster?",
- "sd": "„Ruf der Gejagten“ liegt mit seinem Monster offen, „Königlicher Erlass“ wird aktiviert, dann zerstört „Schwerer Sturm“ beide.",
- "ad": "Nein. Weil „Ruf der Gejagten“ annulliert war, als es das Spielfeld verließ, bleibt das Monster auf dem Spielfeld."
+ "a": "No. Because Call of the Haunted was negated when it left the field, the monster remains on the field."
 },
 {
  "i": "i4ig",
@@ -56538,10 +54207,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Absolute Zero trigger if it leaves the field while face-down?",
  "s": "Absolute Zero is set face-down and then removed from the field by an effect.",
- "a": "No. In Edison rulings, Absolute Zero's effect only triggers if it leaves the field face-up.",
- "qd": "Wird Absolute Zero getriggert, wenn er das Spielfeld verdeckt verlässt?",
- "sd": "Absolute Zero liegt verdeckt und wird dann durch einen Effekt vom Spielfeld entfernt.",
- "ad": "Nein. Nach den Edison-Rulings wird der Effekt von Absolute Zero nur getriggert, wenn er das Spielfeld offen verlässt."
+ "a": "No. In Edison rulings, Absolute Zero's effect only triggers if it leaves the field face-up."
 },
 {
  "i": "i4ih",
@@ -56549,10 +54215,7 @@ window.EDFAQ={
  "t": [],
  "q": "If my opponent controls my Crystal Beast and it is destroyed, who decides whether it becomes a Spell?",
  "s": "An opponent controls your Crystal Beast and it is destroyed while they control it.",
- "a": "Your opponent chooses whether to place it in their Spell & Trap Zone or send it to your GY.",
- "qd": "Wenn mein Gegner mein Crystal Beast kontrolliert und es zerstört wird, wer entscheidet, ob es zu einem Zauber wird?",
- "sd": "Ein Gegner kontrolliert dein Crystal Beast, und es wird zerstört, während er es kontrolliert.",
- "ad": "Dein Gegner wählt, ob er es in seine Zauber- und Fallenkartenzone legt oder auf deinen Friedhof legt."
+ "a": "Your opponent chooses whether to place it in their Spell & Trap Zone or send it to your GY."
 },
 {
  "i": "i4ii",
@@ -56560,10 +54223,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can My Body as a Shield be used when Royal Oppression negates an inherent Special Summon?",
  "s": "An inherent Special Summon is being negated by Royal Oppression before the monster hits the field.",
- "a": "No. The monster is not on the field yet, so Royal Oppression is not destroying a monster on the field and My Body as a Shield cannot be activated.",
- "qd": "Kann „Mein Körper als Schutzschild“ verwendet werden, wenn „Unterdrückungsherrschaft“ eine inhärente Spezialbeschwörung annulliert?",
- "sd": "Eine inhärente Spezialbeschwörung wird durch „Unterdrückungsherrschaft“ annulliert, bevor das Monster das Spielfeld erreicht.",
- "ad": "Nein. Das Monster ist noch nicht auf dem Spielfeld, daher zerstört „Unterdrückungsherrschaft“ kein Monster auf dem Spielfeld, und „Mein Körper als Schutzschild“ kann nicht aktiviert werden."
+ "a": "No. The monster is not on the field yet, so Royal Oppression is not destroying a monster on the field and My Body as a Shield cannot be activated."
 },
 {
  "i": "i4ij",
@@ -56571,10 +54231,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Stardust Dragon negate Hero Blast?",
  "s": "Hero Blast is activated while the opponent controls Stardust Dragon and a monster that could be destroyed.",
- "a": "Yes, if Hero Blast would destroy a monster. If no monster would be destroyed, Stardust Dragon cannot negate it.",
- "qd": "Kann „Sternenstaubdrache“ „Heldenexplosion“ annullieren?",
- "sd": "„Heldenexplosion“ wird aktiviert, während der Gegner „Sternenstaubdrache“ und ein Monster kontrolliert, das zerstört werden könnte.",
- "ad": "Ja, wenn „Heldenexplosion“ ein Monster zerstören würde. Würde kein Monster zerstört, kann „Sternenstaubdrache“ es nicht annullieren."
+ "a": "Yes, if Hero Blast would destroy a monster. If no monster would be destroyed, Stardust Dragon cannot negate it."
 },
 {
  "i": "i4ik",
@@ -56582,10 +54239,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I attempt to enter the Battle Phase and my opponent activates a card, are we still in Main Phase 1?",
  "s": "The turn player attempts to enter the Battle Phase, and the opponent activates a fast effect in response.",
- "a": "Yes. By activating a card, the opponent is not agreeing to move phases. After the chain resolves, the game returns to an open Main Phase 1 state.",
- "qd": "Wenn ich versuche, in die Battle Phase zu gehen, und mein Gegner eine Karte aktiviert, sind wir dann noch in Main Phase 1?",
- "sd": "Der Spieler am Zug versucht, in die Battle Phase zu gehen, und der Gegner aktiviert als Antwort einen schnellen Effekt.",
- "ad": "Ja. Indem er eine Karte aktiviert, stimmt der Gegner dem Phasenwechsel nicht zu. Nachdem die Kette abgehandelt ist, kehrt das Spiel in einen offenen Zustand der Main Phase 1 zurück."
+ "a": "Yes. By activating a card, the opponent is not agreeing to move phases. After the chain resolves, the game returns to an open Main Phase 1 state."
 },
 {
  "i": "i4im",
@@ -56593,10 +54247,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Precious Cards from Beyond be activated when Beast King Barbaros is Tribute Summoned with 3 Tributes?",
  "s": "You Tribute 3 monsters to Tribute Summon Beast King Barbaros while Precious Cards from Beyond is Set.",
- "a": "Yes. It is a Tribute Summon using 2 or more Tributes, so Precious Cards from Beyond can be activated to draw 2. Per its ruling it also works for a Tribute Set with 2+ Tributes, but Barbaros's 3-Tribute Summon cannot be a Set.",
- "qd": "Kann „Wertvolle Karten aus dem Jenseits“ aktiviert werden, wenn „Ungeheuerkönig Barbaros“ mit 3 Tributen als Tributbeschwörung beschworen wird?",
- "sd": "Du bietest 3 Monster als Tribut an, um „Ungeheuerkönig Barbaros“ als Tributbeschwörung zu beschwören, während „Wertvolle Karten aus dem Jenseits“ gesetzt ist.",
- "ad": "Ja. Es ist eine Tributbeschwörung mit 2 oder mehr Tributen, daher kann „Wertvolle Karten aus dem Jenseits“ aktiviert werden, um 2 zu ziehen. Laut seinem Ruling funktioniert es auch bei einem Tribut-Setzen mit 2 oder mehr Tributen, aber die Beschwörung von Barbaros mit 3 Tributen kann kein Setzen sein."
+ "a": "Yes. It is a Tribute Summon using 2 or more Tributes, so Precious Cards from Beyond can be activated to draw 2. Per its ruling it also works for a Tribute Set with 2+ Tributes, but Barbaros's 3-Tribute Summon cannot be a Set."
 },
 {
  "i": "i4in",
@@ -56604,10 +54255,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression be activated from set to negate a Special Summon?",
  "s": "A Special Summon is attempted while Royal Oppression is set.",
- "a": "Yes. Royal Oppression can be flipped and activated to negate a Summon, but it can only be used once per chain when first flipped.",
- "qd": "Kann „Unterdrückungsherrschaft“ aus dem gesetzten Zustand aktiviert werden, um eine Spezialbeschwörung zu annullieren?",
- "sd": "Eine Spezialbeschwörung wird versucht, während „Unterdrückungsherrschaft“ gesetzt ist.",
- "ad": "Ja. „Unterdrückungsherrschaft“ kann aufgedeckt und aktiviert werden, um eine Beschwörung zu annullieren, aber beim ersten Aufdecken kann es nur einmal pro Kette verwendet werden."
+ "a": "Yes. Royal Oppression can be flipped and activated to negate a Summon, but it can only be used once per chain when first flipped."
 },
 {
  "i": "i4io",
@@ -56615,10 +54263,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Ryko activates in the Damage Step, can I chain Book of Moon to set my attacking monster?",
  "s": "Ryko is flipped by battle and its effect activates in the Damage Step.",
- "a": "No. Book of Moon is not legal to activate in that Damage Step timing, so it cannot be chained.",
- "qd": "Wenn Ryko im Damage Step aktiviert wird, kann ich „Buch des Mondes“ als Kette aktivieren, um mein angreifendes Monster verdeckt zu drehen?",
- "sd": "Ryko wird durch Kampf aufgedeckt, und sein Effekt wird im Damage Step aktiviert.",
- "ad": "Nein. „Buch des Mondes“ darf zu diesem Zeitpunkt im Damage Step nicht aktiviert werden, daher kann es nicht als Kette aktiviert werden."
+ "a": "No. Book of Moon is not legal to activate in that Damage Step timing, so it cannot be chained."
 },
 {
  "i": "i4ip",
@@ -56626,10 +54271,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Deck Devastation Virus is activated on the opponent's turn, does that turn count as the first of the three turns?",
  "s": "Deck Devastation Virus is activated during the opponent's turn.",
- "a": "Yes. The turn it is activated counts as turn 1 of the three turns.",
- "qd": "Wenn „Deckverwüstungsvirus“ im Spielzug des Gegners aktiviert wird, zählt dieser Spielzug als erster der drei Spielzüge?",
- "sd": "„Deckverwüstungsvirus“ wird während des Spielzugs des Gegners aktiviert.",
- "ad": "Ja. Der Spielzug, in dem es aktiviert wird, zählt als Spielzug 1 der drei Spielzüge."
+ "a": "Yes. The turn it is activated counts as turn 1 of the three turns."
 },
 {
  "i": "i4iq",
@@ -56637,10 +54279,7 @@ window.EDFAQ={
  "t": [],
  "q": "If two Doomcaliber Knights are on the field, how do they resolve when a monster effect is activated?",
  "s": "A monster effect is activated while two Doomcaliber Knights are face-up.",
- "a": "Both will attempt to negate. The first negates the effect, and the second resolves without effect.",
- "qd": "Wenn zwei Doomcaliber Knights auf dem Spielfeld liegen, wie werden sie abgehandelt, wenn ein Monstereffekt aktiviert wird?",
- "sd": "Ein Monstereffekt wird aktiviert, während zwei Doomcaliber Knights offen liegen.",
- "ad": "Beide versuchen zu annullieren. Der erste annulliert den Effekt, und der zweite wird ohne Wirkung abgehandelt."
+ "a": "Both will attempt to negate. The first negates the effect, and the second resolves without effect."
 },
 {
  "i": "i4ir",
@@ -56648,10 +54287,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Goyo Guardian battles Colossal Fighter, which effect is Chain Link 1?",
  "s": "Goyo Guardian destroys Colossal Fighter by battle and both effects would trigger.",
- "a": "It depends on turn player order. The turn player's trigger goes on the chain first, then the opponent's, following SEGOC rules.",
- "qd": "Wenn „Goyowächter“ gegen „Kolossaler Kämpfer“ kämpft, welcher Effekt ist Glied 1?",
- "sd": "„Goyowächter“ zerstört „Kolossaler Kämpfer“ durch Kampf, und beide Effekte würden getriggert.",
- "ad": "Das hängt vom Spieler am Zug ab. Der Trigger des Spielers am Zug kommt zuerst in die Kette, dann der des Gegners, nach den SEGOC-Regeln."
+ "a": "It depends on turn player order. The turn player's trigger goes on the chain first, then the opponent's, following SEGOC rules."
 },
 {
  "i": "i4is",
@@ -56659,10 +54295,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Elemental HERO Lady Heat be used to drain Light and Darkness Dragon's ATK/DEF?",
  "s": "Lady Heat activates her burn effect while LADD is face-up.",
- "a": "Yes. LADD can negate the activation, which will reduce its ATK/DEF by 500 each time.",
- "qd": "Kann „Elementar-HELD Lady Heat“ verwendet werden, um die ATK/DEF von „Drache des Lichts und der Finsternis“ auszuzehren?",
- "sd": "Lady Heat aktiviert ihren Schadenseffekt, während LADD offen liegt.",
- "ad": "Ja. LADD kann die Aktivierung annullieren, was seine ATK/DEF jedes Mal um 500 senkt."
+ "a": "Yes. LADD can negate the activation, which will reduce its ATK/DEF by 500 each time."
 },
 {
  "i": "i4iu",
@@ -56670,10 +54303,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Gladiator Beast War Chariot have to chain directly to a monster effect?",
  "s": "A monster effect is activated and another card is chained first.",
- "a": "Yes. War Chariot must be chained directly to the monster effect it is negating.",
- "qd": "Muss „Gladiatorungeheuer-Streitwagen“ direkt als Kette auf einen Monstereffekt aktiviert werden?",
- "sd": "Ein Monstereffekt wird aktiviert, und zuerst wird eine andere Karte als Kette aktiviert.",
- "ad": "Ja. War Chariot muss direkt als Kette auf den Monstereffekt aktiviert werden, den es annulliert."
+ "a": "Yes. War Chariot must be chained directly to the monster effect it is negating."
 },
 {
  "i": "i4iv",
@@ -56681,10 +54311,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do Book of Moon and Bottomless Trap Hole both stop Black Whirlwind's search?",
  "s": "A Blackwing is Summoned under Black Whirlwind and Book of Moon or Bottomless is used.",
- "a": "Yes. If the Blackwing is no longer face-up or is removed from the field, Black Whirlwind resolves without effect.",
- "qd": "Stoppen „Buch des Mondes“ und „Bodenlose Fallgrube“ beide die Suche von „Schwarzer Wirbelwind“?",
- "sd": "Ein Blackwing-Monster wird unter „Schwarzer Wirbelwind“ beschworen, und „Buch des Mondes“ oder Bottomless wird verwendet.",
- "ad": "Ja. Liegt das Blackwing-Monster nicht mehr offen oder wird es vom Spielfeld entfernt, wird „Schwarzer Wirbelwind“ ohne Wirkung abgehandelt."
+ "a": "Yes. If the Blackwing is no longer face-up or is removed from the field, Black Whirlwind resolves without effect."
 },
 {
  "i": "i4iw",
@@ -56692,10 +54319,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Arcanite Magician get ignition priority to use its effect on Summon?",
  "s": "Arcanite Magician is Synchro Summoned.",
- "a": "No. Its effect to gain counters is a trigger on Summon, so ignition priority is not available at that moment.",
- "qd": "Erhält „Arkanitmagier“ bei der Beschwörung die Priorität für Aktivierungseffekte, um seinen Effekt zu verwenden?",
- "sd": "„Arkanitmagier“ wird als Synchrobeschwörung beschworen.",
- "ad": "Nein. Sein Effekt, Zählmarken zu erhalten, ist ein Trigger bei der Beschwörung, daher ist die Priorität für Aktivierungseffekte in diesem Moment nicht verfügbar."
+ "a": "No. Its effect to gain counters is a trigger on Summon, so ignition priority is not available at that moment."
 },
 {
  "i": "i4ix",
@@ -56703,10 +54327,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Light-Imprisoning Mirror negate Archlord Kristya's continuous effect?",
  "s": "Archlord Kristya is face-up while Light-Imprisoning Mirror is active.",
- "a": "No. Light-Imprisoning Mirror only negates activated effects, not continuous effects like Kristya's Summon lock.",
- "qd": "Annulliert „Lichteinsperrender Spiegel“ den Dauereffekt von „Erzherrscher Kristya“?",
- "sd": "„Erzherrscher Kristya“ liegt offen, während „Lichteinsperrender Spiegel“ aktiv ist.",
- "ad": "Nein. „Lichteinsperrender Spiegel“ annulliert nur aktivierte Effekte, keine Dauereffekte wie die Beschwörungssperre von Kristya."
+ "a": "No. Light-Imprisoning Mirror only negates activated effects, not continuous effects like Kristya's Summon lock."
 },
 {
  "i": "i4iy",
@@ -56714,10 +54335,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Light-Imprisoning Mirror stop Archlord Kristya's effect that prevents both players from Special Summoning?",
  "s": "Archlord Kristya and Light-Imprisoning Mirror are both face-up on the field.",
- "a": "No. Kristya's Special Summon lock is a continuous effect that does not activate, so Light-Imprisoning Mirror, which only negates activated effects, cannot stop it.",
- "qd": "Stoppt „Lichteinsperrender Spiegel“ den Effekt von „Erzherrscher Kristya“, der beide Spieler an Spezialbeschwörungen hindert?",
- "sd": "„Erzherrscher Kristya“ und „Lichteinsperrender Spiegel“ liegen beide offen auf dem Spielfeld.",
- "ad": "Nein. Die Sperre von Spezialbeschwörungen durch Kristya ist ein Dauereffekt, der nicht aktiviert wird, daher kann „Lichteinsperrender Spiegel“, das nur aktivierte Effekte annulliert, sie nicht stoppen."
+ "a": "No. Kristya's Special Summon lock is a continuous effect that does not activate, so Light-Imprisoning Mirror, which only negates activated effects, cannot stop it."
 },
 {
  "i": "i4iz",
@@ -56725,10 +54343,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Black Rose Dragon is Synchro Summoned with Dandylion, which effect is Chain Link 1?",
  "s": "Dandylion is sent to the GY as Synchro Material for Black Rose Dragon.",
- "a": "Dandylion is mandatory and must be Chain Link 1. Black Rose Dragon's effect is optional and will be Chain Link 2 if activated.",
- "qd": "Wenn „Schwarzer Rosendrache“ mit „Löwenzahn-Löwe“ als Synchrobeschwörung beschworen wird, welcher Effekt ist Glied 1?",
- "sd": "„Löwenzahn-Löwe“ wird als Synchromaterial für „Schwarzer Rosendrache“ auf den Friedhof gelegt.",
- "ad": "„Löwenzahn-Löwe“ ist verpflichtend und muss Glied 1 sein. Der Effekt von „Schwarzer Rosendrache“ ist optional und wird Glied 2, wenn er aktiviert wird."
+ "a": "Dandylion is mandatory and must be Chain Link 1. Black Rose Dragon's effect is optional and will be Chain Link 2 if activated."
 },
 {
  "i": "i4j0",
@@ -56736,10 +54351,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Brionac returns Absolute Zero to the Extra Deck, does Absolute Zero's effect activate?",
  "s": "Absolute Zero is returned to the Extra Deck by Brionac.",
- "a": "Yes. Leaving the field to the Extra Deck triggers Absolute Zero's effect in Edison.",
- "qd": "Wenn Brionac Absolute Zero ins Extra Deck zurückgibt, wird der Effekt von Absolute Zero aktiviert?",
- "sd": "Absolute Zero wird durch Brionac ins Extra Deck zurückgegeben.",
- "ad": "Ja. Das Verlassen des Spielfelds ins Extra Deck triggert in Edison den Effekt von Absolute Zero."
+ "a": "Yes. Leaving the field to the Extra Deck triggers Absolute Zero's effect in Edison."
 },
 {
  "i": "i4j1",
@@ -56747,10 +54359,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Sheep Cloud tokens be used for a Tribute Set?",
  "s": "A player wants to Tribute Set using Sheep Cloud tokens.",
- "a": "No. Tokens that cannot be Tributed for a Tribute Summon also cannot be used for a Tribute Set.",
- "qd": "Können Sheep-Cloud-Spielmarken für ein Tribut-Setzen verwendet werden?",
- "sd": "Ein Spieler will mit Sheep-Cloud-Spielmarken ein Tribut-Setzen durchführen.",
- "ad": "Nein. Spielmarken, die nicht für eine Tributbeschwörung als Tribut angeboten werden können, können auch nicht für ein Tribut-Setzen verwendet werden."
+ "a": "No. Tokens that cannot be Tributed for a Tribute Summon also cannot be used for a Tribute Set."
 },
 {
  "i": "i4j3",
@@ -56758,10 +54367,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Bottomless Trap Hole be used on Stardust Dragon, and can Stardust negate it?",
  "s": "Stardust Dragon is successfully Summoned and Bottomless Trap Hole is activated.",
- "a": "Yes, Bottomless can be activated, and Stardust can negate it by tributing itself.",
- "qd": "Kann „Bodenlose Fallgrube“ auf „Sternenstaubdrache“ verwendet werden, und kann Stardust es annullieren?",
- "sd": "„Sternenstaubdrache“ wird erfolgreich beschworen, und „Bodenlose Fallgrube“ wird aktiviert.",
- "ad": "Ja, Bottomless kann aktiviert werden, und Stardust kann es annullieren, indem er sich selbst als Tribut anbietet."
+ "a": "Yes, Bottomless can be activated, and Stardust can negate it by tributing itself."
 },
 {
  "i": "i4j5",
@@ -56769,10 +54375,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Hidden Armory be activated while Dimensional Fissure is face-up?",
  "s": "Dimensional Fissure is face-up and a player wants to activate Hidden Armory.",
- "a": "No. Hidden Armory sends the top card of your Deck to the GY as a cost, and while Dimensional Fissure applies you cannot pay a cost by sending an unknown card to the GY (Fissure's ruling names Hidden Armory).",
- "qd": "Kann „Versteckte Waffenkammer“ aktiviert werden, während „Dimensionsriss“ offen liegt?",
- "sd": "„Dimensionsriss“ liegt offen, und ein Spieler will „Versteckte Waffenkammer“ aktivieren.",
- "ad": "Nein. „Versteckte Waffenkammer“ legt als Kosten die oberste Karte deines Decks auf den Friedhof, und solange „Dimensionsriss“ angewendet wird, kannst du keine Kosten bezahlen, indem du eine unbekannte Karte auf den Friedhof legst (das Ruling zu „Spalt“ nennt „Versteckte Waffenkammer“)."
+ "a": "No. Hidden Armory sends the top card of your Deck to the GY as a cost, and while Dimensional Fissure applies you cannot pay a cost by sending an unknown card to the GY (Fissure's ruling names Hidden Armory)."
 },
 {
  "i": "i4j6",
@@ -56780,10 +54383,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "If Ryko destroys Dupe Frog, does Dupe Frog miss timing?",
  "s": "Ryko destroys Dupe Frog and then mills 3 cards as part of its effect.",
- "a": "Yes. Ryko's effect is sequential, and the last thing to happen is the mill, so Dupe Frog misses timing.",
- "qd": "Wenn Ryko „Täuschungsfrosch“ zerstört, verpasst „Täuschungsfrosch“ den Zeitpunkt?",
- "sd": "Ryko zerstört „Täuschungsfrosch“ und legt dann als Teil seines Effekts 3 Karten ab.",
- "ad": "Ja. Der Effekt von Ryko ist sequenziell, und das Letzte, was passiert, ist das Ablegen, daher verpasst „Täuschungsfrosch“ den Zeitpunkt."
+ "a": "Yes. Ryko's effect is sequential, and the last thing to happen is the mill, so Dupe Frog misses timing."
 },
 {
  "i": "i4j7",
@@ -56791,10 +54391,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why do optional if and when effects behave differently for missing timing?",
  "s": "A player compares how optional if and when effects trigger during chains.",
- "a": "Optional when effects require the trigger to be the last thing to happen, so they can miss timing. Optional if effects only require the condition to occur and therefore do not miss timing.",
- "qd": "Warum verhalten sich optionale „Falls“- und „Wenn“-Effekte beim Verpassen des Zeitpunkts unterschiedlich?",
- "sd": "Ein Spieler vergleicht, wie optionale „Falls“- und „Wenn“-Effekte während Ketten getriggert werden.",
- "ad": "Optionale „Wenn“-Effekte verlangen, dass der Auslöser das Letzte ist, was passiert, daher können sie den Zeitpunkt verpassen. Optionale „Falls“-Effekte verlangen nur, dass die Bedingung eintritt, und verpassen daher nicht den Zeitpunkt."
+ "a": "Optional when effects require the trigger to be the last thing to happen, so they can miss timing. Optional if effects only require the condition to occur and therefore do not miss timing."
 },
 {
  "i": "i4j8",
@@ -56802,10 +54399,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Morphtronic Bind is active, can a face-down Level 4 or higher monster change its battle position?",
  "s": "Morphtronic Bind is face-up and a face-down monster would change position.",
- "a": "Yes. Face-down monsters have no Level, so Morphtronic Bind does not restrict their position changes.",
- "qd": "Wenn „Morphtronische Sperre“ aktiv ist, kann ein verdecktes Monster der Stufe 4 oder höher seine Kampfposition ändern?",
- "sd": "„Morphtronische Sperre“ liegt offen, und ein verdecktes Monster würde seine Position ändern.",
- "ad": "Ja. Verdeckte Monster haben keine Stufe, daher schränkt „Morphtronische Sperre“ ihre Positionswechsel nicht ein."
+ "a": "Yes. Face-down monsters have no Level, so Morphtronic Bind does not restrict their position changes."
 },
 {
  "i": "i4ja",
@@ -56813,10 +54407,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Brain Control targets a monster, can chaining Call of the Haunted to summon Aurkus stop the targeting?",
  "s": "Brain Control is activated and targets a monster, and Call of the Haunted is chained to Summon Aurkus.",
- "a": "No. Brain Control targets on activation, so summoning Aurkus afterward does not undo the target.",
- "qd": "Wenn „Gehirnkontrolle“ ein Monster als Ziel wählt, kann man das Zielen stoppen, indem man „Ruf der Gejagten“ als Kette aktiviert, um Aurkus zu beschwören?",
- "sd": "„Gehirnkontrolle“ wird aktiviert und wählt ein Monster als Ziel, und „Ruf der Gejagten“ wird als Kette aktiviert, um Aurkus zu beschwören.",
- "ad": "Nein. „Gehirnkontrolle“ wählt das Ziel bei der Aktivierung, daher macht die spätere Beschwörung von Aurkus das Ziel nicht rückgängig."
+ "a": "No. Brain Control targets on activation, so summoning Aurkus afterward does not undo the target."
 },
 {
  "i": "i4jb",
@@ -56824,10 +54415,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can you chain Kalut to another Kalut in Damage Calculation?",
  "s": "A Kalut is activated during Damage Calculation and the opponent has another Kalut in hand.",
- "a": "Yes. There can be one chain in Damage Calculation, and the opponent can chain their Kalut to that chain.",
- "qd": "Kann man in der Schadensberechnung Kalut als Kette auf ein anderes Kalut aktivieren?",
- "sd": "Ein Kalut wird während der Schadensberechnung aktiviert, und der Gegner hat ein weiteres Kalut in der Hand.",
- "ad": "Ja. In der Schadensberechnung kann es eine Kette geben, und der Gegner kann sein Kalut in dieser Kette aktivieren."
+ "a": "Yes. There can be one chain in Damage Calculation, and the opponent can chain their Kalut to that chain."
 },
 {
  "i": "i4jc",
@@ -56835,10 +54423,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dark Gaia attacks a face-down Snowman Eater, does the attack reach damage calculation?",
  "s": "Dark Gaia attacks a face-down Snowman Eater.",
- "a": "No. Dark Gaia's attack-declaration effect changes Snowman Eater to face-up Attack Position, and Snowman Eater's 'if flipped face-up' effect (not a FLIP effect) then activates and can destroy Dark Gaia before the Damage Step.",
- "qd": "Wenn Dark Gaia einen verdeckten „Schneemannfresser“ angreift, erreicht der Angriff die Schadensberechnung?",
- "sd": "Dark Gaia greift einen verdeckten „Schneemannfresser“ an.",
- "ad": "Nein. Der Effekt von Dark Gaia bei der Angriffsdeklaration ändert „Schneemannfresser“ in offene Angriffsposition, und der „falls aufgedeckt“-Effekt von „Schneemannfresser“ (kein FLIPP-Effekt) wird dann aktiviert und kann Dark Gaia vor dem Damage Step zerstören."
+ "a": "No. Dark Gaia's attack-declaration effect changes Snowman Eater to face-up Attack Position, and Snowman Eater's 'if flipped face-up' effect (not a FLIP effect) then activates and can destroy Dark Gaia before the Damage Step."
 },
 {
  "i": "i4jd",
@@ -56846,10 +54431,7 @@ window.EDFAQ={
  "t": [],
  "q": "When Goblin Zombie is tributed for Caius, which effect is Chain Link 1?",
  "s": "Goblin Zombie is tributed to Summon Caius the Shadow Monarch.",
- "a": "Goblin Zombie is Chain Link 1 and Caius is Chain Link 2 due to early trigger ordering in Edison.",
- "qd": "Wenn „Goblinzombie“ für Caius als Tribut angeboten wird, welcher Effekt ist Glied 1?",
- "sd": "„Goblinzombie“ wird als Tribut angeboten, um „Caius der Schattenmonarch“ zu beschwören.",
- "ad": "„Goblinzombie“ ist Glied 1 und Caius Glied 2, wegen der frühen Trigger-Reihenfolge in Edison."
+ "a": "Goblin Zombie is Chain Link 1 and Caius is Chain Link 2 due to early trigger ordering in Edison."
 },
 {
  "i": "i4je",
@@ -56857,10 +54439,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Herald of Orange Light negate Catastor's effect in the Damage Step?",
  "s": "Catastor battles a non-DARK monster and its effect activates at the start of the Damage Step.",
- "a": "Yes. Herald of Orange Light can be activated in the Damage Step because it negates activations.",
- "qd": "Kann „Herold des orangen Lichts“ den Effekt von Catastor im Damage Step annullieren?",
- "sd": "Catastor kämpft gegen ein Monster, das nicht FINSTERNIS ist, und sein Effekt wird zu Beginn des Damage Step aktiviert.",
- "ad": "Ja. „Herold des orangen Lichts“ kann im Damage Step aktiviert werden, weil es Aktivierungen annulliert."
+ "a": "Yes. Herald of Orange Light can be activated in the Damage Step because it negates activations."
 },
 {
  "i": "i4jf",
@@ -56868,10 +54447,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is a 60-card main deck allowed in Edison?",
  "s": "A player wants to use a 60-card deck in Edison.",
- "a": "Yes. Edison follows normal deck size rules, so 40 to 60 cards is legal.",
- "qd": "Ist in Edison ein Main Deck mit 60 Karten erlaubt?",
- "sd": "Ein Spieler will in Edison ein Deck mit 60 Karten verwenden.",
- "ad": "Ja. Edison folgt den normalen Regeln zur Deckgröße, daher sind 40 bis 60 Karten zulässig."
+ "a": "Yes. Edison follows normal deck size rules, so 40 to 60 cards is legal."
 },
 {
  "i": "i4jg",
@@ -56879,10 +54455,7 @@ window.EDFAQ={
  "t": [],
  "q": "After Giant Rat is destroyed and Special Summons a monster, is there a window to activate Morphtronic Bind before the next attack?",
  "s": "Giant Rat is destroyed by battle and Special Summons a monster in the Damage Step.",
- "a": "No. After the Damage Step the turn player can declare the next attack before you get a window. You can activate Morphtronic Bind in response to that declaration, but per its ruling the already-declared attack continues as normal; Bind only stops later attacks.",
- "qd": "Nachdem „Riesenratte“ zerstört wurde und ein Monster als Spezialbeschwörung beschworen hat, gibt es ein Fenster, um „Morphtronische Sperre“ vor dem nächsten Angriff zu aktivieren?",
- "sd": "„Riesenratte“ wird durch Kampf zerstört und beschwört im Damage Step ein Monster als Spezialbeschwörung.",
- "ad": "Nein. Nach dem Damage Step kann der Spieler am Zug den nächsten Angriff deklarieren, bevor du ein Fenster bekommst. Du kannst „Morphtronische Sperre“ als Antwort auf diese Deklaration aktivieren, aber laut seinem Ruling läuft der bereits deklarierte Angriff normal weiter; Bind stoppt nur spätere Angriffe."
+ "a": "No. After the Damage Step the turn player can declare the next attack before you get a window. You can activate Morphtronic Bind in response to that declaration, but per its ruling the already-declared attack continues as normal; Bind only stops later attacks."
 },
 {
  "i": "i4jh",
@@ -56890,10 +54463,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Dandylion trigger when returned from banished to the GY by Burial from a Different Dimension?",
  "s": "Dandylion is returned to the GY from banished by Burial from a Different Dimension.",
- "a": "No. Returning from banished to the GY is not the same as being sent to the GY by an effect.",
- "qd": "Wird „Löwenzahn-Löwe“ getriggert, wenn er durch „Begräbnis aus einer anderen Dimension“ aus dem Verbannt-Bereich auf den Friedhof zurückgelegt wird?",
- "sd": "„Löwenzahn-Löwe“ wird durch „Begräbnis aus einer anderen Dimension“ aus dem Verbannt-Bereich auf den Friedhof zurückgelegt.",
- "ad": "Nein. Aus dem Verbannt-Bereich auf den Friedhof zurückzukehren ist nicht dasselbe, wie durch einen Effekt auf den Friedhof gelegt zu werden."
+ "a": "No. Returning from banished to the GY is not the same as being sent to the GY by an effect."
 },
 {
  "i": "i4ji",
@@ -56901,10 +54471,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Lyla activates her effect and is then hit by Bottomless Trap Hole, does she still destroy a Spell/Trap?",
  "s": "Lyla activates her effect to destroy a Spell/Trap and Bottomless Trap Hole is chained.",
- "a": "No. Lyla must remain on the field to change to Defense Position; if she is banished, her effect does not resolve.",
- "qd": "Wenn Lyla ihren Effekt aktiviert und dann von „Bodenlose Fallgrube“ getroffen wird, zerstört sie trotzdem eine Zauber-/Fallenkarte?",
- "sd": "Lyla aktiviert ihren Effekt, um eine Zauber-/Fallenkarte zu zerstören, und „Bodenlose Fallgrube“ wird als Kette aktiviert.",
- "ad": "Nein. Lyla muss auf dem Spielfeld bleiben, um in die Verteidigungsposition zu wechseln; wird sie verbannt, wird ihr Effekt nicht abgehandelt."
+ "a": "No. Lyla must remain on the field to change to Defense Position; if she is banished, her effect does not resolve."
 },
 {
  "i": "i4jj",
@@ -56912,10 +54479,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Phantom of Chaos copy D.D. Crow's effect?",
  "s": "Phantom of Chaos is on the field and you want to copy D.D. Crow's effect.",
- "a": "No. D.D. Crow's effect can only be activated from the hand, so Phantom of Chaos cannot use it on the field.",
- "qd": "Kann „Phantom des Chaos“ den Effekt von „D.D. Krähe“ kopieren?",
- "sd": "„Phantom des Chaos“ liegt auf dem Spielfeld, und du willst den Effekt von „D.D. Krähe“ kopieren.",
- "ad": "Nein. Der Effekt von „D.D. Krähe“ kann nur aus der Hand aktiviert werden, daher kann „Phantom des Chaos“ ihn auf dem Spielfeld nicht verwenden."
+ "a": "No. D.D. Crow's effect can only be activated from the hand, so Phantom of Chaos cannot use it on the field."
 },
 {
  "i": "i4jk",
@@ -56923,10 +54487,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "Does Dupe Frog miss timing if it is tributed for a Monarch?",
  "s": "Dupe Frog is used as Tribute material for a Tribute Summon.",
- "a": "Yes. Tribute Summoning is sequential, and the last thing to happen is the Summon, so Dupe Frog misses timing.",
- "qd": "Verpasst „Täuschungsfrosch“ den Zeitpunkt, wenn er für einen Monarchen als Tribut angeboten wird?",
- "sd": "„Täuschungsfrosch“ wird als Tributmaterial für eine Tributbeschwörung verwendet.",
- "ad": "Ja. Die Tributbeschwörung ist sequenziell, und das Letzte, was passiert, ist die Beschwörung, daher verpasst „Täuschungsfrosch“ den Zeitpunkt."
+ "a": "Yes. Tribute Summoning is sequential, and the last thing to happen is the Summon, so Dupe Frog misses timing."
 },
 {
  "i": "i4jl",
@@ -56934,10 +54495,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "After your opponent's Reckless Greed resolves during your turn, can they activate Raigeki Break before you Normal Summon?",
  "s": "On your turn, the opponent's Reckless Greed resolves; you want to Normal Summon next and they hold Raigeki Break.",
- "a": "Yes. After a chain resolves the turn player may first activate a fast effect, but cannot Normal Summon until the opponent has also had the chance to respond, so they can Raigeki Break first (priority.md rule 4).",
- "qd": "Nachdem das „Tollkühne Gier“ deines Gegners während deines Spielzugs abgehandelt wurde, kann er „Raigeki-Brecher“ aktivieren, bevor du eine Normalbeschwörung durchführst?",
- "sd": "In deinem Spielzug wird das „Tollkühne Gier“ des Gegners abgehandelt; du willst als Nächstes eine Normalbeschwörung durchführen, und er hält „Raigeki-Brecher“.",
- "ad": "Ja. Nachdem eine Kette abgehandelt ist, darf der Spieler am Zug zuerst einen schnellen Effekt aktivieren, aber erst eine Normalbeschwörung durchführen, wenn auch der Gegner die Möglichkeit zu antworten hatte, daher kann er zuerst „Raigeki-Brecher“ spielen (priority.md Regel 4)."
+ "a": "Yes. After a chain resolves the turn player may first activate a fast effect, but cannot Normal Summon until the opponent has also had the chance to respond, so they can Raigeki Break first (priority.md rule 4)."
 },
 {
  "i": "i4jn",
@@ -56945,10 +54503,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Des Lacooda flip itself face-down, be Flip Summoned, and use its effect again in the same turn?",
  "s": "Des Lacooda uses its effect to flip face-down, then is Flip Summoned again that turn.",
- "a": "No. Once-per-turn effects are not reset by flipping the monster face-down in the same turn.",
- "qd": "Kann Des Lacooda sich selbst verdeckt drehen, als Flippbeschwörung beschworen werden und seinen Effekt im selben Spielzug erneut verwenden?",
- "sd": "Des Lacooda verwendet seinen Effekt, um sich verdeckt zu drehen, und wird in diesem Spielzug erneut als Flippbeschwörung beschworen.",
- "ad": "Nein. Einmal-pro-Spielzug-Effekte werden nicht zurückgesetzt, wenn das Monster im selben Spielzug verdeckt gedreht wird."
+ "a": "No. Once-per-turn effects are not reset by flipping the monster face-down in the same turn."
 },
 {
  "i": "i4jo",
@@ -56956,10 +54511,7 @@ window.EDFAQ={
  "t": [],
  "q": "When using Star Blast on a monster in hand, do you have to reveal it?",
  "s": "Star Blast resolves and you choose a monster in your hand to reduce its Level.",
- "a": "Yes. Star Blast does not target; you choose the monster when it resolves, and a monster chosen from the hand is revealed so the opponent can confirm it is a legal choice (its Level stays reduced if you then Set it).",
- "qd": "Musst du bei „Sternenexplosion“ ein Monster in der Hand vorzeigen?",
- "sd": "„Sternenexplosion“ wird abgehandelt, und du wählst ein Monster in deiner Hand, um seine Stufe zu senken.",
- "ad": "Ja. „Sternenexplosion“ wählt kein Ziel; du wählst das Monster bei der Abhandlung, und ein aus der Hand gewähltes Monster wird vorgezeigt, damit der Gegner bestätigen kann, dass es eine zulässige Wahl ist (seine Stufe bleibt gesenkt, wenn du es dann setzt)."
+ "a": "Yes. Star Blast does not target; you choose the monster when it resolves, and a monster chosen from the hand is revealed so the opponent can confirm it is a legal choice (its Level stays reduced if you then Set it)."
 },
 {
  "i": "i4jp",
@@ -56967,10 +54519,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Dust Tornado be activated in the opponent's Draw Phase to destroy Future Fusion?",
  "s": "Future Fusion is face-up and the opponent enters the Draw Phase.",
- "a": "Yes. You can activate Dust Tornado in the Draw Phase as a fast effect.",
- "qd": "Kann „Staubtornado“ in der Draw Phase des Gegners aktiviert werden, um „Zukunftsfusion“ zu zerstören?",
- "sd": "„Zukunftsfusion“ liegt offen, und der Gegner geht in die Draw Phase.",
- "ad": "Ja. Du kannst „Staubtornado“ in der Draw Phase als schnellen Effekt aktivieren."
+ "a": "Yes. You can activate Dust Tornado in the Draw Phase as a fast effect."
 },
 {
  "i": "i4jq",
@@ -56978,10 +54527,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is Light and Darkness Dragon limited to negating only once per chain?",
  "s": "Multiple effects are chained while LADD is on the field.",
- "a": "Yes. LADD can only negate once per chain.",
- "qd": "Ist „Drache des Lichts und der Finsternis“ darauf beschränkt, nur einmal pro Kette zu annullieren?",
- "sd": "Mehrere Effekte werden als Kette aktiviert, während LADD auf dem Spielfeld liegt.",
- "ad": "Ja. LADD kann nur einmal pro Kette annullieren."
+ "a": "Yes. LADD can only negate once per chain."
 },
 {
  "i": "i4jr",
@@ -56989,10 +54535,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dandylion is sent to the GY by Quickdraw Synchron and then D.D. Crow is chained, do you still get tokens?",
  "s": "Quickdraw Synchron is Special Summoned by discarding Dandylion, and Dandylion's effect activates with D.D. Crow chained.",
- "a": "Yes. Dandylion has already activated, and it does not need to remain in the GY to resolve, so you still get the tokens.",
- "qd": "Wenn „Löwenzahn-Löwe“ durch „Schnellziehsynchron“ auf den Friedhof gelegt und dann „D.D. Krähe“ als Kette aktiviert wird, erhältst du trotzdem Spielmarken?",
- "sd": "„Schnellziehsynchron“ wird als Spezialbeschwörung beschworen, indem „Löwenzahn-Löwe“ abgeworfen wird, und der Effekt von „Löwenzahn-Löwe“ wird aktiviert, wobei „D.D. Krähe“ als Kette aktiviert wird.",
- "ad": "Ja. „Löwenzahn-Löwe“ wurde bereits aktiviert und muss zur Abhandlung nicht im Friedhof bleiben, daher erhältst du trotzdem die Spielmarken."
+ "a": "Yes. Dandylion has already activated, and it does not need to remain in the GY to resolve, so you still get the tokens."
 },
 {
  "i": "i4js",
@@ -57000,10 +54543,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "If Return from the Different Dimension is Chain Link 2 and Summons Stratos, does Stratos miss timing?",
  "s": "Return from the Different Dimension resolves at Chain Link 2 to Summon Stratos.",
- "a": "Yes. Summons that occur at Chain Link 2 or higher can cause optional when effects like Stratos to miss timing.",
- "qd": "Wenn „Rückkehr aus der anderen Dimension“ Glied 2 ist und Stratos beschwört, verpasst Stratos den Zeitpunkt?",
- "sd": "„Rückkehr aus der anderen Dimension“ wird als Glied 2 abgehandelt, um Stratos zu beschwören.",
- "ad": "Ja. Beschwörungen als Glied 2 oder höher können optionale „Wenn“-Effekte wie Stratos den Zeitpunkt verpassen lassen."
+ "a": "Yes. Summons that occur at Chain Link 2 or higher can cause optional when effects like Stratos to miss timing."
 },
 {
  "i": "i4jt",
@@ -57011,10 +54551,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Future Fusion be activated while Archlord Kristya or Vanity's Fiend is face-up?",
  "s": "Archlord Kristya or Vanity's Fiend is on the field and a player wants to activate Future Fusion.",
- "a": "No. Future Fusion cannot be activated because it would attempt to Special Summon while Special Summons are forbidden.",
- "qd": "Kann „Zukunftsfusion“ aktiviert werden, während „Erzherrscher Kristya“ oder „Einbildungsunterweltler“ offen liegt?",
- "sd": "„Erzherrscher Kristya“ oder „Einbildungsunterweltler“ liegt auf dem Spielfeld, und ein Spieler will „Zukunftsfusion“ aktivieren.",
- "ad": "Nein. „Zukunftsfusion“ kann nicht aktiviert werden, weil es versuchen würde, eine Spezialbeschwörung durchzuführen, während Spezialbeschwörungen verboten sind."
+ "a": "No. Future Fusion cannot be activated because it would attempt to Special Summon while Special Summons are forbidden."
 },
 {
  "i": "i4ju",
@@ -57022,10 +54559,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Reload be activated with no cards in hand?",
  "s": "A player has only Reload in hand.",
- "a": "No. You must be able to shuffle at least one card into the Deck to activate Reload.",
- "qd": "Kann „Nachladen“ ohne Karten in der Hand aktiviert werden?",
- "sd": "Ein Spieler hat nur „Nachladen“ in der Hand.",
- "ad": "Nein. Du musst mindestens eine Karte ins Deck mischen können, um „Nachladen“ zu aktivieren."
+ "a": "No. You must be able to shuffle at least one card into the Deck to activate Reload."
 },
 {
  "i": "i4jv",
@@ -57033,10 +54567,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Morphing Jar resolve if a player has 0 cards in hand?",
  "s": "Morphing Jar's effect activates while one player has no cards in hand.",
- "a": "Yes. It is a mandatory effect and will resolve as much as possible.",
- "qd": "Kann „Verwandlungskrug“ abgehandelt werden, wenn ein Spieler 0 Karten in der Hand hat?",
- "sd": "Der Effekt von „Verwandlungskrug“ wird aktiviert, während ein Spieler keine Karten in der Hand hat.",
- "ad": "Ja. Es ist ein verpflichtender Effekt und wird so weit wie möglich abgehandelt."
+ "a": "Yes. It is a mandatory effect and will resolve as much as possible."
 },
 {
  "i": "i4jw",
@@ -57044,10 +54575,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is Speed Warrior's effect a Quick Effect?",
  "s": "Speed Warrior is involved in a battle and its effect would apply.",
- "a": "No. It is a Spell Speed 1 effect that you activate during the Battle Step of the turn it was Normal Summoned (Konami classifies it as a Trigger Effect). It cannot be chained to other cards or activated in the Damage Step.",
- "qd": "Ist der Effekt von „Tempokrieger“ ein Schnelleffekt?",
- "sd": "„Tempokrieger“ ist an einem Kampf beteiligt, und sein Effekt würde angewendet werden.",
- "ad": "Nein. Es ist ein Effekt mit Zaubergeschwindigkeit 1, den du während des Battle Step des Spielzugs aktivierst, in dem er als Normalbeschwörung beschworen wurde (Konami stuft ihn als Triggereffekt ein). Er kann nicht als Kette auf andere Karten und nicht im Damage Step aktiviert werden."
+ "a": "No. It is a Spell Speed 1 effect that you activate during the Battle Step of the turn it was Normal Summoned (Konami classifies it as a Trigger Effect). It cannot be chained to other cards or activated in the Damage Step."
 },
 {
  "i": "i4jx",
@@ -57055,10 +54583,7 @@ window.EDFAQ={
  "t": ["changing-control"],
  "q": "If Ryko is Summoned by Nimble Hamster, can I Mind Control it in Main Phase 2 and flip it up?",
  "s": "Super-Nimble Mega Hamster Special Summons Ryko during the Battle Phase, and you reach Main Phase 2.",
- "a": "Yes. The restriction on changing position only applies to the player who Summoned it, so you can flip it after taking control.",
- "qd": "Wenn Ryko durch Nimble Hamster beschworen wird, kann ich ihn in Main Phase 2 mit „Gedankenkontrolle“ übernehmen und aufdecken?",
- "sd": "„Superflinker Megahamster“ beschwört Ryko während der Battle Phase als Spezialbeschwörung, und du erreichst die Main Phase 2.",
- "ad": "Ja. Die Einschränkung beim Positionswechsel gilt nur für den Spieler, der ihn beschworen hat, daher kannst du ihn aufdecken, nachdem du die Kontrolle übernommen hast."
+ "a": "Yes. The restriction on changing position only applies to the player who Summoned it, so you can flip it after taking control."
 },
 {
  "i": "i4jy",
@@ -57066,10 +54591,7 @@ window.EDFAQ={
  "t": [],
  "q": "If you chain Enemy Controller to your opponent's Mirror Force and take one of their Attack Position monsters, is that monster also destroyed?",
  "s": "You attack, your opponent activates Mirror Force, and you chain Enemy Controller to take their Attack Position monster.",
- "a": "Yes. Mirror Force destroys all Attack Position monsters the attacking player controls when it resolves; the monster you took is now yours, so it is destroyed with your others.",
- "qd": "Wenn du „Feindkontrolle“ als Kette auf das „Spiegelkraft“ deines Gegners aktivierst und eines seiner Monster in Angriffsposition übernimmst, wird dieses Monster ebenfalls zerstört?",
- "sd": "Du greifst an, dein Gegner aktiviert „Spiegelkraft“, und du aktivierst „Feindkontrolle“ als Kette, um sein Monster in Angriffsposition zu übernehmen.",
- "ad": "Ja. „Spiegelkraft“ zerstört bei der Abhandlung alle Monster in Angriffsposition, die der angreifende Spieler kontrolliert; das übernommene Monster gehört jetzt dir, daher wird es zusammen mit deinen anderen zerstört."
+ "a": "Yes. Mirror Force destroys all Attack Position monsters the attacking player controls when it resolves; the monster you took is now yours, so it is destroyed with your others."
 },
 {
  "i": "i4jz",
@@ -57077,10 +54599,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Tytannial activate multiple times in one chain if you have multiple Plants to tribute?",
  "s": "Tytannial is face-up and multiple effects are being activated in the same chain.",
- "a": "Yes. Tytannial can be activated multiple times in a chain if you can pay the cost each time.",
- "qd": "Kann Tytannial in einer Kette mehrmals aktiviert werden, wenn du mehrere Pflanzen als Tribut anbieten kannst?",
- "sd": "Tytannial liegt offen, und mehrere Effekte werden in derselben Kette aktiviert.",
- "ad": "Ja. Tytannial kann in einer Kette mehrmals aktiviert werden, wenn du die Kosten jedes Mal bezahlen kannst."
+ "a": "Yes. Tytannial can be activated multiple times in a chain if you can pay the cost each time."
 },
 {
  "i": "i4k0",
@@ -57088,10 +54607,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Cold Wave stop the effects of face-up Trap Cards like Begone, Knave!?",
  "s": "Begone, Knave! is face-up and Cold Wave is activated.",
- "a": "Yes. Cold Wave prevents players from activating the effects of Spell/Trap Cards, even if they are already face-up.",
- "qd": "Stoppt „Kalte Welle“ die Effekte offener Fallenkarten wie „Hinfort, Schurke!“?",
- "sd": "„Hinfort, Schurke!“ liegt offen, und „Kalte Welle“ wird aktiviert.",
- "ad": "Ja. „Kalte Welle“ hindert Spieler daran, die Effekte von Zauber-/Fallenkarten zu aktivieren, auch wenn sie bereits offen liegen."
+ "a": "Yes. Cold Wave prevents players from activating the effects of Spell/Trap Cards, even if they are already face-up."
 },
 {
  "i": "i4k1",
@@ -57099,10 +54615,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Plaguespreader Zombie is used for a Synchro while Imperial Iron Wall is face-up, where does it go?",
  "s": "Plaguespreader Zombie is used as Synchro Material while Imperial Iron Wall is active.",
- "a": "It goes to the GY. Iron Wall prevents it from being banished.",
- "qd": "Wenn „Seuchenverbreitender Zombie“ für eine Synchrobeschwörung verwendet wird, während „Kaiserliche Eisenmauer“ offen liegt, wohin kommt er?",
- "sd": "„Seuchenverbreitender Zombie“ wird als Synchromaterial verwendet, während „Kaiserliche Eisenmauer“ aktiv ist.",
- "ad": "Er kommt auf den Friedhof. Iron Wall verhindert, dass er verbannt wird."
+ "a": "It goes to the GY. Iron Wall prevents it from being banished."
 },
 {
  "i": "i4k3",
@@ -57110,10 +54623,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Trap Stun and Call of the Haunted to Heavy Storm, does the summoned monster survive?",
  "s": "Heavy Storm is Chain Link 1, Trap Stun Chain Link 2, and Call of the Haunted Chain Link 3.",
- "a": "Yes. Trap Stun negates Call of the Haunted when Heavy Storm resolves, so the monster is not destroyed when Call leaves the field.",
- "qd": "Wenn ich „Fallenbetäubung“ und „Ruf der Gejagten“ als Kette auf „Schwerer Sturm“ aktiviere, überlebt das beschworene Monster?",
- "sd": "„Schwerer Sturm“ ist Glied 1, „Fallenbetäubung“ Glied 2 und „Ruf der Gejagten“ Glied 3.",
- "ad": "Ja. „Fallenbetäubung“ annulliert „Ruf der Gejagten“, wenn „Schwerer Sturm“ abgehandelt wird, daher wird das Monster nicht zerstört, wenn Call das Spielfeld verlässt."
+ "a": "Yes. Trap Stun negates Call of the Haunted when Heavy Storm resolves, so the monster is not destroyed when Call leaves the field."
 },
 {
  "i": "i4k4",
@@ -57121,10 +54631,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I use Swap Frog's bounce effect twice in a turn, can I gain two additional Normal Summons?",
  "s": "Swap Frog's effect is used multiple times in a turn.",
- "a": "No. You can only gain one additional Normal Summon per turn from Swap Frog.",
- "qd": "Wenn ich den Rückgabeeffekt von „Austauschfrosch“ zweimal in einem Spielzug verwende, kann ich zwei zusätzliche Normalbeschwörungen erhalten?",
- "sd": "Der Effekt von „Austauschfrosch“ wird in einem Spielzug mehrmals verwendet.",
- "ad": "Nein. Du kannst durch „Austauschfrosch“ nur eine zusätzliche Normalbeschwörung pro Spielzug erhalten."
+ "a": "No. You can only gain one additional Normal Summon per turn from Swap Frog."
 },
 {
  "i": "i4k5",
@@ -57132,10 +54639,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Torrential Tribute be activated after Gladiator Beast Bestiari is Summoned at the end of the Battle Phase?",
  "s": "A Gladiator Beast tags out and Bestiari is Summoned.",
- "a": "Yes. It is a Summon in the End Phase of the Battle Phase, and Torrential Tribute can be activated in that summon response window.",
- "qd": "Kann „Reißender Tribut“ aktiviert werden, nachdem „Gladiatorungeheuer Bestiari“ am Ende der Battle Phase beschworen wurde?",
- "sd": "Ein Gladiator Beast wird ausgewechselt, und Bestiari wird beschworen.",
- "ad": "Ja. Es ist eine Beschwörung in der End Phase der Battle Phase, und „Reißender Tribut“ kann in diesem Antwortfenster der Beschwörung aktiviert werden."
+ "a": "Yes. It is a Summon in the End Phase of the Battle Phase, and Torrential Tribute can be activated in that summon response window."
 },
 {
  "i": "i4k6",
@@ -57143,10 +54647,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Tuningware is Special Summoned by Junk Synchron, can it still be treated as Level 2 for a Synchro Summon?",
  "s": "Junk Synchron Special Summons Tuningware from the GY and you want to use it as Synchro Material.",
- "a": "No. Its 'treat as Level 2' effect applies on the field and Junk Synchron negates it, so it is Level 1 for the Synchro Summon. Its draw still activates in the GY when it is used as Synchro Material.",
- "qd": "Wenn „Abstimmgeschirr“ durch „Gerümpelsynchronisierer“ als Spezialbeschwörung beschworen wird, kann es für eine Synchrobeschwörung trotzdem als Stufe 2 behandelt werden?",
- "sd": "„Gerümpelsynchronisierer“ beschwört „Abstimmgeschirr“ aus dem Friedhof als Spezialbeschwörung, und du willst es als Synchromaterial verwenden.",
- "ad": "Nein. Sein Effekt „als Stufe 2 behandeln“ wird auf dem Spielfeld angewendet, und „Gerümpelsynchronisierer“ annulliert ihn, daher hat es für die Synchrobeschwörung Stufe 1. Sein Ziehen wird trotzdem im Friedhof aktiviert, wenn es als Synchromaterial verwendet wird."
+ "a": "No. Its 'treat as Level 2' effect applies on the field and Junk Synchron negates it, so it is Level 1 for the Synchro Summon. Its draw still activates in the GY when it is used as Synchro Material."
 },
 {
  "i": "i4k7",
@@ -57154,10 +54655,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Tuningware still draw if its effects are negated when used for a Synchro Summon?",
  "s": "Tuningware is used as Synchro Material after being Summoned by Junk Synchron.",
- "a": "Yes. Its draw effect activates in the GY, so it can still resolve when used as Synchro Material.",
- "qd": "Kann „Abstimmgeschirr“ trotzdem ziehen, wenn seine Effekte annulliert sind, wenn es für eine Synchrobeschwörung verwendet wird?",
- "sd": "„Abstimmgeschirr“ wird als Synchromaterial verwendet, nachdem es durch „Gerümpelsynchronisierer“ beschworen wurde.",
- "ad": "Ja. Sein Zieheffekt wird im Friedhof aktiviert, daher kann er trotzdem abgehandelt werden, wenn es als Synchromaterial verwendet wird."
+ "a": "Yes. Its draw effect activates in the GY, so it can still resolve when used as Synchro Material."
 },
 {
  "i": "i4k8",
@@ -57165,10 +54663,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can D.D. Crow stop the Special Summon of Archlord Kristya?",
  "s": "A player is about to Special Summon Archlord Kristya and the opponent has D.D. Crow.",
- "a": "Only if D.D. Crow is used before the Summon. Kristya's Summon is inherent and does not start a chain.",
- "qd": "Kann „D.D. Krähe“ die Spezialbeschwörung von „Erzherrscher Kristya“ verhindern?",
- "sd": "Ein Spieler will „Erzherrscher Kristya“ als Spezialbeschwörung beschwören, und der Gegner hat „D.D. Krähe“.",
- "ad": "Nur wenn „D.D. Krähe“ vor der Beschwörung verwendet wird. Die Beschwörung von Kristya ist inhärent und startet keine Kette."
+ "a": "Only if D.D. Crow is used before the Summon. Kristya's Summon is inherent and does not start a chain."
 },
 {
  "i": "i4k9",
@@ -57176,10 +54671,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Skill Drain is activated and Legendary Jujitsu Master is destroyed by battle, does its effect still resolve?",
  "s": "Legendary Jujitsu Master is destroyed by battle while Skill Drain is face-up.",
- "a": "Yes. Skill Drain only negates effects on the field. Once Jujitsu Master is destroyed, its effect can resolve.",
- "qd": "Wenn „Kräfte rauben“ aktiviert wird und „Legendärer Jujitsu-Meister“ durch Kampf zerstört wird, wird sein Effekt trotzdem abgehandelt?",
- "sd": "„Legendärer Jujitsu-Meister“ wird durch Kampf zerstört, während „Kräfte rauben“ offen liegt.",
- "ad": "Ja. „Kräfte rauben“ annulliert nur Effekte auf dem Spielfeld. Sobald Jujitsu Master zerstört ist, kann sein Effekt abgehandelt werden."
+ "a": "Yes. Skill Drain only negates effects on the field. Once Jujitsu Master is destroyed, its effect can resolve."
 },
 {
  "i": "i4ka",
@@ -57187,10 +54679,7 @@ window.EDFAQ={
  "t": [],
  "q": "If you Tribute Set Destiny HERO - Malicious using Evil HERO Infernal Prodigy, do you draw with Prodigy in the End Phase?",
  "s": "Evil HERO Infernal Prodigy is Tributed to Set Destiny HERO - Malicious face-down.",
- "a": "No. Infernal Prodigy only draws if it was Tributed for a face-up Tribute Summon of a HERO; a Tribute Set does not count (Infernal Prodigy ruling).",
- "qd": "Wenn du „Schicksals-HELD - Malicious“ mit „Böser HELD Infernal Prodigy“ per Tribut setzt, ziehst du in der End Phase mit Prodigy?",
- "sd": "„Böser HELD Infernal Prodigy“ wird als Tribut angeboten, um „Schicksals-HELD - Malicious“ verdeckt zu setzen.",
- "ad": "Nein. Infernal Prodigy zieht nur, wenn er für eine offene Tributbeschwörung eines HERO als Tribut angeboten wurde; ein Tribut-Setzen zählt nicht (Ruling zu Infernal Prodigy)."
+ "a": "No. Infernal Prodigy only draws if it was Tributed for a face-up Tribute Summon of a HERO; a Tribute Set does not count (Infernal Prodigy ruling)."
 },
 {
  "i": "i4kb",
@@ -57198,10 +54687,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Koa'ki Meiru Hydro Barrier negate monsters Summoned after its effect is applied?",
  "s": "Hydro Barrier is face-up and its effect is active while a monster is Summoned.",
- "a": "Yes. Monsters Summoned while its effect is applied will have their effects negated, even if Hydro Barrier later leaves the field.",
- "qd": "Annulliert „Wasserbarriere von Koa'ki Meiru“ Monster, die beschworen werden, nachdem sein Effekt angewendet wurde?",
- "sd": "Hydro Barrier liegt offen, und sein Effekt ist aktiv, während ein Monster beschworen wird.",
- "ad": "Ja. Bei Monstern, die beschworen werden, während sein Effekt angewendet wird, werden die Effekte annulliert, auch wenn Hydro Barrier später das Spielfeld verlässt."
+ "a": "Yes. Monsters Summoned while its effect is applied will have their effects negated, even if Hydro Barrier later leaves the field."
 },
 {
  "i": "i4kc",
@@ -57209,10 +54695,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Light and Darkness Dragon negate Solemn Judgment?",
  "s": "Solemn Judgment is activated while LADD is on the field.",
- "a": "No. Solemn Judgment is a Counter Trap (Spell Speed 3), so LADD cannot respond.",
- "qd": "Kann „Drache des Lichts und der Finsternis“ „Feierliches Urteil“ annullieren?",
- "sd": "„Feierliches Urteil“ wird aktiviert, während LADD auf dem Spielfeld liegt.",
- "ad": "Nein. „Feierliches Urteil“ ist eine Konterfalle (Zaubergeschwindigkeit 3), daher kann LADD nicht antworten."
+ "a": "No. Solemn Judgment is a Counter Trap (Spell Speed 3), so LADD cannot respond."
 },
 {
  "i": "i4ke",
@@ -57220,10 +54703,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I use priority to equip Machina Gearframe to Machina Fortress, can Bottomless Trap Hole stop it?",
  "s": "Machina Fortress is Special Summoned and Gearframe activates to equip.",
- "a": "Yes. Bottomless can be chained to Gearframe, banishing Fortress first. Gearframe then resolves without a target and is destroyed.",
- "qd": "Wenn ich die Priorität nutze, um „Maschinenwesen Antriebsrahmen“ an „Maschinenwesen Festung“ auszurüsten, kann „Bodenlose Fallgrube“ das stoppen?",
- "sd": "„Maschinenwesen Festung“ wird als Spezialbeschwörung beschworen, und Gearframe wird aktiviert, um auszurüsten.",
- "ad": "Ja. Bottomless kann als Kette auf Gearframe aktiviert werden und verbannt zuerst Fortress. Gearframe wird dann ohne Ziel abgehandelt und zerstört."
+ "a": "Yes. Bottomless can be chained to Gearframe, banishing Fortress first. Gearframe then resolves without a target and is destroyed."
 },
 {
  "i": "i4kf",
@@ -57231,10 +54711,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a Union monster cannot equip on resolution, does it go to the GY?",
  "s": "A Union monster's equip effect resolves with no valid target.",
- "a": "Yes. If the target is gone or no longer valid when the equip effect resolves, the Union Monster is destroyed by game mechanics and sent to the GY (Machina Gearframe ruling).",
- "qd": "Wenn ein Union-Monster bei der Abhandlung nicht ausrüsten kann, kommt es auf den Friedhof?",
- "sd": "Der Ausrüstungseffekt eines Union-Monsters wird ohne gültiges Ziel abgehandelt.",
- "ad": "Ja. Ist das Ziel weg oder nicht mehr gültig, wenn der Ausrüstungseffekt abgehandelt wird, wird das Union-Monster durch die Spielmechanik zerstört und auf den Friedhof gelegt (Ruling zu „Maschinenwesen Antriebsrahmen“)."
+ "a": "Yes. If the target is gone or no longer valid when the equip effect resolves, the Union Monster is destroyed by game mechanics and sent to the GY (Machina Gearframe ruling)."
 },
 {
  "i": "i4kg",
@@ -57242,10 +54719,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can The Dark - Hex-Sealed Fusion act as a Fusion Substitute in the Deck for Future Fusion?",
  "s": "Future Fusion sends materials from the Deck.",
- "a": "No. Fusion Substitute effects do not apply while the card is in the Deck.",
- "qd": "Kann „Die Finsternis - Hex-Versiegelte Fusion“ im Deck für „Zukunftsfusion“ als Fusionsersatz dienen?",
- "sd": "„Zukunftsfusion“ legt Materialien aus dem Deck.",
- "ad": "Nein. Fusionsersatz-Effekte werden nicht angewendet, solange die Karte im Deck ist."
+ "a": "No. Fusion Substitute effects do not apply while the card is in the Deck."
 },
 {
  "i": "i4kh",
@@ -57253,10 +54727,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Stardust Dragon was Special Summoned by Starlight Road and banished by Junk Archer, does it return?",
  "s": "Stardust Dragon is Special Summoned by Starlight Road and then banished by Junk Archer.",
- "a": "It returns to the field in the End Phase, because Junk Archer's return is not a Special Summon. But if it later uses its own effect it cannot come back from the GY, since a Stardust Dragon Summoned by Starlight Road was not properly Synchro Summoned.",
- "qd": "Wenn „Sternenstaubdrache“ durch „Straße zum Sternenlicht“ als Spezialbeschwörung beschworen und durch „Gerümpelbogenschütze“ verbannt wurde, kehrt er zurück?",
- "sd": "„Sternenstaubdrache“ wird durch „Straße zum Sternenlicht“ als Spezialbeschwörung beschworen und dann durch „Gerümpelbogenschütze“ verbannt.",
- "ad": "Er kehrt in der End Phase auf das Spielfeld zurück, weil die Rückkehr durch „Gerümpelbogenschütze“ keine Spezialbeschwörung ist. Verwendet er aber später seinen eigenen Effekt, kann er nicht aus dem Friedhof zurückkommen, da ein durch „Straße zum Sternenlicht“ beschworener „Sternenstaubdrache“ nicht ordnungsgemäß als Synchrobeschwörung beschworen wurde."
+ "a": "It returns to the field in the End Phase, because Junk Archer's return is not a Special Summon. But if it later uses its own effect it cannot come back from the GY, since a Stardust Dragon Summoned by Starlight Road was not properly Synchro Summoned."
 },
 {
  "i": "i4ki",
@@ -57264,10 +54735,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Bottomless Trap Hole be used on Arcanite Magician's Summon?",
  "s": "Arcanite Magician is Synchro Summoned.",
- "a": "Yes. Bottomless can be activated in the summon response window before Arcanite's effect resolves.",
- "qd": "Kann „Bodenlose Fallgrube“ auf die Beschwörung von „Arkanitmagier“ verwendet werden?",
- "sd": "„Arkanitmagier“ wird als Synchrobeschwörung beschworen.",
- "ad": "Ja. Bottomless kann im Antwortfenster der Beschwörung aktiviert werden, bevor der Effekt von Arcanite abgehandelt wird."
+ "a": "Yes. Bottomless can be activated in the summon response window before Arcanite's effect resolves."
 },
 {
  "i": "i4kj",
@@ -57275,10 +54743,7 @@ window.EDFAQ={
  "t": [],
  "q": "Are monsters with ? ATK treated as 0 ATK in the hand for Deck Devastation Virus?",
  "s": "Deck Devastation Virus resolves while the opponent has ? ATK monsters in hand.",
- "a": "Yes. They are treated as 0 ATK in the hand, so Deck Devastation Virus will destroy them.",
- "qd": "Werden Monster mit ? ATK in der Hand für „Deckverwüstungsvirus“ als 0 ATK behandelt?",
- "sd": "„Deckverwüstungsvirus“ wird abgehandelt, während der Gegner Monster mit ? ATK in der Hand hat.",
- "ad": "Ja. Sie werden in der Hand als 0 ATK behandelt, daher zerstört „Deckverwüstungsvirus“ sie."
+ "a": "Yes. They are treated as 0 ATK in the hand, so Deck Devastation Virus will destroy them."
 },
 {
  "i": "i4kk",
@@ -57286,10 +54751,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Goyo Guardian battles Colossal Fighter after Gale halves it, does Goyo's effect still resolve?",
  "s": "Goyo Guardian destroys Colossal Fighter by battle and both effects trigger.",
- "a": "Goyo is Chain Link 1 and Colossal Fighter is Chain Link 2 if the turn player controls Goyo. Colossal resolves first and Special Summons itself, so Goyo cannot Summon it from the GY.",
- "qd": "Wenn „Goyowächter“ gegen „Kolossaler Kämpfer“ kämpft, nachdem Gale ihn halbiert hat, wird der Effekt von Goyo trotzdem abgehandelt?",
- "sd": "„Goyowächter“ zerstört „Kolossaler Kämpfer“ durch Kampf, und beide Effekte werden getriggert.",
- "ad": "Goyo ist Glied 1 und „Kolossaler Kämpfer“ Glied 2, wenn der Spieler am Zug Goyo kontrolliert. Colossal wird zuerst abgehandelt und beschwört sich selbst als Spezialbeschwörung, daher kann Goyo ihn nicht aus dem Friedhof beschwören."
+ "a": "Goyo is Chain Link 1 and Colossal Fighter is Chain Link 2 if the turn player controls Goyo. Colossal resolves first and Special Summons itself, so Goyo cannot Summon it from the GY."
 },
 {
  "i": "i4kl",
@@ -57297,10 +54759,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I send an activated Jar of Greed as the cost for Scrubbed Raid and still draw?",
  "s": "Jar of Greed is activated as Chain Link 1 and Scrubbed Raid is chained, sending Jar as cost.",
- "a": "Yes. Scrubbed Raid can send the activated Trap as cost, ends the Battle Phase, and Jar of Greed still resolves to draw.",
- "qd": "Kann ich ein aktiviertes „Krug der Gier“ als Kosten für „Misslungener Überraschungsangriff“ legen und trotzdem ziehen?",
- "sd": "„Krug der Gier“ wird als Glied 1 aktiviert, und „Misslungener Überraschungsangriff“ wird als Kette aktiviert und legt Jar als Kosten.",
- "ad": "Ja. „Misslungener Überraschungsangriff“ kann die aktivierte Falle als Kosten legen, beendet die Battle Phase, und „Krug der Gier“ wird trotzdem abgehandelt und zieht."
+ "a": "Yes. Scrubbed Raid can send the activated Trap as cost, ends the Battle Phase, and Jar of Greed still resolves to draw."
 },
 {
  "i": "i4km",
@@ -57308,10 +54767,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Test Tiger targets a Gladiator Beast and it is set by Book of Moon, does the tag still happen?",
  "s": "Test Tiger activates targeting a Gladiator Beast, and Book of Moon is chained on that monster.",
- "a": "No. The face-down monster no longer meets the targeting requirement, so it is not returned and no replacement is Summoned.",
- "qd": "Wenn „Versuchstiger“ ein Gladiator Beast als Ziel wählt und es durch „Buch des Mondes“ verdeckt gedreht wird, findet das Auswechseln trotzdem statt?",
- "sd": "„Versuchstiger“ wird mit einem Gladiator Beast als Ziel aktiviert, und „Buch des Mondes“ wird auf dieses Monster als Kette aktiviert.",
- "ad": "Nein. Das verdeckte Monster erfüllt die Zielanforderung nicht mehr, daher wird es nicht zurückgegeben, und kein Ersatz wird beschworen."
+ "a": "No. The face-down monster no longer meets the targeting requirement, so it is not returned and no replacement is Summoned."
 },
 {
  "i": "i4kn",
@@ -57319,10 +54775,7 @@ window.EDFAQ={
  "t": [],
  "q": "Is there a window for the non-turn player to activate a card at the start of the Battle Phase?",
  "s": "The turn player attempts to enter the Battle Phase.",
- "a": "Yes. There is a Start Step in the Battle Phase where the non-turn player can activate cards like Threatening Roar.",
- "qd": "Gibt es für den Spieler, der nicht am Zug ist, ein Fenster, zu Beginn der Battle Phase eine Karte zu aktivieren?",
- "sd": "Der Spieler am Zug versucht, in die Battle Phase zu gehen.",
- "ad": "Ja. In der Battle Phase gibt es einen Start Step, in dem der Spieler, der nicht am Zug ist, Karten wie „Angsteinjagendes Gebrüll“ aktivieren kann."
+ "a": "Yes. There is a Start Step in the Battle Phase where the non-turn player can activate cards like Threatening Roar."
 },
 {
  "i": "i4ko",
@@ -57330,10 +54783,7 @@ window.EDFAQ={
  "t": [],
  "q": "If you activate Reckless Greed, skip one Draw Phase, then activate another Reckless Greed, how many Draw Phases do you skip in total?",
  "s": "Reckless Greed resolved and one Draw Phase was skipped; a second Reckless Greed now resolves.",
- "a": "Three in total. The second copy skips your next 2 Draw Phases, which overlaps the 1 still owed by the first; skips from separate effects do not add up (Reckless Greed ruling).",
- "qd": "Wenn du „Tollkühne Gier“ aktivierst, eine Draw Phase überspringst und dann ein weiteres „Tollkühne Gier“ aktivierst, wie viele Draw Phases überspringst du insgesamt?",
- "sd": "„Tollkühne Gier“ wurde abgehandelt, und eine Draw Phase wurde übersprungen; jetzt wird ein zweites „Tollkühne Gier“ abgehandelt.",
- "ad": "Insgesamt drei. Das zweite Exemplar überspringt deine nächsten 2 Draw Phases, was sich mit der 1 überschneidet, die vom ersten noch aussteht; Überspringen durch getrennte Effekte addiert sich nicht (Ruling zu „Tollkühne Gier“)."
+ "a": "Three in total. The second copy skips your next 2 Draw Phases, which overlaps the 1 still owed by the first; skips from separate effects do not add up (Reckless Greed ruling)."
 },
 {
  "i": "i4kp",
@@ -57341,10 +54791,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "What kinds of traps can be chained to Ryko's effect during the Damage Step?",
  "s": "Ryko is flipped in battle and its effect activates during the Damage Step.",
- "a": "Generally only Counter Traps or effects that are Damage Step legal can be chained. Most normal traps cannot.",
- "qd": "Welche Arten von Fallen können während des Damage Step als Kette auf den Effekt von Ryko aktiviert werden?",
- "sd": "Ryko wird im Kampf aufgedeckt, und sein Effekt wird während des Damage Step aktiviert.",
- "ad": "In der Regel können nur Konterfallen oder im Damage Step zulässige Effekte als Kette aktiviert werden. Die meisten normalen Fallen nicht."
+ "a": "Generally only Counter Traps or effects that are Damage Step legal can be chained. Most normal traps cannot."
 },
 {
  "i": "i4kr",
@@ -57352,10 +54799,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Starlight Road is activated on Heavy Storm and I chain Delta Crow, does Starlight Road fail?",
  "s": "Heavy Storm is activated, Starlight Road is chained, and Delta Crow is chained to destroy a backrow.",
- "a": "No. Starlight Road was already activated legally, so it will still negate and can Summon Stardust.",
- "qd": "Wenn „Straße zum Sternenlicht“ auf „Schwerer Sturm“ aktiviert wird und ich Delta Crow als Kette aktiviere, scheitert „Straße zum Sternenlicht“?",
- "sd": "„Schwerer Sturm“ wird aktiviert, „Straße zum Sternenlicht“ wird als Kette aktiviert, und Delta Crow wird als Kette aktiviert, um eine gesetzte Karte zu zerstören.",
- "ad": "Nein. „Straße zum Sternenlicht“ wurde bereits zulässig aktiviert, daher annulliert es trotzdem und kann Stardust beschwören."
+ "a": "No. Starlight Road was already activated legally, so it will still negate and can Summon Stardust."
 },
 {
  "i": "i4ks",
@@ -57363,10 +54807,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Deck Devastation Virus destroy Tragoedia in hand, and can Limit Reverse Summon it?",
  "s": "Deck Devastation Virus resolves while Tragoedia is in hand, and later Limit Reverse would be used.",
- "a": "Yes, Tragoedia is treated as 0 ATK in hand for Deck Devastation Virus. Limit Reverse cannot Summon it because its ATK is undefined in the GY.",
- "qd": "Zerstört „Deckverwüstungsvirus“ „Tragödia“ in der Hand, und kann „Beschränkungsumkehr“ es beschwören?",
- "sd": "„Deckverwüstungsvirus“ wird abgehandelt, während „Tragödia“ in der Hand ist, und später würde „Beschränkungsumkehr“ verwendet werden.",
- "ad": "Ja, „Tragödia“ wird für „Deckverwüstungsvirus“ in der Hand als 0 ATK behandelt. „Beschränkungsumkehr“ kann es nicht beschwören, weil seine ATK im Friedhof undefiniert ist."
+ "a": "Yes, Tragoedia is treated as 0 ATK in hand for Deck Devastation Virus. Limit Reverse cannot Summon it because its ATK is undefined in the GY."
 },
 {
  "i": "i4kt",
@@ -57374,10 +54815,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Magical Hats sets two Geartowns and they are destroyed, do both Geartown effects trigger?",
  "s": "Magical Hats sets two Geartowns that are destroyed while face-down.",
- "a": "Yes. Both Geartowns were destroyed and sent to the GY, so both effects can trigger and Special Summon.",
- "qd": "Wenn „Magische Hüte“ zwei Geartowns setzt und sie zerstört werden, werden beide „Antriebsstadt“-Effekte getriggert?",
- "sd": "„Magische Hüte“ setzt zwei Geartowns, die zerstört werden, während sie verdeckt liegen.",
- "ad": "Ja. Beide Geartowns wurden zerstört und auf den Friedhof gelegt, daher können beide Effekte getriggert werden und eine Spezialbeschwörung durchführen."
+ "a": "Yes. Both Geartowns were destroyed and sent to the GY, so both effects can trigger and Special Summon."
 },
 {
  "i": "i4ku",
@@ -57385,10 +54823,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does D.D. Scout Plane return in the End Phase if it is banished from the GY?",
  "s": "D.D. Scout Plane is banished by a card effect while in the GY.",
- "a": "Yes. It will Special Summon itself in the End Phase.",
- "qd": "Kehrt „D.D. Spähflugzeug“ in der End Phase zurück, wenn es aus dem Friedhof verbannt wird?",
- "sd": "„D.D. Spähflugzeug“ wird durch einen Karteneffekt verbannt, während es im Friedhof liegt.",
- "ad": "Ja. Es beschwört sich in der End Phase selbst als Spezialbeschwörung."
+ "a": "Yes. It will Special Summon itself in the End Phase."
 },
 {
  "i": "i4kw",
@@ -57396,10 +54831,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression negate Battle Fader's Special Summon?",
  "s": "Battle Fader activates from the hand during battle and Royal Oppression is face-up.",
- "a": "Yes. Royal Oppression can negate Battle Fader's Special Summon.",
- "qd": "Kann „Unterdrückungsherrschaft“ die Spezialbeschwörung von „Kampfausblender“ annullieren?",
- "sd": "„Kampfausblender“ wird während eines Kampfes aus der Hand aktiviert, und „Unterdrückungsherrschaft“ liegt offen.",
- "ad": "Ja. „Unterdrückungsherrschaft“ kann die Spezialbeschwörung von „Kampfausblender“ annullieren."
+ "a": "Yes. Royal Oppression can negate Battle Fader's Special Summon."
 },
 {
  "i": "i4ky",
@@ -57407,10 +54839,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I Soul Exchange an opponent's Doomcaliber Knight and tribute it for Substitoad, does Doomcaliber negate Substitoad?",
  "s": "Doomcaliber Knight is tributed as the cost for Substitoad after being taken by Soul Exchange.",
- "a": "No. Doomcaliber is already in the GY when Substitoad is activated, so it cannot negate the effect.",
- "qd": "Wenn ich mit „Seelentausch“ den „Schädelsuchender Ritter“ eines Gegners nehme und ihn für „Ersatzkröte“ als Tribut anbiete, annulliert Doomcaliber „Ersatzkröte“?",
- "sd": "„Schädelsuchender Ritter“ wird als Kosten für „Ersatzkröte“ als Tribut angeboten, nachdem er durch „Seelentausch“ genommen wurde.",
- "ad": "Nein. Doomcaliber liegt bereits im Friedhof, wenn „Ersatzkröte“ aktiviert wird, daher kann er den Effekt nicht annullieren."
+ "a": "No. Doomcaliber is already in the GY when Substitoad is activated, so it cannot negate the effect."
 },
 {
  "i": "i4kz",
@@ -57418,10 +54847,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Oppression negates Book of Life, is the banish still applied?",
  "s": "Book of Life is activated and Royal Oppression is chained to negate it.",
- "a": "No. Oppression negates the entire effect, so neither the banish nor the Special Summon occurs.",
- "qd": "Wenn „Unterdrückungsherrschaft“ „Buch des Lebens“ annulliert, wird das Verbannen trotzdem angewendet?",
- "sd": "„Buch des Lebens“ wird aktiviert, und „Unterdrückungsherrschaft“ wird als Kette aktiviert, um es zu annullieren.",
- "ad": "Nein. Oppression annulliert den gesamten Effekt, daher finden weder das Verbannen noch die Spezialbeschwörung statt."
+ "a": "No. Oppression negates the entire effect, so neither the banish nor the Special Summon occurs."
 },
 {
  "i": "i4l0",
@@ -57429,10 +54855,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If Gemini Soldier attacks a face-down Ryko, does Gemini Soldier still get its Special Summon?",
  "s": "Gemini Soldier attacks a face-down Ryko and both effects would trigger in the Damage Step.",
- "a": "Yes. Gemini Soldier's effect activates and resolves after damage calculation (substep 5), before Ryko's Flip Effect activates in substep 6, so the Gemini is Summoned and Ryko can then target either Gemini Soldier or the new monster.",
- "qd": "Wenn „Zwillingssoldat“ einen verdeckten Ryko angreift, erhält „Zwillingssoldat“ trotzdem seine Spezialbeschwörung?",
- "sd": "„Zwillingssoldat“ greift einen verdeckten Ryko an, und beide Effekte würden im Damage Step getriggert.",
- "ad": "Ja. Der Effekt von „Zwillingssoldat“ wird nach der Schadensberechnung (Teilschritt 5) aktiviert und abgehandelt, bevor der Flippeffekt von Ryko im Teilschritt 6 aktiviert wird, daher wird das Zwillingsmonster beschworen, und Ryko kann dann entweder „Zwillingssoldat“ oder das neue Monster als Ziel wählen."
+ "a": "Yes. Gemini Soldier's effect activates and resolves after damage calculation (substep 5), before Ryko's Flip Effect activates in substep 6, so the Gemini is Summoned and Ryko can then target either Gemini Soldier or the new monster."
 },
 {
  "i": "i4l1",
@@ -57440,10 +54863,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why can Torrential Tribute be used after Bottomless is negated by Trap Stun, but you cannot chain Dimensional Prison after Dark Bribe?",
  "s": "A Summon response window is open with Trap Stun in the chain, and separately an attack declaration chain involves Dark Bribe.",
- "a": "Summon and attack declaration windows allow one manual chain responding to the action. You can add additional Spell Speed 2 cards to that chain unless a Counter Trap is involved. Counter Traps restrict responses to Spell Speed 3 only, so you cannot chain Dimensional Prison to Dark Bribe.",
- "qd": "Warum kann „Reißender Tribut“ verwendet werden, nachdem Bottomless durch „Fallenbetäubung“ annulliert wurde, aber „Dimensionsgefängnis“ nicht nach „Finstere Bestechung“ als Kette aktiviert werden?",
- "sd": "Ein Antwortfenster der Beschwörung ist offen, mit „Fallenbetäubung“ in der Kette, und separat enthält eine Kette der Angriffsdeklaration „Finstere Bestechung“.",
- "ad": "Fenster der Beschwörung und der Angriffsdeklaration erlauben eine manuelle Kette als Antwort auf die Aktion. Du kannst dieser Kette weitere Karten mit Zaubergeschwindigkeit 2 hinzufügen, sofern keine Konterfalle beteiligt ist. Konterfallen beschränken Antworten auf Zaubergeschwindigkeit 3, daher kannst du „Dimensionsgefängnis“ nicht als Kette auf „Finstere Bestechung“ aktivieren."
+ "a": "Summon and attack declaration windows allow one manual chain responding to the action. You can add additional Spell Speed 2 cards to that chain unless a Counter Trap is involved. Counter Traps restrict responses to Spell Speed 3 only, so you cannot chain Dimensional Prison to Dark Bribe."
 },
 {
  "i": "i4l2",
@@ -57451,10 +54871,7 @@ window.EDFAQ={
  "t": [],
  "q": "If two Dupe Frogs are destroyed by Torrential Tribute at the same time, do both effects activate?",
  "s": "Two Dupe Frogs are on the field and are destroyed simultaneously by Torrential Tribute.",
- "a": "Yes. They are both sent to the GY at the same time, so both trigger and can be placed on the chain.",
- "qd": "Wenn zwei Dupe Frogs gleichzeitig durch „Reißender Tribut“ zerstört werden, werden beide Effekte aktiviert?",
- "sd": "Zwei Dupe Frogs liegen auf dem Spielfeld und werden gleichzeitig durch „Reißender Tribut“ zerstört.",
- "ad": "Ja. Sie werden beide gleichzeitig auf den Friedhof gelegt, daher werden beide getriggert und können in die Kette gelegt werden."
+ "a": "Yes. They are both sent to the GY at the same time, so both trigger and can be placed on the chain."
 },
 {
  "i": "i4l3",
@@ -57462,10 +54879,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Call of the Haunted is equipped to Stardust Dragon and Stardust activates its effect, will it return in the End Phase?",
  "s": "Stardust Dragon is revived by Call of the Haunted and later tributes itself to negate and destroy a card.",
- "a": "Yes. If Stardust Dragon was properly Synchro Summoned before, being revived by Call of the Haunted does not stop it; after it Tributes itself it Special Summons itself from the GY in the End Phase.",
- "qd": "Wenn „Ruf der Gejagten“ an „Sternenstaubdrache“ ausgerüstet ist und Stardust seinen Effekt aktiviert, kehrt er in der End Phase zurück?",
- "sd": "„Sternenstaubdrache“ wird durch „Ruf der Gejagten“ wiederbelebt und bietet sich später selbst als Tribut an, um eine Karte zu annullieren und zu zerstören.",
- "ad": "Ja. Wurde „Sternenstaubdrache“ zuvor ordnungsgemäß als Synchrobeschwörung beschworen, hindert ihn die Wiederbelebung durch „Ruf der Gejagten“ nicht; nachdem er sich selbst als Tribut angeboten hat, beschwört er sich in der End Phase aus dem Friedhof als Spezialbeschwörung."
+ "a": "Yes. If Stardust Dragon was properly Synchro Summoned before, being revived by Call of the Haunted does not stop it; after it Tributes itself it Special Summons itself from the GY in the End Phase."
 },
 {
  "i": "i4l4",
@@ -57473,10 +54887,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Dark End Dragon targets Spirit Reaper and I chain Compulsory Evacuation Device on Dark End, does Spirit Reaper still destroy itself?",
  "s": "Dark End Dragon activates its effect targeting Spirit Reaper and Compulsory Evacuation Device is chained to return Dark End to the hand.",
- "a": "Yes. Spirit Reaper is destroyed because it was targeted by a card effect. Removing Dark End does not change that.",
- "qd": "Wenn „Finsternis End-Drache“ „Geister-Sensenmann“ als Ziel wählt und ich „Zwangsevakuierungsgerät“ auf Dark End als Kette aktiviere, zerstört „Geister-Sensenmann“ sich trotzdem?",
- "sd": "„Finsternis End-Drache“ aktiviert seinen Effekt mit „Geister-Sensenmann“ als Ziel, und „Zwangsevakuierungsgerät“ wird als Kette aktiviert, um Dark End auf die Hand zurückzugeben.",
- "ad": "Ja. „Geister-Sensenmann“ wird zerstört, weil er von einem Karteneffekt als Ziel gewählt wurde. Das Entfernen von Dark End ändert daran nichts."
+ "a": "Yes. Spirit Reaper is destroyed because it was targeted by a card effect. Removing Dark End does not change that."
 },
 {
  "i": "i4l5",
@@ -57484,10 +54895,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I activate Stratos to destroy spells and traps and my opponent chains Book of Moon (their only S/T), do I have to destroy my own Future Fusion?",
  "s": "Elemental HERO Stratos is summoned, its first effect is activated, and the opponent chains their only set Book of Moon.",
- "a": "No. Book of Moon stays on the field until the whole chain has resolved, so when Stratos resolves you can choose to destroy the Book of Moon itself; Stratos must destroy at least 1 Spell/Trap, but it does not have to be your Future Fusion.",
- "qd": "Wenn ich Stratos aktiviere, um Zauber und Fallen zu zerstören, und mein Gegner „Buch des Mondes“ (seine einzige Zauber-/Fallenkarte) als Kette aktiviert, muss ich mein eigenes „Zukunftsfusion“ zerstören?",
- "sd": "„Elementar-HELD Stratos“ wird beschworen, sein erster Effekt wird aktiviert, und der Gegner aktiviert sein einziges gesetztes „Buch des Mondes“ als Kette.",
- "ad": "Nein. „Buch des Mondes“ bleibt auf dem Spielfeld, bis die ganze Kette abgehandelt ist, daher kannst du bei der Abhandlung von Stratos wählen, „Buch des Mondes“ selbst zu zerstören; Stratos muss mindestens 1 Zauber-/Fallenkarte zerstören, aber es muss nicht dein „Zukunftsfusion“ sein."
+ "a": "No. Book of Moon stays on the field until the whole chain has resolved, so when Stratos resolves you can choose to destroy the Book of Moon itself; Stratos must destroy at least 1 Spell/Trap, but it does not have to be your Future Fusion."
 },
 {
  "i": "i4l6",
@@ -57495,10 +54903,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon is on the field and my opponent activates a monster effect that is already considered negated, does LADD still have to negate it and lose ATK?",
  "s": "A monster whose effects are already negated attempts to activate its effect while Light and Darkness Dragon is on the field.",
- "a": "Yes. LADD's negation is mandatory, so it will still negate the activation and lose 500 ATK/DEF.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ auf dem Spielfeld liegt und mein Gegner einen Monstereffekt aktiviert, der bereits als annulliert gilt, muss LADD ihn trotzdem annullieren und ATK verlieren?",
- "sd": "Ein Monster, dessen Effekte bereits annulliert sind, versucht seinen Effekt zu aktivieren, während „Drache des Lichts und der Finsternis“ auf dem Spielfeld liegt.",
- "ad": "Ja. Die Annullierung von LADD ist verpflichtend, daher annulliert er die Aktivierung trotzdem und verliert 500 ATK/DEF."
+ "a": "Yes. LADD's negation is mandatory, so it will still negate the activation and lose 500 ATK/DEF."
 },
 {
  "i": "i4l7",
@@ -57506,10 +54911,7 @@ window.EDFAQ={
  "t": [],
  "q": "Do Magical Android or Destructotron drain Light and Darkness Dragon during the End Phase?",
  "s": "Magical Android or Destructotron activates its End Phase effect while Light and Darkness Dragon is face-up.",
- "a": "Yes. Those End Phase effects activate and LADD will negate them, losing 500 ATK/DEF each time.",
- "qd": "Zehren „Magischer Android“ oder „Zerstörungs-Tron“ während der End Phase an „Drache des Lichts und der Finsternis“?",
- "sd": "„Magischer Android“ oder „Zerstörungs-Tron“ aktiviert seinen End-Phase-Effekt, während „Drache des Lichts und der Finsternis“ offen liegt.",
- "ad": "Ja. Diese End-Phase-Effekte werden aktiviert, und LADD annulliert sie und verliert jedes Mal 500 ATK/DEF."
+ "a": "Yes. Those End Phase effects activate and LADD will negate them, losing 500 ATK/DEF each time."
 },
 {
  "i": "i4l8",
@@ -57517,10 +54919,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Brain Control on a token?",
  "s": "The opponent controls a face-up Token and you activate Brain Control.",
- "a": "Yes. Tokens are monsters on the field, so they can be targeted and controlled by Brain Control.",
- "qd": "Kann ich „Gehirnkontrolle“ auf eine Spielmarke aktivieren?",
- "sd": "Der Gegner kontrolliert eine offene Spielmarke, und du aktivierst „Gehirnkontrolle“.",
- "ad": "Ja. Spielmarken sind Monster auf dem Spielfeld, daher können sie durch „Gehirnkontrolle“ als Ziel gewählt und übernommen werden."
+ "a": "Yes. Tokens are monsters on the field, so they can be targeted and controlled by Brain Control."
 },
 {
  "i": "i4l9",
@@ -57528,10 +54927,7 @@ window.EDFAQ={
  "t": [],
  "q": "If the attack declaration window has passed and my opponent activates Beckoning Light, can I still activate D.D. Prison?",
  "s": "An attack has been declared and both players have passed the attack declaration response window, then Beckoning Light is activated before the Damage Step.",
- "a": "No. D.D. Prison can only be activated when an attack is declared, and that window has already passed.",
- "qd": "Wenn das Fenster der Angriffsdeklaration vorbei ist und mein Gegner „Lockendes Licht“ aktiviert, kann ich dann noch D.D. Prison aktivieren?",
- "sd": "Ein Angriff wurde deklariert, und beide Spieler haben im Antwortfenster der Angriffsdeklaration gepasst, dann wird vor dem Damage Step „Lockendes Licht“ aktiviert.",
- "ad": "Nein. D.D. Prison kann nur aktiviert werden, wenn ein Angriff deklariert wird, und dieses Fenster ist bereits vorbei."
+ "a": "No. D.D. Prison can only be activated when an attack is declared, and that window has already passed."
 },
 {
  "i": "i4la",
@@ -57539,10 +54935,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate Rescue Cat while Dimensional Fissure is face-up?",
  "s": "Dimensional Fissure is face-up and you attempt to activate Rescue Cat.",
- "a": "No. Sending Rescue Cat to the GY is a cost, and Dimensional Fissure prevents cards from being sent to the GY.",
- "qd": "Kann ich „Rettungskatze“ aktivieren, während „Dimensionsriss“ offen liegt?",
- "sd": "„Dimensionsriss“ liegt offen, und du versuchst, „Rettungskatze“ zu aktivieren.",
- "ad": "Nein. „Rettungskatze“ auf den Friedhof zu legen sind Kosten, und „Dimensionsriss“ verhindert, dass Karten auf den Friedhof gelegt werden."
+ "a": "No. Sending Rescue Cat to the GY is a cost, and Dimensional Fissure prevents cards from being sent to the GY."
 },
 {
  "i": "i4lb",
@@ -57550,10 +54943,7 @@ window.EDFAQ={
  "t": ["missing-timing"],
  "q": "Does Dupe Frog miss timing when it is tributed for Lava Golem?",
  "s": "You Special Summon Lava Golem to your opponent's field by Tributing their Dupe Frog.",
- "a": "Yes. Dupe Frog is an optional trigger and the last thing to happen is the summon of Lava Golem, so it misses timing.",
- "qd": "Verpasst „Täuschungsfrosch“ den Zeitpunkt, wenn er für „Lava-Golem“ als Tribut angeboten wird?",
- "sd": "Du beschwörst „Lava-Golem“ als Spezialbeschwörung auf das Spielfeld deines Gegners, indem du seinen „Täuschungsfrosch“ als Tribut anbietest.",
- "ad": "Ja. „Täuschungsfrosch“ ist ein optionaler Trigger, und das Letzte, was passiert, ist die Beschwörung von „Lava-Golem“, daher verpasst er den Zeitpunkt."
+ "a": "Yes. Dupe Frog is an optional trigger and the last thing to happen is the summon of Lava Golem, so it misses timing."
 },
 {
  "i": "i4lc",
@@ -57561,10 +54951,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I resolve Trade-In and draw a Fairy for Tethys, does Tethys trigger separately after the draw?",
  "s": "Trade-In resolves and you draw two cards, at least one of which is a Fairy.",
- "a": "Yes. The two cards are drawn simultaneously, then Tethys can activate in a new chain. You can reveal the Fairy to draw 1 card.",
- "qd": "Wenn ich „Inzahlungnahme“ abhandle und eine Fee für Tethys ziehe, wird Tethys nach dem Ziehen separat getriggert?",
- "sd": "„Inzahlungnahme“ wird abgehandelt, und du ziehst zwei Karten, von denen mindestens eine eine Fee ist.",
- "ad": "Ja. Die beiden Karten werden gleichzeitig gezogen, dann kann Tethys in einer neuen Kette aktiviert werden. Du kannst die Fee vorzeigen, um 1 Karte zu ziehen."
+ "a": "Yes. The two cards are drawn simultaneously, then Tethys can activate in a new chain. You can reveal the Fairy to draw 1 card."
 },
 {
  "i": "i4ld",
@@ -57572,10 +54959,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Black Garden triggers on a summon and Torrential Tribute is chained, is a Rose Token still summoned?",
  "s": "A monster is summoned while Black Garden is face-up and Torrential Tribute is chained to Black Garden's trigger.",
- "a": "No. Black Garden only summons the token if the summoned monster is still on the field when it resolves, and Torrential Tribute removes it.",
- "qd": "Wenn „Schwarzer Garten“ bei einer Beschwörung getriggert und „Reißender Tribut“ als Kette aktiviert wird, wird trotzdem eine Rosen-Spielmarke beschworen?",
- "sd": "Ein Monster wird beschworen, während „Schwarzer Garten“ offen liegt, und „Reißender Tribut“ wird als Kette auf den Trigger von „Schwarzer Garten“ aktiviert.",
- "ad": "Nein. „Schwarzer Garten“ beschwört die Spielmarke nur, wenn das beschworene Monster bei der Abhandlung noch auf dem Spielfeld liegt, und „Reißender Tribut“ entfernt es."
+ "a": "No. Black Garden only summons the token if the summoned monster is still on the field when it resolves, and Torrential Tribute removes it."
 },
 {
  "i": "i4lf",
@@ -57583,10 +54967,7 @@ window.EDFAQ={
  "t": [],
  "q": "If XX-Saber Fulhelmknight destroys your own XX-Saber Emmersblade that your opponent controls, can Fulhelmknight Special Summon Emmersblade from your GY?",
  "s": "Your XX-Saber Fulhelmknight destroys your XX-Saber Emmersblade, controlled by your opponent in Defense Position, by battle.",
- "a": "Yes. Emmersblade goes to your GY, and Fulhelmknight's and Emmersblade's optional effects trigger together at the end of the Damage Step, so Fulhelmknight can target it.",
- "qd": "Wenn „XX-Säbel-Fulhelmritter“ deinen eigenen „XX-Säbel-Emmersklinge“ zerstört, den dein Gegner kontrolliert, kann Fulhelmknight Emmersblade aus deinem Friedhof als Spezialbeschwörung beschwören?",
- "sd": "Dein „XX-Säbel-Fulhelmritter“ zerstört deinen „XX-Säbel-Emmersklinge“, den dein Gegner in Verteidigungsposition kontrolliert, durch Kampf.",
- "ad": "Ja. Emmersblade kommt auf deinen Friedhof, und die optionalen Effekte von Fulhelmknight und Emmersblade werden am Ende des Damage Step gemeinsam getriggert, daher kann Fulhelmknight ihn als Ziel wählen."
+ "a": "Yes. Emmersblade goes to your GY, and Fulhelmknight's and Emmersblade's optional effects trigger together at the end of the Damage Step, so Fulhelmknight can target it."
 },
 {
  "i": "i4lg",
@@ -57594,10 +54975,7 @@ window.EDFAQ={
  "t": [],
  "q": "In Edison, does Ryko have to destroy a card in order to mill?",
  "s": "Ryko is flipped face-up while your opponent controls cards they would prefer not to destroy.",
- "a": "No. In Edison, Ryko's mill is mandatory even if you choose not to destroy a card.",
- "qd": "Muss Ryko in Edison eine Karte zerstören, um abzulegen?",
- "sd": "Ryko wird aufgedeckt, während dein Gegner Karten kontrolliert, die du lieber nicht zerstören würdest.",
- "ad": "Nein. In Edison ist das Ablegen von Ryko verpflichtend, auch wenn du wählst, keine Karte zu zerstören."
+ "a": "No. In Edison, Ryko's mill is mandatory even if you choose not to destroy a card."
 },
 {
  "i": "i4lh",
@@ -57605,10 +54983,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I take my opponent's Gladiator Beast Samnite and it attacks, can I use its effect to tag out?",
  "s": "You control your opponent's Gladiator Beast Samnite and it attacks and survives the battle.",
- "a": "Yes. The player controlling Samnite can use its end of Battle Phase effect: Samnite returns to its owner's Deck and they Special Summon a Gladiator Beast from their own Deck, so they need one in their Deck to activate it.",
- "qd": "Wenn ich das „Gladiatorungeheuer Samnite“ meines Gegners übernehme und es angreift, kann ich seinen Effekt zum Auswechseln verwenden?",
- "sd": "Du kontrollierst das „Gladiatorungeheuer Samnite“ deines Gegners, und es greift an und überlebt den Kampf.",
- "ad": "Ja. Der Spieler, der Samnite kontrolliert, kann seinen Effekt am Ende der Battle Phase verwenden: Samnite kehrt ins Deck seines Besitzers zurück, und der Kontrolleur beschwört ein Gladiator Beast aus seinem eigenen Deck als Spezialbeschwörung, daher braucht er eines in seinem Deck, um ihn zu aktivieren."
+ "a": "Yes. The player controlling Samnite can use its end of Battle Phase effect: Samnite returns to its owner's Deck and they Special Summon a Gladiator Beast from their own Deck, so they need one in their Deck to activate it."
 },
 {
  "i": "i4lj",
@@ -57616,10 +54991,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I D.D. Crow the target of Call of the Haunted, does Call stay on the field?",
  "s": "Call of the Haunted targets a monster in the GY and D.D. Crow banishes that target in response.",
- "a": "Yes. If its target leaves the GY before Call of the Haunted resolves, nothing is Summoned and Call stays on the field with no effect.",
- "qd": "Wenn ich das Ziel von „Ruf der Gejagten“ mit „D.D. Krähe“ verbanne, bleibt Call auf dem Spielfeld?",
- "sd": "„Ruf der Gejagten“ wählt ein Monster im Friedhof als Ziel, und „D.D. Krähe“ verbannt dieses Ziel als Antwort.",
- "ad": "Ja. Verlässt sein Ziel den Friedhof, bevor „Ruf der Gejagten“ abgehandelt wird, wird nichts beschworen, und Call bleibt ohne Wirkung auf dem Spielfeld."
+ "a": "Yes. If its target leaves the GY before Call of the Haunted resolves, nothing is Summoned and Call stays on the field with no effect."
 },
 {
  "i": "i4lk",
@@ -57627,10 +54999,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Royal Oppression negate the Special Summon from Gallis the Star Beast?",
  "s": "Gallis the Star Beast activates its effect to reveal the top card and Special Summon itself.",
- "a": "Yes. You can pay 800 to negate the Special Summon from Gallis' effect.",
- "qd": "Kann „Unterdrückungsherrschaft“ die Spezialbeschwörung durch „Gallis das Sternenungeheuer“ annullieren?",
- "sd": "„Gallis das Sternenungeheuer“ aktiviert seinen Effekt, die oberste Karte vorzuzeigen und sich selbst als Spezialbeschwörung zu beschwören.",
- "ad": "Ja. Du kannst 800 bezahlen, um die Spezialbeschwörung durch den Effekt von Gallis zu annullieren."
+ "a": "Yes. You can pay 800 to negate the Special Summon from Gallis' effect."
 },
 {
  "i": "i4ll",
@@ -57638,10 +55007,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "After a chain resolves, can the turn player immediately summon Dark Armed Dragon before the opponent can use D.D. Crow?",
  "s": "A chain resolves and the turn player has three DARK monsters in the GY, enabling Dark Armed Dragon.",
- "a": "No. After a chain resolves the turn player may only activate a fast effect first; the opponent then gets a chance to respond (e.g. D.D. Crow) before the game returns to an open state where Dark Armed Dragon can be Special Summoned.",
- "qd": "Kann der Spieler am Zug nach der Abhandlung einer Kette sofort „Finsterer bewaffneter Drache“ beschwören, bevor der Gegner „D.D. Krähe“ verwenden kann?",
- "sd": "Eine Kette wird abgehandelt, und der Spieler am Zug hat drei FINSTERNIS-Monster im Friedhof, was „Finsterer bewaffneter Drache“ ermöglicht.",
- "ad": "Nein. Nach der Abhandlung einer Kette darf der Spieler am Zug zuerst nur einen schnellen Effekt aktivieren; dann erhält der Gegner die Möglichkeit zu antworten (z. B. mit „D.D. Krähe“), bevor das Spiel in einen offenen Zustand zurückkehrt, in dem „Finsterer bewaffneter Drache“ als Spezialbeschwörung beschworen werden kann."
+ "a": "No. After a chain resolves the turn player may only activate a fast effect first; the opponent then gets a chance to respond (e.g. D.D. Crow) before the game returns to an open state where Dark Armed Dragon can be Special Summoned."
 },
 {
  "i": "i4lm",
@@ -57649,10 +55015,7 @@ window.EDFAQ={
  "t": ["segoc"],
  "q": "When Shura destroys Pyramid Turtle by battle, which effect is Chain Link 1?",
  "s": "Blackwing - Shura the Blue Flame destroys Pyramid Turtle by battle.",
- "a": "The turn player's optional trigger is CL1 and the non-turn player's optional trigger is CL2. Shura is CL1 if it is the turn player's effect.",
- "qd": "Wenn Shura „Pyramidenschildkröte“ durch Kampf zerstört, welcher Effekt ist Glied 1?",
- "sd": "„Schwarzflügel - Shura die blaue Flamme“ zerstört „Pyramidenschildkröte“ durch Kampf.",
- "ad": "Der optionale Trigger des Spielers am Zug ist Glied 1 und der optionale Trigger des Spielers, der nicht am Zug ist, Glied 2. Shura ist Glied 1, wenn es der Effekt des Spielers am Zug ist."
+ "a": "The turn player's optional trigger is CL1 and the non-turn player's optional trigger is CL2. Shura is CL1 if it is the turn player's effect."
 },
 {
  "i": "i4ln",
@@ -57660,10 +55023,7 @@ window.EDFAQ={
  "t": ["damage-step"],
  "q": "If my opponent activates Kalut in the Damage Step, can I activate Honest after Kalut resolves?",
  "s": "During the Damage Step, the opponent activates Kalut during the battle.",
- "a": "Yes, if Kalut was used before damage calculation: Honest can still be activated in any substep up to and including damage calculation (substep 4). If Kalut was activated during damage calculation, Honest must be chained to it, because only one chain is allowed there.",
- "qd": "Wenn mein Gegner im Damage Step Kalut aktiviert, kann ich „Aufrichtig“ aktivieren, nachdem Kalut abgehandelt wurde?",
- "sd": "Während des Damage Step aktiviert der Gegner im Kampf Kalut.",
- "ad": "Ja, wenn Kalut vor der Schadensberechnung verwendet wurde: „Aufrichtig“ kann dann weiterhin in jedem Teilschritt bis einschließlich der Schadensberechnung (Teilschritt 4) aktiviert werden. Wurde Kalut während der Schadensberechnung aktiviert, muss „Aufrichtig“ als Kette darauf aktiviert werden, weil dort nur eine Kette erlaubt ist."
+ "a": "Yes, if Kalut was used before damage calculation: Honest can still be activated in any substep up to and including damage calculation (substep 4). If Kalut was activated during damage calculation, Honest must be chained to it, because only one chain is allowed there."
 },
 {
  "i": "i4lo",
@@ -57671,10 +55031,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "If I set a card in Main Phase 1, does priority pass to my opponent?",
  "s": "The turn player sets a Spell/Trap in Main Phase 1.",
- "a": "Yes. After a Set the turn player may first activate a fast effect; if they don't, the opponent may respond (e.g. Trap Dustshoot) before the turn player can Set the next card.",
- "qd": "Wenn ich in Main Phase 1 eine Karte setze, geht die Priorität an meinen Gegner über?",
- "sd": "Der Spieler am Zug setzt in Main Phase 1 eine Zauber-/Fallenkarte.",
- "ad": "Ja. Nach einem Setzen darf der Spieler am Zug zuerst einen schnellen Effekt aktivieren; tut er das nicht, darf der Gegner antworten (z. B. mit „Bodenklappenfalle“), bevor der Spieler am Zug die nächste Karte setzen kann."
+ "a": "Yes. After a Set the turn player may first activate a fast effect; if they don't, the opponent may respond (e.g. Trap Dustshoot) before the turn player can Set the next card."
 },
 {
  "i": "i4lp",
@@ -57682,10 +55039,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Maharaghi's effect trigger By Order of the Emperor when it is Normal Summoned?",
  "s": "Maharaghi is Normal Summoned while By Order of the Emperor is face-up.",
- "a": "Yes. Maharaghi's effect activates on summon, so By Order of the Emperor can be activated in response.",
- "qd": "Triggert der Effekt von Maharaghi „Auf Anordnung des Kaisers“, wenn er als Normalbeschwörung beschworen wird?",
- "sd": "Maharaghi wird als Normalbeschwörung beschworen, während „Auf Anordnung des Kaisers“ offen liegt.",
- "ad": "Ja. Der Effekt von Maharaghi wird bei der Beschwörung aktiviert, daher kann „Auf Anordnung des Kaisers“ als Antwort aktiviert werden."
+ "a": "Yes. Maharaghi's effect activates on summon, so By Order of the Emperor can be activated in response."
 },
 {
  "i": "i4lq",
@@ -57693,10 +55047,7 @@ window.EDFAQ={
  "t": ["priority"],
  "q": "If Rite of Spirit summons Gravekeeper's Descendant, can I use its effect before my opponent uses Torrential Tribute or Bottomless Trap Hole?",
  "s": "Rite of Spirit resolves and Special Summons Gravekeeper's Descendant.",
- "a": "Yes. The Summon by Rite of Spirit is the last thing to happen, so it opens a Summon response window in which you hold Ignition Effect Priority; Descendant's effect is CL1 and Torrential Tribute or Bottomless Trap Hole can only be chained to it.",
- "qd": "Wenn „Ritus des Geistes“ „Grabwächters Abkömmling“ beschwört, kann ich seinen Effekt verwenden, bevor mein Gegner „Reißender Tribut“ oder „Bodenlose Fallgrube“ verwendet?",
- "sd": "„Ritus des Geistes“ wird abgehandelt und beschwört „Grabwächters Abkömmling“ als Spezialbeschwörung.",
- "ad": "Ja. Die Beschwörung durch „Ritus des Geistes“ ist das Letzte, was passiert, daher öffnet sie ein Antwortfenster der Beschwörung, in dem du die Priorität für Aktivierungseffekte hast; der Effekt von Descendant ist Glied 1, und „Reißender Tribut“ oder „Bodenlose Fallgrube“ können nur als Kette darauf aktiviert werden."
+ "a": "Yes. The Summon by Rite of Spirit is the last thing to happen, so it opens a Summon response window in which you hold Ignition Effect Priority; Descendant's effect is CL1 and Torrential Tribute or Bottomless Trap Hole can only be chained to it."
 },
 {
  "i": "i4lr",
@@ -57704,10 +55055,7 @@ window.EDFAQ={
  "t": [],
  "q": "If a monster summoned by Call of the Haunted is flipped face-down, does it still get destroyed when Call leaves the field?",
  "s": "Call of the Haunted Special Summons a monster and that monster is later flipped face-down.",
- "a": "No. Flipping it face-down breaks the connection to Call, so it will not be destroyed when Call leaves.",
- "qd": "Wenn ein durch „Ruf der Gejagten“ beschworenes Monster verdeckt gedreht wird, wird es trotzdem zerstört, wenn Call das Spielfeld verlässt?",
- "sd": "„Ruf der Gejagten“ beschwört ein Monster als Spezialbeschwörung, und dieses Monster wird später verdeckt gedreht.",
- "ad": "Nein. Das Verdecktdrehen trennt die Verbindung zu Call, daher wird es nicht zerstört, wenn Call das Spielfeld verlässt."
+ "a": "No. Flipping it face-down breaks the connection to Call, so it will not be destroyed when Call leaves."
 },
 {
  "i": "i4ls",
@@ -57715,10 +55063,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Royal Oppression is used on Gravekeeper's Spy's Flip Effect, can Book of Moon on Spy stop the negation?",
  "s": "Gravekeeper's Spy's Flip Effect activates to Special Summon from the Deck, and Royal Oppression and Book of Moon are used in that chain.",
- "a": "No. Royal Oppression negates the effect that would Special Summon whether or not Spy is still face-up, so flipping Spy face-down with Book of Moon does not save the Summon.",
- "qd": "Wenn „Unterdrückungsherrschaft“ auf den Flippeffekt von „Grabwächters Spion“ verwendet wird, kann „Buch des Mondes“ auf Spy die Annullierung verhindern?",
- "sd": "Der Flippeffekt von „Grabwächters Spion“ wird aktiviert, um aus dem Deck als Spezialbeschwörung zu beschwören, und „Unterdrückungsherrschaft“ und „Buch des Mondes“ werden in dieser Kette verwendet.",
- "ad": "Nein. „Unterdrückungsherrschaft“ annulliert den Effekt, der eine Spezialbeschwörung durchführen würde, unabhängig davon, ob Spy noch offen liegt, daher rettet das Verdecktdrehen von Spy mit „Buch des Mondes“ die Beschwörung nicht."
+ "a": "No. Royal Oppression negates the effect that would Special Summon whether or not Spy is still face-up, so flipping Spy face-down with Book of Moon does not save the Summon."
 },
 {
  "i": "i4lt",
@@ -57726,10 +55071,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Six Samurai - Irou attacks a face-down Stardust Dragon, can Stardust activate its effect when flipped?",
  "s": "Irou attacks a face-down Stardust Dragon and its effect would destroy it while face-down.",
- "a": "No. Irou destroys the monster while it is face-down, so Stardust does not get to activate.",
- "qd": "Wenn Six Samurai - Irou einen verdeckten „Sternenstaubdrache“ angreift, kann Stardust seinen Effekt aktivieren, wenn er aufgedeckt wird?",
- "sd": "Irou greift einen verdeckten „Sternenstaubdrache“ an, und sein Effekt würde ihn zerstören, während er verdeckt liegt.",
- "ad": "Nein. Irou zerstört das Monster, während es verdeckt liegt, daher kann Stardust nicht aktiviert werden."
+ "a": "No. Irou destroys the monster while it is face-down, so Stardust does not get to activate."
 },
 {
  "i": "i4lu",
@@ -57737,10 +55079,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate multiple 'on attack' traps like Mirror Force and Sakuretsu Armor in the same chain?",
  "s": "An attack is declared and you have multiple traps that can be activated on attack declaration.",
- "a": "Yes. If both are legal to activate, you can chain them in the same chain.",
- "qd": "Kann ich mehrere „bei Angriff“-Fallen wie „Spiegelkraft“ und „Sakuretsu-Rüstung“ in derselben Kette aktivieren?",
- "sd": "Ein Angriff wird deklariert, und du hast mehrere Fallen, die bei einer Angriffsdeklaration aktiviert werden können.",
- "ad": "Ja. Wenn beide zulässig aktiviert werden können, kannst du sie in derselben Kette aktivieren."
+ "a": "Yes. If both are legal to activate, you can chain them in the same chain."
 },
 {
  "i": "i4lv",
@@ -57748,10 +55087,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can Return from the Different Dimension Special Summon Vanity's Fiend?",
  "s": "Vanity's Fiend is banished and you activate Return from the Different Dimension.",
- "a": "No. Vanity's Fiend cannot be Special Summoned, so it cannot be returned.",
- "qd": "Kann „Rückkehr aus der anderen Dimension“ „Einbildungsunterweltler“ als Spezialbeschwörung beschwören?",
- "sd": "„Einbildungsunterweltler“ ist verbannt, und du aktivierst „Rückkehr aus der anderen Dimension“.",
- "ad": "Nein. „Einbildungsunterweltler“ kann nicht als Spezialbeschwörung beschworen werden, daher kann er nicht zurückgebracht werden."
+ "a": "No. Vanity's Fiend cannot be Special Summoned, so it cannot be returned."
 },
 {
  "i": "i4lw",
@@ -57759,10 +55095,7 @@ window.EDFAQ={
  "t": [],
  "q": "Why does Book of Moon remove the effect negation from a monster summoned by Gladiator Beast Darius but not one summoned by Shura?",
  "s": "Darius or Shura has Special Summoned a monster whose effects are negated, and you use Book of Moon.",
- "a": "Darius applies a continuous effect that stops when Darius is face-down, so the summoned monster regains its effects. Shura's negation is a lingering effect on the summoned monster, so flipping Shura does not remove it.",
- "qd": "Warum entfernt „Buch des Mondes“ die Annullierung der Effekte bei einem Monster, das durch „Gladiatorungeheuer Darius“ beschworen wurde, aber nicht bei einem, das durch Shura beschworen wurde?",
- "sd": "Darius oder Shura hat ein Monster mit annullierten Effekten als Spezialbeschwörung beschworen, und du verwendest „Buch des Mondes“.",
- "ad": "Darius wendet einen Dauereffekt an, der endet, wenn Darius verdeckt liegt, daher erhält das beschworene Monster seine Effekte zurück. Die Annullierung durch Shura ist ein fortbestehender Effekt auf dem beschworenen Monster, daher entfernt das Verdecktdrehen von Shura sie nicht."
+ "a": "Darius applies a continuous effect that stops when Darius is face-down, so the summoned monster regains its effects. Shura's negation is a lingering effect on the summoned monster, so flipping Shura does not remove it."
 },
 {
  "i": "i4lx",
@@ -57770,10 +55103,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Blaze Accelerator's activation is negated, does Volcanic Scattershot still trigger to send two more copies?",
  "s": "Blaze Accelerator's effect is activated to send Volcanic Scattershot to the GY, but the activation is negated.",
- "a": "No. Sending Scattershot is part of the effect, so if the activation is negated it is not sent and its trigger does not activate.",
- "qd": "Wenn die Aktivierung von „Glutbeschleuniger“ annulliert wird, wird „Vulkanischer Streuschuss“ trotzdem getriggert, um zwei weitere Exemplare zu legen?",
- "sd": "Der Effekt von „Glutbeschleuniger“ wird aktiviert, um „Vulkanischer Streuschuss“ auf den Friedhof zu legen, aber die Aktivierung wird annulliert.",
- "ad": "Nein. Das Legen von Scattershot ist Teil des Effekts, daher wird es bei annullierter Aktivierung nicht gelegt, und sein Trigger wird nicht aktiviert."
+ "a": "No. Sending Scattershot is part of the effect, so if the activation is negated it is not sent and its trigger does not activate."
 },
 {
  "i": "i4ly",
@@ -57781,10 +55111,7 @@ window.EDFAQ={
  "t": [],
  "q": "If I chain Imperial Iron Wall to Allure of Darkness, what happens on resolution?",
  "s": "Allure of Darkness is activated and Imperial Iron Wall is chained.",
- "a": "Allure resolves as much as possible: you draw 2, then if you have a DARK in hand you reveal it and it stays in hand (it can't be banished); only if you have no DARK do you send your whole hand to the GY.",
- "qd": "Wenn ich „Kaiserliche Eisenmauer“ als Kette auf „Verlockung der Finsternis“ aktiviere, was passiert bei der Abhandlung?",
- "sd": "„Verlockung der Finsternis“ wird aktiviert, und „Kaiserliche Eisenmauer“ wird als Kette aktiviert.",
- "ad": "Allure wird so weit wie möglich abgehandelt: Du ziehst 2, dann zeigst du ein FINSTERNIS-Monster vor, wenn du eines in der Hand hast, und es bleibt in der Hand (es kann nicht verbannt werden); nur wenn du kein FINSTERNIS-Monster hast, legst du deine ganze Hand auf den Friedhof."
+ "a": "Allure resolves as much as possible: you draw 2, then if you have a DARK in hand you reveal it and it stays in hand (it can't be banished); only if you have no DARK do you send your whole hand to the GY."
 },
 {
  "i": "i4lz",
@@ -57792,10 +55119,7 @@ window.EDFAQ={
  "t": [],
  "q": "If an attack is negated by Necro Gardna, does a monster's 'when this card attacks' effect still trigger?",
  "s": "A monster declares an attack and the opponent activates Necro Gardna to negate the attack.",
- "a": "Yes. The attack was declared, so effects that trigger on attack declaration still activate.",
- "qd": "Wenn ein Angriff durch „Todeswache“ annulliert wird, wird der „wenn diese Karte angreift“-Effekt eines Monsters trotzdem getriggert?",
- "sd": "Ein Monster deklariert einen Angriff, und der Gegner aktiviert „Todeswache“, um den Angriff zu annullieren.",
- "ad": "Ja. Der Angriff wurde deklariert, daher werden Effekte, die durch die Angriffsdeklaration getriggert werden, trotzdem aktiviert."
+ "a": "Yes. The attack was declared, so effects that trigger on attack declaration still activate."
 },
 {
  "i": "i4m0",
@@ -57803,10 +55127,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can I activate the effect of a face-up Royal Oppression while Cold Wave is active?",
  "s": "Cold Wave has been activated and Royal Oppression is already face-up.",
- "a": "No. While Cold Wave applies (until its user's next turn), effects of face-up Spell/Trap Cards can't be activated, including Royal Oppression's (Cold Wave ruling).",
- "qd": "Kann ich den Effekt eines offenen „Unterdrückungsherrschaft“ aktivieren, während „Kalte Welle“ aktiv ist?",
- "sd": "„Kalte Welle“ wurde aktiviert, und „Unterdrückungsherrschaft“ liegt bereits offen.",
- "ad": "Nein. Solange „Kalte Welle“ angewendet wird (bis zum nächsten Spielzug seines Anwenders), können Effekte offener Zauber-/Fallenkarten nicht aktiviert werden, auch nicht der von „Unterdrückungsherrschaft“ (Ruling zu „Kalte Welle“)."
+ "a": "No. While Cold Wave applies (until its user's next turn), effects of face-up Spell/Trap Cards can't be activated, including Royal Oppression's (Cold Wave ruling)."
 },
 {
  "i": "i4m1",
@@ -57814,10 +55135,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Exodius sends Wulf to the GY with its attack effect, does Wulf Special Summon itself?",
  "s": "Exodius the Ultimate Forbidden Lord declares an attack and you send Wulf, Lightsworn Beast from your Deck with its effect.",
- "a": "Yes. Exodius's effect sends Wulf from your Deck to the GY, which meets Wulf's 'sent from your Deck to the GY' condition, so it Special Summons itself.",
- "qd": "Wenn Exodius mit seinem Angriffseffekt Wulf auf den Friedhof legt, beschwört Wulf sich selbst als Spezialbeschwörung?",
- "sd": "„Exodius der ultimative verbotene Lord“ deklariert einen Angriff, und du legst mit seinem Effekt „Wulf, Lichtverpflichtetes Ungeheuer“ aus deinem Deck.",
- "ad": "Ja. Der Effekt von Exodius legt Wulf aus deinem Deck auf den Friedhof, was die Bedingung „aus deinem Deck auf den Friedhof gelegt“ von Wulf erfüllt, daher beschwört er sich selbst als Spezialbeschwörung."
+ "a": "Yes. Exodius's effect sends Wulf from your Deck to the GY, which meets Wulf's 'sent from your Deck to the GY' condition, so it Special Summons itself."
 },
 {
  "i": "i4m2",
@@ -57825,10 +55143,7 @@ window.EDFAQ={
  "t": [],
  "q": "Does Super-Nimble Mega Hamster's flip effect target the monster it Special Summons?",
  "s": "Super-Nimble Mega Hamster is flipped face-up and its effect activates.",
- "a": "No. It does not target; you simply choose a valid monster from the Deck on resolution.",
- "qd": "Wählt der Flippeffekt von „Superflinker Megahamster“ das Monster, das er als Spezialbeschwörung beschwört, als Ziel?",
- "sd": "„Superflinker Megahamster“ wird aufgedeckt, und sein Effekt wird aktiviert.",
- "ad": "Nein. Er wählt kein Ziel; du wählst bei der Abhandlung einfach ein gültiges Monster aus dem Deck."
+ "a": "No. It does not target; you simply choose a valid monster from the Deck on resolution."
 },
 {
  "i": "i4m3",
@@ -57836,10 +55151,7 @@ window.EDFAQ={
  "t": [],
  "q": "Can My Body as a Shield negate Royal Oppression when it negates an inherent summon?",
  "s": "Royal Oppression is used to negate the inherent summon of a monster.",
- "a": "No. My Body as a Shield can only be activated when a monster on the field would be destroyed by an effect, and an inherent summon has not placed a monster on the field yet.",
- "qd": "Kann „Mein Körper als Schutzschild“ „Unterdrückungsherrschaft“ annullieren, wenn es eine inhärente Beschwörung annulliert?",
- "sd": "„Unterdrückungsherrschaft“ wird verwendet, um die inhärente Beschwörung eines Monsters zu annullieren.",
- "ad": "Nein. „Mein Körper als Schutzschild“ kann nur aktiviert werden, wenn ein Monster auf dem Spielfeld durch einen Effekt zerstört würde, und eine inhärente Beschwörung hat noch kein Monster auf das Spielfeld gebracht."
+ "a": "No. My Body as a Shield can only be activated when a monster on the field would be destroyed by an effect, and an inherent summon has not placed a monster on the field yet."
 },
 {
  "i": "i4m4",
@@ -57847,10 +55159,7 @@ window.EDFAQ={
  "t": [],
  "q": "If Light and Darkness Dragon negates a Cyber Valley effect, do you still banish the monster?",
  "s": "Cyber Valley activates its effect while Light and Darkness Dragon is on the field.",
- "a": "It depends on the effect. For Cyber Valley's 2nd and 3rd effects the banish is part of the effect, so if LADD negates the activation nothing is banished (you can drain LADD this way); for the 1st effect banishing Cyber Valley is the cost, so it stays banished.",
- "qd": "Wenn „Drache des Lichts und der Finsternis“ einen Effekt von „Cybertal“ annulliert, verbannst du das Monster trotzdem?",
- "sd": "„Cybertal“ aktiviert seinen Effekt, während „Drache des Lichts und der Finsternis“ auf dem Spielfeld liegt.",
- "ad": "Das hängt vom Effekt ab. Beim 2. und 3. Effekt von „Cybertal“ ist das Verbannen Teil des Effekts, daher wird nichts verbannt, wenn LADD die Aktivierung annulliert (so kannst du LADD auszehren); beim 1. Effekt ist das Verbannen von „Cybertal“ die Kosten, daher bleibt er verbannt."
+ "a": "It depends on the effect. For Cyber Valley's 2nd and 3rd effects the banish is part of the effect, so if LADD negates the activation nothing is banished (you can drain LADD this way); for the 1st effect banishing Cyber Valley is the cost, so it stays banished."
 },
 {
  "i": "i4m5",
