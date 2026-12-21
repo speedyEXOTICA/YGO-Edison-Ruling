@@ -339,7 +339,7 @@ function render(c,terms){
   if(c.g&&!c.gf)tags.push('<span class="tag">'+T('Allgemein','General')+'</span>');
   if(c.np||c.nr)tags.push('<span class="tag n">edisonformat.net</span>');
   if(c.fq)tags.push('<span class="tag f">FAQ '+c.fq.length+'</span>');
-  const gde=ED.g==='de'&&c.de;d.innerHTML='<summary><span class="dot '+dotCls(c.t)+'"></span><span class="en">'+hl(gde?c.de:c.en,terms)+'</span>'+(c.de&&c.de!==c.en?'<span class="de">'+hl(gde?c.en:c.de,terms)+'</span>':'')+((()=>{const pt=pcTerms();return pt.length&&c.pc&&pcS(c,pt[0])?'<span class="pc">Passcode '+hl(c.pc.join(' / '),pt)+'</span>':'';})())+'<span class="tags">'+tags.join('')+'</span></summary>';
+  const gde=ED.g==='de'&&c.de;d.innerHTML='<summary><span class="dot '+dotCls(c.t)+'"></span><span class="en">'+hl(gde?c.de:c.en,terms)+'</span>'+(c.de&&c.de!==c.en?'<span class="de">'+hl(gde?c.en:c.de,terms)+'</span>':'')+((()=>{const pq=pcQ(tight(q.value));return pq&&c.pc&&pcS(c,pq)?'<span class="pc">Passcode '+pcH(c,pq)+'</span>':'';})())+'<span class="tags">'+tags.join('')+'</span></summary>';
   d.addEventListener('toggle',()=>{if(d.open&&!d.querySelector('.body'))d.appendChild(body(c));if(d.open)alignBan(d);},{once:false});
   if(d.open){d.appendChild(body(c));requestAnimationFrame(()=>alignBan(d));}
   return d;}
@@ -399,7 +399,7 @@ function body(c){
   const b=document.createElement('div');b.className='body';let h='';
   if(c.gf){b.innerHTML=faq(c);return b;}
   const banH=c.b!=null?'<span class="ban b'+c.b+'">'+T('Edison-Bannliste: ','Edison banlist: ')+BANL[c.b]+' ('+BANX[c.b]+')</span>':'';
-  if(c.t&&!c.g)h+='<div class="meta">'+esc(ty(c.t))+(c.d?T(' · seit ',' · since ')+esc(EN()?c.d:deD(c.d)):'')+(c.pc?' <span class="pcm">· Passcode '+hl(c.pc.join(' / '),pcTerms())+'</span>':'')+(c.al?T(' · früher: ',' · formerly: ')+esc(c.al.join(' / ')):'')+(banH?' '+banH:'')+'</div>';
+  if(c.t&&!c.g)h+='<div class="meta">'+esc(ty(c.t))+(c.d?T(' · seit ',' · since ')+esc(EN()?c.d:deD(c.d)):'')+(c.pc?' <span class="pcm">· Passcode '+pcH(c,pcQ(tight(q.value)))+'</span>':'')+(c.al?T(' · früher: ',' · formerly: ')+esc(c.al.join(' / ')):'')+(banH?' '+banH:'')+'</div>';
   else if(banH)h+='<div>'+banH+'</div>';
   if(c.g){h+=(c.x?'<p class="txt">'+esc(c.x)+'</p>':'');}
   else h+='<div class="secs">';
@@ -415,9 +415,13 @@ function body(c){
   b.innerHTML=h;return b;}
 /* fix_passcode 21.12.2026 */
 const pcN=p=>String(p).replace(/^0+(?=\d)/,'');
-function pcQ(tq){return /^\d{4,}$/.test(tq)?tq:'';}
-function pcS(c,pq){const n=pcN(pq);return c.pc.reduce((m,p)=>Math.max(m,pcN(p)===n?100:(p.startsWith(pq)||pcN(p).startsWith(n))?80:(p.includes(pq)||pcN(p).includes(n))?60:0),0);}
-function pcTerms(){const tq=pcQ(tight(q.value));return tq?[tq,pcN(tq)]:[];}
+/* fix_passcode2 21.12.2026 */
+function pcQ(tq){return /^\d+$/.test(tq)?tq:'';}
+const pcK=(c,pq)=>{for(const p of c.pc){if(p.startsWith(pq))return p;if(!/^0/.test(pq)&&pcN(p).startsWith(pq))return pcN(p);}return c.pc[0];};
+function pcH(c,pq){const s=c.pc.join(' / ');if(!pq)return esc(s);if(pq.length>=4)return hl(s,[pq,pcN(pq)]);
+  return c.pc.map(p=>{if(p.startsWith(pq))return '<mark>'+esc(pq)+'</mark>'+esc(p.slice(pq.length));const z=p.length-pcN(p).length;
+    if(!/^0/.test(pq)&&pcN(p).startsWith(pq))return esc(p.slice(0,z))+'<mark>'+esc(pq)+'</mark>'+esc(p.slice(z+pq.length));return esc(p);}).join(' / ');}
+function pcS(c,pq){const n=pcN(pq);if(pq.length<4)return c.pc.some(p=>p.startsWith(pq)||(!/^0/.test(pq)&&pcN(p).startsWith(pq)))?40:0;return c.pc.reduce((m,p)=>Math.max(m,pcN(p)===n?100:(p.startsWith(pq)||pcN(p).startsWith(n))?80:(p.includes(pq)||pcN(p).includes(n))?60:0),0);}
 function search(){
   const raw=q.value.trim();const nq=norm(raw),tq=tight(raw);const only=$('onlyR').checked,full=$('full').checked;
   const words=nq.split(' ').filter(Boolean);
@@ -437,7 +441,7 @@ function search(){
       if(pcq&&c.pc){const ps=pcS(c,pcq);if(ps>s)s=ps;}
       if(s)scored.push([s,c]);
     }
-    scored.sort((a,b)=>b[0]-a[0]||a[1].en.localeCompare(b[1].en));res=scored.map(x=>x[1]);
+    scored.sort((a,b)=>b[0]-a[0]||(pcq&&a[0]===40?pcK(a[1],pcq).localeCompare(pcK(b[1],pcq)):0)||a[1].en.localeCompare(b[1].en));res=scored.map(x=>x[1]);
   }
   list.innerHTML='';shown=0;page();
   cnt.textContent=res.length+T(' von ',' of ')+(tp?pool.length+T(' Karten mit FAQ zu „',' cards with FAQ on “')+tl(tp)+'“':only?pool.length+T(' Karten anzeigen.',' cards shown.'):C.length+T(' Karten',' cards'));
