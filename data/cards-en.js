@@ -1,7 +1,7 @@
 /* cards-en.js - Kartendaten ENGLISCH + alle sprachunabhaengigen Felder (Passcode, Bannliste, Typ, Datum ...).
    Gehoert zu cards-de.js (gleiche Reihenfolge, Zuordnung ueber Position + "name"). index.html fuegt beide beim Start zusammen.
    page.en Name, page.ct Kartentext .com, page.r Rulings .com, page.np PSCT .net, page.nr Rulings .net, page.y ygoretroformat [EN,""], page.b Bannliste */
-window.CAARDS=[
+window.EDCARDS=[
 {
  "id": "3-hump-lacooda",
  "name": "3-Hump Lacooda",
@@ -1075,7 +1075,11 @@ window.CAARDS=[
   "ct": "This card can only be activated during Main Phase 1. All monsters on both sides of the field that have been involved in damage calculation are destroyed during the End Step of the turn.",
   "pg": "individual-rulings-a-c",
   "np": "No Edison-Accurate PSCT available for this card.",
-  "nr": "This card can only be activated during Main Phase 1. All monsters on both sides of the field that have been involved in damage calculation are destroyed during the End Step of the turn.\n●This card's title has been changed to After the Struggle. If you have a card titled After Genocide its name is treated as After the Struggle.\n●Even if the Battle Damage is reduced to 0 by the effect of Waboku, Kuriboh, Sanga of the Thunder, etc., both the attacking and defending monster are still destroyed during the End Step by this card’s effect.\n●If you activate After the Struggle, even a monster that performs a direct attack will be destroyed by this card’s effect during the End Step.\n●Note that After the Struggle will destroy monsters during the End Step, not the End Phase."
+  "nr": "This card can only be activated during Main Phase 1. All monsters on both sides of the field that have been involved in damage calculation are destroyed during the End Step of the turn.\n●This card's title has been changed to After the Struggle. If you have a card titled After Genocide its name is treated as After the Struggle.\n●Even if the Battle Damage is reduced to 0 by the effect of Waboku, Kuriboh, Sanga of the Thunder, etc., both the attacking and defending monster are still destroyed during the End Step by this card’s effect.\n●If you activate After the Struggle, even a monster that performs a direct attack will be destroyed by this card’s effect during the End Step.\n●Note that After the Struggle will destroy monsters during the End Step, not the End Phase.",
+  "al": [
+   "After Genocide",
+   "Nach dem Genozid"
+  ]
  }
 },
 {
@@ -13021,7 +13025,7 @@ window.CAARDS=[
 },
 {
  "id": "card-of-safe-return",
- "name": "Card Of Safe Return",
+ "name": "Card of Safe Return",
  "path": "c/card-of-safe-return.md",
  "intro": "",
  "edison_net": "",
@@ -13030,7 +13034,7 @@ window.CAARDS=[
  "edison_com": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   If your opponent uses \"Monster Reborn\" to Special Summon a monster from your Graveyard, you get to draw a card.\n*   If the Special Summon is negated with \"Horn of Heaven\" or \"Solemn Judgment\" you do not get to draw a card.\n*   Drawing a card for this card’s effect is optional, so if you use \"Call of the Haunted\" when you have no cards left in your Deck you do not lose the Duel.",
  "edison_com_text": "> No card text found for this card.",
  "edison_com_rulings": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n\n*   If your opponent uses \"Monster Reborn\" to Special Summon a monster from your Graveyard, you get to draw a card.\n*   If the Special Summon is negated with \"Horn of Heaven\" or \"Solemn Judgment\" you do not get to draw a card.\n*   Drawing a card for this card’s effect is optional, so if you use \"Call of the Haunted\" when you have no cards left in your Deck you do not lose the Duel.",
- "content": "# Card Of Safe Return\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   If your opponent uses \"Monster Reborn\" to Special Summon a monster from your Graveyard, you get to draw a card.\n*   If the Special Summon is negated with \"Horn of Heaven\" or \"Solemn Judgment\" you do not get to draw a card.\n*   Drawing a card for this card’s effect is optional, so if you use \"Call of the Haunted\" when you have no cards left in your Deck you do not lose the Duel.",
+ "content": "# Card of Safe Return\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   If your opponent uses \"Monster Reborn\" to Special Summon a monster from your Graveyard, you get to draw a card.\n*   If the Special Summon is negated with \"Horn of Heaven\" or \"Solemn Judgment\" you do not get to draw a card.\n*   Drawing a card for this card’s effect is optional, so if you use \"Call of the Haunted\" when you have no cards left in your Deck you do not lose the Duel.",
  "edison_com_errata": "",
  "passcode": "57953380",
  "banlist": "forbidden",
@@ -14018,7 +14022,7 @@ window.CAARDS=[
 },
 {
  "id": "change-of-heart",
- "name": "Change Of Heart",
+ "name": "Change of Heart",
  "path": "c/change-of-heart.md",
  "intro": "",
  "edison_net": "",
@@ -14027,20 +14031,21 @@ window.CAARDS=[
  "edison_com": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   You gain control of the targeted monster in the same Battle Position that it was in on your opponent’s side of the field. If it is face-down you may Flip Summon it and any Flip Effect is activated. During your End Phase it is returned to your opponent’s side of the field in the same Battle Position as you last had it in. So if you attacked with the monster and it remained in Attack Position, it will return to your opponent in Attack Position.\n*   You can use the monster you control through the effect of \"Change of Heart\" as a Tribute for a Tribute Summon, or for an effect like \"Cannon Soldier’s\".",
  "edison_com_text": "> No card text found for this card.",
  "edison_com_rulings": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n\n*   You gain control of the targeted monster in the same Battle Position that it was in on your opponent’s side of the field. If it is face-down you may Flip Summon it and any Flip Effect is activated. During your End Phase it is returned to your opponent’s side of the field in the same Battle Position as you last had it in. So if you attacked with the monster and it remained in Attack Position, it will return to your opponent in Attack Position.\n*   You can use the monster you control through the effect of \"Change of Heart\" as a Tribute for a Tribute Summon, or for an effect like \"Cannon Soldier’s\".",
- "content": "# Change Of Heart\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   You gain control of the targeted monster in the same Battle Position that it was in on your opponent’s side of the field. If it is face-down you may Flip Summon it and any Flip Effect is activated. During your End Phase it is returned to your opponent’s side of the field in the same Battle Position as you last had it in. So if you attacked with the monster and it remained in Attack Position, it will return to your opponent in Attack Position.\n*   You can use the monster you control through the effect of \"Change of Heart\" as a Tribute for a Tribute Summon, or for an effect like \"Cannon Soldier’s\".",
+ "content": "# Change of Heart\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   You gain control of the targeted monster in the same Battle Position that it was in on your opponent’s side of the field. If it is face-down you may Flip Summon it and any Flip Effect is activated. During your End Phase it is returned to your opponent’s side of the field in the same Battle Position as you last had it in. So if you attacked with the monster and it remained in Attack Position, it will return to your opponent in Attack Position.\n*   You can use the monster you control through the effect of \"Change of Heart\" as a Tribute for a Tribute Summon, or for an effect like \"Cannon Soldier’s\".",
  "edison_com_errata": "",
  "passcode": "04031928",
  "banlist": "forbidden",
  "banlist_limit": 0,
  "page": {
-  "en": "Change Of Heart",
+  "en": "Change of Heart",
+  "t": "Spell Card",
+  "d": "2002-03-29",
   "r": "<ul><li>You gain control of the targeted monster in the same Battle Position that it was in on your opponent’s side of the field. If it is face-down you may Flip Summon it and any Flip Effect is activated. During your End Phase it is returned to your opponent’s side of the field in the same Battle Position as you last had it in. So if you attacked with the monster and it remained in Attack Position, it will return to your opponent in Attack Position.</li><li>You can use the monster you control through the effect of \"Change of Heart\" as a Tribute for a Tribute Summon, or for an effect like \"Cannon Soldier’s\".</li></ul>",
+  "ct": "Target 1 monster your opponent controls; take control of it until the End Phase.",
   "pg": "individual-rulings-a-c",
   "np": "No Edison-Accurate PSCT available for this card.",
   "nr": "●You gain control of the targeted monster in the same Battle Position that it was in on your opponent’s side of the field. If it is face-down you may Flip Summon it and any Flip Effect is activated. During your End Phase it is returned to your opponent’s side of the field in the same Battle Position as you last had it in. So if you attacked with the monster and it remained in Attack Position, it will return to your opponent in Attack Position.\n●You can use the monster you control through the effect of Change of Heart as a Tribute for a Tribute Summon, or for an effect like Cannon Soldier’s.",
-  "nn": "Change of Heart",
-  "b": 0,
-  "ct": "Target 1 monster your opponent controls; take control of it until the End Phase."
+  "b": 0
  }
 },
 {
@@ -14484,7 +14489,8 @@ window.CAARDS=[
   "en": "Chimaera, the Master of Beasts",
   "t": "Im Format nicht erlaubt",
   "b": 3,
-  "ct": "This card Cannot be Special Summoned. To Tribute Summon this card, you must Tribute 3 Beast monsters. If this card attacks your opponent directly and reduces their LP to 0, you win the Match."
+  "ct": "This card Cannot be Special Summoned. To Tribute Summon this card, you must Tribute 3 Beast monsters. If this card attacks your opponent directly and reduces their LP to 0, you win the Match.",
+  "d": "2007-07-28"
  }
 },
 {
@@ -21359,7 +21365,7 @@ window.CAARDS=[
 },
 {
  "id": "dark-magician-of-chaos",
- "name": "Dark Magician Of Chaos",
+ "name": "Dark Magician of Chaos",
  "path": "d/dark-magician-of-chaos.md",
  "intro": "",
  "edison_net": "",
@@ -21368,7 +21374,7 @@ window.CAARDS=[
  "edison_com": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   Missing the Timing: If “Dark Magician of Chaos” is Special Summoned in the middle of a chain (if it is not the last effect in the chain to resolve), the timing will not be correct for its Optional Trigger Effect, so you do NOT return a Spell Card from your Graveyard to your hand.\n*   \"Dark Magician of Chaos\" is NOT removed from play if it is destroyed in your hand or Deck.\n*   You can Special Summon \"Dark Magician of Chaos\" with \"Monster Reborn\", and then return the \"Monster Reborn\" to your hand with \"Dark Magician of Chaos\"' effect.\n*   If you Special Summon \"Dark Magician of Chaos\" face-down with \"The Shallow Grave\", its effect does not activate.\n*   When \"Dark Magician of Chaos\" is Special Summoned with \"Reasoning\", his effect activates.\n*   When multiple \"Dark Magicians of Chaos\" are Special Summoned simultaneously, all of their effects activate; the controller starts putting their effects on a chain.\n*   When you Tribute Summon \"Dark Magician of Chaos\" with \"Sangan\" or \"Burning Algae\", those cards effects are Step 1 of the chain, and \"Dark Magician of Chaos\"' effect is Step 2.\n*   When you Special Summon \"Dark Magician of Chaos\" with \"Last Turn\", you can activate \"Dark Magician of Chaos\"' effect.\n*   \"Dark Magician of Chaos\"' effect targets 1 Spell Card in the Graveyard, so it will be negated by \"Necrovalley\" or \"The End of Anubis\".\n*   The Spell Card is chosen at activation of \"Dark Magician of Chaos\"'s effect, so your opponent could chain \"Disappear\" or \"Graverobber\" to deny you that Spell Card.\n*   If \"Dark Magician of Chaos\" attacks a face-down \"Fiber Jar\" or \"Cyber Jar\", the Jar is removed from play but its effect is activated.\n*   If \"Dark Magician of Chaos\" attacks a monster with equal ATK, both monsters are removed from play.\n*   When \"Dark Magician of Chaos\" is sent to your hand by \"Penguin Soldier\", it is removed from play instead.\n*   When \"Fiber Jar\" resolves, a \"Dark Magician of Chaos\" on the field is removed from play instead of returning to the Deck.\n*   When \"Dark Magician of Chaos\" is removed from play by \"Interdimensional Matter Transporter\", it is not returned to the field in the End Phase.\n*   When a face-down \"Dark Magician of Chaos\" is destroyed, it is NOT removed from play.\n*   If \"Dark Magician of Chaos\" is equipped to \"Relinquished\", and is destroyed, then \"Dark Magician of Chaos\" is removed from play. While \"Dark Magician of Chaos\" is equipped to \"Relinquished\", you cannot select \"Dark Magician of Chaos\" as a card to send to the Graveyard for the effect of \"Emergency Provisions\".\n*   While \"Skill Drain\" is active, the first and second effects of \"Dark Magician of Chaos\" are negated, but the 3rd effect is not negated.",
  "edison_com_text": "> No card text found for this card.",
  "edison_com_rulings": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n\n*   Missing the Timing: If “Dark Magician of Chaos” is Special Summoned in the middle of a chain (if it is not the last effect in the chain to resolve), the timing will not be correct for its Optional Trigger Effect, so you do NOT return a Spell Card from your Graveyard to your hand.\n*   \"Dark Magician of Chaos\" is NOT removed from play if it is destroyed in your hand or Deck.\n*   You can Special Summon \"Dark Magician of Chaos\" with \"Monster Reborn\", and then return the \"Monster Reborn\" to your hand with \"Dark Magician of Chaos\"' effect.\n*   If you Special Summon \"Dark Magician of Chaos\" face-down with \"The Shallow Grave\", its effect does not activate.\n*   When \"Dark Magician of Chaos\" is Special Summoned with \"Reasoning\", his effect activates.\n*   When multiple \"Dark Magicians of Chaos\" are Special Summoned simultaneously, all of their effects activate; the controller starts putting their effects on a chain.\n*   When you Tribute Summon \"Dark Magician of Chaos\" with \"Sangan\" or \"Burning Algae\", those cards effects are Step 1 of the chain, and \"Dark Magician of Chaos\"' effect is Step 2.\n*   When you Special Summon \"Dark Magician of Chaos\" with \"Last Turn\", you can activate \"Dark Magician of Chaos\"' effect.\n*   \"Dark Magician of Chaos\"' effect targets 1 Spell Card in the Graveyard, so it will be negated by \"Necrovalley\" or \"The End of Anubis\".\n*   The Spell Card is chosen at activation of \"Dark Magician of Chaos\"'s effect, so your opponent could chain \"Disappear\" or \"Graverobber\" to deny you that Spell Card.\n*   If \"Dark Magician of Chaos\" attacks a face-down \"Fiber Jar\" or \"Cyber Jar\", the Jar is removed from play but its effect is activated.\n*   If \"Dark Magician of Chaos\" attacks a monster with equal ATK, both monsters are removed from play.\n*   When \"Dark Magician of Chaos\" is sent to your hand by \"Penguin Soldier\", it is removed from play instead.\n*   When \"Fiber Jar\" resolves, a \"Dark Magician of Chaos\" on the field is removed from play instead of returning to the Deck.\n*   When \"Dark Magician of Chaos\" is removed from play by \"Interdimensional Matter Transporter\", it is not returned to the field in the End Phase.\n*   When a face-down \"Dark Magician of Chaos\" is destroyed, it is NOT removed from play.\n*   If \"Dark Magician of Chaos\" is equipped to \"Relinquished\", and is destroyed, then \"Dark Magician of Chaos\" is removed from play. While \"Dark Magician of Chaos\" is equipped to \"Relinquished\", you cannot select \"Dark Magician of Chaos\" as a card to send to the Graveyard for the effect of \"Emergency Provisions\".\n*   While \"Skill Drain\" is active, the first and second effects of \"Dark Magician of Chaos\" are negated, but the 3rd effect is not negated.",
- "content": "# Dark Magician Of Chaos\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   Missing the Timing: If “Dark Magician of Chaos” is Special Summoned in the middle of a chain (if it is not the last effect in the chain to resolve), the timing will not be correct for its Optional Trigger Effect, so you do NOT return a Spell Card from your Graveyard to your hand.\n*   \"Dark Magician of Chaos\" is NOT removed from play if it is destroyed in your hand or Deck.\n*   You can Special Summon \"Dark Magician of Chaos\" with \"Monster Reborn\", and then return the \"Monster Reborn\" to your hand with \"Dark Magician of Chaos\"' effect.\n*   If you Special Summon \"Dark Magician of Chaos\" face-down with \"The Shallow Grave\", its effect does not activate.\n*   When \"Dark Magician of Chaos\" is Special Summoned with \"Reasoning\", his effect activates.\n*   When multiple \"Dark Magicians of Chaos\" are Special Summoned simultaneously, all of their effects activate; the controller starts putting their effects on a chain.\n*   When you Tribute Summon \"Dark Magician of Chaos\" with \"Sangan\" or \"Burning Algae\", those cards effects are Step 1 of the chain, and \"Dark Magician of Chaos\"' effect is Step 2.\n*   When you Special Summon \"Dark Magician of Chaos\" with \"Last Turn\", you can activate \"Dark Magician of Chaos\"' effect.\n*   \"Dark Magician of Chaos\"' effect targets 1 Spell Card in the Graveyard, so it will be negated by \"Necrovalley\" or \"The End of Anubis\".\n*   The Spell Card is chosen at activation of \"Dark Magician of Chaos\"'s effect, so your opponent could chain \"Disappear\" or \"Graverobber\" to deny you that Spell Card.\n*   If \"Dark Magician of Chaos\" attacks a face-down \"Fiber Jar\" or \"Cyber Jar\", the Jar is removed from play but its effect is activated.\n*   If \"Dark Magician of Chaos\" attacks a monster with equal ATK, both monsters are removed from play.\n*   When \"Dark Magician of Chaos\" is sent to your hand by \"Penguin Soldier\", it is removed from play instead.\n*   When \"Fiber Jar\" resolves, a \"Dark Magician of Chaos\" on the field is removed from play instead of returning to the Deck.\n*   When \"Dark Magician of Chaos\" is removed from play by \"Interdimensional Matter Transporter\", it is not returned to the field in the End Phase.\n*   When a face-down \"Dark Magician of Chaos\" is destroyed, it is NOT removed from play.\n*   If \"Dark Magician of Chaos\" is equipped to \"Relinquished\", and is destroyed, then \"Dark Magician of Chaos\" is removed from play. While \"Dark Magician of Chaos\" is equipped to \"Relinquished\", you cannot select \"Dark Magician of Chaos\" as a card to send to the Graveyard for the effect of \"Emergency Provisions\".\n*   While \"Skill Drain\" is active, the first and second effects of \"Dark Magician of Chaos\" are negated, but the 3rd effect is not negated.",
+ "content": "# Dark Magician of Chaos\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   Missing the Timing: If “Dark Magician of Chaos” is Special Summoned in the middle of a chain (if it is not the last effect in the chain to resolve), the timing will not be correct for its Optional Trigger Effect, so you do NOT return a Spell Card from your Graveyard to your hand.\n*   \"Dark Magician of Chaos\" is NOT removed from play if it is destroyed in your hand or Deck.\n*   You can Special Summon \"Dark Magician of Chaos\" with \"Monster Reborn\", and then return the \"Monster Reborn\" to your hand with \"Dark Magician of Chaos\"' effect.\n*   If you Special Summon \"Dark Magician of Chaos\" face-down with \"The Shallow Grave\", its effect does not activate.\n*   When \"Dark Magician of Chaos\" is Special Summoned with \"Reasoning\", his effect activates.\n*   When multiple \"Dark Magicians of Chaos\" are Special Summoned simultaneously, all of their effects activate; the controller starts putting their effects on a chain.\n*   When you Tribute Summon \"Dark Magician of Chaos\" with \"Sangan\" or \"Burning Algae\", those cards effects are Step 1 of the chain, and \"Dark Magician of Chaos\"' effect is Step 2.\n*   When you Special Summon \"Dark Magician of Chaos\" with \"Last Turn\", you can activate \"Dark Magician of Chaos\"' effect.\n*   \"Dark Magician of Chaos\"' effect targets 1 Spell Card in the Graveyard, so it will be negated by \"Necrovalley\" or \"The End of Anubis\".\n*   The Spell Card is chosen at activation of \"Dark Magician of Chaos\"'s effect, so your opponent could chain \"Disappear\" or \"Graverobber\" to deny you that Spell Card.\n*   If \"Dark Magician of Chaos\" attacks a face-down \"Fiber Jar\" or \"Cyber Jar\", the Jar is removed from play but its effect is activated.\n*   If \"Dark Magician of Chaos\" attacks a monster with equal ATK, both monsters are removed from play.\n*   When \"Dark Magician of Chaos\" is sent to your hand by \"Penguin Soldier\", it is removed from play instead.\n*   When \"Fiber Jar\" resolves, a \"Dark Magician of Chaos\" on the field is removed from play instead of returning to the Deck.\n*   When \"Dark Magician of Chaos\" is removed from play by \"Interdimensional Matter Transporter\", it is not returned to the field in the End Phase.\n*   When a face-down \"Dark Magician of Chaos\" is destroyed, it is NOT removed from play.\n*   If \"Dark Magician of Chaos\" is equipped to \"Relinquished\", and is destroyed, then \"Dark Magician of Chaos\" is removed from play. While \"Dark Magician of Chaos\" is equipped to \"Relinquished\", you cannot select \"Dark Magician of Chaos\" as a card to send to the Graveyard for the effect of \"Emergency Provisions\".\n*   While \"Skill Drain\" is active, the first and second effects of \"Dark Magician of Chaos\" are negated, but the 3rd effect is not negated.",
  "edison_com_errata": "",
  "passcode": "40737112",
  "banlist": "forbidden",
@@ -31541,7 +31547,8 @@ window.CAARDS=[
   "en": "Emperor of Lightning",
   "t": "Im Format nicht erlaubt",
   "b": 3,
-  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Thunder monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match."
+  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Thunder monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+  "d": "2007-07-28"
  }
 },
 {
@@ -32834,16 +32841,18 @@ window.CAARDS=[
  "edison_com_rulings": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n\n*   The Ⓢ Summon Effect is the only way to Special Summon this card.\n    - This card CANNOT be Special Summoned from the Graveyard / removed from play area.\n    - Shuffling all monsters in your Graveyard into your Deck is a cost.\n    - This Summon does not start a chain.\n*   The ① Mandatory Trigger Effect activates at the Start of the Battle Step - Attack Declaration.\n    - This effect has the same activation timing as \"Mirror Force\".\n    - Send 1 monster from your hand/Deck to the Graveyard when the effect resolves. This is not a cost.\n    - You still send a monster to the Graveyard (and remove it from play) while \"Macro Cosmos\" applies.\n*   The ② Continuous Effect applies so long as this card is face-up on the field.\n*   The ③ Unclassified Effect cannot be negated.\n    - If \"Exodius the Ultimate Forbidden Lord\" is removed from play with \"Interdimensional Matter Transporter,\" \"Exodius the Ultimate Forbidden Lord\" is not returned to the field in the End Phase.\n    - If \"Exodius the Ultimate Forbidden Lord\" is removed from the field while equipped by the effect of \"Relinquished\", it is removed from play.\n*   The Ⓒ Condition CANNOT be negated.\n    - This alternative win condition does not start a chain.",
  "content": "# Exodius the Ultimate Forbidden Lord\n\n## Edisonformat.net (Revised, Post-UTW Rulings)\n\nSource: [https://edisonformat.net/card?name=Exodius%20the%20Ultimate%20Forbidden%20Lord](https://edisonformat.net/card?name=Exodius%20the%20Ultimate%20Forbidden%20Lord)\n\n### Edison-Accurate PSCT\n\n> Ⓢ Cannot be Normal Summoned/Set.\n> Ⓢ Must be Special Summoned by shuffling all monsters in your GY into the Deck (min 1).\n> ① If this card attacks: Send 1 monster from your hand/Deck to the GY.\n> ② Gains 1000 ATK for each Normal Monster in your GY.\n> ③ If this card would leave the field, banish it instead.\n> ④ If there are 5 \"Forbidden One\" cards in your GY, with different names, sent there by this card's effect, you win the Duel.\n\n### Card Rulings\n\n*   When \"Deck Devastation Virus\" resolves, this card's ATK is treated as 0 while in your hand or face-down field.\n\nWhen performing a repeatable loop, after demonstrating the loop once, you may repeat it any number of times without physically performing each action, in order to speed up the flow of the match.\n*   With this exact setup, you may demonstrate 1 draw loop, and then draw your entire deck:\n- Imperial Iron Wall face-up and applying\n- Swap Frog on field\n- Substitoad on field\n- Fishborg Blaster in GY\n- Poison Draw Frog in GY\n- 3 Thunder Dragon (in hand, Deck, or GY)\n- Exodius the Ultimate Forbidden Lord in hand\n- 2 unoccupied Monster Card Zones (or 3, if two of three Swap Frogs are banished)\n*   With this exact setup, you may demonstrate 1 hand loop, and then discard your opponent's entire hand:\n- Imperial Iron Wall face-up and applying\n- Substitoad on field\n- XX-Saber Gottoms on field\n- X-Saber Urbellum on field\n- Des Frog in GY\n- Fishborg Blaster in GY\n- Poison Draw Frog in GY\n- 2 Thunder Dragon in GY\n- Brionac, Dragon of the Ice Barrier or Treeborn Frog in GY\n- 1 Thunder Dragon in hand\n- Exodius the Ultimate Forbidden Lord in hand\n- 1 unoccupied Monster Card Zone (or 2, if Brionac is banished and Treeborn Frog is in GY)\n\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> This card cannot be Normal Summoned or Set. Ⓢ This card cannot be Special Summoned except by returning all monsters from your Graveyard to your Deck. ① When this card declares an attack, send 1 monster from your hand or Deck to the Graveyard. ② This card has 1000 ATK for each Normal Monster in your Graveyard. ③ When this card is removed from the field, remove it from play. Ⓒ If there are 5 different \"Forbidden One\" cards in your Graveyard that were sent there by this card's effect, you win the Duel.\n\n### Card Rulings\n\n*   The Ⓢ Summon Effect is the only way to Special Summon this card.\n    - This card CANNOT be Special Summoned from the Graveyard / removed from play area.\n    - Shuffling all monsters in your Graveyard into your Deck is a cost.\n    - This Summon does not start a chain.\n*   The ① Mandatory Trigger Effect activates at the Start of the Battle Step - Attack Declaration.\n    - This effect has the same activation timing as \"Mirror Force\".\n    - Send 1 monster from your hand/Deck to the Graveyard when the effect resolves. This is not a cost.\n    - You still send a monster to the Graveyard (and remove it from play) while \"Macro Cosmos\" applies.\n*   The ② Continuous Effect applies so long as this card is face-up on the field.\n*   The ③ Unclassified Effect cannot be negated.\n    - If \"Exodius the Ultimate Forbidden Lord\" is removed from play with \"Interdimensional Matter Transporter,\" \"Exodius the Ultimate Forbidden Lord\" is not returned to the field in the End Phase.\n    - If \"Exodius the Ultimate Forbidden Lord\" is removed from the field while equipped by the effect of \"Relinquished\", it is removed from play.\n*   The Ⓒ Condition CANNOT be negated.\n    - This alternative win condition does not start a chain.",
  "edison_com_errata": "",
+ "passcode": "13893596",
  "banlist": "unlimited",
  "banlist_limit": 3,
  "page": {
-  "en": "Exodius The Ultimate Forbidden Lord",
+  "en": "Exodius the Ultimate Forbidden Lord",
+  "t": "Effect Monster",
+  "d": "2008-05-01",
   "r": "<ul><li>The (S) Summon Effect is the only way to Special Summon this card.<ul><li>This card CANNOT be Special Summoned from the Graveyard / removed from play area.</li><li>Shuffling all monsters in your Graveyard into your Deck is a cost.</li><li>This Summon does not start a chain.</li></ul></li><li>The (1) Mandatory Trigger Effect activates at the Start of the Battle Step - Attack Declaration.<ul><li>This effect has the same activation timing as \"Mirror Force\".</li><li>Send 1 monster from your hand/Deck to the Graveyard when the effect resolves. This is not a cost.</li><li>You still send a monster to the Graveyard (and remove it from play) while \"Macro Cosmos\" applies.</li></ul></li><li>The (2) Continuous Effect applies so long as this card is face-up on the field.</li><li>The (3) Unclassified Effect cannot be negated.<ul><li>If \"Exodius the Ultimate Forbidden Lord\" is removed from play with \"Interdimensional Matter Transporter,\" \"Exodius the Ultimate Forbidden Lord\" is not returned to the field in the End Phase.</li><li>If \"Exodius the Ultimate Forbidden Lord\" is removed from the field while equipped by the effect of \"Relinquished\", it is removed from play.</li></ul></li><li>The (C) Condition CANNOT be negated.<ul><li>This alternative win condition does not start a chain.</li></ul></li></ul>",
   "ct": "This card cannot be Normal Summoned or Set. (S) This card cannot be Special Summoned except by returning all monsters from your Graveyard to your Deck. (1) When this card declares an attack, send 1 monster from your hand or Deck to the Graveyard. (2) This card has 1000 ATK for each Normal Monster in your Graveyard. (3) When this card is removed from the field, remove it from play. (C) If there are 5 different \"Forbidden One\" cards in your Graveyard that were sent there by this card's effect, you win the Duel.",
   "pg": "individual-rulings-d-e",
   "np": "Ⓢ Cannot be Normal Summoned/Set.\nⓈ Must be Special Summoned by shuffling all monsters in your GY into the Deck (min 1).\n① If this card attacks: Send 1 monster from your hand/Deck to the GY.\n② Gains 1000 ATK for each Normal Monster in your GY.\n③ If this card would leave the field, banish it instead.\n④ If there are 5 \"Forbidden One\" cards in your GY, with different names, sent there by this card's effect, you win the Duel.",
-  "nr": "● When \"Deck Devastation Virus\" resolves, this card's ATK is treated as 0 while in your hand or face-down field.\n\nWhen performing a repeatable loop, after demonstrating the loop once, you may repeat it any number of times without physically performing each action, in order to speed up the flow of the match.\n● With this exact setup, you may demonstrate 1 draw loop, and then draw your entire deck:\n- Imperial Iron Wall face-up and applying\n- Swap Frog on field\n- Substitoad on field\n- Fishborg Blaster in GY\n- Poison Draw Frog in GY\n- 3 Thunder Dragon (in hand, Deck, or GY)\n- Exodius the Ultimate Forbidden Lord in hand\n- 2 unoccupied Monster Card Zones (or 3, if two of three Swap Frogs are banished)\n● With this exact setup, you may demonstrate 1 hand loop, and then discard your opponent's entire hand:\n- Imperial Iron Wall face-up and applying\n- Substitoad on field\n- XX-Saber Gottoms on field\n- X-Saber Urbellum on field\n- Des Frog in GY\n- Fishborg Blaster in GY\n- Poison Draw Frog in GY\n- 2 Thunder Dragon in GY\n- Brionac, Dragon of the Ice Barrier or Treeborn Frog in GY\n- 1 Thunder Dragon in hand\n- Exodius the Ultimate Forbidden Lord in hand\n- 1 unoccupied Monster Card Zone (or 2, if Brionac is banished and Treeborn Frog is in GY)",
-  "nn": "Exodius the Ultimate Forbidden Lord"
+  "nr": "● When \"Deck Devastation Virus\" resolves, this card's ATK is treated as 0 while in your hand or face-down field.\n\nWhen performing a repeatable loop, after demonstrating the loop once, you may repeat it any number of times without physically performing each action, in order to speed up the flow of the match.\n● With this exact setup, you may demonstrate 1 draw loop, and then draw your entire deck:\n- Imperial Iron Wall face-up and applying\n- Swap Frog on field\n- Substitoad on field\n- Fishborg Blaster in GY\n- Poison Draw Frog in GY\n- 3 Thunder Dragon (in hand, Deck, or GY)\n- Exodius the Ultimate Forbidden Lord in hand\n- 2 unoccupied Monster Card Zones (or 3, if two of three Swap Frogs are banished)\n● With this exact setup, you may demonstrate 1 hand loop, and then discard your opponent's entire hand:\n- Imperial Iron Wall face-up and applying\n- Substitoad on field\n- XX-Saber Gottoms on field\n- X-Saber Urbellum on field\n- Des Frog in GY\n- Fishborg Blaster in GY\n- Poison Draw Frog in GY\n- 2 Thunder Dragon in GY\n- Brionac, Dragon of the Ice Barrier or Treeborn Frog in GY\n- 1 Thunder Dragon in hand\n- Exodius the Ultimate Forbidden Lord in hand\n- 1 unoccupied Monster Card Zone (or 2, if Brionac is banished and Treeborn Frog is in GY)"
  }
 },
 {
@@ -38680,10 +38689,13 @@ window.CAARDS=[
  "edison_com_rulings": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n\n*   The ① Ignition Effect targets a Dragon-Type monster in the Graveyard.\n    - Discarding 1 Dragon-Type monster is a cost. You can target the discarded Dragon.\n    - You CANNOT activate this effect if you have no Dragon-Type monsters in your Graveyard.\n    - This effect will be negated by \"Necrovalley\".\n*   The ② optional \"*When... you can...*\" Trigger Effect can miss the timing.\n    - This effect does not target any cards in the Graveyard. It is not negated by \"Necrovalley\".\n    - If activated, return all available Dragon-Type monsters (including \"Genesis Dragon\") to the Deck.\n    - This effect can activate even if \"Genesis Dragon\" is sent to the Graveyard from the hand / Deck, or while treated as an Equip Spell by \"Relinquished\".",
  "content": "# Genesis Dragon\n\n## Edisonformat.net (Revised, Post-UTW Rulings)\n\nSource: [https://edisonformat.net/card?name=Genesis%20Dragon](https://edisonformat.net/card?name=Genesis%20Dragon)\n\n### Edison-Accurate PSCT\n\n> No Edison-Accurate PSCT available for this card.\n\n### Card Rulings\n\n*   The Ignition Effect targets a Dragon-Type monster in the GY.\n*   Discarding 1 Dragon-Type monster is a cost. You can target the discarded Dragon.\n*   You can't activate this effect if you have no Dragon-Type monsters in your GY.\n*   This effect will be negated by Necrovalley.\n*   The optional When... you can... Trigger Effect can miss the timing.\n*   This effect does not target any cards in the GY. It is not negated by Necrovalley.\n*   If activated, return all available Dragon-Type monsters (including Genesis Dragon) to the Deck.\n*   This effect can activate even if Genesis Dragon is sent to the GY from the hand / Deck, or while treated as an Equip Spell by Relinquished.\n\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> ① Once per turn, you can send 1 Dragon-Type monster from your hand to the Graveyard to add 1 Dragon-Type monster from your Graveyard to your hand. ② When this card is sent from the field to the Graveyard, you can return all Dragon-Type monsters from your Graveyard to your Deck.\n\n### Card Rulings\n\n*   The ① Ignition Effect targets a Dragon-Type monster in the Graveyard.\n    - Discarding 1 Dragon-Type monster is a cost. You can target the discarded Dragon.\n    - You CANNOT activate this effect if you have no Dragon-Type monsters in your Graveyard.\n    - This effect will be negated by \"Necrovalley\".\n*   The ② optional \"*When... you can...*\" Trigger Effect can miss the timing.\n    - This effect does not target any cards in the Graveyard. It is not negated by \"Necrovalley\".\n    - If activated, return all available Dragon-Type monsters (including \"Genesis Dragon\") to the Deck.\n    - This effect can activate even if \"Genesis Dragon\" is sent to the Graveyard from the hand / Deck, or while treated as an Equip Spell by \"Relinquished\".",
  "edison_com_errata": "",
+ "passcode": "31038159",
  "banlist": "unlimited",
  "banlist_limit": 3,
  "page": {
   "en": "Genesis Dragon",
+  "t": "Effect Monster",
+  "d": "2010-03-01",
   "r": "<ul><li>The (1) Ignition Effect targets a Dragon-Type monster in the Graveyard.<ul><li>Discarding 1 Dragon-Type monster is a cost. You can target the discarded Dragon.</li><li>You CANNOT activate this effect if you have no Dragon-Type monsters in your Graveyard.</li><li>This effect will be negated by \"Necrovalley\".</li></ul></li><li>The (2) optional \"<em>When... you can...</em>\" Trigger Effect can miss the timing.<ul><li>This effect does not target any cards in the Graveyard. It is not negated by \"Necrovalley\".</li><li>If activated, return all available Dragon-Type monsters (including \"Genesis Dragon\") to the Deck.</li><li>This effect can activate even if \"Genesis Dragon\" is sent to the Graveyard from the hand / Deck, or while treated as an Equip Spell by \"Relinquished\".</li></ul></li></ul>",
   "ct": "(1) Once per turn, you can send 1 Dragon-Type monster from your hand to the Graveyard to add 1 Dragon-Type monster from your Graveyard to your hand. (2) When this card is sent from the field to the Graveyard, you can return all Dragon-Type monsters from your Graveyard to your Deck.",
   "pg": "individual-rulings-f-h",
@@ -38785,7 +38797,8 @@ window.CAARDS=[
   "en": "Get Your Game On!",
   "t": "Im Format nicht erlaubt",
   "b": 3,
-  "ct": "You can only play this card if you were present at the 2007 Yu-Gi-Oh! TRADING CARD GAME World Championship. The ATK of all your \"Elemental Hero\" and \"Neo-Spacian\" monsters on the field is doubled."
+  "ct": "You can only play this card if you were present at the 2007 Yu-Gi-Oh! TRADING CARD GAME World Championship. The ATK of all your \"Elemental Hero\" and \"Neo-Spacian\" monsters on the field is doubled.",
+  "d": "2007-07-28"
  }
 },
 {
@@ -50992,7 +51005,8 @@ window.CAARDS=[
   "en": "King of Destruction - Xexex",
   "t": "Im Format nicht erlaubt",
   "b": 3,
-  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Fiend monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match."
+  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Fiend monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+  "d": "2005-08-07"
  }
 },
 {
@@ -59394,7 +59408,8 @@ window.CAARDS=[
   "en": "Meteo the Matchless",
   "t": "Im Format nicht erlaubt",
   "b": 3,
-  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by offering 3 Beast-Warrior monsters on your side of the field as Tributes. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match."
+  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by offering 3 Beast-Warrior monsters on your side of the field as Tributes. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+  "d": "2004-07-25"
  }
 },
 {
@@ -60515,7 +60530,7 @@ window.CAARDS=[
 },
 {
  "id": "mirage-of-nightmare",
- "name": "Mirage Of Nightmare",
+ "name": "Mirage of Nightmare",
  "path": "m/mirage-of-nightmare.md",
  "intro": "",
  "edison_net": "",
@@ -60524,7 +60539,7 @@ window.CAARDS=[
  "edison_com": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   If, after drawing during your opponent’s Standby Phase, your \"Mirage of Nightmare\" is destroyed before you have to discard, then you do not need to discard for its effect.\n*   You may activate \"Mystical Space Typhoon\" during your Draw Phase to destroy \"Mirage of Nightmare\" before you have to discard during your Standby Phase. If your Draw Phase was skipped for some reason, you can still activate \"Mystical Space Typhoon\" to destroy \"Mirage of Nightmare\" before activating the effect of \"Mirage of Nightmare\" that will force you to discard. (You can activate any number of effects during your own Standby Phase in any order you wish, as long as required effects are dealt with by the time you leave the Standby Phase and enter your Main Phase 1.)\n*   When the turn player controls \"Mirage of Nightmare\" and \"Imperial Order\":\n*   If you draw for \"Mirage of Nightmare\" during your opponent’s Standby Phase, and then activate \"Imperial Order\" after that, during your Standby Phase you will have 2 mandatory effects: discarding for \"Mirage of Nightmare\" and paying 700 Life Points for \"Imperial Order\" or else destroying it. In this case, you choose which effect to resolve first, and you can choose to resolve \"Mirage of Nightmare\" first, even though its effect will be negated by \"Imperial Order\". So you activate its effect, and do not discard. Then you can choose not to pay 700 Life Points to keep \"Imperial Order\", and \"Imperial Order\" will be destroyed. Then you can enter Main Phase 1, and you did not have to discard for \"Mirage of Nightmare\" (because its effect was negated at the time you chose to resolve it).\n*   When the turn player controls \"Imperial Order\" and the opponent controls \"Mirage of Nightmare\":\n*   If the opponent controls \"Mirage of Nightmare\" going into the turn player’s Standby Phase, and the turn player already controls a face-up \"Imperial Order\", then there are 2 mandatory effects that must be resolved: the turn player must pay 700 Life Points or destroy \"Imperial Order\", and the opponent must draw cards for \"Mirage of Nightmare\". The turn player has priority to resolve an effect first. If the turn player passes, priority goes to the opponent. If the opponent also passes, then the turn player must resolve an effect, and must pay for \"Imperial Order\" or it is destroyed. If he does not pay, and \"Imperial Order\" is destroyed, then the opponent can draw for \"Mirage of Nightmare\".\n*   The same procedure is used if both players control \"Mirage of Nightmare\". Generally, the turn player will first discard for \"Mirage of Nightmare\", then the opponent will draw for their \"Mirage of Nightmare\".\n*   If you discard \"Sinister Serpent\" during your Standby Phase for the effect of \"Mirage of Nightmare\", you may add \"Sinister Serpent\" back to your hand during that same Standby Phase.\n*   If you have multiple copies of \"Mirage of Nightmare\", you don’t draw for more than 1 because you have 4 cards in your hand from using the effect of only 1 of them; nor do you have to discard for the second copy because you didn’t draw any cards using its effect. If you draw so that you have 4 cards using 1 \"Mirage of Nightmare\", and some effect causes you to discard during that same Standby Phase, you may then activate the other \"Mirage of Nightmare\" to draw back up to 4; in this case you discard separately for each \"Mirage of Nightmare\" because you drew with both, and if 1 of them is destroyed you do not have to discard for its effect, only for the effect of the \"Mirage of Nightmare\" that was not destroyed.\n*   If you have 4 or more cards in your hand during your opponent’s Standby Phase, do not draw, and do not discard during your next Standby Phase (the effect of \"Mirage of Nightmare\" is not applied).\n*   If your Standby Phase is skipped because of \"Solomon’s Lawbook\", etc., do not discard for \"Mirage of Nightmare\".\n*   Drawing for \"Mirage of Nightmare\" is considered 1 draw no matter how many cards are drawn, so you only gain 500 Life Points if you have \"Solemn Wishes\".\n*   If you draw 3 cards for \"Mirage of Nightmare\", but only have 2 cards in your hand during your next Standby Phase, discard your entire hand (2 cards).",
  "edison_com_text": "> No card text found for this card.",
  "edison_com_rulings": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n\n*   If, after drawing during your opponent’s Standby Phase, your \"Mirage of Nightmare\" is destroyed before you have to discard, then you do not need to discard for its effect.\n*   You may activate \"Mystical Space Typhoon\" during your Draw Phase to destroy \"Mirage of Nightmare\" before you have to discard during your Standby Phase. If your Draw Phase was skipped for some reason, you can still activate \"Mystical Space Typhoon\" to destroy \"Mirage of Nightmare\" before activating the effect of \"Mirage of Nightmare\" that will force you to discard. (You can activate any number of effects during your own Standby Phase in any order you wish, as long as required effects are dealt with by the time you leave the Standby Phase and enter your Main Phase 1.)\n*   When the turn player controls \"Mirage of Nightmare\" and \"Imperial Order\":\n*   If you draw for \"Mirage of Nightmare\" during your opponent’s Standby Phase, and then activate \"Imperial Order\" after that, during your Standby Phase you will have 2 mandatory effects: discarding for \"Mirage of Nightmare\" and paying 700 Life Points for \"Imperial Order\" or else destroying it. In this case, you choose which effect to resolve first, and you can choose to resolve \"Mirage of Nightmare\" first, even though its effect will be negated by \"Imperial Order\". So you activate its effect, and do not discard. Then you can choose not to pay 700 Life Points to keep \"Imperial Order\", and \"Imperial Order\" will be destroyed. Then you can enter Main Phase 1, and you did not have to discard for \"Mirage of Nightmare\" (because its effect was negated at the time you chose to resolve it).\n*   When the turn player controls \"Imperial Order\" and the opponent controls \"Mirage of Nightmare\":\n*   If the opponent controls \"Mirage of Nightmare\" going into the turn player’s Standby Phase, and the turn player already controls a face-up \"Imperial Order\", then there are 2 mandatory effects that must be resolved: the turn player must pay 700 Life Points or destroy \"Imperial Order\", and the opponent must draw cards for \"Mirage of Nightmare\". The turn player has priority to resolve an effect first. If the turn player passes, priority goes to the opponent. If the opponent also passes, then the turn player must resolve an effect, and must pay for \"Imperial Order\" or it is destroyed. If he does not pay, and \"Imperial Order\" is destroyed, then the opponent can draw for \"Mirage of Nightmare\".\n*   The same procedure is used if both players control \"Mirage of Nightmare\". Generally, the turn player will first discard for \"Mirage of Nightmare\", then the opponent will draw for their \"Mirage of Nightmare\".\n*   If you discard \"Sinister Serpent\" during your Standby Phase for the effect of \"Mirage of Nightmare\", you may add \"Sinister Serpent\" back to your hand during that same Standby Phase.\n*   If you have multiple copies of \"Mirage of Nightmare\", you don’t draw for more than 1 because you have 4 cards in your hand from using the effect of only 1 of them; nor do you have to discard for the second copy because you didn’t draw any cards using its effect. If you draw so that you have 4 cards using 1 \"Mirage of Nightmare\", and some effect causes you to discard during that same Standby Phase, you may then activate the other \"Mirage of Nightmare\" to draw back up to 4; in this case you discard separately for each \"Mirage of Nightmare\" because you drew with both, and if 1 of them is destroyed you do not have to discard for its effect, only for the effect of the \"Mirage of Nightmare\" that was not destroyed.\n*   If you have 4 or more cards in your hand during your opponent’s Standby Phase, do not draw, and do not discard during your next Standby Phase (the effect of \"Mirage of Nightmare\" is not applied).\n*   If your Standby Phase is skipped because of \"Solomon’s Lawbook\", etc., do not discard for \"Mirage of Nightmare\".\n*   Drawing for \"Mirage of Nightmare\" is considered 1 draw no matter how many cards are drawn, so you only gain 500 Life Points if you have \"Solemn Wishes\".\n*   If you draw 3 cards for \"Mirage of Nightmare\", but only have 2 cards in your hand during your next Standby Phase, discard your entire hand (2 cards).",
- "content": "# Mirage Of Nightmare\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   If, after drawing during your opponent’s Standby Phase, your \"Mirage of Nightmare\" is destroyed before you have to discard, then you do not need to discard for its effect.\n*   You may activate \"Mystical Space Typhoon\" during your Draw Phase to destroy \"Mirage of Nightmare\" before you have to discard during your Standby Phase. If your Draw Phase was skipped for some reason, you can still activate \"Mystical Space Typhoon\" to destroy \"Mirage of Nightmare\" before activating the effect of \"Mirage of Nightmare\" that will force you to discard. (You can activate any number of effects during your own Standby Phase in any order you wish, as long as required effects are dealt with by the time you leave the Standby Phase and enter your Main Phase 1.)\n*   When the turn player controls \"Mirage of Nightmare\" and \"Imperial Order\":\n*   If you draw for \"Mirage of Nightmare\" during your opponent’s Standby Phase, and then activate \"Imperial Order\" after that, during your Standby Phase you will have 2 mandatory effects: discarding for \"Mirage of Nightmare\" and paying 700 Life Points for \"Imperial Order\" or else destroying it. In this case, you choose which effect to resolve first, and you can choose to resolve \"Mirage of Nightmare\" first, even though its effect will be negated by \"Imperial Order\". So you activate its effect, and do not discard. Then you can choose not to pay 700 Life Points to keep \"Imperial Order\", and \"Imperial Order\" will be destroyed. Then you can enter Main Phase 1, and you did not have to discard for \"Mirage of Nightmare\" (because its effect was negated at the time you chose to resolve it).\n*   When the turn player controls \"Imperial Order\" and the opponent controls \"Mirage of Nightmare\":\n*   If the opponent controls \"Mirage of Nightmare\" going into the turn player’s Standby Phase, and the turn player already controls a face-up \"Imperial Order\", then there are 2 mandatory effects that must be resolved: the turn player must pay 700 Life Points or destroy \"Imperial Order\", and the opponent must draw cards for \"Mirage of Nightmare\". The turn player has priority to resolve an effect first. If the turn player passes, priority goes to the opponent. If the opponent also passes, then the turn player must resolve an effect, and must pay for \"Imperial Order\" or it is destroyed. If he does not pay, and \"Imperial Order\" is destroyed, then the opponent can draw for \"Mirage of Nightmare\".\n*   The same procedure is used if both players control \"Mirage of Nightmare\". Generally, the turn player will first discard for \"Mirage of Nightmare\", then the opponent will draw for their \"Mirage of Nightmare\".\n*   If you discard \"Sinister Serpent\" during your Standby Phase for the effect of \"Mirage of Nightmare\", you may add \"Sinister Serpent\" back to your hand during that same Standby Phase.\n*   If you have multiple copies of \"Mirage of Nightmare\", you don’t draw for more than 1 because you have 4 cards in your hand from using the effect of only 1 of them; nor do you have to discard for the second copy because you didn’t draw any cards using its effect. If you draw so that you have 4 cards using 1 \"Mirage of Nightmare\", and some effect causes you to discard during that same Standby Phase, you may then activate the other \"Mirage of Nightmare\" to draw back up to 4; in this case you discard separately for each \"Mirage of Nightmare\" because you drew with both, and if 1 of them is destroyed you do not have to discard for its effect, only for the effect of the \"Mirage of Nightmare\" that was not destroyed.\n*   If you have 4 or more cards in your hand during your opponent’s Standby Phase, do not draw, and do not discard during your next Standby Phase (the effect of \"Mirage of Nightmare\" is not applied).\n*   If your Standby Phase is skipped because of \"Solomon’s Lawbook\", etc., do not discard for \"Mirage of Nightmare\".\n*   Drawing for \"Mirage of Nightmare\" is considered 1 draw no matter how many cards are drawn, so you only gain 500 Life Points if you have \"Solemn Wishes\".\n*   If you draw 3 cards for \"Mirage of Nightmare\", but only have 2 cards in your hand during your next Standby Phase, discard your entire hand (2 cards).",
+ "content": "# Mirage of Nightmare\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   If, after drawing during your opponent’s Standby Phase, your \"Mirage of Nightmare\" is destroyed before you have to discard, then you do not need to discard for its effect.\n*   You may activate \"Mystical Space Typhoon\" during your Draw Phase to destroy \"Mirage of Nightmare\" before you have to discard during your Standby Phase. If your Draw Phase was skipped for some reason, you can still activate \"Mystical Space Typhoon\" to destroy \"Mirage of Nightmare\" before activating the effect of \"Mirage of Nightmare\" that will force you to discard. (You can activate any number of effects during your own Standby Phase in any order you wish, as long as required effects are dealt with by the time you leave the Standby Phase and enter your Main Phase 1.)\n*   When the turn player controls \"Mirage of Nightmare\" and \"Imperial Order\":\n*   If you draw for \"Mirage of Nightmare\" during your opponent’s Standby Phase, and then activate \"Imperial Order\" after that, during your Standby Phase you will have 2 mandatory effects: discarding for \"Mirage of Nightmare\" and paying 700 Life Points for \"Imperial Order\" or else destroying it. In this case, you choose which effect to resolve first, and you can choose to resolve \"Mirage of Nightmare\" first, even though its effect will be negated by \"Imperial Order\". So you activate its effect, and do not discard. Then you can choose not to pay 700 Life Points to keep \"Imperial Order\", and \"Imperial Order\" will be destroyed. Then you can enter Main Phase 1, and you did not have to discard for \"Mirage of Nightmare\" (because its effect was negated at the time you chose to resolve it).\n*   When the turn player controls \"Imperial Order\" and the opponent controls \"Mirage of Nightmare\":\n*   If the opponent controls \"Mirage of Nightmare\" going into the turn player’s Standby Phase, and the turn player already controls a face-up \"Imperial Order\", then there are 2 mandatory effects that must be resolved: the turn player must pay 700 Life Points or destroy \"Imperial Order\", and the opponent must draw cards for \"Mirage of Nightmare\". The turn player has priority to resolve an effect first. If the turn player passes, priority goes to the opponent. If the opponent also passes, then the turn player must resolve an effect, and must pay for \"Imperial Order\" or it is destroyed. If he does not pay, and \"Imperial Order\" is destroyed, then the opponent can draw for \"Mirage of Nightmare\".\n*   The same procedure is used if both players control \"Mirage of Nightmare\". Generally, the turn player will first discard for \"Mirage of Nightmare\", then the opponent will draw for their \"Mirage of Nightmare\".\n*   If you discard \"Sinister Serpent\" during your Standby Phase for the effect of \"Mirage of Nightmare\", you may add \"Sinister Serpent\" back to your hand during that same Standby Phase.\n*   If you have multiple copies of \"Mirage of Nightmare\", you don’t draw for more than 1 because you have 4 cards in your hand from using the effect of only 1 of them; nor do you have to discard for the second copy because you didn’t draw any cards using its effect. If you draw so that you have 4 cards using 1 \"Mirage of Nightmare\", and some effect causes you to discard during that same Standby Phase, you may then activate the other \"Mirage of Nightmare\" to draw back up to 4; in this case you discard separately for each \"Mirage of Nightmare\" because you drew with both, and if 1 of them is destroyed you do not have to discard for its effect, only for the effect of the \"Mirage of Nightmare\" that was not destroyed.\n*   If you have 4 or more cards in your hand during your opponent’s Standby Phase, do not draw, and do not discard during your next Standby Phase (the effect of \"Mirage of Nightmare\" is not applied).\n*   If your Standby Phase is skipped because of \"Solomon’s Lawbook\", etc., do not discard for \"Mirage of Nightmare\".\n*   Drawing for \"Mirage of Nightmare\" is considered 1 draw no matter how many cards are drawn, so you only gain 500 Life Points if you have \"Solemn Wishes\".\n*   If you draw 3 cards for \"Mirage of Nightmare\", but only have 2 cards in your hand during your next Standby Phase, discard your entire hand (2 cards).",
  "edison_com_errata": "",
  "passcode": "41482598",
  "banlist": "forbidden",
@@ -71269,7 +71284,8 @@ window.CAARDS=[
   "en": "Queen of Fate - Eternia",
   "t": "Im Format nicht erlaubt",
   "b": 3,
-  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Fairy monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match."
+  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Fairy monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+  "d": "2005-08-07"
  }
 },
 {
@@ -74843,7 +74859,7 @@ window.CAARDS=[
 },
 {
  "id": "ring-of-destruction",
- "name": "Ring Of Destruction",
+ "name": "Ring of Destruction",
  "path": "r/ring-of-destruction.md",
  "intro": "",
  "edison_net": "",
@@ -74852,7 +74868,7 @@ window.CAARDS=[
  "edison_com": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   You cannot activate \"Ring of Destruction\" during the Damage Step.\n*   \"Ring of Destruction\" inflicts damage based on the current (total) ATK value, NOT the original ATK.\n*   This card targets a monster.\n*   If you chain \"Ring of Destruction\" to \"Magic Cylinder\", \"Magic Cylinder\"’s effect disappears because the monster is no longer there (so \"Magic Cylinder\" inflicts no damage).\n*   If a player Tributes \"Witch of the Black Forest\" for \"Summoned Skull\", you can chain \"Ring of Destruction\" to the effect of \"Witch of the Black Forest\", in order to destroy \"Summoned Skull\". If this reduces the player’s Life Points to zero, then they cannot use \"Witch of the Black Forest\"’s effect (to retrieve a 5th Exodia piece, for example).",
  "edison_com_text": "> No card text found for this card.",
  "edison_com_rulings": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n\n*   You cannot activate \"Ring of Destruction\" during the Damage Step.\n*   \"Ring of Destruction\" inflicts damage based on the current (total) ATK value, NOT the original ATK.\n*   This card targets a monster.\n*   If you chain \"Ring of Destruction\" to \"Magic Cylinder\", \"Magic Cylinder\"’s effect disappears because the monster is no longer there (so \"Magic Cylinder\" inflicts no damage).\n*   If a player Tributes \"Witch of the Black Forest\" for \"Summoned Skull\", you can chain \"Ring of Destruction\" to the effect of \"Witch of the Black Forest\", in order to destroy \"Summoned Skull\". If this reduces the player’s Life Points to zero, then they cannot use \"Witch of the Black Forest\"’s effect (to retrieve a 5th Exodia piece, for example).",
- "content": "# Ring Of Destruction\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   You cannot activate \"Ring of Destruction\" during the Damage Step.\n*   \"Ring of Destruction\" inflicts damage based on the current (total) ATK value, NOT the original ATK.\n*   This card targets a monster.\n*   If you chain \"Ring of Destruction\" to \"Magic Cylinder\", \"Magic Cylinder\"’s effect disappears because the monster is no longer there (so \"Magic Cylinder\" inflicts no damage).\n*   If a player Tributes \"Witch of the Black Forest\" for \"Summoned Skull\", you can chain \"Ring of Destruction\" to the effect of \"Witch of the Black Forest\", in order to destroy \"Summoned Skull\". If this reduces the player’s Life Points to zero, then they cannot use \"Witch of the Black Forest\"’s effect (to retrieve a 5th Exodia piece, for example).",
+ "content": "# Ring of Destruction\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> No card text found for this card.\n\n### Card Rulings\n\n*   You cannot activate \"Ring of Destruction\" during the Damage Step.\n*   \"Ring of Destruction\" inflicts damage based on the current (total) ATK value, NOT the original ATK.\n*   This card targets a monster.\n*   If you chain \"Ring of Destruction\" to \"Magic Cylinder\", \"Magic Cylinder\"’s effect disappears because the monster is no longer there (so \"Magic Cylinder\" inflicts no damage).\n*   If a player Tributes \"Witch of the Black Forest\" for \"Summoned Skull\", you can chain \"Ring of Destruction\" to the effect of \"Witch of the Black Forest\", in order to destroy \"Summoned Skull\". If this reduces the player’s Life Points to zero, then they cannot use \"Witch of the Black Forest\"’s effect (to retrieve a 5th Exodia piece, for example).",
  "edison_com_errata": "",
  "passcode": "83555666",
  "banlist": "forbidden",
@@ -88500,7 +88516,8 @@ window.CAARDS=[
   "en": "Testament of the Arcane Lords",
   "t": "Im Format nicht erlaubt",
   "b": 3,
-  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Spellcaster monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match."
+  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Spellcaster monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+  "d": "2006-07-02"
  }
 },
 {
@@ -91449,10 +91466,13 @@ window.CAARDS=[
  "edison_com_rulings": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n\n*   The ① Continuous Effect applies while this card is face-up on the field.\n    - Cards / Effects that add a card(s) from Deck to hand (ex: \"Terraforming\", \"Elemental Hero Stratos\") cannot activate. Mandatory effects (like \"Sangan\" still activate, starting a chain).\n    - Cards can still be send from the Deck to the Graveyard (by \"Foolish Burial\") or removed from play (by \"Gold Sarcophagus\"). The card removed by \"Gold Sarcophagus\" will be added to the hand.\n    - VS. \"Magical Merchant\": the mandatory FLIP Effect activates, but the excavated Spell / Trap Card is sent to the Graveyard instead of being added to your hand.\n*   The ② Quick Effect activates & resolves on the field.\n    - This effect activates in the Summon negation timing (like \"Black Horn of Heaven\").\n    - Sending \"Thunder King Rai-Oh\" to the Graveyard is a cost. This is not a Tribute. You cannot activate this effect while \"Macro Cosmos\" is active.\n    - This effect cannot negate a Card Effect (ex: \"Debris Dragon\") that Special Summons a monster(s).",
  "content": "# Thunder King Rai-Oh\n\n## Edisonformat.net (Revised, Post-UTW Rulings)\n\nSource: [https://edisonformat.net/card?name=Thunder%20King%20Rai-Oh](https://edisonformat.net/card?name=Thunder%20King%20Rai-Oh)\n\n### Edison-Accurate PSCT\n\n> ① Neither player can add cards from their Deck to their hand except by drawing them.\n> ② When your opponent would Special Summon a monster (Quick effect):\n> You can send this face-up card to the GY; negate the Summon, and if you do, destroy it.\n\n### Card Rulings\n\n*   The ② effect can only negate the Summon of a monster while there is no ongoing chain.\n(It can negate a Synchro Summon, or the Special Summon of Cyber Dragon by its own procedure.\nIt can't negate the Summon of a monster being Summoned by a card effect, such as by “Call of the Haunted”.\nIt can't negate the Summon of a monster being Summoned by a lingering effect, like “Future Fusion”).\n\n\n## Edisonformat.com (Historical, Pre-UTW Rulings)\n\nSource: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n### Card Text\n\n> ① Neither player can add cards from their Deck to their hand except by drawing them. ② You can send this face-up card to the Graveyard to negate the Special Summon of 1 of your opponent monsters, and destroy it.\n\n### Card Rulings\n\n*   The ① Continuous Effect applies while this card is face-up on the field.\n    - Cards / Effects that add a card(s) from Deck to hand (ex: \"Terraforming\", \"Elemental Hero Stratos\") cannot activate. Mandatory effects (like \"Sangan\" still activate, starting a chain).\n    - Cards can still be send from the Deck to the Graveyard (by \"Foolish Burial\") or removed from play (by \"Gold Sarcophagus\"). The card removed by \"Gold Sarcophagus\" will be added to the hand.\n    - VS. \"Magical Merchant\": the mandatory FLIP Effect activates, but the excavated Spell / Trap Card is sent to the Graveyard instead of being added to your hand.\n*   The ② Quick Effect activates & resolves on the field.\n    - This effect activates in the Summon negation timing (like \"Black Horn of Heaven\").\n    - Sending \"Thunder King Rai-Oh\" to the Graveyard is a cost. This is not a Tribute. You cannot activate this effect while \"Macro Cosmos\" is active.\n    - This effect cannot negate a Card Effect (ex: \"Debris Dragon\") that Special Summons a monster(s).",
  "edison_com_errata": "",
+ "passcode": "71564252",
  "banlist": "unlimited",
  "banlist_limit": 3,
  "page": {
   "en": "Thunder King Rai-Oh",
+  "t": "Effect Monster",
+  "d": "2008-11-04",
   "r": "<ul><li>The (1) Continuous Effect applies while this card is face-up on the field.<ul><li>Cards / Effects that add a card(s) from Deck to hand (ex: \"Terraforming\", \"Elemental Hero Stratos\") cannot activate. Mandatory effects (like \"Sangan\" still activate, starting a chain).</li><li>Cards can still be send from the Deck to the Graveyard (by \"Foolish Burial\") or removed from play (by \"Gold Sarcophagus\"). The card removed by \"Gold Sarcophagus\" will be added to the hand.</li><li>VS. \"Magical Merchant\": the mandatory FLIP Effect activates, but the excavated Spell / Trap Card is sent to the Graveyard instead of being added to your hand.</li></ul></li><li>The (2) Quick Effect activates &amp; resolves on the field.<ul><li>This effect activates in the Summon negation timing (like \"Black Horn of Heaven\").</li><li>Sending \"Thunder King Rai-Oh\" to the Graveyard is a cost. This is not a Tribute. You cannot activate this effect while \"Macro Cosmos\" is active.</li><li>This effect cannot negate a Card Effect (ex: \"Debris Dragon\") that Special Summons a monster(s).</li></ul></li></ul>",
   "ct": "(1) Neither player can add cards from their Deck to their hand except by drawing them. (2) You can send this face-up card to the Graveyard to negate the Special Summon of 1 of your opponent monsters, and destroy it.",
   "pg": "individual-card-rulings-s-t",
@@ -94810,7 +94830,8 @@ window.CAARDS=[
   "en": "Ulevo",
   "t": "Im Format nicht erlaubt",
   "b": 3,
-  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by offering 3 Winged Beast monsters on your side of the field as Tributes. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match."
+  "ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by offering 3 Winged Beast monsters on your side of the field as Tributes. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+  "d": "2004-07-25"
  }
 },
 {
@@ -101212,120 +101233,6 @@ window.CAARDS=[
  "edison_com_errata": ""
 },
 {
- "id": "after-genocide",
- "name": "After Genocide",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "> This card can only be activated during Main Phase 1. All monsters on both sides of the field that have been involved in damage calculation are destroyed during the End Step of the turn.",
- "edison_com_rulings": "Source: [https://www.edisonformat.com/rulings](https://www.edisonformat.com/rulings)\n\n\n*   This card's title has been changed to \"After the Struggle\". If you have a card titled \"After Genocide\" its name is treated as \"After the Struggle\".\n\n*   Even if the Battle Damage is reduced to 0 by the effect of \"Waboku\", \"Kuriboh\", \"Sanga of the Thunder\", etc., both the attacking and defending monster are still destroyed during the End Step by this card’s effect.\n*   If you activate \"After the Struggle\", even a monster that performs a direct attack will be destroyed by this card’s effect during the End Step.\n\n*   Note that \"After the Struggle\" will destroy monsters during the End Step, not the End Phase.",
- "content": "",
- "edison_com_errata": "",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "After Genocide",
-  "r": "<ul><li>This card's title has been changed to \"After the Struggle\". If you have a card titled \"After Genocide\" its name is treated as \"After the Struggle\".</li></ul><ul><li>Even if the Battle Damage is reduced to 0 by the effect of \"Waboku\", \"Kuriboh\", \"Sanga of the Thunder\", etc., both the attacking and defending monster are still destroyed during the End Step by this card’s effect.</li><li>If you activate \"After the Struggle\", even a monster that performs a direct attack will be destroyed by this card’s effect during the End Step.</li></ul><ul><li>Note that \"After the Struggle\" will destroy monsters during the End Step, not the End Phase.</li></ul>",
-  "ct": "This card can only be activated during Main Phase 1. All monsters on both sides of the field that have been involved in damage calculation are destroyed during the End Step of the turn.",
-  "pg": "individual-rulings-a-c"
- }
-},
-{
- "id": "ally-of-justice-light-gazer",
- "name": "Ally of Justice Light Gazer",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "19204398",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Ally of Justice Light Gazer",
-  "t": "Synchro Monster",
-  "d": "2010-01-29",
-  "ct": "1 Tuner + 1 or more non-Tuner monsters\nThis card gains 200 ATK for each LIGHT monster in your opponent's Graveyard."
- }
-},
-{
- "id": "ally-of-justice-thousand-arms",
- "name": "Ally of Justice Thousand Arms",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "85876417",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Ally of Justice Thousand Arms",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "This card can attack all face-up LIGHT monsters your opponent controls once each. If this card battles a non-LIGHT monster, destroy this card before damage calculation."
- }
-},
-{
- "id": "ally-of-justice-unknown-crusher",
- "name": "Ally of Justice Unknown Crusher",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "22371016",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Ally of Justice Unknown Crusher",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "When this card battles a LIGHT monster, remove that monster from play after damage calculation."
- }
-},
-{
- "id": "ally-salvo",
- "name": "Ally Salvo",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "59482302",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Ally Salvo",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "When this card is destroyed by battle with a LIGHT monster and sent to the Graveyard, select 2 cards on the field and destroy them."
- }
-},
-{
  "id": "confiscation",
  "name": "Confiscation",
  "path": "",
@@ -101475,190 +101382,6 @@ window.CAARDS=[
  }
 },
 {
- "id": "flamvell-archer",
- "name": "Flamvell Archer",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "54326448",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Flamvell Archer",
-  "t": "Tuner Monster",
-  "d": "2010-01-29",
-  "ct": "Once per turn, you can Tribute 1 face-up Pyro-Type monster you control to have all \"Flamvell\" monsters on the field gain 800 ATK until the End Phase."
- }
-},
-{
- "id": "flamvell-fiend",
- "name": "Flamvell Fiend",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "91711547",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Flamvell Fiend",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "When this card inflicts Battle Damage to your opponent, inflict 200 damage to your opponent for each Pyro-Type monster in your Graveyard."
- }
-},
-{
- "id": "flamvell-poun",
- "name": "Flamvell Poun",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "28332833",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Flamvell Poun",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "When this card is destroyed by battle and sent to the Graveyard: You can add 1 monster with 200 DEF from your Deck to your hand."
- }
-},
-{
- "id": "genex-controller",
- "name": "Genex Controller",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "68505803",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Genex Controller",
-  "t": "Normal Tuner Monster",
-  "d": "2010-01-29",
-  "ct": "As a master of all powers and elements, this is one of the few Genex monsters that can communicate with its companions."
- }
-},
-{
- "id": "genex-power-planner",
- "name": "Genex Power Planner",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "30399511",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Genex Power Planner",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "When this card is Normal Summoned, you can add 1 Level 3 \"Genex\" Effect Monster from your Deck to your hand."
- }
-},
-{
- "id": "genex-searcher",
- "name": "Genex Searcher",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "67483216",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Genex Searcher",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "When this card is destroyed by battle and sent to the Graveyard, you can Special Summon 1 \"Genex\" monster with 1500 or less ATK from your Deck in face-up Attack Position."
- }
-},
-{
- "id": "genex-undine",
- "name": "Genex Undine",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "04904812",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Genex Undine",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "When this card is Normal Summoned: You can send 1 WATER monster from your Deck to the Graveyard; add 1 \"Genex Controller\" from your Deck to your hand."
- }
-},
-{
- "id": "genex-worker",
- "name": "Genex Worker",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "93882364",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Genex Worker",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "You can Tribute this card to Special Summon 1 \"Genex\" monster from your hand."
- }
-},
-{
  "id": "harpie-s-feather-duster",
  "name": "Harpie's Feather Duster",
  "path": "",
@@ -101684,29 +101407,6 @@ window.CAARDS=[
  }
 },
 {
- "id": "hydro-genex",
- "name": "Hydro Genex",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "47421985",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Hydro Genex",
-  "t": "Synchro Monster",
-  "d": "2010-01-29",
-  "ct": "\"Genex Controller\" + 1 or more non-Tuner WATER monsters\nWhen this card destroys an opponent's monster by battle and sends it to the Graveyard, gain Life Points equal to the ATK of the destroyed monster."
- }
-},
-{
  "id": "magician-of-faith",
  "name": "Magician of Faith",
  "path": "",
@@ -101729,75 +101429,6 @@ window.CAARDS=[
   "np": "No Edison-Accurate PSCT available for this card.",
   "b": 0,
   "ct": "FLIP: Target 1 Spell in your GY; add that target to your hand."
- }
-},
-{
- "id": "mist-condor",
- "name": "Mist Condor",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "65549080",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Mist Condor",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "You can Special Summon this card from your hand by returning 1 face-up \"Mist Valley\" monster you control to the hand. If you do, this card's ATK becomes 1700."
- }
-},
-{
- "id": "mist-valley-watcher",
- "name": "Mist Valley Watcher",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "29054481",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Mist Valley Watcher",
-  "t": "Normal Monster",
-  "d": "2010-01-29",
-  "ct": "Descendant of a family that has served as Mist Valley watchman over the generations. Never missed a single thing that happened in the valley, no matter how minute."
- }
-},
-{
- "id": "mist-valley-windmaster",
- "name": "Mist Valley Windmaster",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "92933195",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Mist Valley Windmaster",
-  "t": "Tuner Monster",
-  "d": "2010-01-29",
-  "ct": "Once per turn, if both players have 5 or more cards in their hand, you can activate this effect to make both players send cards from their hand to the Graveyard until they have 4 cards."
  }
 },
 {
@@ -101830,29 +101461,6 @@ window.CAARDS=[
    ]
   ],
   "yu": "https://ygoretroformat.com/rulings/monster-reborn/"
- }
-},
-{
- "id": "numbing-grub-in-the-ice-barrier",
- "name": "Numbing Grub in the Ice Barrier",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "92065772",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Numbing Grub in the Ice Barrier",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "When this card is Normal Summoned, select 1 unused Main Monster Zone. While this card is face-up on the field, that selected Main Monster Zone cannot be used."
  }
 },
 {
@@ -101930,29 +101538,6 @@ window.CAARDS=[
  }
 },
 {
- "id": "reese-the-ice-mistress",
- "name": "Reese the Ice Mistress",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "30276969",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Reese the Ice Mistress",
-  "t": "Tuner Monster",
-  "d": "2010-01-29",
-  "ct": "This card cannot be destroyed by battle with a Level 4 or higher monster."
- }
-},
-{
  "id": "restructer-revolution",
  "name": "Restructer Revolution",
  "path": "",
@@ -101974,29 +101559,6 @@ window.CAARDS=[
   "d": "2005-06-01",
   "np": "No Edison-Accurate PSCT available for this card.",
   "ct": "Inflict 200 points of damage to your opponent's LP for each card in your opponent's hand."
- }
-},
-{
- "id": "royal-knight-of-the-ice-barrier",
- "name": "Royal Knight of the Ice Barrier",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "66661678",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Royal Knight of the Ice Barrier",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "When this card is Tribute Summoned, Special Summon 1 \"Ice Coffin Token\" (Aqua-Type/WATER/Level 1/ATK 1000/DEF 0) in Attack Position to your opponent's side of the field. This Token cannot be Tributed for a Tribute Summon."
  }
 },
 {
@@ -102098,40 +101660,6 @@ window.CAARDS=[
  }
 },
 {
- "id": "vice-dragon",
- "name": "Vice Dragon",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "54343893",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Vice Dragon",
-  "t": "Effect Monster",
-  "d": "2009-06-23",
-  "y": [
-   [
-    "Halving the ATK and DEF of \"Vice Dragon\" happens as part of the inherent Special Summon. When \"Vice Dragon\" successfully Special Summoned with its own effect, its ATK will be 1000 and its DEF will be 1200.",
-    ""
-   ],
-   [
-    "You cannot Special Summon \"Vice Dragon\" while \"Testudo erat Numen\" is on the field.",
-    ""
-   ]
-  ],
-  "yu": "https://ygoretroformat.com/rulings/vice-dragon/",
-  "ct": "If your opponent controls a monster and you control no monsters, you can Special Summon this card (from your hand), but its original ATK and DEF become halved."
- }
-},
-{
  "id": "victory-dragon",
  "name": "Victory Dragon",
  "path": "",
@@ -102154,213 +101682,6 @@ window.CAARDS=[
   "np": "No Edison-Accurate PSCT available for this card.",
   "b": 0,
   "ct": "This card Cannot be Special Summoned. To Tribute Summon this card, you must Tribute 3 Dragon monsters. If this card attacks your opponent directly and reduces their LP to 0, you win the Match."
- }
-},
-{
- "id": "worm-falco",
- "name": "Worm Falco",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "58760121",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Worm Falco",
-  "t": "Flip Effect Monster",
-  "d": "2010-01-29",
-  "ct": "FLIP: Change all face-up Reptile-Type \"Worm\" monsters you control to face-down Defense Position, except this card."
- }
-},
-{
- "id": "worm-gulse",
- "name": "Worm Gulse",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "85754829",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Worm Gulse",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "Each time a face-down Defense Position monster is flipped face-up, place 1 Worm Counter on this card. This card gains 300 ATK for each Worm Counter on it."
- }
-},
-{
- "id": "worm-hope",
- "name": "Worm Hope",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "11159464",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Worm Hope",
-  "t": "Flip Effect Monster",
-  "d": "2010-01-29",
-  "ct": "FLIP: When this card is flipped face-up by an opponent's monster's attack, draw 1 card.\nWhen this card is sent from the field to the Graveyard, send 1 card from your hand to the Graveyard."
- }
-},
-{
- "id": "worm-illidan",
- "name": "Worm Illidan",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "57543573",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Worm Illidan",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "Each time a card is Set on your side of the field, place 1 Worm Counter on this card. You can remove 2 Worm Counters from this card to select 1 card your opponent controls, and destroy it."
- }
-},
-{
- "id": "worm-jetelikpse",
- "name": "Worm Jetelikpse",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "84932271",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Worm Jetelikpse",
-  "t": "Flip Effect Monster",
-  "d": "2010-01-29",
-  "ct": "FLIP: When this card is destroyed and sent to the Graveyard this turn: Special Summon it from the Graveyard in face-up Defense Position."
- }
-},
-{
- "id": "worm-king",
- "name": "Worm King",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "10026986",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "Worm King",
-  "t": "Effect Monster",
-  "d": "2010-01-29",
-  "ct": "This card can be Tribute Summoned in face-up Attack Position by Tributing 1 Reptile-Type \"Worm\" monster. You can Tribute 1 Reptile-Type \"Worm\" monster to select 1 card your opponent controls, and destroy it."
- }
-},
-{
- "id": "x-saber-palomuro",
- "name": "X-Saber Palomuro",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "96099959",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "X-Saber Palomuro",
-  "t": "Tuner Monster",
-  "d": "2010-01-29",
-  "ct": "When another \"Saber\" monster you control is destroyed by battle and sent to the Graveyard, you can pay 500 Life Points to Special Summon this card from the Graveyard."
- }
-},
-{
- "id": "x-saber-pashuul",
- "name": "X-Saber Pashuul",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "23093604",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "X-Saber Pashuul",
-  "t": "Tuner Monster",
-  "d": "2010-01-29",
-  "ct": "This card cannot be destroyed by battle. During each of your opponent's Standby Phases: You take 1000 damage. You must control this card in face-up Defense Position to activate and to resolve this effect."
- }
-},
-{
- "id": "x-saber-wayne",
- "name": "X-Saber Wayne",
- "path": "",
- "intro": "",
- "edison_net": "",
- "edison_net_psct": "",
- "edison_net_rulings": "",
- "edison_com": "",
- "edison_com_text": "",
- "edison_com_rulings": "",
- "content": "",
- "edison_com_errata": "",
- "passcode": "83810690",
- "banlist": "unlimited",
- "banlist_limit": 3,
- "page": {
-  "en": "X-Saber Wayne",
-  "t": "Synchro Monster",
-  "d": "2010-01-29",
-  "ct": "1 Tuner + 1 or more non-Tuner monsters\nWhen this card is Synchro Summoned, you can Special Summon 1 Level 4 or lower Warrior-Type monster from your hand."
  }
 },
 {

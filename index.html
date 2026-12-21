@@ -288,11 +288,11 @@ apply();
 document.getElementById('glang').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.g!==ED.g)ED.set(b.dataset.g);});
 })();
 </script>
-<script>window.ED_FILES=[["CAARDS","cards-en.js"],["CAARDS_DE","cards-de.js"],["EDFAQ","faq-en.js"],["EDFAQ_DE","faq-de.js"]];</script>
-<script src="cards-en.js"></script>
-<script src="cards-de.js"></script>
-<script src="faq-en.js"></script>
-<script src="faq-de.js"></script>
+<script>window.ED_FILES=[["EDCARDS","cards-en.js"],["EDCARDS_DE","cards-de.js"],["EDFAQ","faq-en.js"],["EDFAQ_DE","faq-de.js"]];</script>
+<script src="data/cards-en.js"></script>
+<script src="data/cards-de.js"></script>
+<script src="data/faq-en.js"></script>
+<script src="data/faq-de.js"></script>
 <script>
 function start(D){
 const C=D.cards;
@@ -568,7 +568,7 @@ if(!h.startsWith('rules')&&!h.startsWith('faq'))
 search();
 }
 function mergeDE(){
-  const C=window.CAARDS,CD=window.CAARDS_DE;
+  const C=window.EDCARDS,CD=window.EDCARDS_DE;
   if(C&&CD&&!C._de){C._de=1;CD.forEach((d,i)=>{let e=C[i];if(!e||e.name!==d.name)e=C.find(x=>x.name===d.name);if(!e)return;
     for(const k in d)if(k!=='page'&&k!=='name')e[k]=d[k];
     if(d.page&&e.page)for(const k in d.page){if(k==='yDe'){if(e.page.y)e.page.y=e.page.y.map((r,j)=>[r[0],d.page.yDe[j]||''])}else e.page[k]=d.page[k];}});}
@@ -582,7 +582,7 @@ function mergeDE(){
 function boot(arr,isPages){mergeDE();const cards=(isPages?arr.slice():arr.map(e=>e.page).filter(Boolean)).sort((a,b)=>a.en.toLowerCase().localeCompare(b.en.toLowerCase()));
   document.getElementById('loadbox').hidden=true;start({cards});}
 const LT=(de,en)=>window.ED_UI&&window.ED_UI.g==='en'?en:de;
-function edNeed(){return window.ED_FILES||[['CAARDS','CAARDS.js'],['EDFAQ','faq.js']];}
+function edNeed(){return window.ED_FILES||[['EDCARDS','cards-en.js'],['EDCARDS_DE','cards-de.js'],['EDFAQ','faq-en.js'],['EDFAQ_DE','faq-de.js']];}
 function edMissTxt(m){const nm=m.map(x=>x[1]).join(', ');const p=[];
   if(m.some(x=>/_DE$/.test(x[0])))p.push(LT('deutsche Texte fehlen','German texts are missing'));
   if(m.some(x=>x[0]==='EDFAQ'))p.push(LT('die FAQ fehlt','the FAQ is missing'));
@@ -591,17 +591,17 @@ function edMiss(m){const d=document.createElement('div');d.className='mwarn';d.i
 function lbRender(){const NEED=edNeed();const cd=x=>'<code>'+x+'</code>';const fl=NEED.map(x=>cd(x[1]));
   const lst=fl.length>1?fl.slice(0,-1).join(', ')+LT(' und ',' and ')+fl[fl.length-1]:fl[0];const g=id=>document.getElementById(id);
   g('lbH').textContent=LT('Daten nicht gefunden.','Data not found.');
-  g('lbI').innerHTML=LT('Normalerweise liegen '+cd('index.html')+', '+lst+' im selben Ordner und werden automatisch geladen.','Normally '+cd('index.html')+', '+lst+' are in the same folder and load automatically.');
+  g('lbI').innerHTML=LT('Normalerweise liegen '+lst+' im Ordner '+cd('data')+' neben '+cd('index.html')+' und werden automatisch geladen.','Normally '+lst+' are in the folder '+cd('data')+' next to '+cd('index.html')+' and load automatically.');
   g('lbS').innerHTML=NEED.map(x=>cd(x[1])+': <b>'+(window[x[0]]?LT('geladen ✓','loaded ✓'):LT('fehlt','missing'))+'</b>').join(' · ');
-  g('lbL').textContent=LT('Dateien hier auswählen (alle .js-Dateien, auch mehrere zugleich):','Select the files here (all .js files, several at once):');
+  g('lbL').textContent=LT('Dateien hier auswählen (alle .js-Dateien aus dem Ordner data, auch mehrere zugleich):','Select the files here (all .js files from the data folder, several at once):');
   g('lbGo').textContent=LT('Mit den vorhandenen Dateien starten','Start with the available files');
-  g('lbP').textContent=LT('Am Smartphone: das ZIP zuerst entpacken. Öffnet der Dateimanager die Seite ohne Daten, hier einfach alle .js-Dateien aus dem entpackten Ordner auswählen (mehrere auf einmal möglich).','On a smartphone: unzip the ZIP first. If the file manager opens the page without data, simply select all .js files from the unzipped folder here (several at once).');}
+  g('lbP').textContent=LT('Am Smartphone: das ZIP zuerst entpacken. Öffnet der Dateimanager die Seite ohne Daten, hier einfach alle vier .js-Dateien aus dem Ordner data auswählen (mehrere auf einmal möglich).','On a smartphone: unzip the ZIP first. If the file manager opens the page without data, simply select all four .js files from the data folder here (several at once).');}
 function tryBoot(force){const lb=document.getElementById('loadbox');const miss=edNeed().filter(x=>!window[x[0]]);
-  if(window.CAARDS&&(!miss.length||force)){boot(window.CAARDS,false);if(miss.length)edMiss(miss);return;}
-  lb.hidden=false;lbRender();document.getElementById('lbGo').hidden=!window.CAARDS;}
+  if(window.EDCARDS&&(!miss.length||force)){boot(window.EDCARDS,false);if(miss.length)edMiss(miss);return;}
+  lb.hidden=false;lbRender();document.getElementById('lbGo').hidden=!window.EDCARDS;}
 document.addEventListener('edgl',()=>{if(!document.getElementById('loadbox').hidden)lbRender();const w=document.getElementById('mwarn');if(w&&w._m)w.textContent=edMissTxt(w._m);});
 function readData(txt,name){txt=txt.replace(/^\uFEFF/,'');
-  if(/^\s*[\[{]/.test(txt)){const o=JSON.parse(txt);if(Array.isArray(o))window.CAARDS=o;else if(o&&o.items)window.EDFAQ=o;else throw new Error(LT('unbekanntes Format','unknown format'));}
+  if(/^\s*[\[{]/.test(txt)){const o=JSON.parse(txt);if(Array.isArray(o))window.EDCARDS=o;else if(o&&o.items)window.EDFAQ=o;else throw new Error(LT('unbekanntes Format','unknown format'));}
   else (new Function(txt))();}
 const readF=f=>f.text?f.text():new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=()=>no(r.error);r.readAsText(f);});
 document.getElementById('lbFile').addEventListener('change',async ev=>{const msg=document.getElementById('lbMsg');msg.textContent='';

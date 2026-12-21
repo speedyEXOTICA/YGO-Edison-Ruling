@@ -1,21 +1,25 @@
 Edison-Format · Individual Card Rulings (Stand 21.12.2026), Variante mit getrennten Sprachdateien
 ================================================================================================
 
-Inhalt dieses ZIPs (alle Dateien gehören zusammen und müssen im selben Ordner liegen):
-  index.html    die Seite
-  cards-en.js   Kartendaten Englisch (+ Typ, Datum, Bannliste)
-  cards-de.js   Kartendaten Deutsch
-  faq-en.js     FAQ und Regeln Englisch
-  faq-de.js     FAQ und Regeln Deutsch
+Inhalt dieses ZIPs (die Ordnerstruktur muss so bleiben):
+  index.html          die Seite, doppelklicken
+  LIES-MICH.txt       diese Anleitung
+  data/
+    cards-en.js       Kartendaten Englisch (+ Typ, Datum, Bannliste)
+    cards-de.js       Kartendaten Deutsch
+    faq-en.js         FAQ und Regeln Englisch
+    faq-de.js         FAQ und Regeln Deutsch
 
 Am PC
-  ZIP entpacken und index.html doppelklicken.
+  ZIP entpacken und index.html doppelklicken. Der Ordner data muss neben index.html liegen.
 
 Am Smartphone
   ZIP zuerst entpacken und dann index.html im Browser öffnen.
-  Erscheint „Daten nicht gefunden“, dort einfach alle vier .js-Dateien aus dem entpackten
-  Ordner auswählen (mehrere auf einmal möglich). Danach startet die Seite.
+  Erscheint „Daten nicht gefunden“, dort einfach alle vier .js-Dateien aus dem Ordner data
+  auswählen (mehrere auf einmal möglich). Danach startet die Seite.
   Fehlt eine der -de-Dateien, startet die Seite nur auf Knopfdruck und zeigt dann einen Hinweis.
 
 Nach einem Update
   Alle alten Dateien ersetzen und die Seite neu laden (am PC Strg+F5).
+  Ältere Versionen hatten die .js-Dateien direkt neben index.html. Diese werden nicht mehr
+  gebraucht und können gelöscht werden.
