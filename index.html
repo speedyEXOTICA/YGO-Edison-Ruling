@@ -228,14 +228,18 @@ body:not(.faqv) #faqView{display:none}
 @media (prefers-color-scheme:dark){@supports not (color:color-mix(in srgb,red 50%,blue)){
  .net{background:var(--card) linear-gradient(rgba(240,181,74,.07),rgba(240,181,74,.07))}
 }}
-/* fix_zaehler_platz 21.12.2026 */.opts.optRow{column-gap:8px}.opts.optRow #optT{flex:none;white-space:nowrap}.opts.optRow #count{flex:1 1 120px;min-width:0;margin-left:0;text-align:right;line-height:1.3}/* fix_passcode 21.12.2026 */summary .pc{font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}.meta .pcm{white-space:nowrap}/* fix_leeren 21.12.2026 */.qwrap{position:relative;margin-top:6px}.qwrap #q{margin-top:0;padding-right:48px}#q::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}.qclr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:transparent;color:var(--mut);font:inherit;font-size:18px;line-height:1;cursor:pointer;padding:0}.qclr:hover,.qclr:focus-visible{background:var(--accbg);color:var(--fg)}.qclr[hidden]{display:none}</style>
+/* fix_zaehler_platz 21.12.2026 */.opts.optRow{column-gap:8px}.opts.optRow #optT{flex:none;white-space:nowrap}.opts.optRow #count{flex:1 1 120px;min-width:0;margin-left:0;text-align:right;line-height:1.3}/* fix_passcode 21.12.2026 */summary .pc{font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}.meta .pcm{white-space:nowrap}/* fix_leeren 21.12.2026 */.qwrap{position:relative;margin-top:6px}.qwrap #q{margin-top:0;padding-right:48px}#q::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}.qclr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:transparent;color:var(--mut);font:inherit;font-size:18px;line-height:1;cursor:pointer;padding:0}.qclr:hover,.qclr:focus-visible{background:var(--accbg);color:var(--fg)}.qclr[hidden]{display:none}
+/* fix_runde3 21.12.2026 */
+/* 7 Laptop/iPad quer: Kopf scrollt mit */
+@media (min-width:701px) and (max-height:860px){header{position:static}#faqView .fpanel,#rnav{top:8px;max-height:calc(100vh - 16px)}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
 <h1>Edison-Format · Individual Card Rulings <small><span data-en="Sources:">Quellen:</span> edisonformat.com · edisonformat.net · edisonrulings.org · ygoretroformat.com</small></h1>
 <nav class="tabs" id="tabs"><button type="button" data-v="cards" class="on" data-de1="🔎 Kartensuche" data-en="🔎 Card Search">🔎 Kartensuche · Card Search</button><button type="button" data-v="faq" data-de1="💬 Interaktionen (FAQ)" data-en="💬 Interactions (FAQ)">💬 Interaktionen · Interactions (FAQ)</button><button type="button" data-v="rules" data-de1="📖 Regeln" data-en="📖 Rules">📖 Regeln · Rules</button><span class="glang" id="glang" title="Sprache · Language"><button type="button" data-g="de">DE</button><button type="button" data-g="en">EN</button><button type="button" data-g="both">DE+EN</button></span></nav>
 <div id="cardsBar">
-<div class="qwrap"><input id="q" type="search" placeholder="Kartenname (DE/EN) oder Passcode …" data-en-ph="Card name (EN/DE) or passcode …" autocomplete="off" autofocus><button type="button" id="qClear" class="qclr" title="Suche leeren" data-en-t="Clear search" aria-label="Suche leeren" hidden>✕</button></div>
+<div class="qwrap"><input id="q" type="search" aria-label="Kartensuche: Kartenname oder Passcode" data-en-al="Card search: card name or passcode" placeholder="Kartenname (DE/EN) oder Passcode …" data-en-ph="Card name (EN/DE) or passcode …" autocomplete="off" autofocus><button type="button" id="qClear" class="qclr" title="Suche leeren" data-en-t="Clear search" aria-label="Suche leeren" hidden>✕</button></div>
 <div class="opts optRow"><button type="button" id="optT" aria-expanded="false"><span data-en="⚙️ Filters &amp; View">⚙️ Filter &amp; Ansicht</span> <span id="optA"></span><b>▾</b></button><span id="count"></span></div>
 <div class="opts" id="optBox" hidden>
 <label><input type="checkbox" id="onlyR" checked> <span data-en="only cards with rulings or PSCT">nur Karten mit Rulings oder PSCT</span></label>
@@ -253,11 +257,11 @@ body:not(.faqv) #faqView{display:none}
 </div>
 <div class="flay"><aside class="fpanel">
 <div class="frow"><h3 data-en="Search">Suche</h3><button type="button" class="clr" id="fclr" data-en="Reset filters">Filter zurücksetzen</button></div><p data-en="Cards, rulings or references.">Karten, Rulings oder Verweise.</p>
-<input id="fqq" type="search" placeholder="z. B. „Sangan“ oder „Damage Step“" data-en-ph="e.g. “Sangan” or “Damage Step”" autocomplete="off">
+<input id="fqq" type="search" aria-label="FAQ durchsuchen" data-en-al="Search the FAQ" placeholder="z. B. „Sangan“ oder „Damage Step“" data-en-ph="e.g. “Sangan” or “Damage Step”" autocomplete="off">
 <div class="fmeta"><span id="fcount"></span><span id="ftotal"></span></div>
 <button type="button" class="fxt" id="fxT" aria-expanded="false"></button><div class="fx">
 <hr><p data-en="Must include specific card(s)">Muss bestimmte Karte(n) enthalten</p><div class="selc" id="fsel"></div>
-<div class="ac"><input id="fcq" type="search" placeholder="z. B. „Sangan“" data-en-ph="e.g. “Sangan”" autocomplete="off"><div class="sugg" id="fsug" hidden></div></div>
+<div class="ac"><input id="fcq" type="search" aria-label="Karte für den Filter suchen" data-en-al="Find a card for the filter" placeholder="z. B. „Sangan“" data-en-ph="e.g. “Sangan”" autocomplete="off"><div class="sugg" id="fsug" hidden></div></div>
 <hr><p data-en="Filter by rule topic. Multiple selection possible.">Nach Regelthema filtern. Mehrfachauswahl möglich.</p><div class="tf" id="ftags"></div></div>
 <select id="flang" hidden><option value="both">Deutsch + Englisch</option><option value="de">nur Deutsch</option><option value="en">nur Englisch</option></select>
 </aside><div class="fres"><div id="flist"></div><button id="fmore2" hidden data-en="Load more">Mehr laden</button></div></div></main>
@@ -266,11 +270,11 @@ body:not(.faqv) #faqView{display:none}
 <div class="ft-de">
 Rulings: Sammlung von <a href="https://www.edisonformat.com/rulings.html" target="_blank" rel="noopener">edisonformat.com</a> (basierend auf der archivierten UDE Gameplay FAQ und Konami Card-Ruling-Dokumenten), inkl. „Relevant Functional Errata“. Rulings auf Englisch (Original) und Deutsch (Übersetzung von Claude, 2205 von 2205 Abschnitten übersetzt). Deutsche Kartennamen und Kartentexte aus der deutschen Kartenliste. Pro Karte bis zu drei Abschnitte: oben (grün) die historischen Pre-UTW-Rulings von edisonformat.com, darunter (gold) Edison-Accurate PSCT und Revised/Post-UTW Rulings von <a href="https://edisonformat.net/card" target="_blank" rel="noopener">edisonformat.net</a> (Englisch original, Deutsch übersetzt von Claude, Stand 20.12.2026), danach (blau) die FAQ von edisonrulings.org.
 Bannliste: <span class="tag b0">Verboten</span> <span class="tag b1">Limitiert</span> <span class="tag b2">Semi-limitiert</span> <span class="tag b3">Nicht erlaubt</span> = Edison-Format-Bannliste (Stand März 2010) nach edisonformat.net; „Nicht erlaubt“ = Karte ist im Format nicht zugelassen. Zusätzlich (lila, gestrichelt, im edisonformat.net-Abschnitt) Pre-UTW-Rulings von <a href="https://ygoretroformat.com/rulings/" target="_blank" rel="noopener">ygoretroformat.com</a>, die auf edisonformat.com/.net fehlen (dort ohne Quellenangabe; bei Widerspruch gilt edisonformat.net).
-Markierung <span class="tag gap">DE-Name fehlt</span>: Eintrag konnte keiner Karte der Kartenliste zugeordnet werden. Stand der Daten: 21.12.2026.<br>FAQ: 10.962 Frage-Antwort-Rulings von <a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> (Englisch original, Deutsch übersetzt von Claude: 10962 übersetzt), mit Themenfilter. „geprüft“ = auf edisonrulings.org als verifiziert markiert.
+Markierung <span class="tag gap">DE-Name fehlt</span>: Eintrag konnte keiner Karte der Kartenliste zugeordnet werden. Stand der Daten: 21.12.2026.<br>FAQ: 10.952 Frage-Antwort-Rulings von <a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> (Englisch original, Deutsch übersetzt von Claude: 10962 übersetzt), mit Themenfilter. „geprüft“ = auf edisonrulings.org als verifiziert markiert.
 </div><div class="ft-en">
 Rulings: collection from <a href="https://www.edisonformat.com/rulings.html" target="_blank" rel="noopener">edisonformat.com</a> (based on the archived UDE Gameplay FAQ and Konami card ruling documents), incl. “Relevant Functional Errata”. Rulings in English (original) and German (translated by Claude). German card names and card texts from the German card list. Per card up to three sections: on top (green) the historical Pre-UTW rulings from edisonformat.com, below (gold) Edison-Accurate PSCT and Revised/Post-UTW rulings from <a href="https://edisonformat.net/card" target="_blank" rel="noopener">edisonformat.net</a> (English original, German translated by Claude, as of 2026-12-20), then (blue) the FAQ from edisonrulings.org.
 Banlist: <span class="tag b0">Forbidden</span> <span class="tag b1">Limited</span> <span class="tag b2">Semi-Limited</span> <span class="tag b3">Not allowed</span> = Edison Format banlist (March 2010) per edisonformat.net; “Not allowed” = card is not legal in the format. Additionally (purple, dashed, inside the edisonformat.net section) Pre-UTW rulings from <a href="https://ygoretroformat.com/rulings/" target="_blank" rel="noopener">ygoretroformat.com</a> that are missing on edisonformat.com/.net (no source cited there; in case of conflict, edisonformat.net takes precedence).
-Marker <span class="tag gap">no German name</span>: entry could not be matched to a card in the card list. Data as of 21.12.2026.<br>FAQ: 10.962 question-and-answer rulings from <a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> (English original, German translated by Claude), with topic filter. “verified” = marked as verified on edisonrulings.org.
+Marker <span class="tag gap">no German name</span>: entry could not be matched to a card in the card list. Data as of 21.12.2026.<br>FAQ: 10.952 question-and-answer rulings from <a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> (English original, German translated by Claude), with topic filter. “verified” = marked as verified on edisonrulings.org.
 </div>
 </footer>
 <script>
@@ -281,6 +285,7 @@ function apply(){const en=ED.g==='en';document.documentElement.lang=en?'en':'de'
   document.querySelectorAll('[data-en]').forEach(el=>{if(el.dataset.deo===undefined)el.dataset.deo=el.innerHTML;el.innerHTML=en?el.dataset.en:(ED.g==='de'&&el.dataset.de1!==undefined?el.dataset.de1:el.dataset.deo);});
   document.querySelectorAll('[data-en-ph]').forEach(el=>{if(el.dataset.pho===undefined)el.dataset.pho=el.placeholder;el.placeholder=en?el.dataset.enPh:el.dataset.pho;});
   document.querySelectorAll('[data-en-t]').forEach(el=>{if(el.dataset.to===undefined)el.dataset.to=el.title;el.title=en?el.dataset.enT:el.dataset.to;});
+  document.querySelectorAll('[data-en-al]').forEach(el=>{if(el.dataset.alo===undefined)el.dataset.alo=el.getAttribute('aria-label')||'';el.setAttribute('aria-label',en?el.dataset.enAl:el.dataset.alo);});
   document.querySelectorAll('#glang button').forEach(b=>b.classList.toggle('on',b.dataset.g===ED.g));
   ['lang','flang'].forEach(id=>{const x=document.getElementById(id);if(x)x.value=ED.g;});}
 ED.set=function(v){ED.g=v;try{localStorage.setItem('edGL',v);}catch(e){}apply();document.dispatchEvent(new Event('edgl'));};
@@ -381,7 +386,7 @@ function faqItems(c,from){const tp=$('topic').value;let ids=c.fq||[];if(tp)ids=i
   ids.slice(from,from+FSTEP).forEach(j=>{const it=F.items[j];
     const oth=(it.c||[]).filter(n=>tight(n)!==tight(c.en)&&tight(n)!==tight(c.nn||''));
     const chips=it.t.map(x=>'<button type="button" class="chip'+(x===tp?' on':'')+'" data-t="'+esc(x)+'">'+esc(tl(x))+'</button>').join('')+(it.v?'<span class="tag ok">'+T('geprüft','verified')+'</span>':'')
-      +(oth.length?'<span>'+T('mit: ','with: ')+oth.map(n=>fcard(n)?'<a class="x" href="#" data-n="'+esc(fcard(n).en)+'">'+esc(ED.g==='de'&&fcard(n).de?fcard(n).de:n)+'</a>':'<span class="nolink">'+esc(n)+'</span>').join(', ')+'</span>':'');
+      +(oth.length?'<span>'+T('mit: ','with: ')+oth.map(n=>fcard(n)?'<a class="x" href="#" data-n="'+esc(fcard(n).en)+'">'+esc(ED.g==='de'&&fcard(n).de?fcard(n).de:n)+'</a>':'<span class="nolink" title="'+T('keine Edison-Karte, daher keine Kartenseite','not an Edison card, so no card page')+'">'+esc(n)+'</span>').join(', ')+'</span>':'');
     h+='<div class="qa"><div class="chips">'+chips+'</div>'+fboth(qa(it.q,it.s,it.a),it.qd?qa(it.qd,it.sd,it.ad):'')+'</div>';});
   return [h,ids.length];}
 function faq(c){const tp=$('topic').value;const all=(c.fq||[]).length;const [h0,n]=faqItems(c,0);
@@ -404,7 +409,7 @@ function body(c){
   if(c.g){h+=(c.x?'<p class="txt">'+esc(c.x)+'</p>':'');}
   else h+='<div class="secs">';
   h+='<section class="sec com"><div class="nt">Edisonformat.com <span>(Historical, Pre-UTW Rulings)</span></div><div class="src">'+T('Quelle:','Source:')+' <a href="https://www.edisonformat.com/rulings" target="_blank" rel="noopener">https://www.edisonformat.com/rulings</a></div>';
-  if(!c.g&&(c.x||c.ct||c.ctDe)){h+='<h4>'+(ED.g==='de'?'Kartentext':'Card Text')+'</h4>';const tde=numDe(c.ct,c.x||c.ctDe,c.dn);
+  if(!c.g&&(c.x||c.ct||c.ctDe)){h+='<h4>'+(ED.g==='de'?'Kartentext':'Card Text')+'</h4>';const tde=numDe(c.ct,numFix(c),c.dn);
     h+=c.ct?both('<pre class="ps" lang="en">'+esc(eff(circ(c.ct)))+'</pre>',tde?'<pre class="ps">'+esc(eff(circ(tde)))+'</pre>':'',false):'<pre class="ps">'+esc(eff(circ(tde)))+'</pre>';}
   if(c.er)h+='<h4>'+(ED.g==='de'?'Relevante funktionale Errata':'Relevant Functional Errata')+''+(c.erNote?' – '+esc(c.erNote):'')+'</h4>'+both(fixLinks(c.er),fixLinks(c.erDe),true);
   if(c.r)h+='<h4>'+(ED.g==='de'?'Karten-Rulings':'Card Rulings')+'</h4>'+both(bx(fixLinks(c.r)),bx(fixLinks(c.rDe)),false);
@@ -418,12 +423,26 @@ const pcN=p=>String(p).replace(/^0+(?=\d)/,'');
 /* fix_passcode2 21.12.2026 */
 function pcQ(tq){return /^\d+$/.test(tq)?tq:'';}
 const pcK=(c,pq)=>{for(const p of c.pc){if(p.startsWith(pq))return p;if(!/^0/.test(pq)&&pcN(p).startsWith(pq))return pcN(p);}return c.pc[0];};
-function pcH(c,pq){const s=c.pc.join(' / ');if(!pq)return esc(s);if(pq.length>=4)return hl(s,[pq,pcN(pq)]);
+function pcH(c,pq){const s=c.pc.join(' / ');if(!pq)return esc(s);
+  if(pq.length>=4){const n=pcN(pq),w=[pq];if(n!==pq&&!/^0+$/.test(pq)&&c.pc.some(p=>pcN(p)===n))w.push(n);return hl(s,w);}
   return c.pc.map(p=>{if(p.startsWith(pq))return '<mark>'+esc(pq)+'</mark>'+esc(p.slice(pq.length));const z=p.length-pcN(p).length;
     if(!/^0/.test(pq)&&pcN(p).startsWith(pq))return esc(p.slice(0,z))+'<mark>'+esc(pq)+'</mark>'+esc(p.slice(z+pq.length));return esc(p);}).join(' / ');}
-function pcS(c,pq){const n=pcN(pq);if(pq.length<4)return c.pc.some(p=>p.startsWith(pq)||(!/^0/.test(pq)&&pcN(p).startsWith(pq)))?40:0;return c.pc.reduce((m,p)=>Math.max(m,pcN(p)===n?100:(p.startsWith(pq)||pcN(p).startsWith(n))?80:(p.includes(pq)||pcN(p).includes(n))?60:0),0);}
+/* fix_runde3 21.12.2026 */
+/* 1 reine Nullen wörtlich, 2 Passcode-Teiltreffer hinter Namenstreffern (ganz 100, Anfang 48, Teil 45, kurz 40) */
+function pcS(c,pq){const z=/^0/.test(pq);if(pq.length<4)return c.pc.some(p=>p.startsWith(pq)||(!z&&pcN(p).startsWith(pq)))?40:0;
+  const n=pcN(pq),nz=!/^0+$/.test(pq);
+  return c.pc.reduce((m,p)=>Math.max(m,(p===pq||(nz&&pcN(p)===n))?100:(p.startsWith(pq)||(!z&&pcN(p).startsWith(pq)))?48:p.includes(pq)?45:0),0);}
+/* 9 Volltext im Hintergrund vorbereiten (fix_runde3) */
+function ftB(c){if(c.ft===undefined)c.ft=norm(strip(c.r)+' '+strip(c.rDe)+' '+strip(c.er)+' '+strip(c.erDe)+' '+(c.x||'')+' '+(c.ct||'')+' '+(c.nr||'')+' '+(c.nrDe||'')+' '+(c.np||'')+' '+(c.npDe||'')+' '+(c.fq||[]).map(j=>{const it=F.items[j];return it.q+' '+it.s+' '+it.a+' '+(it.qd||'')+' '+(it.sd||'')+' '+(it.ad||'')}).join(' '));return c.ft;}
+let ftI=0,ftRun=false,ftWait=false;
+function ftWarm(){if(ftRun||ftI>=C.length)return;ftRun=true;
+  const ric=window.requestIdleCallback?f=>requestIdleCallback(f,{timeout:150}):f=>setTimeout(()=>f({timeRemaining:()=>10}),16);
+  const step=d=>{const end=performance.now()+(ftWait?45:Math.max(8,Math.min(40,d.timeRemaining())));while(ftI<C.length&&performance.now()<end)ftB(C[ftI++]);
+    if(ftI<C.length)ric(step);else{ftRun=false;if(ftWait){ftWait=false;search();}}};
+  ric(step);}
 function search(){
   $('qClear').hidden=!q.value;const raw=q.value.trim();const nq=norm(raw),tq=tight(raw);const only=$('onlyR').checked,full=$('full').checked;
+  if(full&&tq&&ftI<C.length){ftWait=true;ftWarm();cnt.textContent=T('Ruling-Text wird vorbereitet …','Preparing ruling text …');return;}
   const words=nq.split(' ').filter(Boolean);
   const pcq=pcQ(tq);
   let pool=only?C.filter(c=>c.hasR):C;
@@ -432,19 +451,19 @@ function search(){
   else{
     const scored=[];
     for(const c of pool){
-      let s=0;const en=tight(c.en),de=tight(c.de);
+      let s=0,pk='';const en=tight(c.en),de=tight(c.de);
       if(en===tq||de===tq)s=100;
       else if(en.startsWith(tq)||de.startsWith(tq))s=80;
       else if(c.k.includes(tq))s=60;
       else if(words.every(w=>c.kw.includes(w)))s=50;
-      else if(full){if(c.ft===undefined)c.ft=norm(strip(c.r)+' '+strip(c.rDe)+' '+strip(c.er)+' '+strip(c.erDe)+' '+(c.x||'')+' '+(c.ct||'')+' '+(c.nr||'')+' '+(c.nrDe||'')+' '+(c.np||'')+' '+(c.npDe||'')+' '+(c.fq||[]).map(j=>{const it=F.items[j];return it.q+' '+it.s+' '+it.a+' '+(it.qd||'')+' '+(it.sd||'')+' '+(it.ad||'')}).join(' '));if(words.every(w=>c.ft.includes(w)))s=10;}
-      if(pcq&&c.pc){const ps=pcS(c,pcq);if(ps>s)s=ps;}
-      if(s)scored.push([s,c]);
+      else if(full){if(words.every(w=>ftB(c).includes(w)))s=10;}
+      if(pcq&&c.pc){let ps=pcS(c,pcq);if(ps&&ps<100&&full)ps/=10;if(ps>s){s=ps;pk=pcK(c,pcq);}}
+      if(s)scored.push([s,c,pk]);
     }
-    scored.sort((a,b)=>b[0]-a[0]||(pcq&&a[0]===40?pcK(a[1],pcq).localeCompare(pcK(b[1],pcq)):0)||a[1].en.localeCompare(b[1].en));res=scored.map(x=>x[1]);
+    scored.sort((a,b)=>b[0]-a[0]||(a[2]&&b[2]?a[2].localeCompare(b[2]):0)||a[1].en.localeCompare(b[1].en));res=scored.map(x=>x[1]);
   }
   list.innerHTML='';shown=0;page();
-  cnt.textContent=res.length+T(' von ',' of ')+(tp?pool.length+T(' Karten mit FAQ zu „',' cards with FAQ on “')+tl(tp)+'“':only?pool.length+T(' Karten anzeigen.',' cards shown.'):C.length+T(' Karten',' cards'));
+  cnt.textContent=res.length+T(' von ',' of ')+(tp?pool.length+T(' Karten mit FAQ zu „',' cards with FAQ on “')+tl(tp)+T('“ anzeigen.','” shown.'):(only?pool.length:C.length)+T(' Karten anzeigen.',' cards shown.'));
 }
 function page(){const terms=q.value.trim().split(/\s+/).filter(Boolean);const f=document.createDocumentFragment();
   const n=pgN();res.slice(shown,shown+n).forEach(c=>f.appendChild(render(c,terms)));shown=Math.min(res.length,shown+n);list.appendChild(f);
@@ -458,6 +477,7 @@ $('qClear').setAttribute('aria-label',$('qClear').title);
 function qUrl(){const v=q.value.trim();return location.pathname+location.search+(v&&!/^(rules|faq)/.test(v)?'#'+encodeURIComponent(q.value):'');}
 function qHash(){if(curV()!=='cards')return;try{history.replaceState({v:'cards',q:q.value},'',qUrl());}catch(e){}}
 ['onlyR','full','open','lang','topic'].forEach(id=>$(id).addEventListener('change',search));
+$('optT').addEventListener('click',ftWarm);$('full').addEventListener('change',()=>{if($('full').checked)ftWarm();});
 function topicOpts(){const cnt={};F.items.forEach(it=>it.t.forEach(x=>cnt[x]=(cnt[x]||0)+1));const sel=$('topic');const v=sel.value;
  sel.querySelectorAll('option[value]:not([value=""])').forEach(o=>o.remove());
  Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]).forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=tl(x)+' ('+cnt[x]+')';sel.appendChild(o);});sel.value=v;}
@@ -583,6 +603,37 @@ if(h.startsWith('rules')){search();setView('rules',h.slice(6));}else if(h.starts
 if(!h.startsWith('rules')&&!h.startsWith('faq'))
 search();
 }
+/* fix_runde3 21.12.2026: 5 fehlende Leerzeichen in Kartentexten (nur Anzeige, Daten unverändert) */
+function edFix(cards){const by={};cards.forEach(c=>{by[c.en]=c;});
+  [['Light and Darkness Dragon','x','FINSTERNIS.Einmal','FINSTERNIS. Einmal'],
+   ['The World Tree','x','Karte.Du','Karte. Du'],
+   ['Card Trooper','ct','card.The (2)','card. The (2)'],
+   ['The Six Samurai - Zanji','ct','Step.(2) If','Step. (2) If'],
+   ['Gladiator Beast Spartacus','np','Summoned:Add','Summoned: Add']].forEach(([n,f,a,b])=>{const c=by[n];if(c&&typeof c[f]==='string')c[f]=c[f].split(a).join(b);});}
+/* 4 DE-Nummern ①②③ von Hand für Karten, bei denen die Zeilen-Zuordnung nicht reicht (Nummer folgt dem Inhalt des EN-Texts) */
+function numFix(c){const de=c.x||c.ctDe;const M=numFix.M||(numFix.M={
+  'Alien Grey':[['(Falls ein Monster','(① Falls ein Monster'],['Nachdem diese Karte','② Nachdem diese Karte']],
+  'Alien Kid':[['Lege 1 A-Zählmarke','① Lege 1 A-Zählmarke'],['(Falls ein Monster','② (Falls ein Monster']],
+  'Alien Overlord':[['Einmal pro Spielzug','① Einmal pro Spielzug'],['(Falls ein Monster','(② Falls ein Monster'],['Du kannst nur 1','③ Du kannst nur 1']],
+  'Angel O7':[['●Kein Spieler','● ① Kein Spieler']],
+  'Blazewing Butterfly':[['●Du kannst','● ① Du kannst']],
+  'Doom Shaman':[['Diese Karte wird als','① Diese Karte wird als'],['●Einmal pro Spielzug','● ② Einmal pro Spielzug'],['Wenn diese Karte das Spielfeld','③ Wenn diese Karte das Spielfeld']],
+  'Enemy Controller':[['●Wähle 1 offenes','● ① Wähle 1 offenes'],['●Biete 1 Monster','● ② Biete 1 Monster']],
+  'Gigaplant':[['●Einmal pro Spielzug','● ① Einmal pro Spielzug']],
+  'The Six Samurai - Zanji':[['Am Ende des Damage Steps','① Am Ende des Damage Steps'],['Falls diese Karte zerstört würde','② Falls diese Karte zerstört würde']],
+  'XX-Saber Gottoms':[['Du kannst 1 ','① Du kannst 1 ']],
+  'Light and Darkness Dragon':[['Solange diese Karte offen','① Solange diese Karte offen'],['Einmal pro Kette','② Einmal pro Kette'],['Wenn diese Karte zerstört','③ Wenn diese Karte zerstört']],
+  /* Kartentexte nach Vollständigkeitsprüfung 21.12.2026 abends ergänzt (fix_daten.py 6) */
+  'Alien Hypno':[['● Während deiner Main Phase','● ① Während deiner Main Phase'],['Während jeder deiner End Phasen','② Während jeder deiner End Phasen'],['Falls alle A-Zählmarken','③ Falls alle A-Zählmarken']],
+  'Blackwing - Gale the Whirlwind':[['Einmal pro Spielzug: Du kannst 1 offenes','① Einmal pro Spielzug: Du kannst 1 offenes']],
+  'Chimeratech Fortress Dragon':[['Die Grund-ATK dieser Karte','① Die Grund-ATK dieser Karte']],
+  'Cyber Valley':[['●Wenn diese Karte als Ziel','● ① Wenn diese Karte als Ziel'],['●Du kannst 1 offenes Monster','● ② Du kannst 1 offenes Monster'],['●Du kannst 1 Karte in deinem Friedhof','● ③ Du kannst 1 Karte in deinem Friedhof']],
+  'Elemental HERO Absolute Zero':[['Erhält 500 ATK','① Erhält 500 ATK'],['Falls diese Karte das Spielfeld verlässt','② Falls diese Karte das Spielfeld verlässt']],
+  'Gladiator Beast Gyzarus':[['Wenn diese Karte als Spezialbeschwörung beschworen wird:','① Wenn diese Karte als Spezialbeschwörung beschworen wird:'],['Am Ende der Battle Phase','② Am Ende der Battle Phase']],
+  'Goyo Guardian':[['Wenn diese Karte ein Monster eines Gegners','① Wenn diese Karte ein Monster eines Gegners']],
+  'Eccentric Boy':[['Der Effekt des Synchromonsters','① Der Effekt des Synchromonsters']],
+  'Il Blud':[['●Einmal pro Spielzug','● ① Einmal pro Spielzug'],[', aber falls diese Karte das Spielfeld verlässt',', aber ② falls diese Karte das Spielfeld verlässt']]});
+  const L=M[c.en];if(!L||!de||/[①-⑳]|\(\d{1,2}\)/.test(de))return de;return L.reduce((s,[a,b])=>s.replace(a,b),de);}
 function mergeDE(){
   const C=window.EDCARDS,CD=window.EDCARDS_DE;
   if(C&&CD&&!C._de){C._de=1;CD.forEach((d,i)=>{let e=C[i];if(!e||e.name!==d.name)e=C.find(x=>x.name===d.name);if(!e)return;
@@ -596,7 +647,7 @@ function mergeDE(){
   if(R&&RD&&!R._de){R._de=1;R.introd=RD.introd;const m=new Map(RD.topics.map(x=>[x.id,x]));R.topics.forEach(t=>{const d=m.get(t.id);if(d){t.td=d.td;t.hd=d.hd;}});}
 }
 function boot(arr,isPages){mergeDE();const cards=(isPages?arr.slice():arr.map(e=>{const p=e.page;if(p&&e.passcode&&!p.pc)p.pc=[].concat(e.passcode).map(String);return p;}).filter(Boolean)).sort((a,b)=>a.en.toLowerCase().localeCompare(b.en.toLowerCase()));
-  document.getElementById('loadbox').hidden=true;start({cards});}
+  edFix(cards);document.getElementById('loadbox').hidden=true;start({cards});}
 const LT=(de,en)=>window.ED_UI&&window.ED_UI.g==='en'?en:de;
 function edNeed(){return window.ED_FILES||[['EDCARDS','cards-en.js'],['EDCARDS_DE','cards-de.js'],['EDFAQ','faq-en.js'],['EDFAQ_DE','faq-de.js']];}
 function edMissTxt(m){const nm=m.map(x=>x[1]).join(', ');const p=[];
@@ -634,7 +685,7 @@ let o=false;try{o=localStorage.getItem('edOpt')==='1'}catch(e){}set(o);
 t.addEventListener('click',()=>set(b.hidden));b.addEventListener('change',act);document.addEventListener('edgl',act);act();
 })();
 (function(){const b=document.createElement('button');b.id='toTop';b.type='button';b.textContent='↑';b.title='Nach oben · Back to top';b.setAttribute('aria-label',b.title);b.hidden=true;document.body.appendChild(b);
-let tk=0;const mq=matchMedia('(max-width:700px),(max-height:500px) and (orientation:landscape)');
+let tk=0;const mq=matchMedia('(max-width:700px),(max-height:500px) and (orientation:landscape),(max-height:860px)');
 addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;b.hidden=!mq.matches||scrollY<innerHeight*1.2;});},{passive:true});
 b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));})();
 </script>
