@@ -27,11 +27,6 @@
 | [edisonrulings.org](https://edisonrulings.org) | FAQ / Karten-Interaktionen |
 | [ygoretroformat](https://ygoretroformat.com) | Zusätzliche Rulings |
 
-### Benutzung
-1. Repository oder ZIP herunterladen und in einen **leeren Ordner** entpacken
-2. `index.html` öffnen
-3. Nach dem Aktualisieren neu laden (Mac: `Cmd + Shift + R`, PC: `Strg + F5`)
-
 ---
 
 ## 🇬🇧 English
@@ -53,11 +48,6 @@
 | [edisonformat.net](https://edisonformat.net) | Revised rulings (post-UTW), Edison PSCT, rules |
 | [edisonrulings.org](https://edisonrulings.org) | FAQ / card interactions |
 | [ygoretroformat](https://ygoretroformat.com) | Additional rulings |
-
-### Usage
-1. Download the repository or ZIP and unpack it into an **empty folder**
-2. Open `index.html`
-3. After an update, hard-reload (Mac: `Cmd + Shift + R`, PC: `Ctrl + F5`)
 
 ---
 
