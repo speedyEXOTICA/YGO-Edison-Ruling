@@ -433,7 +433,7 @@ function search(){
     scored.sort((a,b)=>b[0]-a[0]||a[1].en.localeCompare(b[1].en));res=scored.map(x=>x[1]);
   }
   list.innerHTML='';shown=0;page();
-  cnt.textContent=res.length+T(' von ',' of ')+(tp?pool.length+T(' Karten mit FAQ zu „',' cards with FAQ on “')+tl(tp)+'“':only?pool.length+T(' Karten werden angezeigt.',' cards shown.'):C.length+T(' Karten',' cards'));
+  cnt.textContent=res.length+T(' von ',' of ')+(tp?pool.length+T(' Karten mit FAQ zu „',' cards with FAQ on “')+tl(tp)+'“':only?pool.length+T(' Karten anzeigen.',' cards shown.'):C.length+T(' Karten',' cards'));
 }
 function page(){const terms=q.value.trim().split(/\s+/).filter(Boolean);const f=document.createDocumentFragment();
   const n=pgN();res.slice(shown,shown+n).forEach(c=>f.appendChild(render(c,terms)));shown=Math.min(res.length,shown+n);list.appendChild(f);
