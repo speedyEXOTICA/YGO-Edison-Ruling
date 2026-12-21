@@ -228,14 +228,14 @@ body:not(.faqv) #faqView{display:none}
 @media (prefers-color-scheme:dark){@supports not (color:color-mix(in srgb,red 50%,blue)){
  .net{background:var(--card) linear-gradient(rgba(240,181,74,.07),rgba(240,181,74,.07))}
 }}
-/* fix_zaehler_platz 21.12.2026 */.opts.optRow{column-gap:8px}.opts.optRow #optT{flex:none;white-space:nowrap}.opts.optRow #count{flex:1 1 120px;min-width:0;margin-left:0;text-align:right;line-height:1.3}</style>
+/* fix_zaehler_platz 21.12.2026 */.opts.optRow{column-gap:8px}.opts.optRow #optT{flex:none;white-space:nowrap}.opts.optRow #count{flex:1 1 120px;min-width:0;margin-left:0;text-align:right;line-height:1.3}/* fix_passcode 21.12.2026 */summary .pc{font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}.meta .pcm{white-space:nowrap}</style>
 </head>
 <body>
 <header><div class="wrap">
 <h1>Edison-Format · Individual Card Rulings <small><span data-en="Sources:">Quellen:</span> edisonformat.com · edisonformat.net · edisonrulings.org · ygoretroformat.com</small></h1>
 <nav class="tabs" id="tabs"><button type="button" data-v="cards" class="on" data-de1="🔎 Kartensuche" data-en="🔎 Card Search">🔎 Kartensuche · Card Search</button><button type="button" data-v="faq" data-de1="💬 Interaktionen (FAQ)" data-en="💬 Interactions (FAQ)">💬 Interaktionen · Interactions (FAQ)</button><button type="button" data-v="rules" data-de1="📖 Regeln" data-en="📖 Rules">📖 Regeln · Rules</button><span class="glang" id="glang" title="Sprache · Language"><button type="button" data-g="de">DE</button><button type="button" data-g="en">EN</button><button type="button" data-g="both">DE+EN</button></span></nav>
 <div id="cardsBar">
-<input id="q" type="search" placeholder="Kartenname auf Deutsch oder Englisch …  z. B. „Urteilsdrache“ oder „Black Garden“" data-en-ph="Card name in English or German …  e.g. “Judgment Dragon” or “Gefallener Engel”" autocomplete="off" autofocus>
+<input id="q" type="search" placeholder="Kartenname (DE/EN) oder Passcode …  z. B. „Urteilsdrache“, „Black Garden“ oder 57774843" data-en-ph="Card name (EN/DE) or passcode …  e.g. “Judgment Dragon”, “Gefallener Engel” or 57774843" autocomplete="off" autofocus>
 <div class="opts optRow"><button type="button" id="optT" aria-expanded="false"><span data-en="⚙️ Filters &amp; View">⚙️ Filter &amp; Ansicht</span> <span id="optA"></span><b>▾</b></button><span id="count"></span></div>
 <div class="opts" id="optBox" hidden>
 <label><input type="checkbox" id="onlyR" checked> <span data-en="only cards with rulings or PSCT">nur Karten mit Rulings oder PSCT</span></label>
@@ -339,7 +339,7 @@ function render(c,terms){
   if(c.g&&!c.gf)tags.push('<span class="tag">'+T('Allgemein','General')+'</span>');
   if(c.np||c.nr)tags.push('<span class="tag n">edisonformat.net</span>');
   if(c.fq)tags.push('<span class="tag f">FAQ '+c.fq.length+'</span>');
-  const gde=ED.g==='de'&&c.de;d.innerHTML='<summary><span class="dot '+dotCls(c.t)+'"></span><span class="en">'+hl(gde?c.de:c.en,terms)+'</span>'+(c.de&&c.de!==c.en?'<span class="de">'+hl(gde?c.en:c.de,terms)+'</span>':'')+'<span class="tags">'+tags.join('')+'</span></summary>';
+  const gde=ED.g==='de'&&c.de;d.innerHTML='<summary><span class="dot '+dotCls(c.t)+'"></span><span class="en">'+hl(gde?c.de:c.en,terms)+'</span>'+(c.de&&c.de!==c.en?'<span class="de">'+hl(gde?c.en:c.de,terms)+'</span>':'')+((()=>{const pt=pcTerms();return pt.length&&c.pc&&pcS(c,pt[0])?'<span class="pc">Passcode '+hl(c.pc.join(' / '),pt)+'</span>':'';})())+'<span class="tags">'+tags.join('')+'</span></summary>';
   d.addEventListener('toggle',()=>{if(d.open&&!d.querySelector('.body'))d.appendChild(body(c));if(d.open)alignBan(d);},{once:false});
   if(d.open){d.appendChild(body(c));requestAnimationFrame(()=>alignBan(d));}
   return d;}
@@ -399,7 +399,7 @@ function body(c){
   const b=document.createElement('div');b.className='body';let h='';
   if(c.gf){b.innerHTML=faq(c);return b;}
   const banH=c.b!=null?'<span class="ban b'+c.b+'">'+T('Edison-Bannliste: ','Edison banlist: ')+BANL[c.b]+' ('+BANX[c.b]+')</span>':'';
-  if(c.t&&!c.g)h+='<div class="meta">'+esc(ty(c.t))+(c.d?T(' · seit ',' · since ')+esc(EN()?c.d:deD(c.d)):'')+(c.al?T(' · früher: ',' · formerly: ')+esc(c.al.join(' / ')):'')+(banH?' '+banH:'')+'</div>';
+  if(c.t&&!c.g)h+='<div class="meta">'+esc(ty(c.t))+(c.d?T(' · seit ',' · since ')+esc(EN()?c.d:deD(c.d)):'')+(c.pc?' <span class="pcm">· Passcode '+hl(c.pc.join(' / '),pcTerms())+'</span>':'')+(c.al?T(' · früher: ',' · formerly: ')+esc(c.al.join(' / ')):'')+(banH?' '+banH:'')+'</div>';
   else if(banH)h+='<div>'+banH+'</div>';
   if(c.g){h+=(c.x?'<p class="txt">'+esc(c.x)+'</p>':'');}
   else h+='<div class="secs">';
@@ -413,9 +413,15 @@ function body(c){
   if(c.y&&c.g)h+=yrf(c);
   h+='</section>'+(c.g?'':net(c))+(c.fq?faq(c):'')+(c.g?'':'</div>');
   b.innerHTML=h;return b;}
+/* fix_passcode 21.12.2026 */
+const pcN=p=>String(p).replace(/^0+(?=\d)/,'');
+function pcQ(tq){return /^\d{4,}$/.test(tq)?tq:'';}
+function pcS(c,pq){const n=pcN(pq);return c.pc.reduce((m,p)=>Math.max(m,pcN(p)===n?100:(p.startsWith(pq)||pcN(p).startsWith(n))?80:(p.includes(pq)||pcN(p).includes(n))?60:0),0);}
+function pcTerms(){const tq=pcQ(tight(q.value));return tq?[tq,pcN(tq)]:[];}
 function search(){
   const raw=q.value.trim();const nq=norm(raw),tq=tight(raw);const only=$('onlyR').checked,full=$('full').checked;
   const words=nq.split(' ').filter(Boolean);
+  const pcq=pcQ(tq);
   let pool=only?C.filter(c=>c.hasR):C;
   const tp=$('topic').value;if(tp)pool=pool.filter(c=>c.fq&&c.fq.some(j=>F.items[j].t.includes(tp)));
   if(!tq){res=pool;}
@@ -428,6 +434,7 @@ function search(){
       else if(c.k.includes(tq))s=60;
       else if(words.every(w=>c.kw.includes(w)))s=50;
       else if(full){if(c.ft===undefined)c.ft=norm(strip(c.r)+' '+strip(c.rDe)+' '+strip(c.er)+' '+strip(c.erDe)+' '+(c.x||'')+' '+(c.ct||'')+' '+(c.nr||'')+' '+(c.nrDe||'')+' '+(c.np||'')+' '+(c.npDe||'')+' '+(c.fq||[]).map(j=>{const it=F.items[j];return it.q+' '+it.s+' '+it.a+' '+(it.qd||'')+' '+(it.sd||'')+' '+(it.ad||'')}).join(' '));if(words.every(w=>c.ft.includes(w)))s=10;}
+      if(pcq&&c.pc){const ps=pcS(c,pcq);if(ps>s)s=ps;}
       if(s)scored.push([s,c]);
     }
     scored.sort((a,b)=>b[0]-a[0]||a[1].en.localeCompare(b[1].en));res=scored.map(x=>x[1]);
@@ -579,7 +586,7 @@ function mergeDE(){
   const R=window.EDRULES,RD=window.EDRULES_DE;
   if(R&&RD&&!R._de){R._de=1;R.introd=RD.introd;const m=new Map(RD.topics.map(x=>[x.id,x]));R.topics.forEach(t=>{const d=m.get(t.id);if(d){t.td=d.td;t.hd=d.hd;}});}
 }
-function boot(arr,isPages){mergeDE();const cards=(isPages?arr.slice():arr.map(e=>e.page).filter(Boolean)).sort((a,b)=>a.en.toLowerCase().localeCompare(b.en.toLowerCase()));
+function boot(arr,isPages){mergeDE();const cards=(isPages?arr.slice():arr.map(e=>{const p=e.page;if(p&&e.passcode&&!p.pc)p.pc=[].concat(e.passcode).map(String);return p;}).filter(Boolean)).sort((a,b)=>a.en.toLowerCase().localeCompare(b.en.toLowerCase()));
   document.getElementById('loadbox').hidden=true;start({cards});}
 const LT=(de,en)=>window.ED_UI&&window.ED_UI.g==='en'?en:de;
 function edNeed(){return window.ED_FILES||[['EDCARDS','cards-en.js'],['EDCARDS_DE','cards-de.js'],['EDFAQ','faq-en.js'],['EDFAQ_DE','faq-de.js']];}
