@@ -228,14 +228,14 @@ body:not(.faqv) #faqView{display:none}
 @media (prefers-color-scheme:dark){@supports not (color:color-mix(in srgb,red 50%,blue)){
  .net{background:var(--card) linear-gradient(rgba(240,181,74,.07),rgba(240,181,74,.07))}
 }}
-/* fix_zaehler_platz 21.12.2026 */.opts.optRow{column-gap:8px}.opts.optRow #optT{flex:none;white-space:nowrap}.opts.optRow #count{flex:1 1 120px;min-width:0;margin-left:0;text-align:right;line-height:1.3}/* fix_passcode 21.12.2026 */summary .pc{font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}.meta .pcm{white-space:nowrap}</style>
+/* fix_zaehler_platz 21.12.2026 */.opts.optRow{column-gap:8px}.opts.optRow #optT{flex:none;white-space:nowrap}.opts.optRow #count{flex:1 1 120px;min-width:0;margin-left:0;text-align:right;line-height:1.3}/* fix_passcode 21.12.2026 */summary .pc{font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}.meta .pcm{white-space:nowrap}/* fix_leeren 21.12.2026 */.qwrap{position:relative;margin-top:6px}.qwrap #q{margin-top:0;padding-right:48px}#q::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}.qclr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:transparent;color:var(--mut);font:inherit;font-size:18px;line-height:1;cursor:pointer;padding:0}.qclr:hover,.qclr:focus-visible{background:var(--accbg);color:var(--fg)}.qclr[hidden]{display:none}</style>
 </head>
 <body>
 <header><div class="wrap">
 <h1>Edison-Format · Individual Card Rulings <small><span data-en="Sources:">Quellen:</span> edisonformat.com · edisonformat.net · edisonrulings.org · ygoretroformat.com</small></h1>
 <nav class="tabs" id="tabs"><button type="button" data-v="cards" class="on" data-de1="🔎 Kartensuche" data-en="🔎 Card Search">🔎 Kartensuche · Card Search</button><button type="button" data-v="faq" data-de1="💬 Interaktionen (FAQ)" data-en="💬 Interactions (FAQ)">💬 Interaktionen · Interactions (FAQ)</button><button type="button" data-v="rules" data-de1="📖 Regeln" data-en="📖 Rules">📖 Regeln · Rules</button><span class="glang" id="glang" title="Sprache · Language"><button type="button" data-g="de">DE</button><button type="button" data-g="en">EN</button><button type="button" data-g="both">DE+EN</button></span></nav>
 <div id="cardsBar">
-<input id="q" type="search" placeholder="Kartenname (DE/EN) oder Passcode …" data-en-ph="Card name (EN/DE) or passcode …" autocomplete="off" autofocus>
+<div class="qwrap"><input id="q" type="search" placeholder="Kartenname (DE/EN) oder Passcode …" data-en-ph="Card name (EN/DE) or passcode …" autocomplete="off" autofocus><button type="button" id="qClear" class="qclr" title="Suche leeren" data-en-t="Clear search" aria-label="Suche leeren" hidden>✕</button></div>
 <div class="opts optRow"><button type="button" id="optT" aria-expanded="false"><span data-en="⚙️ Filters &amp; View">⚙️ Filter &amp; Ansicht</span> <span id="optA"></span><b>▾</b></button><span id="count"></span></div>
 <div class="opts" id="optBox" hidden>
 <label><input type="checkbox" id="onlyR" checked> <span data-en="only cards with rulings or PSCT">nur Karten mit Rulings oder PSCT</span></label>
@@ -423,7 +423,7 @@ function pcH(c,pq){const s=c.pc.join(' / ');if(!pq)return esc(s);if(pq.length>=4
     if(!/^0/.test(pq)&&pcN(p).startsWith(pq))return esc(p.slice(0,z))+'<mark>'+esc(pq)+'</mark>'+esc(p.slice(z+pq.length));return esc(p);}).join(' / ');}
 function pcS(c,pq){const n=pcN(pq);if(pq.length<4)return c.pc.some(p=>p.startsWith(pq)||(!/^0/.test(pq)&&pcN(p).startsWith(pq)))?40:0;return c.pc.reduce((m,p)=>Math.max(m,pcN(p)===n?100:(p.startsWith(pq)||pcN(p).startsWith(n))?80:(p.includes(pq)||pcN(p).includes(n))?60:0),0);}
 function search(){
-  const raw=q.value.trim();const nq=norm(raw),tq=tight(raw);const only=$('onlyR').checked,full=$('full').checked;
+  $('qClear').hidden=!q.value;const raw=q.value.trim();const nq=norm(raw),tq=tight(raw);const only=$('onlyR').checked,full=$('full').checked;
   const words=nq.split(' ').filter(Boolean);
   const pcq=pcQ(tq);
   let pool=only?C.filter(c=>c.hasR):C;
@@ -450,6 +450,11 @@ function page(){const terms=q.value.trim().split(/\s+/).filter(Boolean);const f=
   const n=pgN();res.slice(shown,shown+n).forEach(c=>f.appendChild(render(c,terms)));shown=Math.min(res.length,shown+n);list.appendChild(f);
   more.hidden=shown>=res.length;more.textContent=T('Mehr anzeigen (','Show more (')+(res.length-shown)+T(' weitere)',' more)');}
 let tm;q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{search();qHash();},80);});
+/* fix_leeren 21.12.2026 */
+q.addEventListener('input',()=>{$('qClear').hidden=!q.value;});
+$('qClear').addEventListener('click',()=>{q.value='';search();qHash();q.focus();});
+document.addEventListener('edgl',()=>{const b=$('qClear');b.setAttribute('aria-label',b.title);});
+$('qClear').setAttribute('aria-label',$('qClear').title);
 function qUrl(){const v=q.value.trim();return location.pathname+location.search+(v&&!/^(rules|faq)/.test(v)?'#'+encodeURIComponent(q.value):'');}
 function qHash(){if(curV()!=='cards')return;try{history.replaceState({v:'cards',q:q.value},'',qUrl());}catch(e){}}
 ['onlyR','full','open','lang','topic'].forEach(id=>$(id).addEventListener('change',search));
