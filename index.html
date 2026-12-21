@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edison-Format – Individual Card Rulings</title>
+<style>
+:root{--bg:#f6f5f2;--fg:#1d1d1f;--mut:#6b6b70;--card:#fff;--line:#e2e0da;--acc:#8a5a00;--accbg:#fff4dc;--warn:#a33;--mon:#c8833a;--spell:#1d8a7a;--trap:#b0407a}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--fg:#ececef;--mut:#9a9aa2;--card:#1e1e22;--line:#33333a;--acc:#f0b54a;--accbg:#3a2c10;--warn:#f08080}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 16px 10px}
+.wrap{max-width:900px;margin:0 auto}
+h1{font-size:19px;margin:0 0 8px}
+h1 small{font-weight:400;color:var(--mut);font-size:13px;margin-left:6px}
+#q{width:100%;font-size:17px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg)}
+#q:focus{outline:2px solid var(--acc);border-color:transparent}
+.opts{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:13px;color:var(--mut);align-items:center}
+.opts label{cursor:pointer;user-select:none}
+.glang{display:inline-flex;margin-left:auto;border:1px solid var(--line);border-radius:999px;overflow:hidden;align-self:center}
+.glang button{font:inherit;font-size:12px;font-weight:600;padding:5px 10px;border:0;background:var(--card);color:var(--mut);cursor:pointer}
+.glang button.on{background:var(--acc);color:#fff}
+.ft-en{display:none}body.ui-en .ft-en{display:block}body.ui-en .ft-de{display:none}
+body.ui-de .g-both,body.ui-en .g-both{display:none}
+#optT{font:inherit;font-size:13px;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}#optT b{display:inline-block;margin-left:6px;transition:transform .15s}#optT[aria-expanded="true"] b{transform:rotate(180deg)}#optA{color:var(--acc);font-weight:700}
+
+#count{margin-left:auto}
+main{padding:12px 16px 60px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:0 0 8px;overflow:hidden}
+.c>summary{list-style:none;cursor:pointer;padding:10px 14px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.c>summary::-webkit-details-marker{display:none}
+.c>summary:hover{background:var(--accbg)}
+.en{font-weight:600}
+.de{color:var(--mut)}
+.tags{margin-left:auto;display:flex;gap:6px;font-size:11px}
+.tag{border:1px solid var(--line);border-radius:20px;padding:1px 8px;color:var(--mut);white-space:nowrap}
+.tag.r{border-color:var(--acc);color:var(--acc)}
+.tag.e{border-color:var(--warn);color:var(--warn)}
+.tag.gap{border-style:dashed}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none;align-self:center;background:var(--mon)}
+.dot.s{background:var(--spell)}.dot.t{background:var(--trap)}.dot.g{background:var(--mut)}
+.body{padding:2px 16px 14px;border-top:1px solid var(--line)}
+.body h3{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:14px 0 4px}
+.txt{font-style:italic;color:var(--mut);margin:4px 0;white-space:pre-line}
+.body ul{margin:4px 0;padding-left:22px}.body li{margin:3px 0}
+.body hr{border:0;border-top:1px dashed var(--line)}
+.lang{font-size:11px;font-weight:600;color:var(--acc);margin:10px 0 2px;text-transform:uppercase;letter-spacing:.05em}
+.pend{font-size:12px;color:var(--mut);font-style:italic}
+.err{background:var(--accbg);border-radius:8px;padding:6px 12px;margin-top:6px}
+.none{color:var(--mut);font-style:italic}
+a.x{color:var(--acc);text-decoration:none;border-bottom:1px dotted}
+a{color:var(--acc)}
+mark{background:var(--accbg);color:inherit;border-radius:2px}
+#more{display:block;margin:12px auto;padding:8px 18px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.net{border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 7%,var(--card));border-radius:0 8px 8px 0;padding:8px 14px 10px;margin:14px 0 4px}
+.net .nt{font-weight:700;font-size:13px;color:var(--acc)}
+.net .src{font-size:12px;color:var(--mut);margin:2px 0 6px;word-break:break-all}
+.net h4{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:8px 0 3px}
+.bx{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 10px;margin:0}.bx ul{margin:2px 0;padding-left:18px}.bx p{margin:2px 0}
+.ps{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 10px;margin:0}
+.net .nr{white-space:pre-wrap;margin:0}
+.tag.n{border-color:var(--acc);color:var(--acc)}
+.tag.f{border-color:#4a5fc1;color:#4a5fc1}.tag.ok{border-color:#2e8b57;color:#2e8b57;font-size:11px}
+.faq{border-left:4px solid #4a5fc1;background:color-mix(in srgb,#4a5fc1 8%,var(--card));border-radius:0 8px 8px 0;padding:8px 14px 10px;margin:14px 0 4px}
+.faq .nt{font-weight:700;font-size:13px;color:#4a5fc1}.faq .nt span{font-weight:400}
+.faq .src{font-size:12px;color:var(--mut);margin:2px 0 6px;word-break:break-all}
+.fnote{font-size:12px;color:var(--mut);margin:4px 0}
+.qa{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px 8px;margin:8px 0}
+.qa .chips{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;font-size:11px;color:var(--mut)}
+.chip{font:inherit;font-size:11px;border:1px solid #4a5fc1;color:#4a5fc1;background:transparent;border-radius:20px;padding:0 8px;cursor:pointer}
+.chip:hover,.chip.on{background:#4a5fc1;color:#fff}
+.fq{font-weight:600;margin:4px 0 2px}.fs{font-style:italic;color:var(--mut);margin:2px 0}.fa{margin:2px 0}
+.fmore{font:inherit;font-size:12px;margin:6px 0;padding:4px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.tag.b0,.tag.b1,.tag.b2,.tag.b3{font-weight:700;color:#fff;border:0}
+.tag.b0{background:#c0392b}.tag.b1{background:#d68910}.tag.b2{background:#2e86c1}.tag.b3{background:#555}
+.ban{display:inline-block;margin:0 0 8px;vertical-align:middle;padding:3px 10px;border-radius:6px;font-weight:700;color:#fff;font-size:13px}
+.meta .ban{margin:0 0 0 10px;padding:1px 8px;text-transform:none;letter-spacing:normal;font-size:12px}
+.ban.b0{background:#c0392b}.ban.b1{background:#d68910}.ban.b2{background:#2e86c1}.ban.b3{background:#555}
+.yrf{border:1px dashed #8e5bb5;border-radius:8px;background:color-mix(in srgb,#8e5bb5 6%,var(--card));padding:8px 12px 10px;margin:14px 0 2px}
+.yrf .yt{font-weight:700;font-size:13px;color:#8e5bb5}.yrf .yt span{font-weight:500}
+.yrf .src{font-size:12px;color:var(--mut);margin:2px 0 6px}
+.yrf ul{margin:4px 0;padding-left:20px}.tag.y{border-color:#8e5bb5;color:#8e5bb5}
+footer{font-size:12px;color:var(--mut);max-width:900px;margin:0 auto;padding:0 16px 40px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.col.cen{border-left:1px solid var(--line);padding-left:20px;color:color-mix(in srgb,var(--fg) 78%,var(--card))}
+@media(max-width:820px){.cols{grid-template-columns:1fr}.col.cen{border-left:0;padding-left:0;border-top:1px dashed var(--line);margin-top:8px}}
+.body h3{border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:18px}
+.net{margin-top:20px}
+.meta{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:12px 0 4px;font-weight:600}
+.sec{border-radius:0 8px 8px 0;padding:10px 16px 12px;margin:12px 0}
+.sec .nt{font-weight:700;font-size:15px}.sec .nt span{font-weight:500;font-size:13px}
+.sec h4{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:12px 0 4px;border-bottom:1px solid var(--line);padding-bottom:3px}
+.sec.com{border-left:4px solid var(--spell);background:color-mix(in srgb,var(--spell) 7%,var(--card))}
+.sec.com .nt{color:var(--spell)}
+.net{margin-top:12px!important}
+.sec .src{font-size:12px;color:var(--mut);margin:2px 0 6px;word-break:break-all}
+[hidden]{display:none!important}.lay{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;vertical-align:middle}
+.lay button{font:inherit;font-size:12px;border:0;background:var(--card);color:var(--fg);padding:3px 9px;cursor:pointer}
+.lay button+button{border-left:1px solid var(--line)}
+.lay button.on{background:var(--acc);color:#111;font-weight:600}
+body.side .wrap,body.side footer{max-width:min(96vw,1900px)}
+body.side .secs{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-items:start}
+body.side .secs>.sec{margin-top:12px!important}
+body.side .secs:has(.faq){grid-template-columns:1fr 1fr 1fr}
+@media(max-width:1300px){body.side .secs:has(.faq){grid-template-columns:1fr 1fr}body.side .secs>.faq{grid-column:1/-1}}
+@media(max-width:1500px){body.side .secs .sec:not(.faq) .cols{grid-template-columns:1fr}body.side .secs .sec:not(.faq) .col.cen{border-left:0;padding-left:0;border-top:1px dashed var(--line);margin-top:8px}}
+@media(max-width:900px){body.side .secs{grid-template-columns:1fr}}
+
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.tabs button{font:inherit;font-size:14px;padding:6px 14px;border:1px solid var(--line);border-radius:20px;background:var(--card);color:var(--fg);cursor:pointer}
+.tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+@media (prefers-color-scheme:dark){.tabs button.on{color:#141416}}
+.tabs .glang{display:inline-flex;margin-left:auto;border:1px solid var(--line);border-radius:999px;overflow:hidden;align-self:center;flex:none}
+.tabs .glang button{font-size:12px;font-weight:600;padding:5px 10px;border:0;border-radius:0;background:var(--card);color:var(--mut)}
+.tabs .glang button.on{background:var(--acc);color:#fff}
+@media (prefers-color-scheme:dark){.tabs .glang button.on{color:#141416}}
+body.rules #cardsBar,body.rules #cardsView,body.rules #more{display:none}
+body:not(.rules) #rulesView{display:none}
+body.faqv #cardsBar,body.faqv #cardsView,body.faqv #more,body.faqv #rulesView{display:none}
+body:not(.faqv) #faqView{display:none}
+#faqView .hero{margin:4px 0 16px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:flex-end;justify-content:space-between}
+#faqView .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:0}
+#faqView .hero h2{margin:2px 0 4px;font-size:24px}#faqView .hero .subt{color:var(--mut);font-size:14px;margin:0;max-width:760px}
+#faqView .hbtn{display:flex;gap:8px}#faqView .hbtn a{font-size:13px;padding:7px 12px;border-radius:8px;border:1px solid var(--acc);text-decoration:none;color:var(--acc)}#faqView .hbtn a.pri{background:var(--acc);color:#fff}
+#faqView .flay{display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+#faqView .fpanel{position:sticky;top:120px;max-height:calc(100vh - 140px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px}
+#faqView .fpanel h3{margin:0;font-size:17px}#faqView .frow{display:flex;justify-content:space-between;align-items:center}
+#faqView .fpanel p{margin:4px 0;color:var(--mut);font-size:13px}#faqView .fpanel hr{border:0;border-top:1px solid var(--line);margin:12px 0}
+#faqView .fpanel input[type=search]{width:100%;box-sizing:border-box;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);margin-top:6px}
+#faqView .fmeta{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:6px}
+#faqView .clr{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:6px;background:none;color:var(--fg);padding:3px 8px;cursor:pointer}
+#faqView .ac{position:relative}#faqView .sugg{position:absolute;left:0;right:0;top:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;z-index:5;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+#faqView .sugg button{display:block;width:100%;text-align:left;font:inherit;font-size:13px;padding:6px 10px;border:0;background:none;color:var(--fg);cursor:pointer}#faqView .sugg button:hover{background:var(--accbg)}
+#faqView .selc{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}#faqView .selc button{font:inherit;font-size:12px;border:1px solid var(--acc);border-radius:14px;background:var(--accbg);color:var(--fg);padding:2px 8px;cursor:pointer}
+#faqView .tf{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}#faqView .tf button{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:14px;background:none;color:var(--fg);padding:3px 9px;cursor:pointer}#faqView .tf button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#faqView .fitem{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:0 0 12px}
+#faqView .fh{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}#faqView .fh h3{margin:0;font-size:16px;line-height:1.35}#faqView .fh h3 small{display:block;font-weight:400;color:var(--mut);font-size:13px;margin-top:2px}
+#faqView .vb{flex:none;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;cursor:help;border:0}
+#faqView .vb.ok{background:#1f8a4c;color:#fff}#faqView .vb.no{background:#d98a00;color:#fff}
+#faqView .fchips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}#faqView .fchips a{font-size:12px;border:1px solid var(--line);border-radius:14px;padding:2px 9px;text-decoration:none;color:var(--spell)}
+#faqView .fsc{border-top:1px dashed var(--line);padding-top:8px}#faqView .fsc .sct{font-weight:600}#faqView .fsc p{margin:4px 0}
+#faqView .rtags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}#faqView .rtags button,#faqView .rtags a{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:6px;background:none;color:var(--fg);padding:3px 9px;cursor:pointer;text-decoration:none}#faqView .rtags button.rtg{border-color:var(--acc);color:var(--acc)}
+#faqView .empty{color:var(--mut);padding:20px;text-align:center}
+@media(max-width:900px){#faqView .flay{grid-template-columns:1fr}#faqView .fpanel{position:static;max-height:none}}
+#rulesView{max-width:min(96vw,1400px);margin:0 auto;padding:16px;display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:start}
+#rnav{position:sticky;top:120px;max-height:calc(100vh - 140px);overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:6px}
+#rnav a{display:block;padding:6px 10px;border-radius:7px;color:var(--fg);text-decoration:none;font-size:14px;line-height:1.3}
+#rnav a small{display:block;color:var(--mut);font-size:12px}
+#rnav a:hover{background:var(--accbg)}#rnav a.on{background:var(--acc);color:#fff}#rnav a.on small{color:#fff}
+#rbody{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;min-width:0}
+#rbody h2{margin:0 0 4px;font-size:21px}#rbody .sub{color:var(--mut);font-size:14px;margin-bottom:10px}
+#rbody .rcols{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}#rbody .rcols.one{grid-template-columns:1fr}
+#rbody .rcol+.rcol{border-left:1px solid var(--line);padding-left:28px}
+#rbody .rcol>.lh{font-size:12px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;margin:6px 0}
+#rbody h3{font-size:16px;margin:16px 0 4px}#rbody ul{padding-left:22px}#rbody li{margin:3px 0}
+#rbody a.rc{color:var(--spell)}#rbody .pend{color:var(--mut);font-style:italic}
+#rbody .rmeta{margin:6px 0 12px;font-size:13px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+@media(max-width:900px){#rulesView{grid-template-columns:1fr}#rnav{position:static;max-height:none}#rbody .rcols{grid-template-columns:1fr}#rbody .rcol+.rcol{border-left:0;padding-left:0;border-top:1px dashed var(--line);margin-top:10px}}
+/* fix_pruefung 21.12.2026 */
+.tags{flex-wrap:wrap;justify-content:flex-end}
+.body,#rbody,#faqView .fitem,.bx,.ps{word-break:break-word;overflow-wrap:anywhere}
+.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.mwarn{margin-top:8px;padding:6px 10px;border-radius:8px;background:var(--accbg);color:var(--warn);font-size:13px}
+#toTop{position:fixed;right:14px;bottom:18px;z-index:9;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:22px;line-height:1;box-shadow:0 2px 10px rgba(0,0,0,.25);cursor:pointer}
+#rnav .rnt{display:none}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){
+ body.side .secs{grid-template-columns:minmax(0,1fr)}
+ body.side .secs:has(.faq){grid-template-columns:minmax(0,1fr)}
+ body.side .secs>.faq{grid-column:auto}
+ .layL{display:none}
+ input,select,textarea,#faqView .fpanel input[type=search]{font-size:16px}
+ #rnav .rnt{display:block;width:100%;text-align:left;font:inherit;font-weight:600;padding:9px 10px;border:0;border-radius:7px;background:var(--accbg);color:var(--fg);cursor:pointer}
+ #rnav:not(.open) a{display:none}
+ #rnav.open .rnt{margin-bottom:4px}
+}
+@media(max-width:700px){
+ header{position:static;padding:10px 12px 8px}
+ h1{font-size:17px;margin:0 0 6px}
+ h1 small{display:none}
+ .tabs{gap:5px;margin:0 0 8px}
+ .tabs button{font-size:13px;padding:5px 11px}
+ .tabs .glang button{padding:5px 9px}
+ main{padding:10px 10px 60px}
+ .c>summary{padding:10px 12px}
+ .body{padding:2px 10px 12px}
+ .sec{padding:8px 10px 10px}
+ .bx,.ps{padding:6px 8px}
+ #rulesView{padding:10px}
+ #rbody{padding:12px 14px}
+}
+@media (prefers-color-scheme:dark){#rnav a.on,#rnav a.on small,#faqView .tf button.on,#faqView .hbtn a.pri,.glang button.on{color:#141416}}
+/* fix_links 21.12.2026 */
+.nolink{color:var(--mut)}
+#faqView .fchips span.nolink{font-size:12px;border:1px dashed var(--line);border-radius:14px;padding:2px 9px}
+/* fix_runde2 21.12.2026 */
+/* 1 Querformat am Handy: Kopf nicht fest, kompakt */
+@media (max-height:500px) and (orientation:landscape){
+ header{position:static;padding:8px 14px 6px}
+ h1{font-size:16px;margin:0 0 6px}
+ h1 small{display:none}
+ .tabs{gap:5px;margin:0 0 6px}
+ .tabs button{font-size:13px;padding:5px 11px}
+ .tabs .glang button{padding:5px 9px}
+ #faqView .fpanel,#rnav{top:8px;max-height:calc(100vh - 16px)}
+}
+/* 2+3 FAQ am Handy: Filter einklappbar, englischer Titel in eigener Zeile */
+#faqView .fxt{display:none}
+@media(max-width:900px){
+ #faqView .fxt{display:block;width:100%;margin-top:10px;text-align:left;font:inherit;font-size:14px;font-weight:600;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--accbg);color:var(--fg);cursor:pointer}
+ #faqView .fpanel:not(.fxo) .fx{display:none}
+ body:not(.ui-de):not(.ui-en) #faqView .hero h2 .fh2en{display:block;margin-top:2px}
+ #faqView .hero h2 .fh2en .dot{display:none}
+}
+@media(max-width:700px){
+ #faqView .hero{margin:0 0 10px}
+ #faqView .hero h2{font-size:20px}
+ #faqView .hero .subt{font-size:13px}
+}
+/* 10 Ersatz fuer Browser ohne color-mix (iOS vor 16.2) */
+@supports not (color:color-mix(in srgb,red 50%,blue)){
+ .net{background:var(--card) linear-gradient(rgba(138,90,0,.07),rgba(138,90,0,.07))}
+ .sec.com{background:var(--card) linear-gradient(rgba(29,138,122,.07),rgba(29,138,122,.07))}
+ .faq{background:var(--card) linear-gradient(rgba(74,95,193,.08),rgba(74,95,193,.08))}
+ .yrf{background:var(--card) linear-gradient(rgba(142,91,181,.06),rgba(142,91,181,.06))}
+ .col.cen{color:var(--fg)}
+}
+@media (prefers-color-scheme:dark){@supports not (color:color-mix(in srgb,red 50%,blue)){
+ .net{background:var(--card) linear-gradient(rgba(240,181,74,.07),rgba(240,181,74,.07))}
+}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Edison-Format · Individual Card Rulings <small><span data-en="Sources:">Quellen:</span> edisonformat.com · edisonformat.net · edisonrulings.org · ygoretroformat.com</small></h1>
+<nav class="tabs" id="tabs"><button type="button" data-v="cards" class="on" data-de1="🔎 Kartensuche" data-en="🔎 Card Search">🔎 Kartensuche · Card Search</button><button type="button" data-v="faq" data-de1="💬 Interaktionen (FAQ)" data-en="💬 Interactions (FAQ)">💬 Interaktionen · Interactions (FAQ)</button><button type="button" data-v="rules" data-de1="📖 Regeln" data-en="📖 Rules">📖 Regeln · Rules</button><span class="glang" id="glang" title="Sprache · Language"><button type="button" data-g="de">DE</button><button type="button" data-g="en">EN</button><button type="button" data-g="both">DE+EN</button></span></nav>
+<div id="cardsBar">
+<input id="q" type="search" placeholder="Kartenname auf Deutsch oder Englisch …  z. B. „Urteilsdrache“ oder „Black Garden“" data-en-ph="Card name in English or German …  e.g. “Judgment Dragon” or “Gefallener Engel”" autocomplete="off" autofocus>
+<div class="opts"><button type="button" id="optT" aria-expanded="false"><span data-en="⚙️ Filters &amp; View">⚙️ Filter &amp; Ansicht</span> <span id="optA"></span><b>▾</b></button><span id="count"></span></div>
+<div class="opts" id="optBox" hidden>
+<label><input type="checkbox" id="onlyR" checked> <span data-en="only cards with rulings or PSCT">nur Karten mit Rulings oder PSCT</span></label>
+<label><input type="checkbox" id="full"> <span data-en="also search ruling text">auch im Ruling-Text suchen</span></label>
+<label><input type="checkbox" id="open"> <span data-en="expand all">alle aufklappen</span></label>
+<label><span data-en="FAQ topic:">FAQ-Thema:</span> <select id="topic"><option value="" data-en="all topics">alle Themen</option></select></label>
+<select id="lang" hidden><option value="both">Deutsch + Englisch</option><option value="de">nur Deutsch</option><option value="en">nur Englisch</option></select>
+<label class="layL"><span data-en="Sections:">Abschnitte:</span> <span class="lay" id="lay"><button type="button" data-l="stack" title="Abschnitte untereinander" data-en-t="Sections stacked" data-en="stacked">untereinander</button><button type="button" data-l="side" title=".com, .net und FAQ nebeneinander" data-en-t=".com, .net and FAQ side by side" data-en="side by side">nebeneinander</button></span></label>
+</div></div></div></header>
+<div id="loadbox" hidden style="max-width:700px;margin:30px auto;padding:16px 20px;border:1px solid var(--line);border-radius:10px;background:var(--card)"><b id="lbH"></b> <span id="lbI"></span><br><br><span id="lbS"></span><br><br><label><span id="lbL"></span> <input type="file" id="lbFile" accept=".js,.json" multiple></label> <button type="button" id="lbGo" hidden></button><div id="lbMsg" style="color:var(--warn);margin-top:8px"></div><p id="lbP" style="font-size:13px;color:var(--mut);margin:12px 0 0"></p></div>
+<main class="wrap" id="cardsView"><div id="list"></div><button id="more" hidden>Mehr anzeigen</button></main>
+<main class="wrap" id="faqView">
+<div class="hero"><div><p class="eyebrow">edisonrulings.org</p><h2><span data-en="Card Interactions (FAQ)">Karten-Interaktionen (FAQ)</span> <span class="g-both fh2en" style="font-weight:400;color:var(--mut);font-size:16px"><span class="dot">· </span>Card Interactions (FAQ)</span></h2>
+<p class="subt" data-en="Search interaction scenarios by card name, ruling text or reference.">Durchsuche Interaktions-Szenarien nach Kartenname, Ruling-Text oder Verweis.</p></div>
+</div>
+<div class="flay"><aside class="fpanel">
+<div class="frow"><h3 data-en="Search">Suche</h3><button type="button" class="clr" id="fclr" data-en="Reset filters">Filter zurücksetzen</button></div><p data-en="Cards, rulings or references.">Karten, Rulings oder Verweise.</p>
+<input id="fqq" type="search" placeholder="z. B. „Sangan“ oder „Damage Step“" data-en-ph="e.g. “Sangan” or “Damage Step”" autocomplete="off">
+<div class="fmeta"><span id="fcount"></span><span id="ftotal"></span></div>
+<button type="button" class="fxt" id="fxT" aria-expanded="false"></button><div class="fx">
+<hr><p data-en="Must include specific card(s)">Muss bestimmte Karte(n) enthalten</p><div class="selc" id="fsel"></div>
+<div class="ac"><input id="fcq" type="search" placeholder="z. B. „Sangan“" data-en-ph="e.g. “Sangan”" autocomplete="off"><div class="sugg" id="fsug" hidden></div></div>
+<hr><p data-en="Filter by rule topic. Multiple selection possible.">Nach Regelthema filtern. Mehrfachauswahl möglich.</p><div class="tf" id="ftags"></div></div>
+<select id="flang" hidden><option value="both">Deutsch + Englisch</option><option value="de">nur Deutsch</option><option value="en">nur Englisch</option></select>
+</aside><div class="fres"><div id="flist"></div><button id="fmore2" hidden data-en="Load more">Mehr laden</button></div></div></main>
+<main id="rulesView"><aside id="rnav"></aside><article id="rbody"></article></main>
+<footer>
+<div class="ft-de">
+Rulings: Sammlung von <a href="https://www.edisonformat.com/rulings.html" target="_blank" rel="noopener">edisonformat.com</a> (basierend auf der archivierten UDE Gameplay FAQ und Konami Card-Ruling-Dokumenten), inkl. „Relevant Functional Errata“. Rulings auf Englisch (Original) und Deutsch (Übersetzung von Claude, 2205 von 2205 Abschnitten übersetzt). Deutsche Kartennamen und Kartentexte aus der deutschen Kartenliste. Pro Karte bis zu drei Abschnitte: oben (grün) die historischen Pre-UTW-Rulings von edisonformat.com, darunter (gold) Edison-Accurate PSCT und Revised/Post-UTW Rulings von <a href="https://edisonformat.net/card" target="_blank" rel="noopener">edisonformat.net</a> (Englisch original, Deutsch übersetzt von Claude, Stand 20.12.2026), danach (blau) die FAQ von edisonrulings.org.
+Bannliste: <span class="tag b0">Verboten</span> <span class="tag b1">Limitiert</span> <span class="tag b2">Semi-limitiert</span> <span class="tag b3">Nicht erlaubt</span> = Edison-Format-Bannliste (Stand März 2010) nach edisonformat.net; „Nicht erlaubt“ = Karte ist im Format nicht zugelassen. Zusätzlich (lila, gestrichelt, im edisonformat.net-Abschnitt) Pre-UTW-Rulings von <a href="https://ygoretroformat.com/rulings/" target="_blank" rel="noopener">ygoretroformat.com</a>, die auf edisonformat.com/.net fehlen (dort ohne Quellenangabe; bei Widerspruch gilt edisonformat.net).
+Markierung <span class="tag gap">DE-Name fehlt</span>: Eintrag konnte keiner Karte der Kartenliste zugeordnet werden. Stand der Daten: 21.12.2026.<br>FAQ: 10.962 Frage-Antwort-Rulings von <a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> (Englisch original, Deutsch übersetzt von Claude: 10962 übersetzt), mit Themenfilter. „geprüft“ = auf edisonrulings.org als verifiziert markiert.
+</div><div class="ft-en">
+Rulings: collection from <a href="https://www.edisonformat.com/rulings.html" target="_blank" rel="noopener">edisonformat.com</a> (based on the archived UDE Gameplay FAQ and Konami card ruling documents), incl. “Relevant Functional Errata”. Rulings in English (original) and German (translated by Claude). German card names and card texts from the German card list. Per card up to three sections: on top (green) the historical Pre-UTW rulings from edisonformat.com, below (gold) Edison-Accurate PSCT and Revised/Post-UTW rulings from <a href="https://edisonformat.net/card" target="_blank" rel="noopener">edisonformat.net</a> (English original, German translated by Claude, as of 2026-12-20), then (blue) the FAQ from edisonrulings.org.
+Banlist: <span class="tag b0">Forbidden</span> <span class="tag b1">Limited</span> <span class="tag b2">Semi-Limited</span> <span class="tag b3">Not allowed</span> = Edison Format banlist (March 2010) per edisonformat.net; “Not allowed” = card is not legal in the format. Additionally (purple, dashed, inside the edisonformat.net section) Pre-UTW rulings from <a href="https://ygoretroformat.com/rulings/" target="_blank" rel="noopener">ygoretroformat.com</a> that are missing on edisonformat.com/.net (no source cited there; in case of conflict, edisonformat.net takes precedence).
+Marker <span class="tag gap">no German name</span>: entry could not be matched to a card in the card list. Data as of 21.12.2026.<br>FAQ: 10.962 question-and-answer rulings from <a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> (English original, German translated by Claude), with topic filter. “verified” = marked as verified on edisonrulings.org.
+</div>
+</footer>
+<script>
+(function(){let g='both';try{g=localStorage.getItem('edGL')||'both';}catch(e){}if(!['de','en','both'].includes(g))g='both';
+const ED=window.ED_UI={g:g,T:(de,en)=>ED.g==='en'?en:de,set:null};
+function apply(){const en=ED.g==='en';document.documentElement.lang=en?'en':'de';
+  document.body.classList.toggle('ui-en',en);document.body.classList.toggle('ui-de',ED.g==='de');
+  document.querySelectorAll('[data-en]').forEach(el=>{if(el.dataset.deo===undefined)el.dataset.deo=el.innerHTML;el.innerHTML=en?el.dataset.en:(ED.g==='de'&&el.dataset.de1!==undefined?el.dataset.de1:el.dataset.deo);});
+  document.querySelectorAll('[data-en-ph]').forEach(el=>{if(el.dataset.pho===undefined)el.dataset.pho=el.placeholder;el.placeholder=en?el.dataset.enPh:el.dataset.pho;});
+  document.querySelectorAll('[data-en-t]').forEach(el=>{if(el.dataset.to===undefined)el.dataset.to=el.title;el.title=en?el.dataset.enT:el.dataset.to;});
+  document.querySelectorAll('#glang button').forEach(b=>b.classList.toggle('on',b.dataset.g===ED.g));
+  ['lang','flang'].forEach(id=>{const x=document.getElementById(id);if(x)x.value=ED.g;});}
+ED.set=function(v){ED.g=v;try{localStorage.setItem('edGL',v);}catch(e){}apply();document.dispatchEvent(new Event('edgl'));};
+apply();
+document.getElementById('glang').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.g!==ED.g)ED.set(b.dataset.g);});
+})();
+</script>
+<script>window.ED_FILES=[["EDCARDS","cards-en.js"],["EDCARDS_DE","cards-de.js"],["EDFAQ","faq-en.js"],["EDFAQ_DE","faq-de.js"]];</script>
+<script src="data/cards-en.js"></script>
+<script src="data/cards-de.js"></script>
+<script src="data/faq-en.js"></script>
+<script src="data/faq-de.js"></script>
+<script>
+function start(D){
+const C=D.cards;
+const norm=s=>(s||'').toLowerCase().replace(/ß/g,'ss').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[’'"„“”«»\-–.,:;!?#&()\/]/g,' ').replace(/\s+/g,' ').trim();
+const tight=s=>norm(s).replace(/ /g,'');
+const tmp=document.createElement('div');
+const strip=h=>{tmp.innerHTML=h||'';return tmp.textContent};
+const F=window.EDFAQ||{tags:[],items:[],slug:{}};const FTL=new Map(F.tags.map(x=>[x.id,x.de||x.label]));
+const FTLE={"segoc":"SEGOC","priority":"Priority","damage-step":"Damage Step","missing-timing":"Missing Timing","both-those-them":"Multiple Targets","only-1-active-field-spell":"1 Field Spell","phase-dependent-mandatory-trigger-effects":"Phase Triggers","trigger-location-recognition":"Trigger Recognition","life-points-costs":"Pay Life","end-of-turn-discard":"End-Turn Discard","changing-control":"Changing Control","trap-monster-zone-blocking":"Trap Monsters","infinite-loops":"Infinite Loops","summon-negate":"Summon Negate","union":"Union","conjunctions":"Conjunctions","gemini":"Gemini","target":"Target","modifiers":"ATK/DEF Modifiers","retaining-information":"Retaining Information","battle-phase":"Battle Phase","battle-replay":"Battle Replay"};
+F.tags.forEach(x=>{if(x.label&&!FTLE[x.id])FTLE[x.id]=x.label;});
+const tl=id=>window.ED_UI.g==='en'?(FTLE[id]||(id.charAt(0).toUpperCase()+id.slice(1).replace(/-/g,' '))):(FTL.get(id)||id);
+const GEN={en:'General FAQ (no specific card)',de:'Allgemeine FAQ (ohne bestimmte Karte)',g:1,gf:1,t:'Gruppe',fq:[]};
+{const byEn=new Map();C.forEach(c=>{byEn.set(tight(c.en),c);if(c.nn)byEn.set(tight(c.nn),c);});
+ F.items.forEach((it,j)=>{let hit=0;(it.c||[]).forEach(n=>{const c=byEn.get(tight(n));if(c){if(!c.fq)c.fq=[];if(!c.fq.includes(j))c.fq.push(j);hit=1;}});if(!hit)GEN.fq.push(j);});
+ if(GEN.fq.length)C.push(GEN);}
+C.forEach((c,i)=>{c.i=i;const al=(c.al||[]);c.k=[c.en,c.de,...al].map(tight).join('|');c.kw=[c.en,c.de,...al].map(norm).join(' | ');c.hasR=!!(c.r||c.er||c.nr||c.np||c.fq||c.y);});
+const byName=new Map();C.forEach(c=>{byName.set(tight(c.en),c);if(c.de)byName.set(tight(c.de),c);});
+const $=id=>document.getElementById(id);
+const ED=window.ED_UI,T=(de,en)=>ED.T(de,en),EN=()=>ED.g==='en';
+const BANLd=['Verboten','Limitiert','Semi-limitiert','Nicht erlaubt'],BANXd=['0 Exemplare erlaubt','max. 1 Exemplar','max. 2 Exemplare','im Format nicht zugelassen'];
+const BANLe=['Forbidden','Limited','Semi-Limited','Not allowed'],BANXe=['0 copies allowed','max. 1 copy','max. 2 copies','not legal in the format'];
+const BANL=new Proxy([],{get:(o,k)=>(EN()?BANLe:BANLd)[k]}),BANX=new Proxy([],{get:(o,k)=>(EN()?BANXe:BANXd)[k]});
+const TYDE={'Effect Monster':'Effektmonster','Spell Card':'Zauberkarte','Trap Card':'Fallenkarte','Normal Monster':'Normales Monster','Fusion Monster':'Fusionsmonster','Flip Effect Monster':'Flipeffektmonster','Tuner Monster':'Empfängermonster','Synchro Monster':'Synchromonster','Gemini Monster':'Zwillingsmonster','Union Effect Monster':'Union-Effektmonster','Spirit Monster':'Spiritmonster','Ritual Monster':'Ritualmonster','Ritual Effect Monster':'Ritual-Effektmonster','Toon Monster':'Toonmonster','Normal Tuner Monster':'Normales Empfängermonster','Im Format nicht erlaubt':'Im Format nicht erlaubt','Gruppe / Allgemein':'Gruppe / Allgemein'};
+const TYEN={'Im Format nicht erlaubt':'Not allowed in the format','Gruppe / Allgemein':'Group / General'};
+const ty=t=>ED.g==='de'?(TYDE[t]||t):ED.g==='en'?(TYEN[t]||t):t;
+const q=$('q'),list=$('list'),more=$('more'),cnt=$('count');
+let res=[],shown=0;const PAGE=60,PAGE_M=20;
+const pgN=()=>$('open').checked&&matchMedia('(max-width:900px)').matches?PAGE_M:PAGE;
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+function hl(text,terms){text=String(text);const ts=terms.filter(t=>t.length>=2).sort((a,b)=>b.length-a.length).map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
+  if(!ts.length)return esc(text);const re=new RegExp('('+ts.join('|')+')','ig');
+  return text.split(re).map((s,i)=>i%2?'<mark>'+esc(s)+'</mark>':esc(s)).join('');}
+function linkify(html){ // make quoted card names clickable
+  return html.replace(/([„“"])([^„“”"<]{2,80})([“”"])/g,(m,a,n,b)=>{const c=byName.get(tight(n));return c?a+'<a class="x" href="#" data-n="'+esc(c.en)+'">'+n+'</a>'+b:m;});}
+function dotCls(t){t=t||'';return /Spell/.test(t)?'s':/Trap/.test(t)?'t':/Gruppe/.test(t)||!t?'g':'';}
+function render(c,terms){
+  const d=document.createElement('details');d.className='c';d.dataset.i=c.i;if($('open').checked)d.open=true;
+  const tags=[];
+  if(c.b!=null)tags.push('<span class="tag b'+c.b+'">'+BANL[c.b]+'</span>');
+  if(c.r)tags.push('<span class="tag r">Rulings</span>');
+  if(c.er)tags.push('<span class="tag e">Errata</span>');
+  if(c.y)tags.push('<span class="tag y">ygoretroformat</span>');
+  if(c.nm)tags.push('<span class="tag gap">'+T('DE-Name fehlt','no German name')+'</span>');
+  if(c.g&&!c.gf)tags.push('<span class="tag">'+T('Allgemein','General')+'</span>');
+  if(c.np||c.nr)tags.push('<span class="tag n">edisonformat.net</span>');
+  if(c.fq)tags.push('<span class="tag f">FAQ '+c.fq.length+'</span>');
+  const gde=ED.g==='de'&&c.de;d.innerHTML='<summary><span class="dot '+dotCls(c.t)+'"></span><span class="en">'+hl(gde?c.de:c.en,terms)+'</span>'+(c.de&&c.de!==c.en?'<span class="de">'+hl(gde?c.en:c.de,terms)+'</span>':'')+'<span class="tags">'+tags.join('')+'</span></summary>';
+  d.addEventListener('toggle',()=>{if(d.open&&!d.querySelector('.body'))d.appendChild(body(c));if(d.open)alignBan(d);},{once:false});
+  if(d.open){d.appendChild(body(c));requestAnimationFrame(()=>alignBan(d));}
+  return d;}
+function eff(t){return String(t||'').replace(/\r/g,'').replace(/([.!?)])[ \t]+(?=[A-ZÄÖÜ①-⑳„"“])/g,'$1\n').replace(/\n{2,}/g,'\n');}
+function numDe(en,de,dn){if(!en||!de)return de;if(dn&&!/[①-⑳]/.test(circ(de))){const L=eff(circ(de)).split('\n').filter(s=>s.trim());if(L.length===dn.length)return L.map((s,i)=>dn[i]>='1'&&dn[i]<='9'?String.fromCharCode(0x245F+ +dn[i])+' '+s:s).join('\n');}const ce=eff(circ(en)),m=ce.match(/^[①-⑳]/gm)||[];if(!m.length||/[①-⑳]/.test(de))return de;const L=eff(circ(de)).split('\n').filter(s=>s.trim());return L.length===m.length?L.map((s,i)=>m[i]+' '+s).join('\n'):de;}
+function circ(s){return String(s||'').replace(/\((\d{1,2})\)/g,(m,n)=>(n>=1&&n<=20)?String.fromCharCode(0x245F+ +n):m);}
+function bx(h){return h?'<div class="bx">'+circ(h)+'</div>':h;}
+function both(en,de,wrap){const L=$('lang').value;const W=h=>wrap?'<div class="err">'+h+'</div>':h;
+  if(L==='both'&&de)return '<div class="cols"><div class="col"><div class="lang">Deutsch</div>'+W(linkify(de))+'</div><div class="col cen"><div class="lang">English</div>'+W(linkify(en))+'</div></div>';
+  let h='';
+  if(L!=='en'){h+=(L==='both'?'<div class="lang">Deutsch</div>':'')+(de?W(linkify(de)):'<p class="pend">'+T('Deutsche Übersetzung folgt noch.','German translation pending.')+'</p>');}
+  if(L!=='de'||!de){h+=(L==='both'||(L==='de'&&!de)?'<div class="lang">English</div>':'')+W(linkify(en));}
+  return h;}
+function netList(h){const out=[];let ul=null;h.split('\n').forEach(l=>{const m=/^\s*●\s*/.exec(l);if(m){if(!ul){ul=[];}ul.push('<li>'+l.slice(m[0].length)+'</li>');}else{if(ul){out.push('<ul>'+ul.join('')+'</ul>');ul=null;}if(l.trim())out.push('<p class="nr">'+l+'</p>');}});if(ul)out.push('<ul>'+ul.join('')+'</ul>');return out.join('');}
+const CMAP={'union-monsters':'union-monster-conditions','substep-triggers':'the-7-timing-damage-step'};
+function compLink(slug,en){let id=slug.toLowerCase();id=CMAP[id]||id;const t=((window.EDRULES||{}).topics||[]).find(x=>x.id===id);if(!t)return null;
+  return '<a class="rl" href="#rules/'+id+'" data-r="'+id+'">📖 '+esc(en?t.t:(t.td||t.t))+'</a>';}
+function netTxt(s,en){return linkify(esc(s).replace(/&quot;/g,'"')).replace(/https?:\/\/(?:www\.)?edisonformat\.net\/rules\/compendium\/([A-Za-z0-9-]+)/g,(m,sl)=>compLink(sl,en)||m).replace(/(https?:\/\/[^\s<"]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');}
+const SLUGEN={};for(const k in (F.slug||{}))SLUGEN[F.slug[k]]=k;
+function fixLinks(h){if(!h)return h;const ids=((window.EDRULES||{}).topics||[]).map(t=>t.id);return String(h)
+  .replace(/<a\b[^>]*href="http:\/\/localhost:3000\/cards\/([^"#?]+)"[^>]*>/g,(m,sl)=>SLUGEN[sl]?'<a class="rc" href="#" data-n="'+esc(SLUGEN[sl])+'">':m)
+  .replace(/<a\b[^>]*href="https:\/\/edisonrulings\.org\/\?i=([\w-]+)"[^>]*>/g,(m,i)=>F.items.some(x=>x.i===i)?'<a href="#faq?i='+i+'">':m)
+  .replace(/<a\b[^>]*href="https?:\/\/(?:www\.)?edisonformat\.(?:com\/format-rules\.html|net\/rules\/compendium\/([A-Za-z0-9-]+))"[^>]*>/g,(m,sl)=>{let id=sl?sl.toLowerCase():'end-of-turn-discard';id=CMAP[id]||id;return ids.includes(id)?'<a class="rl" href="#rules/'+id+'" data-r="'+id+'">':m;})
+  .replace(/https:\/\/edisonrulings\.org\/home\//g,'https://www.edisonformat.com/home/')
+  .replace(/https:\/\/db\.ygorganization\.com\//g,'https://db.ygoresources.com/');}
+function net(c){const u='https://edisonformat.net/card?name='+encodeURIComponent(c.nn||c.en);
+  return '<section class="sec net"><div class="nt">Edisonformat.net <span>(Revised, Post-UTW Rulings)</span></div><div class="src">'+T('Quelle:','Source:')+' '+((c.np||c.nr||c.b===3)?'<a href="'+u+'" target="_blank" rel="noopener">'+esc(u)+'</a>':'<span class="nolink">'+T('– (diese Karte steht nicht auf edisonformat.net)','– (this card is not listed on edisonformat.net)')+'</span>')+'</div>'
+   +'<h4>Edison-Accurate PSCT</h4>'+(c.np?both('<pre class="ps">'+esc(circ(c.np))+'</pre>',c.npDe?'<pre class="ps">'+esc(circ(c.npDe))+'</pre>':'',false):'<p class="none">'+T('Kein Edison-Accurate PSCT für diese Karte.','No Edison-Accurate PSCT for this card.')+'</p>')
+   +'<h4>'+(ED.g==='de'?'Karten-Rulings':'Card Rulings')+'</h4>'+(c.nr?both(bx(netList(netTxt(c.nr,true))),c.nrDe?bx(netList(netTxt(c.nrDe,false))):'',false):'<p class="none">'+T('Auf edisonformat.net keine Rulings für diese Karte.','No rulings for this card on edisonformat.net.')+'</p>')+(c.y?yrf(c):'')+'</section>';}
+function yrf(c){const ul=a=>'<ul>'+a.map(x=>'<li>'+esc(x).replace(/&quot;/g,'"')+'</li>').join('')+'</ul>';const de=c.y.every(x=>x[1]);
+  return '<div class="yrf"><div class="yt">Ygoretroformat.com <span>'+T('(zusätzliche Pre-UTW-Rulings, ohne Quellenangabe)','(additional Pre-UTW rulings, no source cited)')+'</span></div><div class="src">'+T('Quelle:','Source:')+' <a href="'+esc(c.yu)+'" target="_blank" rel="noopener">'+esc(c.yu)+'</a> · '+c.y.length+T(' Rulings, die weder auf edisonformat.com/.net noch in den FAQ stehen. Bei Widerspruch gilt edisonformat.net.',' rulings that are neither on edisonformat.com/.net nor in the FAQ. In case of conflict, edisonformat.net takes precedence.')+'</div>'
+   +both(bx(ul(c.y.map(x=>x[0]))),de?bx(ul(c.y.map(x=>x[1]))):(c.y.some(x=>x[1])?bx(ul(c.y.map(x=>x[1]||'(Übersetzung folgt) '+x[0]))):''),false)+'</div>';}
+function qa(q,s,a){return '<p class="fq">'+esc(circ(q))+'</p>'+(s?'<p class="fs">'+esc(circ(s))+'</p>':'')+'<p class="fa">'+esc(circ(a))+'</p>';}
+const FSTEP=40;
+function fboth(en,de){const L=$('lang').value;const P='<p class="pend">'+T('Deutsche Übersetzung folgt noch.','German translation pending.')+'</p>';
+  if(L==='en')return linkify(en);if(L==='de')return de?linkify(de):P+linkify(en);
+  return '<div class="cols"><div class="col"><div class="lang">Deutsch</div>'+(de?linkify(de):P)+'</div><div class="col cen"><div class="lang">English</div>'+linkify(en)+'</div></div>';}
+function faqItems(c,from){const tp=$('topic').value;let ids=c.fq||[];if(tp)ids=ids.filter(j=>F.items[j].t.includes(tp));let h='';
+  ids.slice(from,from+FSTEP).forEach(j=>{const it=F.items[j];
+    const oth=(it.c||[]).filter(n=>tight(n)!==tight(c.en)&&tight(n)!==tight(c.nn||''));
+    const chips=it.t.map(x=>'<button type="button" class="chip'+(x===tp?' on':'')+'" data-t="'+esc(x)+'">'+esc(tl(x))+'</button>').join('')+(it.v?'<span class="tag ok">'+T('geprüft','verified')+'</span>':'')
+      +(oth.length?'<span>'+T('mit: ','with: ')+oth.map(n=>fcard(n)?'<a class="x" href="#" data-n="'+esc(fcard(n).en)+'">'+esc(ED.g==='de'&&fcard(n).de?fcard(n).de:n)+'</a>':'<span class="nolink">'+esc(n)+'</span>').join(', ')+'</span>':'');
+    h+='<div class="qa"><div class="chips">'+chips+'</div>'+fboth(qa(it.q,it.s,it.a),it.qd?qa(it.qd,it.sd,it.ad):'')+'</div>';});
+  return [h,ids.length];}
+function faq(c){const tp=$('topic').value;const all=(c.fq||[]).length;const [h0,n]=faqItems(c,0);
+  const u=c.gf?'https://edisonrulings.org/':(F.slug[c.en]||F.slug[c.nn])?'https://edisonrulings.org/cards/'+(F.slug[c.en]||F.slug[c.nn]):'https://edisonrulings.org/?q='+encodeURIComponent(c.en);
+  let h='<section class="sec faq"><div class="nt">Edisonrulings.org <span>(FAQ / Card Interactions)</span></div><div class="src">'+T('Quelle:','Source:')+' <a href="'+u+'" target="_blank" rel="noopener">'+esc(u)+'</a></div>';
+  h+='<div class="fnote">'+(tp?n+T(' von ',' of ')+all+T(' FAQs zum Thema „',' FAQs on “')+esc(tl(tp))+'“':all+' FAQs')+'</div><div class="fl">'+h0+'</div>';
+  if(n>FSTEP)h+='<button type="button" class="fmore" data-k="'+FSTEP+'">'+T('Weitere FAQs anzeigen (','Show more FAQs (')+(n-FSTEP)+')</button>';
+  return h+'</section>';}
+function alignBan(d){const t=d.querySelector('summary .tags'),bn=d.querySelector('.meta .ban');if(!t||!bn||!d.open)return;
+  bn.style.marginLeft='10px';const tl=(t.firstElementChild||t).getBoundingClientRect().left,bl=bn.getBoundingClientRect().left;
+  if(!tl||!bl)return;const dx=Math.min(tl-bl,Math.min(t.getBoundingClientRect().right,bn.parentNode.getBoundingClientRect().right-1)-bn.getBoundingClientRect().right);if(dx>0)bn.style.marginLeft=(10+dx)+'px';}
+window.addEventListener('resize',()=>document.querySelectorAll('details[open]').forEach(alignBan));
+function deD(s){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s);return m?m[3]+'.'+m[2]+'.'+m[1]:s;}
+function body(c){
+  const b=document.createElement('div');b.className='body';let h='';
+  if(c.gf){b.innerHTML=faq(c);return b;}
+  const banH=c.b!=null?'<span class="ban b'+c.b+'">'+T('Edison-Bannliste: ','Edison banlist: ')+BANL[c.b]+' ('+BANX[c.b]+')</span>':'';
+  if(c.t&&!c.g)h+='<div class="meta">'+esc(ty(c.t))+(c.d?T(' · seit ',' · since ')+esc(EN()?c.d:deD(c.d)):'')+(c.al?T(' · früher: ',' · formerly: ')+esc(c.al.join(' / ')):'')+(banH?' '+banH:'')+'</div>';
+  else if(banH)h+='<div>'+banH+'</div>';
+  if(c.g){h+=(c.x?'<p class="txt">'+esc(c.x)+'</p>':'');}
+  else h+='<div class="secs">';
+  h+='<section class="sec com"><div class="nt">Edisonformat.com <span>(Historical, Pre-UTW Rulings)</span></div><div class="src">'+T('Quelle:','Source:')+' <a href="https://www.edisonformat.com/rulings" target="_blank" rel="noopener">https://www.edisonformat.com/rulings</a></div>';
+  if(!c.g&&(c.x||c.ct||c.ctDe)){h+='<h4>'+(ED.g==='de'?'Kartentext':'Card Text')+'</h4>';const tde=numDe(c.ct,c.x||c.ctDe,c.dn);
+    h+=c.ct?both('<pre class="ps" lang="en">'+esc(eff(circ(c.ct)))+'</pre>',tde?'<pre class="ps">'+esc(eff(circ(tde)))+'</pre>':'',false):'<pre class="ps">'+esc(eff(circ(tde)))+'</pre>';}
+  if(c.er)h+='<h4>'+(ED.g==='de'?'Relevante funktionale Errata':'Relevant Functional Errata')+''+(c.erNote?' – '+esc(c.erNote):'')+'</h4>'+both(fixLinks(c.er),fixLinks(c.erDe),true);
+  if(c.r)h+='<h4>'+(ED.g==='de'?'Karten-Rulings':'Card Rulings')+'</h4>'+both(bx(fixLinks(c.r)),bx(fixLinks(c.rDe)),false);
+  if(!c.r&&!c.er)h+='<p class="none">'+T('Für diese Karte stehen auf edisonformat.com keine individuellen Rulings.','edisonformat.com lists no individual rulings for this card.')+'</p>';
+  if(c.r&&!/<li/.test(c.r))h+='<p class="none">'+T('Auf edisonformat.com steht hier nur der Kartentext, keine einzelnen Rulings.','edisonformat.com only lists the card text here, no individual rulings.')+'</p>';
+  if(c.y&&c.g)h+=yrf(c);
+  h+='</section>'+(c.g?'':net(c))+(c.fq?faq(c):'')+(c.g?'':'</div>');
+  b.innerHTML=h;return b;}
+function search(){
+  const raw=q.value.trim();const nq=norm(raw),tq=tight(raw);const only=$('onlyR').checked,full=$('full').checked;
+  const words=nq.split(' ').filter(Boolean);
+  let pool=only?C.filter(c=>c.hasR):C;
+  const tp=$('topic').value;if(tp)pool=pool.filter(c=>c.fq&&c.fq.some(j=>F.items[j].t.includes(tp)));
+  if(!tq){res=pool;}
+  else{
+    const scored=[];
+    for(const c of pool){
+      let s=0;const en=tight(c.en),de=tight(c.de);
+      if(en===tq||de===tq)s=100;
+      else if(en.startsWith(tq)||de.startsWith(tq))s=80;
+      else if(c.k.includes(tq))s=60;
+      else if(words.every(w=>c.kw.includes(w)))s=50;
+      else if(full){if(c.ft===undefined)c.ft=norm(strip(c.r)+' '+strip(c.rDe)+' '+strip(c.er)+' '+strip(c.erDe)+' '+(c.x||'')+' '+(c.ct||'')+' '+(c.nr||'')+' '+(c.nrDe||'')+' '+(c.np||'')+' '+(c.npDe||'')+' '+(c.fq||[]).map(j=>{const it=F.items[j];return it.q+' '+it.s+' '+it.a+' '+(it.qd||'')+' '+(it.sd||'')+' '+(it.ad||'')}).join(' '));if(words.every(w=>c.ft.includes(w)))s=10;}
+      if(s)scored.push([s,c]);
+    }
+    scored.sort((a,b)=>b[0]-a[0]||a[1].en.localeCompare(b[1].en));res=scored.map(x=>x[1]);
+  }
+  list.innerHTML='';shown=0;page();
+  cnt.textContent=res.length+T(' von ',' of ')+(tp?pool.length+T(' Karten mit FAQ zu „',' cards with FAQ on “')+tl(tp)+'“':only?pool.length+T(' Karten werden angezeigt.',' cards shown.'):C.length+T(' Karten',' cards'));
+}
+function page(){const terms=q.value.trim().split(/\s+/).filter(Boolean);const f=document.createDocumentFragment();
+  const n=pgN();res.slice(shown,shown+n).forEach(c=>f.appendChild(render(c,terms)));shown=Math.min(res.length,shown+n);list.appendChild(f);
+  more.hidden=shown>=res.length;more.textContent=T('Mehr anzeigen (','Show more (')+(res.length-shown)+T(' weitere)',' more)');}
+let tm;q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{search();qHash();},80);});
+function qUrl(){const v=q.value.trim();return location.pathname+location.search+(v&&!/^(rules|faq)/.test(v)?'#'+encodeURIComponent(q.value):'');}
+function qHash(){if(curV()!=='cards')return;try{history.replaceState({v:'cards',q:q.value},'',qUrl());}catch(e){}}
+['onlyR','full','open','lang','topic'].forEach(id=>$(id).addEventListener('change',search));
+function topicOpts(){const cnt={};F.items.forEach(it=>it.t.forEach(x=>cnt[x]=(cnt[x]||0)+1));const sel=$('topic');const v=sel.value;
+ sel.querySelectorAll('option[value]:not([value=""])').forEach(o=>o.remove());
+ Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]).forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=tl(x)+' ('+cnt[x]+')';sel.appendChild(o);});sel.value=v;}
+topicOpts();
+list.addEventListener('click',e=>{const ch=e.target.closest('.chip');if(ch){e.preventDefault();$('topic').value=ch.dataset.t;search();window.scrollTo(0,0);return;}
+  const fm=e.target.closest('.fmore');if(fm){const d=fm.closest('details');const c=C[+d.dataset.i];const k=+fm.dataset.k;const [h,n]=faqItems(c,k);
+    fm.previousElementSibling.insertAdjacentHTML('beforeend',h);const k2=k+FSTEP;if(k2>=n)fm.remove();else{fm.dataset.k=k2;fm.textContent=T('Weitere FAQs anzeigen (','Show more FAQs (')+(n-k2)+')';}}});
+function setLay(l){document.body.classList.toggle('side',l==='side');document.querySelectorAll('#lay button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));try{localStorage.setItem('edLay',l);}catch(e){}}
+let L0='stack';try{L0=localStorage.getItem('edLay')||'stack';}catch(e){}setLay(L0);
+$('lay').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLay(b.dataset.l);});
+more.addEventListener('click',page);
+list.addEventListener('click',e=>{const rl=e.target.closest('a.rl');if(rl){e.preventDefault();navPush('#rules/'+rl.dataset.r);setView('rules',rl.dataset.r);return;}const a=e.target.closest('a.x');if(!a)return;e.preventDefault();navPush('#'+encodeURIComponent(a.dataset.n));q.value=a.dataset.n;$('onlyR').checked=false;search();const f=list.querySelector('details');if(f){f.open=true;}window.scrollTo(0,0);});
+
+// ---- Interactions (FAQ) view (wie edisonrulings.org) ----
+const FBYEN=new Map();C.forEach(c=>{if(c.gf)return;FBYEN.set(tight(c.en),c);if(c.nn)FBYEN.set(tight(c.nn),c);});
+const FTAGEN={};let fres=[],fshown=0,fready=false,fSelT=[],fSelC=[],fOne='';const FSTEP2=10;
+const fcard=n=>FBYEN.get(tight(n));
+const fname=n=>{const c=fcard(n);return !EN()&&c&&c.de&&c.de!==c.en?c.de+' · '+n:n;};
+function fk(it){if(it.k1===undefined){const dn=(it.c||[]).map(n=>{const c=fcard(n);return n+' '+(c&&c.de||'')}).join(' ');
+  it.k1=norm((it.q||'')+' '+(it.qd||'')+' '+dn);it.k2=norm(it.s+' '+it.a+' '+(it.sd||'')+' '+(it.ad||'')+' '+it.t.map(t=>tl(t)+' '+(FTAGEN[t]||t)).join(' '));}}
+function ftopic(tg){const t=(window.EDRULES||{topics:[]}).topics.find(x=>(x.tags||[]).includes(tg));return t?t.id:'';}
+function fcol(de,en){const L=$('flang').value;const P='<p class="pend">'+T('Deutsche Übersetzung folgt noch.','German translation pending.')+'</p>';
+  if(L==='en')return en;if(L==='de')return de||P+en;
+  return '<div class="cols"><div class="col"><div class="lang">Deutsch</div>'+(de||P)+'</div><div class="col cen"><div class="lang">English</div>'+en+'</div></div>';}
+function fitem(j){const it=F.items[j];const L=$('flang').value;
+  const ti=L==='en'?esc(circ(it.q)):(it.qd?esc(circ(it.qd))+(L==='both'?'<small>'+esc(circ(it.q))+'</small>':''):esc(circ(it.q)));
+  const vb=it.v?'<button type="button" class="vb ok" title="'+T('Von einer Person geprüft, die sich mit den Yu-Gi-Oh!-Regeln auskennt. Geprüfte Interaktionen geben die Ruling-Logik mit höherer Wahrscheinlichkeit richtig wieder.','Verified by someone familiar with the Yu-Gi-Oh! rules. Verified interactions are more likely to reflect the correct ruling logic.')+'">✓</button>'
+    :'<button type="button" class="vb no" title="'+T('Diese Interaktion ist noch nicht geprüft. Bis zur Bestätigung als vorläufig betrachten.','This interaction has not been verified yet. Treat it as provisional until confirmed.')+'">!</button>';
+  const chips=(it.c||[]).map(n=>fcard(n)?'<a class="x" href="#" data-n="'+esc(fcard(n).en)+'">'+esc(fname(n))+'</a>':'<span class="nolink" title="'+T('keine Edison-Karte, daher keine Kartenseite','not an Edison card, so no card page')+'">'+esc(n)+'</span>').join('');
+  const sc=(s,a)=>'<div class="sct">'+linkify(esc(circ(s)))+'</div><p>'+linkify(esc(circ(a)))+'</p>';
+  const tags=it.t.map(tg=>'<button type="button" class="rtg" data-t="'+esc(tg)+'" data-r="'+ftopic(tg)+'" title="'+(ftopic(tg)?T('Regelthema öffnen','open rule topic'):T('nach Thema filtern','filter by topic'))+'">'+esc(tl(tg))+'</button>').join('');
+  return '<article class="fitem"><div class="fh"><h3>'+ti+'</h3>'+vb+'</div>'+(chips?'<div class="fchips">'+chips+'</div>':'')
+    +'<div class="fsc">'+fcol(it.qd?sc(it.sd,it.ad):'',sc(it.s,it.a))+'</div>'
+    +'<div class="rtags">'+tags+'<button type="button" class="cpy" data-i="'+esc(it.i||'')+'"'+(/^https?:$/.test(location.protocol)?'':' title="'+T('Kopiert den Link zu dieser Frage auf edisonrulings.org (eine lokale Datei lässt sich nicht verlinken).','Copies the link to this question on edisonrulings.org (a local file cannot be linked).')+'"')+'>'+T('Link kopieren','Copy link')+'</button>'
+    +'</div></article>';}
+function fsync(){const pr=new URLSearchParams();const qv=$('fqq').value.trim();
+  if(fOne)pr.set('i',fOne);else{if(qv)pr.set('q',qv);if(fSelT.length)pr.set('tag',fSelT.join(','));fSelC.forEach(c=>pr.append('card',c));}
+  const want='#faq'+(pr.toString()?'?'+pr.toString():'');if(document.body.classList.contains('faqv')&&location.hash!==want)history.replaceState(null,'',want);}
+function fsearch(keep){if(keep&&fready)return;fready=true;
+  const W=norm($('fqq').value).split(' ').filter(Boolean);const out=[];
+  if(fOne&&(W.length||fSelT.length||fSelC.length))fOne='';
+  F.items.forEach((it,j)=>{if(fOne){if(it.i===fOne)out.push(j);return;}
+    if(W.length){fk(it);if(!W.every(w=>it.k1.includes(w))&&!W.every(w=>it.k2.includes(w)))return;}
+    if(fSelT.length&&!fSelT.every(t=>it.t.includes(t)))return;
+    if(fSelC.length&&!fSelC.every(c=>(it.c||[]).some(n=>tight(n)===tight(c))))return;
+    out.push(j);});
+  const ex=j=>{const cs=(F.items[j].c||[]).map(tight);return fSelC.length&&cs.length===fSelC.length&&fSelC.every(c=>cs.includes(tight(c)))?0:1;};
+  out.sort((a,b)=>(F.items[b].v?1:0)-(F.items[a].v?1:0)||ex(a)-ex(b)||a-b);fres=out;
+  $('flist').innerHTML=out.length?'':'<div class="empty">'+T('Keine Interaktion passt zu dieser Suche.','No interaction matches this search.')+'</div>';fshown=0;fpage();
+  const LC=EN()?'en-US':'de-DE';$('fcount').textContent=fres.length.toLocaleString(LC)+T(' Interaktionen',' interactions');$('ftotal').textContent=F.items.length.toLocaleString(LC)+T(' gesamt',' total');
+  $('fsel').innerHTML=fSelC.map(c=>'<button type="button" data-c="'+esc(c)+'">'+esc(fname(c))+' ×</button>').join('');
+  document.querySelectorAll('#ftags button').forEach(b=>b.classList.toggle('on',fSelT.includes(b.dataset.t)));fxLbl();fsync();}
+function fpage(){let h='';fres.slice(fshown,fshown+FSTEP2).forEach(j=>h+=fitem(j));fshown=Math.min(fres.length,fshown+FSTEP2);
+  $('flist').insertAdjacentHTML('beforeend',h);$('fmore2').hidden=fshown>=fres.length;}
+function fxLbl(){const b=$('fxT');if(!b)return;const n=fSelT.length+fSelC.length;const o=b.parentNode.classList.contains('fxo');
+  b.textContent=T('Karten- und Themenfilter','Card and topic filters')+(n?' · '+n+T(' aktiv',' active'):'')+(o?' ▴':' ▾');b.setAttribute('aria-expanded',o);}
+function fparse(hs){const i=hs.indexOf('?');if(i<0)return;const pr=new URLSearchParams(hs.slice(i+1));
+  $('fqq').value=pr.get('q')||'';fSelT=(pr.get('tag')||'').split(',').filter(Boolean);fSelC=pr.getAll('card');fOne=pr.get('i')||'';fready=false;}
+{let ftm;const re=()=>{fready=false;fsearch();};
+ $('fqq').addEventListener('input',()=>{clearTimeout(ftm);ftm=setTimeout(re,120);});
+ $('flang').addEventListener('change',re);
+ const cnt={};F.items.forEach(it=>it.t.forEach(x=>cnt[x]=(cnt[x]||0)+1));
+ const ftagsR=()=>{$('ftags').innerHTML=F.tags.filter(t=>cnt[t.id]).map(t=>'<button type="button" data-t="'+esc(t.id)+'" title="'+cnt[t.id]+T(' Interaktionen',' interactions')+'">'+esc(tl(t.id))+'</button>').join('');};ftagsR();
+ document.addEventListener('edgl',()=>{ftagsR();re();});
+ $('ftags').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=b.dataset.t;fSelT=fSelT.includes(t)?fSelT.filter(x=>x!==t):[...fSelT,t];re();});
+ $('fclr').addEventListener('click',()=>{$('fqq').value='';$('fcq').value='';fSelT=[];fSelC=[];fOne='';$('fsug').hidden=true;re();});
+ const NAMES=[];{const seen=new Set();F.items.forEach(it=>(it.c||[]).forEach(n=>{const k=tight(n);if(!seen.has(k)){seen.add(k);const c=fcard(n);NAMES.push([n,norm(n+' '+(c&&c.de||''))]);}}));}
+ $('fcq').addEventListener('input',()=>{const v=norm($('fcq').value);const sg=$('fsug');if(!v){sg.hidden=true;return;}
+   const hit=NAMES.filter(x=>x[1].includes(v)&&!fSelC.includes(x[0])).slice(0,8);sg.innerHTML=hit.map(x=>'<button type="button" data-c="'+esc(x[0])+'">'+esc(fname(x[0]))+'</button>').join('');sg.hidden=!hit.length;});
+ $('fsug').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fSelC.push(b.dataset.c);$('fcq').value='';$('fsug').hidden=true;re();});
+ $('fsel').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fSelC=fSelC.filter(c=>c!==b.dataset.c);re();});
+ $('fmore2').addEventListener('click',fpage);
+ $('fxT').addEventListener('click',()=>{$('fxT').parentNode.classList.toggle('fxo');fxLbl();});fxLbl();
+ $('flist').addEventListener('click',e=>{const t=e.target.closest('.rtg');if(t){if(t.dataset.r){navPush('#rules/'+t.dataset.r);setView('rules',t.dataset.r);}else{fSelT=[t.dataset.t];re();window.scrollTo(0,0);}return;}
+   const cp=e.target.closest('.cpy');if(cp){const web=/^https?:$/.test(location.protocol);const u=web?location.href.split('#')[0]+'#faq?i='+encodeURIComponent(cp.dataset.i):'https://edisonrulings.org/?i='+encodeURIComponent(cp.dataset.i);
+     const done=()=>{cp.textContent=web?T('Kopiert','Copied'):T('edisonrulings.org-Link kopiert','edisonrulings.org link copied');setTimeout(()=>cp.textContent=T('Link kopieren','Copy link'),2000);};
+     if(navigator.clipboard&&cp.dataset.i)navigator.clipboard.writeText(u).then(done,()=>window.prompt(T('Diesen Link kopieren:','Copy this link:'),u));else window.prompt(T('Diesen Link kopieren:','Copy this link:'),u);return;}
+   const a=e.target.closest('a.x');if(a){e.preventDefault();navPush('#'+encodeURIComponent(a.dataset.n));setView('cards');q.value=a.dataset.n;$('onlyR').checked=false;search();const f=list.querySelector('details');if(f)f.open=true;window.scrollTo(0,0);}});}
+const R=window.EDRULES||{topics:[]};let curRule='';
+function safeDec(s){try{return decodeURIComponent(s);}catch(e){return s;}}
+function curV(){return document.body.classList.contains('rules')?'rules':document.body.classList.contains('faqv')?'faq':'cards';}
+function navPush(url){try{const cur=curV()==='cards'?qUrl():location.href;history.replaceState({v:curV(),q:q.value},'',cur);history.pushState(null,'',url);}catch(e){}}
+function route(st){const hh=location.hash;
+  if(hh.startsWith('#rules')){curRule=safeDec(hh.slice(7));setView('rules',curRule);return;}
+  if(hh.startsWith('#faq')){fparse(hh);fready=false;setView('faq');return;}
+  const want=st&&st.q!=null?st.q:safeDec(hh.slice(1));setView('cards');if(q.value!==want){q.value=want;search();}}
+function rntLabel(){const t=R.topics.find(x=>x.id===curRule);return '☰ '+(t?T('Thema: ','Topic: ')+(EN()?t.t:(t.td||t.t)):T('Themen – Übersicht','Topics – Overview'))+' ▾';}
+function setView(v,rid){document.body.classList.toggle('rules',v==='rules');document.body.classList.toggle('faqv',v==='faq');if(v==='faq'){fsearch(true);fsync();}document.querySelectorAll('#tabs button[data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
+  if(v==='rules'){showRule(rid||curRule||'');}else if(v!=='faq'){if(location.hash.startsWith('#rules')||location.hash.startsWith('#faq'))history.replaceState(null,'',location.pathname+location.search);}}
+function ruleNav(){const nav=$('rnav');const en=EN(),bo=ED.g==='both';let h='<button type="button" class="rnt"></button><a href="#rules" data-r="">'+(en?'Overview':'Übersicht'+(bo?'<small>Edison Rules</small>':''))+'</a>';
+  R.topics.forEach(t=>{const ti=en?t.t:(t.td||t.t),sub=bo&&t.td?esc(t.t):'',old=t.old?T('älterer Eintrag','older entry'):'';
+    h+='<a href="#rules/'+t.id+'" data-r="'+t.id+'">'+esc(ti)+((sub||old)?'<small>'+sub+(sub&&old?' · ':'')+old+'</small>':'')+'</a>';});nav.innerHTML=h;
+  nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.r===curRule&&document.body.classList.contains('rules')));}
+
+function rcols(de,en){const L=$('lang').value;const pd=de||'<p class="pend">'+T('Deutsche Übersetzung folgt noch.','German translation pending.')+'</p>';
+  if(L==='de')return '<div class="rcols one"><div class="rcol">'+circ(pd)+'</div></div>';if(L==='en')return '<div class="rcols one"><div class="rcol">'+circ(en)+'</div></div>';
+  return '<div class="rcols"><div class="rcol"><div class="lh">Deutsch</div>'+circ(pd)+'</div><div class="rcol"><div class="lh">English</div>'+circ(en)+'</div></div>';}
+function showRule(id,how){curRule=id;const b=$('rbody');const t=R.topics.find(x=>x.id===id);
+  document.querySelectorAll('#rnav a').forEach(a=>a.classList.toggle('on',a.dataset.r===(t?id:'')));
+  if(!t){b.innerHTML='<h2>'+(EN()?'Edison Rules':'Edison-Regeln'+(ED.g==='both'?' <span style="font-weight:400;color:var(--mut)">· Edison Rules</span>':''))+'</h2><div class="sub">'+T('Regeln, in denen sich das Edison-Format vom heutigen Yu-Gi-Oh! unterscheidet. Links ein Thema wählen.','Rules in which the Edison Format differs from modern Yu-Gi-Oh!. Choose a topic on the left.')+'</div>'+rcols(fixLinks(R.introd),fixLinks(R.intro))+
+     '<p style="margin-top:14px;font-size:13px;color:var(--mut)">'+T('Quelle:','Source:')+' <a href="https://edisonrulings.org/rules/compendium" target="_blank" rel="noopener">edisonrulings.org – Rule Compendium</a></p>';}
+  else{const cnt=tg=>F.items.reduce((n,it)=>n+(it.t.includes(tg)?1:0),0);
+    let meta=t.tags.map(tg=>{const n=cnt(tg);return n?'<button type="button" class="chip rt" data-t="'+tg+'">'+T('FAQs zum Thema „','FAQs on “')+esc(tl(tg))+'“ ('+n+')</button>':''}).join('');
+    if(t.src){const su=/edisonformat\.net\/rules\/compendium/i.test(t.src)?'https://edisonrulings.org/rules/compendium':t.src.charAt(0)==='/'?'https://edisonrulings.org'+t.src:t.src;meta+='<a href="'+su+'" target="_blank" rel="noopener">'+T('Quelle ↗','Source ↗')+'</a>';}
+    b.innerHTML='<h2>'+esc(EN()?t.t:(t.td||t.t))+'</h2>'+(t.td&&ED.g==='both'?'<div class="sub">'+esc(t.t)+'</div>':'')+'<div class="rmeta">'+meta+'</div>'+rcols(fixLinks(t.hd),fixLinks(t.h));}
+  const want=t?'#rules/'+id:'#rules';if(location.hash!==want)history.replaceState(null,'',want);
+  const rb=document.querySelector('#rnav .rnt');if(rb)rb.textContent=rntLabel();
+  if(how==='keep'){}else if(how==='jump'&&matchMedia('(max-width:900px)').matches&&document.body.classList.contains('rules')){const hd=document.querySelector('header');const off=getComputedStyle(hd).position==='sticky'?hd.offsetHeight:0;
+    window.scrollTo(0,Math.max(0,$('rulesView').getBoundingClientRect().top+scrollY-off-6));}else window.scrollTo(0,0);}
+ruleNav();
+$('tabs').addEventListener('click',e=>{const bt=e.target.closest('button[data-v]');if(!bt)return;const v=bt.dataset.v;
+  if(v!==curV())navPush(v==='cards'?qUrl():'#'+v+(v==='rules'&&curRule?'/'+curRule:''));setView(v);});
+$('rnav').addEventListener('click',e=>{if(e.target.closest('.rnt')){$('rnav').classList.toggle('open');return;}const a=e.target.closest('a');if(!a)return;e.preventDefault();
+  if(a.dataset.r!==curRule)navPush(a.dataset.r?'#rules/'+a.dataset.r:'#rules');$('rnav').classList.remove('open');showRule(a.dataset.r,'jump');});
+$('rbody').addEventListener('click',e=>{const a=e.target.closest('a.rc');if(a){e.preventDefault();navPush('#'+encodeURIComponent(a.dataset.n));setView('cards');q.value=a.dataset.n;$('onlyR').checked=false;search();const f=list.querySelector('details');if(f)f.open=true;window.scrollTo(0,0);return;}
+  const r=e.target.closest('a.rl');if(r){e.preventDefault();navPush(r.getAttribute('href'));showRule(r.getAttribute('href').slice(7),'jump');return;}
+  const c=e.target.closest('.rt');if(c){navPush(location.pathname+location.search);setView('cards');$('topic').value=c.dataset.t;q.value='';search();window.scrollTo(0,0);}});
+document.addEventListener('edgl',()=>{topicOpts();ruleNav();if(document.body.classList.contains('rules'))showRule(curRule,'keep');search();});
+window.addEventListener('popstate',e=>route(e.state));
+window.addEventListener('hashchange',()=>route(history.state));
+const h=safeDec(location.hash.slice(1));
+if(h.startsWith('rules')){search();setView('rules',h.slice(6));}else if(h.startsWith('faq')){search();fparse(h);setView('faq');}else{if(h)q.value=h;}
+if(!h.startsWith('rules')&&!h.startsWith('faq'))
+search();
+}
+function mergeDE(){
+  const C=window.EDCARDS,CD=window.EDCARDS_DE;
+  if(C&&CD&&!C._de){C._de=1;CD.forEach((d,i)=>{let e=C[i];if(!e||e.name!==d.name)e=C.find(x=>x.name===d.name);if(!e)return;
+    for(const k in d)if(k!=='page'&&k!=='name')e[k]=d[k];
+    if(d.page&&e.page)for(const k in d.page){if(k==='yDe'){if(e.page.y)e.page.y=e.page.y.map((r,j)=>[r[0],d.page.yDe[j]||''])}else e.page[k]=d.page[k];}});}
+  if(C&&!CD)C.forEach(e=>{if(e.page&&!e.page.de)e.page.de=e.page.en;});
+  const F=window.EDFAQ,FD=window.EDFAQ_DE;
+  if(F&&FD&&!F._de){F._de=1;F.tags.forEach(t=>{if(FD.tags[t.id])t.de=FD.tags[t.id];});const m=new Map(FD.items.map(x=>[x.i,x]));
+    F.items.forEach(it=>{const d=m.get(it.i);if(d){for(const k of ['qd','sd','ad'])if(d[k]!==undefined)it[k]=d[k];}});}
+  const R=window.EDRULES,RD=window.EDRULES_DE;
+  if(R&&RD&&!R._de){R._de=1;R.introd=RD.introd;const m=new Map(RD.topics.map(x=>[x.id,x]));R.topics.forEach(t=>{const d=m.get(t.id);if(d){t.td=d.td;t.hd=d.hd;}});}
+}
+function boot(arr,isPages){mergeDE();const cards=(isPages?arr.slice():arr.map(e=>e.page).filter(Boolean)).sort((a,b)=>a.en.toLowerCase().localeCompare(b.en.toLowerCase()));
+  document.getElementById('loadbox').hidden=true;start({cards});}
+const LT=(de,en)=>window.ED_UI&&window.ED_UI.g==='en'?en:de;
+function edNeed(){return window.ED_FILES||[['EDCARDS','cards-en.js'],['EDCARDS_DE','cards-de.js'],['EDFAQ','faq-en.js'],['EDFAQ_DE','faq-de.js']];}
+function edMissTxt(m){const nm=m.map(x=>x[1]).join(', ');const p=[];
+  if(m.some(x=>/_DE$/.test(x[0])))p.push(LT('deutsche Texte fehlen','German texts are missing'));
+  if(m.some(x=>x[0]==='EDFAQ'))p.push(LT('die FAQ fehlt','the FAQ is missing'));
+  return LT('Hinweis: ohne '+nm+' gestartet – ','Note: started without '+nm+' – ')+p.join(LT(' und ',' and '))+'.';}
+function edMiss(m){const d=document.createElement('div');d.className='mwarn';d.id='mwarn';d._m=m;d.textContent=edMissTxt(m);document.querySelector('header .wrap').appendChild(d);}
+function lbRender(){const NEED=edNeed();const cd=x=>'<code>'+x+'</code>';const fl=NEED.map(x=>cd(x[1]));
+  const lst=fl.length>1?fl.slice(0,-1).join(', ')+LT(' und ',' and ')+fl[fl.length-1]:fl[0];const g=id=>document.getElementById(id);
+  g('lbH').textContent=LT('Daten nicht gefunden.','Data not found.');
+  g('lbI').innerHTML=LT('Normalerweise liegen '+lst+' im Ordner '+cd('data')+' neben '+cd('index.html')+' und werden automatisch geladen.','Normally '+lst+' are in the folder '+cd('data')+' next to '+cd('index.html')+' and load automatically.');
+  g('lbS').innerHTML=NEED.map(x=>cd(x[1])+': <b>'+(window[x[0]]?LT('geladen ✓','loaded ✓'):LT('fehlt','missing'))+'</b>').join(' · ');
+  g('lbL').textContent=LT('Dateien hier auswählen (alle .js-Dateien aus dem Ordner data, auch mehrere zugleich):','Select the files here (all .js files from the data folder, several at once):');
+  g('lbGo').textContent=LT('Mit den vorhandenen Dateien starten','Start with the available files');
+  g('lbP').textContent=LT('Am Smartphone: das ZIP zuerst entpacken. Öffnet der Dateimanager die Seite ohne Daten, hier einfach alle vier .js-Dateien aus dem Ordner data auswählen (mehrere auf einmal möglich).','On a smartphone: unzip the ZIP first. If the file manager opens the page without data, simply select all four .js files from the data folder here (several at once).');}
+function tryBoot(force){const lb=document.getElementById('loadbox');const miss=edNeed().filter(x=>!window[x[0]]);
+  if(window.EDCARDS&&(!miss.length||force)){boot(window.EDCARDS,false);if(miss.length)edMiss(miss);return;}
+  lb.hidden=false;lbRender();document.getElementById('lbGo').hidden=!window.EDCARDS;}
+document.addEventListener('edgl',()=>{if(!document.getElementById('loadbox').hidden)lbRender();const w=document.getElementById('mwarn');if(w&&w._m)w.textContent=edMissTxt(w._m);});
+function readData(txt,name){txt=txt.replace(/^\uFEFF/,'');
+  if(/^\s*[\[{]/.test(txt)){const o=JSON.parse(txt);if(Array.isArray(o))window.EDCARDS=o;else if(o&&o.items)window.EDFAQ=o;else throw new Error(LT('unbekanntes Format','unknown format'));}
+  else (new Function(txt))();}
+const readF=f=>f.text?f.text():new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=()=>no(r.error);r.readAsText(f);});
+document.getElementById('lbFile').addEventListener('change',async ev=>{const msg=document.getElementById('lbMsg');msg.textContent='';
+  for(const f of ev.target.files){try{readData(await readF(f),f.name);}catch(e){msg.textContent=LT('Konnte '+f.name+' nicht lesen: ','Could not read '+f.name+': ')+e.message;}}
+  ev.target.value='';tryBoot(false);});
+document.getElementById('lbGo').addEventListener('click',()=>tryBoot(true));
+tryBoot(false);
+</script>
+<script>
+(function(){const t=document.getElementById('optT'),b=document.getElementById('optBox'),a=document.getElementById('optA');
+function set(o){b.hidden=!o;t.setAttribute('aria-expanded',o);try{localStorage.setItem('edOpt',o?'1':'0')}catch(e){}}
+function act(){const n=[document.getElementById('topic').value,document.getElementById('full').checked,!document.getElementById('onlyR').checked,document.getElementById('open').checked].filter(Boolean).length;a.textContent=n?'· '+n+(window.ED_UI.g==='en'?' active ':' aktiv '):'';}
+let o=false;try{o=localStorage.getItem('edOpt')==='1'}catch(e){}set(o);
+t.addEventListener('click',()=>set(b.hidden));b.addEventListener('change',act);document.addEventListener('edgl',act);act();
+})();
+(function(){const b=document.createElement('button');b.id='toTop';b.type='button';b.textContent='↑';b.title='Nach oben · Back to top';b.setAttribute('aria-label',b.title);b.hidden=true;document.body.appendChild(b);
+let tk=0;const mq=matchMedia('(max-width:700px),(max-height:500px) and (orientation:landscape)');
+addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;b.hidden=!mq.matches||scrollY<innerHeight*1.2;});},{passive:true});
+b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));})();
+</script>
+</body>
+</html>
