@@ -65,6 +65,8 @@
 							data-en-al="Search: card name or passcode"
 							placeholder="Kartenname (DE/EN) oder Passcode …"
 							data-en-ph="Card name (EN/DE) or passcode …"
+							data-ph-s="Name/Passcode …"
+							data-en-ph-s="Name/passcode …"
 							autocomplete="off"
 							autofocus
 						/><button
@@ -86,15 +88,17 @@
 						><span id="count"></span>
 					</div>
 					<div class="opts" id="optBox" hidden>
-						<label
+						<label class="chk"
 							><input type="checkbox" id="onlyR" checked />
 							<span data-en="only cards with rulings or PSCT">nur Karten mit Rulings oder PSCT</span></label
 						>
-						<label
+						<label class="chk"
 							><input type="checkbox" id="full" />
 							<span data-en="also search ruling text">auch im Ruling-Text suchen</span></label
 						>
-						<label><input type="checkbox" id="open" /> <span data-en="expand all">alle aufklappen</span></label>
+						<label class="chk"
+							><input type="checkbox" id="open" /> <span data-en="expand all">alle aufklappen</span></label
+						>
 						<label
 							><span data-en="FAQ topic:">FAQ-Thema:</span>
 							<select id="topic">
@@ -194,6 +198,8 @@
 						data-en-al="Search the FAQ"
 						placeholder="z. B. „Sangan“ oder „Damage Step“"
 						data-en-ph="e.g. “Sangan” or “Damage Step”"
+						data-ph-s="z. B. „Sangan“"
+						data-en-ph-s="e.g. “Sangan”"
 						autocomplete="off"
 					/>
 					<div class="fmeta"><span id="fcount"></span><span id="ftotal"></span></div>
@@ -407,6 +413,47 @@
 					const b = e.target.closest("button");
 					if (b && b.dataset.g !== ED.g) ED.set(b.dataset.g);
 				});
+				/* fix_runde9: Ladeanzeige, bis die Daten da sind (erster Aufruf ca. 4 MB), start() ersetzt sie durch die Liste. Reiter-Klick waehrend des Ladens wird gemerkt und nach dem Start ausgefuehrt (boot). */
+				{
+					const l = document.getElementById("list");
+					if (l && !l.firstChild) {
+						l.innerHTML =
+							'<div class="ldg" id="ldg" role="status"><i aria-hidden="true"></i>' +
+							'<b data-de1="Daten werden geladen …" data-en="Loading data …">Daten werden geladen … · Loading data …</b>' +
+							'<small data-de1="Beim ersten Aufruf kann das einige Sekunden dauern, danach geht es schneller." data-en="The first visit can take a few seconds, after that it is faster.">' +
+							"Beim ersten Aufruf kann das einige Sekunden dauern. · The first visit can take a few seconds.</small></div>";
+						apply();
+					}
+				}
+				document.getElementById("tabs").addEventListener("click", (e) => {
+					const b = e.target.closest("button[data-v]");
+					if (!b || window.edStarted) return;
+					window.edWantTab = b.dataset.v;
+					document.querySelectorAll("#tabs button[data-v]").forEach((x) => x.classList.toggle("on", x === b));
+				});
+				/* fix_runde9: kurzer Platzhalter (data-ph-s), wenn der lange nicht ins Suchfeld passt (Handy 320-360 px) */
+				{
+					const C = document.createElement("canvas").getContext("2d");
+					const fit = (el) => {
+						const en = ED.g === "en",
+							full = en ? el.dataset.enPh : el.dataset.pho,
+							sh = en ? el.dataset.enPhS : el.dataset.phS;
+						if (!full || !sh) return;
+						const s = getComputedStyle(el),
+							room = el.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight);
+						if (room <= 0) return;
+						C.font = s.fontStyle + " " + s.fontWeight + " " + s.fontSize + " " + s.fontFamily;
+						const v = C.measureText(full).width <= room ? full : sh;
+						if (el.placeholder !== v) el.placeholder = v;
+					};
+					const all = () => document.querySelectorAll("[data-ph-s]").forEach(fit);
+					all();
+					document.addEventListener("edgl", all);
+					if (window.ResizeObserver) {
+						const ro = new ResizeObserver((es) => es.forEach((e) => fit(e.target)));
+						document.querySelectorAll("[data-ph-s]").forEach((el) => ro.observe(el));
+					} else addEventListener("resize", all);
+				}
 			})();
 		</script>
 		<script>
@@ -746,14 +793,28 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						const c = byName.get(tight(n));
 						return c ? a + '<a class="x" href="#" data-n="' + esc(c.en) + '">' + n + "</a>" + b : null;
 					};
-					return html.replace(
-						/([„“"])([^„“”"<]{2,80})([“”"])/g,
-						(m, a, n, b) =>
-							one(a, n, b) ||
-							(n.includes("‚")
-								? a + n.replace(/(‚)([^‚‘<]{2,80})(‘)/g, (m2, a2, n2, b2) => one(a2, n2, b2) || m2) + b
-								: m),
-					);
+					const txt = (t) =>
+						t.replace(
+							/([„“"])([^„“”"<]{2,80})([“”"])/g,
+							(m, a, n, b) =>
+								one(a, n, b) ||
+								(n.includes("‚")
+									? a + n.replace(/(‚)([^‚‘<]{2,80})(‘)/g, (m2, a2, n2, b2) => one(a2, n2, b2) || m2) + b
+									: m),
+						);
+					/* fix_runde9: nur Text zwischen den Tags, nicht in Attributen (data-r="prohibition") und nicht in vorhandenen Links */
+					let inA = 0;
+					return String(html)
+						.split(/(<[^>]*>)/)
+						.map((p) => {
+							if (p.charAt(0) === "<") {
+								if (/^<a[\s>]/i.test(p)) inA++;
+								else if (/^<\/a\s*>/i.test(p)) inA = Math.max(0, inA - 1);
+								return p;
+							}
+							return inA ? p : txt(p);
+						})
+						.join("");
 				}
 				function dotCls(t) {
 					t = t || "";
@@ -1472,10 +1533,15 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					if (full && tq && ftI < C.length) {
 						ftWait = true;
 						ftWarm();
-						cnt.textContent = T("Ruling-Text wird vorbereitet …", "Preparing ruling text …");
+						const m = T("Ruling-Text wird vorbereitet …", "Preparing ruling text …");
+						cnt.textContent = m;
+						list.innerHTML = '<div class="ldg" role="status"><i aria-hidden="true"></i><b>' + m + "</b></div>";
+						shown = 0;
+						more.hidden = true;
 						return;
-					}
+					} /* fix_runde9: alte Liste weg */
 					const words = nq.split(" ").filter(Boolean);
+					const lq = raw.toLowerCase();
 					const pcq = pcQ(tq);
 					let pool = only ? C.filter((c) => c.hasR) : C;
 					const tp = $("topic").value;
@@ -1489,7 +1555,11 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 								pk = "";
 							const en = tight(c.en),
 								de = tight(c.de);
-							if (en === tq || de === tq) s = 100;
+							if (en === tq || de === tq)
+								s =
+									lq && (c.en.toLowerCase() === lq || (c.de || "").toLowerCase() === lq)
+										? 101
+										: 100; /* fix_runde9: exakt vor Schreibvariante */
 							else if (en.startsWith(tq) || de.startsWith(tq)) s = 80;
 							else if (c.k.includes(tq)) s = 60;
 							else if (words.every((w) => c.kw.includes(w))) s = 50;
@@ -1730,7 +1800,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 								" " +
 								(it.ad || "") +
 								" " +
-								it.t.map((t) => tl(t) + " " + (FTAGEN[t] || t)).join(" "),
+								it.t.map((t) => (FTL.get(t) || "") + " " + (FTLE[t] || "") + " " + t).join(" "),
 						);
 					}
 				}
@@ -2565,6 +2635,13 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 				edFix(cards);
 				document.getElementById("loadbox").hidden = true;
 				start({ cards });
+				window.edStarted = true;
+				const w = window.edWantTab;
+				window.edWantTab = null;
+				if (w) {
+					const b = document.querySelector('#tabs button[data-v="' + w + '"]');
+					if (b) b.click();
+				}
 			}
 			const LT = (de, en) => (window.ED_UI && window.ED_UI.g === "en" ? en : de);
 			function edNeed() {
@@ -2655,6 +2732,8 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 				lb.hidden = false;
 				lbRender();
 				document.getElementById("lbGo").hidden = !window.EDCARDS;
+				const ld = document.getElementById("ldg");
+				if (ld) ld.remove();
 			}
 			document.addEventListener("edgl", () => {
 				if (!document.getElementById("loadbox").hidden) lbRender();

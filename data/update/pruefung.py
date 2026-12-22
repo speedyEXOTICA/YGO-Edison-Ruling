@@ -381,7 +381,9 @@ class Seite:
             raise DateiFehler('cards-en.js und cards-de.js passen nicht zusammen (unterschiedlich viele Karten).')
         self.exact, self.tmap, self.lower = {}, {}, {}
         for i, e in enumerate(self.EN):
-            pg = e.get('page') or {}
+            pg = e.get('page')
+            if not pg:  # leere Alt-Eintraege (bis 22.12.2026 in cards-*.js): nie als Treffer, sonst landet die Zeile dort
+                continue
             for n in [e.get('name'), pg.get('en'), pg.get('nn')] + list(pg.get('al') or []):
                 if n:
                     self.exact.setdefault(n, i)
@@ -1034,6 +1036,28 @@ def vergleich_rules(B, alt, neu, tags_a, tags_n):
                           '(faq-en.js und faq-de.js, Zeile mit "tags").')
 
 
+def net_luecken_fuellen(d_alt, d_neu):
+    """Karten, die bei mikaRulings diesmal nicht abrufbar waren, behalten im neuen Stand ihren alten Wert.
+    Sonst fehlten sie im gespeicherten Stand, und eine Aenderung in dieser Zeit wuerde nie gemeldet
+    (Code-Pruefung 22.12.2026, Fund 5). Gibt die Zahl der uebernommenen Karten zurueck."""
+    A, N = lade(d_alt, 'net'), lade(d_neu, 'net')
+    if not A or not N or not N.get('fehlend'):
+        return 0
+    rest, n = [], 0
+    for x in N['fehlend']:
+        cid = x.split(':')[0]
+        if cid in A.get('mika', {}) and cid not in N['mika']:
+            N['mika'][cid] = A['mika'][cid]
+            n += 1
+        else:
+            rest.append(x)
+    if n:
+        N['mika'] = dict(sorted(N['mika'].items()))
+        N['fehlend'] = rest
+        speichere(d_neu, 'net', N)
+    return n
+
+
 def vergleich(d_alt, d_neu, S):
     B = Bericht(S)
     ma = json.load(open(d_alt + 'meta.json', encoding='utf-8'))
@@ -1337,6 +1361,8 @@ def schreibe_txt(B, ziel, datum):
                f'- Beim Deutschen steht an der neuen Stelle {PH}. Dort trägst du deine Übersetzung ein.',
                '  Gerade Anführungszeichen im deutschen Text als \\" schreiben, deutsche „ “ gehen direkt.',
                '- Am besten von unten nach oben abarbeiten, dann stimmen die Zeilennummern weiter oben noch.',
+               '- Diese Datei wird erst bei der nächsten Prüfung mit Änderungen in diesem Bereich ersetzt. Frühere Fassungen',
+               '  öffnest du über den Link im Issue „Ruling-Änderungen vom …“ der jeweiligen Woche.',
                '']
         if B.hinweise:
             out += ['Hinweise zu dieser Prüfung:'] + ['- ' + h for h in B.hinweise] + ['']
@@ -1400,10 +1426,13 @@ def woche(issue_datei=None):
         anzahl = {k: len(v) for k, v in B.e.items()}
         files = {}
         if any(anzahl.values()):
-            for nme in DATEI.values():  # nur der Satz dieser Pruefung liegt in data/update/
-                if os.path.exists(P['upd'] + nme):
-                    os.remove(P['upd'] + nme)
+            # Nur die Dateien der Bereiche mit neuen Aenderungen werden ersetzt; die anderen bleiben mit ihren noch
+            # offenen Eintraegen liegen (Code-Pruefung 22.12.2026, Fund 3). Fruehere Fassungen: Link im Issue der Woche.
             files = schreibe_txt(B, P['upd'], datum)
+        if 'net' not in B.alt_behalten and os.path.exists(tmp + 'net.json.gz'):
+            n = net_luecken_fuellen(P['stand'], tmp)
+            if n:
+                meta_neu['anzahl']['net'] = _count('net', lade(tmp, 'net'))
         # neuen Stand uebernehmen (unveraenderte Quellen ergeben dieselben Bytes)
         meta_alt = json.load(open(P['stand'] + 'meta.json', encoding='utf-8'))
         meta = {'zeit': meta_neu['zeit'], 'anzahl': dict(meta_alt.get('anzahl', {})), 'fehler': {}}
@@ -1435,7 +1464,8 @@ def woche(issue_datei=None):
     if any(anzahl.values()):
         text = (f'Die wöchentliche Prüfung vom {datum} hat Änderungen in den Quellen gefunden:\n\n' + '\n'.join(zeilen) +
                 '\n\nIn jeder Datei steht pro Änderung die genaue Stelle in `data/js/`, zuerst Englisch (ALT und NEU), dann Deutsch '
-                f'(jetziger Text und `{PH}` für deine Übersetzung). Anleitung: README, Abschnitt „Wöchentliche Aktualisierung“.\n')
+                f'(jetziger Text und `{PH}` für deine Übersetzung). Die Links zeigen genau den Stand dieser Prüfung. '
+                'Anleitung: README, Abschnitt „Wöchentliche Aktualisierung“.\n')
     else:
         text = f'Prüfung vom {datum}: keine Änderungen in den Quellen.\n'
     if hin:

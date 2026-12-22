@@ -737,9 +737,6 @@ window.EDCARDS_DE=[
 		}
 	},
 	{
-		"name": "Amazon Archer"
-	},
-	{
 		"name": "Amazon of the Seas",
 		"page": {
 			"de": "Amazone der Meere",
@@ -20886,9 +20883,6 @@ window.EDCARDS_DE=[
 		}
 	},
 	{
-		"name": "Malefic Blue-Eyes White Dragon"
-	},
-	{
 		"name": "Malevolent Catastrophe",
 		"page": {
 			"de": "Schlimmes Desaster",
@@ -26249,9 +26243,6 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"nrDe": "●Falls sich keine Monster auf der Spielfeldseite deines Gegners befinden, darfst du Raigeki nicht aktivieren."
 		}
-	},
-	{
-		"name": "Raimei"
 	},
 	{
 		"name": "Rain of Mercy",

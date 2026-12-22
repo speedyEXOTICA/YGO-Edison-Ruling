@@ -171,8 +171,10 @@ main {
 .c > summary::-webkit-details-marker {
 	display: none;
 }
-.c > summary:hover {
-	background: var(--accbg);
+@media (hover: hover) {
+	.c > summary:hover {
+		background: var(--accbg);
+	}
 }
 .en {
 	font-weight: 600;
@@ -415,10 +417,15 @@ mark {
 	padding: 0 8px;
 	cursor: pointer;
 }
-.chip:hover,
 .chip.on {
 	background: #4a5fc1;
 	color: #fff;
+}
+@media (hover: hover) {
+	.chip:hover {
+		background: #4a5fc1;
+		color: #fff;
+	}
 }
 .fq {
 	font-weight: 600;
@@ -871,8 +878,10 @@ body:not(.faqv) #faqView {
 	color: var(--fg);
 	cursor: pointer;
 }
-#faqView .sugg button:hover {
-	background: var(--accbg);
+@media (hover: hover) {
+	#faqView .sugg button:hover {
+		background: var(--accbg);
+	}
 }
 #faqView .selc {
 	display: flex;
@@ -1026,10 +1035,15 @@ body:not(.faqv) #faqView {
 	line-height: 1.3;
 	cursor: pointer;
 }
-#list .empty button:hover,
 #list .empty button:focus-visible {
 	border-color: var(--acc);
 	color: var(--acc);
+}
+@media (hover: hover) {
+	#list .empty button:hover {
+		border-color: var(--acc);
+		color: var(--acc);
+	}
 }
 @media (max-width: 900px) {
 	#faqView .flay {
@@ -1073,8 +1087,10 @@ body:not(.faqv) #faqView {
 	color: var(--mut);
 	font-size: 12px;
 }
-#rnav a:hover {
-	background: var(--accbg);
+@media (hover: hover) {
+	#rnav a:hover {
+		background: var(--accbg);
+	}
 }
 #rnav a.on {
 	background: var(--acc);
@@ -1474,10 +1490,15 @@ summary .pc {
 	cursor: pointer;
 	padding: 0;
 }
-.qclr:hover,
 .qclr:focus-visible {
 	background: var(--accbg);
 	color: var(--fg);
+}
+@media (hover: hover) {
+	.qclr:hover {
+		background: var(--accbg);
+		color: var(--fg);
+	}
 }
 .qclr[hidden] {
 	display: none;
@@ -1532,10 +1553,15 @@ summary .pc {
 		border-color: #8a9cf5;
 		color: #8a9cf5;
 	}
-	.chip:hover,
 	.chip.on {
 		background: #4a5fc1;
 		color: #fff;
+	}
+	@media (hover: hover) {
+		.chip:hover {
+			background: #4a5fc1;
+			color: #fff;
+		}
 	}
 	.faq {
 		border-left-color: #8a9cf5;
@@ -1770,11 +1796,17 @@ abbr.mk {
 	color: var(--mut);
 	text-decoration: none;
 }
-.repb:hover,
 .repb:focus-visible {
 	background: var(--accbg);
 	color: var(--acc);
 	border-color: var(--acc);
+}
+@media (hover: hover) {
+	.repb:hover {
+		background: var(--accbg);
+		color: var(--acc);
+		border-color: var(--acc);
+	}
 }
 .repb svg,
 #faqView .rtags a.rep svg,
@@ -1810,6 +1842,7 @@ footer .sw.sn {
 }
 footer .sw.sy {
 	border: 1px dashed #8e5bb5;
+	background: rgba(142, 91, 181, 0.3);
 	background: color-mix(in srgb, #8e5bb5 30%, transparent);
 }
 footer .sw.sf {
@@ -1827,11 +1860,17 @@ footer .gh svg {
 	gap: 5px;
 	color: var(--mut);
 }
-#faqView .rtags a.rep:hover,
 #faqView .rtags a.rep:focus-visible {
 	background: var(--accbg);
 	color: var(--acc);
 	border-color: var(--acc);
+}
+@media (hover: hover) {
+	#faqView .rtags a.rep:hover {
+		background: var(--accbg);
+		color: var(--acc);
+		border-color: var(--acc);
+	}
 }
 footer .gh {
 	display: flex;
@@ -1865,11 +1904,17 @@ footer .gh a {
 	line-height: 1.3;
 	text-decoration: none;
 }
-footer .gh a:hover,
 footer .gh a:focus-visible {
 	background: var(--accbg);
 	color: var(--acc);
 	border-color: var(--acc);
+}
+@media (hover: hover) {
+	footer .gh a:hover {
+		background: var(--accbg);
+		color: var(--acc);
+		border-color: var(--acc);
+	}
 }
 footer .gh a.pri {
 	border-color: var(--acc);
@@ -1901,5 +1946,104 @@ footer .gh small {
 	#faqView .rtags a.rep,
 	footer .gh {
 		display: none;
+	}
+}
+/* fix_runde9 22.12.2026: Funde Geraete-Pruefung (Tippziele >= 24 px, Schrift >= 12 px, iPhone quer, iPad-Zoom, Ladeanzeige) */
+html {
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+.tags,
+.tag.ok,
+.lang,
+.qa .chips {
+	font-size: 12px;
+}
+.sec h2,
+.net h2 {
+	font-size: 12px;
+}
+.chip {
+	font-size: 12px;
+	min-height: 24px;
+	padding: 2px 9px;
+}
+.opts label.chk {
+	min-height: 24px;
+	display: inline-flex;
+	align-items: center;
+	column-gap: 0.3em;
+}
+.sec > .nt {
+	min-height: 24px;
+}
+.fmore,
+#fmore2 {
+	min-height: 26px;
+}
+#rbody .rmeta > a {
+	min-height: 24px;
+	display: inline-flex;
+	align-items: center;
+}
+a.rl {
+	padding-block: 5px;
+}
+#topic {
+	font-family: inherit;
+	color: var(--fg);
+	background: var(--card)
+		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+		no-repeat right 9px center;
+	-webkit-appearance: none;
+	appearance: none;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	min-height: 30px;
+	padding: 3px 28px 3px 10px;
+	max-width: 100%;
+	cursor: pointer;
+}
+#topic:focus-visible {
+	outline: 2px solid var(--acc);
+	outline-offset: 1px;
+}
+#faqView .fpanel input[type="search"] {
+	font-size: 16px;
+}
+.ldg {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	padding: 48px 16px;
+	color: var(--mut);
+	text-align: center;
+}
+.ldg b {
+	color: var(--fg);
+	font-weight: 600;
+}
+.ldg small {
+	font-size: 13px;
+	max-width: 420px;
+}
+.ldg i {
+	width: 28px;
+	height: 28px;
+	border: 3px solid var(--line);
+	border-top-color: var(--acc);
+	border-radius: 50%;
+	animation: edspin 0.9s linear infinite;
+}
+@keyframes edspin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.ldg i {
+		animation: none;
+		border-top-color: var(--line);
 	}
 }
