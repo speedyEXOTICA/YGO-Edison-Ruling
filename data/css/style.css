@@ -1722,3 +1722,114 @@ abbr.mk {
 	padding: 6px 8px;
 	font-weight: 400;
 }
+/* fix_github11: Fehler melden + GitHub-Leiste in der Fusszeile */
+.repr {
+	display: flex;
+	justify-content: flex-end;
+	margin: 12px 0 0;
+}
+.repb {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 12px;
+	line-height: 1.3;
+	padding: 5px 11px;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	background: var(--card);
+	color: var(--mut);
+	text-decoration: none;
+}
+.repb:hover,
+.repb:focus-visible {
+	background: var(--accbg);
+	color: var(--acc);
+	border-color: var(--acc);
+}
+.repb svg,
+#faqView .rtags a.rep svg,
+footer .gh svg {
+	width: 14px;
+	height: 14px;
+	fill: currentColor;
+	flex: none;
+}
+#faqView .rtags a.rep {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	color: var(--mut);
+}
+#faqView .rtags a.rep:hover,
+#faqView .rtags a.rep:focus-visible {
+	background: var(--accbg);
+	color: var(--acc);
+	border-color: var(--acc);
+}
+footer .gh {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 4px 0 16px;
+	padding: 14px 0;
+	border-top: 1px solid var(--line);
+	border-bottom: 1px solid var(--line);
+}
+footer .gh .ghT {
+	display: flex;
+	flex-basis: 100%;
+	align-items: center;
+	gap: 6px;
+	color: var(--fg);
+	font-size: 13px;
+	font-weight: 600;
+}
+footer .gh a {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 13px;
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	background: var(--card);
+	color: var(--fg);
+	font-size: 13px;
+	line-height: 1.3;
+	text-decoration: none;
+}
+footer .gh a:hover,
+footer .gh a:focus-visible {
+	background: var(--accbg);
+	color: var(--acc);
+	border-color: var(--acc);
+}
+footer .gh a.pri {
+	border-color: var(--acc);
+	color: var(--acc);
+}
+footer .gh small {
+	flex-basis: 100%;
+	font-size: 12px;
+	color: var(--mut);
+}
+@media (max-width: 700px) {
+	.repb {
+		font-size: 13px;
+		padding: 7px 12px;
+	}
+	footer .gh {
+		gap: 8px 6px;
+	}
+	footer .gh a {
+		padding: 8px 13px;
+	}
+}
+@media print {
+	.repr,
+	#faqView .rtags a.rep,
+	footer .gh {
+		display: none;
+	}
+}

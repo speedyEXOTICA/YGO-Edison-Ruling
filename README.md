@@ -20,8 +20,14 @@
 - Für **Smartphone, Tablet und PC** optimiert, mit Dunkelmodus
 - **Als App installierbar** (Handy und PC) und danach auch ohne Internet nutzbar; Updates erscheinen beim nächsten Öffnen
 - **Link-Vorschau** mit Bild beim Teilen in WhatsApp, Discord & Co.
+- **Fehler melden** an jeder Karte und jeder FAQ: öffnet auf GitHub eine Meldung, in der Karte und Link schon eingetragen sind; unten auf der Seite außerdem **Issues** (alle Meldungen), **Discussions** (Fragen und Ideen) und **Pull Requests** (eingereichte Änderungen)
 - Läuft komplett offline: `index.html` per Doppelklick öffnen
 - **Wöchentliche Prüfung der Quellen** auf GitHub: jeden Montag um 00:01 Uhr; Änderungen landen als Textdateien in `data/update/` (siehe unten)
+
+### Fehler melden und mitmachen
+- **Fehler gefunden?** Auf der Seite die Karte öffnen und ganz unten auf **Fehler melden** tippen. Auf GitHub öffnet sich eine Meldung, in der Karte und Link schon stehen; du schreibst nur noch, was falsch ist und was richtig wäre, am besten mit Quelle. Bei FAQs steht der Knopf neben „Link kopieren“, für alles andere gibt es ihn unten auf der Seite. Direkt auf GitHub: **Issues** → **New issue** → **Fehler melden**. Dafür braucht man ein kostenloses GitHub-Konto.
+- **Frage oder Idee?** Unten auf der Seite auf **Discussions** tippen. Dort kann man Fragen zu Rulings stellen, Ideen für die Seite vorschlagen und sich austauschen.
+- **Selbst ändern:** Wer sich mit GitHub auskennt, kann die Dateien in `data/js/` bearbeiten und einen **Pull Request** stellen. Englische Texte stehen in `cards-en.js` und `faq-en.js`, deutsche in `cards-de.js` und `faq-de.js`.
 
 ### Quellen
 | Quelle | Inhalt |
@@ -46,8 +52,14 @@
 - Optimized for **phone, tablet and desktop**, with dark mode
 - **Installable as an app** (phone and desktop), then usable without internet; updates show up the next time you open it
 - **Link preview** with image when shared on WhatsApp, Discord & co.
+- **Report an error** on every card and every FAQ: opens a report on GitHub with the card and link already filled in; at the bottom of the page also **Issues** (all reports), **Discussions** (questions and ideas) and **Pull Requests** (submitted changes)
 - Works fully offline: just double-click `index.html`
 - **Weekly source check** on GitHub: every Monday at 00:01 (German time); changes are written to text files in `data/update/` (see below)
+
+### Report errors and contribute
+- **Found an error?** Open the card on the site and tap **Report an error** at the very bottom. A report opens on GitHub with the card and link already filled in; just write what is wrong and what would be correct, ideally with a source. For FAQs the button sits next to “Copy link”, for everything else use the one at the bottom of the page. Directly on GitHub: **Issues** → **New issue** → **Fehler melden · Report an error**. You need a free GitHub account.
+- **Question or idea?** Tap **Discussions** at the bottom of the page to ask about rulings, suggest ideas for the site and chat.
+- **Change it yourself:** If you know GitHub, edit the files in `data/js/` and open a **pull request**. English texts are in `cards-en.js` and `faq-en.js`, German texts in `cards-de.js` and `faq-de.js`.
 
 ### Sources
 | Source | Content |
@@ -91,15 +103,21 @@ data/
     rulings.txt             Geänderte Rulings, Errata, Bannliste           / Changed rulings, errata, banlist
     text.txt                Geänderte Effekttexte (Kartentext, PSCT)       / Changed effect texts (card text, PSCT)
     faq.txt                 Geänderte FAQs und Regelthemen                 / Changed FAQs and rule topics
+  github/                   Vorlage für GitHub (nicht für die Seite)       / Template for GitHub (not used by the page)
+    fehler-melden.yml       Meldevorlage zum Kopieren (siehe unten)        / Report template to copy (see below)
+    config.yml              Verweis auf Discussions zum Kopieren           / Link to Discussions, to copy
 .github/                    Versteckter Ordner für GitHub                  / Hidden folder for GitHub
   workflows/
     rulings-pruefung.yml    Zeitplan: montags 00:01 Uhr                    / Schedule: Mondays 00:01
   rulings-stand/            Gespeicherter Stand der Quellen (automatisch)  / Saved state of the sources (automatic)
+  ISSUE_TEMPLATE/
+    fehler-melden.yml       Formular „Fehler melden“                       / “Report an error” form
+    config.yml              Auswahl bei „New issue“ mit Discussions        / Chooser on “New issue” with Discussions
 ```
 `rulings.txt`, `text.txt` und `faq.txt` gibt es nur, wenn sich etwas geändert hat. / These three files only exist when something changed.
 
-Die Struktur muss so bleiben: `data/` liegt neben `index.html`, darin `css/style.css`, `js/` mit den vier Datendateien und `img/` mit den Bildern. `README.md`, `sw.js`, `manifest.webmanifest`, `404.html`, `CNAME` und `.nojekyll` liegen ebenfalls neben `index.html`. `data/update/` und `.github/` braucht die Seite nicht; sie sind für die wöchentliche Prüfung.
-Keep this structure: `data/` sits next to `index.html` and contains `css/style.css`, `js/` with the four data files and `img/` with the images. `README.md`, `sw.js`, `manifest.webmanifest`, `404.html`, `CNAME` and `.nojekyll` also sit next to `index.html`. The page does not need `data/update/` or `.github/`; they are for the weekly check.
+Die Struktur muss so bleiben: `data/` liegt neben `index.html`, darin `css/style.css`, `js/` mit den vier Datendateien und `img/` mit den Bildern. `README.md`, `sw.js`, `manifest.webmanifest`, `404.html`, `CNAME` und `.nojekyll` liegen ebenfalls neben `index.html`. `data/update/`, `data/github/` und `.github/` braucht die Seite nicht; sie sind für die wöchentliche Prüfung und die Meldevorlage.
+Keep this structure: `data/` sits next to `index.html` and contains `css/style.css`, `js/` with the four data files and `img/` with the images. `README.md`, `sw.js`, `manifest.webmanifest`, `404.html`, `CNAME` and `.nojekyll` also sit next to `index.html`. The page does not need `data/update/`, `data/github/` or `.github/`; they are for the weekly check and the report template.
 
 ### Wöchentliche Aktualisierung / Weekly updates
 **Deutsch:** Jeden Montag um 00:01 Uhr (deutsche Zeit) vergleicht GitHub alle Quellen mit dem zuletzt gespeicherten Stand. Das macht das Skript `data/update/pruefung.py`, gestartet von `.github/workflows/rulings-pruefung.yml`. Es übersetzt nichts und ändert nichts an `data/js/`. Hat sich etwas geändert, legt es in `data/update/` bis zu drei Textdateien ab und eröffnet auf GitHub ein Issue „Ruling-Änderungen vom …“, über das du benachrichtigt wirst:
@@ -130,6 +148,18 @@ Danach gilt: Beim Hochladen eines neuen ZIPs die Ordner `.github/` und `data/upd
 - Each entry names the file in `data/js/`, the card (`"name"`) or FAQ (`"i"`), the field and the line. **ENGLISCH** shows OLD (ALT) and NEW (NEU) from the source; **DEUTSCH** shows the current German text, and the new spot holds `»HIER DEUTSCH EINTRAGEN«` for your translation.
 - ALT and NEU are written exactly as in the file (`\"` = quotation mark, `\n` = line break). Work from the bottom up so the line numbers stay correct.
 - One-time setup: (1) upload this ZIP as usual, (2) **Add file → Create new file** named `.github/workflows/rulings-pruefung.yml` with the content of `data/update/rulings-pruefung.yml`, (3) **Settings → Actions → General → Workflow permissions: Read and write permissions**, (4) **Actions → Rulings prüfen → Run workflow** once to save the starting state. Do not delete `.github/` or `data/update/` when uploading a new ZIP.
+
+### Fehlermeldungen über GitHub / Error reports via GitHub
+**Deutsch:** Die Knöpfe **Fehler melden** (an jeder Karte, an jeder FAQ im FAQ-Reiter und unten auf der Seite), **Issues**, **Discussions** und **Pull Requests** führen zum Repository [speedyexotica/YGO-Edison-Ruling](https://github.com/speedyexotica/YGO-Edison-Ruling). „Fehler melden“ öffnet ein neues Issue mit der Vorlage `.github/ISSUE_TEMPLATE/fehler-melden.yml`. Titel, Karte bzw. FAQ und Link zur Stelle sind schon eingetragen; das Formular fragt außerdem, was falsch ist (Ruling, Übersetzung, Kartentext, Kartenname, Errata, Bannliste, FAQ, Regeln, Seite, Sonstiges), nach einer Beschreibung und nach der Quelle. Meldungen bekommen das Label `bug` (gibt es in neuen Repositories schon). In derselben Liste stehen auch die Issues der wöchentlichen Prüfung („Ruling-Änderungen vom …“). Fragen und Ideen gehören in die **Discussions**; darauf verweisen das Formular und die Auswahl bei **New issue** (`.github/ISSUE_TEMPLATE/config.yml`).
+
+**Einmalig einrichten (ca. 3 Minuten):**
+1. **Vorlage anlegen:** Repository öffnen → **Add file** → **Create new file**. Als Namen genau `.github/ISSUE_TEMPLATE/fehler-melden.yml` eintippen (die Schrägstriche legen die Ordner an). Den ganzen Inhalt von `data/github/fehler-melden.yml` hineinkopieren (mit TextEdit öffnen, alles markieren, kopieren) → **Commit changes…** → **Commit changes**. Wie beim Zeitplan ist der Ordner `.github` am Mac versteckt, deshalb dieser Weg. Gibt es die Datei schon, ist der Schritt erledigt.
+2. **Verweis auf Discussions anlegen:** genauso eine zweite Datei `.github/ISSUE_TEMPLATE/config.yml` mit dem Inhalt von `data/github/config.yml`.
+3. **Issues und Discussions einschalten:** **Settings** → **General** → Abschnitt **Features** → Haken bei **Issues** (bei neuen Repositories schon gesetzt) und Haken bei **Discussions** (ist anfangs aus). Danach oben den Reiter **Discussions** öffnen; GitHub schlägt einen ersten Begrüßungsbeitrag vor, den einfach speichern.
+
+Zum Testen auf der Seite eine Karte öffnen und **Fehler melden** antippen: Das Formular „Fehler melden · Report an error“ erscheint mit Titel, Karte und Link. Ist eine Meldung erledigt, die Stelle in `data/js/` korrigieren, hochladen und das Issue mit **Close issue** schließen. Die Adresse des Repositorys steht in `index.html` (Suche nach `YGO-Edison-Ruling`).
+
+**English:** The buttons **Report an error** (on every card, on every FAQ in the FAQ tab and at the bottom of the page), **Issues**, **Discussions** and **Pull Requests** lead to the repository [speedyexotica/YGO-Edison-Ruling](https://github.com/speedyexotica/YGO-Edison-Ruling). “Report an error” opens a new issue with the template `.github/ISSUE_TEMPLATE/fehler-melden.yml`, with title, card or FAQ and link already filled in; the form also asks what is wrong, for a description and for a source. Reports get the label `bug`. **Discussions** is for questions and ideas; the form and the **New issue** chooser (`.github/ISSUE_TEMPLATE/config.yml`) point there. One-time setup: (1) **Add file → Create new file** named `.github/ISSUE_TEMPLATE/fehler-melden.yml` with the content of `data/github/fehler-melden.yml`, (2) the same for `.github/ISSUE_TEMPLATE/config.yml` with the content of `data/github/config.yml`, (3) **Settings → General → Features**: tick **Issues** (on by default) and **Discussions** (off by default), then open the **Discussions** tab once and save the suggested welcome post. The repository address is set in `index.html` (search for `YGO-Edison-Ruling`).
 
 ### Als App installieren / Install as an app
 - **Android (Chrome):** Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm hinzufügen“ / Menu ⋮ → “Install app”
