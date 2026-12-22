@@ -18,7 +18,7 @@
 - **Edison-Bannliste** (Verboten, Limitiert, Semi-limitiert, Nicht erlaubt) an jeder Karte
 - **Damage Step:** für 352 Karten, in welchem Teilschritt der Effekt aktiviert wird (verpflichtend/optional, Bedingungen)
 - **Regeln-Reiter** mit dem Edison-Regelwerk, dem Thema „Ryko“ und Links zu den Originaldokumenten (Regelbuch April 2010, Errata-Liste, Konami-Ruling-Dokumente)
-- Für **Smartphone, Tablet und PC** optimiert, mit Dunkelmodus
+- Für **Smartphone, Tablet und PC** optimiert, mit Dunkelmodus; beim ersten Aufruf zeigt eine **Ladeanzeige**, dass die Daten (ca. 4 MB) geladen werden
 - **Als App installierbar** (Handy und PC) und danach auch ohne Internet nutzbar; Updates erscheinen beim nächsten Öffnen
 - **Link-Vorschau** mit Bild beim Teilen in WhatsApp, Discord & Co.
 - **Fehler melden** an jeder Karte und jeder FAQ: öffnet auf GitHub eine Meldung, in der Karte und Link schon eingetragen sind; unten auf der Seite steht der kompakte Block **Mitmachen auf GitHub · Contribute on GitHub** mit **Fehler melden** und **Diskussionen** (Fragen und Ideen), am PC in einer Zeile mit der Überschrift; die Beschriftung folgt der Sprachauswahl (auf Englisch Report an error, Discussions)
@@ -51,7 +51,7 @@
 - **Edison banlist** (Forbidden, Limited, Semi-Limited, Not allowed) on every card
 - **Damage Step:** for 352 cards, the substep in which the effect activates (mandatory/optional, conditions)
 - **Rules tab** with the Edison rule set, the topic “Ryko” and links to the original documents (April 2010 rulebook, errata list, Konami ruling documents)
-- Optimized for **phone, tablet and desktop**, with dark mode
+- Optimized for **phone, tablet and desktop**, with dark mode; on the first visit a **loading indicator** shows while the data (about 4 MB) loads
 - **Installable as an app** (phone and desktop), then usable without internet; updates show up the next time you open it
 - **Link preview** with image when shared on WhatsApp, Discord & co.
 - **Report an error** on every card and every FAQ: opens a report on GitHub with the card and link already filled in; at the bottom of the page a compact **Contribute on GitHub** block with **Report an error** and **Discussions** (questions and ideas), on a computer in one row with the heading; the button labels follow the language selection
@@ -132,13 +132,13 @@ Keep this structure: `data/` sits next to `index.html` and contains `css/` with 
 | `text.txt` | Kartentext (edisonformat.com) und Edison-PSCT (edisonformat.net), neue oder entfernte Karten |
 | `faq.txt` | FAQs und Regelthemen von edisonrulings.org |
 
-Die drei Dateien ersetzen jeweils die der letzten Prüfung mit Änderungen. So liest du einen Eintrag:
+Eine Datei wird nur ersetzt, wenn es in ihrem Bereich neue Änderungen gibt; die anderen bleiben mit ihren noch offenen Einträgen liegen. Die Links im Issue zeigen immer genau den Stand dieser Prüfung, so findest du auch eine inzwischen ersetzte Fassung wieder. So liest du einen Eintrag:
 - Er nennt die Datei in `data/js/`, die Karte (`"name"`) bzw. die FAQ (`"i"`), das Feld und die Zeile.
 - **ENGLISCH** zeigt ALT und NEU aus der Quelle. **DEUTSCH** zeigt den jetzigen Text; an der neuen Stelle steht `»HIER DEUTSCH EINTRAGEN«` für deine Übersetzung.
 - ALT und NEU stehen so da wie in der Datei: `\"` ist ein Anführungszeichen, `\n` ein Zeilenumbruch. Deutsche „ “ kannst du direkt schreiben, gerade Anführungszeichen als `\"`.
 - Am besten von unten nach oben abarbeiten, dann stimmen die Zeilennummern weiter oben noch.
 
-Verglichen wird immer Quelle mit Quelle. Deine eigenen Korrekturen und von Hand eingetragene Texte tauchen deshalb nicht jede Woche wieder auf. Ist eine Quelle nicht erreichbar oder lässt sich eine Datei in `data/js/` nicht lesen (zum Beispiel ein vergessenes `\"`), zeigt der Lauf ein rotes X, GitHub schickt dir eine E-Mail, und im Issue steht, was los ist.
+Verglichen wird immer Quelle mit Quelle. Deine eigenen Korrekturen und von Hand eingetragene Texte tauchen deshalb nicht jede Woche wieder auf. Ist eine Quelle nicht erreichbar oder lässt sich eine Datei in `data/js/` nicht lesen (zum Beispiel ein vergessenes `\"`), zeigt der Lauf ein rotes X, GitHub schickt dir eine E-Mail, und im Issue steht, was los ist. Lädst du genau während der Prüfung etwas hoch, holt sie deinen Upload nach und speichert danach; klappt das nicht, gibt es ebenfalls ein rotes X und dieselben Änderungen kommen nächste Woche wieder. Ist eine Karte bei edisonformat.net einmal nicht abrufbar, merkt sich die Prüfung ihren alten Text und vergleicht beim nächsten Mal weiter.
 
 #### Einmalig auf GitHub einrichten (ca. 5 Minuten)
 1. **Dateien hochladen:** den Inhalt dieses ZIPs wie gewohnt in dein Repository hochladen. Neu ist der Ordner `data/update/` mit `pruefung.py` und `rulings-pruefung.yml`.
@@ -150,7 +150,7 @@ Danach gilt: Den gespeicherten Stand legt GitHub im eigenen Branch `rulings-stan
 
 **Umstieg (wer die Prüfung schon eingerichtet hat, Stand 22.12.2026):** Bis jetzt lag der Stand in `.github/rulings-stand/` und wurde von einem Upload mitgelöscht. Einmal die Datei `.github/workflows/rulings-pruefung.yml` auf GitHub öffnen → Stift-Symbol → den ganzen Inhalt durch den von `data/update/rulings-pruefung.yml` ersetzen → **Commit changes**. Danach **Actions** → **Rulings prüfen** → **Run workflow**: Der Lauf legt den Branch `rulings-stand` mit einem neuen Ausgangsstand an (ein noch vorhandener alter Stand wird übernommen und aus dem Hauptzweig entfernt).
 
-**English:** Every Monday at 00:01 (German time) GitHub compares all sources with the last saved state, using `data/update/pruefung.py` started by `.github/workflows/rulings-pruefung.yml`. Nothing is translated and nothing in `data/js/` is changed. If something changed, up to three text files appear in `data/update/` (`rulings.txt`: rulings from edisonformat.com/.net, errata, ygoretroformat, Damage Step, banlist; `text.txt`: card text and Edison PSCT, new or removed cards; `faq.txt`: FAQs and rule topics from edisonrulings.org) and a GitHub issue “Ruling-Änderungen vom …” notifies you.
+**English:** Every Monday at 00:01 (German time) GitHub compares all sources with the last saved state, using `data/update/pruefung.py` started by `.github/workflows/rulings-pruefung.yml`. Nothing is translated and nothing in `data/js/` is changed. If something changed, up to three text files appear in `data/update/`; only the file of an area with new changes is replaced, the others keep their open entries, and the links in the issue always point to exactly that run (`rulings.txt`: rulings from edisonformat.com/.net, errata, ygoretroformat, Damage Step, banlist; `text.txt`: card text and Edison PSCT, new or removed cards; `faq.txt`: FAQs and rule topics from edisonrulings.org) and a GitHub issue “Ruling-Änderungen vom …” notifies you.
 - Each entry names the file in `data/js/`, the card (`"name"`) or FAQ (`"i"`), the field and the line. **ENGLISCH** shows OLD (ALT) and NEW (NEU) from the source; **DEUTSCH** shows the current German text, and the new spot holds `»HIER DEUTSCH EINTRAGEN«` for your translation.
 - ALT and NEU are written exactly as in the file (`\"` = quotation mark, `\n` = line break). Work from the bottom up so the line numbers stay correct.
 - One-time setup: (1) upload this ZIP as usual, (2) **Add file → Create new file** named `.github/workflows/rulings-pruefung.yml` with the content of `data/update/rulings-pruefung.yml`, (3) **Settings → Actions → General → Workflow permissions: Read and write permissions**, (4) **Actions → Rulings prüfen → Run workflow** once to save the starting state. The saved state lives in its own branch `rulings-stand`, so an upload to the main branch cannot delete it; do not delete that branch. Do not delete `.github/` or `data/update/` when uploading a new ZIP; each run adds a line to `data/update/protokoll.txt`, which keeps the schedule active. Already set up before 22.12.2026? Replace the content of `.github/workflows/rulings-pruefung.yml` with `data/update/rulings-pruefung.yml` once and click **Run workflow**.

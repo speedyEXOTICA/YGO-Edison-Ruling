@@ -1033,11 +1033,6 @@ window.EDCARDS=[
 		}
 	},
 	{
-		"name": "Amazon Archer",
-		"passcode": "91869203",
-		"page": null
-	},
-	{
 		"name": "Amazon of the Seas",
 		"passcode": "17968114",
 		"page": {
@@ -30785,9 +30780,6 @@ window.EDCARDS=[
 		}
 	},
 	{
-		"name": "Malefic Blue-Eyes White Dragon"
-	},
-	{
 		"name": "Malevolent Catastrophe",
 		"passcode": "01224927",
 		"page": {
@@ -38577,11 +38569,6 @@ window.EDCARDS=[
 			"b": 0,
 			"ct": "Destroy all monsters your opponent controls."
 		}
-	},
-	{
-		"name": "Raimei",
-		"passcode": "56260110",
-		"page": null
 	},
 	{
 		"name": "Rain of Mercy",

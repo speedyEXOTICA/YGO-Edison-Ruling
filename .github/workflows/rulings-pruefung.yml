@@ -63,6 +63,35 @@ jobs:
         if: always()
         run: |
           DATUM="$(TZ=Europe/Berlin date +%d.%m.%Y)"
+          # Zuerst der Hauptzweig (Textdateien, Protokoll), erst danach der Stand. Klappt der Hauptzweig nicht, bleibt der
+          # alte Stand stehen und dieselben Änderungen werden nächste Woche wieder gemeldet: es geht nichts verloren.
+          if [ -f "$STAND/protokoll.txt" ]; then
+            # Protokoll (eine Zeile je Lauf) auch im Hauptzweig: hält den Zeitplan aktiv (60-Tage-Regel)
+            mkdir -p data/update && cp "$STAND/protokoll.txt" data/update/protokoll.txt
+          fi
+          git add -A data/update
+          if [ -d .github/rulings-stand ]; then git rm -r -q .github/rulings-stand; fi
+          if git diff --cached --quiet; then
+            echo "Hauptzweig: nichts zu speichern."
+          else
+            git commit --quiet -m "Ruling-Prüfung $DATUM"
+            OK=""
+            for i in 1 2 3 4; do
+              if git push --quiet origin "HEAD:$GITHUB_REF_NAME"; then OK=1; break; fi
+              echo "Hauptzweig wurde während der Prüfung geändert: neu holen und noch einmal ($i/4)."
+              sleep $((i * 5))
+              git pull --rebase --quiet origin "$GITHUB_REF_NAME" || { git rebase --abort 2>/dev/null || true; break; }
+            done
+            if [ -z "$OK" ]; then
+              touch "$RUNNER_TEMP/nicht-gespeichert"
+              echo "::error::Hauptzweig nicht gespeichert (meist: während der Prüfung geändert). Der Stand bleibt unverändert, die Änderungen kommen nächste Woche wieder."
+              exit 1
+            fi
+            # Links im Issue auf genau diesen Commit festnageln (blob/main zeigt nach der nächsten Prüfung andere Dateien)
+            if [ -f "$RUNNER_TEMP/issue.md" ]; then
+              sed -i "s#/blob/$GITHUB_REF_NAME/#/blob/$(git rev-parse HEAD)/#g" "$RUNNER_TEMP/issue.md"
+            fi
+          fi
           if [ -d "$STAND" ]; then
             git -C "$STAND" add -A
             if git -C "$STAND" diff --cached --quiet; then
@@ -71,16 +100,6 @@ jobs:
               git -C "$STAND" commit --quiet -m "Stand der Ruling-Prüfung $DATUM"
               git -C "$STAND" push --quiet origin rulings-stand
             fi
-            # Protokoll (eine Zeile je Lauf) auch im Hauptzweig: hält den Zeitplan aktiv (60-Tage-Regel)
-            if [ -f "$STAND/protokoll.txt" ]; then mkdir -p data/update && cp "$STAND/protokoll.txt" data/update/protokoll.txt; fi
-          fi
-          git add -A data/update
-          if [ -d .github/rulings-stand ]; then git rm -r -q .github/rulings-stand; fi
-          if git diff --cached --quiet; then
-            echo "Nichts zu speichern."
-          else
-            git commit --quiet -m "Ruling-Prüfung $DATUM"
-            git push --quiet
           fi
 
       - name: Hinweis als Issue
@@ -89,6 +108,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ -s "$RUNNER_TEMP/issue.md" ]; then
-            gh issue create --title "$(head -n 1 "$RUNNER_TEMP/issue.md")" --body "$(tail -n +3 "$RUNNER_TEMP/issue.md")" \
+            BODY="$(tail -n +3 "$RUNNER_TEMP/issue.md")"
+            if [ -f "$RUNNER_TEMP/nicht-gespeichert" ]; then
+              BODY="$BODY
+
+          **Achtung:** Die Textdateien konnten nicht gespeichert werden (meist, weil der Hauptzweig während der Prüfung geändert wurde). Die Links oben führen deshalb nicht zu dieser Prüfung. Nichts geht verloren: Die Prüfung meldet dieselben Änderungen nächste Woche wieder."
+            fi
+            gh issue create --title "$(head -n 1 "$RUNNER_TEMP/issue.md")" --body "$BODY" \
               || echo "Issue konnte nicht angelegt werden (sind Issues in den Einstellungen eingeschaltet?)."
           fi
