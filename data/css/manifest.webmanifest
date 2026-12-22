@@ -1,0 +1,20 @@
+{
+	"name": "Edison-Format – Individual Card Rulings",
+	"short_name": "Edison Rulings",
+	"description": "Alle Yu-Gi-Oh! Individual Card Rulings des Edison-Formats auf Deutsch und Englisch, mit Live-Suche, FAQs und Regeln.",
+	"lang": "de",
+	"dir": "ltr",
+	"id": "./",
+	"start_url": "../../",
+	"scope": "../../",
+	"display": "standalone",
+	"orientation": "any",
+	"background_color": "#141416",
+	"theme_color": "#141416",
+	"categories": ["games", "reference"],
+	"icons": [
+		{ "src": "../img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+		{ "src": "../img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+		{ "src": "../img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+	]
+}

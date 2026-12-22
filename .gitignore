@@ -1,0 +1,6 @@
+# Dateien, die nicht ins Repository gehoeren (Systemdateien von Mac und Windows, Python-Zwischenspeicher)
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+__pycache__/
