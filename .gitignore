@@ -1,10 +1,16 @@
-# Dateien, die nicht ins Repository gehoeren (Systemdateien von Mac und Windows, Python-Zwischenspeicher)
+# Dateien, die nicht ins Repository gehoeren (Systemdateien von Mac und Windows, Python-Zwischenspeicher, Testwerkzeuge)
 .DS_Store
 ._*
 Thumbs.db
 desktop.ini
 __pycache__/
 node_modules/
-sw.js linguist-vendored
-CNAME linguist-vendored
-.* linguist-vendored
+
+# Alle versteckten Dateien und Ordner (Name beginnt mit einem Punkt), z. B. .vscode/, .idea/, .env, .Trashes ...
+.*
+# ... ausser denen, die das Repository braucht. Eine neue versteckte Datei hier mit ! eintragen, sonst wird sie ignoriert.
+!.gitignore
+!.gitattributes
+!.github/
+!.nojekyll
+!.prettierrc.json
