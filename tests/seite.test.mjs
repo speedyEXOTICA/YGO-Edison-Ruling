@@ -114,12 +114,12 @@ test("Sprachwahl DE, EN, DE+EN", async (t) => {
 	assert.deepEqual(fehler, []);
 });
 
-test("GitHub-Knöpfe unten: Reihenfolge, Ziele, Sprachen", async (t) => {
+test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 320 });
 	await pg.goto(BASE);
 	await bereit(pg);
 	const knoepfe = () =>
-		pg.$$eval("#ghBar > a", (as) =>
+		pg.$$eval("#ghBar .ghB > a", (as) =>
 			as.map((a) => ({
 				id: a.id,
 				href: a.href,
@@ -132,6 +132,12 @@ test("GitHub-Knöpfe unten: Reihenfolge, Ziele, Sprachen", async (t) => {
 		"ghBar",
 		"Block „Mitmachen auf GitHub“ steht nicht ganz unten",
 	);
+	// Beim Öffnen zugeklappt, Klick auf die Überschrift klappt auf
+	assert.equal(await pg.$eval("#ghBar", (d) => d.open), false, "GitHub-Block ist nicht zugeklappt");
+	assert.equal(await pg.isVisible("#ghNew"), false);
+	await pg.click("#ghBar > summary");
+	assert.equal(await pg.$eval("#ghBar", (d) => d.open), true);
+	assert.equal(await pg.isVisible("#ghSec"), true);
 	let k = await knoepfe();
 	assert.deepEqual(
 		k.map((x) => x.id),
