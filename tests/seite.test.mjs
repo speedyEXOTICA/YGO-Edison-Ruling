@@ -156,6 +156,42 @@ test("Verbindungsabbruch: Erneut versuchen statt Dateiauswahl-Hinweis", async (t
 	assert.deepEqual(fehler, []);
 });
 
+test("Fokus nicht unter dem Kopf, Ansagen für Bildschirmleser, Regel-Menü", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	await pg.goto(BASE);
+	await bereit(pg);
+	// Rückwärts mit Shift+Tab: die fokussierte Karte bleibt unter dem festen Kopf sichtbar
+	await pg.evaluate(() => {
+		const s = document.querySelectorAll("#list details > summary")[30];
+		s.focus();
+		window.scrollTo(0, s.getBoundingClientRect().top + scrollY - 400);
+	});
+	for (let i = 0; i < 15; i++) {
+		await pg.keyboard.press("Shift+Tab");
+		const r = await pg.evaluate(() => {
+			const e = document.activeElement;
+			if (!e.closest("#list")) return null;
+			return [e.getBoundingClientRect().top, document.querySelector("header").getBoundingClientRect().bottom];
+		});
+		if (r) assert.ok(r[0] >= r[1] - 1, `Fokus unter dem Kopf: Karte oben bei ${r[0]} px, Kopf bis ${r[1]} px`);
+	}
+	// Trefferzahlen sind Statusmeldungen, der Sprachumschalter ist eine benannte Gruppe
+	assert.equal(await pg.getAttribute("#count", "role"), "status");
+	assert.equal(await pg.$eval("#fcount", (e) => e.closest("[role=status]") !== null), true);
+	assert.equal(await pg.getAttribute("#glang", "role"), "group");
+	assert.match(await pg.getAttribute("#glang", "aria-label"), /Sprache/);
+	// Regel-Menü am Handy meldet, ob es offen ist
+	await pg.setViewportSize({ width: 390, height: 800 });
+	await pg.click('#tabs button[data-v="rules"]');
+	const rnt = "#rnav .rnt";
+	assert.equal(await pg.getAttribute(rnt, "aria-expanded"), "false");
+	await pg.click(rnt);
+	assert.equal(await pg.getAttribute(rnt, "aria-expanded"), "true");
+	await pg.click('#rnav a[data-r="priority"]');
+	assert.equal(await pg.getAttribute(rnt, "aria-expanded"), "false");
+	assert.deepEqual(fehler, []);
+});
+
 test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 320 });
 	await pg.goto(BASE);
