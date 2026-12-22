@@ -220,6 +220,66 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	assert.deepEqual(fehler, []);
 });
 
+test("Regelthema Time Rule: DE, EN und DE+EN, Menü oben, Quellen, Tabelle passt aufs Handy", async (t) => {
+	const { pg, fehler } = await seite(t);
+	await pg.goto(BASE + "#rules/time-rules");
+	await bereit(pg);
+	await pg.waitForSelector("#rbody .kasten");
+	const stand = () =>
+		pg.evaluate(() => ({
+			h2: document.querySelector("#rbody h2").textContent,
+			sub: document.querySelector("#rbody .sub")?.textContent || "",
+			text: document.querySelector("#rbody").textContent,
+			tabellen: document.querySelectorAll("#rbody table").length,
+			quellen: [...document.querySelectorAll("#rbody .rcol li a")].map((a) => a.getAttribute("href")),
+			// Kopfzeile der Tabelle einzeilig: kein Umbruch mitten im Wort („Spiele-r“)
+			kopf: [...document.querySelectorAll("#rbody th")].every((th) => {
+				const r = document.createRange();
+				r.selectNodeContents(th);
+				return r.getClientRects().length === 1;
+			}),
+			ueber: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+			menue: [...document.querySelectorAll("#rnav a")].slice(0, 4).map((a) => [a.dataset.r, a.textContent]),
+		}));
+	const nurDe = /Eine Runde dauert 45 Minuten.*Sudden Death.*Ein Unentschieden ist nicht möglich.*Quellen:/s,
+		nurEn = /Rounds last 45 minutes.*Sudden Death.*Draws are not possible.*Sources:/s;
+	// Menü: Übersicht, Originaldokumente und Time Rule fest oben, danach A bis Z
+	const oben = {
+		de: ["Übersicht", "Originaldokumente (April 2010)", "Time Rule"],
+		en: ["Overview", "Original Documents (April 2010)", "Time Rule"],
+		both: ["ÜbersichtOverview", "Originaldokumente (April 2010)Original Documents (April 2010)", "Time Rule"],
+	};
+	for (const [g, ja, nein, n] of [
+		["de", nurDe, /Rounds last/, 1],
+		["en", nurEn, /Eine Runde/, 1],
+		["both", /Eine Runde dauert.*Rounds last/s, null, 2],
+	]) {
+		await pg.click(`#glang button[data-g="${g}"]`);
+		await pg.waitForFunction((n) => document.querySelectorAll("#rbody table").length === n, n);
+		const s = await stand();
+		assert.equal(s.h2, "Time Rule");
+		// Gleicher Titel auf Deutsch und Englisch: keine doppelte Unterzeile
+		assert.equal(s.sub, "");
+		assert.deepEqual(
+			s.menue.slice(0, 3),
+			[["", oben[g][0]], ["original-documents", oben[g][1]], ["time-rules", oben[g][2]]],
+		);
+		assert.match(s.text, ja);
+		if (nein) assert.doesNotMatch(s.text, nein);
+		assert.equal(s.tabellen, n);
+		assert.equal(s.quellen.length, 4 * n, "Quellen-Links je Sprache");
+		for (const q of s.quellen) assert.match(q, /^https:\/\//);
+		assert.equal(s.ueber, 0, "Seite breiter als das Handy");
+		assert.ok(s.kopf, "Tabellenkopf bricht um");
+	}
+	// Auch bei Battle Phase (gleicher Titel) keine doppelte Unterzeile
+	await pg.click("#rnav .rnt");
+	await pg.click('#rnav a[data-r="battle-phase"]');
+	assert.equal(await pg.locator("#rbody .sub").count(), 0);
+	assert.equal(await pg.locator('#rnav a[data-r="battle-phase"] small').count(), 0);
+	assert.deepEqual(fehler, []);
+});
+
 test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 320 });
 	await pg.goto(BASE);
