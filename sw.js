@@ -6,7 +6,7 @@
 	diese Datei, der Browser laedt beim naechsten Oeffnen die neue Fassung im Hintergrund und zeigt sie ab dem
 	naechsten Start (index.html blendet dann "Neue Version geladen" mit einem Knopf zum Neuladen ein).
 	Beim Oeffnen per Doppelklick (file://) wird er nicht benutzt. */
-const VERSION = "ab8035fc7a7a";
+const VERSION = "82fac416a850";
 const CACHE = "edison-" + VERSION;
 const FILES = [
 	"./",

@@ -1250,7 +1250,13 @@ body:not(.faqv) #faqView {
 		padding: 5px 9px;
 	}
 	main {
-		padding: 10px 10px 24px;
+		padding: 10px 10px 10px;
+	}
+	#list > details:last-child {
+		margin-bottom: 0;
+	}
+	#more {
+		margin-bottom: 0;
 	}
 	.c > summary {
 		padding: 10px 12px;
