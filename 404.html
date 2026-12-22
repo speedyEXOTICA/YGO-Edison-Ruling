@@ -6,11 +6,10 @@
 		<meta name="color-scheme" content="light dark" />
 		<meta name="robots" content="noindex" />
 		<title>Seite nicht gefunden · Page not found – Edison-Format</title>
-		<!-- 404.html: GitHub Pages zeigt diese Seite bei jeder Adresse, die es nicht gibt, und leitet nach 3 Sekunden
-			zur Startseite weiter. Pfade mit "/" am Anfang, weil die falsche Adresse beliebig tief liegen kann. -->
+		<!-- 404.html: GitHub Pages zeigt diese Seite bei jeder Adresse, die es nicht gibt, und leitet nach 10 Sekunden
+			zur Startseite weiter (bleibt stehen, sobald man tippt, klickt oder scrollt). Pfade mit "/" am Anfang, weil die falsche Adresse beliebig tief liegen kann. -->
 		<link rel="icon" href="/data/img/favicon.svg" type="image/svg+xml" />
 		<link rel="icon" href="/data/img/favicon-32.png" sizes="32x32" type="image/png" />
-		<noscript><meta http-equiv="refresh" content="3; url=/" /></noscript>
 		<style>
 			:root {
 				--bg: #f6f5f2;
@@ -99,9 +98,15 @@
 				var p = location.pathname.split("/");
 				var home = /\.github\.io$/i.test(location.hostname) && p[1] ? "/" + p[1] + "/" : "/";
 				document.getElementById("home").href = home;
-				setTimeout(function () {
+				var t = setTimeout(function () {
 					location.replace(home);
-				}, 3000);
+				}, 10000);
+				// wer liest, scrollt oder tippt, wird nicht weggeschickt
+				["keydown", "pointerdown", "scroll"].forEach(function (ev) {
+					addEventListener(ev, function () {
+						clearTimeout(t);
+					});
+				});
 			})();
 		</script>
 	</body>

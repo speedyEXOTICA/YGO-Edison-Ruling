@@ -114,6 +114,48 @@ test("Sprachwahl DE, EN, DE+EN", async (t) => {
 	assert.deepEqual(fehler, []);
 });
 
+test("Direktlink, Tastatur-Fokus, Abschnitte-Gruppe, Prüf-Symbol", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	// Direktlink auf eine Karte ohne Rulings (nicht erlaubt): wird trotz Filter gezeigt und geöffnet, Filter bleibt an
+	await pg.goto(BASE + "#Meteo%20the%20Matchless");
+	await bereit(pg);
+	await pg.waitForSelector("#list details[open]");
+	assert.match(await pg.textContent("#list details[open] summary"), /Meteo the Matchless/);
+	assert.equal(await pg.isChecked("#onlyR"), true);
+	// "Abschnitte:" ist eine Gruppe: Klick auf das Wort ändert die Ansicht nicht
+	await pg.click("#optT");
+	await pg.click('#lay button[data-l="side"]');
+	await pg.click("#layLbl");
+	assert.equal(await pg.evaluate(() => document.body.classList.contains("side")), true);
+	await pg.click('#lay button[data-l="stack"]');
+	// Kartenlink in der FAQ per Tastatur: Fokus landet auf der geöffneten Karte, nicht in der Fußzeile
+	await pg.click('#tabs button[data-v="faq"]');
+	await pg.waitForSelector("#flist a.x");
+	await pg.focus("#flist a.x");
+	await pg.keyboard.press("Enter");
+	await pg.waitForFunction(() => document.activeElement && document.activeElement.closest("#list details[open]"));
+	// Prüf-Symbol antippen blendet die Erklärung ein
+	await pg.click('#tabs button[data-v="faq"]');
+	await pg.click("#flist .vb");
+	assert.equal(await pg.getAttribute("#flist .vb", "aria-expanded"), "true");
+	assert.ok((await pg.textContent("#flist .vbx")).length > 20);
+	// Kartenfilter: Enter übernimmt den ersten Vorschlag
+	await pg.fill("#fcq", "Sangan");
+	await pg.press("#fcq", "Enter");
+	assert.match(await pg.textContent("#fsel"), /Sangan/);
+	assert.deepEqual(fehler, []);
+});
+
+test("Verbindungsabbruch: Erneut versuchen statt Dateiauswahl-Hinweis", async (t) => {
+	const { pg, fehler } = await seite(t, { ohne: "**/data/js/cards-en.js" });
+	await pg.goto(BASE);
+	await pg.waitForSelector("#loadbox:not([hidden])");
+	assert.equal(await pg.isVisible("#lbRe"), true);
+	assert.equal(await pg.isVisible("#lbP"), false);
+	assert.match(await pg.textContent("#lbH"), /nicht geladen|could not be loaded/);
+	assert.deepEqual(fehler, []);
+});
+
 test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 320 });
 	await pg.goto(BASE);
