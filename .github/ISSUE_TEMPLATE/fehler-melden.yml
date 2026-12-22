@@ -14,6 +14,8 @@ body:
 
         Frage oder Idee statt Fehler? Dann bitte in den [Discussions](https://github.com/speedyexotica/YGO-Edison-Ruling/discussions). · Question or idea instead of an error? Please use [Discussions](https://github.com/speedyexotica/YGO-Edison-Ruling/discussions).
 
+        Sicherheitslücke gefunden? Bitte nicht hier (Issues sind öffentlich), sondern [privat melden](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new). · Found a security vulnerability? Please do not post it here (issues are public), [report it privately](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new) instead.
+
         Seite · Site: https://rulings.speedy-tools.info/
   - type: input
     id: karte
