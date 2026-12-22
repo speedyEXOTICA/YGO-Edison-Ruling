@@ -3,7 +3,7 @@
 	page.en Name, page.t Typ, page.d Datum, page.b Bannliste, page.ct Kartentext .com, page.r/.er Rulings/Errata .com,
 	page.np PSCT .net, page.nr Rulings .net, page.y ygoretroformat [EN,""], page.pg/.yu Quellseiten,
 	page.nn Name auf edisonformat.net, page.al fruehere Namen, page.g Sammel-Eintrag (Gruppe).
-	Nur die Felder, die die Seite anzeigt; die Rohfelder im alten CAARDS.json-Format stehen nur in CAARDS.js (3-Dateien-Fassung). */
+	Nur die Felder, die die Seite anzeigt. */
 window.EDCARDS=[
 	{
 		"name": "3-Hump Lacooda",
