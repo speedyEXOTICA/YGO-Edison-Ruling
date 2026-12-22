@@ -11201,6 +11201,24 @@ window.EDRULES={
 			"tags": [
 				"target"
 			]
+		},
+		{
+			"id": "ryko",
+			"t": "Ryko",
+			"h": "<p>Card: \"<a href=\"#\" class=\"rc\" data-n=\"Ryko, Lightsworn Hunter\">Ryko, Lightsworn Hunter</a>\"</p><h3>How does Ryko work?</h3><p><em>FLIP: You can target 1 card on the field; destroy that target (if any), then (regardless), send the top 3 cards of your Deck to the GY.</em></p><ul><li>If you want to destroy a card, you must target that card.</li><li>Targeting is optional. If you target, it can be negated by \"<a href=\"#\" class=\"rc\" data-n=\"Stardust Dragon\">Stardust Dragon</a>\".</li><li>You always mill, even if you do not destroy a card.</li></ul>",
+			"src": "https://edisonformat.net/rules/compendium/Ryko",
+			"old": 0,
+			"tags": [],
+			"net": 1
+		},
+		{
+			"id": "original-documents",
+			"t": "Original Documents (April 2010)",
+			"h": "<p>The time-accurate official documents the Edison Format is based on. All files are PDFs on edisonformat.net, in English. edisonformat.net recommends reading the rulebook if you are new to the format, even if you feel competent in the rules.</p><h3>Rulebook</h3><ul><li><a href=\"https://edisonformat.net/data/pdf/RULE.pdf\" target=\"_blank\" rel=\"noopener\">Official Rulebook, Version 7.0 (April 2010)</a> (PDF)</li></ul><h3>Errata</h3><ul><li><a href=\"https://edisonformat.net/data/pdf/ERRT.pdf\" target=\"_blank\" rel=\"noopener\">Edison Format Errata List</a> (PDF)</li></ul><h3>Konami ruling documents for the sets of that time</h3><ul><li><a href=\"https://edisonformat.net/data/pdf/CRMS.pdf\" target=\"_blank\" rel=\"noopener\">Crimson Crisis (CRMS)</a> (PDF)</li><li><a href=\"https://edisonformat.net/data/pdf/RAGT.pdf\" target=\"_blank\" rel=\"noopener\">Raging Battle (RAGT)</a> (PDF)</li><li><a href=\"https://edisonformat.net/data/pdf/ANPR.pdf\" target=\"_blank\" rel=\"noopener\">Ancient Prophecy (ANPR)</a> (PDF)</li><li><a href=\"https://edisonformat.net/data/pdf/SOVR.pdf\" target=\"_blank\" rel=\"noopener\">Stardust Overdrive (SOVR)</a> (PDF)</li><li><a href=\"https://edisonformat.net/data/pdf/ABPF.pdf\" target=\"_blank\" rel=\"noopener\">Absolute Powerforce (ABPF)</a> (PDF)</li><li><a href=\"https://edisonformat.net/data/pdf/SDMM.pdf\" target=\"_blank\" rel=\"noopener\">Structure Deck: Machina Mayhem (SDMM)</a> (PDF)</li><li><a href=\"https://edisonformat.net/data/pdf/TINS.pdf\" target=\"_blank\" rel=\"noopener\">Tins, Hidden Arsenal and Structure Decks (CT06, HA01, SDWS, SD09)</a> (PDF)</li></ul>",
+			"src": "https://edisonformat.net/rules/rulebook",
+			"old": 0,
+			"tags": [],
+			"net": 1
 		}
 	]
 };

@@ -20,7 +20,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "4-sterniger Marienkäfer der Verdammung",
 			"x": "FLIPP: Zerstöre alle Monster der Stufe 4, die dein Gegner kontrolliert.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -68,7 +71,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Bestimme 1 Falle von deinem Deck und lege sie auf dein Deck oder, falls „Tal der Toten“ auf dem Spielfeld liegt, kannst du die Falle stattdessen deiner Hand hinzufügen.",
 			"rDe": "<ul><li>Zeige die Karte deinem Gegner.</li><li>Sind „Kaiserlicher Befehl“ und „Tal der Toten“ beide aktiv und wird „Katze des Unglücks“ umgedreht, nimmst du die Karte auf deine Hand, weil „Tal der Toten“ offen auf dem Spielfeld liegt, obwohl sein Effekt annulliert ist.</li><li>Wird „Mystischer Raum-Taifun“ an den Effekt gekettet, um „Tal der Toten“ zu zerstören, sodass „Tal der Toten“ beim Abhandeln dieses Effekts nicht auf dem Spielfeld ist, kannst du die Karte nicht auf deine Hand nehmen.</li><li>Du wählst die Karte für diesen Effekt beim Abhandeln des Effekts, nicht bei seiner Aktivierung.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "FLIPP: Wähle 1 Fallenkarte in deinem Deck und lege sie oben auf dein Deck. Falls „Tal der Toten“ auf dem Spielfeld liegt, kannst du die gewählte Fallenkarte stattdessen auf deine Hand nehmen.\n●Zeige die Karte deinem Gegner.\n●Sind „Kaiserlicher Befehl“ & „Tal der Toten“ beide aktiv und wird „Katze des Unglücks“ umgedreht, nimmst du die Karte auf deine Hand, weil „Tal der Toten“ offen auf dem Spielfeld liegt, obwohl sein Effekt annulliert ist.\n●Wird „Mystischer Raum-Taifun“ an den Effekt gekettet, um „Tal der Toten“ zu zerstören, sodass „Tal der Toten“ beim Abhandeln dieses Effekts nicht auf dem Spielfeld liegt, kannst du die Karte nicht auf deine Hand nehmen.\n●Du wählst die Karte für diesen Effekt, wenn der Effekt abgehandelt wird, nicht bei seiner Aktivierung."
+			"nrDe": "FLIPP: Wähle 1 Fallenkarte in deinem Deck und lege sie oben auf dein Deck. Falls „Tal der Toten“ auf dem Spielfeld liegt, kannst du die gewählte Fallenkarte stattdessen auf deine Hand nehmen.\n●Zeige die Karte deinem Gegner.\n●Sind „Kaiserlicher Befehl“ & „Tal der Toten“ beide aktiv und wird „Katze des Unglücks“ umgedreht, nimmst du die Karte auf deine Hand, weil „Tal der Toten“ offen auf dem Spielfeld liegt, obwohl sein Effekt annulliert ist.\n●Wird „Mystischer Raum-Taifun“ an den Effekt gekettet, um „Tal der Toten“ zu zerstören, sodass „Tal der Toten“ beim Abhandeln dieses Effekts nicht auf dem Spielfeld liegt, kannst du die Karte nicht auf deine Hand nehmen.\n●Du wählst die Karte für diesen Effekt, wenn der Effekt abgehandelt wird, nicht bei seiner Aktivierung.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -238,7 +244,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte ein Monster als Ergebnis eines Kampfes zerstört und dieses auf den Friedhof gelegt wird, erhöhe deine Life Points um 300 Punkte x die Stufe des zerstörten Monsters.",
 			"rDe": "<ul><li>Der verpflichtende Trigger-Effekt (1) wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird in Unterschritt 7 – Ende des Damage Step aktiviert.</li><li>Diese Karte muss offen auf dem Spielfeld liegen, um diesen Effekt zu aktivieren [REF].</li><li>Die Stufe ist die auf die Karte gedruckte Original-Stufe.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Dieser Effekt wird in Unterschritt 7 aktiviert – Ende des Damage Steps.\n●Diese Karte muss offen auf dem Spielfeld liegen, um diesen Effekt zu aktivieren.\n●Die Stufe ist die auf der Karte aufgedruckte Original-Stufe."
+			"nrDe": "●Dieser Effekt wird in Unterschritt 7 aktiviert – Ende des Damage Steps.\n●Diese Karte muss offen auf dem Spielfeld liegen, um diesen Effekt zu aktivieren.\n●Die Stufe ist die auf der Karte aufgedruckte Original-Stufe.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -327,7 +336,10 @@ window.EDCARDS_DE=[
 			"x": "Vor der Schadensberechnung, falls diese Karte von einem Monster deines Gegners angegriffen wurde und am Beginn des Damage Steps in verdeckter Verteidigungsposition lag: Rüste das angreifende Monster mit dieser Karte aus. Dann, während der nächsten Standby Phase deines Gegners, zerstöre das Monster, das diese Karte ausrüstet.",
 			"rDe": "<ul><li>Der verpflichtende Trigger-Effekt (1) wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird in Unterschritt 3 – Vor der Schadensberechnung aktiviert.</li><li>Greift „Mystischer Schwertkämpfer LV2“ an, wird sein Effekt nicht aktiviert.</li><li>Greift „Drillroid“ sie an, wird ihr Effekt aktiviert.</li><li>Wird diese verdeckte Karte von „Horus, der Schwarzflammendrache LV6“ oder „Wächter von Kay'est“ angegriffen, wird sie trotzdem an den Angreifer ausgerüstet, zerstört das ausgerüstete Monster aber nicht in der Standby Phase.</li></ul></li><li>Der dauerhaft wirkende Effekt (2) gilt auf dem Spielfeld.<ul><li>Dieser Effekt wird als Effekt einer Ausrüstungszauberkarte behandelt.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Dieser Effekt wird in Unterschritt 3 aktiviert – vor der Schadensberechnung.\n●Greift „Mystischer Schwertkämpfer LV2“ an, wird sein Effekt nicht aktiviert.\n●Greift „Drillroid“ sie an, wird ihr Effekt aktiviert.\n●Wird diese verdeckte Karte von „Horus, der Schwarzflammendrache LV6“ oder „Wächter von Kay'est“ angegriffen, wird sie trotzdem an den Angreifer ausgerüstet, zerstört das ausgerüstete Monster aber nicht während der Standby Phase.\n●Der Dauereffekt wirkt auf dem Spielfeld.\n●Dieser Effekt wird als Effekt einer Ausrüstungszauberkarte behandelt."
+			"nrDe": "●Dieser Effekt wird in Unterschritt 3 aktiviert – vor der Schadensberechnung.\n●Greift „Mystischer Schwertkämpfer LV2“ an, wird sein Effekt nicht aktiviert.\n●Greift „Drillroid“ sie an, wird ihr Effekt aktiviert.\n●Wird diese verdeckte Karte von „Horus, der Schwarzflammendrache LV6“ oder „Wächter von Kay'est“ angegriffen, wird sie trotzdem an den Angreifer ausgerüstet, zerstört das ausgerüstete Monster aber nicht während der Standby Phase.\n●Der Dauereffekt wirkt auf dem Spielfeld.\n●Dieser Effekt wird als Effekt einer Ausrüstungszauberkarte behandelt.",
+			"dsDe": [
+				"Teilschritt 3 (Vor der Schadensberechnung) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -418,7 +430,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte ein Monster in Verteidigungsposition angreift, füge durchschlagenden Kampfschaden zu. Falls diese Karte deinem Gegner Kampfschaden zufügt: Ziehe 1 Karte.",
 			"rDe": "<ul><li>Der Dauereffekt (1) gilt, während diese Karte angreift.<ul><li>Dieser Effekt gilt nicht, wenn „Totaler-Abwehr-Shogun“ diese Karte aus der Verteidigungsposition angreift.</li></ul></li><li>Der verpflichtende Trigger-Effekt (2) wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird in Unterschritt 5 – Nach der Schadensberechnung aktiviert.</li><li>Das Ziehen einer Karte ist nicht optional. Du musst jedes Mal 1 Karte ziehen, wenn „Parshath, der Luftritter“ den Lebenspunkten des Gegners Kampfschaden zufügt. Das gilt auch für direkte Angriffe und wenn er gegen ein Monster mit niedrigeren ATK oder DEF kämpft.</li><li>Aktiviert der Gegner „Waboku“ oder „Kuriboh“, um den Kampfschaden auf 0 zu reduzieren, ziehst du nicht.</li><li>Greift „Parshath, der Luftritter“ ein verdecktes Monster mit einem Flippeffekt an und fügt Kampfschaden zu, ziehst du 1 Karte, bevor der Flippeffekt aktiviert wird (in Unterschritt 6 – Effekte abhandeln).</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Dieser Effekt gilt nicht, wenn „Totaler-Abwehr-Shogun“ diese Karte aus der Verteidigungsposition angreift.\n●Der verpflichtende Trigger-Effekt wird auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt wird in Unterschritt 5 aktiviert – nach der Schadensberechnung.\n●Das Ziehen einer Karte ist nicht optional. Du musst jedes Mal 1 Karte ziehen, wenn „Parshath, der Luftritter“ den Lebenspunkten des Gegners Kampfschaden zufügt. Das gilt auch für direkte Angriffe und wenn es gegen ein Monster mit niedrigerer ATK oder DEF kämpft.\n●Aktiviert der Gegner Waboku oder Kuriboh, um den Kampfschaden auf 0 zu reduzieren, ziehst du nicht.\n●Greift „Parshath, der Luftritter“ ein verdecktes Monster mit Flippeffekt an und fügt Kampfschaden zu, ziehst du 1 Karte, bevor der Flippeffekt aktiviert wird (in Unterschritt 6 – Effekte abhandeln)."
+			"nrDe": "●Dieser Effekt gilt nicht, wenn „Totaler-Abwehr-Shogun“ diese Karte aus der Verteidigungsposition angreift.\n●Der verpflichtende Trigger-Effekt wird auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt wird in Unterschritt 5 aktiviert – nach der Schadensberechnung.\n●Das Ziehen einer Karte ist nicht optional. Du musst jedes Mal 1 Karte ziehen, wenn „Parshath, der Luftritter“ den Lebenspunkten des Gegners Kampfschaden zufügt. Das gilt auch für direkte Angriffe und wenn es gegen ein Monster mit niedrigerer ATK oder DEF kämpft.\n●Aktiviert der Gegner Waboku oder Kuriboh, um den Kampfschaden auf 0 zu reduzieren, ziehst du nicht.\n●Greift „Parshath, der Luftritter“ ein verdecktes Monster mit Flippeffekt an und fügt Kampfschaden zu, ziehst du 1 Karte, bevor der Flippeffekt aktiviert wird (in Unterschritt 6 – Effekte abhandeln).",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -485,7 +500,11 @@ window.EDCARDS_DE=[
 			"rDe": "<ul><li>Der Flippeffekt ist verpflichtend.</li><li>Der Dauereffekt (1) gilt, solange diese Karte offen auf dem Spielfeld liegt.<ul><li>Ist diese Karte nicht auf dem Spielfeld, verliert ein Monster mit einer A-Zählmarke keine ATK, wenn es gegen ein „Alien“ kämpft.</li><li>Liegen 2 „Außerirdischer Grau“ (oder andere Monster mit dem A-Zählmarken-Text) auf dem Spielfeld, verliert ein Monster mit 1 A-Zählmarke 600 ATK, während es gegen ein „Alien“ kämpft.</li></ul></li><li>Der verpflichtende Trigger-Effekt (2) wird im Friedhof aktiviert und abgehandelt.<ul><li>Der Effekt, eine Karte zu ziehen, wenn „Außerirdischer Grau“ offen umgedreht wurde, wird auch aktiviert, wenn er früher im Duell offen umgedreht wurde (einschließlich Flippbeschwörung oder Umdrehen durch einen Karteneffekt). Er muss nicht als Folge des Kampfes, der ihn zerstört hat, offen umgedreht worden sein.</li></ul></li></ul>",
 			"npDe": "① FLIPP: Wähle 1 offenes Monster, das dein Gegner kontrolliert, als Ziel; lege 1 A-Zählmarke auf dieses Ziel.\n② Monster mit A-Zählmarken verlieren 300 ATK/DEF für jede A-Zählmarke auf ihnen, während sie gegen ein „Alien“-Monster kämpfen, nur während der Schadensberechnung.\n③ Nachdem diese Karte offen umgedreht wurde, falls sie durch Kampf zerstört und auf den Friedhof gelegt wird: Ziehe 1 Karte.",
 			"nrDe": "●Solange du 2 Exemplare dieser Karte kontrollierst, verliert ein kämpfendes Monster mit 1 A-Zählmarke 600 ATK/DEF.",
-			"dn": "-2"
+			"dn": "-2",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster",
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -495,7 +514,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte ein Monster mit einer A-Zählmarke als Ergebnis eines Kampfes zerstört, kann sie sofort noch einmal angreifen.",
 			"rDe": "<ul><li>Der optionale Trigger-Effekt (1) wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird in Unterschritt 7 – Ende des Damage Step aktiviert.</li><li>Du kannst die Battle Phase auch beenden, ohne durch diesen Effekt erneut anzugreifen.</li></ul></li><li>„Außerirdischer Jäger“ hat nicht den Effekt, die ATK durch A-Zählmarken zu verringern. Ist er also das einzige „Alien“, das du kontrollierst, und kämpft er gegen ein Monster mit einer A-Zählmarke, verliert das gegnerische Monster NICHT 300 ATK.</li></ul>",
 			"npDe": "① Falls diese Karte ein Monster mit einer A-Zählmarke durch Kampf zerstört: Diese Karte kann hintereinander erneut angreifen.",
-			"nrDe": "●„Sie kann hintereinander erneut angreifen“ bedeutet, dass diese Karte weiter angreifen kann, bis ihre Bedingung für einen erneuten Angriff nicht mehr erfüllt ist. Sie kann auf diese Weise einen zweiten, dritten, vierten usw. Angriff durchführen."
+			"nrDe": "●„Sie kann hintereinander erneut angreifen“ bedeutet, dass diese Karte weiter angreifen kann, bis ihre Bedingung für einen erneuten Angriff nicht mehr erfüllt ist. Sie kann auf diese Weise einen zweiten, dritten, vierten usw. Angriff durchführen.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -543,7 +565,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte ein Monster mit einer A-Zählmarke durch Kampf zerstört und auf den Friedhof legt, beschwöre das zerstörte Monster am Ende der Battle Phase als Spezialbeschwörung auf deine Spielfeldseite. Wenn diese Karte vom Spielfeld entfernt wird, werden alle Monster zerstört, die durch den Effekt dieser Karte als Spezialbeschwörung beschworen wurden.",
 			"rDe": "<ul><li>Der verpflichtende Trigger-Effekt (1) wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird in Unterschritt 7 – Ende des Damage Step aktiviert.</li><li>Dieser Effekt wählt bei der Aktivierung kein Ziel, wählt aber das/die durch diesen Effekt als Spezialbeschwörung beschworene(n) Monster dauerhaft als Ziel.</li></ul></li><li>Der Dauereffekt (2) beginnt keine Kette.<ul><li>Wird „Außerirdische Mutter“ verdeckt umgedreht, werden Monster, die du mit ihrem Effekt als Spezialbeschwörung beschworen hast, nicht zerstört.</li><li>Wird dieselbe „Außerirdische Mutter“ später vom Spielfeld entfernt, selbst wenn sie wieder offen umgedreht wurde, werden Monster, die du mit ihrem Effekt als Spezialbeschwörung beschworen hast, nicht zerstört.</li></ul></li></ul>",
 			"npDe": "① Am Ende einer Battle Phase, in der diese Karte ein Monster (oder mehrere) mit einer A-Zählmarke durch Kampf zerstört und auf den Friedhof gelegt hat: Du kannst dieses Monster/diese Monster als Spezialbeschwörung beschwören.\n② Falls diese Karte das Spielfeld verlässt, zerstöre dieses Monster/diese Monster.",
-			"nrDe": "●Dieser Effekt wählt dieses Monster dauerhaft als Ziel●Wird diese Karte gesetzt, wählt sie diese Monster nicht mehr als Ziel.\n● Wird 'Skill Drain' angewendet, werden diese Monster nicht zerstört, wenn sie das Spielfeld verlässt."
+			"nrDe": "●Dieser Effekt wählt dieses Monster dauerhaft als Ziel●Wird diese Karte gesetzt, wählt sie diese Monster nicht mehr als Ziel.\n● Wird 'Skill Drain' angewendet, werden diese Monster nicht zerstört, wenn sie das Spielfeld verlässt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -597,7 +622,10 @@ window.EDCARDS_DE=[
 			"de": "Außerirdischer Krieger",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, lege 2 A-Zählmarken auf das Monster, das es zerstört hat. (Falls ein Monster mit einer A-Zählmarke gegen ein „Außerirdisch“-Monster kämpft, verliert es nur während der Schadensberechnung 300 ATK und DEF für jede A-Zählmarke.)",
 			"npDe": "① Falls diese Karte im Kampf mit einem Monster zerstört und auf den Friedhof gelegt wird: Lege 2 A-Zählmarken auf dieses Monster.\n② Monster mit A-Zählmarken verlieren 300 ATK/DEF für jede A-Zählmarke auf ihnen, während sie gegen ein „Alien“-Monster kämpfen, nur während der Schadensberechnung.",
-			"nrDe": "●Solange du 2 Exemplare dieser Karte kontrollierst, verliert ein kämpfendes Monster mit 1 A-Zählmarke 600 ATK/DEF."
+			"nrDe": "●Solange du 2 Exemplare dieser Karte kontrollierst, verliert ein kämpfendes Monster mit 1 A-Zählmarke 600 ATK/DEF.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -662,7 +690,10 @@ window.EDCARDS_DE=[
 				"[FORUM] Die Effekte von „Verbündeter der Gerechtigkeit Catastor“ und „Neo-Weltraum Grand Mole“ werden aktiviert, bevor im Damage Step ein Monster aufgedeckt wird. Ist eines der beiden Monster verdeckt, verpasst sein Effekt also den Zeitpunkt.",
 				"[FORUM] Greift „Verbündeter der Gerechtigkeit Catastor“ einen Gachi Gachi Gantetsu mit 2 Xyz-Materialien an, könntest du in diesem Kampf zweimal Xyz-Material abhängen. Das erste Mal, wenn der Effekt von „Verbündeter der Gerechtigkeit Catastor“ abgehandelt wird. Da der Effekt von Gachi Gachi Gantetsu den Angriff nicht annulliert, das zweite Mal, wenn Gachi Gachi Gantetsu durch Kampf zerstört würde."
 			],
-			"dn": "-1"
+			"dn": "-1",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · verpflichtend · nicht, wenn eines der beiden Monster verdeckt ist (gesetzte Monster werden erst in Teilschritt 2 offen gedreht)\nAußerdem wird der Effekt von „Verbündeter der Gerechtigkeit Catastor“ gar nicht aktiviert, wenn er nicht gegen ein FINSTERNIS-Monster kämpft."
+			]
 		}
 	},
 	{
@@ -766,6 +797,9 @@ window.EDCARDS_DE=[
 			"nrDe": "●Dieser Effekt wird in Unterschritt 7 aktiviert – Ende des Damage Steps.\n●Erhältst du mit „Amazonische Kettenmeisterin“ ein Monster deines Gegners, legst es aufs Spielfeld und wird es später mit „Pinguinsoldat“ auf die Hand zurückgegeben, kehrt es auf die Hand des ursprünglichen Besitzers zurück.\n●Du kannst den Effekt von „Amazonische Kettenmeisterin“ nicht aktivieren, wenn dein Gegner keine Handkarten hat.\n●Hast du ein mit „Amazonische Kettenmeisterin“ erhaltenes Monster deines Gegners und aktiviert dein Gegner „Strategie der Störung“, kehrt das Monster ins Deck des Besitzers zurück. Du ziehst jedoch so viele Karten, wie du auf der Hand hattest, einschließlich 1 Karte für das mit „Amazonische Kettenmeisterin“ erhaltene Monster.\n●Hast du mit „Amazonische Kettenmeisterin“ ein Monster deines Gegners erhalten und wird „Gehirnwäsche aufheben“ aktiviert, kehrt das Monster zum ursprünglichen Besitzer zurück, falls es auf dem Spielfeld liegt. Ist es aber noch auf deiner Hand, wird es nicht zurückgegeben.\n●Erhältst du mit „Amazonische Kettenmeisterin“ ein Monster deines Gegners und setzt dein Gegner „Licht-Schwert“ darauf ein, kehrt es nach Ablauf des Effekts von „Licht-Schwert“ auf deine Hand zurück (nicht auf die Hand des Besitzers).",
 			"yDe": [
 				"Wird die Karte, die du von der Hand des Gegners genommen hast, vom Spielfeld auf die Hand oder ins Deck zurückgeschickt oder auf den Friedhof gelegt, kommt sie auf die Hand, ins Deck bzw. auf den Friedhof ihres Besitzers."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
 			]
 		}
 	},
@@ -845,7 +879,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Ambulance Rescueroid",
 			"x": "„Rescueroid“ + „Ambulanceroid“\nDieses Monster kann nicht als Spezialbeschwörung beschworen werden, außer durch eine Fusionsbeschwörung. Wenn ein Monster auf deiner Spielfeldseite als Ergebnis eines Kampfes zerstört und auf den Friedhof gelegt wird, kannst du dieses Monster als Spezialbeschwörung in Verteidigungsposition beschwören. Du kannst diesen Effekt nur einmal pro Spielzug benutzen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional"
+			]
 		}
 	},
 	{
@@ -932,7 +969,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 Spielfeldzauberkarte aus deinem Deck, mische dein Deck und lege die gewählte Karte oben auf dein Deck. Wenn „Tal der Toten“ offen auf dem Spielfeld liegt, kannst du die gewählte Karte auf die Hand nehmen.",
 			"rDe": "<ul><li>Zeige die Karte deinem Gegner.</li></ul><ul><li>Sind „Kaiserlicher Befehl“ und „Tal der Toten“ beide aktiv und wird „Eule des Glücks“ umgedreht, nimmst du die Karte auf deine Hand, weil „Tal der Toten“ offen auf dem Spielfeld liegt, obwohl sein Effekt annulliert ist.</li><li>Wird „Mystischer Raum-Taifun“ an den Effekt gekettet, um „Tal der Toten“ zu zerstören, sodass „Tal der Toten“ beim Abhandeln dieses Effekts nicht auf dem Spielfeld ist, kannst du die Karte nicht auf deine Hand nehmen.</li></ul><ul><li>Du wählst die Karte für diesen Effekt beim Abhandeln des Effekts, nicht bei seiner Aktivierung.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "FLIPP: Wähle 1 Spielfeldzauberkarte in deinem Deck und lege sie oben auf dein Deck. Falls „Tal der Toten“ auf dem Spielfeld liegt, kannst du die gewählte Spielfeldzauberkarte stattdessen auf deine Hand nehmen.\n●Zeige die Karte deinem Gegner.\n●Sind „Kaiserlicher Befehl“ & „Tal der Toten“ beide aktiv und wird „Eule des Glücks“ umgedreht, nimmst du die Karte auf deine Hand, weil „Tal der Toten“ offen auf dem Spielfeld liegt, obwohl sein Effekt annulliert ist.\n●Wird „Mystischer Raum-Taifun“ an den Effekt gekettet, um „Tal der Toten“ zu zerstören, sodass „Tal der Toten“ beim Abhandeln dieses Effekts nicht auf dem Spielfeld liegt, kannst du die Karte nicht auf deine Hand nehmen.\n●Du wählst die Karte für diesen Effekt, wenn der Effekt abgehandelt wird, nicht bei seiner Aktivierung."
+			"nrDe": "FLIPP: Wähle 1 Spielfeldzauberkarte in deinem Deck und lege sie oben auf dein Deck. Falls „Tal der Toten“ auf dem Spielfeld liegt, kannst du die gewählte Spielfeldzauberkarte stattdessen auf deine Hand nehmen.\n●Zeige die Karte deinem Gegner.\n●Sind „Kaiserlicher Befehl“ & „Tal der Toten“ beide aktiv und wird „Eule des Glücks“ umgedreht, nimmst du die Karte auf deine Hand, weil „Tal der Toten“ offen auf dem Spielfeld liegt, obwohl sein Effekt annulliert ist.\n●Wird „Mystischer Raum-Taifun“ an den Effekt gekettet, um „Tal der Toten“ zu zerstören, sodass „Tal der Toten“ beim Abhandeln dieses Effekts nicht auf dem Spielfeld liegt, kannst du die Karte nicht auf deine Hand nehmen.\n●Du wählst die Karte für diesen Effekt, wenn der Effekt abgehandelt wird, nicht bei seiner Aktivierung.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -993,7 +1033,8 @@ window.EDCARDS_DE=[
 				"Der Effekt, eine Spielfeldzauberkarte zu zerstören, wählt kein Ziel.",
 				"Der Effekt von „Antiker Feendrache“ kann gesetzte Spielfeldzauberkarten zerstören."
 			],
-			"dn": "-1-2"
+			"dn": "-1-2",
+			"erDe": "<strong>[Zündeffekt]</strong><em> Einmal pro Spielzug kannst du 1 Monster der Stufe 4 oder niedriger von deiner Hand als Spezialbeschwörung beschwören. Du kannst in dem Spielzug, in dem du diesen Effekt aktivierst, keine Battle Phase durchführen.</em><br/><strong>[Zündeffekt]</strong><em> Einmal pro Spielzug kannst du eine Spielfeldzauberkarte zerstören. Falls du dies tust, erhalte 1000 Lebenspunkte, und du kannst 1 Spielfeldzauberkarte von deinem Deck auf deine Hand nehmen.</em><br/><ul><li>Der 2. [Zündeffekt], der eine Spielfeldzauberkarte zerstört, wählt kein Ziel.</li><li>Zerstört der 2. [Zündeffekt] die Spielfeldzauberkarte nicht, erhältst du keine 1000 Lebenspunkte und nimmst keine Spielfeldzauberkarte von deinem Deck auf deine Hand.</li><li>Das Zerstören der Spielfeldzauberkarte durch den 2. [Zündeffekt] und das Erhalten der 1000 Lebenspunkte werden gleichzeitig abgehandelt. Entscheidest du dich jedoch, auch „nimm 1 Spielfeldzauberkarte von deinem Deck auf deine Hand“ abzuhandeln, geschieht das danach.</li></ul>"
 		}
 	},
 	{
@@ -1066,7 +1107,10 @@ window.EDCARDS_DE=[
 			"x": "Annulliere Falleneffekte, die diese Karte als Ziel wählen, und falls du dies tust, zerstöre die Fallenkarte. Falls diese Karte angreift, kann dein Gegner bis zum Ende des Damage Steps keine Zauber-/Fallenkarten aktivieren. Am Ende des Damage Steps, falls diese Karte angegriffen hat: Wähle 1 Zauber/Falle, den oder die dein Gegner kontrolliert; zerstöre das gewählte Ziel.",
 			"rDe": "<ul><li>Der Dauereffekt (1) wird nicht aktiviert.<ul><li>Diese Karte kann weiterhin von den Effekten von Fallenkarten als Ziel gewählt werden, diese werden aber ohne Wirkung abgehandelt.</li><li>Dieser Effekt gilt nicht, wenn ein angeketteter Effekt (wie „Buch des Mondes“) diese Karte verdeckt umdreht.</li></ul></li><li>Der Dauereffekt (2) gilt, während dieses offene Monster angreift.<ul><li>Dieser Effekt gilt ab Beginn des Battle Step – Angriffsdeklaration.</li><li>Dieser Effekt gilt bis zum Ende von Unterschritt 7 – Ende des Damage Step.</li><li>Dieser Effekt gilt nicht mehr, wenn „Antiker Antriebsingenieur“ <em>durch Kampf zerstört</em> wird (in Unterschritt 4 – Schadensberechnung) oder während des Damage Step durch einen Effekt.</li><li>Dauerhaft wirkende Effekte von Zauber- / Fallenkarten gelten weiterhin.</li><li>Die Effekte offener Zauber- / Fallenkarten können weiterhin aktiviert werden (z. B. „Letztes Angebot“ oder „Totenkopfhöhle“).</li><li>Zauber- / Fallenkarten können nicht aktiviert werden (offen umgedreht / von der Hand gespielt).</li></ul></li><li>Der verpflichtende Trigger-Effekt (3) wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird in Unterschritt 7 – Ende des Damage Step aktiviert.</li><li>Diese Karte muss offen auf dem Spielfeld liegen, um diesen Effekt zu aktivieren.</li><li>Aktiviere diesen Effekt nicht, wenn diese Karte durch Kampf zerstört / verdeckt umgedreht wird / das Spielfeld verlässt.</li></ul></li></ul>",
 			"npDe": "① Annulliere jeden Fallen-Effekt, der diese Karte als Ziel wählt, und falls du dies tust, zerstöre diese Fallenkarte.\n② Falls diese Karte angreift, kann dein Gegner bis zum Ende des Damage Steps keine Zauber-/Fallenkarten aktivieren.\n③ Am Ende des Damage Steps, falls diese Karte angegriffen hat: Wähle 1 Zauber/Falle, die dein Gegner kontrolliert, als Ziel; zerstöre dieses Ziel.",
-			"nrDe": "Zum ①-Effekt:\n● Es ist ein Dauereffekt, er kann nicht gelten, solange diese Karte verdeckt ist (z. B. wenn „Buch des Mondes“ an die Falle gekettet wird)\n\nZum ②-Effekt:\n● Es ist ein Dauereffekt, er gilt von der Angriffserklärung bis zum Ende des Damage Steps.\n● Effekte von Zaubern/Fallen können weiterhin aktiviert werden (z. B. der Effekt eines bereits aktivierten „Letztes Angebot“/„Unterdrückungsherrschaft“ oder der Friedhofseffekt von „Fähigkeitserbe“), auch der Dauereffekt von Fallen gilt weiterhin.\n● Nach dem Ende des Damage Steps kehrt das Spiel in den Battle Step zurück. Dann behält der Zugspieler die Priorität, einen Angriff zu erklären; zwischen zwei aufeinanderfolgenden „Antiker Antrieb“-Angriffen gibt es kein Fenster, in dem der Gegner einen Zauber/eine Falle aktivieren kann.\n● Wird diese Karte durch Kampf zerstört, gilt dieser Effekt ab Beginn von Unterschritt 6 des Damage Steps nicht mehr.\n\nZum ③-Effekt:\n● Dieser verpflichtende Trigger-Effekt beginnt eine Kette und wählt einen Zauber/eine Falle, die dein Gegner kontrolliert, als Ziel.\n● Diese Karte muss offen auf dem Spielfeld bleiben, um diesen Effekt zu aktivieren; er wird nicht aktiviert, wenn diese Karte durch Kampf zerstört wird."
+			"nrDe": "Zum ①-Effekt:\n● Es ist ein Dauereffekt, er kann nicht gelten, solange diese Karte verdeckt ist (z. B. wenn „Buch des Mondes“ an die Falle gekettet wird)\n\nZum ②-Effekt:\n● Es ist ein Dauereffekt, er gilt von der Angriffserklärung bis zum Ende des Damage Steps.\n● Effekte von Zaubern/Fallen können weiterhin aktiviert werden (z. B. der Effekt eines bereits aktivierten „Letztes Angebot“/„Unterdrückungsherrschaft“ oder der Friedhofseffekt von „Fähigkeitserbe“), auch der Dauereffekt von Fallen gilt weiterhin.\n● Nach dem Ende des Damage Steps kehrt das Spiel in den Battle Step zurück. Dann behält der Zugspieler die Priorität, einen Angriff zu erklären; zwischen zwei aufeinanderfolgenden „Antiker Antrieb“-Angriffen gibt es kein Fenster, in dem der Gegner einen Zauber/eine Falle aktivieren kann.\n● Wird diese Karte durch Kampf zerstört, gilt dieser Effekt ab Beginn von Unterschritt 6 des Damage Steps nicht mehr.\n\nZum ③-Effekt:\n● Dieser verpflichtende Trigger-Effekt beginnt eine Kette und wählt einen Zauber/eine Falle, die dein Gegner kontrolliert, als Ziel.\n● Diese Karte muss offen auf dem Spielfeld bleiben, um diesen Effekt zu aktivieren; er wird nicht aktiviert, wenn diese Karte durch Kampf zerstört wird.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -1231,7 +1275,10 @@ window.EDCARDS_DE=[
 			"x": "1 LICHT Empfänger- + 1 oder mehr Nicht-Empfänger-Monster\nSolange du mehr LP hast als dein Gegner, erhält diese Karte ATK in Höhe der Differenz. Solange du weniger LP hast als dein Gegner, verliert diese Karte ATK in Höhe der Differenz. Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1000 LP zahlen; beschwöre diese Karte als Spezialbeschwörung.",
 			"rDe": "<ul><li>Der Dauereffekt (1) beginnt keine Kette.<ul><li>Dieser Effekt gilt, solange diese Karte offen auf dem Spielfeld liegt.</li></ul></li><li>Der Dauereffekt (2) beginnt keine Kette.<ul><li>Dieser Effekt gilt, solange diese Karte offen auf dem Spielfeld liegt.</li></ul></li><li>Der Trigger-Effekt (3) ist optional. Er wird im Friedhof aktiviert und abgehandelt.<ul><li>1000 Lebenspunkte zu bezahlen, sind Kosten für die Aktivierung des Effekts.</li><li>Dieser Effekt wird in Unterschritt 7 – Ende des Damage Step aktiviert.</li><li>Dieser Effekt wählt kein Ziel und wird nicht durch „Tal der Toten“ annulliert.</li></ul></li></ul>",
 			"npDe": "1 LICHT-Empfänger + 1 oder mehr Nicht-Empfänger\n① Solange deine LP höher sind als die deines Gegners, erhält diese Karte ATK in Höhe der Differenz.\n② Solange deine LP niedriger sind als die deines Gegners, verliert diese Karte ATK in Höhe der Differenz. \n③ Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1000 LP zahlen; beschwöre diese Karte als Spezialbeschwörung.",
-			"dn": "-123"
+			"dn": "-123",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -1250,7 +1297,10 @@ window.EDCARDS_DE=[
 			"rDe": "<ul><li>Der Zündeffekt (1) wird auf der Hand aktiviert und abgehandelt [<a href=\"https://www.pojo.biz/board/showthread.php?t=610305\" rel=\"noopener\" target=\"_blank\">REF</a>].<ul><li>Der Effekt dieser Karte, mit dem du sie als Spezialbeschwörung beschwören kannst, ist ein Effekt mit Zaubergeschwindigkeit 1, den du nur während deiner Main Phase 1 oder 2 aktivieren kannst.</li><li>500 Lebenspunkte zu bezahlen, sind Kosten.</li></ul></li><li>Der Dauereffekt (2) gilt, solange diese Karte offen auf dem Spielfeld liegt.<ul><li>Dieser Effekt kann durch „Kräfte rauben“ annulliert werden.</li></ul></li><li>Die Bedingung (C) kann nicht annulliert werden.<ul><li>Diese Karte im Friedhof kann nicht durch „Seichtes Grab“ verdeckt als Spezialbeschwörung beschworen werden.</li><li>Diese verbannte Karte kann durch „Rückkehr aus der anderen Dimension“ als Spezialbeschwörung beschworen werden.</li><li>Diese Karte kann durch „Gedankengang“ vom Deck als Spezialbeschwörung beschworen werden.</li></ul></li><li>Der Trigger-Effekt (3) ist verpflichtend.<ul><li>Dieser Effekt wird in Unterschritt 7 – Ende des Damage Step auf dem Spielfeld aktiviert und abgehandelt.</li><li>Dieser Effekt wird auch aktiviert, wenn diese Karte verdeckt umgedreht wird / das Spielfeld verlässt.</li></ul></li></ul>",
 			"npDe": "Ⓢ Falls „Lichtpyramide“ auf dem Spielfeld liegt, kannst du 500 LP zahlen, um diese Karte (von deiner Hand) als Spezialbeschwörung zu beschwören.\nⒸ Kann nicht aus dem Friedhof als Spezialbeschwörung beschworen werden.\n① Kann in dem Spielzug, in dem sie als Normal-/Spezialbeschwörung beschworen wird, nicht angreifen.\n② Falls diese Karte ein Monster in Verteidigungsposition durch Kampf zerstört: Füge deinem Gegner Schaden in Höhe der Original-ATK dieses Monsters zu.",
 			"nrDe": "●Der Zündeffekt wird auf der Hand aktiviert & abgehandelt.\n●Der Effekt dieser Karte, mit dem du sie als Spezialbeschwörung beschwören kannst, ist ein Effekt mit Zaubergeschwindigkeit 1, den du nur während deiner Main Phase 1 oder 2 aktivieren kannst.\n●500 Lebenspunkte zu zahlen sind Kosten.\n●Der Dauereffekt gilt, solange diese Karte offen auf dem Spielfeld liegt.\n●Dieser Effekt kann durch „Kräfte rauben“ annulliert werden.\n●Die Bedingung kann nicht annulliert werden.\n●Diese Karte im Friedhof kann nicht durch „Seichtes Grab“ verdeckt als Spezialbeschwörung beschworen werden.\n●Diese verbannte Karte kann durch „Rückkehr aus der anderen Dimension“ als Spezialbeschwörung beschworen werden.\n●Diese Karte kann durch „Gedankengang“ aus dem Deck als Spezialbeschwörung beschworen werden.\n●Der Trigger-Effekt ist verpflichtend.\n●Dieser Effekt wird in Unterschritt 7 – Ende des Damage Steps – auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt wird aktiviert, auch wenn diese Karte verdeckt umgedreht wird / das Spielfeld verlässt.",
-			"dn": "12-3"
+			"dn": "12-3",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster in Verteidigungsposition angreift"
+			]
 		}
 	},
 	{
@@ -1375,7 +1425,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte beschworen wird: Wähle 1 offene Karte auf dem Spielfeld, auf die du eine Zauberzählmarke legen kannst; lege 1 Zauberzählmarke auf das gewählte Ziel. Falls diese Karte durch Kampf zerstört wird: Du kannst 1 Hexer-Monster der Stufe 2 oder niedriger als Spezialbeschwörung von deinem Deck in die verdeckte Verteidigungsposition beschwören.",
 			"rDe": "<ul><li>Der Trigger-Effekt (1) ist verpflichtend. Er wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird jedes Mal aktiviert, wenn diese Karte offen (als Normal- / Flipp- / Spezialbeschwörung) beschworen wird.</li><li>Beschwörst du „Auszubildende Zauberin“ verdeckt als Spezialbeschwörung (etwa mit dem Effekt von „Auszubildende Zauberin“), legst du keine Zaubermarke.</li><li>An die Aktivierung von Effekten, die eine Zaubermarke legen, kann angekettet werden. Die Zaubermarke wird tatsächlich beim Abhandeln des Effekts gelegt.</li></ul></li><li>Der Trigger-Effekt (2) ist optional. Er wird im Friedhof (oder verbannt) aktiviert und abgehandelt.<ul><li>Du musst deinem Gegner das Monster zeigen, das du als Spezialbeschwörung beschwörst.</li><li>Dieser Effekt wird in Unterschritt 7 – Ende des Damage Step aktiviert.</li><li>Der Effekt von „Auszubildende Zauberin“ wird zur selben Zeit aktiviert, zu der Monster auf den Friedhof gelegt werden. Sie muss aber nicht auf den Friedhof gelegt werden; du darfst ein neues Monster als Spezialbeschwörung beschwören, wenn „Auszubildende Zauberin“ als Ergebnis eines Kampfes zerstört wird, selbst wenn „Verbanner des Lichts“ im Spiel ist.</li><li>Übernimmst du die Kontrolle über die „Auszubildende Zauberin“ deines Gegners und wird sie als Ergebnis eines Kampfes zerstört, darf dein Gegner (der ursprüngliche Besitzer) die Spezialbeschwörung durchführen. Denn „Auszubildende Zauberin“ ist nicht mehr auf deiner Spielfeldseite, sondern im Friedhof deines Gegners / verbannt.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Trigger-Effekt ist verpflichtend. Er wird auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt wird jedes Mal aktiviert, wenn diese Karte offen (als Normal-/Flipp-/Spezialbeschwörung) beschworen wird.\n●Beschwörst du „Auszubildende Zauberin“ verdeckt als Spezialbeschwörung (z. B. mit dem Effekt von „Auszubildende Zauberin“), legst du keine Zaubermarke.\n●An die Aktivierung von Effekten, die eine Zaubermarke legen, kannst du ketten. Die Zaubermarke wird erst gelegt, wenn der Effekt abgehandelt wird.\n●Der Trigger-Effekt ist optional. Er wird im Friedhof (oder verbannt) aktiviert & abgehandelt.\n●Du musst deinem Gegner das Monster zeigen, das du als Spezialbeschwörung beschwörst.\n●Dieser Effekt wird in Unterschritt 7 aktiviert – Ende des Damage Steps.\n●Der Effekt von „Auszubildende Zauberin“ wird zum selben Zeitpunkt aktiviert, zu dem Monster auf den Friedhof gelegt werden. Sie muss aber nicht auf den Friedhof gelegt werden; du darfst ein neues Monster als Spezialbeschwörung beschwören, wenn „Auszubildende Zauberin“ als Folge eines Kampfes zerstört wird, auch wenn „Verbanner des Lichts“ im Spiel ist.\n●Übernimmst du die Kontrolle über die „Auszubildende Zauberin“ deines Gegners und wird sie als Folge eines Kampfes zerstört, darf dein Gegner (der ursprüngliche Besitzer) die Spezialbeschwörung durchführen. Denn „Auszubildende Zauberin“ befindet sich nicht mehr auf deiner Spielfeldseite, sondern jetzt im Friedhof des Gegners / verbannt."
+			"nrDe": "●Der Trigger-Effekt ist verpflichtend. Er wird auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt wird jedes Mal aktiviert, wenn diese Karte offen (als Normal-/Flipp-/Spezialbeschwörung) beschworen wird.\n●Beschwörst du „Auszubildende Zauberin“ verdeckt als Spezialbeschwörung (z. B. mit dem Effekt von „Auszubildende Zauberin“), legst du keine Zaubermarke.\n●An die Aktivierung von Effekten, die eine Zaubermarke legen, kannst du ketten. Die Zaubermarke wird erst gelegt, wenn der Effekt abgehandelt wird.\n●Der Trigger-Effekt ist optional. Er wird im Friedhof (oder verbannt) aktiviert & abgehandelt.\n●Du musst deinem Gegner das Monster zeigen, das du als Spezialbeschwörung beschwörst.\n●Dieser Effekt wird in Unterschritt 7 aktiviert – Ende des Damage Steps.\n●Der Effekt von „Auszubildende Zauberin“ wird zum selben Zeitpunkt aktiviert, zu dem Monster auf den Friedhof gelegt werden. Sie muss aber nicht auf den Friedhof gelegt werden; du darfst ein neues Monster als Spezialbeschwörung beschwören, wenn „Auszubildende Zauberin“ als Folge eines Kampfes zerstört wird, auch wenn „Verbanner des Lichts“ im Spiel ist.\n●Übernimmst du die Kontrolle über die „Auszubildende Zauberin“ deines Gegners und wird sie als Folge eines Kampfes zerstört, darf dein Gegner (der ursprüngliche Besitzer) die Spezialbeschwörung durchführen. Denn „Auszubildende Zauberin“ befindet sich nicht mehr auf deiner Spielfeldseite, sondern jetzt im Friedhof des Gegners / verbannt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -1426,7 +1479,10 @@ window.EDCARDS_DE=[
 			"de": "Aquarius Alessa",
 			"x": "Diese Karte wird als ein Normales Monster behandelt, solange sie offen auf dem Spielfeld oder im Friedhof ist. Solange diese Karte offen auf dem Spielfeld ist, kannst du sie als Normalbeschwörung beschwören, damit sie als Effektmonster mit diesem Effekt behandelt wird:\n●Wenn diese Karte ein Monster deines Gegners durch Kampf zerstört und auf den Friedhof legt, wirft dein Gegner eine zufällige Karte ab.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "Diese Rulings gelten für alle Zwillingsmonster: https://edisonformat.net/rules/compendium/gemini-monsters \n● Der Effekt dieser Karte nennt ausdrücklich „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt."
+			"nrDe": "Diese Rulings gelten für alle Zwillingsmonster: https://edisonformat.net/rules/compendium/gemini-monsters \n● Der Effekt dieser Karte nennt ausdrücklich „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -1466,7 +1522,10 @@ window.EDCARDS_DE=[
 			"rDe": "<ul><li>Die Bedingung (C) kann nicht annulliert werden.</li><li>Der nicht klassifizierte Effekt (U) gilt auf der Hand (diese Spezialbeschwörung beginnt keine Kette).<ul><li>3 Monster, die du kontrollierst, auf den Friedhof zu legen, sind Kosten. Du kannst keine Monsterspielmarken oder einen offenen „Kampfausblender“ (durch seinen Effekt als Spezialbeschwörung beschworen) auf den Friedhof legen.</li><li>Du kannst diese Karte nicht aus dem Friedhof / verbannt als Spezialbeschwörung beschwören, selbst wenn sie ordnungsgemäß beschworen wurde.</li><li>Du kannst diese Karte nicht durch einen anderen Effekt von der Hand / vom Deck als Spezialbeschwörung beschwören.</li></ul></li><li>Der Trigger-Effekt (1) ist verpflichtend, er wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Wird dieser Effekt abgehandelt, erhält diese Karte den entsprechenden Effekt. Der entsprechende Effekt kann durch „Kräfte rauben“ annulliert werden, aber diese Karte vergisst nicht, welchen Effekt sie erhalten hat, solange sie offen liegt.</li><li>Wird der Kopf- / Zahl-Effekt von „Arkane Macht EX - Der Helle Herrscher“ aktiviert und ein Effekt angekettet, der sie vom Spielfeld entfernt, wird der Effekt von „Arkane Macht EX - Der Helle Herrscher“ trotzdem abgehandelt.</li><li>Wird „Arkane Macht EX - Der Helle Herrscher“ als Spezialbeschwörung beschworen und ihr Effekt aktiviert und wird ein Effekt angekettet, der sie verdeckt umdreht oder vom Spielfeld entfernt, verfällt der Effekt von „Arkane Macht EX - Der Helle Herrscher“, und du wirfst keine Münze.</li><li>Wird „Kräfte rauben“ aktiviert, nachdem „Arkane Macht EX - Der Helle Herrscher“ als Spezialbeschwörung beschworen wurde, wird der Effekt von „Arkane Macht EX - Der Helle Herrscher“ annulliert. Wird „Kräfte rauben“ später annulliert oder vom Spielfeld entfernt, gilt der Effekt von „Arkane Macht EX - Der Helle Herrscher“ nicht erneut.</li></ul></li><li>Der Trigger-Effekt (KOPF) ist optional, er wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt kann aktiviert werden, wenn diese Karte in Unterschritt 7 – Ende des Damage Step offen auf dem Spielfeld liegt.</li><li>Dieser Effekt wählt 1 Karte im Friedhof als Ziel und wird durch „Tal der Toten“ annulliert.</li></ul></li><li>Der Schnelleffekt (ZAHL) ist verpflichtend, er wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt kann in derselben Kette mehrmals aktiviert werden.</li><li>Solange der Zahl-Effekt von „Arkane Macht EX - Der Helle Herrscher“ angewendet wird, ist er verpflichtend. Aktivierst du den Effekt einer Zauber-, Fallen- oder Effektmonsterkarte, der deine „Arkane Macht EX - Der Helle Herrscher“ als Ziel wählt, während ihr Zahl-Effekt angewendet wird, annulliert sie den Effekt deiner Zauber-, Fallen- oder Effektmonsterkarte und zerstört diese.</li><li>Wird „Falle umkehren“ angewendet, während der Zahl-Effekt von „Arkane Macht EX - Der Helle Herrscher“ angewendet wird, erhält „Arkane Macht EX - Der Helle Herrscher“ beim Abhandeln ihres Effekts 1000 ATK, statt 1000 ATK zu verlieren. Nach Ende des Spielzugs werden alle erhaltenen ATK zu einem ATK-Verlust.</li><li>Wählt ein Effekt „Arkane Macht EX - Der Helle Herrscher“ als Ziel, während ihre ATK unter 1000 liegen und ihr Zahl-Effekt angewendet wird, wird ihr Zahl-Effekt trotzdem aktiviert. Liegen die ATK von „Arkane Macht EX - Der Helle Herrscher“ beim Abhandeln ihres Zahl-Effekts unter 1000, verfällt ihr Effekt.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"nrDe": "●Der nicht klassifizierte Effekt gilt auf der Hand (diese Spezialbeschwörung beginnt keine Kette).\n●3 Monster, die du kontrollierst, auf den Friedhof zu legen sind Kosten. Du kannst keine Spielmarkenmonster oder einen offenen „Kampfausblender“ (durch seinen Effekt als Spezialbeschwörung beschworen) auf den Friedhof legen.\n●Du kannst diese Karte nicht aus dem Friedhof / aus dem Bereich der verbannten Karten als Spezialbeschwörung beschwören, auch wenn sie ordnungsgemäß beschworen wurde.\n●Du kannst diese Karte nicht durch einen anderen Effekt von der Hand / aus dem Deck als Spezialbeschwörung beschwören.\n●Wenn dieser Effekt abgehandelt wird, erhält diese Karte den entsprechenden Effekt. Der entsprechende Effekt kann durch „Kräfte rauben“ annulliert werden, aber diese Karte vergisst nicht, welchen Effekt sie erhalten hat, solange sie offen ist.\n●Wird der Kopf-/Zahl-Effekt von „Arkane Macht EX - Der Helle Herrscher“ aktiviert und ein Effekt angekettet, der sie vom Spielfeld entfernt, wird der Effekt von „Arkane Macht EX - Der Helle Herrscher“ trotzdem abgehandelt.\n●Wird „Arkane Macht EX - Der Helle Herrscher“ als Spezialbeschwörung beschworen und ihr Effekt aktiviert und wird ein Effekt angekettet, der sie verdeckt umdreht oder vom Spielfeld entfernt, verpufft der Effekt von „Arkane Macht EX - Der Helle Herrscher“ und du wirfst keine Münze.\n●Wird „Kräfte rauben“ aktiviert, nachdem „Arkane Macht EX - Der Helle Herrscher“ als Spezialbeschwörung beschworen wurde, wird der Effekt von „Arkane Macht EX - Der Helle Herrscher“ annulliert. Wird „Kräfte rauben“ später annulliert oder vom Spielfeld entfernt, gilt der Effekt von „Arkane Macht EX - Der Helle Herrscher“ nicht wieder.\n●Der (KOPF-)Trigger-Effekt ist optional, er wird auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt kann aktiviert werden, wenn diese Karte in Unterschritt 7 – Ende des Damage Steps – offen auf dem Spielfeld liegt\n●Dieser Effekt wählt 1 Karte im Friedhof als Ziel, er wird durch „Tal der Toten“ annulliert.\n●Der (ZAHL-)Schnelleffekt ist verpflichtend, er wird auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt kann mehrmals in derselben Kette aktiviert werden.\n●Solange der Zahl-Effekt von „Arkane Macht EX - Der Helle Herrscher“ angewendet wird, ist er verpflichtend. Aktivierst du einen Zauber, eine Falle oder einen Effektmonster-Effekt, der deine „Arkane Macht EX - Der Helle Herrscher“ als Ziel wählt, während ihr Zahl-Effekt angewendet wird, annulliert sie den Effekt deiner Zauber-, Fallen- oder Effektmonsterkarte und zerstört sie.\n●Wird „Falle umkehren“ angewendet, während der Zahl-Effekt von „Arkane Macht EX - Der Helle Herrscher“ angewendet wird, erhält „Arkane Macht EX - Der Helle Herrscher“ beim Abhandeln ihres Effekts 1000 ATK, statt 1000 ATK zu verlieren. Nach dem Ende des Spielzugs wird jeder ATK-Gewinn zu einem ATK-Verlust.\n●Wählt ein Effekt „Arkane Macht EX - Der Helle Herrscher“ als Ziel, während ihre ATK weniger als 1000 betragen und ihr Zahl-Effekt angewendet wird, wird der Zahl-Effekt von „Arkane Macht EX - Der Helle Herrscher“ trotzdem aktiviert. Betragen die ATK von „Arkane Macht EX - Der Helle Herrscher“ beim Abhandeln ihres Zahl-Effekts weniger als 1000, verpufft ihr Effekt.",
-			"dn": "--1--"
+			"dn": "--1--",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -1515,7 +1574,10 @@ window.EDCARDS_DE=[
 			"yDe": [
 				"Der Kopf-Effekt von „Arkane Macht VII - Der Streitwagen“ wird am Ende des Damage Step aktiviert, wenn das Monster, das es durch Kampf zerstört, auf den Friedhof gelegt oder in die Zone der entfernten Karten gelegt wird."
 			],
-			"dn": "1--"
+			"dn": "1--",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -1799,7 +1861,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 Zauberkarte auf dem Spielfeld; zerstöre das gewählte Ziel. (Falls das Ziel gesetzt ist, zeige es vor und zerstöre es, falls es eine Zauberkarte ist. Lege es andernfalls in seine ursprüngliche Position zurück.)",
 			"rDe": "<ul><li>Diese Karte kann eine Zauberkarte auf beiden Spielfeldseiten zerstören. Hat dein Gegner also keine Zauberkarten und keine gesetzten Zauber- oder Fallenkarten, musst du eine Karte auf deiner Spielfeldseite zerstören. Ist es eine verdeckte Fallenkarte, musst du sie deinem Gegner aufdecken, und sie wird nicht zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "FLIPP: Zerstöre 1 Zauberkarte auf dem Spielfeld. Ist die Karte verdeckt, sieh sie dir an und zerstöre sie, falls es eine Zauberkarte ist. Ist es eine Fallenkarte, bringe sie in ihre ursprüngliche Position zurück.\n●Diese Karte kann eine Zauberkarte auf jeder Spielfeldseite zerstören. Hat dein Gegner also keine Zauberkarten und keine gesetzten Zauber- oder Fallenkarten, musst du eine Karte auf deiner Spielfeldseite zerstören. Ist es eine verdeckte Fallenkarte, musst du sie deinem Gegner zeigen, und sie wird nicht zerstört."
+			"nrDe": "FLIPP: Zerstöre 1 Zauberkarte auf dem Spielfeld. Ist die Karte verdeckt, sieh sie dir an und zerstöre sie, falls es eine Zauberkarte ist. Ist es eine Fallenkarte, bringe sie in ihre ursprüngliche Position zurück.\n●Diese Karte kann eine Zauberkarte auf jeder Spielfeldseite zerstören. Hat dein Gegner also keine Zauberkarten und keine gesetzten Zauber- oder Fallenkarten, musst du eine Karte auf deiner Spielfeldseite zerstören. Ist es eine verdeckte Fallenkarte, musst du sie deinem Gegner zeigen, und sie wird nicht zerstört.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -1820,7 +1885,10 @@ window.EDCARDS_DE=[
 			"rDe": "<ul><li>Der Trigger-Effekt (1) ist verpflichtend, er wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird in Unterschritt 5 – Nach der Schadensberechnung aktiviert [<a href=\"https://www.pojo.biz/board/showthread.php?t=753181\" rel=\"noopener\" target=\"_blank\">REF</a>].</li><li>Dieser Effekt wählt kein Ziel.</li><li>Dieser Effekt wird auch aktiviert, wenn „Bewaffneter Meeresjäger“ durch den Kampf zerstört wird.</li><li>Dieser Effekt wird dauerhaft auf das zerstörte Monster angewendet, auch im Friedhof. Zerstört er „Baumfrosch“, kann dessen Effekt im Friedhof aktiviert werden, wird aber annulliert abgehandelt.</li></ul></li><li>Der Dauereffekt (2) gilt, solange diese Karte offen auf dem Spielfeld liegt, er beginnt keine Kette.<ul><li>Du kannst nicht wählen, Monster, die nicht zerstört werden können (wegen „Obhut des Ozeandrachenherrschers“), stellvertretend für diese Karte zu zerstören.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"nrDe": "●Der Trigger-Effekt ist verpflichtend, er wird auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt wird in Unterschritt 5 aktiviert – nach der Schadensberechnung.\n●Dieser Effekt wählt kein Ziel.\n●Dieser Effekt wird aktiviert, auch wenn „Bewaffneter Meeresjäger“ durch den Kampf zerstört wird.\n●Dieser Effekt wird dauerhaft auf das zerstörte Monster angewendet, auch im Friedhof. Zerstört er „Baumfrosch“, kann dessen Effekt im Friedhof aktiviert werden, wird aber annulliert abgehandelt.\n●Der Dauereffekt gilt, solange diese Karte offen auf dem Spielfeld liegt, er beginnt keine Kette.\n●Du kannst nicht wählen, Monster, die nicht zerstört werden können (wegen „Obhut des Ozeandrachenherrschers“), als Ersatz für diese Karte zu zerstören.",
-			"dn": "1-2"
+			"dn": "1-2",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -1877,7 +1945,10 @@ window.EDCARDS_DE=[
 			"yDe": [
 				"Schaden zu erhalten und vom Friedhof als Spezialbeschwörung zu beschwören, sind beides Teile desselben Triggereffekts."
 			],
-			"dn": "-1-"
+			"dn": "-1-",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -1949,7 +2020,10 @@ window.EDCARDS_DE=[
 				"Glied 2: der Beschwörungseffekt von „Kolossaler Kämpfer“",
 				"Es wird also kein Schaden zugefügt."
 			],
-			"dn": "-123"
+			"dn": "-123",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -1988,7 +2062,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Füge deiner Hand 1 „Wächter“-Karte von deinem Deck hinzu, außer „Keltischer Wächter“, „Geflügelter Drache, Festungswächter #1“, „Geflügelter Drache, Festungswächter #2“, „Wächter des Labyrinths“, „Sumpfkampfwächter“, „Lavakampfwächter“, „Ausgebildeter Keltischer Wächter“, „Strafe des Wächters“, „Kinderwächter“, „Fusionswächter“ und „Grabwächter“-Karten.",
 			"rDe": "<ul><li>Der FLIPP-Effekt ist verpflichtend, er wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Du musst deinem Gegner die Karte zeigen, die du mit „Beschwörer der Waffenkammer“ geholt hast.</li><li>Hast du beim Aktivieren des Effekts von „Beschwörer der Waffenkammer“ keine „Wächter“-Monster, die du holen kannst, musst du deinem Gegner zum Nachweis dein Deck zeigen.</li></ul></li><li>Du kannst eine Karte mit „Wächter“ im Namen auf deine Hand nehmen, solange sie nicht auf „Beschwörer der Waffenkammer“ aufgeführt ist, etwa „Wächter des Thronsaals“ oder „Wächter-Sphinx“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "FLIPP: Nimm 1 Karte, die „Guardian“ im Kartennamen enthält, von deinem Deck auf deine Hand. Du kannst nicht „Keltischer Wächter“, „Geflügelter Drache, Festungswächter #1“, „Geflügelter Drache, Festungswächter #2“, „Wächter des Labyrinths“ oder „Zuverlässiger Beschützer“ auf deine Hand nehmen.\n●Der FLIPP-Effekt ist verpflichtend, er wird auf dem Spielfeld aktiviert & abgehandelt.\n●Du musst deinem Gegner die Karte zeigen, die du mit „Beschwörer der Waffenkammer“ erhalten hast.\n●Hast du beim Aktivieren des Effekts von „Beschwörer der Waffenkammer“ keine Guardian-Monster, die du nehmen kannst, musst du deinem Gegner zum Beweis dein Deck zeigen.\n●Du kannst eine Karte mit „Guardian“ im Namen auf deine Hand nehmen, solange sie nicht auf „Beschwörer der Waffenkammer“ aufgeführt ist, wie „Wächter des Thronsaals“ oder „Wächter-Sphinx“."
+			"nrDe": "FLIPP: Nimm 1 Karte, die „Guardian“ im Kartennamen enthält, von deinem Deck auf deine Hand. Du kannst nicht „Keltischer Wächter“, „Geflügelter Drache, Festungswächter #1“, „Geflügelter Drache, Festungswächter #2“, „Wächter des Labyrinths“ oder „Zuverlässiger Beschützer“ auf deine Hand nehmen.\n●Der FLIPP-Effekt ist verpflichtend, er wird auf dem Spielfeld aktiviert & abgehandelt.\n●Du musst deinem Gegner die Karte zeigen, die du mit „Beschwörer der Waffenkammer“ erhalten hast.\n●Hast du beim Aktivieren des Effekts von „Beschwörer der Waffenkammer“ keine Guardian-Monster, die du nehmen kannst, musst du deinem Gegner zum Beweis dein Deck zeigen.\n●Du kannst eine Karte mit „Guardian“ im Namen auf deine Hand nehmen, solange sie nicht auf „Beschwörer der Waffenkammer“ aufgeführt ist, wie „Wächter des Thronsaals“ oder „Wächter-Sphinx“.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -2141,6 +2218,9 @@ window.EDCARDS_DE=[
 			"nrDe": "●Der Trigger-Effekt ist optional, er wird auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt wird in Unterschritt 5 aktiviert – nach der Schadensberechnung.\n●Dieser Effekt wählt eine Karte im Friedhof als Ziel, er wird durch „Tal der Toten“ annulliert.",
 			"yDe": [
 				"Der Effekt von „Erscheinung aus Aswan“ wählt eine Karte im Friedhof als Ziel, daher wird der Effekt annulliert, wenn „Das Ende von Anubis“ offen auf dem Spielfeld liegt."
+			],
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
 			]
 		}
 	},
@@ -2255,7 +2335,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 ERDE Monster, das dein Gegner kontrolliert; übernimm die Kontrolle über das gewählte Ziel, solange diese Karte offen auf dem Spielfeld liegt.",
 			"rDe": "<ul><li>Der FLIPP-Effekt ist verpflichtend, er wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird aktiviert (und beginnt eine Kette), selbst wenn es kein zulässiges Ziel auf dem Spielfeld gibt.</li><li>Dieser Effekt wählt 1 ERDE-Monster, das dein Gegner kontrolliert, als Ziel.</li><li>Wird „Feindkontrolle“ an diesen Effekt gekettet und übernimmt dein Gegner die Kontrolle über die „Verzaubererin“, verfällt der Flippeffekt.</li><li>Übernimmt dein Gegner mit „Gedankenkontrolle“ die Kontrolle über das Ziel, geht die Kontrolle nach Ablauf des Effekts von „Gedankenkontrolle“ trotzdem an dich zurück (obwohl es ursprünglich nicht dein Monster war).</li><li>Übernimmt dein Gegner mit „Gehirnkontrolle“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt einer „Verzaubererin“, um es zurückzuholen, behältst du die Kontrolle, solange die „Verzaubererin“ offen auf dem Spielfeld liegt.</li><li>Wird „Buch des Mondes“ an den Flippeffekt einer „Verzaubererin“ gekettet, um das Zielmonster verdeckt umzudrehen, verfällt der Effekt der „Verzaubererin“.</li><li>Wird eine „Verzaubererin“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird ihr Effekt nicht erneut angewendet, wenn sie wieder auf dem Spielfeld ist.</li><li>Ändert „DNA Transplantat“ die Eigenschaft eines Monsters, sodass es von einer „Verzaubererin“ übernommen werden kann, und wird „DNA Transplantat“ dann zerstört, sodass die Eigenschaft des Monsters nicht mehr zum Effekt der „Verzaubererin“ passt, verliert der Beherrscher der „Verzaubererin“ die Kontrolle über das Monster.</li><li>Kontrolliert der Zugspieler eine „Verzaubererin“ und ein durch ihren Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ mit dem kontrollierten Monster als Ziel und kettet der Gegner einen Effekt an, der die „Verzaubererin“ zerstört, geht das kontrollierte Monster zurück unter die Kontrolle des Gegners, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "FLIPP: Übernimm die Kontrolle über 1 ERDE-Monster auf der Spielfeldseite deines Gegners, solange diese Karte offen auf dem Spielfeld bleibt.\n●Der FLIPP-Effekt ist verpflichtend, er wird auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt wird aktiviert (und beginnt eine Kette), auch wenn es kein gültiges Ziel auf dem Spielfeld gibt.\n●Dieser Effekt wählt 1 ERDE-Monster, das dein Gegner kontrolliert, als Ziel.\n●Wird „Feindkontrolle“ an diesen Effekt gekettet und übernimmt dein Gegner die Kontrolle über die „Charmer“, verpufft der Flippeffekt.\n●Übernimmt dein Gegner mit „Gedankenkontrolle“ die Kontrolle über das Ziel, kehrt die Kontrolle nach Ablauf des Effekts von „Gedankenkontrolle“ trotzdem zu dir zurück (obwohl es ursprünglich nicht dein Monster war).\n●Übernimmt dein Gegner mit „Gehirnkontrolle“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt einer „Charmer“, um es zurückzuholen, behältst du die Kontrolle, solange die „Charmer“ offen auf dem Spielfeld liegt.\n●Wird „Buch des Mondes“ an den Flippeffekt einer „Charmer“ gekettet, um das gewählte Monster verdeckt umzudrehen, verpufft der Effekt der „Charmer“.\n●Wird eine „Charmer“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird ihr Effekt nicht erneut angewendet, wenn sie wieder auf dem Spielfeld ist.\n●Ändert „DNA Transplantat“ die Eigenschaft eines Monsters, sodass es von einer „Charmer“ übernommen werden kann, und wird „DNA Transplantat“ dann zerstört, sodass die Eigenschaft des Monsters nicht mehr dem Effekt der „Charmer“ entspricht, verliert der Beherrscher der „Charmer“ die Kontrolle über das Monster.\n●Kontrolliert der Zugspieler eine „Charmer“ und ein durch ihren Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ und wählt das kontrollierte Monster als Ziel, und kettet der Gegner einen Effekt an, um die „Charmer“ zu zerstören, kehrt das kontrollierte Monster unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört."
+			"nrDe": "FLIPP: Übernimm die Kontrolle über 1 ERDE-Monster auf der Spielfeldseite deines Gegners, solange diese Karte offen auf dem Spielfeld bleibt.\n●Der FLIPP-Effekt ist verpflichtend, er wird auf dem Spielfeld aktiviert & abgehandelt.\n●Dieser Effekt wird aktiviert (und beginnt eine Kette), auch wenn es kein gültiges Ziel auf dem Spielfeld gibt.\n●Dieser Effekt wählt 1 ERDE-Monster, das dein Gegner kontrolliert, als Ziel.\n●Wird „Feindkontrolle“ an diesen Effekt gekettet und übernimmt dein Gegner die Kontrolle über die „Charmer“, verpufft der Flippeffekt.\n●Übernimmt dein Gegner mit „Gedankenkontrolle“ die Kontrolle über das Ziel, kehrt die Kontrolle nach Ablauf des Effekts von „Gedankenkontrolle“ trotzdem zu dir zurück (obwohl es ursprünglich nicht dein Monster war).\n●Übernimmt dein Gegner mit „Gehirnkontrolle“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt einer „Charmer“, um es zurückzuholen, behältst du die Kontrolle, solange die „Charmer“ offen auf dem Spielfeld liegt.\n●Wird „Buch des Mondes“ an den Flippeffekt einer „Charmer“ gekettet, um das gewählte Monster verdeckt umzudrehen, verpufft der Effekt der „Charmer“.\n●Wird eine „Charmer“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird ihr Effekt nicht erneut angewendet, wenn sie wieder auf dem Spielfeld ist.\n●Ändert „DNA Transplantat“ die Eigenschaft eines Monsters, sodass es von einer „Charmer“ übernommen werden kann, und wird „DNA Transplantat“ dann zerstört, sodass die Eigenschaft des Monsters nicht mehr dem Effekt der „Charmer“ entspricht, verliert der Beherrscher der „Charmer“ die Kontrolle über das Monster.\n●Kontrolliert der Zugspieler eine „Charmer“ und ein durch ihren Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ und wählt das kontrollierte Monster als Ziel, und kettet der Gegner einen Effekt an, um die „Charmer“ zu zerstören, kehrt das kontrollierte Monster unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -2343,7 +2426,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Aztekenfüßler, der Wurmkrieger",
 			"x": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss als Spezialbeschwörung beschworen werden, indem du 1 Monster vom Typ Insekt von deinem Friedhof verbannst, und kann nicht auf andere Art als Spezialbeschwörung beschworen werden. Falls diese Karte deinem Gegner Kampfschaden zufügt: Lege die oberste Karte seines Decks auf den Friedhof.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -2673,7 +2759,11 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Beschwöre 1 „Batteriemann“-Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deinem Deck, außer „Batteriemann Mikrozelle“. Nachdem diese Karte aufgedeckt wurde, wenn sie durch Kampf zerstört und auf den Friedhof gelegt wird, ziehe 1 Karte.",
 			"rDe": "<ul><li>Wird „Batteriemann Mikrozelle“ mit „Waffenstillstand“ usw. offen umgedreht, ziehst du trotzdem 1 Karte, wenn er im Kampf zerstört und auf den Friedhof gelegt wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird „Batteriemann Mikrozelle“ mit „Waffenstillstand“ usw. offen umgedreht, ziehst du trotzdem 1 Karte, wenn er im Kampf zerstört und auf den Friedhof gelegt wird."
+			"nrDe": "●Wird „Batteriemann Mikrozelle“ mit „Waffenstillstand“ usw. offen umgedreht, ziehst du trotzdem 1 Karte, wenn er im Kampf zerstört und auf den Friedhof gelegt wird.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster",
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -3107,7 +3197,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Motor-Zweirad",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du 1 „Motor-Einrad“ als Spezialbeschwörung von deiner Hand oder deinem Deck beschwören.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -3143,7 +3236,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Großes Auge",
 			"x": "FLIPP: Sieh dir die bis zu 5 obersten Karten deines Decks an, dann lege sie in beliebiger Reihenfolge auf das Deck.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -3205,7 +3301,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Vogelkopf",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst deiner Hand 1 „Harpyie“ von deinem Deck hinzufügen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -3221,7 +3320,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Beißschuhe",
 			"x": "FLIPP: Ändere die Angriffs- oder Verteidigungsposition eines offenen Monsters auf dem Spielfeld. Die Karte muss offen bleiben.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -3555,6 +3657,9 @@ window.EDCARDS_DE=[
 				"„Warrior“, wird der Effekt von „Schwarzflügel - Shura die blaue Flamme“ nicht aktiviert.",
 				"Wird „Schwarzflügel - Shura die blaue Flamme“ durch einen Effekt wie Michizure zerstört, nachdem das von ihm durch Kampf zerstörte Monster auf den Friedhof gelegt wurde, WIRD der Effekt von „Schwarzflügel - Shura die blaue Flamme“ aktiviert, und du kannst ein Monster spezialbeschwören.",
 				"(Beispiel: „Blauer Donner T-45“.) Monster mit diesem Text aktivieren ihre Effekte in ALLEN oben genannten Fällen."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
 			]
 		}
 	},
@@ -3679,7 +3784,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Sprengkugel",
 			"x": "Falls diese Karte in verdeckter Verteidigungsposition von einem Monster eines Gegners angegriffen wurde, vor der Schadensberechnung: Rüste das angreifende Monster mit dieser Karte aus. Dann, während der nächsten Standby Phase deines Gegners: Zerstöre das Monster, das mit dieser Karte ausgerüstet ist, und falls du dies tust, füge deinem Gegner Schaden in Höhe der ATK zu, die das zerstörte Monster auf dem Spielfeld hatte.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 3 (Vor der Schadensberechnung) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -3798,6 +3906,9 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"yDe": [
 				"Dieser Effekt wird am Ende des Damage Steps aktiviert."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
 			]
 		}
 	},
@@ -3809,6 +3920,9 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"yDe": [
 				"Dies ist ein verpflichtender Triggereffekt."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
 			]
 		}
 	},
@@ -3898,7 +4012,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte ein Monster deines Gegners durch Kampf zerstört: Beschwöre 1 „Donneroptions-Spielmarke“ (Typ Maschine/LICHT/Stufe 4/ATK 1500/DEF 1500) als Spezialbeschwörung. Diese Spielmarke kann nicht als Tribut für eine Tributbeschwörung angeboten werden.",
 			"rDe": "<ul><li>Der Effekt von „Blauer Donner T-45“ wird am Ende des Damage Step aktiviert, wenn durch Kampf zerstörte Monster auf den Friedhof gelegt werden. Wird das von „Blauer Donner T-45“ im Kampf zerstörte Monster durch „Dimensionsriss“ usw. aus dem Spiel entfernt, wird der Effekt von „Blauer Donner T-45“ trotzdem aktiviert.</li><li>Wird „Blauer Donner T-45“ nach der Schadensberechnung durch einen Karteneffekt zerstört, wird sein Effekt trotzdem aktiviert.</li><li>Selbst wenn „Kräfte rauben“ aktiv ist, kann die „Thunder Option Token“ nicht für eine Tributbeschwörung als Tribut angeboten werden.</li></ul>",
 			"npDe": "① Falls diese Karte ein Monster des Gegners durch Kampf zerstört: \nBeschwöre 1 „Donner-Option-Spielmarke“ als Spezialbeschwörung \n(Maschine / LICHT / Stufe 4 / ATK 1500 / DEF 1500)\n(Sie kann nicht für eine Tributbeschwörung als Tribut angeboten werden).",
-			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat."
+			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -3930,7 +4047,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Bombardierkäfer",
 			"x": "FLIPP: Nimm 1 Monsterkarte, die verdeckt in Verteidigungsposition auf der Spielfeldseite deines Gegners liegt, auf und schau sie dir an. Wenn es eine Effektmonsterkarte ist, zerstöre sie (ihr Flippeffekt wird nicht aktiviert). Wenn es keine Effektmonsterkarte ist, lege sie in ihre ursprüngliche Position zurück.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -4158,7 +4278,10 @@ window.EDCARDS_DE=[
 			"x": "Effekte von offenen LICHT Monstern werden annulliert. Falls diese Karte ein LICHT Monster durch Kampf zerstört, kann sie sofort noch einmal angreifen.",
 			"rDe": "<ul><li>Der Dauereffekt (1) gilt, solange „Gehirngolem“ offen auf dem Spielfeld liegt.<ul><li>Dieser Effekt betrifft LICHT-Monster nur, solange sie offen liegen.</li><li>Der Effekt von „Kugel des Chaos“ ist annulliert, wenn „Gehirngolem“ auf dem Spielfeld liegt, daher wird „Kugel des Chaos“ nicht als LICHT-Monster behandelt.</li><li>Wird „Gehirngolem“ zu einem LICHT-Monster, ist sein Effekt annulliert, aber alle anderen LICHT-Monster werden normal angewendet.</li><li>„Gehirngolem“ annulliert nur die Effekte offener LICHT-Monster auf dem Spielfeld. Liegt ein Monster nicht mehr offen auf dem Spielfeld, wird sein Effekt nicht von „Gehirngolem“ annulliert.</li></ul></li><li>Der Trigger-Effekt (2) wird in Unterschritt 7 des <a href=\"https://www.edisonformat.com/battle-phase.html\" rel=\"noopener\" target=\"_blank\">Damage Step</a> (Ende des Damage Step) aktiviert, wenn zur Zerstörung durch Kampf markierte Monster auf den Friedhof gelegt werden.<ul><li>Zerstört „Gehirngolem“ ein Monster, das auf dem Spielfeld LICHT war, im Friedhof aber nicht mehr LICHT ist (wegen „Zauberschriftrolle“ oder „DNA Transplantat“), kann er trotzdem noch einmal angreifen.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Dauereffekt gilt, solange „Gehirngolem“ offen auf dem Spielfeld liegt.\n●Dieser Effekt betrifft LICHT-Monster nur, solange sie offen sind.\n●Der Effekt von „Kugel des Chaos“ wird annulliert, wenn „Gehirngolem“ auf dem Spielfeld liegt, daher wird „Kugel des Chaos“ nicht als LICHT-Monster behandelt.\n●Wird „Gehirngolem“ zu einem LICHT-Monster, wird sein Effekt annulliert, aber für alle anderen LICHT-Monster gilt er normal.\n●„Gehirngolem“ annulliert nur die Effekte offener LICHT-Monster auf dem Spielfeld. Liegt ein Monster nicht mehr offen auf dem Spielfeld, wird sein Effekt nicht durch „Gehirngolem“ annulliert.\n●Der Trigger-Effekt wird in Unterschritt 7 des Damage Steps (Ende des Damage Steps) aktiviert, wenn durch Kampf zur Zerstörung markierte Monster auf den Friedhof gelegt werden.\n●Zerstört „Gehirngolem“ ein Monster, das auf dem Spielfeld LICHT war, im Friedhof aber nicht mehr LICHT ist (wegen „Zauberschriftrolle“ oder „DNA Transplantat“), kann er trotzdem noch einmal angreifen."
+			"nrDe": "●Der Dauereffekt gilt, solange „Gehirngolem“ offen auf dem Spielfeld liegt.\n●Dieser Effekt betrifft LICHT-Monster nur, solange sie offen sind.\n●Der Effekt von „Kugel des Chaos“ wird annulliert, wenn „Gehirngolem“ auf dem Spielfeld liegt, daher wird „Kugel des Chaos“ nicht als LICHT-Monster behandelt.\n●Wird „Gehirngolem“ zu einem LICHT-Monster, wird sein Effekt annulliert, aber für alle anderen LICHT-Monster gilt er normal.\n●„Gehirngolem“ annulliert nur die Effekte offener LICHT-Monster auf dem Spielfeld. Liegt ein Monster nicht mehr offen auf dem Spielfeld, wird sein Effekt nicht durch „Gehirngolem“ annulliert.\n●Der Trigger-Effekt wird in Unterschritt 7 des Damage Steps (Ende des Damage Steps) aktiviert, wenn durch Kampf zur Zerstörung markierte Monster auf den Friedhof gelegt werden.\n●Zerstört „Gehirngolem“ ein Monster, das auf dem Spielfeld LICHT war, im Friedhof aber nicht mehr LICHT ist (wegen „Zauberschriftrolle“ oder „DNA Transplantat“), kann er trotzdem noch einmal angreifen.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -4168,7 +4291,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Behandele diese Karte als eine Ausrüstungskarte und rüste ein Monster auf der Spielfeldseite deines Gegners damit aus. Übernimm die Kontrolle über das Monster, das mit dieser Karte ausgerüstet wird. Erhöhe die Life Points deines Gegners in jeder seiner Standby Phasen um 500 Punkte.",
 			"rDe": "<ul><li>Wird dieses Monster verdeckt angegriffen und als Ergebnis des Kampfes zerstört, wird sein Effekt nicht aktiviert. (Anders als bei „Kiseitai“, da „Kiseitai“ einen Effekt hat, der die Schadensberechnung verhindert.)</li><li>An den Effekt von „Gehirnentführer“, der Lebenspunkte erhöht, kann angekettet werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird dieses Monster angegriffen, während es verdeckt ist, und als Folge des Kampfes zerstört, wird sein Effekt nicht aktiviert. (Anders als „Kiseitai“, weil „Kiseitai“ einen Effekt hat, der die Schadensberechnung verhindert.)\n●An den Effekt von „Gehirnentführer“, der Lebenspunkte erhöht, kann angekettet werden."
+			"nrDe": "●Wird dieses Monster angegriffen, während es verdeckt ist, und als Folge des Kampfes zerstört, wird sein Effekt nicht aktiviert. (Anders als „Kiseitai“, weil „Kiseitai“ einen Effekt hat, der die Schadensberechnung verhindert.)\n●An den Effekt von „Gehirnentführer“, der Lebenspunkte erhöht, kann angekettet werden.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -4297,7 +4423,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Brron, Verrückter König der Finsteren Welt",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt: Du kannst 1 Karte abwerfen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · optional"
+			]
 		}
 	},
 	{
@@ -4349,7 +4478,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Beulenungeziefer",
 			"x": "FLIPP: Du kannst 1 „Beulenungeziefer“-Karte als Spezialbeschwörung aus deinem Deck beschwören, verdeckt in Verteidigungsposition. Mische dein Deck anschließend.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -4525,7 +4657,10 @@ window.EDCARDS_DE=[
 			"de": "Kaktuskämpfer",
 			"x": "Falls diese Karte ein Monster deines Gegners durch Kampf zerstört, beschwöre 1 „Nadel-Spielmarke“ (Typ Pflanze/ERDE/Stufe 1/ATK 500/DEF 500) als Spezialbeschwörung in Verteidigungsposition auf die Spielfeldseite deines Gegners.",
 			"npDe": "① Falls diese Karte ein Monster des Gegners durch Kampf zerstört: Beschwöre 1 „Nadelspielmarke“ \n(Pflanze/ERDE/Stufe 1/ATK 500/DEF 500) in Verteidigungsposition auf das Spielfeld deines Gegners als Spezialbeschwörung.\nziehe 1 Karte.",
-			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat."
+			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -4770,7 +4905,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Schloss d. dunklen Illusionen",
 			"x": "FLIPP: Erhöht die ATK und DEF aller offenen Monster vom Typ Zombie um 200 Punkte. Solange diese Karte offen auf dem Spielfeld liegt, erhöht sich in jeder Standby Phase des Spielers, der diese Karte kontrolliert, die ATK und DEF aller Monster vom Typ Zombie um je 200 Punkte. Dieser Effekt hält bis zum vierten Zug nach Aktivierung der Karte an.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -5096,7 +5234,10 @@ window.EDCARDS_DE=[
 			"de": "Chaos End-Meister",
 			"x": "Wenn diese Karte ein Monster deines Gegners durch Kampf zerstört und auf den Friedhof legt, kannst du 1 Monster der Stufe 5 oder höher mit 1600 oder weniger ATK als Spezialbeschwörung von deinem Deck beschwören.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "● Der Effekt dieser Karte nennt ausdrücklich „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt."
+			"nrDe": "● Der Effekt dieser Karte nennt ausdrücklich „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -5366,7 +5507,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte als Ergebnis eines Kampfes mit einem angreifenden Monster deines Gegners zerstört und auf den Friedhof gelegt wird, füge den Kampfschaden, den du erhalten hast, auch den Life Points deines Gegners zu.",
 			"rDe": "<ul><li>Der durch den Effekt dieser Karte zugefügte Schaden ist Effektschaden, kein Kampfschaden.</li><li>Der Effekt dieser Karte ist ein Trigger-Effekt. Er wird im Friedhof aktiviert.</li><li>Wenn der Gegner mit „Schnappstahl“ die Kontrolle über deinen „Chthonian Soldat“ übernimmt und du ihn im nächsten Spielzug angreifst, wird sein Effekt nicht aktiviert, da es, wenn er auf deinen Friedhof gelegt wird, nicht das Monster deines Gegners war, das ihn angegriffen hat.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der durch den Effekt dieser Karte zugefügte Schaden ist Effektschaden, kein Kampfschaden.\n●Der Effekt dieser Karte ist ein Trigger-Effekt. Er wird im Friedhof aktiviert.\n●Übernimmt der Gegner mit „Schnappstahl“ die Kontrolle über deinen „Chthonian Soldat“ und greifst du ihn im nächsten Spielzug an, wird sein Effekt nicht aktiviert, weil es bei seinem Legen auf deinen Friedhof nicht das Monster deines Gegners war, das ihn angegriffen hat."
+			"nrDe": "●Der durch den Effekt dieser Karte zugefügte Schaden ist Effektschaden, kein Kampfschaden.\n●Der Effekt dieser Karte ist ein Trigger-Effekt. Er wird im Friedhof aktiviert.\n●Übernimmt der Gegner mit „Schnappstahl“ die Kontrolle über deinen „Chthonian Soldat“ und greifst du ihn im nächsten Spielzug an, wird sein Effekt nicht aktiviert, weil es bei seinem Legen auf deinen Friedhof nicht das Monster deines Gegners war, das ihn angegriffen hat.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -5592,7 +5736,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Beschwöre 1 „Giftschlangen-Spielmarke“ (Typ Reptil/ERDE/Stufe 3/ATK 1200/DEF 1200) als Spezialbeschwörung auf deiner Spielfeldseite. Wenn diese „Giftschlangen-Spielmarke“ als Ergebnis eines Kampfes zerstört wird, füge den Life Points deines Gegners 500 Punkte Schaden zu.",
 			"rDe": "<ul><li>Wenn die „Giftschlangen-Spielmarke“ als Ergebnis eines Kampfes zerstört wird, erhält der Gegner des Beherrschers von „Kobrakrug“ den Schaden; selbst wenn der Gegner die Kontrolle über die „Giftschlangen-Spielmarke“ mit „Überläufer“ übernommen hätte, erhält er trotzdem den Schaden, wenn sie zerstört wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird die Giftschlangen-Spielmarke als Folge eines Kampfes zerstört, erhält der Gegner des Beherrschers von „Kobrakrug“ den Schaden; auch wenn der Gegner mit Change of Heart die Kontrolle über die Giftschlangen-Spielmarke übernommen hat, erhält er bei ihrer Zerstörung trotzdem den Schaden."
+			"nrDe": "●Wird die Giftschlangen-Spielmarke als Folge eines Kampfes zerstört, erhält der Gegner des Beherrschers von „Kobrakrug“ den Schaden; auch wenn der Gegner mit Change of Heart die Kontrolle über die Giftschlangen-Spielmarke übernommen hat, erhält er bei ihrer Zerstörung trotzdem den Schaden.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -5722,7 +5869,10 @@ window.EDCARDS_DE=[
 			"rDe": "<ul><li>Der (1)-Dauereffekt wird neu berechnet, wenn sich die Gesamtzahl der Monster vom Typ Krieger in den Friedhöfen ändert.<ul><li>Dieser Vorgang beginnt keine Kette, auch nicht, wenn sich der ATK-Zuwachs ändert.</li><li>GEGEN „Schwarzflügel - Gale der Wirbelwind“: Wird sein Effekt verwendet, um die ATK von „Kolossaler Kämpfer“ zu halbieren, während er +400 hatte, ändert der (1)-Dauereffekt die ATK nicht mehr und ihr Wert bleibt auf dem neuen Wert festgelegt (2800 + 400 = 3200; durch Gale halbiert = 1600 ATK), solange „Kolossaler Kämpfer“ offen bleibt.</li></ul></li><li>Der (2) optionale Trigger-Effekt wird in Unterschritt 7 – Ende des Damage Step aktiviert, wenn „Kolossaler Kämpfer“ im Kampf zerstört und schließlich auf den Friedhof gelegt wird.<ul><li>Dies ist tatsächlich ein optionaler Effekt; die Änderung wurde im Druck DL09 klargestellt [<a href=\"https://www.pojo.biz/board/showthread.php?p=13618243#post13618243\" rel=\"noopener\" target=\"_blank\">REF</a>].</li><li>Dieser Effekt wählt ein Monster vom Typ Krieger im Friedhof als Ziel und wird durch „Tal der Toten“ annulliert.</li><li>Mit diesem Effekt kann derselbe „Kolossaler Kämpfer“, der zerstört wurde, als Spezialbeschwörung beschworen werden, selbst wenn er das einzige Monster vom Typ Krieger in dem/den Friedhof/Friedhöfen ist.</li></ul></li><li>Der (2) optionale Trigger-Effekt WIRD NICHT AKTIVIERT, WENN:<ul><li>„Kolossaler Kämpfer“ nach der Schadensberechnung durch den Effekt von „D.D. Kriegerin“ aus dem Spiel entfernt wurde.</li><li>„Kolossaler Kämpfer“ nach der Schadensberechnung durch den Flipp-Effekt von „Menschenfresserkäfer“ zerstört wurde.</li><li>ein „Kolossaler Kämpfer“ in Verteidigungsposition durch „Ehren, Lichtverpflichteter Mönch“ ins Deck gemischt wurde.</li></ul></li></ul>",
 			"npDe": "1 Empfänger + 1 oder mehr Nicht-Empfänger\n① Erhält 100 ATK für jeden Krieger im Friedhof/in den Friedhöfen.\n② Wird diese Karte durch Kampf zerstört und auf den Friedhof gelegt: Du kannst 1 Krieger in einem der beiden Friedhöfe wählen; beschwöre ihn als Spezialbeschwörung.",
 			"nrDe": "● Diese Karte kann sich selbst im Friedhof als Ziel wählen.",
-			"dn": "-12"
+			"dn": "-12",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -6209,7 +6359,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Karmesinroter Ninja",
 			"x": "FLIPP: Wähle 1 Fallenkarte auf dem Spielfeld; zerstöre das gewählte Ziel. (Falls das Ziel gesetzt ist, zeige es vor und zerstöre es, falls es eine Fallenkarte ist. Lege es andernfalls in seine ursprüngliche Position zurück.)",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -6437,7 +6590,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Grabe die obersten 2 Karten deines Decks aus, dann füge 1 von ihnen deiner Hand hinzu, dann lege die andere unter dein Deck.",
 			"rDe": "<ul><li>Hast du bei der Abhandlung des Effekts dieser Karte 1 oder weniger Karten in deinem Deck, verpufft der Effekt und du kannst keine Karten von deinem Deck aufnehmen.</li><li>Ist der „Parasiten-Parazid“ deines Gegners unter den Karten, die du mit dem Effekt von „Kristallseher“ aufnimmst, kannst du diese Karte deiner Hand hinzufügen.</li></ul>",
 			"npDe": "① FLIPP: Sieh dir die obersten 2 Karten deines Decks an, nimm 1 davon auf deine Hand, außerdem lege die andere unter das Deck.",
-			"nrDe": "●Befinden sich weniger als 2 Karten in deinem Deck, wenn dieser Effekt abgehandelt wird, passiert nichts.\n●Gilt „Donnerkönig Rai-Oh“, wird dieser Effekt trotzdem aktiviert. 1 der Karten wird auf den Friedhof gelegt und 1 der Karten wird unter das Deck zurückgelegt.\n●Die Karten werden deinem Gegner nicht gezeigt\n(auf Duelingbook kann dies abgehandelt werden, indem man 2 Karten zieht und dann 1 der gezogenen Karten unter das Deck legt)."
+			"nrDe": "●Befinden sich weniger als 2 Karten in deinem Deck, wenn dieser Effekt abgehandelt wird, passiert nichts.\n●Gilt „Donnerkönig Rai-Oh“, wird dieser Effekt trotzdem aktiviert. 1 der Karten wird auf den Friedhof gelegt und 1 der Karten wird unter das Deck zurückgelegt.\n●Die Karten werden deinem Gegner nicht gezeigt\n(auf Duelingbook kann dies abgehandelt werden, indem man 2 Karten zieht und dann 1 der gezogenen Karten unter das Deck legt).",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -6567,6 +6723,9 @@ window.EDCARDS_DE=[
 				"Wird „Das Ende von Anubis“ beschworen, nachdem der Effekt von „Verfluchte Feige“ abgehandelt wurde, gilt der Effekt von „Verfluchte Feige“ weiterhin.",
 				"Wird eine der gesetzten Zauber- oder Fallenkarten gekettet, gilt der Effekt von „Verfluchte Feige“ weiterhin für die verbleibende gesetzte Zauber- oder Fallenkarte.",
 				"Ist eine gesetzte Zauber- oder Fallenkarte vom Effekt eines „Verfluchte Feige“ betroffen, kann sie vom Effekt eines weiteren „Verfluchte Feige“ als Ziel gewählt werden."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
 			]
 		}
 	},
@@ -6707,7 +6866,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Zerstöre alle Monster auf dem Spielfeld, dann zeigen beide Spieler die obersten 5 Karten ihrer Decks vor, dann beschwören sie alle vorgezeigten Monster der Stufe 4 oder niedriger als Spezialbeschwörung in die offene Angriffsposition oder die verdeckte Verteidigungsposition, zusätzlich fügen sie die restlichen Karten ihrer Hand hinzu. (Falls ein Spieler weniger als 5 Karten in seinem Deck hat, zeigt er möglichst viele vor.)",
 			"rDe": "<ul><li>Spirit-Monster, Toon-Monster, Ritualmonster usw. werden auf deine Hand gegeben, da sie nicht als Spezialbeschwörung beschworen werden können bzw. auf eine bestimmte Weise als Spezialbeschwörung beschworen werden müssen.</li><li>Beide Spieler zeigen einander alle 5 Karten, dann darf der Zugspieler seine Monster als Spezialbeschwörung beschwören, danach der Gegner. Nach dem Zeigen der Karten darfst du sie mischen, damit du Monster verdeckt als Spezialbeschwörung beschwören kannst, ohne dass der Gegner weiß, welches Monster welches ist.</li><li>Wurde „Sangan“ oder „Hexe vom schwarzen Wald“ durch den Effekt von „Cyberdose“ zerstört, beschwöre zuerst die Monster als Spezialbeschwörung und führe dann den Effekt von „Sangan“ durch.</li><li>Hast du die verdeckte „Cyberdose“ deines Gegners angegriffen, kannst du nach der Abhandlung ihres Effekts mit allen Monstern angreifen, die du in Angriffsposition als Spezialbeschwörung beschworen hast, bevor du in deine Main Phase 2 eintrittst.</li><li>„Reißender Tribut“ kann gegen durch „Cyberdose“ beschworene Monster eingesetzt werden, aber nicht, wenn „Cyberdose“ im Damage Step offen gedreht wurde, da „Reißender Tribut“ nicht während des Damage Step aktiviert werden kann.</li><li>Hat ein Spieler weniger als 5 Karten in seinem Deck, verliert er nicht (da Karten aufgenommen und nicht gezogen werden); er nimmt so viele Karten auf, wie er hat, und fährt mit dem Effekt von „Cyberdose“ fort.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Spirit-Monster, Toon-Monster, Ritualmonster usw. kommen auf deine Hand, da sie nicht als Spezialbeschwörung beschworen werden können oder auf eine bestimmte Weise als Spezialbeschwörung beschworen werden müssen.\n●Beide Spieler zeigen einander alle 5 Karten, dann darf der Spieler am Zug seine Monster als Spezialbeschwörung beschwören, danach der Gegner. Nach dem Zeigen darfst du die Karten mischen, damit du Monster verdeckt als Spezialbeschwörung beschwören kannst, ohne dass der Gegner weiß, welches Monster welches ist.\n●Wurde Sangan oder „Hexe vom schwarzen Wald“ durch den Effekt von „Cyberdose“ zerstört, beschwöre zuerst die Monster als Spezialbeschwörung und führe dann den Effekt von Sangan aus.\n●Hast du den verdeckten „Cyberdose“ deines Gegners angegriffen, kannst du nach der Abhandlung seines Effekts mit allen in Angriffsposition als Spezialbeschwörung beschworenen Monstern angreifen, bevor du deine Main Phase 2 betrittst.\n●„Reißender Tribut“ kann gegen durch „Cyberdose“ beschworene Monster eingesetzt werden, aber nicht, wenn „Cyberdose“ im Damage Step offen gedreht wurde, da „Reißender Tribut“ nicht während des Damage Steps aktiviert werden kann.\n●Hat ein Spieler weniger als 5 Karten in seinem Deck, verliert er nicht (da Karten aufgenommen und nicht gezogen werden); er nimmt so viele Karten auf, wie er hat, und fährt mit dem Effekt von „Cyberdose“ fort."
+			"nrDe": "●Spirit-Monster, Toon-Monster, Ritualmonster usw. kommen auf deine Hand, da sie nicht als Spezialbeschwörung beschworen werden können oder auf eine bestimmte Weise als Spezialbeschwörung beschworen werden müssen.\n●Beide Spieler zeigen einander alle 5 Karten, dann darf der Spieler am Zug seine Monster als Spezialbeschwörung beschwören, danach der Gegner. Nach dem Zeigen darfst du die Karten mischen, damit du Monster verdeckt als Spezialbeschwörung beschwören kannst, ohne dass der Gegner weiß, welches Monster welches ist.\n●Wurde Sangan oder „Hexe vom schwarzen Wald“ durch den Effekt von „Cyberdose“ zerstört, beschwöre zuerst die Monster als Spezialbeschwörung und führe dann den Effekt von Sangan aus.\n●Hast du den verdeckten „Cyberdose“ deines Gegners angegriffen, kannst du nach der Abhandlung seines Effekts mit allen in Angriffsposition als Spezialbeschwörung beschworenen Monstern angreifen, bevor du deine Main Phase 2 betrittst.\n●„Reißender Tribut“ kann gegen durch „Cyberdose“ beschworene Monster eingesetzt werden, aber nicht, wenn „Cyberdose“ im Damage Step offen gedreht wurde, da „Reißender Tribut“ nicht während des Damage Steps aktiviert werden kann.\n●Hat ein Spieler weniger als 5 Karten in seinem Deck, verliert er nicht (da Karten aufgenommen und nicht gezogen werden); er nimmt so viele Karten auf, wie er hat, und fährt mit dem Effekt von „Cyberdose“ fort.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -6770,6 +6932,9 @@ window.EDCARDS_DE=[
 				"Solange du „Cyber Phönix“ in Angriffsposition auf dem Spielfeld hast, wird ein mit „Voreiliges Begräbnis“ ausgerüstetes Maschinen-Monster auf deiner Spielfeldseite nicht zerstört, wenn „Voreiliges Begräbnis“ zerstört wird.",
 				"Der Dauereffekt von „Cyber Phönix“ annulliert keine Karten mit 2 Zielen wie „Pinguinsoldat“ oder „Mystische Box“.",
 				"Solange du „Cyber Phönix“ in Angriffsposition auf dem Spielfeld hast, kann „Schwerer Unterstützungs-Mech“ an ein Maschinen-Monster auf deiner Spielfeldseite ausgerüstet werden, aber alle seine Effekte sind annulliert. Es erhöht die ATK nicht, wird nicht anstelle des ausgerüsteten Monsters zerstört und kann nicht durch seinen eigenen Effekt abgelegt und spezialbeschworen werden. (Das Maschinen-Monster kann trotzdem nur mit jeweils 1 Union-Monster ausgerüstet sein, weil das eine Bedingung ist, kein Effekt.)"
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
 			]
 		}
 	},
@@ -6919,7 +7084,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte als Normalbeschwörung beschworen wird: Wähle 1 Drache-Monster der Stufe 3 oder niedriger in deinem Friedhof; rüste diese Karte mit dem Drache-Monster aus. Diese Karte erhält ATK in Höhe der Grund-ATK des Monsters, mit dem sie durch diesen Effekt ausgerüstet ist. Falls diese Karte ein Monster eines Gegners durch Kampf zerstört: Füge deinem Gegner 300 Schaden zu. Falls diese Karte durch Kampf zerstört würde, zerstöre stattdessen das ausrüstende Monster.",
 			"rDe": "<ul><li>Der letzte Effekt dieser Karte („… wird stattdessen das ausgerüstete Monster zerstört“) geschieht am Ende des Damage Step, zu dem Zeitpunkt, an dem dieses Monster normalerweise auf den Friedhof gelegt würde.</li></ul>",
 			"npDe": "① Wenn diese Karte als Normalbeschwörung beschworen wird: Wähle 1 Drachen der Stufe 3 oder niedriger in deinem Friedhof; rüste ihn an diese Karte aus.\n② Erhält ATK in Höhe der Original-ATK des ausgerüsteten Monsters.\n③ Würde diese Karte durch Kampf zerstört werden, zerstöre stattdessen das ausgerüstete Monster.\n④ Zerstört diese Karte ein Monster des Gegners durch Kampf: Dein Gegner erhält 300 Schaden.",
-			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat."
+			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -7229,6 +7397,9 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"yDe": [
 				"Der Effekt von „Dunkelklinge, der Drachenritter“ wählt bis zu 3 Monsterkarten im Friedhof als Ziel, du wählst die Monster also bei der Aktivierung des Effekts."
+			],
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · optional"
 			]
 		}
 	},
@@ -7282,6 +7453,9 @@ window.EDCARDS_DE=[
 				"Wird „Ring der Zerstörung“ an den Effekt von „Schwarze Katze mit weißem Schwanz“ gekettet und zerstört einige der gewählten Monster oder die Katze selbst, wird der Effekt der Katze trotzdem normal abgehandelt.",
 				"Um den Effekt von „Schwarze Katze mit weißem Schwanz“ zu aktivieren, müssen mindestens 2 Monster auf der Spielfeldseite deines Gegners und mindestens 1 Monster auf deiner Spielfeldseite sein.",
 				"Wird „Schwarze Katze mit weißem Schwanz“ angegriffen, umgedreht und durch den Angriff zerstört, kannst du die Katze selbst nicht für ihren Effekt wählen; war die Katze dein einziges Monster, wird ihr Effekt also nicht angewendet."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -7406,6 +7580,9 @@ window.EDCARDS_DE=[
 				"Spirit-Monster sind trotzdem Effektmonster.",
 				"Ein Spirit-Monster muss während der End Phase offen auf dem Spielfeld liegen, um auf die Hand seines Besitzers zurückzukehren. Wurde es zerstört oder aus dem Spiel entfernt, kehrt es nicht auf die Hand seines Besitzers zurück.",
 				"Ein Spirit-Monster kehrt während der End Phase auf die Hand seines Besitzers zurück, auch wenn der Gegner es von seiner Hand gespielt hat (durch den Effekt von „Austausch“)."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -7470,7 +7647,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 Monster auf dem Spielfeld; es kann nicht angreifen, solange diese Karte offen auf dem Spielfeld liegt.",
 			"rDe": "<ul><li>Du kannst ein verdecktes Monster wählen.</li></ul><ul><li>Wird ein verdeckter „Dunkeläugiger Illusionist“ angegriffen und zerstört, wird sein Effekt nicht aktiviert.</li></ul><ul><li>Wird „Königlicher Befehl“ aktiviert, nachdem der Effekt von „Dunkeläugiger Illusionist“ abgehandelt wurde, wird der Effekt von „Dunkeläugiger Illusionist“ annulliert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Du kannst ein verdecktes Monster wählen.\n●Wird ein verdeckter „Dunkeläugiger Illusionist“ angegriffen und zerstört, wird sein Effekt nicht aktiviert.\n●Wird „Königlicher Befehl“ aktiviert, nachdem der Effekt von „Dunkeläugiger Illusionist“ abgehandelt wurde, wird der Effekt von „Dunkeläugiger Illusionist“ annulliert."
+			"nrDe": "●Du kannst ein verdecktes Monster wählen.\n●Wird ein verdeckter „Dunkeläugiger Illusionist“ angegriffen und zerstört, wird sein Effekt nicht aktiviert.\n●Wird „Königlicher Befehl“ aktiviert, nachdem der Effekt von „Dunkeläugiger Illusionist“ abgehandelt wurde, wird der Effekt von „Dunkeläugiger Illusionist“ annulliert.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -7490,7 +7670,10 @@ window.EDCARDS_DE=[
 			"x": "„Dunkler Magier“ + „Flammen-Schwertkämpfer“\nDu erhältst keinen Kampfschaden aus Kämpfen mit dieser Karte. Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Beschwöre 1 „Trugbild-Ritter“ als Spezialbeschwörung von deiner Hand oder deinem Deck.",
 			"rDe": "<ul><li>Der von „Dunkelglanz-Ritter“ erwähnte „Schaden“ ist Kampfschaden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der von „Dunkelglanz-Ritter“ genannte Schaden ist Kampfschaden."
+			"nrDe": "●Der von „Dunkelglanz-Ritter“ genannte Schaden ist Kampfschaden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -7676,7 +7859,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Dunkler Imitator LV1",
 			"x": "FLIPP: Ziehe 1 Karte.\nEinmal pro Spielzug, während deiner Standby Phase: Du kannst diese Karte auf den Friedhof legen; beschwöre 1 „Dunkler Imitator LV3“ als Spezialbeschwörung von deiner Hand oder deinem Deck.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -7686,7 +7872,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Ziehe 1 Karte, aber falls diese Karte durch den Effekt von „Dunkler Imitator LV1“ als Spezialbeschwörung beschworen wurde, ziehe stattdessen 2 Karten.",
 			"rDe": "<ul><li>Übernimmst du mit „Schnappstahl“ die Kontrolle über den „Dunkler Imitator LV1“ deines Gegners, kannst du ihn während deiner Standby Phase auf den Friedhof legen, um deinen „Dunkler Imitator LV3“ als Spezialbeschwörung zu beschwören.</li><li>Du kannst „Aufgestiegen!“ verwenden, um „Dunkler Imitator LV3“ auf den Friedhof zu legen und „Dunkler Imitator LV1“ als Spezialbeschwörung zu beschwören, da er im Kartentext von „Dunkler Imitator LV3“ erwähnt wird.</li><li>Verwendest du „Aufgestiegen!“ und legst „Dunkler Imitator LV1“ auf den Friedhof, um „Dunkler Imitator LV3“ als Spezialbeschwörung zu beschwören, wurde „Dunkler Imitator LV3“ durch den Effekt von „Aufgestiegen!“ als Spezialbeschwörung beschworen, nicht durch den Effekt von „Dunkler Imitator LV1“. Daher ziehst du nur 1 Karte, wenn „Dunkler Imitator LV3“ als Ergebnis eines Kampfes auf den Friedhof gelegt wird.</li><li>Wird „Dunkler Imitator LV3“ durch den Effekt von „Dunkler Imitator LV1“ als Spezialbeschwörung beschworen, dann auf den Friedhof gelegt und mit „Wiedergeburt“ wiederbelebt, kannst du für „Dunkler Imitator LV3“ keine 2 Karten ziehen, da er durch den Effekt von „Wiedergeburt“ und nicht durch den Effekt von „Dunkler Imitator LV1“ als Spezialbeschwörung beschworen wurde.</li><li>Wird „Dunkler Imitator LV3“ durch den Effekt von „Dunkler Imitator LV1“ als Spezialbeschwörung beschworen und der Gegner beschwört „Tsukuyomi“, um „Dunkler Imitator LV3“ verdeckt zu drehen, und greift ihn dann an, ziehst du nur 1 Karte, da sein Effekt beim Verdecktdrehen zurückgesetzt wurde.</li><li>Das Aktivierungs-Timing des Effekts von „Dunkler Imitator LV3“ ist, wenn er (als Ergebnis eines Kampfes) auf den Friedhof gelegt wird.</li><li>Übernimmt dein Gegner die Kontrolle über deinen „Dunkler Imitator LV3“ und wird er als Ergebnis eines Kampfes auf den Friedhof gelegt, zieht der Besitzer eine Karte, da sein Effekt im Friedhof aktiviert wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Übernimmst du mit „Schnappstahl“ die Kontrolle über den „Dunkler Imitator LV1“ deines Gegners, kannst du ihn während deiner Standby Phase auf den Friedhof legen, um deinen „Dunkler Imitator LV3“ als Spezialbeschwörung zu beschwören.\n●Du kannst mit „Aufgestiegen!“ „Dunkler Imitator LV3“ auf den Friedhof legen, um „Dunkler Imitator LV1“ als Spezialbeschwörung zu beschwören, da dieser im Kartentext von „Dunkler Imitator LV3“ genannt ist.\n●Verwendest du „Aufgestiegen!“ und legst „Dunkler Imitator LV1“ auf den Friedhof, um „Dunkler Imitator LV3“ als Spezialbeschwörung zu beschwören, wurde „Dunkler Imitator LV3“ durch den Effekt von „Aufgestiegen!“ beschworen, nicht durch den Effekt von „Dunkler Imitator LV1“. Du ziehst also nur 1 Karte, wenn „Dunkler Imitator LV3“ als Folge eines Kampfes auf den Friedhof gelegt wird.\n●Wird „Dunkler Imitator LV3“ durch den Effekt von „Dunkler Imitator LV1“ als Spezialbeschwörung beschworen, dann auf den Friedhof gelegt und mit „Wiedergeburt“ wiederbelebt, kannst du für „Dunkler Imitator LV3“ keine 2 Karten ziehen, da er durch den Effekt von „Wiedergeburt“ beschworen wurde, nicht durch den Effekt von „Dunkler Imitator LV1“.\n●Wird „Dunkler Imitator LV3“ durch den Effekt von „Dunkler Imitator LV1“ als Spezialbeschwörung beschworen und beschwört der Gegner Tsukuyomi, um „Dunkler Imitator LV3“ verdeckt zu drehen, und greift ihn dann an, ziehst du nur 1 Karte, da sein Effekt beim Verdecktdrehen zurückgesetzt wurde.\n●Das Aktivierungstiming des Effekts von „Dunkler Imitator LV3“ ist, wenn er (als Folge eines Kampfes) auf den Friedhof gelegt wird.\n●Übernimmt dein Gegner die Kontrolle über deinen „Dunkler Imitator LV3“ und wird er als Folge eines Kampfes auf den Friedhof gelegt, zieht der Besitzer eine Karte, da sein Effekt im Friedhof aktiviert wird."
+			"nrDe": "●Übernimmst du mit „Schnappstahl“ die Kontrolle über den „Dunkler Imitator LV1“ deines Gegners, kannst du ihn während deiner Standby Phase auf den Friedhof legen, um deinen „Dunkler Imitator LV3“ als Spezialbeschwörung zu beschwören.\n●Du kannst mit „Aufgestiegen!“ „Dunkler Imitator LV3“ auf den Friedhof legen, um „Dunkler Imitator LV1“ als Spezialbeschwörung zu beschwören, da dieser im Kartentext von „Dunkler Imitator LV3“ genannt ist.\n●Verwendest du „Aufgestiegen!“ und legst „Dunkler Imitator LV1“ auf den Friedhof, um „Dunkler Imitator LV3“ als Spezialbeschwörung zu beschwören, wurde „Dunkler Imitator LV3“ durch den Effekt von „Aufgestiegen!“ beschworen, nicht durch den Effekt von „Dunkler Imitator LV1“. Du ziehst also nur 1 Karte, wenn „Dunkler Imitator LV3“ als Folge eines Kampfes auf den Friedhof gelegt wird.\n●Wird „Dunkler Imitator LV3“ durch den Effekt von „Dunkler Imitator LV1“ als Spezialbeschwörung beschworen, dann auf den Friedhof gelegt und mit „Wiedergeburt“ wiederbelebt, kannst du für „Dunkler Imitator LV3“ keine 2 Karten ziehen, da er durch den Effekt von „Wiedergeburt“ beschworen wurde, nicht durch den Effekt von „Dunkler Imitator LV1“.\n●Wird „Dunkler Imitator LV3“ durch den Effekt von „Dunkler Imitator LV1“ als Spezialbeschwörung beschworen und beschwört der Gegner Tsukuyomi, um „Dunkler Imitator LV3“ verdeckt zu drehen, und greift ihn dann an, ziehst du nur 1 Karte, da sein Effekt beim Verdecktdrehen zurückgesetzt wurde.\n●Das Aktivierungstiming des Effekts von „Dunkler Imitator LV3“ ist, wenn er (als Folge eines Kampfes) auf den Friedhof gelegt wird.\n●Übernimmt dein Gegner die Kontrolle über deinen „Dunkler Imitator LV3“ und wird er als Folge eines Kampfes auf den Friedhof gelegt, zieht der Besitzer eine Karte, da sein Effekt im Friedhof aktiviert wird.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -7806,7 +7995,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Dunkler Skorpion-Einbrecher",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt: Dein Gegner legt 1 Zauberkarte von seinem Deck auf den Friedhof.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -7814,7 +8006,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Dunkler Skorpion - Chick der Gelbe",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt, kannst du 1 dieser Effekte aktivieren:\n●Wähle 1 Karte auf dem Spielfeld; gib das gewählte Ziel auf die Hand zurück.\n●Sieh dir die oberste Karte seines Decks an und lege sie dann auf oder unter das Deck zurück.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · optional"
+			]
 		}
 	},
 	{
@@ -7826,6 +8021,9 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"yDe": [
 				"Kartenname – (geändert von: Cliff the Trap Remover)"
+			],
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · optional"
 			]
 		}
 	},
@@ -7844,7 +8042,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Dunkler Skorpion - Gorg der Starke",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt, kannst du 1 dieser Effekte aktivieren:\n●Wähle 1 Monster, das dein Gegner kontrolliert; lege das gewählte Ziel auf das Deck zurück.\n●Lege die oberste Karte seines Decks auf den Friedhof.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · optional"
+			]
 		}
 	},
 	{
@@ -7854,7 +8055,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt, kannst du 1 dieser Effekte aktivieren:\n●Füge deiner Hand 1 „Dunkler Skorpion“-Karte von deinem Deck hinzu.\n●Wähle 1 „Dunkler Skorpion“-Karte in deinem Friedhof; füge das gewählte Ziel deiner Hand hinzu.",
 			"rDe": "<ul><li>Du kannst den Effekt von „Dunkler Skorpion - Meanae der Dorn“ verwenden, um eine Monster-, Zauber- oder Fallenkarte deiner Hand hinzuzufügen, die „Dunkler Skorpion“ in ihrem Namen trägt, einschließlich „Dunkler Skorpion-Anwerber“ und „Dunkler Skorpion-Gemeinschaftsangriff“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Du kannst mit dem Effekt von Meanae the Thorn eine Monster-, Zauber- oder Fallenkarte auf deine Hand nehmen, die Dark Scorpion in ihrem Namen enthält, einschließlich „Dunkler Skorpion-Anwerber“ und „Dunkler Skorpion-Gemeinschaftsangriff“."
+			"nrDe": "●Du kannst mit dem Effekt von Meanae the Thorn eine Monster-, Zauber- oder Fallenkarte auf deine Hand nehmen, die Dark Scorpion in ihrem Namen enthält, einschließlich „Dunkler Skorpion-Anwerber“ und „Dunkler Skorpion-Gemeinschaftsangriff“.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · optional"
+			]
 		}
 	},
 	{
@@ -8039,7 +8243,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte als Spezialbeschwörung vom Friedhof beschworen wird: Ihre ATK und DEF werden zum Doppelten ihrer Grund-ATK und -DEF. Falls diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner Schaden in Höhe der Grund-ATK des Monsters zu.",
 			"rDe": "<ul><li>Der Effekt von „Finsterer Flackerdrache“ verdoppelt seine Original-ATK und -DEF, um neue aktuelle ATK und DEF zu erzeugen.</li></ul><ul><li>Der Effekt von „Finsterer Flackerdrache“, der seine Original-ATK und -DEF verdoppelt, um neue aktuelle ATK und DEF zu erzeugen, endet, wenn „Finsterer Flackerdrache“ vom Spielfeld entfernt oder verdeckt gedreht wird.</li><li>Ist „Kräfte rauben“ offen auf dem Spielfeld, wenn „Finsterer Flackerdrache“ aus dem Friedhof als Spezialbeschwörung beschworen wird, oder wird „Kräfte rauben“ danach aktiviert, annulliert „Kräfte rauben“ den Effekt von „Finsterer Flackerdrache“, der seine Original-ATK und -DEF verdoppelt. Wird „Kräfte rauben“ später annulliert oder vom Spielfeld entfernt, werden die Original-ATK und -DEF nicht erneut verdoppelt.</li></ul><ul><li>Wurden die Original-ATK und -DEF von „Finsterer Flackerdrache“ verdoppelt und wird „Schrumpfen“ auf „Finsterer Flackerdrache“ angewendet, wird die aktuelle ATK von „Finsterer Flackerdrache“ die Hälfte seiner Original-ATK. (Seine ATK wäre 600 und seine DEF 2000.)</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Finsterer Flackerdrache“ verdoppelt seine Original-ATK und -DEF, um neue aktuelle ATK und DEF zu erzeugen.\n●Der Effekt von „Finsterer Flackerdrache“, der seine Original-ATK und -DEF verdoppelt, um neue aktuelle ATK und DEF zu erzeugen, verschwindet, wenn „Finsterer Flackerdrache“ vom Spielfeld entfernt oder verdeckt gedreht wird.\n●Liegt „Kräfte rauben“ offen auf dem Spielfeld, wenn „Finsterer Flackerdrache“ aus dem Friedhof als Spezialbeschwörung beschworen wird, oder wird „Kräfte rauben“ danach aktiviert, annulliert „Kräfte rauben“ den Effekt von „Finsterer Flackerdrache“, der seine Original-ATK und -DEF verdoppelt. Wird „Kräfte rauben“ später annulliert oder vom Spielfeld entfernt, werden die Original-ATK und -DEF nicht erneut verdoppelt.\n●Wurden die Original-ATK und -DEF von „Finsterer Flackerdrache“ verdoppelt, um neue aktuelle ATK und DEF zu erzeugen, und wird „Schrumpfen“ auf „Finsterer Flackerdrache“ angewendet, werden die aktuellen ATK von „Finsterer Flackerdrache“ zur Hälfte seiner Original-ATK. (Seine ATK wären 600 und seine DEF 2000.)"
+			"nrDe": "●Der Effekt von „Finsterer Flackerdrache“ verdoppelt seine Original-ATK und -DEF, um neue aktuelle ATK und DEF zu erzeugen.\n●Der Effekt von „Finsterer Flackerdrache“, der seine Original-ATK und -DEF verdoppelt, um neue aktuelle ATK und DEF zu erzeugen, verschwindet, wenn „Finsterer Flackerdrache“ vom Spielfeld entfernt oder verdeckt gedreht wird.\n●Liegt „Kräfte rauben“ offen auf dem Spielfeld, wenn „Finsterer Flackerdrache“ aus dem Friedhof als Spezialbeschwörung beschworen wird, oder wird „Kräfte rauben“ danach aktiviert, annulliert „Kräfte rauben“ den Effekt von „Finsterer Flackerdrache“, der seine Original-ATK und -DEF verdoppelt. Wird „Kräfte rauben“ später annulliert oder vom Spielfeld entfernt, werden die Original-ATK und -DEF nicht erneut verdoppelt.\n●Wurden die Original-ATK und -DEF von „Finsterer Flackerdrache“ verdoppelt, um neue aktuelle ATK und DEF zu erzeugen, und wird „Schrumpfen“ auf „Finsterer Flackerdrache“ angewendet, werden die aktuellen ATK von „Finsterer Flackerdrache“ zur Hälfte seiner Original-ATK. (Seine ATK wären 600 und seine DEF 2000.)",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -8109,7 +8316,10 @@ window.EDCARDS_DE=[
 			"de": "Finsterritter Parshath",
 			"x": "Falls diese Karte ein Monster deines Gegners durch Kampf zerstört: Du kannst 1 FINSTERNIS Monster von deinem Friedhof verbannen; ziehe 1 Karte. Diese Karte erhält 100 ATK für jedes FINSTERNIS Monster in deinem Friedhof.",
 			"npDe": "① Erhält 100 ATK für jedes FINSTERNIS-Monster in deinem Friedhof.\n② Zerstört diese Karte ein Monster des Gegners durch Kampf: Du kannst 1 FINSTERNIS-Monster aus deinem Friedhof verbannen; ziehe 1 Karte.",
-			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat."
+			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -8154,7 +8364,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "D.D. Angreifer",
 			"x": "Nach der Schadensberechnung, wenn diese Karte durch Kampf mit einem Monster deines Gegners zerstört wird: Verbanne das Monster, zusätzlich verbanne diese Karte.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -8171,7 +8384,10 @@ window.EDCARDS_DE=[
 			"de": "D.D. Verrückte Bestie",
 			"x": "Monster, die von dieser Karte als Ergebnis eines Kampfes zerstört werden, werden aus dem Spiel entfernt.",
 			"rDe": "<ul><li>Der Effekt von „D.D. Verrückte Bestie“ wird am Ende des Damage Step angewendet und entfernt das zerstörte Monster aus dem Spiel, statt es auf den Friedhof zu legen.</li></ul><ul><li>Greift „D.D. Verrückte Bestie“ ein Monster in Angriffsposition mit gleicher ATK an und werden beide Monster zerstört, wird der Effekt von „D.D. Verrückte Bestie“ nicht angewendet.</li></ul>",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -8291,6 +8507,9 @@ window.EDCARDS_DE=[
 				"Greift deine D. D. Warrior Lady den „Gewebekrug“ deines Gegners an und aktivierst du ihren Effekt, ist „Gewebekrug“ Glied 1 der Kette, weil er verpflichtend ist, und D. D. Warrior Lady Glied 2, weil ihr Effekt optional ist. D. D. Warrior Lady entfernt beide Monster aus dem Spiel, dann wird der Effekt von „Gewebekrug“ abgehandelt. D. D. Warrior Lady und „Gewebekrug“ werden nicht ins Deck gemischt.",
 				"Greift deine D. D. Warrior Lady „Wand der Illusionen“ an und aktivierst du ihren Effekt, ist „Wand der Illusionen“ Glied 1 der Kette, weil sein Effekt verpflichtend ist, und D. D. Warrior Lady Glied 2, weil ihr Effekt optional ist. Der Effekt von D. D. Warrior Lady entfernt beide Monster aus dem Spiel, danach verfällt der Effekt von „Wand der Illusionen“, da das angreifende Monster nicht mehr auf dem Spielfeld ist.",
 				"Du musst den Effekt von D. D. Warrior Lady nicht aktivieren, wenn du nicht willst."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · optional"
 			]
 		}
 	},
@@ -8299,7 +8518,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "D.D. Krieger",
 			"x": "Nach der Schadensberechnung, wenn diese Karte gegen ein Monster kämpft: Verbanne das Monster und diese Karte.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -8526,7 +8748,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Ziehe 1 Karte, dann ziehe 1 zusätzliche Karte für jeden offenen „Bokoichi, der Güterwagen“, den du kontrollierst.",
 			"rDe": "<ul><li>Der Effekt von „Dekoichi, die Kampfdampflok“ zählt auch alle „Bokoichi, der Güterwagen“ deines Gegners mit, die du auf deiner Spielfeldseite kontrollierst.</li><li>Die Anzahl der „Bokoichi, der Güterwagen“ auf deiner Spielfeldseite wird bei der Abhandlung des Effekts dieser Karte gezählt. Das bedeutet: Wird sie geflippt und der Gegner kettet „Ring der Zerstörung“ an, um den einzigen „Bokoichi, der Güterwagen“ auf deiner Spielfeldseite zu zerstören, ziehst du nur 1 Karte.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Dekoichi, die Kampfdampflok“ umfasst auch alle „Bokoichi, der Güterwagen“ deines Gegners, die du auf deiner Spielfeldseite kontrollierst.\n●Die Anzahl der „Bokoichi, der Güterwagen“ auf deiner Spielfeldseite wird bei der Abhandlung des Effekts dieser Karte gezählt. Wird sie also geflippt und kettet der Gegner „Ring der Zerstörung“ an, um den einzigen „Bokoichi, der Güterwagen“ auf deiner Spielfeldseite zu zerstören, ziehst du nur 1 Karte."
+			"nrDe": "●Der Effekt von „Dekoichi, die Kampfdampflok“ umfasst auch alle „Bokoichi, der Güterwagen“ deines Gegners, die du auf deiner Spielfeldseite kontrollierst.\n●Die Anzahl der „Bokoichi, der Güterwagen“ auf deiner Spielfeldseite wird bei der Abhandlung des Effekts dieser Karte gezählt. Wird sie also geflippt und kettet der Gegner „Ring der Zerstörung“ an, um den einzigen „Bokoichi, der Güterwagen“ auf deiner Spielfeldseite zu zerstören, ziehst du nur 1 Karte.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -8639,7 +8864,10 @@ window.EDCARDS_DE=[
 			"de": "Des Wilder Kobold",
 			"x": "FLIPP: Wähle 1 Karte in deinem Friedhof; mische das gewählte Ziel ins Deck.",
 			"rDe": "<ul><li>Der Effekt von „Des Wilder Kobold“ wählt eine Karte im Friedhof als Ziel.</li></ul>",
-			"npDe": "① FLIPP: Wähle 1 Karte in deinem Friedhof; mische das gewählte Ziel ins Deck."
+			"npDe": "① FLIPP: Wähle 1 Karte in deinem Friedhof; mische das gewählte Ziel ins Deck.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -8668,7 +8896,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Füge deinem Gegner 400 Schaden für jede Karte in seiner Hand zu.",
 			"rDe": "<ul><li>Du kannst „Pistolenlauf hinter der Tür“ an den Flipp-Effekt von „Des Koala“ anketten.</li></ul>",
 			"npDe": "① FLIPP: Füge deinem Gegner 400 Schaden für jede Karte auf seiner Hand zu.",
-			"nrDe": "●Du kannst „Pistolenlauf hinter der Tür“ an den Flippeffekt von Des Koala ketten.\n● Dieser Effekt wird auch aktiviert, wenn dein Gegner keine Karten auf der Hand hat."
+			"nrDe": "●Du kannst „Pistolenlauf hinter der Tür“ an den Flippeffekt von Des Koala ketten.\n● Dieser Effekt wird auch aktiviert, wenn dein Gegner keine Karten auf der Hand hat.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -8692,7 +8923,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Des Volstgalph",
 			"x": "Falls diese Karte ein Monster deines Gegners durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner 500 Schaden zu. Jedes Mal, wenn eine Normale oder Schnellzauberkarte aufgelöst wird, erhält diese Karte bis zum Ende dieses Spielzugs 200 ATK.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -8755,7 +8989,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Bringe 1 offenes Monster in die verdeckte Verteidigungsposition. Du kannst keine „Wüstentapir“-Karte wählen.",
 			"rDe": "<ul><li>Du kannst mit dem Effekt von „Wüstentapir“ keinen „Wüstentapir“ wählen.</li><li>Hast du „Zerstörungshieb“ und wird „Wüstentapir“ von einem Monster angegriffen, dessen ATK niedriger als die DEF von „Wüstentapir“ ist, und dreht der Effekt von „Wüstentapir“ das angreifende Monster verdeckt, wird der Effekt von „Zerstörungshieb“ angewendet und das angreifende Monster wird zerstört.</li><li>Greift „Mystischer Schakalritter“ oder „Geister-Schakalritter“ an und wird durch „Wüstentapir“ verdeckt gedreht, ist das angreifende Monster nicht mehr offen, wenn „Wüstentapir“ auf den Friedhof gelegt wird (also wenn ihre Effekte aktiviert werden), daher gelten ihre Effekte nicht für „Wüstentapir“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Du kannst mit dem Effekt von „Wüstentapir“ keinen „Wüstentapir“ wählen.\n●Hast du „Zerstörungshieb“ und wird „Wüstentapir“ von einem Monster mit ATK angegriffen, die niedriger sind als (die DEF von) „Wüstentapir“, und dreht der Effekt von „Wüstentapir“ das angreifende Monster verdeckt, wird der Effekt von „Zerstörungshieb“ angewendet und das angreifende Monster zerstört.\n●Greift „Mystischer Schakalritter“ oder „Geister-Schakalritter“ an und wird von „Wüstentapir“ verdeckt gedreht, ist das angreifende Monster nicht mehr offen, wenn „Wüstentapir“ auf den Friedhof gelegt wird (wenn ihre Effekte aktiviert werden), ihre Effekte gelten also nicht für „Wüstentapir“."
+			"nrDe": "●Du kannst mit dem Effekt von „Wüstentapir“ keinen „Wüstentapir“ wählen.\n●Hast du „Zerstörungshieb“ und wird „Wüstentapir“ von einem Monster mit ATK angegriffen, die niedriger sind als (die DEF von) „Wüstentapir“, und dreht der Effekt von „Wüstentapir“ das angreifende Monster verdeckt, wird der Effekt von „Zerstörungshieb“ angewendet und das angreifende Monster zerstört.\n●Greift „Mystischer Schakalritter“ oder „Geister-Schakalritter“ an und wird von „Wüstentapir“ verdeckt gedreht, ist das angreifende Monster nicht mehr offen, wenn „Wüstentapir“ auf den Friedhof gelegt wird (wenn ihre Effekte aktiviert werden), ihre Effekte gelten also nicht für „Wüstentapir“.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -8870,7 +9107,10 @@ window.EDCARDS_DE=[
 			"x": "Während deiner Standby Phase, falls sich diese Karte in deinem Friedhof befindet: Beschwöre sie als Spezialbeschwörung in die offene Angriffsposition auf die Spielfeldseite deines Gegners. Falls diese Karte durch Kampf zerstört wird, verbanne sie, anstatt sie auf den Friedhof zu legen. Falls ein Karteneffekt diese Karte von der Hand oder vom Deck auf den Friedhof legen würde, verbanne sie stattdessen.",
 			"rDe": "<ul><li>Wird „Schicksals-HELD - Departed“ zur Zahlung von Kosten auf den Friedhof gelegt, wird er nicht aus dem Spiel entfernt.</li></ul><ul><li>Der erste Effekt von „Schicksals-HELD - Departed“ ist ein Trigger-Effekt. Er ist nicht optional.</li></ul><ul><li>Der Effekt von „Schicksals-HELD - Departed“ wird nicht aktiviert, solange „Königstiger Wanghu“ offen auf dem Spielfeld ist, da sonst eine Endlosschleife entstünde. Würde die ATK von „Schicksals-HELD - Departed“ bei der Spezialbeschwörung durch den Effekt einer anderen Karte höher als 1400, wird er als Spezialbeschwörung beschworen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird Destiny Hero - Departed als Kosten auf den Friedhof gelegt, wird er nicht aus dem Spiel entfernt.\n●Der erste Effekt von Destiny Hero - Departed ist ein Trigger-Effekt. Er ist nicht optional.\n●Der Effekt von Destiny Hero - Departed wird nicht aktiviert, solange „Königstiger Wanghu“ offen auf dem Spielfeld liegt, da sonst eine Endlosschleife entstünde. Würden die ATK von Destiny Hero - Departed bei der Spezialbeschwörung durch den Effekt einer anderen Karte größer als 1400, wird er als Spezialbeschwörung beschworen."
+			"nrDe": "●Wird Destiny Hero - Departed als Kosten auf den Friedhof gelegt, wird er nicht aus dem Spiel entfernt.\n●Der erste Effekt von Destiny Hero - Departed ist ein Trigger-Effekt. Er ist nicht optional.\n●Der Effekt von Destiny Hero - Departed wird nicht aktiviert, solange „Königstiger Wanghu“ offen auf dem Spielfeld liegt, da sonst eine Endlosschleife entstünde. Würden die ATK von Destiny Hero - Departed bei der Spezialbeschwörung durch den Effekt einer anderen Karte größer als 1400, wird er als Spezialbeschwörung beschworen.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -8934,7 +9174,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte als Normalbeschwörung beschworen wird: Lege 1 Uhrzählmarke auf jeden „Gefängnisuhrturm“. Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 Zauber/Falle wählen, den oder die du kontrollierst; zerstöre das gewählte Ziel.",
 			"rDe": "<ul><li>Der zweite Effekt von „Schicksals-HELD - Dread Servant“ wählt 1 Zauber- oder Fallenkarte, die du kontrollierst, als Ziel.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der zweite Effekt von Destiny Hero - Dread Servant wählt 1 Zauber- oder Fallenkarte, die du kontrollierst, als Ziel."
+			"nrDe": "●Der zweite Effekt von Destiny Hero - Dread Servant wählt 1 Zauber- oder Fallenkarte, die du kontrollierst, als Ziel.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -9034,7 +9277,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, zerstöre alle verdeckten und Nicht-WIND Monster.",
 			"rDe": "<ul><li>Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“."
+			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -9122,7 +9368,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Dharc, der finstere Zauberer",
 			"x": "(Diese Karte wird immer als „Verzaubererin“-Karte behandelt.) \nFLIPP: Übernimm die Kontrolle über 1 FINSTERNIS Monster, das dein Gegner kontrolliert, solange diese Karte offen auf dem Spielfeld liegt.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -9166,7 +9415,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Würfelkrug",
 			"x": "FLIPP: Beide Spieler werfen einen sechsseitigen Würfel. Der Spieler mit dem niedrigeren Ergebnis erhält Schaden in Höhe des Ergebnisses seines Gegners x 500. Wenn der Gewinner allerdings eine 6 gewürfelt hat, erhält der Verlierer 6000 Schaden. Falls beide Ergebnisse gleich sind, würfeln beide Spieler noch einmal.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -9290,7 +9542,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Beide Spieler können jeweils bis zu 3 Monster aus dem Friedhof ihrer Gegner aus dem Spiel entfernen.",
 			"rDe": "<ul><li>Auf dieser Karte sollte „FLIPP: Beide Spieler können bis zu 3 Karten aus dem Friedhof ihres Gegners aus dem Spiel entfernen.“ stehen, nicht „bis zu 3 Monster“.</li><li>Du kannst den Effekt von „Dimensionskrug“ für null bis drei Karten verwenden; selbst wenn dein Gegner weniger als 3 Karten in seinem Friedhof hat, kannst du den Effekt von „Dimensionskrug“ also trotzdem verwenden.</li><li>Ist „Kycoo, Geistzerstörer“ auf dem Spielfeld und wird „Dimensionskrug“ aktiviert, kann der Beherrscher von „Kycoo, Geistzerstörer“ die Karten seines Gegners im Friedhof aus dem Spiel entfernen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Auf dieser Karte sollte stehen: „FLIPP: Beide Spieler können bis zu 3 Karten aus dem Friedhof ihres Gegners aus dem Spiel entfernen.“, nicht bis zu 3 Monster.\n●Du kannst den Effekt von „Dimensionskrug“ für null bis drei Karten verwenden; auch wenn dein Gegner weniger als 3 Karten in seinem Friedhof hat, kannst du den Effekt von „Dimensionskrug“ also verwenden.\n●Liegt „Kycoo, Geistzerstörer“ auf dem Spielfeld und wird „Dimensionskrug“ aktiviert, kann der Beherrscher von „Kycoo, Geistzerstörer“ die Karten seines Gegners im Friedhof aus dem Spiel entfernen."
+			"nrDe": "●Auf dieser Karte sollte stehen: „FLIPP: Beide Spieler können bis zu 3 Karten aus dem Friedhof ihres Gegners aus dem Spiel entfernen.“, nicht bis zu 3 Monster.\n●Du kannst den Effekt von „Dimensionskrug“ für null bis drei Karten verwenden; auch wenn dein Gegner weniger als 3 Karten in seinem Friedhof hat, kannst du den Effekt von „Dimensionskrug“ also verwenden.\n●Liegt „Kycoo, Geistzerstörer“ auf dem Spielfeld und wird „Dimensionskrug“ aktiviert, kann der Beherrscher von „Kycoo, Geistzerstörer“ die Karten seines Gegners im Friedhof aus dem Spiel entfernen.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -9479,7 +9734,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte als Normalbeschwörung beschworen wird, erhält sie, wenn dieser Effekt aufgelöst wird, für jede „Göttlicher Drache - Excelion“-Karte in deinem Friedhof 1 der folgenden Effekte deiner Wahl. Kein Effekt kann mehrfach gewählt werden.\n●Erhöhe die ATK dieser Karte um 1000 Punkte.\n●Falls diese Karte ein Monster deines Gegners als Ergebnis eines Kampfes zerstört, kann sie sofort noch einmal angreifen.\n●Wenn diese Karte ein Monster als Ergebnis eines Kampfes zerstört und auf den Friedhof legt, füge den Life Points deines Gegners Schaden gleich der Höhe der ATK des zerstörten Monsters zu.",
 			"rDe": "<ul><li>Das Wählen von Effekten bei der Beschwörung von „Göttlicher Drache - Excelion“ ist ein Trigger-Effekt. Dein Gegner kann „Verschwinden“ anketten, um 1 „Göttlicher Drache - Excelion“ in deinem Friedhof aus dem Spiel zu entfernen, und du wählst 1 Effekt weniger.</li><li>Wird „Kettenzerstörung“ an den Trigger-Effekt bei der Beschwörung von „Göttlicher Drache - Excelion“ gekettet, wird „Kettenzerstörung“ zuerst abgehandelt, daher liegen alle deine Exemplare von „Göttlicher Drache - Excelion“ im Friedhof, und du wählst eine Anzahl von Effekten entsprechend der neuen Anzahl.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Effekte zu wählen, wenn „Göttlicher Drache - Excelion“ beschworen wird, ist ein Trigger-Effekt. Dein Gegner kann „Verschwinden“ anketten, um 1 „Göttlicher Drache - Excelion“ in deinem Friedhof aus dem Spiel zu entfernen, und du wählst 1 Effekt weniger.\n●Wird „Kettenzerstörung“ an den Trigger-Effekt bei der Beschwörung von „Göttlicher Drache - Excelion“ angekettet, wird „Kettenzerstörung“ zuerst abgehandelt; alle deine Exemplare von „Göttlicher Drache - Excelion“ liegen dann im Friedhof, und du wählst eine Anzahl von Effekten gemäß der neuen Anzahl."
+			"nrDe": "●Effekte zu wählen, wenn „Göttlicher Drache - Excelion“ beschworen wird, ist ein Trigger-Effekt. Dein Gegner kann „Verschwinden“ anketten, um 1 „Göttlicher Drache - Excelion“ in deinem Friedhof aus dem Spiel zu entfernen, und du wählst 1 Effekt weniger.\n●Wird „Kettenzerstörung“ an den Trigger-Effekt bei der Beschwörung von „Göttlicher Drache - Excelion“ angekettet, wird „Kettenzerstörung“ zuerst abgehandelt; alle deine Exemplare von „Göttlicher Drache - Excelion“ liegen dann im Friedhof, und du wählst eine Anzahl von Effekten gemäß der neuen Anzahl.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -9505,7 +9763,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Göttlicher Ritter Ishzark",
 			"x": "Nach der Schadensberechnung, wenn diese Karte ein Monster durch Kampf zerstört: Verbanne das Monster.",
-			"npDe": "① Nach der Schadensberechnung, wenn diese Karte ein Monster durch Kampf zerstört: Verbanne dieses Monster."
+			"npDe": "① Nach der Schadensberechnung, wenn diese Karte ein Monster durch Kampf zerstört: Verbanne dieses Monster.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -9569,7 +9830,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn du ein Monster als Ritualbeschwörung beschwörst, kannst du diese Karte als 1 der für die Ritualbeschwörung benötigten Monster von deinem Friedhof verbannen. Falls das mit dieser Karte als Ritualbeschwörung beschworene Monster ein Monster durch Kampf zerstört, zieht der Beherrscher des Ritualmonsters 1 Karte.",
 			"rDe": "<ul><li>Kopiert „Neo-Weltraum Dark Panther“ Namen und Effekt dieser Karte und wird für eine Ritualbeschwörung verwendet, kannst du nicht ziehen, wenn das Ritualmonster ein Monster im Kampf zerstört.</li><li>Der Effekt zum Ziehen, wenn das Ritualmonster ein Monster im Kampf zerstört, wird auch angewendet, wenn „Kräfte rauben“ aktiv ist.</li><li>Kämpft das mit dieser Karte als einem der Tribute beschworene Ritualmonster gegen ein Monster mit gleicher ATK, kannst du mit diesem Effekt nicht ziehen.</li><li>Selbst wenn du mehr als 1 Exemplar dieser Karte für die Ritualbeschwörung eines Ritualmonsters entfernst, ziehst du jedes Mal, wenn dieses Ritualmonster ein Monster im Kampf zerstört, nur 1 Karte.</li><li>Der Effekt zum Ziehen einer Karte beginnt keine Kette. Er tritt ein, wenn das im Kampf zerstörte Monster auf den Friedhof gelegt wird.</li><li>Wird das mit dieser Karte als Ritualbeschwörung beschworene Ritualmonster verdeckt gedreht, wird der Effekt dieser Karte nicht mehr angewendet.</li><li>Entfernst du diese Karte für die Ritualbeschwörung von „Göttliche Anmut - Nordwemko“ aus dem Spiel, zählt sie für die Anzahl der Karten, die du für den Effekt von „Göttliche Anmut - Nordwemko“ wählen kannst. </li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Kopiert „Neo-Weltraum Dark Panther“ Namen und Effekt dieser Karte und wird für eine Ritualbeschwörung verwendet, kannst du nicht ziehen, wenn das Ritualmonster ein Monster durch Kampf zerstört.\n●Der Effekt, zu ziehen, wenn das Ritualmonster ein Monster durch Kampf zerstört, wird auch angewendet, wenn „Kräfte rauben“ aktiv ist.\n●Kämpft das mit dieser Karte als einem der Tribute beschworene Ritualmonster gegen ein Monster mit gleichen ATK, kannst du mit diesem Effekt nicht ziehen.\n●Auch wenn du mehr als 1 Exemplar dieser Karte für die Ritualbeschwörung eines Ritualmonsters entfernst, ziehst du jedes Mal nur 1 Karte, wenn dieses Ritualmonster ein Monster durch Kampf zerstört.\n●Der Effekt, eine Karte zu ziehen, beginnt keine Kette. Er tritt ein, wenn das durch Kampf zerstörte Monster auf den Friedhof gelegt wird.\n●Wird das mit dieser Karte als Ritualbeschwörung beschworene Ritualmonster verdeckt gedreht, gilt der Effekt dieser Karte nicht mehr.\n●Entfernst du diese Karte für die Ritualbeschwörung von „Göttliche Anmut - Nordwemko“ aus dem Spiel, zählt sie für die Anzahl der Karten, die du für den Effekt von „Göttliche Anmut - Nordwemko“ wählen kannst."
+			"nrDe": "●Kopiert „Neo-Weltraum Dark Panther“ Namen und Effekt dieser Karte und wird für eine Ritualbeschwörung verwendet, kannst du nicht ziehen, wenn das Ritualmonster ein Monster durch Kampf zerstört.\n●Der Effekt, zu ziehen, wenn das Ritualmonster ein Monster durch Kampf zerstört, wird auch angewendet, wenn „Kräfte rauben“ aktiv ist.\n●Kämpft das mit dieser Karte als einem der Tribute beschworene Ritualmonster gegen ein Monster mit gleichen ATK, kannst du mit diesem Effekt nicht ziehen.\n●Auch wenn du mehr als 1 Exemplar dieser Karte für die Ritualbeschwörung eines Ritualmonsters entfernst, ziehst du jedes Mal nur 1 Karte, wenn dieses Ritualmonster ein Monster durch Kampf zerstört.\n●Der Effekt, eine Karte zu ziehen, beginnt keine Kette. Er tritt ein, wenn das durch Kampf zerstörte Monster auf den Friedhof gelegt wird.\n●Wird das mit dieser Karte als Ritualbeschwörung beschworene Ritualmonster verdeckt gedreht, gilt der Effekt dieser Karte nicht mehr.\n●Entfernst du diese Karte für die Ritualbeschwörung von „Göttliche Anmut - Nordwemko“ aus dem Spiel, zählt sie für die Anzahl der Karten, die du für den Effekt von „Göttliche Anmut - Nordwemko“ wählen kannst.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -9628,7 +9892,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du 800 Life Points zahlen, um deiner Hand 1 Monster vom Typ Psi von deinem Deck hinzuzufügen.",
 			"rDe": "<ul><li>800 Life Points zu zahlen sind Kosten.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●800 Lebenspunkte zu zahlen sind Kosten."
+			"nrDe": "●800 Lebenspunkte zu zahlen sind Kosten.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -9691,7 +9958,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Don Zaloog",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt: Du kannst 1 dieser Effekte aktivieren;\n●Wirf 1 zufällige Karte von seiner Hand ab.\n●Lege die obersten 2 Karten seines Decks auf den Friedhof.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -9699,7 +9969,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Planierraupe des Untergangs",
 			"x": "Kann nicht als Normalbeschwörung beschworen oder gesetzt werden. Muss als Spezialbeschwörung (von deiner Hand) beschworen werden, indem du 2 Monster vom Typ Insekt von deinem Friedhof verbannst, und kann nicht auf andere Art als Spezialbeschwörung beschworen werden. Wenn diese Karte deinem Gegner Kampfschaden zufügt: Lege die oberste Karte seines Decks auf den Friedhof.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -9909,7 +10182,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Drachenmanipulator",
 			"x": "FLIPP: Übernimm die Kontrolle über 1 Monster vom Typ Drache auf der Spielfeldseite deines Gegners bis zur End Phase dieses Spielzugs.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -9925,7 +10201,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Drachenpfeifer",
 			"x": "FLIPP: Zerstört alle „Drachenfanggefäß“-Karten auf dem Spielfeld. Falls du welche zerstörst, bringe alle offenen Monster vom Typ Drache in die Angriffsposition.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -10094,7 +10373,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Bohrkäfer",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt, kannst du 1 „Parasiten-Parazid“-Karte aus deinem Deck wählen, dein Deck mischen und „Parasiten-Parazid“ oben auf dein Deck legen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -10140,7 +10422,10 @@ window.EDCARDS_DE=[
 			"x": "Vor der Schadensberechnung, falls diese Karte ein Monster in Verteidigungsposition angreift: Zerstöre das Monster.",
 			"rDe": "<ul><li>„Drillroid“ kann mit seinem Effekt offene und verdeckte Monster in Verteidigungsposition zerstören, die er angreift.</li><li>Beachte, dass auf „Drillroid“ nicht „ohne das Monster offen zu drehen“ steht. Der Effekt von „Drillroid“ wird angewendet, nachdem das Monster offen gedreht wurde, aber vor der Schadensberechnung. War das Monster in Verteidigungsposition verdeckt und hat einen Flipp-Effekt, wird der Flipp-Effekt normal aktiviert und abgehandelt.</li><li>Der Effekt von „Drillroid“ ist ein Trigger-Effekt, an den gekettet werden kann.</li><li>Greift „Drillroid“ einen offenen „Sasuke-Samurai #4“ an, wird zuerst der Münzwurf für „Sasuke-Samurai #4“ zu Beginn des Damage Step durchgeführt. Zerstört „Sasuke-Samurai #4“ „Drillroid“ mit seinem Effekt, wird der Effekt von „Drillroid“ nicht angewendet. (War „Sasuke-Samurai #4“ verdeckt, verpasst du die Gelegenheit, seinen Effekt zu verwenden.)</li><li>Greift „Drillroid“ „Traumkobold“ an, sind beides zwingende Trigger-Effekte mit demselben Timing, daher bilden sie eine Kette mit „Traumkobold“ als Kettenglied 2. „Traumkobold“ wird zuerst abgehandelt und lässt gemäß ihrem Effekt die Schadensberechnung sofort stattfinden. Da der Effekt von „Drillroid“ nur ohne Schadensberechnung stattfindet, verpufft der Effekt von „Drillroid“.</li><li>Greift „Drillroid“ eine „D.D. Kriegerin“ in Verteidigungsposition an, wird der Effekt von „D.D. Kriegerin“ nicht aktiviert, da sie bereits durch den Effekt von „Drillroid“ zerstört wurde, wenn ihr Effekt normalerweise aktiviert würde.</li><li>Greift „Drillroid“ ein verdecktes Monster in Verteidigungsposition an, während „Letzte Angriffsbefehle“ aktiv ist, wird das Monster nicht zerstört, da es offen gedreht wird und sofort in die Angriffsposition wechselt.</li><li>„Alptraum-Pinguin“ aktiviert seinen Effekt, wenn er verdeckt von „Drillroid“ angegriffen wird. (Genau wie ein Flipp-Effekt.)</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●„Drillroid“ kann mit seinem Effekt offene und verdeckte Monster in Verteidigungsposition zerstören, die er angreift.\n●Beachte, dass bei „Drillroid“ nicht „ohne das Monster offen zu drehen“ steht. Der Effekt von „Drillroid“ wird angewendet, nachdem das Monster offen gedreht wurde, aber vor der Schadensberechnung. War das Monster in Verteidigungsposition verdeckt und hat einen Flippeffekt, wird der Flippeffekt normal aktiviert und abgehandelt.\n●Der Effekt von „Drillroid“ ist ein Trigger-Effekt, an den angekettet werden kann.\n●Greift „Drillroid“ einen offenen „Sasuke-Samurai #4“ an, wirf zuerst zu Beginn des Damage Steps die Münze für „Sasuke-Samurai #4“. Zerstört „Sasuke-Samurai #4“ „Drillroid“ mit seinem Effekt, wird der Effekt von „Drillroid“ nicht angewendet. (War „Sasuke-Samurai #4“ verdeckt, verpasst du die Gelegenheit, seinen Effekt zu verwenden.)\n●Greift „Drillroid“ „Traumkobold“ an, sind beides verpflichtende Trigger-Effekte mit demselben Timing; sie bilden also eine Kette mit „Traumkobold“ als Glied 2. „Traumkobold“ wird zuerst abgehandelt und lässt gemäß ihrem Effekt sofort die Schadensberechnung stattfinden. Da der Effekt von „Drillroid“ nur ohne Schadensberechnung stattfindet, verpufft der Effekt von „Drillroid“.\n●Greift „Drillroid“ eine „D.D. Kriegerin“ in Verteidigungsposition an, wird der Effekt von „D.D. Kriegerin“ nicht aktiviert, da sie bereits durch den Effekt von „Drillroid“ zerstört wurde, wenn ihr Effekt normalerweise aktiviert würde.\n●Greift „Drillroid“ ein verdecktes Monster in Verteidigungsposition an, während „Letzte Angriffsbefehle“ aktiv ist, wird das Monster nicht zerstört, da es offen gedreht wird und sofort in Angriffsposition wechselt.\n●„Alptraum-Pinguin“ aktiviert seinen Effekt, wenn er verdeckt von „Drillroid“ angegriffen wird. (Genau wie ein Flippeffekt.)"
+			"nrDe": "●„Drillroid“ kann mit seinem Effekt offene und verdeckte Monster in Verteidigungsposition zerstören, die er angreift.\n●Beachte, dass bei „Drillroid“ nicht „ohne das Monster offen zu drehen“ steht. Der Effekt von „Drillroid“ wird angewendet, nachdem das Monster offen gedreht wurde, aber vor der Schadensberechnung. War das Monster in Verteidigungsposition verdeckt und hat einen Flippeffekt, wird der Flippeffekt normal aktiviert und abgehandelt.\n●Der Effekt von „Drillroid“ ist ein Trigger-Effekt, an den angekettet werden kann.\n●Greift „Drillroid“ einen offenen „Sasuke-Samurai #4“ an, wirf zuerst zu Beginn des Damage Steps die Münze für „Sasuke-Samurai #4“. Zerstört „Sasuke-Samurai #4“ „Drillroid“ mit seinem Effekt, wird der Effekt von „Drillroid“ nicht angewendet. (War „Sasuke-Samurai #4“ verdeckt, verpasst du die Gelegenheit, seinen Effekt zu verwenden.)\n●Greift „Drillroid“ „Traumkobold“ an, sind beides verpflichtende Trigger-Effekte mit demselben Timing; sie bilden also eine Kette mit „Traumkobold“ als Glied 2. „Traumkobold“ wird zuerst abgehandelt und lässt gemäß ihrem Effekt sofort die Schadensberechnung stattfinden. Da der Effekt von „Drillroid“ nur ohne Schadensberechnung stattfindet, verpufft der Effekt von „Drillroid“.\n●Greift „Drillroid“ eine „D.D. Kriegerin“ in Verteidigungsposition an, wird der Effekt von „D.D. Kriegerin“ nicht aktiviert, da sie bereits durch den Effekt von „Drillroid“ zerstört wurde, wenn ihr Effekt normalerweise aktiviert würde.\n●Greift „Drillroid“ ein verdecktes Monster in Verteidigungsposition an, während „Letzte Angriffsbefehle“ aktiv ist, wird das Monster nicht zerstört, da es offen gedreht wird und sofort in Angriffsposition wechselt.\n●„Alptraum-Pinguin“ aktiviert seinen Effekt, wenn er verdeckt von „Drillroid“ angegriffen wird. (Genau wie ein Flippeffekt.)",
+			"dsDe": [
+				"Teilschritt 3 (Vor der Schadensberechnung) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -10176,7 +10461,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 Monster der Stufe 4 in deinem Friedhof; füge das gewählte Ziel deiner Hand hinzu.",
 			"rDe": "<ul><li>Der Effekt von „DUCKER Mobile Kanone“ wählt 1 Monster der Stufe 4 in deinem Friedhof als Ziel.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „DUCKER Mobile Kanone“ wählt 1 Monster der Stufe 4 in deinem Friedhof als Ziel."
+			"nrDe": "●Der Effekt von „DUCKER Mobile Kanone“ wählt 1 Monster der Stufe 4 in deinem Friedhof als Ziel.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -10186,7 +10474,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Dein Gegner wählt 1 Monster, das er kontrolliert. Tausche die Kontrolle über das gewählte Monster und diese Karte.",
 			"rDe": "<ul><li>Wird „Dummy-Golem“ angegriffen, geflippt und durch die Schadensberechnung zerstört, wird sein Effekt nicht angewendet, da er zerstört wurde. Die Kontrolle wechselt also nicht.</li><li>Wird ein Effekt wie „Ring der Zerstörung“ an den Flipp-Effekt von „Dummy-Golem“ gekettet und zerstört „Dummy-Golem“, verpufft der Effekt von „Dummy-Golem“.</li><li>Hat der Gegner nur ein Monster, und zwar „Immertreuer Goblin“ oder „Mataza, der Zapper“, und du aktivierst den Flipp-Effekt von „Dummy-Golem“, wird der Effekt aktiviert und es kann daran gekettet werden, sein Effekt verpufft jedoch, da die Kontrolle über „Immertreuer Goblin“ nicht wechseln kann.</li><li>Hat der Gegner „Immertreuer Goblin“ und „Elfenzwillinge“ auf dem Spielfeld und du aktivierst den Flipp-Effekt von „Dummy-Golem“, kann der Gegner „Immertreuer Goblin“ nicht wählen. Er muss „Elfenzwillinge“ wählen.</li><li>Wechselt die Kontrolle über Monster mit „Dummy-Golem“, bleibt sie gewechselt, solange die Karten auf dem Spielfeld bleiben. (Wie bei „Kreaturentausch“.)</li><li>Der Effekt von „Dummy-Golem“ wird NICHT abgehandelt, wenn eines der folgenden zutrifft: (1) „Dummy-Golem“ ist bei der Abhandlung des Effekts nicht auf dem Spielfeld; (2) „Dummy-Golem“ wurde vor der Abhandlung des Effekts zerstört, z. B. durch die Schadensberechnung; (3) bei der Abhandlung des Effekts gibt es kein Monster des Gegners, z. B. weil es mit „Zwangsevakuierungsgerät“ auf die Hand zurückgegeben wurde.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird „Dummy-Golem“ angegriffen, geflippt und durch die Schadensberechnung zerstört, wird sein Effekt nicht angewendet, da er zerstört ist. Die Kontrolle wechselt also nicht.\n●Wird ein Effekt wie „Ring der Zerstörung“ an den Flippeffekt von „Dummy-Golem“ angekettet und zerstört „Dummy-Golem“, verpufft der Effekt von „Dummy-Golem“.\n●Hat der Gegner nur ein Monster und ist es „Immertreuer Goblin“ oder „Mataza, der Zapper“, und aktivierst du den Flippeffekt von „Dummy-Golem“, wird der Effekt aktiviert und es kann daran angekettet werden; sein Effekt verpufft aber, da die Kontrolle über „Immertreuer Goblin“ nicht wechseln kann.\n●Hat der Gegner „Immertreuer Goblin“ und „Elfenzwillinge“ auf dem Spielfeld und aktivierst du den Flippeffekt von „Dummy-Golem“, kann der Gegner „Immertreuer Goblin“ nicht wählen. Er muss „Elfenzwillinge“ wählen.\n●Wechselt mit „Dummy-Golem“ die Kontrolle über Monster, bleibt sie gewechselt, solange die Karten auf dem Spielfeld bleiben. (Wie bei „Kreaturentausch“.)\n●Der Effekt von „Dummy-Golem“ wird nicht abgehandelt, wenn eines der folgenden zutrifft: „Dummy-Golem“ liegt bei der Abhandlung nicht auf dem Spielfeld; „Dummy-Golem“ wurde vor der Abhandlung zerstört, etwa durch die Schadensberechnung; bei der Abhandlung gibt es kein Monster des Gegners, etwa weil es mit „Zwangsevakuierungsgerät“ auf die Hand zurückgebracht wurde."
+			"nrDe": "●Wird „Dummy-Golem“ angegriffen, geflippt und durch die Schadensberechnung zerstört, wird sein Effekt nicht angewendet, da er zerstört ist. Die Kontrolle wechselt also nicht.\n●Wird ein Effekt wie „Ring der Zerstörung“ an den Flippeffekt von „Dummy-Golem“ angekettet und zerstört „Dummy-Golem“, verpufft der Effekt von „Dummy-Golem“.\n●Hat der Gegner nur ein Monster und ist es „Immertreuer Goblin“ oder „Mataza, der Zapper“, und aktivierst du den Flippeffekt von „Dummy-Golem“, wird der Effekt aktiviert und es kann daran angekettet werden; sein Effekt verpufft aber, da die Kontrolle über „Immertreuer Goblin“ nicht wechseln kann.\n●Hat der Gegner „Immertreuer Goblin“ und „Elfenzwillinge“ auf dem Spielfeld und aktivierst du den Flippeffekt von „Dummy-Golem“, kann der Gegner „Immertreuer Goblin“ nicht wählen. Er muss „Elfenzwillinge“ wählen.\n●Wechselt mit „Dummy-Golem“ die Kontrolle über Monster, bleibt sie gewechselt, solange die Karten auf dem Spielfeld bleiben. (Wie bei „Kreaturentausch“.)\n●Der Effekt von „Dummy-Golem“ wird nicht abgehandelt, wenn eines der folgenden zutrifft: „Dummy-Golem“ liegt bei der Abhandlung nicht auf dem Spielfeld; „Dummy-Golem“ wurde vor der Abhandlung zerstört, etwa durch die Schadensberechnung; bei der Abhandlung gibt es kein Monster des Gegners, etwa weil es mit „Zwangsevakuierungsgerät“ auf die Hand zurückgebracht wurde.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -10212,7 +10503,10 @@ window.EDCARDS_DE=[
 			"x": "Der Name dieser Karte wird zu „Des Frosch“, solange sie auf dem Spielfeld liegt. Monster, die dein Gegner kontrolliert, können keine Monster als Angriffziel wählen, außer diesem. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird: Du kannst deiner Hand 1 „Frosch“-Monster von deinem Deck oder Friedhof hinzufügen, außer „Täuschungsfrosch“.",
 			"rDe": "<ul><li>Der (1)-Dauereffekt bewirkt, dass „Täuschungsfrosch“ für den Effekt von „Des Quaken“ mitgezählt wird.</li><li>Der (2)-Dauereffekt gilt, solange er offen auf dem Spielfeld ist. Er kann durch „Kräfte rauben“ annulliert werden.<ul><li>Sind 2 oder mehr Exemplare von „Täuschungsfrosch“ offen auf deinem Spielfeld, kann dein Gegner deine Monster nicht angreifen, aber weiterhin direkt angreifen (mit „Bohrkrieger“).</li></ul></li><li>Der (3) optionale Trigger-Effekt wird im Friedhof aktiviert &amp; abgehandelt.<ul><li>Dieser Effekt wählt keine Karte im Friedhof als Ziel. Er wird nicht durch „Tal der Toten“ annulliert.</li><li>Dieser „<em>Wenn … kannst du</em> …“-Effekt kann das Timing verpassen.</li><li>Dieser Effekt wird NICHT aktiviert, wenn „Täuschungsfrosch“ als Kosten oder für eine Tributbeschwörung als Tribut angeboten wurde.</li><li>Dieser Effekt wird NICHT aktiviert, wenn „Täuschungsfrosch“ als Fusions- oder Synchromaterial verwendet wurde.</li><li>Dieser Effekt wird NICHT aktiviert, wenn „Täuschungsfrosch“ als Kettenglied 2 oder höher auf den Friedhof gelegt wurde.</li><li>Dieser Effekt WIRD aktiviert, wenn „Täuschungsfrosch“ im Kampf zerstört und auf den Friedhof gelegt wird.</li><li>Dieser Effekt WIRD aktiviert, wenn „Täuschungsfrosch“ als letzter Teil von Kettenglied 1 auf den Friedhof gelegt wird.</li></ul></li></ul>",
 			"npDe": "① Der Name dieser Karte wird zu „Des Frosch“, solange sie offen auf dem Spielfeld liegt.\n② Die Monster deines Gegners können keine Monster außer diesem als Angriffsziel wählen.\n③ Wird sie vom Spielfeld auf den Friedhof gelegt: Du kannst 1 „Frosch“-Monster von deinem Deck/aus deinem Friedhof auf deine Hand nehmen, außer „Täuschungsfrosch“.",
-			"nrDe": "● Kontrollierst du 2 oder mehr „Täuschungsfrosch“, kann dein Gegner keine Monster angreifen (das hindert ihn aber nicht daran, mit Karten wie „Bohrkrieger“ direkt anzugreifen).\n● Wird diese Karte für den Effekt von „Ersatzkröte“ als Tribut angeboten, verpasst sie ihr Timing.\nMehr über das Timing kannst du hier lesen:\nhttps://edisonformat.net/rules/compendium/missing-the-timing"
+			"nrDe": "● Kontrollierst du 2 oder mehr „Täuschungsfrosch“, kann dein Gegner keine Monster angreifen (das hindert ihn aber nicht daran, mit Karten wie „Bohrkrieger“ direkt anzugreifen).\n● Wird diese Karte für den Effekt von „Ersatzkröte“ als Tribut angeboten, verpasst sie ihr Timing.\nMehr über das Timing kannst du hier lesen:\nhttps://edisonformat.net/rules/compendium/missing-the-timing",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf oder durch einen Effekt zerstört wird"
+			]
 		}
 	},
 	{
@@ -10296,7 +10590,10 @@ window.EDCARDS_DE=[
 			"x": "Es kann nur 1 „Erdgebundener Unsterblicher“-Monster auf dem Spielfeld liegen. Falls kein offener Spielfeldzauber auf dem Spielfeld liegt, zerstöre diese Karte. Monster deines Gegners können diese Karte nicht als Angriffsziel wählen. Diese Karte kann direkt angreifen. Falls diese Karte ein Monster eines Gegners durch Kampf zerstört: Füge deinem Gegner Schaden in Höhe der Grund-ATK des zerstörten Monsters zu.",
 			"rDe": "<ul><li>Kontrollierst du ein „Erdgebundener Unsterblicher“-Monster und keine anderen Monster, kann dein Gegner dich nicht angreifen, da er das „Erdgebundener Unsterblicher“-Monster nicht als Angriffsziel wählen kann. (Ausnahme: Er kann mit Monstern angreifen, die direkt angreifen können, wie „Submarineroid“.)</li><li>Ist das einzige „Erdgebundener Unsterblicher“-Monster auf dem Spielfeld eine Ausrüstungszauberkarte, wird es nicht als Monster behandelt, daher kannst du ein „Erdgebundener Unsterblicher“-Monster beschwören.</li><li>Ersetzt du die Spielfeldzauberkarte deines Gegners, indem du eine eigene aktivierst, liegt durchgehend eine offene Spielfeldzauberkarte auf dem Spielfeld, daher würde kein „Erdgebundener Unsterblicher“-Monster auf dem Spielfeld zerstört.<ul><li>Aktivierst du eine neue Spielfeldzauberkarte und ersetzt damit deine eigene Spielfeldzauberkarte, entsteht eine Lücke, in der keine Spielfeldzauberkarte auf dem Spielfeld liegt, daher würde jedes „Erdgebundener Unsterblicher“-Monster zerstört.</li></ul></li><li>Beschwörst du ein „Erdgebundener Unsterblicher“-Monster als Spezialbeschwörung, indem du „Ruf der Gejagten“ oder „Auferstehung der Unsterblichen“ an die Aktivierung einer Spielfeldzauberkarte kettest, bleibt es unzerstört auf dem Spielfeld, obwohl die Spielfeldzauberkarte noch nicht abgehandelt wurde, wenn es als Kettenglied 2 als Spezialbeschwörung beschworen wird.</li><li>Der Effekt von „Erdgebundener Unsterblicher Ccapac Apu“, der dem Gegner Schaden zufügt, wird am Ende des Damage Step aktiviert, nachdem das zerstörte Monster auf den Friedhof gelegt wurde. Der Schaden richtet sich also nach der ATK im Friedhof (der Original-ATK des Monsters).</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Kontrollierst du einen Erdgebundenen Unsterblichen und keine anderen Monster, kann dein Gegner dich nicht angreifen, da er den Erdgebundenen Unsterblichen nicht als Angriffsziel wählen kann. (Ausnahme: Er kann mit Monstern angreifen, die direkt angreifen können, wie „Submarineroid“.)\n●Ist der einzige Erdgebundene Unsterbliche auf dem Spielfeld eine Ausrüstungszauberkarte, wird er nicht als Monster behandelt, du kannst also einen Erdgebundenen Unsterblichen beschwören.\n●Ersetzt du die Spielfeldzauberkarte deines Gegners, indem du eine eigene aktivierst, liegt fortlaufend eine offene Spielfeldzauberkarte auf dem Spielfeld, Erdgebundene Unsterbliche auf dem Spielfeld werden also nicht zerstört.\n●Aktivierst du eine neue Spielfeldzauberkarte, die deine eigene Spielfeldzauberkarte ersetzt, gibt es eine Lücke, in der keine Spielfeldzauberkarte auf dem Spielfeld liegt, Erdgebundene Unsterbliche würden also zerstört.\n●Beschwörst du einen Erdgebundenen Unsterblichen als Spezialbeschwörung, indem du „Ruf der Gejagten“ oder „Auferstehung der Unsterblichen“ an die Aktivierung einer Spielfeldzauberkarte kettest, bleibt der Erdgebundene Unsterbliche unzerstört auf dem Spielfeld, obwohl die Spielfeldzauberkarte noch nicht abgehandelt wurde, wenn er als Glied 2 beschworen wird.\n●Der Effekt von „Erdgebundener Unsterblicher Ccapac Apu“, der dem Gegner Schaden zufügt, wird am Ende des Damage Steps aktiviert, nachdem das zerstörte Monster auf den Friedhof gelegt wurde. Der Schaden basiert also auf den ATK im Friedhof (den Original-ATK des Monsters)."
+			"nrDe": "●Kontrollierst du einen Erdgebundenen Unsterblichen und keine anderen Monster, kann dein Gegner dich nicht angreifen, da er den Erdgebundenen Unsterblichen nicht als Angriffsziel wählen kann. (Ausnahme: Er kann mit Monstern angreifen, die direkt angreifen können, wie „Submarineroid“.)\n●Ist der einzige Erdgebundene Unsterbliche auf dem Spielfeld eine Ausrüstungszauberkarte, wird er nicht als Monster behandelt, du kannst also einen Erdgebundenen Unsterblichen beschwören.\n●Ersetzt du die Spielfeldzauberkarte deines Gegners, indem du eine eigene aktivierst, liegt fortlaufend eine offene Spielfeldzauberkarte auf dem Spielfeld, Erdgebundene Unsterbliche auf dem Spielfeld werden also nicht zerstört.\n●Aktivierst du eine neue Spielfeldzauberkarte, die deine eigene Spielfeldzauberkarte ersetzt, gibt es eine Lücke, in der keine Spielfeldzauberkarte auf dem Spielfeld liegt, Erdgebundene Unsterbliche würden also zerstört.\n●Beschwörst du einen Erdgebundenen Unsterblichen als Spezialbeschwörung, indem du „Ruf der Gejagten“ oder „Auferstehung der Unsterblichen“ an die Aktivierung einer Spielfeldzauberkarte kettest, bleibt der Erdgebundene Unsterbliche unzerstört auf dem Spielfeld, obwohl die Spielfeldzauberkarte noch nicht abgehandelt wurde, wenn er als Glied 2 beschworen wird.\n●Der Effekt von „Erdgebundener Unsterblicher Ccapac Apu“, der dem Gegner Schaden zufügt, wird am Ende des Damage Steps aktiviert, nachdem das zerstörte Monster auf den Friedhof gelegt wurde. Der Schaden basiert also auf den ATK im Friedhof (den Original-ATK des Monsters).",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -10485,6 +10782,9 @@ window.EDCARDS_DE=[
 				"Greift „Ehren, Lichtverpflichteter Mönch“ eine „D.D. Kriegerin“ in Verteidigungsposition an, wird der Effekt von „D.D. Kriegerin“ nicht aktiviert, weil sie durch den Effekt von „Ehren, Lichtverpflichteter Mönch“ ins Deck ihres Besitzers zurückgeschickt wurde, bevor ihr Effekt normalerweise aktiviert würde.",
 				"Greift „Ehren, Lichtverpflichteter Mönch“ ein verdecktes Monster in Verteidigungsposition an, während „Letzte Angriffsbefehle“ aktiv ist, wird das Monster nicht ins Deck seines Besitzers zurückgeschickt, weil es aufgedeckt wird und sofort in Angriffsposition wechselt.",
 				"„Alptraum-Pinguin“ aktiviert seinen Effekt, wenn er verdeckt von „Ehren, Lichtverpflichteter Mönch“ angegriffen wird. (Genau wie ein Flippeffekt.)"
+			],
+			"dsDe": [
+				"Teilschritt 3 (Vor der Schadensberechnung) · verpflichtend · als angreifendes Monster"
 			]
 		}
 	},
@@ -10623,7 +10923,10 @@ window.EDCARDS_DE=[
 			"x": "1 „HELD“-Monster + 1 WASSER Monster\nMuss als Fusionsbeschwörung beschworen werden. Erhält 500 ATK für jedes WASSER Monster auf dem Spielfeld, außer „Elementar-HELD Absoluter Nullpunkt“. Falls diese Karte das Spielfeld verlässt: Zerstöre alle Monster, die dein Gegner kontrolliert.",
 			"rDe": "<ul><li>Das Fusionsmaterial kann nicht „Heldenkind“ enthalten, da es weder ein HELD-Monster noch ein WASSER-Monster ist.</li><li>Die (C)-Bedingung schränkt ein, wie diese Karte als Spezialbeschwörung beschworen werden kann.<ul><li>Diese Karte kann NICHT aus dem Friedhof / aus dem Spiel entfernt als Spezialbeschwörung beschworen werden.</li><li>Diese Karte kann NICHT durch „<a href=\"https://yugipedia.com/wiki/Summoner_of_Illusions\" rel=\"noopener\" target=\"_blank\">Bote der Illusionen</a>“ aus dem Extra Deck als Spezialbeschwörung beschworen werden.</li></ul></li><li>Der (1)-Dauereffekt wird nicht aktiviert.<ul><li>Dieser Effekt gilt nicht, wenn dein anderes WASSER-Monster „Elementar-HELD Absoluter Nullpunkt“ heißt.</li></ul></li><li>Der (2) zwingende Trigger-Effekt wird vom Besitzer von „Elementar-HELD Absoluter Nullpunkt“ aktiviert.<ul><li>WIRD AKTIVIERT, WENN: diese offene Karte das Spielfeld verlässt (auch unter der Kontrolle deines Gegners), selbst wenn sie ins Extra Deck zurückgelegt wurde.</li><li>WIRD NICHT AKTIVIERT, WENN: diese verdeckte Karte das Spielfeld verlässt [<a href=\"https://www.pojo.biz/board/showpost.php?p=16793215&amp;postcount=8\" rel=\"noopener\" target=\"_blank\">1</a>, <a href=\"https://www.pojo.biz/board/showpost.php?p=17349868&amp;postcount=8\" rel=\"noopener\" target=\"_blank\">2</a>, <a href=\"https://www.pojo.biz/board/showpost.php?p=19072708&amp;postcount=12\" rel=\"noopener\" target=\"_blank\">3</a>].</li></ul></li><li>GEGEN „Straße zum Sternenlicht“:<ul><li>Wurde der Effekt von Absoluter Nullpunkt im Friedhof / verbannt aktiviert, kann „Straße zum Sternenlicht“ seinen Effekt annullieren, ihn aber nicht zerstören. Daher kann „Sternenstaubdrache“ nicht als Spezialbeschwörung beschworen werden.</li><li>Wurde der Effekt von Absoluter Nullpunkt im Extra Deck aktiviert, kann „Straße zum Sternenlicht“ seinen Effekt annullieren und ihn zerstören (auf den Friedhof legen), und „Sternenstaubdrache“ kann als Spezialbeschwörung beschworen werden.</li></ul></li><li>GEGEN „De-Fusion“:<ul><li>Hat „Elementar-HELD Prisma“ mit seinem Effekt seinen Namen in „Elementar-HELD Neos“ geändert und wurde zusammen mit einem WASSER-Monster zur Fusionsbeschwörung von Absoluter Nullpunkt verwendet, kannst du denselben „Elementar-HELD Prisma“ trotzdem als Spezialbeschwörung beschwören, wenn „De-Fusion“ abgehandelt wird und Elementar-HELD Absoluter Nullpunkt ins Extra Deck zurücklegt, obwohl er zum Zeitpunkt der Fusionsbeschwörung als „Elementar-HELD Neos“ behandelt wurde.</li></ul></li></ul>",
 			"npDe": "1 „HELD“-Monster + 1 WASSER-Monster\nⓈ Muss als Fusionsbeschwörung beschworen werden.\n① Erhält 500 ATK für jedes WASSER-Monster auf dem Spielfeld (außer „Elementar-HELD Absoluter Nullpunkt“).\n② Verlässt diese Karte das Spielfeld:\nZerstöre alle Monster, die dein Gegner kontrolliert.",
-			"nrDe": "● Der Effekt ② wird auch ausgelöst, wenn sie ins Extra Deck zurückgelegt oder verbannt wird.\n● „Straße zum Sternenlicht“ kann an den Effekt ② angekettet werden, solange du mindestens 2 Monster kontrollierst.\n(Stardust wird jedoch nur beschworen, wenn dieser Effekt aktiviert wird, während sie im Extra Deck ist.)\n● Der Effekt ② wird nicht ausgelöst, wenn sie beim Verlassen des Spielfelds verdeckt war.\n(Wurde sie verdeckt angegriffen, wird sie offen gedreht und der Effekt wird bei Zerstörung durch Kampf aktiviert.)\n● Wird diese Karte für die Tributbeschwörung eines Monsters mit Trigger-Effekt (also eines beliebigen Monarchen) als Tribut angeboten, muss der Effekt ② Glied 1 sein."
+			"nrDe": "● Der Effekt ② wird auch ausgelöst, wenn sie ins Extra Deck zurückgelegt oder verbannt wird.\n● „Straße zum Sternenlicht“ kann an den Effekt ② angekettet werden, solange du mindestens 2 Monster kontrollierst.\n(Stardust wird jedoch nur beschworen, wenn dieser Effekt aktiviert wird, während sie im Extra Deck ist.)\n● Der Effekt ② wird nicht ausgelöst, wenn sie beim Verlassen des Spielfelds verdeckt war.\n(Wurde sie verdeckt angegriffen, wird sie offen gedreht und der Effekt wird bei Zerstörung durch Kampf aktiviert.)\n● Wird diese Karte für die Tributbeschwörung eines Monsters mit Trigger-Effekt (also eines beliebigen Monarchen) als Tribut angeboten, muss der Effekt ② Glied 1 sein.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf oder durch einen Effekt zerstört wird"
+			]
 		}
 	},
 	{
@@ -10756,7 +11059,10 @@ window.EDCARDS_DE=[
 			"x": "„Elementar-HELD Avian“ + „Elementar-HELD Burstinatrix“\nMuss als Fusionsbeschwörung beschworen werden. Wenn diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner Schaden in Höhe der ATK des zerstörten Monsters im Friedhof zu.",
 			"rDe": "<ul><li>Der durch den Effekt von „Elementar-HELD Flammenflügelmann“ zugefügte Schaden richtet sich nach der ATK des zerstörten Monsters im Friedhof. Es ist also die Original-ATK des Monsters.</li><li>Der Effekt von „Elementar-HELD Flammenflügelmann“ wird aktiviert, wenn das von ihm im Kampf zerstörte Monster auf den Friedhof gelegt wird. Du kannst an diesen Effekt anketten.</li><li>Zerstört dein „Elementar-HELD Flammenflügelmann“ dein Monster, das dein Gegner kontrolliert hat, wird der Effekt trotzdem aktiviert und du fügst den Life Points deines Gegners den Effektschaden zu.</li><li>Zerstört dein „Elementar-HELD Flammenflügelmann“ einen „Fusilier-Drache, die Doppelmodus-Bestie“, der ohne Tribut beschworen wurde, füge den Life Points deines Gegners 2800 Schaden zu.</li></ul>",
 			"npDe": "Ⓒ Muss als Fusionsbeschwörung beschworen werden.\n① Zerstört diese Karte ein Monster durch Kampf und legt es auf den Friedhof: Füge deinem Gegner Schaden in Höhe der Original-ATK des zerstörten Monsters zu (auch wenn es nicht mehr im Friedhof ist).",
-			"nrDe": "●Der durch den Effekt von „Elementar-HELD Flammenflügelmann“ zugefügte Schaden basiert auf den ATK des zerstörten Monsters im Friedhof. Es sind also die Original-ATK des Monsters.\n●Der Effekt von „Elementar-HELD Flammenflügelmann“ wird aktiviert, wenn das von ihm im Kampf zerstörte Monster auf den Friedhof gelegt wird. An diesen Effekt kann angekettet werden.\n●Zerstört dein „Elementar-HELD Flammenflügelmann“ dein eigenes Monster, das dein Gegner kontrollierte, wird der Effekt trotzdem aktiviert und du fügst den Lebenspunkten deines Gegners den Effektschaden zu.\n●Zerstört dein „Elementar-HELD Flammenflügelmann“ einen „Fusilier-Drache, die Doppelmodus-Bestie“, der ohne Tribut beschworen wurde, füge den Lebenspunkten deines Gegners 2800 Schaden zu."
+			"nrDe": "●Der durch den Effekt von „Elementar-HELD Flammenflügelmann“ zugefügte Schaden basiert auf den ATK des zerstörten Monsters im Friedhof. Es sind also die Original-ATK des Monsters.\n●Der Effekt von „Elementar-HELD Flammenflügelmann“ wird aktiviert, wenn das von ihm im Kampf zerstörte Monster auf den Friedhof gelegt wird. An diesen Effekt kann angekettet werden.\n●Zerstört dein „Elementar-HELD Flammenflügelmann“ dein eigenes Monster, das dein Gegner kontrollierte, wird der Effekt trotzdem aktiviert und du fügst den Lebenspunkten deines Gegners den Effektschaden zu.\n●Zerstört dein „Elementar-HELD Flammenflügelmann“ einen „Fusilier-Drache, die Doppelmodus-Bestie“, der ohne Tribut beschworen wurde, füge den Lebenspunkten deines Gegners 2800 Schaden zu.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -10821,7 +11127,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Elementar-HELD Knospe",
 			"x": "Jedes Mal, wenn diese Karte deinem Gegner Kampfschaden zufügt: Sie erhält 100 ATK und verliert 100 DEF. Solange du andere offene „Elementar-HELD“-Monster kontrollierst, kann dein Gegner diese Karte nicht als Ziel für einen Angriff wählen und diese Karte kann deinen Gegner direkt angreifen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -10944,7 +11253,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Elementar-HELD Poison Rose",
 			"x": "Kann nicht als Normalbeschwörung beschworen oder gesetzt werden. Muss mit „Rosenknospe“ als Spezialbeschwörung beschworen werden und kann nicht auf andere Art als Spezialbeschwörung beschworen werden. Jedes Mal, wenn diese Karte deinem Gegner Kampfschaden zufügt: Sie erhält 200 ATK und verliert 200 DEF. Dein Gegner kann nur „Elementar-HELD Poison Rose“ als Ziel für Angriffe wählen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -10977,7 +11289,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Elementar-HELD Glänzender Flügelmann",
 			"x": "„Elementar-HELD Flammenflügelmann“ + „Elementar-HELD Sparkman“\nMuss als Fusionsbeschwörung beschworen werden. Erhält für jede „Elementar-HELD“-Karte in deinem Friedhof 300 ATK. Falls diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner Schaden in Höhe der Grund-ATK des Monsters im Friedhof zu.",
-			"npDe": "Ⓒ Muss als Fusionsbeschwörung beschworen werden.\n① Erhält 300 ATK für jede „Elementar-HELD“-Karte in deinem Friedhof.\n② Zerstört diese Karte ein Monster durch Kampf und legt es auf den Friedhof: Füge deinem Gegner Schaden in Höhe der Original-ATK des zerstörten Monsters zu (auch wenn es nicht mehr im Friedhof ist)."
+			"npDe": "Ⓒ Muss als Fusionsbeschwörung beschworen werden.\n① Erhält 300 ATK für jede „Elementar-HELD“-Karte in deinem Friedhof.\n② Zerstört diese Karte ein Monster durch Kampf und legt es auf den Friedhof: Füge deinem Gegner Schaden in Höhe der Original-ATK des zerstörten Monsters zu (auch wenn es nicht mehr im Friedhof ist).",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -11001,7 +11316,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Elementar-HELD Steam Healer",
 			"x": "„Elementar-HELD Burstinatrix“ + „Elementar-HELD Bubbleman“\nMuss als Fusionsbeschwörung beschworen werden. Falls diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt: Du erhältst LP in Höhe der Grund-ATK des Monsters im Friedhof.",
-			"npDe": "Ⓒ Muss als Fusionsbeschwörung beschworen werden.\n① Zerstört diese Karte ein Monster durch Kampf und legt es auf den Friedhof: Erhalte LP in Höhe der Original-ATK des zerstörten Monsters (auch wenn es nicht mehr im Friedhof ist)."
+			"npDe": "Ⓒ Muss als Fusionsbeschwörung beschworen werden.\n① Zerstört diese Karte ein Monster durch Kampf und legt es auf den Friedhof: Erhalte LP in Höhe der Original-ATK des zerstörten Monsters (auch wenn es nicht mehr im Friedhof ist).",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -11064,7 +11382,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt: Du kannst 1 deiner verbannten „Elementar-HELD“-Monster wählen; beschwöre das gewählte Ziel als Spezialbeschwörung.",
 			"rDe": "<ul><li>Der (1) optionale Trigger-Effekt wird in Unterschritt 5 – Nach der Schadensberechnung aktiviert.<ul><li>Dieser Effekt wählt den „Elementar-HELD“ als Ziel, den du als Spezialbeschwörung beschwören willst.</li><li>Du kannst KEINE Monster mit Bedingungen wie „<a href=\"https://yugipedia.com/wiki/Elemental_HERO_Mudballman\" rel=\"noopener\" target=\"_blank\">Elementar-HELD Mudballman</a>“ als Spezialbeschwörung beschwören. </li><li>Dieser Effekt wird nicht aktiviert, wenn du 0 Kampfschaden zufügst (durch „Waboku“).</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der optionale Trigger-Effekt wird in Unterschritt 5 – Nach der Schadensberechnung aktiviert.\n●Dieser Effekt wählt den Elementar-HELD als Ziel, den du als Spezialbeschwörung beschwören willst.\n●Du kannst keine Monster mit Bedingungen wie Elemental Hero Mudballman als Spezialbeschwörung beschwören.\n●Dieser Effekt wird nicht aktiviert, wenn du 0 Kampfschaden zufügst (durch Waboku)."
+			"nrDe": "●Der optionale Trigger-Effekt wird in Unterschritt 5 – Nach der Schadensberechnung aktiviert.\n●Dieser Effekt wählt den Elementar-HELD als Ziel, den du als Spezialbeschwörung beschwören willst.\n●Du kannst keine Monster mit Bedingungen wie Elemental Hero Mudballman als Spezialbeschwörung beschwören.\n●Dieser Effekt wird nicht aktiviert, wenn du 0 Kampfschaden zufügst (durch Waboku).",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -11229,7 +11550,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Emes der Unendliche",
 			"x": "Jedes Mal, wenn diese Karte ein Monster deines Gegners als Ergebnis eines Kampfes zerstört und auf den Friedhof legt, erhöhe die ATK dieser Karte um 700 Punkte.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -11459,7 +11783,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 WASSER Monster, das dein Gegner kontrolliert; übernimm die Kontrolle über das gewählte Ziel, solange diese Karte offen auf dem Spielfeld liegt.",
 			"rDe": "<ul><li>Kettet dein Gegner „Feindkontrolle“ an die Aktivierung des Flippeffekts eines „Verzauberer“-Monsters an und übernimmt die Kontrolle über den „Verzauberer“, verpufft der Flippeffekt.</li><li>Übernimmst du mit einem „Verzauberer“ die Kontrolle über das Monster des Gegners und übernimmt der Gegner mit „Überläufer“ die Kontrolle zurück, geht die Kontrolle nach Ablauf des Effekts von „Überläufer“ trotzdem auf dich zurück (obwohl es ursprünglich nicht dein Monster war).</li><li>Übernimmt dein Gegner mit „Schnappstahl“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt eines „Verzauberer“, um es zurückzuholen, behältst du die Kontrolle, solange der „Verzauberer“ offen auf dem Spielfeld ist.</li><li>Wird „Buch des Mondes“ an den Flippeffekt eines „Verzauberer“ angekettet, um das Zielmonster verdeckt zu drehen, verpufft der Effekt des „Verzauberer“.</li><li>Wird ein „Verzauberer“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird sein Effekt nicht erneut angewendet, wenn er wieder auf dem Spielfeld ist.</li><li>Ändert „DNA Transplantat“ die Eigenschaft eines Monsters, sodass es von einem „Verzauberer“ übernommen werden kann, und wird „DNA Transplantat“ danach zerstört, sodass die Eigenschaft des Monsters nicht mehr dem Effekt des „Verzauberer“ entspricht, verliert der Beherrscher des „Verzauberer“ die Kontrolle über das Monster.</li><li>Kontrolliert der Zugspieler einen „Verzauberer“ und ein durch dessen Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ und wählt das kontrollierte Monster als Ziel, und kettet der Gegner einen Effekt an, der den „Verzauberer“ zerstört, geht das kontrollierte Monster wieder unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Kettet dein Gegner „Feindkontrolle“ an die Aktivierung des Flippeffekts einer „Bezaubernden“ und übernimmt die Kontrolle über die „Bezaubernde“, verpufft der Flippeffekt.\n●Übernimmst du mit einer „Bezaubernden“ die Kontrolle über das Monster des Gegners und übernimmt der Gegner mit „Überläufer“ die Kontrolle zurück, geht die Kontrolle nach Ablauf des Effekts von „Überläufer“ trotzdem wieder auf dich über (obwohl es ursprünglich nicht dein Monster war).\n●Übernimmt dein Gegner mit „Schnappstahl“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt einer „Bezaubernden“, um es zurückzuholen, behältst du die Kontrolle, solange die „Bezaubernde“ offen auf dem Spielfeld liegt.\n●Wird „Buch des Mondes“ an den Flippeffekt einer „Bezaubernden“ angekettet, um das Zielmonster verdeckt zu drehen, verpufft der Effekt der „Bezaubernden“.\n●Wird eine „Bezaubernde“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird ihr Effekt bei der Rückkehr auf das Spielfeld nicht erneut angewendet.\n●Ändert „DNA Transplantat“ die Eigenschaft eines Monsters so, dass es von einer „Bezaubernden“ übernommen werden kann, und wird „DNA Transplantat“ dann zerstört, sodass die Eigenschaft des Monsters nicht mehr dem Effekt der „Bezaubernden“ entspricht, verliert der Beherrscher der „Bezaubernden“ die Kontrolle über das Monster.\n●Kontrolliert der Spieler am Zug eine „Bezaubernde“ und ein durch ihren Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ mit dem kontrollierten Monster als Ziel, und kettet der Gegner einen Effekt an, um die „Bezaubernde“ zu zerstören, kehrt das kontrollierte Monster unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört."
+			"nrDe": "●Kettet dein Gegner „Feindkontrolle“ an die Aktivierung des Flippeffekts einer „Bezaubernden“ und übernimmt die Kontrolle über die „Bezaubernde“, verpufft der Flippeffekt.\n●Übernimmst du mit einer „Bezaubernden“ die Kontrolle über das Monster des Gegners und übernimmt der Gegner mit „Überläufer“ die Kontrolle zurück, geht die Kontrolle nach Ablauf des Effekts von „Überläufer“ trotzdem wieder auf dich über (obwohl es ursprünglich nicht dein Monster war).\n●Übernimmt dein Gegner mit „Schnappstahl“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt einer „Bezaubernden“, um es zurückzuholen, behältst du die Kontrolle, solange die „Bezaubernde“ offen auf dem Spielfeld liegt.\n●Wird „Buch des Mondes“ an den Flippeffekt einer „Bezaubernden“ angekettet, um das Zielmonster verdeckt zu drehen, verpufft der Effekt der „Bezaubernden“.\n●Wird eine „Bezaubernde“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird ihr Effekt bei der Rückkehr auf das Spielfeld nicht erneut angewendet.\n●Ändert „DNA Transplantat“ die Eigenschaft eines Monsters so, dass es von einer „Bezaubernden“ übernommen werden kann, und wird „DNA Transplantat“ dann zerstört, sodass die Eigenschaft des Monsters nicht mehr dem Effekt der „Bezaubernden“ entspricht, verliert der Beherrscher der „Bezaubernden“ die Kontrolle über das Monster.\n●Kontrolliert der Spieler am Zug eine „Bezaubernde“ und ein durch ihren Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ mit dem kontrollierten Monster als Ziel, und kettet der Gegner einen Effekt an, um die „Bezaubernde“ zu zerstören, kehrt das kontrollierte Monster unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -11578,7 +11905,10 @@ window.EDCARDS_DE=[
 			"de": "Böser HELD Inferno Wing",
 			"x": "„Elementar-HELD Avian“ + „Elementar-HELD Burstinatrix“\nMuss mit „Finstere Fusion“ als Spezialbeschwörung beschworen werden. Falls diese Karte ein Monster in Verteidigungsposition angreift, füge durchschlagenden Kampfschaden zu. Falls diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner Schaden in Höhe der Grund-ATK oder -DEF (was davon höher ist) jenes Monsters im Friedhof zu.",
 			"rDe": "<ul><li>Der durch „Böser HELD Inferno Wing“ zugefügte Schaden wird bestimmt, wenn das zerstörte Monster auf den Friedhof gelegt wird; daher richtet sich der zugefügte Schaden nach der Original-ATK oder -DEF des zerstörten Monsters.</li><li>Sind ATK und DEF des zerstörten Monsters gleich, wird der Effekt von „Böser HELD Inferno Wing“ trotzdem aktiviert und fügt Schaden in Höhe der ATK oder der DEF zu. (Da beide gleich sind, ist es egal, welcher Wert gewählt wird.)</li></ul>",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -11618,7 +11948,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Böser HELD Wild Cyclone",
 			"x": "„Elementar-HELD Avian“ + „Elementar-HELD Wildheart“\nMuss mit „Finstere Fusion“ als Spezialbeschwörung beschworen werden. Falls diese Karte angreift, kann dein Gegner bis zum Ende des Damage Steps keine Zauber-/Fallenkarten aktivieren. Falls diese Karte deinem Gegner Kampfschaden zufügt: Zerstöre alle gesetzten Zauber/Fallen, die dein Gegner kontrolliert.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -11744,7 +12077,10 @@ window.EDCARDS_DE=[
 			"de": "Explodierdrache",
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Zerstöre das Monster, das sie zerstört hat. Kein Spieler erhält Kampfschaden aus Angriffen, an denen diese angreifende Karte beteiligt ist.",
 			"rDe": "<ul><li>Der (1) zwingende Trigger-Effekt wählt nicht das Monster als Ziel, das diese Karte zerstört hat.<ul><li>Dieser Effekt wird in Unterschritt 7 – Ende des Damage Step aktiviert (wie „Maskierter Drache“).</li><li>Dieser Effekt wird nicht aktiviert, wenn diese Karte aus dem Spiel entfernt statt auf den Friedhof gelegt wird.</li><li>Dieser Effekt wird nicht aktiviert, wenn sie durch einen Karteneffekt zerstört wird.</li></ul></li><li>Der (2)-Dauereffekt gilt nur in deinem Spielzug, während diese Karte angreift.</li></ul>",
-			"npDe": "① Wird sie durch Kampf zerstört und auf den Friedhof gelegt: Zerstöre das offene Monster auf dem Spielfeld, das diese Karte zerstört hat.\n② Solange diese Karte angreift, wird jeglicher Kampfschaden aus diesem Angriff zu 0."
+			"npDe": "① Wird sie durch Kampf zerstört und auf den Friedhof gelegt: Zerstöre das offene Monster auf dem Spielfeld, das diese Karte zerstört hat.\n② Solange diese Karte angreift, wird jeglicher Kampfschaden aus diesem Angriff zu 0.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -11753,7 +12089,10 @@ window.EDCARDS_DE=[
 			"de": "Sprengstoff-Drachenschwinge",
 			"x": "1 Empfänger- + 1 oder mehr Nicht-Empfänger-Monster vom Typ Drache\nAm Beginn des Damage Steps, falls diese Karte gegen ein Monster kämpft: Du kannst das Monster zerstören und falls du dies tust, füge deinem Gegner Schaden in Höhe der ATK zu, die das zerstörte Monster auf dem Spielfeld hatte. Die ATK dieser Karte müssen größer oder gleich den ATK des Monsters sein, um diesen Effekt zu aktivieren und aufzulösen.",
 			"rDe": "<ul><li>„Sprengstoff-Drachenschwinge“ hat einen Trigger-Effekt, der zu Beginn des Damage Step aktiviert wird. (Bevor ein verdecktes Monster offen gedreht wird, zur gleichen Zeit wie „Sasuke-Samurai“ oder „Ninja-Maestro Sasuke“ usw.) Du kannst wählen, ob du den Effekt von „Sprengstoff-Drachenschwinge“ aktivierst oder nicht. Du musst jedoch den vollständigen Effekt aktivieren (ohne Schadensberechnung zerstören + Effektschaden zufügen) oder gar nichts davon.</li><li>„Sprengstoff-Drachenschwinge“ fügt Schaden in Höhe der ATK zu, die das zerstörte Monster auf dem Spielfeld hatte, einschließlich aller Anpassungen durch Dauereffekte.</li><li>Die Effekte von „Sprengstoff-Drachenschwinge“, ein Monster zu zerstören und Schaden zuzufügen, gelten als gleichzeitig, auch wenn das Monster praktisch zuerst zerstört wird. Der Effekt gilt als abgehandelt, nachdem beide Teile abgeschlossen sind.<ul><li>Werden die ATK des anderen Monsters während der Abhandlung des Effekts höher als die von „Sprengstoff-Drachenschwinge“, wird der Effekt von „Sprengstoff-Drachenschwinge“ nicht angewendet.</li></ul></li></ul>",
-			"npDe": "1 Empfänger + 1 oder mehr Nicht-Empfänger-Drachen\n① Zu Beginn des Damage Steps, falls diese Karte gegen ein Monster kämpft: Du kannst dieses Monster zerstören, und falls du dies tust, erhält dein Gegner Schaden in Höhe der ATK des zerstörten Monsters auf dem Spielfeld\n(die ATK dieser Karte müssen größer oder gleich den ATK dieses Monsters sein, um diesen Effekt zu aktivieren und abzuhandeln)."
+			"npDe": "1 Empfänger + 1 oder mehr Nicht-Empfänger-Drachen\n① Zu Beginn des Damage Steps, falls diese Karte gegen ein Monster kämpft: Du kannst dieses Monster zerstören, und falls du dies tust, erhält dein Gegner Schaden in Höhe der ATK des zerstörten Monsters auf dem Spielfeld\n(die ATK dieser Karte müssen größer oder gleich den ATK dieses Monsters sein, um diesen Effekt zu aktivieren und abzuhandeln).",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · optional · nicht, wenn eines der beiden Monster verdeckt ist (gesetzte Monster werden erst in Teilschritt 2 offen gedreht)\nAußerdem wird der Effekt von „Sprengstoff-Drachenschwinge“ gar nicht aktiviert, wenn das andere Monster nicht die passenden ATK hat."
+			]
 		}
 	},
 	{
@@ -11933,7 +12272,10 @@ window.EDCARDS_DE=[
 			"de": "Falchionβ",
 			"x": "Falls diese Karte ein Monster eines Gegners durch Kampf zerstört: Aktiviere 1 dieser Effekte.\n●Lege 1 LICHT Maschine-Monster mit 1200 oder weniger ATK von deinem Deck auf deinen Friedhof.\n●Wähle 1 LICHT Maschine-Monster mit 1200 oder weniger ATK in deinem Friedhof; beschwöre das gewählte Ziel als Spezialbeschwörung.",
 			"rDe": "<ul><li>Der Effekt der Spezialbeschwörung aus dem Friedhof wählt ein Ziel.</li><li>Kämpft „Falchionβ“ mit einem Monster mit gleicher ATK und werden beide zerstört, kann er sich selbst im Friedhof wählen und als Spezialbeschwörung beschwören.</li><li>Der Effekt von „Falchionβ“ ist zwingend.<ul><li>Hast du keine passenden Ziele in deinem Friedhof oder keine passenden Monster in deinem Deck, kann dein Gegner zur Überprüfung dein Deck kontrollieren.</li></ul></li></ul>",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -11951,7 +12293,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Bekannter Ritter",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kann jeder Spieler 1 Monster der Stufe 4 als Spezialbeschwörung von seiner Hand beschwören.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -12044,6 +12389,9 @@ window.EDCARDS_DE=[
 				"Aktivierst du diesen Effekt, musst du 1 Zwillingsmonster aus deinem Deck legen und 1 Karte ziehen. Du kannst nicht wählen, nur einen Teil des Effekts auszuführen.",
 				"Hast du kein Zwillingsmonster in deinem Deck, kannst du diesen Effekt nicht aktivieren.",
 				"Enthält dein Deck 1 oder weniger Karten, kannst du diesen Effekt nicht aktivieren, selbst wenn deine verbleibende Karte ein Zwillingsmonster ist."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
 			]
 		}
 	},
@@ -12071,7 +12419,10 @@ window.EDCARDS_DE=[
 			"de": "Fenrir",
 			"x": "Diese Karte kann nicht als Normalbeschwörung beschworen oder gesetzt werden. Diese Karte kann nur als Spezialbeschwörung beschworen werden, indem 2 WASSER Monster aus deinem Friedhof aus dem Spiel entfernt wird. Falls diese Karte ein Monster deines Gegners als Ergebnis eines Kampfes zerstört, überspringe die Draw Phase des nächsten Spielzug deines Gegners.",
 			"npDe": "© Kann nicht als Normalbeschwörung beschworen/gesetzt werden.\n© Muss zuerst (von deiner Hand) als Spezialbeschwörung beschworen werden, indem du 2 WASSER-Monster aus deinem Friedhof verbannst.\n① Zerstört diese Karte ein Monster des Gegners durch Kampf: Dein Gegner überspringt seine nächste Draw Phase.",
-			"nrDe": "● Solange diese Karte zuerst durch ihr eigenes Verfahren als Spezialbeschwörung beschworen wurde (und die Beschwörung nicht annulliert wurde),\nkannst du sie mit Karteneffekten aus dem Friedhof beschwören."
+			"nrDe": "● Solange diese Karte zuerst durch ihr eigenes Verfahren als Spezialbeschwörung beschworen wurde (und die Beschwörung nicht annulliert wurde),\nkannst du sie mit Karteneffekten aus dem Friedhof beschwören.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -12089,7 +12440,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Jeder Spieler mischt alle Karten von seiner Hand, seiner Spielfeldseite und seinem Friedhof ins Deck, dann zieht er 5 Karten.",
 			"rDe": "<ul><li>Wird der Effekt dieser Karte aktiviert, werden alle Karten auf dem Spielfeld, in der Hand und in den Friedhöfen in das Deck ihres Besitzers zurückgelegt. Fusionsmonster und Synchromonster an einem dieser Orte werden ins Extra Deck zurückgelegt. Aus dem Spiel entfernte Karten bleiben aus dem Spiel entfernt.</li><li>Wird der Effekt von „Gewebekrug“ aktiviert, wird „Gewebekrug“ selbst mit dem Deck vereint, auch wenn er angegriffen und im Kampf zerstört wurde.</li><li>Wird der Effekt von „Gewebekrug“ während der Battle Phase aktiviert, endet die Battle Phase nicht, obwohl der Zugspieler nach der Abhandlung des Effekts keine Monster haben wird.</li><li>Ist der „Parasiten-Parazid“ deines Gegners offen in deinem Deck, wenn der Effekt von „Gewebekrug“ aktiviert wird, bleibt er dort. Der Gegner sollte dein Deck nach dem Mischen mit geschlossenen Augen abheben, um Fairness zu gewährleisten.</li><li>Wird „Zweiköpfiger Behemoth“ durch den Effekt von „Gewebekrug“ ins Deck zurückgelegt und wurde sein Effekt in diesem Duell bereits einmal genutzt, wird diese Bedingung nicht zurückgesetzt. Ziehst und beschwörst du deinen „Zweiköpfiger Behemoth“ erneut, darfst du seinen Effekt nicht noch einmal aktivieren.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird der Effekt dieser Karte aktiviert, werden alle Karten auf dem Spielfeld, auf den Händen und in den Friedhöfen in das Deck ihres Besitzers zurückgelegt. Fusions- und Synchromonster an diesen Orten werden ins Extra Deck zurückgelegt. Aus dem Spiel entfernte Karten bleiben aus dem Spiel entfernt.\n●Wird der Effekt von „Gewebekrug“ aktiviert, wird „Gewebekrug“ selbst mit dem Deck vereinigt, auch wenn es angegriffen und als Folge eines Kampfes zerstört wurde.\n●Wird der Effekt von „Gewebekrug“ während der Battle Phase aktiviert, endet die Battle Phase nicht, obwohl der Spieler am Zug nach der Abhandlung keine Monster hat.\n●Liegt das „Parasiten-Parazid“ deines Gegners offen in deinem Deck, wenn der Effekt von „Gewebekrug“ aktiviert wird, bleibt es dort. Der Gegner sollte dein Deck nach dem Mischen mit geschlossenen Augen abheben, um Fairness zu gewährleisten.\n●Wird „Zweiköpfiger Behemoth“ durch den Effekt von „Gewebekrug“ ins Deck zurückgelegt und wurde sein Effekt in diesem Duell bereits einmal verwendet, wird diese Bedingung nicht zurückgesetzt. Ziehst und beschwörst du deinen „Zweiköpfiger Behemoth“ erneut, darfst du seinen Effekt nicht erneut aktivieren."
+			"nrDe": "●Wird der Effekt dieser Karte aktiviert, werden alle Karten auf dem Spielfeld, auf den Händen und in den Friedhöfen in das Deck ihres Besitzers zurückgelegt. Fusions- und Synchromonster an diesen Orten werden ins Extra Deck zurückgelegt. Aus dem Spiel entfernte Karten bleiben aus dem Spiel entfernt.\n●Wird der Effekt von „Gewebekrug“ aktiviert, wird „Gewebekrug“ selbst mit dem Deck vereinigt, auch wenn es angegriffen und als Folge eines Kampfes zerstört wurde.\n●Wird der Effekt von „Gewebekrug“ während der Battle Phase aktiviert, endet die Battle Phase nicht, obwohl der Spieler am Zug nach der Abhandlung keine Monster hat.\n●Liegt das „Parasiten-Parazid“ deines Gegners offen in deinem Deck, wenn der Effekt von „Gewebekrug“ aktiviert wird, bleibt es dort. Der Gegner sollte dein Deck nach dem Mischen mit geschlossenen Augen abheben, um Fairness zu gewährleisten.\n●Wird „Zweiköpfiger Behemoth“ durch den Effekt von „Gewebekrug“ ins Deck zurückgelegt und wurde sein Effekt in diesem Duell bereits einmal verwendet, wird diese Bedingung nicht zurückgesetzt. Ziehst und beschwörst du deinen „Zweiköpfiger Behemoth“ erneut, darfst du seinen Effekt nicht erneut aktivieren.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -12264,7 +12618,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 Monster der Stufe 5 in deinem Friedhof wählen; beschwöre jenes gewählte Ziel als Spezialbeschwörung, aber seine Effekte werden annulliert, zusätzlich lege es während der End Phase dieses Spielzugs auf den Friedhof.",
 			"rDe": "<ul><li>Das als Spezialbeschwörung beschworene Monster auf den Friedhof zu legen beginnt keine Kette.</li><li>Der Effekt der Spezialbeschwörung wählt das Monster als Ziel, das du als Spezialbeschwörung beschwören willst.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Das als Spezialbeschwörung beschworene Monster auf den Friedhof zu legen beginnt keine Kette.\n●Der Effekt zur Spezialbeschwörung wählt das Monster als Ziel, das du beschwören willst."
+			"nrDe": "●Das als Spezialbeschwörung beschworene Monster auf den Friedhof zu legen beginnt keine Kette.\n●Der Effekt zur Spezialbeschwörung wählt das Monster als Ziel, das du beschwören willst.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -12300,7 +12657,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle zufällig 2 Karten aus deiner Hand und entferne sie aus dem Spiel, um den Life Points deines Gegners 800 Punkte Schaden zuzufügen.",
 			"rDe": "<ul><li>Hast du weniger als 2 Karten in deiner Hand, wenn diese Karte offen gedreht wird, wird ihr Flippeffekt nicht aktiviert.</li><li>2 Karten aus deiner Hand zu entfernen ist Teil der Abhandlung des Flippeffekts dieser Karte, nicht Teil der Kosten. Wird ihre Flippbeschwörung also durch „Feierliches Urteil“ annulliert, entfernst du keine Karten aus deiner Hand.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Hast du weniger als 2 Karten auf der Hand, wenn diese Karte offen gedreht wird, wird ihr Flippeffekt nicht aktiviert.\n●2 Karten von deiner Hand zu entfernen ist Teil der Abhandlung des Flippeffekts dieser Karte, nicht Teil der Kosten. Wird ihre Flippbeschwörung also durch „Feierliches Urteil“ annulliert, entfernst du keine Karten von deiner Hand."
+			"nrDe": "●Hast du weniger als 2 Karten auf der Hand, wenn diese Karte offen gedreht wird, wird ihr Flippeffekt nicht aktiviert.\n●2 Karten von deiner Hand zu entfernen ist Teil der Abhandlung des Flippeffekts dieser Karte, nicht Teil der Kosten. Wird ihre Flippbeschwörung also durch „Feierliches Urteil“ annulliert, entfernst du keine Karten von deiner Hand.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -12346,7 +12706,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, zerstöre alle verdeckten und Nicht-FEUER Monster.",
 			"rDe": "<ul><li>Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“."
+			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -12510,7 +12873,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Flamvell-Drachnov",
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Füge deinem Gegner 500 Schaden zu. Du kannst diese Karte von deinem Friedhof und 1 offenes FEUER Monster, das du kontrollierst, verbannen; füge deiner Hand 1 „Flamvell-Drachnov“ von deinem Deck hinzu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -12525,6 +12891,9 @@ window.EDCARDS_DE=[
 				"① Wähle 1;",
 				"Wähle 1 offenes Monster, das dein Gegner kontrolliert, als Ziel; ändere die Kampfposition dieses Ziels.",
 				"Tributiere 1 Monster und wähle dann 1 offenes Monster, das dein Gegner kontrolliert, als Ziel; übernimm bis zur End Phase die Kontrolle über dieses Ziel."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
 			]
 		}
 	},
@@ -12656,6 +13025,9 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"yDe": [
 				"Dieser Effekt wird im Damage Step aktiviert, daher kann er nie von „Unterdrückungsherrschaft“ annulliert werden. Karten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können nie als Antwort auf diese Beschwörung verwendet werden."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
 			]
 		}
 	},
@@ -12831,7 +13203,10 @@ window.EDCARDS_DE=[
 			"x": "Die ATK und DEF dieser Karte entsprechen ihrer Stufe x 400. Während jeder deiner Standby Phasen, erhöhe die Stufe dieser Karte um 1 (maximal 12). Wenn ein offenes „Schicksalsdame“-Monster, das du kontrollierst, ein Monster deines Gegners durch Kampf zerstört und auf den Friedhof legt, kannst du 1 „Schicksalsdame“-Monster von deinem Friedhof wählen und als Spezialbeschwörung beschwören.",
 			"rDe": "<ul><li>Dieser Effekt wählt das „Schicksalsdame“-Monster in deinem Friedhof als Ziel.</li></ul><ul><li>Kämpft ein „Schicksalsdame“-Monster, das du kontrollierst, mit einem anderen Monster und werden beide zerstört, kannst du den Effekt von „Schicksalsdame Finsternis“ nicht aktivieren.</li></ul><ul><li>Ist „Schicksalsdame Finsternis“ nicht offen, wenn ein „Schicksalsdame“-Monster, das du kontrollierst, ein Monster des Gegners im Kampf zerstört und auf den Friedhof legt, kannst du diesen Effekt nicht aktivieren.</li></ul><ul><li>Ist das „Schicksalsdame“-Monster, das ein Monster des Gegners im Kampf zerstört, nicht offen, wenn das Monster auf den Friedhof gelegt wird, kannst du diesen Effekt nicht aktivieren.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Dieser Effekt wählt das Schicksalsdame-Monster in deinem Friedhof als Ziel.\n●Kämpft ein Schicksalsdame-Monster, das du kontrollierst, gegen ein anderes Monster und werden beide zerstört, kannst du den Effekt von „Schicksalsdame Finsternis“ nicht aktivieren.\n●Liegt „Schicksalsdame Finsternis“ nicht offen, wenn ein Schicksalsdame-Monster, das du kontrollierst, ein Monster des Gegners durch Kampf zerstört und auf den Friedhof legt, kannst du diesen Effekt nicht aktivieren.\n●Liegt das Schicksalsdame-Monster, das ein Monster des Gegners durch Kampf zerstört, nicht offen, wenn das Monster auf den Friedhof gelegt wird, kannst du diesen Effekt nicht aktivieren."
+			"nrDe": "●Dieser Effekt wählt das Schicksalsdame-Monster in deinem Friedhof als Ziel.\n●Kämpft ein Schicksalsdame-Monster, das du kontrollierst, gegen ein anderes Monster und werden beide zerstört, kannst du den Effekt von „Schicksalsdame Finsternis“ nicht aktivieren.\n●Liegt „Schicksalsdame Finsternis“ nicht offen, wenn ein Schicksalsdame-Monster, das du kontrollierst, ein Monster des Gegners durch Kampf zerstört und auf den Friedhof legt, kannst du diesen Effekt nicht aktivieren.\n●Liegt das Schicksalsdame-Monster, das ein Monster des Gegners durch Kampf zerstört, nicht offen, wenn das Monster auf den Friedhof gelegt wird, kannst du diesen Effekt nicht aktivieren.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -12913,6 +13288,9 @@ window.EDCARDS_DE=[
 			"yDe": [
 				"Der erste Effekt von „Fossiler Pachycephalosaurier“ ist ein Dauereffekt. Sein zweiter Effekt ist ein Triggereffekt.",
 				"[FORUM] Wird der Effekt von „Fossiler Pachycephalosaurier“ durch Effect Veiler annulliert, kannst du danach Karten wie „Ruf der Gejagten“ aktivieren, um ein Monster spezialzubeschwören."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -12932,7 +13310,10 @@ window.EDCARDS_DE=[
 			"de": "Fossilkeiler",
 			"x": "Wenn diese Karte ein Monster deines Gegners durch Kampf zerstört und auf den Friedhof legt, füge deinem Gegner 400 Schaden zu.",
 			"npDe": "① Zerstört diese Karte ein Monster durch Kampf und legt es auf den Friedhof: Füge deinem Gegner 400 Schaden zu.",
-			"nrDe": "● Der Effekt dieser Karte nennt ausdrücklich „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt."
+			"nrDe": "● Der Effekt dieser Karte nennt ausdrücklich „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -13136,6 +13517,9 @@ window.EDCARDS_DE=[
 				"Spirit-Monster sind trotzdem Effektmonster.",
 				"Ein Spirit-Monster muss während der End Phase offen auf dem Spielfeld liegen, um auf die Hand seines Besitzers zurückzukehren. Wurde es zerstört oder aus dem Spiel entfernt, kehrt es nicht auf die Hand seines Besitzers zurück.",
 				"Ein Spirit-Monster kehrt während der End Phase auf die Hand seines Besitzers zurück, auch wenn der Gegner es von seiner Hand gespielt hat (durch den Effekt von „Austausch“)."
+			],
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
 			]
 		}
 	},
@@ -13304,7 +13688,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 „Morphtronisch“-Zauberkarte oder -Fallenkarte in deinem Friedhof und füge sie deiner Hand hinzu.",
 			"rDe": "<ul><li>„Apparatearme“ wählt 1 „Morphtronisch“-Zauber- oder -Fallenkarte in deinem Friedhof als Ziel.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●„Apparatearme“ wählt 1 „Morphtronisch“-Zauber- oder Fallenkarte in deinem Friedhof als Ziel."
+			"nrDe": "●„Apparatearme“ wählt 1 „Morphtronisch“-Zauber- oder Fallenkarte in deinem Friedhof als Ziel.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -13412,7 +13799,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Sturmechse",
 			"x": "FLIPP: Wähle 1 Monster, das dein Gegner kontrolliert; gib das gewählte Ziel auf die Hand zurück.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -13740,6 +14130,9 @@ window.EDCARDS_DE=[
 				"Würde diese Karte durch Kampf zerstört, kannst du trotzdem den Effekt aktivieren, um ein Zwillingsmonster spezialzubeschwören.",
 				"Du kannst den Effekt zur Spezialbeschwörung nicht aktivieren, wenn du keine Zwillingsmonster in deinem Deck hast.",
 				"Der Effekt, 1 Zwillingsmonster spezialzubeschwören, wird zum selben Zeitpunkt aktiviert wie Effekte, die beim Zufügen von Schaden triggern, etwa „Parshath, der Luftritter“."
+			],
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · optional"
 			]
 		}
 	},
@@ -13888,7 +14281,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Riesenkeim",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Füge deinem Gegner 500 Schaden zu und dann kannst du eine beliebige Anzahl „Riesenkeim“ als Spezialbeschwörung von deinem Deck in die offene Angriffsposition beschwören.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -13916,7 +14312,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 ERDE Monster mit 1500 oder weniger ATK als Spezialbeschwörung von deinem Deck in die Angriffsposition beschwören.",
 			"rDe": "<ul><li>Greifst du mit deiner „Riesenratte“ an und wird sie im Kampf zerstört, kannst du mit dem durch „Riesenratte“ als Spezialbeschwörung beschworenen Monster angreifen, bevor du in die Main Phase 2 eintrittst.</li><li>Kontrolliert dein Gegner deine „Riesenratte“ und wird diese im Kampf zerstört, erhältst DU den Effekt von „Riesenratte“, NICHT dein Gegner.</li><li>Da die Spezialbeschwörung während des Damage Step erfolgt, können „Reißender Tribut“ usw. nicht verwendet werden.</li></ul>",
 			"npDe": "① Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird:\nDu kannst 1 ERDE-Monster mit 1500 oder weniger ATK aus deinem Deck in Angriffsposition als Spezialbeschwörung beschwören.",
-			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden."
+			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -14010,7 +14409,10 @@ window.EDCARDS_DE=[
 			"de": "Gigantes",
 			"x": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss erst als Spezialbeschwörung (von deiner Hand) beschworen werden, indem du 1 ERDE Monster von deinem Friedhof verbannst. Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Zerstöre alle Zauber und Fallen auf dem Spielfeld.",
 			"npDe": "Ⓢ Kann nicht als Normalbeschwörung beschworen/gesetzt werden. \n① Muss zuerst (von deiner Hand) als Spezialbeschwörung beschworen werden, indem du 1 ERDE-Monster aus deinem Friedhof verbannst. \n② Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: \nZerstöre alle Zauber-/Fallenkarten auf dem Spielfeld.",
-			"nrDe": "● Wurde diese Karte ursprünglich durch ihr Ⓢ-Verfahren beschworen, kann sie später durch einen Karteneffekt beschworen werden."
+			"nrDe": "● Wurde diese Karte ursprünglich durch ihr Ⓢ-Verfahren beschworen, kann sie später durch einen Karteneffekt beschworen werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -14199,7 +14601,10 @@ window.EDCARDS_DE=[
 			"yDe": [
 				"Weitere Rulings siehe „Gladiatorungeheuer Alexander“."
 			],
-			"dn": "--12"
+			"dn": "--12",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -14292,7 +14697,10 @@ window.EDCARDS_DE=[
 			"de": "Gladiatorungeheuer Samnite",
 			"x": "Falls diese Karte durch den Effekt eines „Gladiatorungeheuer“-Monsters als Spezialbeschwörung beschworen wurde, wenn diese Karte ein gegnerisches Monster durch Kampf zerstört und auf den Friedhof legt, kannst du deiner Hand 1„Gladiatorungeheuer“-Karte von deinem Deck hinzufügen. Am Ende der Battle Phase, falls diese Karte angegriffen hat oder angegriffen wurde, kannst du sie ins Deck zurücklegen, um 1 „Gladiatorungeheuer“-Monster als Spezialbeschwörung von deinem Deck zu beschwören, außer „Gladiatorungeheuer Samnite“.",
 			"npDe": "① Falls diese Karte durch den Effekt eines „Gladiatorungeheuer“-Monsters als Spezialbeschwörung beschworen wurde,\nfalls sie ein Monster des Gegners durch Kampf zerstört und auf den Friedhof legt:\nDu kannst deiner Hand 1 „Gladiatorungeheuer“-Karte aus deinem Deck hinzufügen.\n② Am Ende der Battle Phase, falls diese Karte gekämpft hat: \nDu kannst sie ins Deck mischen; beschwöre 1 „Gladiatorungeheuer“-Monster aus deinem Deck als Spezialbeschwörung (außer „Gladiatorungeheuer Samnite“).",
-			"nrDe": "● Der Effekt dieser Karte nennt ausdrücklich „und auf den Friedhof legt“. Er löst am Ende des Damage Steps aus, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt.\n● Werden die Effekte dieser Karte annulliert, gilt sie weiterhin als durch den Effekt eines „Gladiatorungeheuer“-Monsters beschworen.\n● Wird diese Karte verdeckt gedreht, gilt sie nicht mehr als durch den Effekt eines „Gladiatorungeheuer“-Monsters beschworen.\n\nDer ②-Effekt:\n● Er kann nicht aktiviert werden, solange kein „Gladiatorungeheuer“-Monster in deinem Deck ist.\n● Er kann aktiviert und abgehandelt werden, während „Kräfte rauben“ gilt (ohne annulliert zu werden).\n● Er kann durch „Unterdrückungsherrschaft“ annulliert werden (in dem Fall bleibt diese Karte im Deck (sie wird nicht zerstört)).\n● „Kämpfen“ setzt voraus, dass diese Karte an der Schadensberechnung beteiligt ist\n(wird der Angriff dieser Karte annulliert, kann der ②-Effekt nicht aktiviert werden).\n● Werden mehrere „Gladiatorungeheuer“-Effekte am Ende der Battle Phase aktiviert, \nkommen sie nicht in dieselbe Kette (sie werden nacheinander aktiviert, jeder in seiner eigenen Kette).\n\nGegen „Rivalität der Kriegsherren“/„Gozen-Match“:\n● Hast du ein Gladiatorungeheuer desselben Typs/Attributs in deinem Deck, kannst du den ②-Effekt aktivieren.\nTust du das, kannst du ein beliebiges Gladiatorungeheuer jedes Attributs beschwören."
+			"nrDe": "● Der Effekt dieser Karte nennt ausdrücklich „und auf den Friedhof legt“. Er löst am Ende des Damage Steps aus, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt.\n● Werden die Effekte dieser Karte annulliert, gilt sie weiterhin als durch den Effekt eines „Gladiatorungeheuer“-Monsters beschworen.\n● Wird diese Karte verdeckt gedreht, gilt sie nicht mehr als durch den Effekt eines „Gladiatorungeheuer“-Monsters beschworen.\n\nDer ②-Effekt:\n● Er kann nicht aktiviert werden, solange kein „Gladiatorungeheuer“-Monster in deinem Deck ist.\n● Er kann aktiviert und abgehandelt werden, während „Kräfte rauben“ gilt (ohne annulliert zu werden).\n● Er kann durch „Unterdrückungsherrschaft“ annulliert werden (in dem Fall bleibt diese Karte im Deck (sie wird nicht zerstört)).\n● „Kämpfen“ setzt voraus, dass diese Karte an der Schadensberechnung beteiligt ist\n(wird der Angriff dieser Karte annulliert, kann der ②-Effekt nicht aktiviert werden).\n● Werden mehrere „Gladiatorungeheuer“-Effekte am Ende der Battle Phase aktiviert, \nkommen sie nicht in dieselbe Kette (sie werden nacheinander aktiviert, jeder in seiner eigenen Kette).\n\nGegen „Rivalität der Kriegsherren“/„Gozen-Match“:\n● Hast du ein Gladiatorungeheuer desselben Typs/Attributs in deinem Deck, kannst du den ②-Effekt aktivieren.\nTust du das, kannst du ein beliebiges Gladiatorungeheuer jedes Attributs beschwören.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -14454,7 +14862,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Goblinlockeinheit",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt, kannst du 1 Karte ziehen. Falls diese Karte angreift, wird sie am Ende der Battle Phase in die Verteidigungsposition geändert. Die Kampfposition dieser Karte kann bis zum Ende deines nächsten Spielzugs nicht geändert werden, außer durch einen Karteneffekt.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -14526,7 +14937,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte deinem Gegner Kampfschaden zufügt: Lege die oberste Karte seines Decks auf den Friedhof. Falls diese Karte vom Spielfeld auf den Friedhof gelegt wird: Füge deiner Hand 1 Zombie-Monster mit 1200 oder weniger DEF von deinem Deck hinzu.",
 			"rDe": "<ul><li>Der (1) zwingende Trigger-Effekt wird in Unterschritt 5 – Nach der Schadensberechnung des Damage Step aktiviert.<ul><li>Gilt „Makrokosmos“, wird die oberste Karte des Decks deines Gegners stattdessen aus dem Spiel entfernt.</li></ul></li><li>Der (2) zwingende Trigger-Effekt kann das Timing nicht verpassen.<ul><li>Dieser Effekt wird nur aktiviert, wenn diese Karte auf den Friedhof gelegt wird, nicht, wenn sie aus dem Spiel entfernt wird.</li><li>Dieser Effekt wird auch aktiviert, wenn du keine passenden Ziele mehr in deinem Deck hast.</li><li>Dieser Effekt wird auch während des Damage Step aktiviert.</li><li>Wird sie für eine Synchrobeschwörung verwendet, muss dieser Effekt aktiviert werden; du kannst keine Priorität für Zündeffekte beanspruchen, um den Zündeffekt des Synchromonsters (z. B. „Brionac, Drache der Eisbarriere“) zu aktivieren.</li><li>Wird sie zur Synchrobeschwörung von „Nebelraupe“ verwendet, werden beide zwingenden Trigger-Effekte aktiviert: „Goblinzombie“ (Kettenglied 1) zuerst, dann „Nebelraupe“ (Kettenglied 2), falls die Synchrobeschwörung erfolgreich ist.</li></ul></li></ul>",
 			"npDe": "① Falls diese Karte deinem Gegner Kampfschaden zufügt: Lege die oberste Karte seines Decks auf den Friedhof. \n② Falls diese Karte vom Spielfeld auf deinen Friedhof gelegt wird: Füge deiner Hand 1 Zombie mit 1200 oder weniger DEF aus deinem Deck hinzu.",
-			"nrDe": "● Beide Effekte sind verpflichtend.\n● Wird diese Karte als Synchromaterial für „Brionac, Drache der Eisbarriere“ verwendet, \nmuss der ②-Effekt dieser Karte auslösen. Deshalb behältst du keine Zündeffekt-Priorität \nund kannst den Effekt von Brionac erst aktivieren, wenn „Goblinzombie“ vollständig abgehandelt wurde."
+			"nrDe": "● Beide Effekte sind verpflichtend.\n● Wird diese Karte als Synchromaterial für „Brionac, Drache der Eisbarriere“ verwendet, \nmuss der ②-Effekt dieser Karte auslösen. Deshalb behältst du keine Zündeffekt-Priorität \nund kannst den Effekt von Brionac erst aktivieren, wenn „Goblinzombie“ vollständig abgehandelt wurde.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -14564,7 +14978,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt: Dein Gegner muss 2 zufällige Karten abwerfen. Dein Gegner muss mindestens 5 Karten in seiner Hand haben, damit du diesen Effekt aktivieren und auflösen kannst.",
 			"rDe": "<ul><li>Hat dein Gegner 5 oder mehr Karten in der Hand, wenn diese Karte Kampfschaden zufügt, aber bei der Abhandlung des Effekts dieser Karte (wegen des Effekts einer anderen Karte usw.) nur noch 4 oder weniger, wirft er trotzdem 2 zufällige Karten ab.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Hat dein Gegner 5 oder mehr Karten auf der Hand, wenn diese Karte Kampfschaden zufügt, aber 4 oder weniger, wenn der Effekt dieser Karte abgehandelt wird (wegen des Effekts einer anderen Karte usw.), wirft er trotzdem 2 zufällige Karten ab."
+			"nrDe": "●Hat dein Gegner 5 oder mehr Karten auf der Hand, wenn diese Karte Kampfschaden zufügt, aber 4 oder weniger, wenn der Effekt dieser Karte abgehandelt wird (wegen des Effekts einer anderen Karte usw.), wirft er trotzdem 2 zufällige Karten ab.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -14608,7 +15025,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Gokipon",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst deiner Hand 1 Insekt-Monster mit 1500 oder weniger ATK von deinem Deck hinzufügen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -14769,7 +15189,10 @@ window.EDCARDS_DE=[
 			"erDe": "<em>1 Empfänger + 1 oder mehr Nicht-Empfänger-Monster.</em><br/><strong>[Trigger]</strong><em> Wenn diese Karte ein Monster des Gegners im Kampf zerstört und auf den Friedhof legt, kannst du dieses Monster in offener Verteidigungsposition auf deiner Spielfeldseite als Spezialbeschwörung beschwören.</em><br/><ul><li>Nicht-ERDE-Empfängermonster können als Material verwendet werden.<br/></li></ul>",
 			"rDe": "<ul><li>Die Synchromaterial-Monster müssen entgegen dem neueren Errata keine ERDE-Monster sein.</li><li>Der (1) optionale Trigger-Effekt wird zu Beginn von Unterschritt 7 – Ende des Damage Step (wenn im Kampf zerstörte Monster auf den Friedhof gelegt werden) aktiviert.<ul><li>Dieser Effekt wird nur aktiviert, wenn Goyo offen auf dem Spielfeld ist (z. B.  „Flamvell-Feuerhund“ und <a href=\"https://www.duelingbook.com/deck?id=7967783\" rel=\"noopener\" target=\"_blank\">VIELE MEHR</a>).</li><li>Dieser Effekt bildet eine Kette mit anderen Karten/Effekten, die in Unterschritt 7 – Ende des Damage Step aktiviert werden (z. B. „Michizure“, „Legendärer Jujitsu-Meister“, „Mystische Tomate“).</li><li>GEGEN „Kreaturentausch“: Zerstört Goyo dein Monster, das dein Gegner kontrolliert hat, kann dieser Effekt es trotzdem aus deinem Friedhof als Spezialbeschwörung beschwören.</li></ul></li><li>Dieser (1) optionale Trigger-Effekt wird NICHT aktiviert, wenn:<ul><li>Goyo mit einem Monster mit gleicher ATK gekämpft hat und beide zerstört wurden.</li><li>Goyo durch den Effekt von „D.D. Kriegerin“ vom Spielfeld entfernt wird.</li><li>Goyo durch einen Flippeffekt vom Spielfeld entfernt wird (z. B. „Ryko, Lichtverpflichteter Jäger“ oder „Pinguinsoldat“).</li></ul></li></ul>",
 			"npDe": "1 Empfänger + 1 oder mehr Nicht-Empfänger \n① Falls diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt: \nDu kannst jenes Monster in Verteidigungsposition als Spezialbeschwörung auf dein Spielfeld beschwören.",
-			"nrDe": "● Diese Karte benötigt keinen ERDE-Empfänger. Du kannst jeden Empfänger verwenden (dies ist eine Errata).\n● Der Effekt dieser Karte nennt ausdrücklich „und auf den Friedhof legt“. Er löst am Ende des Damage Steps aus, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt."
+			"nrDe": "● Diese Karte benötigt keinen ERDE-Empfänger. Du kannst jeden Empfänger verwenden (dies ist eine Errata).\n● Der Effekt dieser Karte nennt ausdrücklich „und auf den Friedhof legt“. Er löst am Ende des Damage Steps aus, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -15047,7 +15470,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Grabwächters Wache",
 			"x": "FLIPP: Wähle 1 Monster, das dein Gegner kontrolliert; gib das gewählte Ziel auf die Hand zurück.",
-			"npDe": "① FLIPP: Wähle 1 Monster, das dein Gegner kontrolliert; gib jenes Ziel auf die Hand zurück."
+			"npDe": "① FLIPP: Wähle 1 Monster, das dein Gegner kontrolliert; gib jenes Ziel auf die Hand zurück.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -15086,6 +15512,9 @@ window.EDCARDS_DE=[
 			"yDe": [
 				"Du kannst einen Gravekeeper wählen, dessen ATK nach der Beschwörung höher als 1500 wäre. Ist zum Beispiel „Tal der Toten“ im Spiel, kannst du mit „Grabwächters Spion“ einen weiteren „Grabwächters Spion“ spezialbeschwören, obwohl seine ATK auf dem Spielfeld 1700 beträgt.",
 				"[FORUM] Wird „Grabwächters Spion“ flippbeschworen und „Reißender Tribut“ gekettet, wird zuerst „Reißender Tribut“ abgehandelt und zerstört alle Monster auf dem Spielfeld. „Grabwächters Spion“ muss nicht offen auf dem Spielfeld liegen, damit sein Effekt korrekt abgehandelt wird. „Grabwächters Spion“ wird abgehandelt und spezialbeschwört ein „Gravekeeper“-Monster aus dem Deck."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -15158,7 +15587,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Gravitationskugel",
 			"x": "FLIPP: Ändere die Kampfpositionen aller offenen Monster, die dein Gegner kontrolliert.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -15227,6 +15659,9 @@ window.EDCARDS_DE=[
 				"Spirit-Monster sind trotzdem Effektmonster.",
 				"Wurde es zerstört oder aus dem Spiel entfernt, kehrt es nicht auf die Hand seines Besitzers zurück.",
 				"Ein Spirit-Monster kehrt während der End Phase auf die Hand seines Besitzers zurück, auch wenn der Gegner es von seiner Hand gespielt hat (durch den Effekt von „Austausch“)."
+			],
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
 			]
 		}
 	},
@@ -15254,7 +15689,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Großer Phantomdieb",
 			"x": "Falls diese Karte deinem Gegner Kampfschaden zufügt: Deklariere 1 Kartennamen; sieh dir die Hand deines Gegners an und falls du dies tust, wirf alle Karten mit dem Namen in seiner Hand ab.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -15350,7 +15788,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 2 gesetzte Zauber-/Fallenkarten auf dem Spielfeld; zerstöre die gewählten Ziele.",
 			"rDe": "<ul><li>Ist bei der Aktivierung des Effekts von „Greenkappa“ nur 1 verdeckte Zauber- oder Fallenkarte auf dem Spielfeld, verpufft der Effekt.</li><li>Du kannst an den Effekt von „Greenkappa“ anketten, auch mit den gewählten Zauber- oder Fallenkarten. Wird nur 1 der 2 Karten angekettet, wird „Greenkappa“ trotzdem abgehandelt und zerstört die andere. Wird „Greenkappa“ in einer Kette zu seinem Effekt zerstört (etwa durch „Reißender Tribut“), wird sein Effekt trotzdem abgehandelt.</li><li>Da „Greenkappa“ ein Ziel wählt, kannst du „Falsche Falle“ verwenden, um deine von „Greenkappa“ gewählten Fallenkarten zu retten.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Liegt bei der Aktivierung des Effekts von „Greenkappa“ nur 1 verdeckte Zauber- oder Fallenkarte auf dem Spielfeld, verfällt der Effekt.\n●Du kannst an den Effekt von „Greenkappa“ ketten, auch mit den gewählten Zauber- oder Fallenkarten. Wird nur 1 der 2 Karten gekettet, wird „Greenkappa“ trotzdem abgehandelt und zerstört die andere. Wird „Greenkappa“ in einer Kette an seinen Effekt zerstört (etwa mit „Reißender Tribut“), wird sein Effekt trotzdem abgehandelt.\n●Da „Greenkappa“ ein Ziel wählt, kannst du „Falsche Falle“ verwenden, um deine von „Greenkappa“ gewählte(n) Fallenkarte(n) zu retten."
+			"nrDe": "●Liegt bei der Aktivierung des Effekts von „Greenkappa“ nur 1 verdeckte Zauber- oder Fallenkarte auf dem Spielfeld, verfällt der Effekt.\n●Du kannst an den Effekt von „Greenkappa“ ketten, auch mit den gewählten Zauber- oder Fallenkarten. Wird nur 1 der 2 Karten gekettet, wird „Greenkappa“ trotzdem abgehandelt und zerstört die andere. Wird „Greenkappa“ in einer Kette an seinen Effekt zerstört (etwa mit „Reißender Tribut“), wird sein Effekt trotzdem abgehandelt.\n●Da „Greenkappa“ ein Ziel wählt, kannst du „Falsche Falle“ verwenden, um deine von „Greenkappa“ gewählte(n) Fallenkarte(n) zu retten.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -15448,7 +15889,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Dein Gegner kann für den Rest dieses Spielzugs keine Spezialbeschwörungen durchführen.",
 			"rDe": "<ul><li>Wird der Flippeffekt deines „Wachhund“ abgehandelt und später „Cyberdose“ offen gedreht, kann dein Gegner keines der aufgenommenen Monster als Spezialbeschwörung beschwören, und alle Monster, die normalerweise als Spezialbeschwörung beschworen würden, werden stattdessen zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird der Flippeffekt deines „Wachhund“ abgehandelt und wird später „Cyberdose“ offen gedreht, kann dein Gegner keines der aufgenommenen Monster als Spezialbeschwörung beschwören, und alle Monster, die normalerweise als Spezialbeschwörung beschworen würden, werden stattdessen zerstört."
+			"nrDe": "●Wird der Flippeffekt deines „Wachhund“ abgehandelt und wird später „Cyberdose“ offen gedreht, kann dein Gegner keines der aufgenommenen Monster als Spezialbeschwörung beschwören, und alle Monster, die normalerweise als Spezialbeschwörung beschworen würden, werden stattdessen zerstört.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -15468,7 +15912,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt: Du erhältst LP in Höhe der Grund-ATK des zerstörten Monsters im Friedhof.",
 			"rDe": "<ul><li>Der Beherrscher (nicht der Besitzer) von „Wächterengel Joan“ erhöht seine Life Points.</li><li>Wird „Wächterengel Joan“ im Kampf mit einem Monster mit gleicher ATK (wie einer weiteren „Wächterengel Joan“) zerstört, wird ihr Effekt NICHT aktiviert, da „Wächterengel Joan“ vom Spielfeld entfernt wurde.</li><li>Greift „Wächterengel Joan“ „Cyberdose“ an, wird der Effekt von „Wächterengel Joan“ nicht aktiviert, da sie zerstört wird, bevor „Cyberdose“ auf den Friedhof gelegt wird.</li></ul>",
 			"npDe": "① Falls diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt: Erhalte LP in Höhe der Original-ATK jenes Monsters (auch wenn es nicht mehr im Friedhof liegt).",
-			"nrDe": "●Der Beherrscher (nicht der Besitzer) von „Wächterengel Joan“ erhält die Lebenspunkte.\n●Wird „Wächterengel Joan“ im Kampf gegen ein Monster mit gleichen ATK zerstört (etwa ein anderes „Wächterengel Joan“), wird ihr Effekt NICHT aktiviert, da „Wächterengel Joan“ vom Spielfeld entfernt wurde.\n●Greift „Wächterengel Joan“ „Cyberdose“ an, wird der Effekt von „Wächterengel Joan“ nicht aktiviert, da sie zerstört wird, bevor „Cyberdose“ auf den Friedhof gelegt wird."
+			"nrDe": "●Der Beherrscher (nicht der Besitzer) von „Wächterengel Joan“ erhält die Lebenspunkte.\n●Wird „Wächterengel Joan“ im Kampf gegen ein Monster mit gleichen ATK zerstört (etwa ein anderes „Wächterengel Joan“), wird ihr Effekt NICHT aktiviert, da „Wächterengel Joan“ vom Spielfeld entfernt wurde.\n●Greift „Wächterengel Joan“ „Cyberdose“ an, wird der Effekt von „Wächterengel Joan“ nicht aktiviert, da sie zerstört wird, bevor „Cyberdose“ auf den Friedhof gelegt wird.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -15488,6 +15935,9 @@ window.EDCARDS_DE=[
 				"Du kannst „Wächter von Elma“ normal-, flipp- oder spezialbeschwören, auch wenn der Effekt deines „Elma, Schmetterlingsdolch“ durch „Kaiserlicher Befehl“ annulliert ist.",
 				"Wird „Cyberdose“ abgehandelt und nimmst du „Wächter von Elma“ auf, ohne „Elma, Schmetterlingsdolch“ auf deiner Spielfeldseite zu haben, kommt „Wächter von Elma“ auf deine Hand.",
 				"Diese Regeln gelten für alle sechs dieser Monster."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
 			]
 		}
 	},
@@ -15654,7 +16104,10 @@ window.EDCARDS_DE=[
 			"x": "Diese Karte kann nicht als Spezialbeschwörung beschworen werden. Diese Karte wird während der End Phase des Spielzugs, in dem sie als Normalbeschwörung beschworen oder aufgedeckt wurde, auf die Hand ihres Besitzers zurückgegeben. Falls diese Karte gegen ein Synchromonster kämpft, gib am Beginn des Damage Steps beide Monster auf die Hände ihrer Besitzer zurück (ohne Schadensberechnung).",
 			"rDe": "<ul><li>Der Effekt, „Gundari“ und das Synchromonster zurückzugeben, wird zu Beginn des Damage Step aktiviert.</li><li>Kämpft „Gundari“ mit einem Synchromonster, während „G.B. Jäger“ auf dem Spielfeld ist, wird „Gundari“ auf die Hand zurückgegeben und das Synchromonster bleibt auf dem Spielfeld.</li><li>Kämpft „Verbündeter der Gerechtigkeit Catastor“ mit „Gundari“, werden beide Effekte aktiviert und bilden eine Kette. Greift „Verbündeter der Gerechtigkeit Catastor“ „Gundari“ an, werden beide Monster auf die Hand bzw. ins Extra Deck zurückgegeben. Greift „Gundari“ „Verbündeter der Gerechtigkeit Catastor“ an, wird „Gundari“ zerstört und „Verbündeter der Gerechtigkeit Catastor“ kehrt ins Extra Deck zurück.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt, „Gundari“ und das Synchromonster zurückzugeben, wird zu Beginn des Damage Steps aktiviert.\n●Kämpft „Gundari“ gegen ein Synchromonster, während „G.B. Jäger“ auf dem Spielfeld liegt, wird „Gundari“ auf die Hand zurückgegeben und das Synchromonster bleibt auf dem Spielfeld.\n●Kämpft „Verbündeter der Gerechtigkeit Catastor“ gegen „Gundari“, werden beide Effekte aktiviert und bilden eine Kette. Greift „Verbündeter der Gerechtigkeit Catastor“ „Gundari“ an, werden beide Monster auf die Hand bzw. ins Extra Deck zurückgegeben. Greift „Gundari“ „Verbündeter der Gerechtigkeit Catastor“ an, wird „Gundari“ zerstört und „Verbündeter der Gerechtigkeit Catastor“ kehrt ins Extra Deck zurück."
+			"nrDe": "●Der Effekt, „Gundari“ und das Synchromonster zurückzugeben, wird zu Beginn des Damage Steps aktiviert.\n●Kämpft „Gundari“ gegen ein Synchromonster, während „G.B. Jäger“ auf dem Spielfeld liegt, wird „Gundari“ auf die Hand zurückgegeben und das Synchromonster bleibt auf dem Spielfeld.\n●Kämpft „Verbündeter der Gerechtigkeit Catastor“ gegen „Gundari“, werden beide Effekte aktiviert und bilden eine Kette. Greift „Verbündeter der Gerechtigkeit Catastor“ „Gundari“ an, werden beide Monster auf die Hand bzw. ins Extra Deck zurückgegeben. Greift „Gundari“ „Verbündeter der Gerechtigkeit Catastor“ an, wird „Gundari“ zerstört und „Verbündeter der Gerechtigkeit Catastor“ kehrt ins Extra Deck zurück.",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · verpflichtend · nicht, wenn eines der beiden Monster verdeckt ist (gesetzte Monster werden erst in Teilschritt 2 offen gedreht)\nAußerdem wird der Effekt von „Gundari“ gar nicht aktiviert, wenn das andere Monster kein Synchromonster ist."
+			]
 		}
 	},
 	{
@@ -15717,7 +16170,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Hade-Hane",
 			"x": "FLIPP: Du kannst bis zu 3 Monster auf dem Spielfeld auf die Hand ihrer Besitzer zurückgeben.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -15763,7 +16219,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Hamon, Herr des tosenden Donners",
 			"x": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss als Spezialbeschwörung (von deiner Hand) beschworen werden, indem du 3 offene Permanente Zauber, die du kontrollierst, auf den Friedhof legst. Falls diese Karte ein Monster eines Gegners durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner 1000 Schaden zu. Solange sich diese Karte in offener Verteidigungsposition befindet, können Monster, die dein Gegner kontrolliert, keine Monster als Ziel für Angriffe wählen, außer diesem.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -15806,7 +16265,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf mit einem angreifenden Monster, das dein Gegner kontrolliert, zerstört und auf den Friedhof gelegt wird, kannst du das Monster mit dieser Karte ausrüsten. Das ausgerüstete Monster verliert 1800 ATK. Wenn es zerstört und diese Karte auf den Friedhof gelegt wird, kannst du diese Karte als Spezialbeschwörung beschwören.",
 			"rDe": "<ul><li>Der Effekt von „Handschellendrache“ wählt bei seiner Aktivierung kein Ziel. Solange er an ein Monster angelegt ist, wählt er jedoch das ausgerüstete Monster als Ziel.</li><li>Wird „Handschellendrache“ durch seinen Effekt an ein Monster angelegt, kann „Schneider der Wankelmütigen“ nicht verwendet werden, um ihn an ein anderes Monster anzulegen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Handschellendrache“ wählt bei der Aktivierung kein Ziel. Solange er an ein Monster angelegt ist, wählt er jedoch das ausgerüstete Monster als Ziel.\n●Wird „Handschellendrache“ durch seinen Effekt an ein Monster angelegt, kann „Schneider der Wankelmütigen“ nicht verwendet werden, um ihn an ein anderes Monster anzulegen."
+			"nrDe": "●Der Effekt von „Handschellendrache“ wählt bei der Aktivierung kein Ziel. Solange er an ein Monster angelegt ist, wählt er jedoch das ausgerüstete Monster als Ziel.\n●Wird „Handschellendrache“ durch seinen Effekt an ein Monster angelegt, kann „Schneider der Wankelmütigen“ nicht verwendet werden, um ihn an ein anderes Monster anzulegen.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -15814,7 +16276,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Hane-Hane",
 			"x": "FLIPP: Gib 1 Monster auf dem Spielfeld auf die Hand seines Besitzers zurück.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -15984,7 +16449,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Ernteengel der Weisheit",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 Konterfalle in deinem Friedhof wählen; füge sie deiner Hand hinzu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -16403,7 +16871,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 FEUER Monster, das dein Gegner kontrolliert; übernimm die Kontrolle über das gewählte Ziel, solange diese Karte offen auf dem Spielfeld liegt.",
 			"rDe": "<ul><li>Kettet dein Gegner „Feindkontrolle“ an die Aktivierung des Flippeffekts eines „Verzauberer“-Monsters an und übernimmt die Kontrolle über den „Verzauberer“, verpufft der Flippeffekt.</li><li>Übernimmst du mit einem „Verzauberer“ die Kontrolle über das Monster des Gegners und übernimmt der Gegner mit „Überläufer“ die Kontrolle zurück, geht die Kontrolle nach Ablauf des Effekts von „Überläufer“ trotzdem auf dich zurück (obwohl es ursprünglich nicht dein Monster war).</li><li>Übernimmt dein Gegner mit „Schnappstahl“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt eines „Verzauberer“, um es zurückzuholen, behältst du die Kontrolle, solange der „Verzauberer“ offen auf dem Spielfeld ist.</li><li>Wird „Buch des Mondes“ an den Flippeffekt eines „Verzauberer“ angekettet, um das Zielmonster verdeckt zu drehen, verpufft der Effekt des „Verzauberer“.</li><li>Wird ein „Verzauberer“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird sein Effekt nicht erneut angewendet, wenn er wieder auf dem Spielfeld ist.</li><li>Ändert „DNA Transplantat“ die Eigenschaft eines Monsters, sodass es von einem „Verzauberer“ übernommen werden kann, und wird „DNA Transplantat“ danach zerstört, sodass die Eigenschaft des Monsters nicht mehr dem Effekt des „Verzauberer“ entspricht, verliert der Beherrscher des „Verzauberer“ die Kontrolle über das Monster.</li><li>Kontrolliert der Zugspieler einen „Verzauberer“ und ein durch dessen Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ und wählt das kontrollierte Monster als Ziel, und kettet der Gegner einen Effekt an, der den „Verzauberer“ zerstört, geht das kontrollierte Monster wieder unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Kettet dein Gegner „Feindkontrolle“ an die Aktivierung des Flippeffekts einer „Bezaubernden“ und übernimmt die Kontrolle über die „Bezaubernde“, verpufft der Flippeffekt.\n●Übernimmst du mit einer „Bezaubernden“ die Kontrolle über das Monster des Gegners und übernimmt der Gegner mit „Überläufer“ die Kontrolle zurück, geht die Kontrolle nach Ablauf des Effekts von „Überläufer“ trotzdem wieder auf dich über (obwohl es ursprünglich nicht dein Monster war).\n●Übernimmt dein Gegner mit „Schnappstahl“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt einer „Bezaubernden“, um es zurückzuholen, behältst du die Kontrolle, solange die „Bezaubernde“ offen auf dem Spielfeld liegt.\n●Wird „Buch des Mondes“ an den Flippeffekt einer „Bezaubernden“ angekettet, um das Zielmonster verdeckt zu drehen, verpufft der Effekt der „Bezaubernden“.\n●Wird eine „Bezaubernde“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird ihr Effekt bei der Rückkehr auf das Spielfeld nicht erneut angewendet.\n●Ändert „DNA Transplantat“ die Eigenschaft eines Monsters so, dass es von einer „Bezaubernden“ übernommen werden kann, und wird „DNA Transplantat“ dann zerstört, sodass die Eigenschaft des Monsters nicht mehr dem Effekt der „Bezaubernden“ entspricht, verliert der Beherrscher der „Bezaubernden“ die Kontrolle über das Monster.\n●Kontrolliert der Spieler am Zug eine „Bezaubernde“ und ein durch ihren Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ mit dem kontrollierten Monster als Ziel, und kettet der Gegner einen Effekt an, um die „Bezaubernde“ zu zerstören, kehrt das kontrollierte Monster unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört."
+			"nrDe": "●Kettet dein Gegner „Feindkontrolle“ an die Aktivierung des Flippeffekts einer „Bezaubernden“ und übernimmt die Kontrolle über die „Bezaubernde“, verpufft der Flippeffekt.\n●Übernimmst du mit einer „Bezaubernden“ die Kontrolle über das Monster des Gegners und übernimmt der Gegner mit „Überläufer“ die Kontrolle zurück, geht die Kontrolle nach Ablauf des Effekts von „Überläufer“ trotzdem wieder auf dich über (obwohl es ursprünglich nicht dein Monster war).\n●Übernimmt dein Gegner mit „Schnappstahl“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt einer „Bezaubernden“, um es zurückzuholen, behältst du die Kontrolle, solange die „Bezaubernde“ offen auf dem Spielfeld liegt.\n●Wird „Buch des Mondes“ an den Flippeffekt einer „Bezaubernden“ angekettet, um das Zielmonster verdeckt zu drehen, verpufft der Effekt der „Bezaubernden“.\n●Wird eine „Bezaubernde“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird ihr Effekt bei der Rückkehr auf das Spielfeld nicht erneut angewendet.\n●Ändert „DNA Transplantat“ die Eigenschaft eines Monsters so, dass es von einer „Bezaubernden“ übernommen werden kann, und wird „DNA Transplantat“ dann zerstört, sodass die Eigenschaft des Monsters nicht mehr dem Effekt der „Bezaubernden“ entspricht, verliert der Beherrscher der „Bezaubernden“ die Kontrolle über das Monster.\n●Kontrolliert der Spieler am Zug eine „Bezaubernde“ und ein durch ihren Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ mit dem kontrollierten Monster als Ziel, und kettet der Gegner einen Effekt an, um die „Bezaubernde“ zu zerstören, kehrt das kontrollierte Monster unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -16420,6 +16891,9 @@ window.EDCARDS_DE=[
 				"Spirit-Monster sind trotzdem Effektmonster.",
 				"Ein Spirit-Monster muss während der End Phase offen auf dem Spielfeld liegen, um auf die Hand seines Besitzers zurückzukehren. Wurde es zerstört oder aus dem Spiel entfernt, kehrt es nicht auf die Hand seines Besitzers zurück.",
 				"Ein Spirit-Monster kehrt während der End Phase auf die Hand seines Besitzers zurück, auch wenn der Gegner es von seiner Hand gespielt hat (durch den Effekt von „Austausch“)."
+			],
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
 			]
 		}
 	},
@@ -16444,7 +16918,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Hiros Schattenspäher",
 			"x": "FLIPP: Dein Gegner zieht 3 Karten. Beide Spieler schauen sich die Karten an. Alle Zauberkarten unter den gezogenen Karten werden auf den Friedhof abgeworfen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -16514,7 +16991,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, beschwöre 1 „Schachtelhalm-Spielmarke“ (Typ Pflanze/WIND/Stufe 1/ATK 0/DEF 0) als Spezialbeschwörung in Verteidigungsposition auf die Spielfeldseite deines Gegners. Wenn diese Spielmarke durch Kampf mit einem Monster vom Typ Pflanze zerstört wird, legt ihr Beherrscher 1 Karte von seiner Hand auf den Friedhof.",
 			"rDe": "<ul><li>Wird „Schachtelhalm“ mit „Verbot“ angesagt, nachdem die „Schachtelhalm-Spielmarke“ als Spezialbeschwörung beschworen wurde, wird der Abwurfeffekt angewendet, wenn die „Schachtelhalm-Spielmarke“ zerstört wird.</li><li>Wird eine „Schachtelhalm-Spielmarke“ durch den Effekt des „Schachtelhalm“ deines Gegners auf deiner Spielfeldseite als Spezialbeschwörung beschworen, wird sie im Kampf mit einem Monster vom Typ Pflanze zerstört und legst du eine Karte aus deiner Hand auf den Friedhof, wird der Effekt von „Elefantenstatue des Unglücks“ nicht aktiviert, wenn du sie auf den Friedhof legst.</li><li>1 Karte aus deiner Hand auf den Friedhof zu legen, wenn die „Schachtelhalm-Spielmarke“ im Kampf mit einem Monster vom Typ Pflanze zerstört wird, beginnt keine Kette.</li><li>Wird „Gehirnwäsche aufheben“ oder „Siegel des Besitzes“ aktiviert, geht die Kontrolle über die „Schachtelhalm-Spielmarke“ auf den Spieler über, der den Effekt von „Schachtelhalm“ aktiviert hat.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird „Schachtelhalm“ nach der Spezialbeschwörung der „Schachtelhalm“-Spielmarke mit „Verbot“ benannt, wird der Abwerf-Effekt angewendet, wenn die „Schachtelhalm“-Spielmarke zerstört wird.\n●Wird durch den Effekt des „Schachtelhalm“ deines Gegners eine „Schachtelhalm“-Spielmarke auf deine Spielfeldseite als Spezialbeschwörung beschworen, im Kampf mit einem Monster vom Typ Pflanze zerstört, und legst du eine Karte von deiner Hand auf den Friedhof, wird der Effekt von „Elefantenstatue des Unglücks“ nicht aktiviert, wenn du sie auf den Friedhof legst.\n●1 Karte von deiner Hand auf den Friedhof zu legen, wenn die „Schachtelhalm“-Spielmarke im Kampf mit einem Monster vom Typ Pflanze zerstört wird, startet keine Kette.\n●Wird „Gehirnwäsche aufheben“ oder „Siegel des Besitzes“ aktiviert, geht die Kontrolle über die „Schachtelhalm“-Spielmarke an den Spieler über, der den Effekt von „Schachtelhalm“ aktiviert hat."
+			"nrDe": "●Wird „Schachtelhalm“ nach der Spezialbeschwörung der „Schachtelhalm“-Spielmarke mit „Verbot“ benannt, wird der Abwerf-Effekt angewendet, wenn die „Schachtelhalm“-Spielmarke zerstört wird.\n●Wird durch den Effekt des „Schachtelhalm“ deines Gegners eine „Schachtelhalm“-Spielmarke auf deine Spielfeldseite als Spezialbeschwörung beschworen, im Kampf mit einem Monster vom Typ Pflanze zerstört, und legst du eine Karte von deiner Hand auf den Friedhof, wird der Effekt von „Elefantenstatue des Unglücks“ nicht aktiviert, wenn du sie auf den Friedhof legst.\n●1 Karte von deiner Hand auf den Friedhof zu legen, wenn die „Schachtelhalm“-Spielmarke im Kampf mit einem Monster vom Typ Pflanze zerstört wird, startet keine Kette.\n●Wird „Gehirnwäsche aufheben“ oder „Siegel des Besitzes“ aktiviert, geht die Kontrolle über die „Schachtelhalm“-Spielmarke an den Spieler über, der den Effekt von „Schachtelhalm“ aktiviert hat.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -16578,7 +17058,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Heulendes Insekt",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 Monster vom Typ Insekt mit 1500 oder weniger ATK als Spezialbeschwörung von deinem Deck beschwören.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -16684,7 +17167,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte ein Monster eines Gegners durch Kampf zerstört und auf den Friedhof legt: Du kannst 1 „Hydrogeddon“ als Spezialbeschwörung von deinem Deck beschwören.",
 			"rDe": "<ul><li>Kämpft diese Karte mit einem Monster mit gleicher ATK und werden beide zerstört, kannst du keinen „Hydrogeddon“ aus deinem Deck als Spezialbeschwörung beschwören.</li></ul>",
 			"npDe": "① Falls diese Karte ein Monster des Gegners durch Kampf zerstört und auf den Friedhof legt: Du kannst 1 „Hydrogeddon“ aus deinem Deck als Spezialbeschwörung beschwören.",
-			"nrDe": "● Der Effekt dieser Karte nennt ausdrücklich „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt."
+			"nrDe": "● Der Effekt dieser Karte nennt ausdrücklich „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -16694,7 +17180,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst eine beliebige Anzahl „Hyäne“ als Spezialbeschwörung von deinem Deck beschwören.",
 			"rDe": "<ul><li>Da der Effekt von „Hyäne“ im Friedhof aktiviert wird, erhält der Besitzer von „Hyäne“ den Effekt. Kontrolliert also dein Gegner deine „Hyäne“ und wird sie zerstört, erhältst du den Effekt.</li><li>Du kannst mit diesem Effekt mehr als 1 „Hyäne“ als Spezialbeschwörung beschwören.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Da der Effekt von „Hyäne“ im Friedhof aktiviert wird, erhält der Besitzer von „Hyäne“ den Effekt. Kontrolliert also dein Gegner deine „Hyäne“ und wird sie zerstört, erhältst du den Effekt.\n●Du kannst mit diesem Effekt mehr als 1 „Hyäne“ als Spezialbeschwörung beschwören."
+			"nrDe": "●Da der Effekt von „Hyäne“ im Friedhof aktiviert wird, erhält der Besitzer von „Hyäne“ den Effekt. Kontrolliert also dein Gegner deine „Hyäne“ und wird sie zerstört, erhältst du den Effekt.\n●Du kannst mit diesem Effekt mehr als 1 „Hyäne“ als Spezialbeschwörung beschwören.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -17070,7 +17559,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Infernohammer",
 			"x": "Wenn diese Karte ein Monster deines Gegners, als Ergebnis eines Kampfes, zerstört und auf den Friedhof legt, kannst du 1 offenes Monster auf der Spielfeldseite deines Gegners auswählen und es in die verdeckte Verteidigungepsoition bringen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -17100,7 +17592,10 @@ window.EDCARDS_DE=[
 			"x": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss erst als Spezialbeschwörung (von deiner Hand) beschworen werden, indem du 1 FEUER Monster von deinem Friedhof verbannst. Falls diese Karte ein Monster eines Gegners durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner 1500 Schaden zu.",
 			"rDe": "<ul><li>Kämpft „Inferno“ mit einem anderen Monster mit gleicher ATK, wird der Effekt von „Inferno“ nicht aktiviert, da es das andere Monster zerstören „und auf den Friedhof legen“ muss, und zu diesem Zeitpunkt ist Inferno nicht mehr auf dem Spielfeld, um seinen Effekt zu aktivieren.</li></ul><ul><li>Greift „Inferno“ eine verdeckte „Cyberdose“ an, wird „Inferno“ durch den Effekt von „Cyberdose“ zerstört und der Effekt von „Inferno“ wird nicht aktiviert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Kämpft Inferno gegen ein anderes Monster mit gleichen ATK, wird der Effekt von Inferno nicht aktiviert, da es das andere Monster zerstören und auf den Friedhof legen muss, und zu diesem Zeitpunkt liegt Inferno nicht mehr auf dem Spielfeld, um seinen Effekt zu aktivieren.\n●Greift Inferno einen verdeckten „Cyberdose“ an, wird Inferno durch den Effekt von „Cyberdose“ zerstört, und der Effekt von Inferno wird nicht aktiviert."
+			"nrDe": "●Kämpft Inferno gegen ein anderes Monster mit gleichen ATK, wird der Effekt von Inferno nicht aktiviert, da es das andere Monster zerstören und auf den Friedhof legen muss, und zu diesem Zeitpunkt liegt Inferno nicht mehr auf dem Spielfeld, um seinen Effekt zu aktivieren.\n●Greift Inferno einen verdeckten „Cyberdose“ an, wird Inferno durch den Effekt von „Cyberdose“ zerstört, und der Effekt von Inferno wird nicht aktiviert.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -17219,7 +17714,10 @@ window.EDCARDS_DE=[
 			"x": "Alle Insekt-Monster, die dein Gegner kontrolliert, werden in die Angriffsposition geändert. Falls diese Karte ein Insekt-Monster durch Kampf zerstört: Diese Karte erhält 500 ATK.",
 			"rDe": "<ul><li>Greifst du, solange „Insektenprinzessin“ auf deiner Spielfeldseite ist, ein verdecktes Monster vom Typ Insekt deines Gegners an, wird es nach dem Offendrehen (vor der Schadensberechnung) in Angriffsposition geändert.</li><li>Solange „Insektenprinzessin“ auf deiner Spielfeldseite ist, kann dein Gegner die Kampfposition seiner Monster vom Typ Insekt einmal während seines Spielzugs ändern, aber die Kampfposition wird sofort wieder in Angriffsposition geändert.</li><li>Hast du „Insektenprinzessin“ und einen „Grober Clown“ in Verteidigungsposition auf deiner Spielfeldseite, macht „DNA-Operation“ „Grober Clown“ zum Typ Insekt, und übernimmt dein Gegner mit „Überläufer“ die Kontrolle über „Grober Clown“, wird „Grober Clown“ aufgrund des Effekts von „Insektenprinzessin“ in Angriffsposition geändert und sein Effekt wird aktiviert.</li><li>„Insektenprinzessin“ erhält 500 ATK, wenn sie ein Spielmarkenmonster vom Typ Insekt zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Liegt „Insektenprinzessin“ auf deiner Spielfeldseite und greifst du ein verdecktes Monster vom Typ Insekt deines Gegners an, wird es nach dem Offendrehen (vor der Schadensberechnung) in die Angriffsposition geändert.\n●Liegt „Insektenprinzessin“ auf deiner Spielfeldseite, kann dein Gegner die Kampfposition seiner Monster vom Typ Insekt einmal in seinem Spielzug ändern, die Kampfposition wird aber sofort wieder in Angriffsposition geändert.\n●Hast du „Insektenprinzessin“ und einen „Grober Clown“ in Verteidigungsposition auf deiner Spielfeldseite, macht „DNA-Operation“ „Grober Clown“ zum Typ Insekt und übernimmt dein Gegner mit Change of Heart die Kontrolle über „Grober Clown“, wird „Grober Clown“ wegen des Effekts von „Insektenprinzessin“ in die Angriffsposition geändert und sein Effekt wird aktiviert.\n●„Insektenprinzessin“ erhält 500 ATK, wenn sie ein Spielmarkenmonster vom Typ Insekt zerstört."
+			"nrDe": "●Liegt „Insektenprinzessin“ auf deiner Spielfeldseite und greifst du ein verdecktes Monster vom Typ Insekt deines Gegners an, wird es nach dem Offendrehen (vor der Schadensberechnung) in die Angriffsposition geändert.\n●Liegt „Insektenprinzessin“ auf deiner Spielfeldseite, kann dein Gegner die Kampfposition seiner Monster vom Typ Insekt einmal in seinem Spielzug ändern, die Kampfposition wird aber sofort wieder in Angriffsposition geändert.\n●Hast du „Insektenprinzessin“ und einen „Grober Clown“ in Verteidigungsposition auf deiner Spielfeldseite, macht „DNA-Operation“ „Grober Clown“ zum Typ Insekt und übernimmt dein Gegner mit Change of Heart die Kontrolle über „Grober Clown“, wird „Grober Clown“ wegen des Effekts von „Insektenprinzessin“ in die Angriffsposition geändert und sein Effekt wird aktiviert.\n●„Insektenprinzessin“ erhält 500 ATK, wenn sie ein Spielmarkenmonster vom Typ Insekt zerstört.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -17349,7 +17847,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Thronangreifer",
 			"x": "FLIPP: Wähle 1 Monster auf der Spielfeldseite deines Gegners. Tausche die Kontrolle über das gewählte Monster und diese Karte. Dieser Effekt kann nicht in der Battle Phase aktiviert werden.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -17403,7 +17904,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Eisenschmied Kotetsu",
 			"x": "FLIPP: Füge deiner Hand 1 Ausrüstungszauber von deinem Deck hinzu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -17434,7 +17938,10 @@ window.EDCARDS_DE=[
 			"rDe": "<ul><li>Der (1)-Zündeffekt wählt diese Karte nicht als Ziel.<ul><li>Es gibt keine Kosten.</li><li>Wenn dieser Effekt abgehandelt wird, entferne alle „Eisenkette“-Monster in deinem Friedhof aus dem Spiel.</li></ul></li><li>Der (2) zwingende Trigger-Effekt wird in Unterschritt 5 – Nach der Schadensberechnung aktiviert.<ul><li>Es gibt keine Kosten. Die obersten 3 Karten des Decks deines Gegners werden bei der Abhandlung dieses Effekts auf den Friedhof gelegt.</li><li>Dieser Effekt gilt auch, solange „Makrokosmos“ aktiv ist. Die obersten 3 Karten werden stattdessen aus dem Spiel entfernt.</li></ul></li></ul>",
 			"npDe": "① Du kannst alle „Eisenketten“-Monster aus deinem Friedhof verbannen, und falls du das tust, erhält diese Karte bis zur End Phase 200 ATK für jede auf diese Weise verbannte Karte.\n② Falls diese Karte deinem Gegner Kampfschaden zufügt: Lege die obersten 3 Karten seines Decks auf den Friedhof.",
 			"nrDe": "● Monster zu verbannen, ist Teil des Effekts, keine Kosten. Es geschieht bei der Abhandlung des ①.\n● Liegen keine „Eisenketten“-Monster in deinem Friedhof, kannst du das ① nicht aktivieren.\n●Das ② ist verpflichtend.",
-			"dn": "-12"
+			"dn": "-12",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -17444,7 +17951,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt, füge deinem Gegner 300 Schaden zu. Einmal pro Spielzug kannst du 1 „Eisenketten“-Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deinem Friedhof beschwören, außer „Eisenketten-Mechaniker“. Diese Karte kann in dem Spielzug, in dem du diesen Effekt aktivierst, nicht angreifen.",
 			"rDe": "<ul><li>Der zweite Effekt von „Eisenketten-Mechaniker“ wählt 1 „Eisenkette“-Monster der Stufe 4 oder niedriger in deinem Friedhof als Ziel.</li><li>Greift „Eisenketten-Mechaniker“ an und wird sein Angriff annulliert, kann er seinen zweiten Effekt in der Main Phase 2 nicht aktivieren.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der zweite Effekt von „Eisenketten-Mechaniker“ wählt 1 Eisenketten-Monster der Stufe 4 oder niedriger in deinem Friedhof als Ziel.\n●Greift „Eisenketten-Mechaniker“ an und wird sein Angriff annulliert, kann er seinen zweiten Effekt in der Main Phase 2 nicht aktivieren."
+			"nrDe": "●Der zweite Effekt von „Eisenketten-Mechaniker“ wählt 1 Eisenketten-Monster der Stufe 4 oder niedriger in deinem Friedhof als Ziel.\n●Greift „Eisenketten-Mechaniker“ an und wird sein Angriff annulliert, kann er seinen zweiten Effekt in der Main Phase 2 nicht aktivieren.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -17454,7 +17964,10 @@ window.EDCARDS_DE=[
 			"x": "Während deiner Main Phase kannst du 1 offenes Monster, das dein Gegner kontrolliert, mit dieser Karte ausrüsten. Das Monster verliert 800 ATK und DEF. Wenn es durch Kampf zerstört und auf den Friedhof gelegt wird, legt sein Beherrscher die obersten Karten in Höhe seiner Stufe von seinem Deck auf den Friedhof.",
 			"rDe": "<ul><li>Der erste Effekt von „Eisenketten-Schlange“ wählt 1 offenes Monster, das dein Gegner kontrolliert, als Ziel.</li></ul><ul><li>Der Spieler, der das ausgerüstete Monster bei seiner Zerstörung kontrolliert hat, legt Karten von oben seines Decks auf den Friedhof.</li><li>Wird „Eisenketten-Schlange“ durch den Effekt einer anderen Karte an ein Monster angelegt, verliert das ausgerüstete Monster keine ATK und DEF. Wird das ausgerüstete Monster jedoch im Kampf zerstört und auf den Friedhof gelegt, wird der Effekt von „Eisenketten-Schlange“ aktiviert.</li></ul><ul><li>Wird das ausgerüstete Monster im Kampf zerstört und auf den Friedhof gelegt und hat sein Beherrscher weniger Karten im Deck als die Stufe des zerstörten Monsters, werden alle restlichen Karten seines Decks auf den Friedhof gelegt.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der erste Effekt von „Eisenketten-Schlange“ wählt 1 offenes Monster als Ziel, das dein Gegner kontrolliert.\n●Der Spieler, der das ausgerüstete Monster bei seiner Zerstörung kontrollierte, legt Karten von oben von seinem Deck auf den Friedhof.\n●Wird „Eisenketten-Schlange“ durch den Effekt einer anderen Karte an ein Monster angelegt, verliert das ausgerüstete Monster keine ATK und DEF. Wird das ausgerüstete Monster jedoch durch Kampf zerstört und auf den Friedhof gelegt, wird der Effekt von „Eisenketten-Schlange“ aktiviert.\n●Wird das ausgerüstete Monster durch Kampf zerstört und auf den Friedhof gelegt und hat sein Beherrscher weniger Karten in seinem Deck, als die Stufe des zerstörten Monsters beträgt, wird jede restliche Karte seines Decks auf den Friedhof gelegt."
+			"nrDe": "●Der erste Effekt von „Eisenketten-Schlange“ wählt 1 offenes Monster als Ziel, das dein Gegner kontrolliert.\n●Der Spieler, der das ausgerüstete Monster bei seiner Zerstörung kontrollierte, legt Karten von oben von seinem Deck auf den Friedhof.\n●Wird „Eisenketten-Schlange“ durch den Effekt einer anderen Karte an ein Monster angelegt, verliert das ausgerüstete Monster keine ATK und DEF. Wird das ausgerüstete Monster jedoch durch Kampf zerstört und auf den Friedhof gelegt, wird der Effekt von „Eisenketten-Schlange“ aktiviert.\n●Wird das ausgerüstete Monster durch Kampf zerstört und auf den Friedhof gelegt und hat sein Beherrscher weniger Karten in seinem Deck, als die Stufe des zerstörten Monsters beträgt, wird jede restliche Karte seines Decks auf den Friedhof gelegt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -17577,7 +18090,10 @@ window.EDCARDS_DE=[
 			"erDe": "<strong>[Dauereffekt]</strong><em> Solange sich diese Karte in Angriffsposition befindet, können offene Monster vom Typ Maschine mit 1200 oder weniger ATK, die du kontrollierst, nicht durch die Effekte von Fallenkarten zerstört werden. </em><strong>[Trigger]</strong><em> Wenn diese offene Karte im Kampf zerstört und auf den Friedhof gelegt wird, kannst du 1 LICHT-Monster vom Typ Maschine der Stufe 4 aus deinem Deck deiner Hand hinzufügen.</em><br/><ul><li>Diese Karte muss offen sein, bevor sie als Angriffsziel gewählt wird, damit [Trigger] seine Aktivierungsbedingung erfüllt.</li><li>[Trigger] kann nicht aktiviert werden, wenn diese verdeckte Karte angegriffen, im Kampf zerstört und auf den Friedhof gelegt wird [<a href=\"https://www.pojo.biz/board/showpost.php?p=17414058&amp;postcount=14\" rel=\"noopener\" target=\"_blank\">REF</a>].<br/></li></ul>",
 			"rDe": "<ul><li>Der (1)-Dauereffekt gilt nur, solange diese Karte in offener Angriffsposition ist.<br/><ul><li>Dies gilt für die Effekte aller Arten von Fallenkarten (normal, permanent, Konter).<br/></li><li>Monster vom Typ Maschine mit 1200 oder weniger ATK, die du kontrollierst, können weiterhin durch Fallenkarten auf den Friedhof gelegt, auf die Hand / ins Deck zurückgegeben oder verbannt werden.<br/></li><li>Dies annulliert weder den Effekt noch die Aktivierung von Fallenkarten.<br/></li></ul></li><li>Der (2) optionale Trigger-Effekt wird im Friedhof aktiviert &amp; abgehandelt.<ul><li>Dieser Effekt wird in Unterschritt 7 – Ende des Damage Step aktiviert.</li><li>Diese Karte muss offen sein, bevor sie als Angriffsziel gewählt wird, damit dieser Effekt ausgelöst wird.<br/></li><li>Dieser Effekt kann nicht aktiviert werden, wenn diese verdeckte Karte angegriffen und im Kampf zerstört wird [<a href=\"https://www.pojo.biz/board/showpost.php?p=17414058&amp;postcount=14\" rel=\"noopener\" target=\"_blank\">REF</a>].<br/></li></ul></li></ul>",
 			"npDe": "① Solange diese Karte in Angriffsposition ist, können Maschinen mit 1200 oder weniger ATK, die du kontrollierst, nicht durch Falleneffekte zerstört werden. \n② Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird und bei der Angriffserklärung offen lag: \nDu kannst deiner Hand 1 LICHT-Maschine der Stufe 4 aus deinem Deck hinzufügen.",
-			"nrDe": "● Wurde diese gesetzte Karte durch Kampf zerstört, kannst du den ②-Effekt nicht aktivieren. Sie muss offen liegen, wenn sie als Angriffsziel gewählt wird. Dieses Ruling gilt auch für „Cyber Phönix“."
+			"nrDe": "● Wurde diese gesetzte Karte durch Kampf zerstört, kannst du den ②-Effekt nicht aktivieren. Sie muss offen liegen, wenn sie als Angriffsziel gewählt wird. Dieses Ruling gilt auch für „Cyber Phönix“.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -17708,7 +18224,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Jigen Bakudan",
 			"x": "FLIPP: Biete diese Karte während deiner Standby Phase als Tribut an, um alle Monster auf deiner Spielfeldseite zu zerstören und den Life Points deines Gegners soviel Schaden zuzufügen, wie die Hälfte der addierten ATK aller zerstörten Karten (ohne dieses Monster) beträgt.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -17777,7 +18296,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Übernimm die Kontrolle über 1 Monster auf der Spielfeldseite deines Gegners bis zum Ende des Spielzugs, in dem der Effekt dieser Karte aktiviert wurde. Wenn das kontrollierte Monster angreift, kann es die Life Points deines Gegners direkt angreifen.",
 			"rDe": "<ul><li>Wird „Maul des Dunklen Untergangs“ während des Spielzugs deines Gegners offen gedreht und sein Effekt aktiviert, endet er am Ende des Spielzugs deines Gegners. Du übernimmst die Kontrolle über ein Monster, kannst aber nicht mit ihm angreifen, da es nicht dein Spielzug ist.</li><li>Du kannst mit „Maul des Dunklen Untergangs“ die Kontrolle über ein verdecktes Monster übernehmen.</li><li>Du kannst ein Monster, über das du mit „Maul des Dunklen Untergangs“ die Kontrolle übernommen hast, als Tribut anbieten.</li><li>Übernimmst du mit „Maul des Dunklen Untergangs“ die Kontrolle über ein Union-Monster und legst es an dein Monster an, geht die Kontrolle über die Union-Monsterkarte am Ende des Spielzugs nicht an deinen Gegner zurück, da sie eine Ausrüstungszauberkarte ist.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird „Maul des Dunklen Untergangs“ im Spielzug deines Gegners geflippt und sein Effekt aktiviert, endet er am Ende des Spielzugs deines Gegners. Du übernimmst die Kontrolle über ein Monster, kannst aber nicht damit angreifen, da nicht dein Spielzug ist.\n●Du kannst mit „Maul des Dunklen Untergangs“ die Kontrolle über ein verdecktes Monster übernehmen.\n●Du kannst ein Monster als Tribut anbieten, über das du mit „Maul des Dunklen Untergangs“ die Kontrolle übernommen hast.\n●Übernimmst du mit „Maul des Dunklen Untergangs“ die Kontrolle über ein Union-Monster und legst es an dein Monster an, kehrt die Kontrolle über die Union-Monsterkarte am Ende des Spielzugs nicht zu deinem Gegner zurück, da sie eine Ausrüstungszauberkarte ist."
+			"nrDe": "●Wird „Maul des Dunklen Untergangs“ im Spielzug deines Gegners geflippt und sein Effekt aktiviert, endet er am Ende des Spielzugs deines Gegners. Du übernimmst die Kontrolle über ein Monster, kannst aber nicht damit angreifen, da nicht dein Spielzug ist.\n●Du kannst mit „Maul des Dunklen Untergangs“ die Kontrolle über ein verdecktes Monster übernehmen.\n●Du kannst ein Monster als Tribut anbieten, über das du mit „Maul des Dunklen Untergangs“ die Kontrolle übernommen hast.\n●Übernimmst du mit „Maul des Dunklen Untergangs“ die Kontrolle über ein Union-Monster und legst es an dein Monster an, kehrt die Kontrolle über die Union-Monsterkarte am Ende des Spielzugs nicht zu deinem Gegner zurück, da sie eine Ausrüstungszauberkarte ist.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -17936,7 +18458,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte ein Monster als Ergebnis eines Kampfes zerstört und dieses auf den Friedhof gelegt wird, füge den Life Points deines Gegners Schaden in Höhe von 500 Punkten x der Stufe des zerstörten Monsters zu.",
 			"rDe": "<ul><li>Die Stufe des zerstörten Monsters ist die ursprüngliche Stufe.</li><li>Du kannst „Pistolenlauf hinter der Tür“ gegen den Effekt von „KA-2 Des Schere“ einsetzen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Die Stufe des zerstörten Monsters ist die Originalstufe.\n●Du kannst „Pistolenlauf hinter der Tür“ gegen den Effekt von „KA-2 Des Schere“ verwenden."
+			"nrDe": "●Die Stufe des zerstörten Monsters ist die Originalstufe.\n●Du kannst „Pistolenlauf hinter der Tür“ gegen den Effekt von „KA-2 Des Schere“ verwenden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -18042,7 +18567,10 @@ window.EDCARDS_DE=[
 			"x": "Ein Monster das mit dieser Karte kämpft, wird nach der Schadensberechnung in die Verteidigungsposition gebracht.",
 			"rDe": "<ul><li>Greifst du „Känguru-Champion“ mit „Rasender Gorilla“ an, während „Letzte Angriffsbefehle“ auf dem Spielfeld ist, wird „Rasender Gorilla“ durch „Känguru-Champion“ in Verteidigungsposition geändert und durch seinen eigenen Effekt zerstört, bevor er wieder in Angriffsposition geändert werden kann.</li><li>Greift „Känguru-Champion“ ein Flipp-Effektmonster an, ist „Känguru-Champion“ Glied 1 der Kette und das Flipp-Effektmonster Glied 2.</li><li>Wird das Monster deines Gegners während der Schadensberechnung zerstört, kannst du den Effekt von „Känguru-Champion“ nicht anwenden.</li><li>An den Effekt von „Känguru-Champion“ kann angekettet werden. Nach der Schadensberechnung beginnt er eine neue Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Greifst du „Känguru-Champion“ mit „Rasender Gorilla“ an, während „Letzte Angriffsbefehle“ auf dem Spielfeld liegt, wird „Rasender Gorilla“ wegen „Känguru-Champion“ in die Verteidigungsposition geändert und durch seinen eigenen Effekt zerstört, bevor er wieder in die Angriffsposition geändert werden kann.\n●Greift „Känguru-Champion“ ein Flippeffekt-Monster an, ist „Känguru-Champion“ Schritt 1 der Kette und das Flippeffekt-Monster Schritt 2.\n●Wird das Monster deines Gegners während der Schadensberechnung zerstört, kannst du den Effekt von „Känguru-Champion“ nicht anwenden.\n●An den Effekt von „Känguru-Champion“ kann gekettet werden. Nach der Schadensberechnung startet er eine neue Kette."
+			"nrDe": "●Greifst du „Känguru-Champion“ mit „Rasender Gorilla“ an, während „Letzte Angriffsbefehle“ auf dem Spielfeld liegt, wird „Rasender Gorilla“ wegen „Känguru-Champion“ in die Verteidigungsposition geändert und durch seinen eigenen Effekt zerstört, bevor er wieder in die Angriffsposition geändert werden kann.\n●Greift „Känguru-Champion“ ein Flippeffekt-Monster an, ist „Känguru-Champion“ Schritt 1 der Kette und das Flippeffekt-Monster Schritt 2.\n●Wird das Monster deines Gegners während der Schadensberechnung zerstört, kannst du den Effekt von „Känguru-Champion“ nicht anwenden.\n●An den Effekt von „Känguru-Champion“ kann gekettet werden. Nach der Schadensberechnung startet er eine neue Kette.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -18248,6 +18776,9 @@ window.EDCARDS_DE=[
 				"Spirit-Monster sind trotzdem Effektmonster.",
 				"Ein Spirit-Monster muss während der End Phase offen auf dem Spielfeld liegen, um auf die Hand seines Besitzers zurückzukehren. Wurde es zerstört oder aus dem Spiel entfernt, kehrt es nicht auf die Hand seines Besitzers zurück.",
 				"Ein Spirit-Monster kehrt während der End Phase auf die Hand seines Besitzers zurück, auch wenn der Gegner es von seiner Hand gespielt hat (durch den Effekt von „Austausch“)."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -18311,7 +18842,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Felsbrocken von Koa'ki Meiru",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du deiner Hand 1 „Eisenkern von Koa'ki Meiru“ oder 1 „Koa'ki Meiru“-Monster der Stufe 4 oder niedriger von deinem Deck hinzufügen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -18321,7 +18855,10 @@ window.EDCARDS_DE=[
 			"x": "Während jeder deiner End Phasen, zerstöre diese Karte, es sei denn, du legt 1 „Eisenkern von Koa'ki Meiru“ von deiner Hand auf den Friedhof oder zeigst 1 Monster vom Typ Ungeheuer-Krieger in deiner Hand vor. Falls diese Karte eines Monster deines Gegners durch Kampf zerstört, kannst du deiner Hand 1 „Koa'ki Meiru“-Karte von deinem Friedhof hinzufügen.",
 			"rDe": "<ul><li>Dieser Effekt wählt 1 „Koa'ki Meiru“-Karte in deinem Friedhof als Ziel. Kämpft diese Karte gegen ein Monster mit derselben ATK und werden beide zerstört, wird ihr Effekt aktiviert.</li></ul>",
 			"npDe": "① Falls diese Karte ein Monster des Gegners durch Kampf zerstört: Du kannst 1 „Koa'ki Meiru“-Karte in deinem Friedhof wählen; gib sie auf deine Hand zurück.\nⓂ Während deiner End Phase zerstöre diese Karte, außer du deckst 1 Ungeheuer-Krieger auf deiner Hand auf \noder legst 1 „Eisenkern von Koa'ki Meiru“ von deiner Hand auf den Friedhof.",
-			"nrDe": "● Dieser Effekt nennt nicht „und auf den Friedhof legt“. Er löst am Ende des Damage Steps aus, auch wenn diese Karte nach der Schadensberechnung zerstört wird (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat. \n● Das Ⓜ im Text dieser Karte sind Erhaltungskosten. Sie sind kein Effekt, werden nicht aktiviert und können nicht annulliert werden."
+			"nrDe": "● Dieser Effekt nennt nicht „und auf den Friedhof legt“. Er löst am Ende des Damage Steps aus, auch wenn diese Karte nach der Schadensberechnung zerstört wird (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat. \n● Das Ⓜ im Text dieser Karte sind Erhaltungskosten. Sie sind kein Effekt, werden nicht aktiviert und können nicht annulliert werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -18629,7 +19166,10 @@ window.EDCARDS_DE=[
 			"de": "Kycoo, Geistzerstörer",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt: Du kannst bis zu 2 Monster in seinem Friedhof wählen; verbanne die gewählten Ziele. Dein Gegner kann keine Karten aus Friedhöfen verbannen.",
 			"rDe": "<ul><li>Der (1) optionale Trigger-Effekt wird in Unterschritt 5 – Nach der Schadensberechnung aktiviert.<ul><li>Dieser Effekt wählt bis zu 2 Monster im Friedhof deines Gegners als Ziel.</li><li>Dieser Effekt kann nicht aktiviert werden, solange „Tal der Toten“ aktiv ist.</li></ul></li><li>Der (2)-Dauereffekt wird nicht aktiviert.<ul><li>Dein Gegner kann keine Karten / Effekte aktivieren, die Karten in den Friedhöfen aus dem Spiel entfernen, weder als Kosten noch als Teil ihres Effekts.</li><li>Dein Gegner kann keine Monster wie „Chaos Hexer“ beschwören.</li></ul></li></ul>",
-			"npDe": "① Falls diese Karte Kampfschaden zufügt: \nDu kannst bis zu 2 Monster in seinem Friedhof wählen; verbanne jene Ziele.\n② Dein Gegner kann keine Karten aus einem Friedhof verbannen."
+			"npDe": "① Falls diese Karte Kampfschaden zufügt: \nDu kannst bis zu 2 Monster in seinem Friedhof wählen; verbanne jene Ziele.\n② Dein Gegner kann keine Karten aus einem Friedhof verbannen.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -18676,7 +19216,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Verbanne die obersten 3 Karten deines Decks; füge deinem Gegner 800 Schaden zu.",
 			"rDe": "<ul><li>Hast du weniger als 3 Karten im Deck, wenn diese Karte offen gedreht wird, wird ihr Flipp-Effekt nicht aktiviert.</li><li>3 Karten von oben deines Decks zu entfernen ist Teil der Abhandlung des Flipp-Effekts dieser Karte, nicht Teil der Kosten. Wird ihre Flippbeschwörung also durch „Feierliches Urteil“ annulliert, entfernst du keine Karten von oben deines Decks.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Hast du weniger als 3 Karten in deinem Deck, wenn diese Karte offen gedreht wird, wird ihr Flippeffekt nicht aktiviert.\n●3 Karten von oben aus deinem Deck zu entfernen, ist Teil der Abhandlung des Flippeffekts dieser Karte, nicht Teil der Kosten. Wird ihre Flippbeschwörung durch „Feierliches Urteil“ annulliert, entfernst du also keine Karten von oben aus deinem Deck."
+			"nrDe": "●Hast du weniger als 3 Karten in deinem Deck, wenn diese Karte offen gedreht wird, wird ihr Flippeffekt nicht aktiviert.\n●3 Karten von oben aus deinem Deck zu entfernen, ist Teil der Abhandlung des Flippeffekts dieser Karte, nicht Teil der Kosten. Wird ihre Flippbeschwörung durch „Feierliches Urteil“ annulliert, entfernst du also keine Karten von oben aus deinem Deck.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -18858,7 +19401,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte ein Monster, das sich in verdeckter Verteidigungsposition befindet, angreift, dieses als Ergebnis eines Kampfes zerstört und es auf den Friedhof gelegt wird, legt dein Gegner 1 zufällige Karte aus seiner Hand in sein Deck zurück. Das Deck wird anschließend gemischt.",
 			"rDe": "<ul><li>Greift dein „Jäger des Vermächtnisses“ dein Monster (das dein Gegner kontrolliert) auf der Spielfeldseite deines Gegners an, wird der Effekt von „Jäger des Vermächtnisses“ trotzdem aktiviert und dein Gegner legt eine Karte ins Deck zurück.</li><li>Greift „Jäger des Vermächtnisses“ einen verdeckten „Menschenfresserkäfer“ oder eine verdeckte „Cyberdose“ an, wird der Effekt von „Jäger des Vermächtnisses“ nicht angewendet, denn er wird aktiviert, wenn das von ihm zerstörte Monster auf den Friedhof gelegt wird, und „Jäger des Vermächtnisses“ ist in diesen Fällen nicht mehr auf dem Spielfeld.</li><li>Das von „Jäger des Vermächtnisses“ angegriffene Monster muss zu Beginn des Damage Step verdeckt sein, damit sein Effekt aktiviert wird. Greift „Jäger des Vermächtnisses“ also ein verdecktes Monster in Verteidigungsposition an und dein Gegner aktiviert „Waffenstillstand“, um das Monster offen zu drehen, wird der Effekt von „Jäger des Vermächtnisses“ NICHT angewendet. Greift „Jäger des Vermächtnisses“ dagegen ein offenes Monster an und „Buch des Mondes“ dreht es verdeckt, WIRD der Effekt von „Jäger des Vermächtnisses“ angewendet.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Greift dein „Jäger des Vermächtnisses“ dein Monster (von deinem Gegner kontrolliert) auf der Spielfeldseite deines Gegners an, wird der Effekt von „Jäger des Vermächtnisses“ trotzdem aktiviert, und dein Gegner legt eine Karte ins Deck zurück.\n●Greift „Jäger des Vermächtnisses“ einen verdeckten „Menschenfresserkäfer“ oder „Cyberdose“ an, wird der Effekt von „Jäger des Vermächtnisses“ nicht angewendet, da er aktiviert wird, wenn das von ihm zerstörte Monster auf den Friedhof gelegt wird, und „Jäger des Vermächtnisses“ in diesen Fällen nicht mehr auf dem Spielfeld liegt.\n●Das von „Jäger des Vermächtnisses“ angegriffene Monster muss zu Beginn des Damage Steps verdeckt liegen, damit der Effekt von „Jäger des Vermächtnisses“ aktiviert wird. Greift „Jäger des Vermächtnisses“ also ein verdecktes Monster in Verteidigungsposition an und aktiviert dein Gegner „Waffenstillstand“, um das Monster offen zu drehen, wird der Effekt von „Jäger des Vermächtnisses“ NICHT angewendet. Greift „Jäger des Vermächtnisses“ dagegen ein offenes Monster an und dreht „Buch des Mondes“ es verdeckt, WIRD der Effekt von „Jäger des Vermächtnisses“ angewendet."
+			"nrDe": "●Greift dein „Jäger des Vermächtnisses“ dein Monster (von deinem Gegner kontrolliert) auf der Spielfeldseite deines Gegners an, wird der Effekt von „Jäger des Vermächtnisses“ trotzdem aktiviert, und dein Gegner legt eine Karte ins Deck zurück.\n●Greift „Jäger des Vermächtnisses“ einen verdeckten „Menschenfresserkäfer“ oder „Cyberdose“ an, wird der Effekt von „Jäger des Vermächtnisses“ nicht angewendet, da er aktiviert wird, wenn das von ihm zerstörte Monster auf den Friedhof gelegt wird, und „Jäger des Vermächtnisses“ in diesen Fällen nicht mehr auf dem Spielfeld liegt.\n●Das von „Jäger des Vermächtnisses“ angegriffene Monster muss zu Beginn des Damage Steps verdeckt liegen, damit der Effekt von „Jäger des Vermächtnisses“ aktiviert wird. Greift „Jäger des Vermächtnisses“ also ein verdecktes Monster in Verteidigungsposition an und aktiviert dein Gegner „Waffenstillstand“, um das Monster offen zu drehen, wird der Effekt von „Jäger des Vermächtnisses“ NICHT angewendet. Greift „Jäger des Vermächtnisses“ dagegen ein offenes Monster an und dreht „Buch des Mondes“ es verdeckt, WIRD der Effekt von „Jäger des Vermächtnisses“ angewendet.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -19467,7 +20013,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte ein Monster eines Gegners durch Kampf zerstört: Aktiviere 1 dieser Effekte;\n●Diese Karte kann sofort einen zweiten Angriff durchführen.\n●Wähle 1 gesetzte Karte auf dem Spielfeld; zerstöre das gewählte Ziel.\n●Beschwöre 1 „Multi-Spielmarke“ (Maschine/LICHT/Stufe 4/ATK 1200/DEF 1200) als Spezialbeschwörung.",
 			"rDe": "<ul><li>Dieser Effekt wird am Ende des Damage Step aktiviert.</li><li>Der zweite Effekt wählt 1 gesetzte Karte auf dem Spielfeld als Ziel.</li><li>Auch wenn du den ersten Effekt dieser Karte aktivierst, musst du nicht direkt erneut angreifen.</li><li>Werden diese Karte und das Monster des Gegners im Kampf gegeneinander zerstört, kannst du trotzdem den zweiten oder dritten Effekt dieser Karte aktivieren.</li></ul>",
 			"npDe": "① Falls diese Karte ein Monster des Gegners durch Kampf zerstört: Aktiviere 1 dieser Effekte;\n● Einmal pro Spielzug kann diese Karte direkt hintereinander erneut angreifen.\n● Wähle 1 gesetzte Karte auf dem Spielfeld; zerstöre das gewählte Ziel.\n● Beschwöre 1 „Multi-Spielmarke“ (Maschine/LICHT/St. 4/ATK 1200/DEF 1200) als Spezialbeschwörung.",
-			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat."
+			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -19495,7 +20044,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Wähle 1 Monster vom Typ Pflanze in deinem Friedhof, außer „Herrscher des Gifts“; beschwöre das gewählte Ziel als Spezialbeschwörung.",
 			"rDe": "<ul><li>Durch den Effekt von „Herrscher des Gifts“ kann keine Karte namens „Herrscher des Gifts“ als Spezialbeschwörung beschworen werden; weder die, die als Folge eines Kampfes zerstört und auf den Friedhof gelegt wurde, noch ein anderes Exemplar von „Herrscher des Gifts“, das sich bereits im Friedhof befand.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Keine Karte namens „Herrscher des Gifts“ kann durch den Effekt von „Herrscher des Gifts“ als Spezialbeschwörung beschworen werden; weder das als Ergebnis eines Kampfes zerstörte und auf den Friedhof gelegte noch ein anderes Exemplar von „Herrscher des Gifts“, das bereits im Friedhof lag."
+			"nrDe": "●Keine Karte namens „Herrscher des Gifts“ kann durch den Effekt von „Herrscher des Gifts“ als Spezialbeschwörung beschworen werden; weder das als Ergebnis eines Kampfes zerstörte und auf den Friedhof gelegte noch ein anderes Exemplar von „Herrscher des Gifts“, das bereits im Friedhof lag.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -19544,7 +20096,10 @@ window.EDCARDS_DE=[
 			"de": "Lustiger Rattenfänger",
 			"x": "Diese Karte wird als ein Normales Monster behandelt, solange sie offen auf dem Spielfeld oder im Friedhof ist. Solange diese Karte offen auf dem Spielfeld ist, kannst du sie als Normalbeschwörung beschwören, damit sie als Effektmonster mit diesem Effekt behandelt wird:\n●Wenn diese Karte ein Monster deines Gegners durch Kampf zerstört und auf den Friedhof legt, ziehe 1 Karte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "Diese Rulings gelten für alle Zwillingsmonster: https://edisonformat.net/rules/compendium/gemini-monsters\n● Der Effekt dieser Karte nennt ausdrücklich „und auf den Friedhof legt“. Er löst am Ende des Damage Steps aus, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt."
+			"nrDe": "Diese Rulings gelten für alle Zwillingsmonster: https://edisonformat.net/rules/compendium/gemini-monsters\n● Der Effekt dieser Karte nennt ausdrücklich „und auf den Friedhof legt“. Er löst am Ende des Damage Steps aus, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder wenn diese Karte nicht mehr offen auf dem Spielfeld liegt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -19604,7 +20159,10 @@ window.EDCARDS_DE=[
 			"x": "Diese Karte kann nur mit der Ritualzauberkarte „Synthesezauber“ als Ritualbeschwörung beschworen werden. Wenn diese Karte deinem Gegner Kampfschaden zufügt, füge deinem Gegner 200 Schaden für jedes Normale Monster in deinem Friedhof zu.",
 			"rDe": "<ul><li>Dies ist ein Trigger-Effekt, der aktiviert wird, wenn Kampfschaden zugefügt wird.</li><li>Dieser Effekt wird auch aktiviert, wenn du keine normalen Monster in deinem Friedhof hast, wenn diese Karte Kampfschaden zufügt; der Effekt fügt dann aber keinen Schaden zu.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Dies ist ein Trigger-Effekt, der aktiviert wird, wenn Kampfschaden zugefügt wird.\n●Dieser Effekt wird auch aktiviert, wenn du keine Normalen Monster in deinem Friedhof hast, wenn diese Karte Kampfschaden zufügt, der Effekt fügt dann aber keinen Schaden zu."
+			"nrDe": "●Dies ist ein Trigger-Effekt, der aktiviert wird, wenn Kampfschaden zugefügt wird.\n●Dieser Effekt wird auch aktiviert, wenn du keine Normalen Monster in deinem Friedhof hast, wenn diese Karte Kampfschaden zufügt, der Effekt fügt dann aber keinen Schaden zu.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -19659,6 +20217,9 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"yDe": [
 				"Hast du kein „Kommandant Covington“ in deinem Deck, kann dein Gegner eine Überprüfung verlangen."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -19684,7 +20245,10 @@ window.EDCARDS_DE=[
 				"Wählt dein Gegner „Maschinenwesen Festung“ mit dem Effekt eines Effektmonsters als Ziel und kettet dann „Feindkontrolle“, um die Kontrolle über „Maschinenwesen Festung“ zu übernehmen, wirfst du keine Karte von der Hand deines Gegners ab, da es nicht mehr von einem gegnerischen Effekt als Ziel gewählt wird.",
 				"Hast du mehr als 1 „Maschinenwesen Festung“ auf dem Spielfeld und dein Gegner wählt sie alle als Ziel, wirfst du für jede als Ziel gewählte „Maschinenwesen Festung“ 1 Karte von der Hand deines Gegners ab."
 			],
-			"dn": "-12"
+			"dn": "-12",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -20059,7 +20623,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Grabe die obersten Karten deines Decks aus, bis du eine/n Zauber/Falle ausgräbst, dann füge die Karte deiner Hand hinzu, zusätzlich lege die übrigen Karten auf den Friedhof.",
 			"rDe": "<ul><li>Du musst die Karten deinem Gegner zeigen, einschließlich der, die du behältst.</li><li>Nimmst du dein gesamtes Deck auf und es waren keine Zauber- oder Fallenkarten darin, verpufft der Effekt von „Magischer Händler“.</li></ul>",
 			"npDe": "FLIPP: Lege Karten von oben von deinem Deck frei, bis du eine Zauber-/Fallenkarte freilegst, dann füge jene Karte deiner Hand hinzu, außerdem lege die übrigen Karten auf den Friedhof.",
-			"nrDe": "●Nimmst du dein gesamtes Deck auf und war keine Zauber-/Fallenkarte dabei, werden die übrigen Karten zurück ins Deck gemischt.\nGilt „Donnerkönig Rai-Oh“, werden alle aufgedeckten Karten, einschließlich der Zauber-/Fallenkarte, auf den Friedhof gelegt."
+			"nrDe": "●Nimmst du dein gesamtes Deck auf und war keine Zauber-/Fallenkarte dabei, werden die übrigen Karten zurück ins Deck gemischt.\nGilt „Donnerkönig Rai-Oh“, werden alle aufgedeckten Karten, einschließlich der Zauber-/Fallenkarte, auf den Friedhof gelegt.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -20069,7 +20636,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Lege 1 Zauberzählmarke auf jede offene Karte auf dem Spielfeld, auf die du eine Zauberzählmarke legen kannst.",
 			"rDe": "<ul><li>Dazu zählen auch Karten deines Gegners, auf die Zaubermarken gelegt werden können.</li></ul>",
 			"npDe": "FLIPP: Lege 1 Zaubermarke auf jede offene Karte auf dem Spielfeld, auf die du eine Zaubermarke legen kannst.",
-			"nrDe": "●„Jede offene Karte“ schließt die Karten deines Gegners ein."
+			"nrDe": "●„Jede offene Karte“ schließt die Karten deines Gegners ein.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -20156,7 +20726,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Magnadrache",
 			"x": "Falls diese Karte deinem Gegner Kampfschaden zufügt: Sie erhält 200 ATK.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -20180,7 +20753,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Magnetischer Moskito",
 			"x": "FLIPP: Zerstöre alle offenen Monster vom Typ Maschine auf dem Spielfeld.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -20213,7 +20789,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Makabere Jungfrau",
 			"x": "Jedes Mal, wenn diese Karte ein Monster deines Gegners durch Kampf zerstört, lege 1 Zauberzählmarke auf diese Karte. Diese Karte erhält 200 ATK für jede Zauberzählmarke auf dieser Karte.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -20437,7 +21016,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 Monster auf dem Spielfeld; zerstöre es.",
 			"rDe": "<ul><li>Ist „Menschenfresserkäfer“ das einzige Monster auf dem Spielfeld, wenn er umgedreht wird, zerstört er sich selbst.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Ist „Menschenfresserkäfer“ beim Flippen das einzige Monster auf dem Spielfeld, zerstört es sich selbst."
+			"nrDe": "●Ist „Menschenfresserkäfer“ beim Flippen das einzige Monster auf dem Spielfeld, zerstört es sich selbst.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -20560,6 +21142,9 @@ window.EDCARDS_DE=[
 				"Wird ein verdeckter „Marshmallon“ im Verteidigungsmodus von „Drillroid“ angegriffen, zerstört der Effekt von „Drillroid“ „Marshmallon“. Der Schaden durch den Effekt von „Marshmallon“ wird in diesem Fall nicht zugefügt.",
 				"„Göttlicher Zorn“ kann an den Schaden zufügenden Effekt von „Marshmallon“ gekettet werden.",
 				"Greift ein mit „Festungsbrecher-Balliste“ ausgerüstetes Monster einen verdeckten „Marshmallon“ im Verteidigungsmodus an, wird der Effekt von „Festungsbrecher-Balliste“, der die ATK des ausgerüsteten Monsters erhöht, während der Schadensberechnung angewendet. Nach der Schadensberechnung wird der Schaden zufügende Effekt von „Marshmallon“ aktiviert."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -20596,7 +21181,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Maske der Finsternis",
 			"x": "FLIPP: Wähle 1 Falle in deinem Friedhof; füge jenes gewählte Ziel deiner Hand hinzu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -20653,7 +21241,10 @@ window.EDCARDS_DE=[
 			"de": "Maskierter Chopper",
 			"x": "Falls diese Karte ein Monster deines Gegners durch Kampf zerstört, füge deinem Gegner 2000 Schaden zu.",
 			"npDe": "① Falls diese Karte ein Monster des Gegners durch Kampf zerstört: Dein Gegner erhält 2000 Schaden.",
-			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat."
+			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -20662,7 +21253,10 @@ window.EDCARDS_DE=[
 			"de": "Maskierter Drache",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 Monster vom Typ Drache mit 1500 oder weniger ATK als Spezialbeschwörung von deinem Deck beschwören.",
 			"npDe": "① Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird:\nDu kannst 1 Drachen mit 1500 oder weniger ATK aus deinem Deck als Spezialbeschwörung beschwören.",
-			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden."
+			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -20672,7 +21266,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte den Life Points deines Gegners Kampfschaden zufügt, ziehe 1 Karte von deinem Deck.",
 			"rDe": "<ul><li>Der Effekt von „Maskierter Hexenmeister“ umfasst auch Kampfschaden, der entsteht, wenn er in Verteidigungsposition von einem Monster angegriffen wird, dessen ATK niedriger als die DEF von „Maskierter Hexenmeister“ ist.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Maskierter Hexenmeister“ schließt Kampfschaden ein, der entsteht, wenn es in Verteidigungsposition von einem Monster mit niedrigeren ATK als der DEF von „Maskierter Hexenmeister“ angegriffen wird."
+			"nrDe": "●Der Effekt von „Maskierter Hexenmeister“ schließt Kampfschaden ein, der entsteht, wenn es in Verteidigungsposition von einem Monster mit niedrigeren ATK als der DEF von „Maskierter Hexenmeister“ angegriffen wird.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -20773,7 +21370,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte ein Monster deines Gegners angreift, erhält diese Karte nur während des Damage Steps 400 ATK. Falls diese Karte ein Monster deines Gegners durch Kampf zerstört, bis zu deiner nächsten Standby Phase: Diese Karte wird Stufe 2 und ihre Grund-ATK und -DEF werden halbiert.",
 			"rDe": "<ul><li>Der Effekt, der die Stufe ändert und ATK/DEF dieser Karte halbiert, ist ein Trigger-Effekt, der am Ende des Damage Step aktiviert wird.</li><li>Wurden Stufe und ATK/DEF von „Max-Krieger“ durch seinen eigenen Effekt geändert und wird deine nächste Standby Phase übersprungen, kehren Stufe und ATK/DEF von „Max-Krieger“ zu Beginn der Main Phase 1 zum Normalwert zurück.</li><li>Setzt du den Effekt von „Angriffsrüstung“ ein, damit „Max-Krieger“ zweimal angreifen und zwei Monster zerstören kann, ist seine Stufe 2 und seine ursprüngliche ATK/DEF beträgt ¼ ihres aufgedruckten Werts.</li><li>Du wählst, wann während deiner Standby Phase Stufe und ursprüngliche ATK/DEF von „Max-Krieger“ zum Normalwert zurückkehren. Dies beginnt keine Kette.</li><li>Die halbierte ATK/DEF gilt als ursprüngliche ATK/DEF, solange der Effekt von „Max-Krieger“ angewendet wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt, die Stufe zu ändern und die ATK/DEF dieser Karte zu halbieren, ist ein Trigger-Effekt, der am Ende des Damage Steps aktiviert wird.\n●Wurden Stufe und ATK/DEF von „Max-Krieger“ durch seinen eigenen Effekt geändert und wird deine nächste Standby Phase übersprungen, kehren Stufe und ATK/DEF von „Max-Krieger“ zu Beginn der Main Phase 1 zum Normalwert zurück.\n●Verwendest du den Effekt von „Angriffsrüstung“, damit „Max-Krieger“ zweimal angreift und zwei Monster zerstört, ist seine Stufe 2 und seine Original-ATK/DEF betragen ¼ ihres aufgedruckten Werts.\n●Du wählst, wann während deiner Standby Phase Stufe und Original-ATK/DEF von „Max-Krieger“ zum Normalwert zurückkehren. Das startet keine Kette.\n●Die halbierten ATK/DEF gelten als Original-ATK/DEF, solange der Effekt von „Max-Krieger“ angewendet wird."
+			"nrDe": "●Der Effekt, die Stufe zu ändern und die ATK/DEF dieser Karte zu halbieren, ist ein Trigger-Effekt, der am Ende des Damage Steps aktiviert wird.\n●Wurden Stufe und ATK/DEF von „Max-Krieger“ durch seinen eigenen Effekt geändert und wird deine nächste Standby Phase übersprungen, kehren Stufe und ATK/DEF von „Max-Krieger“ zu Beginn der Main Phase 1 zum Normalwert zurück.\n●Verwendest du den Effekt von „Angriffsrüstung“, damit „Max-Krieger“ zweimal angreift und zwei Monster zerstört, ist seine Stufe 2 und seine Original-ATK/DEF betragen ¼ ihres aufgedruckten Werts.\n●Du wählst, wann während deiner Standby Phase Stufe und Original-ATK/DEF von „Max-Krieger“ zum Normalwert zurückkehren. Das startet keine Kette.\n●Die halbierten ATK/DEF gelten als Original-ATK/DEF, solange der Effekt von „Max-Krieger“ angewendet wird.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -20801,7 +21401,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte aufgedeckt wird, wähle 1 Karte auf dem Spielfeld und füge ihrem Beherrscher 500 Schaden zu. Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du 1 „Mecha-Häschen“ als Spezialbeschwörung von deinem Deck in die verdeckte Verteidigungsposition beschwören.",
 			"rDe": "<ul><li>Der Effekt von „Mecha-Häschen“ wählt 1 Karte auf dem Spielfeld als Ziel. Wird ein Effekt angekettet, der die gewählte Karte vom Spielfeld entfernt, verpufft der Effekt von „Mecha-Häschen“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Mecha-Häschen“ wählt 1 Karte auf dem Spielfeld als Ziel. Wird ein Effekt gekettet, der die gewählte Karte vom Spielfeld entfernt, verfällt der Effekt von „Mecha-Häschen“."
+			"nrDe": "●Der Effekt von „Mecha-Häschen“ wählt 1 Karte auf dem Spielfeld als Ziel. Wird ein Effekt gekettet, der die gewählte Karte vom Spielfeld entfernt, verfällt der Effekt von „Mecha-Häschen“.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -20811,7 +21414,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte als Ergebnis eines Kampfes zerstört und in den Friedhof gelegt wird, fügen den Life Points beider Spieler 1000 Punkte Schaden zu. Wenn diese Karte, außer als Ergebnis eines Kampfes, zerstört und in den Friedhof gelegt wird, füge den Life Points deines Gegners 1000 Punkte Schaden zu.",
 			"rDe": "<ul><li>Wird „Maschinenhund Marron“ mitten in einer Kette zerstört, beginnt sein Effekt eine neue Kette, wenn die aktuelle Kette vollständig abgehandelt ist.</li><li>Du kannst „Pistolenlauf hinter der Tür“ gegen jeden der beiden Effekte von „Maschinenhund Marron“ einsetzen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird „Maschinenhund Marron“ mitten in einer Kette zerstört, startet sein Effekt eine neue Kette, wenn die aktuelle Kette vollständig abgehandelt ist.\n●Du kannst „Pistolenlauf hinter der Tür“ gegen jeden der beiden Effekte von „Maschinenhund Marron“ verwenden."
+			"nrDe": "●Wird „Maschinenhund Marron“ mitten in einer Kette zerstört, startet sein Effekt eine neue Kette, wenn die aktuelle Kette vollständig abgehandelt ist.\n●Du kannst „Pistolenlauf hinter der Tür“ gegen jeden der beiden Effekte von „Maschinenhund Marron“ verwenden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -20871,7 +21477,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Mefist, infernalischer General",
 			"x": "Falls diese Karte ein Monster in Verteidigungsposition angreift, füge durchschlagenden Kampfschaden zu. Falls diese Karte deinem Gegner Kampfschaden zufügt: Lasse deinen Gegner 1 zufällige Karte abwerfen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -21229,7 +21838,10 @@ window.EDCARDS_DE=[
 			"x": "Jedes Mal, wenn diese Karte 1 Monster auf der Spielfeldseite deines Gegners als Ergebnis eines Kampfes zerstört und es auf den Friedhof legt, erhöhe die ATK dieser Karte um 500 Punkte.",
 			"rDe": "<ul><li>Der Effekt von „Millennium Skorpion“ ist ein Trigger-Effekt. Er wird jedes Mal aktiviert, wenn er ein Monster auf der Spielfeldseite deines Gegners als Folge eines Kampfes zerstört und auf den Friedhof legt. An diesen Effekt kann angekettet werden. Du kannst „Göttlicher Zorn“ dagegen aktivieren.</li><li>Greift „Millennium Skorpion“ ein Spielmarkenmonster an und zerstört es, wird der Effekt von „Millennium Skorpion“ nicht aktiviert, da ein Spielmarkenmonster nicht auf den Friedhof gelegt wird.</li><li>Hat „Millennium Skorpion“ durch seinen Effekt eine ATK-Erhöhung, wird aber mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt oder verdeckt gedreht, wird der Effekt zurückgesetzt und seine ATK kehrt zum Normalwert zurück.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Millennium Skorpion“ ist ein Trigger-Effekt. Er wird jedes Mal aktiviert, wenn er ein Monster auf der Spielfeldseite deines Gegners als Ergebnis eines Kampfes zerstört und auf den Friedhof legt. An diesen Effekt kann gekettet werden. Du kannst „Göttlicher Zorn“ dagegen aktivieren.\n●Greift „Millennium Skorpion“ ein Spielmarkenmonster an und zerstört es, wird der Effekt von „Millennium Skorpion“ nicht aktiviert, da ein Spielmarkenmonster nicht auf den Friedhof gelegt wird.\n●Hat „Millennium Skorpion“ durch seinen Effekt ATK erhalten, wird aber mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt oder verdeckt gedreht, wird der Effekt zurückgesetzt und seine ATK kehren zum Normalwert zurück."
+			"nrDe": "●Der Effekt von „Millennium Skorpion“ ist ein Trigger-Effekt. Er wird jedes Mal aktiviert, wenn er ein Monster auf der Spielfeldseite deines Gegners als Ergebnis eines Kampfes zerstört und auf den Friedhof legt. An diesen Effekt kann gekettet werden. Du kannst „Göttlicher Zorn“ dagegen aktivieren.\n●Greift „Millennium Skorpion“ ein Spielmarkenmonster an und zerstört es, wird der Effekt von „Millennium Skorpion“ nicht aktiviert, da ein Spielmarkenmonster nicht auf den Friedhof gelegt wird.\n●Hat „Millennium Skorpion“ durch seinen Effekt ATK erhalten, wird aber mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt oder verdeckt gedreht, wird der Effekt zurückgesetzt und seine ATK kehren zum Normalwert zurück.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -21357,7 +21969,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte als Ergebnis eines Kampfes auf den Friedhof gelegt wird, füge den Life Points deines Gegners 500 Punkte Schaden zu.",
 			"rDe": "<ul><li>Der Effekt von „Minengolem“ ist ein Trigger-Effekt, der aktiviert wird, wenn „Minengolem“ als Folge eines Kampfes zerstört und auf den Friedhof gelegt wird. An ihn kann angekettet werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Minengolem“ ist ein Trigger-Effekt, der aktiviert wird, wenn „Minengolem“ nach seiner Zerstörung als Ergebnis eines Kampfes auf den Friedhof gelegt wird. An ihn kann gekettet werden."
+			"nrDe": "●Der Effekt von „Minengolem“ ist ein Trigger-Effekt, der aktiviert wird, wenn „Minengolem“ nach seiner Zerstörung als Ergebnis eines Kampfes auf den Friedhof gelegt wird. An ihn kann gekettet werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -21428,7 +22043,10 @@ window.EDCARDS_DE=[
 			"x": "Falls du einen „Wunderflipper“ kontrollierst, kannst du diese Karte nicht beschwören. Dein Gegner kann keine anderen offenen Monster als Ziel eines Angriffs wählen. Falls diese Karte durch Kampf zerstört wird, beschwöre sie am Ende der Battle Phase als Spezialbeschwörung auf die Spielfeldseite deines Gegners. Falls diese Karte durch den Effekt einer Zauber- oder Fallenkarte zerstört wird, zerstöre 1 Monster, das dein Gegner kontrolliert.",
 			"rDe": "<ul><li>Wird „Wunderflipper“ verdeckt durch eine Zauber- oder Fallenkarte zerstört, wird sein Effekt zum Zerstören von 1 Monster aktiviert. Dieser Effekt wählt das zu zerstörende Monster als Ziel.</li><li>Hast du einen „Wunderflipper“ offen auf deiner Spielfeldseite, kannst du kein weiteres Exemplar von „Wunderflipper“ mit „Wiedergeburt“ oder „Seichtes Grab“ als Spezialbeschwörung beschwören.</li><li>Wird „Wunderflipper“ bei seiner Zerstörung im Kampf aus dem Spiel entfernt, wird sein Effekt trotzdem aktiviert und er wird auf die Spielfeldseite des Gegners als Spezialbeschwörung beschworen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird „Wunderflipper“ verdeckt durch eine Zauber- oder Fallenkarte zerstört, wird sein Effekt aktiviert, 1 Monster zu zerstören. Dieser Effekt wählt das zu zerstörende Monster als Ziel.\n●Hast du einen offenen „Wunderflipper“ auf deiner Spielfeldseite, kannst du kein weiteres Exemplar von „Wunderflipper“ mit „Wiedergeburt“ oder „Seichtes Grab“ als Spezialbeschwörung beschwören.\n●Wird „Wunderflipper“ bei seiner Zerstörung im Kampf aus dem Spiel entfernt, wird sein Effekt trotzdem aktiviert, und er wird als Spezialbeschwörung auf die Spielfeldseite des Gegners beschworen."
+			"nrDe": "●Wird „Wunderflipper“ verdeckt durch eine Zauber- oder Fallenkarte zerstört, wird sein Effekt aktiviert, 1 Monster zu zerstören. Dieser Effekt wählt das zu zerstörende Monster als Ziel.\n●Hast du einen offenen „Wunderflipper“ auf deiner Spielfeldseite, kannst du kein weiteres Exemplar von „Wunderflipper“ mit „Wiedergeburt“ oder „Seichtes Grab“ als Spezialbeschwörung beschwören.\n●Wird „Wunderflipper“ bei seiner Zerstörung im Kampf aus dem Spiel entfernt, wird sein Effekt trotzdem aktiviert, und er wird als Spezialbeschwörung auf die Spielfeldseite des Gegners beschworen.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -21725,7 +22343,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Moja",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du deiner Hand 1 Monster vom Typ Ungeheuer der Stufe 4 von deinem Friedhof hinzufügen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -21920,6 +22541,9 @@ window.EDCARDS_DE=[
 			"nrDe": "Wird diese Karte offen gedreht und durch Kampf zerstört:\n● Diese Karte wird nicht ins Deck gemischt.\n● Diese Karte zählt nicht zur Anzahl der freizulegenden Karten.\n\nSpielmarken auf dem Spielfeld:\n● Werden vom Spielfeld entfernt, gelten aber nicht als zerstört.\n● Zählen nicht zur Anzahl der freizulegenden Karten.\n\nFallenmonster:\n● Werden ins Deck gemischt.\n● Zählen nicht zur Anzahl der freizulegenden Karten.\n● Können nicht als Spezialbeschwörung beschworen werden, wenn sie freigelegt werden.\n\nFusion/Synchro auf dem Spielfeld:\n● Werden ins Extra Deck zurückgelegt.\n● Zählen nicht zur Anzahl der freizulegenden Karten.\n\nFreigelegte Monster der Stufe 5+ oder Monster, die nicht als Spezialbeschwörung beschworen werden können:\n● Werden auf den Friedhof gelegt, nicht als Spezialbeschwörung beschworen.\n● Zählen trotzdem zur Gesamtzahl der freigelegten Karten.\n\nGegen „Licht der Vermittlung“:\n● Dieser Effekt wird normal abgehandelt, die Monster werden aber stattdessen in offener Verteidigungsposition beschworen.\n\nGegen „G.B. Jäger“:\n● Dieser Effekt wird trotzdem aktiviert (er ist verpflichtend), aber nichts wird freigelegt.\n● Der Effekt von „Unterdrückungsherrschaft“ kann trotzdem gekettet werden.\n\nGegen „Finsterer Simorgh“:\n● Dieser Effekt wird trotzdem aktiviert.\n● Wurde „Finsterer Simorgh“ ins Deck gemischt, können trotzdem Monster als Spezialbeschwörung beschworen werden.\n● Wurde „Finsterer Simorgh“ nicht ins Deck gemischt, werden alle freigelegten Karten auf den Friedhof gelegt.\n\nGegen „Rivalität der Kriegsherren“/„Gozen-Match“:\n● Dieser Effekt wird normal abgehandelt, da die Monster verdeckt beschworen werden.",
 			"yDe": [
 				"Werden „Einbildungsunterweltler“ oder „Finsterer Simorgh“ angewendet, wird dieser Effekt trotzdem aktiviert, da er verpflichtend ist. Diese Karten werden ins Deck gemischt, und jeder Spieler kann trotzdem auf diese Weise verdeckt spezialbeschwören."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -21930,7 +22554,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Beide Spieler werfen so viele Karten wie möglich von ihren Händen ab, dann zieht jeder Spieler 5 Karten.",
 			"rDe": "<ul><li>Hat einer der Spieler weniger als 5 Karten im Deck, wenn der Flipp-Effekt dieser Karte aktiviert wird, verliert dieser Spieler das Duell, da im Text dieser Karte „ziehen“ steht.</li></ul>",
 			"npDe": "① FLIPP: Jeder Spieler wirft seine Hand ab und zieht dann 5 Karten.",
-			"nrDe": "● Das Abwerfen geschieht vor dem Ziehen, wodurch Karten wie „Jinzo - Rückholer“ ihr Timing verpassen können.\nMehr zum Thema Timing findest du hier:\nhttps://edisonformat.net/rules/compendium/missing-the-timing"
+			"nrDe": "● Das Abwerfen geschieht vor dem Ziehen, wodurch Karten wie „Jinzo - Rückholer“ ihr Timing verpassen können.\nMehr zum Thema Timing findest du hier:\nhttps://edisonformat.net/rules/compendium/missing-the-timing",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -21988,7 +22615,10 @@ window.EDCARDS_DE=[
 			"x": "●Solange in Angriffsposition: Wenn diese Karte durch Kampf zerstört wird, kannst du 1 „Morphtronisch“-Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deiner Hand oder deinem Friedhof beschwören, außer „Morphtronische Kamera“.\n●Solange in Verteidigungsposition: „Morphtronisch“-Monster auf dem Spielfeld können nicht als Ziel für Effekte gewählt werden.",
 			"rDe": "<ul><li>Solange „Kräfte rauben“ aktiv ist, können die Angriffs- und Verteidigungspositionseffekte von „Morphtronische Kamera“ nicht aktiviert werden, da die Effekte „Solange in Angriffsposition“ und „Solange in Verteidigungsposition“ annulliert sind. Wird „Morphtronische Kamera“ in Angriffsposition im Kampf zerstört, wird ihr Effekt nicht aktiviert, da sie im Kampf zerstört wurde, während ihr Effekt „Solange in Angriffsposition“ annulliert war.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Solange „Kräfte rauben“ aktiv ist, können die Effekte in Angriffs- und Verteidigungsposition von „Morphtronische Kamera“ nicht aktiviert werden, da die Effekte „Solange in Angriffsposition“ und „Solange in Verteidigungsposition“ annulliert sind. Wird „Morphtronische Kamera“ in Angriffsposition durch Kampf zerstört, wird sein Effekt nicht aktiviert, da es durch Kampf zerstört wurde, während sein Effekt „Solange in Angriffsposition“ annulliert war."
+			"nrDe": "●Solange „Kräfte rauben“ aktiv ist, können die Effekte in Angriffs- und Verteidigungsposition von „Morphtronische Kamera“ nicht aktiviert werden, da die Effekte „Solange in Angriffsposition“ und „Solange in Verteidigungsposition“ annulliert sind. Wird „Morphtronische Kamera“ in Angriffsposition durch Kampf zerstört, wird sein Effekt nicht aktiviert, da es durch Kampf zerstört wurde, während sein Effekt „Solange in Angriffsposition“ annulliert war.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -22182,7 +22812,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 WASSER Monster mit 1500 oder weniger ATK als Spezialbeschwörung von deinem Deck in die offene Angriffsposition beschwören.",
 			"rDe": "<ul><li>Greifst du mit deiner „Mutter Grizzly“ an und wird sie als Folge eines Kampfes zerstört, kannst du mit dem durch „Mutter Grizzly“ als Spezialbeschwörung beschworenen Monster angreifen, bevor du in die Main Phase 2 eintrittst.</li><li>Kontrolliert dein Gegner deine „Mutter Grizzly“ und wird sie als Folge eines Kampfes zerstört, erhältst DU den Effekt von „Mutter Grizzly“, NICHT dein Gegner.</li><li>Da die Spezialbeschwörung während des Damage Step erfolgt, können „Reißender Tribut“ usw. nicht eingesetzt werden.</li></ul>",
 			"npDe": "① Falls durch Kampf zerstört und auf den Friedhof gelegt:\nDu kannst 1 WASSER-Monster mit 1500 ATK oder weniger als Spezialbeschwörung in Angriffsposition aus deinem Deck beschwören.",
-			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden."
+			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -22345,7 +22978,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Mysteriöse Wache",
 			"x": "FLIPP: Wähle 1 offenes Monster auf dem Spielfeld und falls du ein offenes Krieger-Monster kontrollierst, kannst du 1 zusätzliches offenes Monster auf dem Spielfeld wählen; lege das erste gewählte Ziel aufs Deck, dann gib das zusätzliche gewählte Ziel (falls es eins gibt) auf die Hand zurück, falls du immer noch ein offenes Krieger-Monster kontrollierst.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -22423,7 +23059,10 @@ window.EDCARDS_DE=[
 			"x": "Am Beginn des Damage Steps, falls diese Karte ein Monster in verdeckter Verteidigungsposition angegriffen hat: Zerstöre das Monster. Während der End Phase, falls diese Karte in diesem Spielzug ein Monster durch Kampf zerstört hat: Du kannst diese offene Karte auf den Friedhof legen; beschwöre 1 „Mystischer Schwertkämpfer LV4“ als Spezialbeschwörung von deiner Hand oder deinem Deck.",
 			"rDe": "<ul><li>Greift „Mystischer Schwertkämpfer LV2“ ein verdecktes Monster in Verteidigungsposition an, wird dieses Monster durch den Effekt von „Mystischer Schwertkämpfer LV2“ zerstört, nicht als Folge eines Kampfes. Du kannst also seinen zweiten Effekt nicht einsetzen, um während der End Phase „Mystischer Schwertkämpfer LV4“ als Spezialbeschwörung zu beschwören.</li><li>Erfüllt ein Level-Monster seine Bedingung, um die nächsthöhere Stufe als Spezialbeschwörung zu beschwören (z. B. wenn „Bewaffneter Drache LV5“ ein Monster als Folge eines Kampfes zerstört), und wird das Level-Monster danach verdeckt gedreht, dauerhaft aus dem Spiel entfernt oder auf den Friedhof gelegt und dann aus dem Friedhof als Spezialbeschwörung beschworen, wird seine Bedingung zurückgesetzt und es gilt nicht mehr als die Bedingung für den Aufstieg erfüllt habend.</li></ul>",
 			"npDe": "① Zu Beginn des Damage Steps, falls diese Karte ein gesetztes Monster angreift: Zerstöre das gesetzte Monster. \n② Während der End Phase, falls diese Karte in diesem Spielzug ein Monster durch Kampf zerstört hat: Du kannst diese offene Karte auf den Friedhof legen; beschwöre 1 „Mystischer Schwertkämpfer LV4“ als Spezialbeschwörung von deiner Hand/aus deinem Deck.",
-			"nrDe": "●Der Beginn des Damage Steps liegt, bevor Monster aufgedeckt werden.\n●Falls diese Karte mit ihrem Effekt ein gesetztes Monster zerstört, kann ② dieser Karte nicht aktiviert werden."
+			"nrDe": "●Der Beginn des Damage Steps liegt, bevor Monster aufgedeckt werden.\n●Falls diese Karte mit ihrem Effekt ein gesetztes Monster zerstört, kann ② dieser Karte nicht aktiviert werden.",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -22433,7 +23072,10 @@ window.EDCARDS_DE=[
 			"x": "Kann nicht als Normalbeschwörung beschworen werden (kann aber normal gesetzt werden.) Am Beginn des Damage Steps, falls diese Karte ein Monster in verdeckter Verteidigungsposition angegriffen hat: Zerstöre das Monster. Während der End Phase, falls diese Karte in diesem Spielzug ein Monster durch Kampf zerstört hat: Du kannst diese offene Karte auf den Friedhof legen; beschwöre 1 „Mystischer Schwertkämpfer LV6“ als Spezialbeschwörung von deiner Hand oder deinem Deck.",
 			"rDe": "<ul><li>Die Normalbeschwörung dieser Karte gilt immer als Setzen. Ist „Licht der Vermittlung“ aktiv, kannst du „Mystischer Schwertkämpfer LV4“ nicht als Normalbeschwörung beschwören, da er nur verdeckt als Normalbeschwörung beschworen werden kann, was „Licht der Vermittlung“ unmöglich macht.</li><li>Greift „Mystischer Schwertkämpfer LV4“ ein verdecktes Monster in Verteidigungsposition an, zerstörst du das Monster mit dem Effekt von „Mystischer Schwertkämpfer LV4“, bevor es offen gedreht wird. Effekte wie der von „D.D. Kriegerin“ können nicht aktiviert werden.</li><li>Erfüllt ein Level-Monster seine Bedingung, um die nächsthöhere Stufe als Spezialbeschwörung zu beschwören (z. B. wenn „Bewaffneter Drache LV5“ ein Monster als Folge eines Kampfes zerstört), und wird das Level-Monster danach verdeckt gedreht, dauerhaft aus dem Spiel entfernt oder auf den Friedhof gelegt und dann aus dem Friedhof als Spezialbeschwörung beschworen, wird seine Bedingung zurückgesetzt und es gilt nicht mehr als die Bedingung für den Aufstieg erfüllt habend.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Die Normalbeschwörung dieser Karte gilt immer als Setzen. Falls „Licht der Vermittlung“ aktiv ist, kannst du „Mystischer Schwertkämpfer LV4“ nicht als Normalbeschwörung beschwören, weil er nur verdeckt als Normalbeschwörung beschworen werden kann, was „Licht der Vermittlung“ unmöglich macht.\n●Falls „Mystischer Schwertkämpfer LV4“ ein verdecktes Monster in Verteidigungsposition angreift, zerstörst du das Monster mit dem Effekt von „Mystischer Schwertkämpfer LV4“, bevor es aufgedeckt wird. Effekte wie der von D. D. Warrior Lady können sich nicht aktivieren.\n●Falls ein LV-Monster seine Bedingung erfüllt, um die nächsthöhere Stufe als Spezialbeschwörung zu beschwören (z. B. falls „Bewaffneter Drache LV5“ ein Monster als Ergebnis eines Kampfes zerstört), und das LV-Monster dann verdeckt geflippt wird, dauerhaft aus dem Spiel entfernt wird oder auf den Friedhof gelegt und dann vom Friedhof als Spezialbeschwörung beschworen wird, wird seine Bedingung zurückgesetzt und es gilt nicht mehr als Monster, das die Bedingung zum Aufsteigen auf die nächste Stufe erfüllt hat."
+			"nrDe": "●Die Normalbeschwörung dieser Karte gilt immer als Setzen. Falls „Licht der Vermittlung“ aktiv ist, kannst du „Mystischer Schwertkämpfer LV4“ nicht als Normalbeschwörung beschwören, weil er nur verdeckt als Normalbeschwörung beschworen werden kann, was „Licht der Vermittlung“ unmöglich macht.\n●Falls „Mystischer Schwertkämpfer LV4“ ein verdecktes Monster in Verteidigungsposition angreift, zerstörst du das Monster mit dem Effekt von „Mystischer Schwertkämpfer LV4“, bevor es aufgedeckt wird. Effekte wie der von D. D. Warrior Lady können sich nicht aktivieren.\n●Falls ein LV-Monster seine Bedingung erfüllt, um die nächsthöhere Stufe als Spezialbeschwörung zu beschwören (z. B. falls „Bewaffneter Drache LV5“ ein Monster als Ergebnis eines Kampfes zerstört), und das LV-Monster dann verdeckt geflippt wird, dauerhaft aus dem Spiel entfernt wird oder auf den Friedhof gelegt und dann vom Friedhof als Spezialbeschwörung beschworen wird, wird seine Bedingung zurückgesetzt und es gilt nicht mehr als Monster, das die Bedingung zum Aufsteigen auf die nächste Stufe erfüllt hat.",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -22443,7 +23085,10 @@ window.EDCARDS_DE=[
 			"x": "Kann nicht als Normalbeschwörung beschworen werden (kann aber normal gesetzt werden.) Am Beginn des Damage Steps, falls diese Karte ein Monster in verdeckter Verteidigungsposition angegriffen hat: Zerstöre das Monster und falls du dies tust, kannst du es auf das Deck deines Gegners anstatt auf den Friedhof legen.",
 			"rDe": "<ul><li>Die Normalbeschwörung (Tributbeschwörung) dieses Monsters ist dasselbe wie ein Tributsetzen und gilt immer als solches. Diese Karte muss bei ihrer Normalbeschwörung (Tributbeschwörung) in verdeckter Verteidigungsposition sein. Beschwörst du dieses Monster als Normalbeschwörung (Tributbeschwörung), wird es verdeckt auf das Spielfeld gelegt; du musst deinem Gegner nicht zeigen, welches Monster es ist.</li><li>Zerstört dein „Mystischer Schwertkämpfer LV6“ dein eigenes Monster, das von deinem Gegner kontrolliert wird, wird dieses Monster auf den Friedhof gelegt. Du kannst es nicht oben auf das Deck deines Gegners oder oben auf dein eigenes Deck zurücklegen.</li><li>Aktivierst du den Effekt von „Mystischer Schwertkämpfer LV6“, um ein verdecktes Monster oben auf das Deck deines Gegners zu legen, darfst du es dir nicht ansehen.</li><li>Greift „Mystischer Schwertkämpfer LV6“ ein verdecktes Monster an, wird sein Effekt zu Beginn des Damage Step aktiviert, bevor das Monster offen gedreht wird. Wurde während des Battle Step „Waffenstillstand“ aktiviert, um das Monster offen zu drehen, wird der Effekt von „Mystischer Schwertkämpfer LV6“ nicht aktiviert.</li><li>Ein durch den Effekt von „Mystischer Schwertkämpfer LV6“ zerstörtes Monster wird nicht als Folge eines Kampfes zerstört. Es gibt keine Schadensberechnung. Es wird nicht offen gedreht. Seine Flipp-Effekte werden nicht aktiviert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Die Normalbeschwörung (Tributbeschwörung) dieses Monsters ist dasselbe wie ein Tributsetzen und gilt immer als solches. Diese Karte muss sich in verdeckter Verteidigungsposition befinden, wenn sie als Normalbeschwörung (Tributbeschwörung) beschworen wird. Falls du dieses Monster als Normalbeschwörung (Tributbeschwörung) beschwörst, wird es verdeckt aufs Spielfeld gelegt; du musst deinem Gegner nicht zeigen, welches Monster es ist.\n●Falls dein „Mystischer Schwertkämpfer LV6“ dein eigenes Monster zerstört, das von deinem Gegner kontrolliert wird, wird dieses Monster auf den Friedhof gelegt. Du kannst es nicht oben auf das Deck deines Gegners oder oben auf dein eigenes Deck zurücklegen.\n●Falls du den Effekt von „Mystischer Schwertkämpfer LV6“ aktivierst, um ein verdecktes Monster oben auf das Deck deines Gegners zu legen, darfst du es dir nicht ansehen.\n●Falls „Mystischer Schwertkämpfer LV6“ ein verdecktes Monster angreift, aktiviert sich sein Effekt zu Beginn des Damage Steps, bevor das Monster aufgedeckt wird. Falls während des Battle Steps „Waffenstillstand“ aktiviert wurde, um das Monster aufzudecken, wird der Effekt von „Mystischer Schwertkämpfer LV6“ nicht aktiviert.\n●Ein durch den Effekt von „Mystischer Schwertkämpfer LV6“ zerstörtes Monster wird nicht als Ergebnis eines Kampfes zerstört. Es gibt keine Schadensberechnung. Es wird nicht aufgedeckt. Etwaige Flipp-Effekte werden nicht aktiviert."
+			"nrDe": "●Die Normalbeschwörung (Tributbeschwörung) dieses Monsters ist dasselbe wie ein Tributsetzen und gilt immer als solches. Diese Karte muss sich in verdeckter Verteidigungsposition befinden, wenn sie als Normalbeschwörung (Tributbeschwörung) beschworen wird. Falls du dieses Monster als Normalbeschwörung (Tributbeschwörung) beschwörst, wird es verdeckt aufs Spielfeld gelegt; du musst deinem Gegner nicht zeigen, welches Monster es ist.\n●Falls dein „Mystischer Schwertkämpfer LV6“ dein eigenes Monster zerstört, das von deinem Gegner kontrolliert wird, wird dieses Monster auf den Friedhof gelegt. Du kannst es nicht oben auf das Deck deines Gegners oder oben auf dein eigenes Deck zurücklegen.\n●Falls du den Effekt von „Mystischer Schwertkämpfer LV6“ aktivierst, um ein verdecktes Monster oben auf das Deck deines Gegners zu legen, darfst du es dir nicht ansehen.\n●Falls „Mystischer Schwertkämpfer LV6“ ein verdecktes Monster angreift, aktiviert sich sein Effekt zu Beginn des Damage Steps, bevor das Monster aufgedeckt wird. Falls während des Battle Steps „Waffenstillstand“ aktiviert wurde, um das Monster aufzudecken, wird der Effekt von „Mystischer Schwertkämpfer LV6“ nicht aktiviert.\n●Ein durch den Effekt von „Mystischer Schwertkämpfer LV6“ zerstörtes Monster wird nicht als Ergebnis eines Kampfes zerstört. Es gibt keine Schadensberechnung. Es wird nicht aufgedeckt. Etwaige Flipp-Effekte werden nicht aktiviert.",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -22453,7 +23098,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 FINSTERNIS Monster mit 1500 oder weniger ATK als Spezialbeschwörung von deinem Deck in die offene Angriffsposition beschwören.",
 			"rDe": "<ul><li>Greifst du mit deiner „Mystische Tomate“ an und wird sie als Folge eines Kampfes zerstört, kannst du mit dem durch „Mystische Tomate“ als Spezialbeschwörung beschworenen Monster angreifen, bevor du in die Main Phase 2 eintrittst.</li><li>Kontrolliert dein Gegner deine „Mystische Tomate“ und wird sie als Folge eines Kampfes zerstört, erhältst DU den Effekt von „Mystische Tomate“, NICHT dein Gegner.</li><li>Da die Spezialbeschwörung während des Damage Step erfolgt, können „Reißender Tribut“ usw. nicht eingesetzt werden.</li></ul>",
 			"npDe": "① Falls durch Kampf zerstört und auf den Friedhof gelegt:\nDu kannst 1 FINSTERNIS-Monster mit 1500 ATK oder weniger als Spezialbeschwörung in Angriffsposition aus deinem Deck beschwören.",
-			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden."
+			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -22481,7 +23129,10 @@ window.EDCARDS_DE=[
 			"x": "Du kannst Monster deines Gegners, die als Ergebnis eines Kampfes mit diesem Monster auf den Friedhof gelegt wurden, oben auf sein Deck zurücklegen.",
 			"rDe": "<ul><li>Damit der Effekt von „Mystischer Schakalritter“ aktiviert wird, muss das von „Mystischer Schakalritter“ als Folge eines Kampfes zerstörte Monster ein eigenes Monster deines Gegners sein, nicht eines deiner Monster, das dein Gegner kontrolliert.</li><li>„Mystischer Schakalritter“ legt ein Monster als Folge eines Kampfes auf den Friedhof und legt es DANN oben auf das Deck zurück, daher werden die Effekte von „Sangan“ oder „Hexe vom schwarzen Wald“ usw. aktiviert.</li><li>Ist „Verbanner des Lichts“ im Spiel, wird das Monster aus dem Spiel entfernt und „Mystischer Schakalritter“ aktiviert seinen Effekt nicht, sodass das Monster nicht oben auf das Deck zurückkehrt.</li><li>Greift „Mystischer Schakalritter“ einen verdeckten „Menschenfresserkäfer“ an und zerstört „Menschenfresserkäfer“ „Mystischer Schakalritter“, wird der Effekt von „Mystischer Schakalritter“ nicht angewendet.</li><li>„Mystischer Schakalritter“ aktiviert seinen Effekt auch, wenn „Tal der Toten“ im Spiel ist.</li><li>Greift „Mystischer Schakalritter“ „Mystische Tomate“ an, werden während des End Step beide Effekte gleichzeitig aktiviert, sobald „Mystische Tomate“ auf den Friedhof gelegt wird, und bilden daher eine Kette. Der Effekt des Zugspielers ist Glied 1 der Kette und der des Gegners Glied 2; „Mystische Tomate“ wird also zuerst abgehandelt, ein Monster wird als Spezialbeschwörung beschworen und das Deck gemischt. Dann entscheidet der Zugspieler, ob er „Mystische Tomate“ mit dem Effekt von „Mystischer Schakalritter“ oben auf das Deck des Besitzers legt.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Um den Effekt von „Mystischer Schakalritter“ zu aktivieren, muss das Monster, das „Mystischer Schakalritter“ als Ergebnis eines Kampfes zerstört hat, ein eigenes Monster deines Gegners sein, nicht eines deiner Monster, das dein Gegner kontrolliert.\n●„Mystischer Schakalritter“ legt ein Monster als Ergebnis eines Kampfes auf den Friedhof und legt es DANACH oben auf das Deck zurück, daher aktivieren Sangan oder „Hexe vom schwarzen Wald“ usw. ihre Effekte.\n●Falls „Verbanner des Lichts“ im Spiel ist, wird das Monster aus dem Spiel entfernt und „Mystischer Schakalritter“ aktiviert seinen Effekt nicht, daher kehrt das Monster nicht oben auf das Deck zurück.\n●Falls „Mystischer Schakalritter“ einen verdeckten „Menschenfresserkäfer“ angreift und „Menschenfresserkäfer“ „Mystischer Schakalritter“ zerstört, wird der Effekt von „Mystischer Schakalritter“ nicht angewendet.\n●„Mystischer Schakalritter“ aktiviert seinen Effekt auch dann, falls „Tal der Toten“ im Spiel ist.\n●Wenn „Mystischer Schakalritter“ „Mystische Tomate“ angreift, aktivieren sich im End Step beide Effekte gleichzeitig, sobald „Mystische Tomate“ auf den Friedhof gelegt wird, und bilden so eine Kette. Der Effekt des Spielers am Zug ist Glied 1 der Kette, der des Gegners Glied 2; daher wird „Mystische Tomate“ zuerst abgehandelt, ein Monster wird als Spezialbeschwörung beschworen und das Deck gemischt. Danach wählt der Spieler am Zug, ob er „Mystische Tomate“ mit dem Effekt von „Mystischer Schakalritter“ oben auf das Deck des Besitzers legt."
+			"nrDe": "●Um den Effekt von „Mystischer Schakalritter“ zu aktivieren, muss das Monster, das „Mystischer Schakalritter“ als Ergebnis eines Kampfes zerstört hat, ein eigenes Monster deines Gegners sein, nicht eines deiner Monster, das dein Gegner kontrolliert.\n●„Mystischer Schakalritter“ legt ein Monster als Ergebnis eines Kampfes auf den Friedhof und legt es DANACH oben auf das Deck zurück, daher aktivieren Sangan oder „Hexe vom schwarzen Wald“ usw. ihre Effekte.\n●Falls „Verbanner des Lichts“ im Spiel ist, wird das Monster aus dem Spiel entfernt und „Mystischer Schakalritter“ aktiviert seinen Effekt nicht, daher kehrt das Monster nicht oben auf das Deck zurück.\n●Falls „Mystischer Schakalritter“ einen verdeckten „Menschenfresserkäfer“ angreift und „Menschenfresserkäfer“ „Mystischer Schakalritter“ zerstört, wird der Effekt von „Mystischer Schakalritter“ nicht angewendet.\n●„Mystischer Schakalritter“ aktiviert seinen Effekt auch dann, falls „Tal der Toten“ im Spiel ist.\n●Wenn „Mystischer Schakalritter“ „Mystische Tomate“ angreift, aktivieren sich im End Step beide Effekte gleichzeitig, sobald „Mystische Tomate“ auf den Friedhof gelegt wird, und bilden so eine Kette. Der Effekt des Spielers am Zug ist Glied 1 der Kette, der des Gegners Glied 2; daher wird „Mystische Tomate“ zuerst abgehandelt, ein Monster wird als Spezialbeschwörung beschworen und das Deck gemischt. Danach wählt der Spieler am Zug, ob er „Mystische Tomate“ mit dem Effekt von „Mystischer Schakalritter“ oben auf das Deck des Besitzers legt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -22744,7 +23395,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte ein Monster als Ergebnis eines Kampfes zerstört und dieses auf den Friedhof gelegt wird, füge den Life Points deines Gegners Schaden in Höhe von 500 Punkten x der Stufe des zerstörten Monsters zu.",
 			"rDe": "<ul><li>Die Stufe des zerstörten Monsters ist die ursprüngliche Stufe.</li><li>Du kannst „Pistolenlauf hinter der Tür“ gegen den Effekt von „Nadelwühler“ einsetzen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Die Stufe des zerstörten Monsters ist die Originalstufe.\n●Du kannst „Pistolenlauf hinter der Tür“ gegen den Effekt von „Nadelwühler“ einsetzen."
+			"nrDe": "●Die Stufe des zerstörten Monsters ist die Originalstufe.\n●Du kannst „Pistolenlauf hinter der Tür“ gegen den Effekt von „Nadelwühler“ einsetzen.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -22774,7 +23428,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Lege die obersten 5 Karten des Decks deines Gegners auf den Friedhof.",
 			"rDe": "<ul><li>Hat dein Gegner weniger als 5 Karten im Deck, wenn der Flipp-Effekt dieser Karte aktiviert wird, werden alle restlichen Karten des Decks auf den Friedhof gelegt. Der Gegner verliert nicht sofort, verliert aber, wenn er bei Bedarf keine Karte ziehen kann (z. B. während seiner nächsten Draw Phase).</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Falls sich weniger als 5 Karten im Deck deines Gegners befinden, wenn der Flipp-Effekt dieser Karte aktiviert wird, werden alle verbleibenden Karten des Decks auf den Friedhof gelegt. Der Gegner verliert nicht sofort, verliert aber, falls er keine Karte ziehen kann, wenn er muss (z. B. während seiner nächsten Draw Phase)."
+			"nrDe": "●Falls sich weniger als 5 Karten im Deck deines Gegners befinden, wenn der Flipp-Effekt dieser Karte aktiviert wird, werden alle verbleibenden Karten des Decks auf den Friedhof gelegt. Der Gegner verliert nicht sofort, verliert aber, falls er keine Karte ziehen kann, wenn er muss (z. B. während seiner nächsten Draw Phase).",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -22865,7 +23522,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Neo-Parshath, der Himmelspaladin",
 			"x": "Du kannst diese Karte als Spezialbeschwörung (von deiner Hand) beschwören, indem du 1 „Parshath, der Luftritter“ als Tribut anbietest. Falls diese Karte ein Monster in Verteidigungsposition angreift, füge durchschlagenden Kampfschaden zu. Falls diese Karte deinem Gegner Kampfschaden zufügt: Ziehe 1 Karte. Solange „Die Zuflucht im Himmel“ auf dem Spielfeld liegt und du mehr LP hast als dein Gegner, erhält diese Karte ATK/DEF in Höhe der Differenz der LP.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -22943,7 +23603,10 @@ window.EDCARDS_DE=[
 			"x": "Am Beginn des Damage Steps, falls diese Karte gegen ein Monster deines Gegners kämpft: Du kannst das Monster deines Gegners und diese Karte auf die Hand zurückgeben.",
 			"rDe": "<ul><li>Der (1)-Trigger-Effekt ist OPTIONAL.<ul><li>Dieser Effekt wird in Unterschritt 1 – Beginn des Damage Step aktiviert (bevor verdeckte Monster offen gedreht werden). Ein angegriffenes verdecktes Flipp-Monster wird zurückgegeben, ohne seinen Effekt zu aktivieren.</li><li>Dieser Effekt wählt das Monster des Gegners nicht als Ziel.</li></ul></li></ul>",
 			"npDe": "① Zu Beginn des Damage Steps, falls diese Karte gegen ein Monster des Gegners kämpft: Du kannst beide kämpfenden Monster auf die Hand zurückgeben.",
-			"nrDe": "● Der Beginn des Damage Steps liegt, bevor Monster aufgedeckt werden. \n● Falls diese gesetzte Karte angegriffen wird, kann ihr Effekt nicht aktiviert werden.\n● Falls eines dieser Monster nicht auf die Hand zurückkehrt, kehrt auch das andere nicht zurück."
+			"nrDe": "● Der Beginn des Damage Steps liegt, bevor Monster aufgedeckt werden. \n● Falls diese gesetzte Karte angegriffen wird, kann ihr Effekt nicht aktiviert werden.\n● Falls eines dieser Monster nicht auf die Hand zurückkehrt, kehrt auch das andere nicht zurück.",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · optional"
+			]
 		}
 	},
 	{
@@ -23009,7 +23672,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Wähle 1 Monster auf dem Spielfeld; zerstöre jenes gewählte Ziel.",
 			"rDe": "<ul><li>Dieser Effekt wählt 1 Monster als Ziel.</li><li>Du kannst mit „Newdoria“ ein verdecktes Monster zerstören.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Dieser Effekt wählt 1 Monster als Ziel.\n●Du kannst mit Newdoria ein verdecktes Monster zerstören."
+			"nrDe": "●Dieser Effekt wählt 1 Monster als Ziel.\n●Du kannst mit Newdoria ein verdecktes Monster zerstören.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -23046,6 +23712,9 @@ window.EDCARDS_DE=[
 				"Beide Effekte von „Nächtlicher Angreifer“ wählen ein Ziel.",
 				"Du kannst den zweiten Effekt von „Nächtlicher Angreifer“ nicht verwenden, solange „Tal der Toten“ aktiv ist.",
 				"Hast du „Zwangsanforderung“ aktiv (offen) und in der End Phase 7 Karten auf der Hand (davon eine „Nächtlicher Angreifer“), liegt ein weiteres „Nächtlicher Angreifer“ in deinem Friedhof und wirfst du dein „Nächtlicher Angreifer“ ab, weil du 7 Karten hast, muss dein Gegner wegen „Zwangsanforderung“ abwerfen. Dann kannst du den Effekt von „Nächtlicher Angreifer“ aktivieren, um das andere „Nächtlicher Angreifer“ zurückzuholen. Jetzt hast du wieder 7 Karten auf der Hand, kannst also „Nächtlicher Angreifer“ abwerfen, und dein Gegner muss für „Zwangsanforderung“ erneut abwerfen. Das kannst du fortsetzen, bis dein Gegner alle Handkarten verloren hat."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -23081,7 +23750,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Alptraum-Pinguin",
 			"x": "Alle offenen WASSER Monster, die du kontrollierst, erhalten 200 ATK. Wenn diese Karte aufgedeckt wird: Wähle 1 Karte, die dein Gegner kontrolliert; gib das gewählte Ziel auf die Hand zurück.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -23120,7 +23792,10 @@ window.EDCARDS_DE=[
 			"de": "Flinker Momonga",
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du erhältst 1000 LP, dann kannst du eine beliebige Anzahl „Flinker Momonga“ als Spezialbeschwörung von deinem Deck in die verdeckte Verteidigungsposition beschwören.",
 			"rDe": "<ul><li>Der Besitzer von „Flinker Momonga“ aktiviert dessen Effekt, da er im Friedhof seines Besitzers aktiviert wird.</li><li>Das Erhalten von Life Points ist zwingend, die Spezialbeschwörung von „Flinker Momonga“ aus dem Deck aber nicht. Du beschwörst den „Flinker Momonga“ als Spezialbeschwörung, wenn du die Life Points erhältst.</li></ul>",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -23128,7 +23803,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Flinker Musasabi",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, füge deinem Gegner 500 Schaden zu. Du kannst außerdem bis zu 2 „Flinker Musasabi“ als Spezialbeschwörung von deinem Deck in offener Angriffsposition auf die Spielfeldseite deines Gegners beschwören. Diese Karte kann nicht als Tribut für eine Tributbeschwörung angeboten werden.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -23146,7 +23824,10 @@ window.EDCARDS_DE=[
 			"x": "Am Beginn des Damage Steps, falls diese Karte ein Monster in offener Verteidigungsposition angreift: Zerstöre das Monster.",
 			"rDe": "<ul><li>Der Effekt von „Ninja-Maestro Sasuke“ wird zu Beginn des Damage Step aktiviert, bevor das Monster offen gedreht wird. Greift „Ninja-Maestro Sasuke“ also ein verdecktes Monster in Verteidigungsposition an, zerstört „Ninja-Maestro Sasuke“ es nicht mit seinem Effekt, da es erst offen gedreht wird, nachdem der Effekt von „Ninja-Maestro Sasuke“ aktiviert würde.</li><li>Ein „Geister-Sensenmann“ in offener Verteidigungsposition wird durch den Effekt von „Ninja-Maestro Sasuke“ zerstört. Der Effekt von „Ninja-Maestro Sasuke“ wählt kein Ziel. Greift „Ninja-Maestro Sasuke“ also „Geister-Sensenmann“ an, wird „Geister-Sensenmann“ durch den Effekt von „Ninja-Maestro Sasuke“ zerstört, nicht durch den Effekt von „Geister-Sensenmann“.</li><li>Greift „Ninja-Maestro Sasuke“ eine „D.D. Kriegerin“ in offener Verteidigungsposition an, wird „D.D. Kriegerin“ durch den Effekt von „Ninja-Maestro Sasuke“ zerstört und der Effekt von „D.D. Kriegerin“ wird nicht aktiviert.</li><li>Greift „Ninja-Maestro Sasuke“ ein Monster in offener Verteidigungsposition an und drehst du es während des Battle Step mit „Buch des Mondes“ verdeckt, ist das Monster zu Beginn des Damage Step verdeckt, daher zerstört „Ninja-Maestro Sasuke“ es nicht mit seinem Effekt.</li><li>Greift „Ninja-Maestro Sasuke“ ein verdecktes Monster in Verteidigungsposition an und wird während des Battle Step „Waffenstillstand“ aktiviert, ist das Monster zu Beginn des Damage Step offen und wird daher durch den Effekt von „Ninja-Maestro Sasuke“ zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Ninja-Maestro Sasuke“ aktiviert sich zu Beginn des Damage Steps, bevor das Monster aufgedeckt wird. Falls „Ninja-Maestro Sasuke“ also ein verdecktes Monster in Verteidigungsposition angreift, zerstört „Ninja-Maestro Sasuke“ es nicht mit seinem Effekt, weil es erst aufgedeckt wird, nachdem der Effekt von „Ninja-Maestro Sasuke“ sich aktivieren würde.\n●Ein offener „Geister-Sensenmann“ in Verteidigungsposition wird durch den Effekt von „Ninja-Maestro Sasuke“ zerstört. Der Effekt von „Ninja-Maestro Sasuke“ wählt kein Ziel. Falls „Ninja-Maestro Sasuke“ also „Geister-Sensenmann“ angreift, wird „Geister-Sensenmann“ durch den Effekt von „Ninja-Maestro Sasuke“ zerstört, nicht durch den Effekt von „Geister-Sensenmann“.\n●Falls „Ninja-Maestro Sasuke“ eine offene D. D. Warrior Lady in Verteidigungsposition angreift, wird D. D. Warrior Lady durch den Effekt von „Ninja-Maestro Sasuke“ zerstört und der Effekt von D. D. Warrior Lady wird nicht aktiviert.\n●Falls „Ninja-Maestro Sasuke“ ein offenes Monster in Verteidigungsposition angreift und du es während des Battle Steps mit „Buch des Mondes“ verdeckt flippst, ist das Monster zu Beginn des Damage Steps verdeckt, daher zerstört „Ninja-Maestro Sasuke“ es nicht mit seinem Effekt.\n●Falls „Ninja-Maestro Sasuke“ ein verdecktes Monster in Verteidigungsposition angreift und während des Battle Steps „Waffenstillstand“ aktiviert wird, ist das Monster zu Beginn des Damage Steps offen, daher wird es durch den Effekt von „Ninja-Maestro Sasuke“ zerstört."
+			"nrDe": "●Der Effekt von „Ninja-Maestro Sasuke“ aktiviert sich zu Beginn des Damage Steps, bevor das Monster aufgedeckt wird. Falls „Ninja-Maestro Sasuke“ also ein verdecktes Monster in Verteidigungsposition angreift, zerstört „Ninja-Maestro Sasuke“ es nicht mit seinem Effekt, weil es erst aufgedeckt wird, nachdem der Effekt von „Ninja-Maestro Sasuke“ sich aktivieren würde.\n●Ein offener „Geister-Sensenmann“ in Verteidigungsposition wird durch den Effekt von „Ninja-Maestro Sasuke“ zerstört. Der Effekt von „Ninja-Maestro Sasuke“ wählt kein Ziel. Falls „Ninja-Maestro Sasuke“ also „Geister-Sensenmann“ angreift, wird „Geister-Sensenmann“ durch den Effekt von „Ninja-Maestro Sasuke“ zerstört, nicht durch den Effekt von „Geister-Sensenmann“.\n●Falls „Ninja-Maestro Sasuke“ eine offene D. D. Warrior Lady in Verteidigungsposition angreift, wird D. D. Warrior Lady durch den Effekt von „Ninja-Maestro Sasuke“ zerstört und der Effekt von D. D. Warrior Lady wird nicht aktiviert.\n●Falls „Ninja-Maestro Sasuke“ ein offenes Monster in Verteidigungsposition angreift und du es während des Battle Steps mit „Buch des Mondes“ verdeckt flippst, ist das Monster zu Beginn des Damage Steps verdeckt, daher zerstört „Ninja-Maestro Sasuke“ es nicht mit seinem Effekt.\n●Falls „Ninja-Maestro Sasuke“ ein verdecktes Monster in Verteidigungsposition angreift und während des Battle Steps „Waffenstillstand“ aktiviert wird, ist das Monster zu Beginn des Damage Steps offen, daher wird es durch den Effekt von „Ninja-Maestro Sasuke“ zerstört.",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · verpflichtend · als angreifendes Monster · nicht, wenn eines der beiden Monster verdeckt ist (gesetzte Monster werden erst in Teilschritt 2 offen gedreht)"
+			]
 		}
 	},
 	{
@@ -23199,7 +23880,10 @@ window.EDCARDS_DE=[
 				"Der zweite Effekt von „Nitrokrieger“ wird am Ende des Damage Step aktiviert, wenn durch Kampf zerstörte Monster auf den Friedhof gelegt werden. Aktivierst du diesen Effekt, kehrst du in den Battle Step zurück und greifst das gewählte Monster mit „Nitrokrieger“ an.",
 				"Wird der zweite Effekt von „Nitrokrieger“ für einen erneuten Angriff verwendet, können Karten wie „Sakuretsu-Rüstung“ aktiviert werden, wenn der zusätzliche Angriff deklariert wird."
 			],
-			"dn": "-12"
+			"dn": "-12",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · optional · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -23227,7 +23911,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Zerstöre 2 Monster auf dem Spielfeld.",
 			"rDe": "<ul><li>Aktivierst du den Effekt von „Adligenfresserkäfer“ und wählst 2 Monster, und wird dann „Ring der Zerstörung“ angekettet und zerstört 1 der gewählten Monster, zerstörst du bei der Abhandlung des Effekts von „Adligenfresserkäfer“ trotzdem das verbleibende Monster.</li><li>Ist „Adligenfresserkäfer“ das einzige Monster auf dem Spielfeld und wird offen gedreht, zerstört er sich mit seinem Effekt selbst.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Falls du den Effekt von „Adligenfresserkäfer“ aktivierst und 2 Monster wählst, dann „Ring der Zerstörung“ als Kettenglied aktiviert wird und 1 der gewählten Monster zerstört, zerstörst du bei der Abhandlung des Effekts von „Adligenfresserkäfer“ trotzdem das verbleibende Monster.\n●Falls „Adligenfresserkäfer“ das einzige Monster auf dem Spielfeld ist und aufgedeckt wird, zerstört es sich mit seinem Effekt selbst."
+			"nrDe": "●Falls du den Effekt von „Adligenfresserkäfer“ aktivierst und 2 Monster wählst, dann „Ring der Zerstörung“ als Kettenglied aktiviert wird und 1 der gewählten Monster zerstört, zerstörst du bei der Abhandlung des Effekts von „Adligenfresserkäfer“ trotzdem das verbleibende Monster.\n●Falls „Adligenfresserkäfer“ das einzige Monster auf dem Spielfeld ist und aufgedeckt wird, zerstört es sich mit seinem Effekt selbst.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -23301,7 +23988,10 @@ window.EDCARDS_DE=[
 			"de": "Novabeschwörer",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 LICHT Fee-Monster mit 1500 oder weniger ATK als Spezialbeschwörung von deinem Deck beschwören. Falls „Die Zuflucht im Himmel“ auf dem Spielfeld liegt, kannst du stattdessen 1 „Parshath, der Luftritter“ als Spezialbeschwörung beschwören.",
 			"npDe": "① Falls durch Kampf zerstört und auf den Friedhof gelegt:\nDu kannst 1 LICHT-Fee-Monster mit 1500 ATK oder weniger als Spezialbeschwörung aus deinem Deck beschwören, \noder, falls „Die Zuflucht im Himmel“ auf dem Spielfeld liegt, kannst du stattdessen 1 „Parshath, der Luftritter“ als Spezialbeschwörung beschwören.",
-			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden."
+			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -23319,7 +24009,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte den Life Points deines Gegners Kampfschaden zufügt, kannst du 1 Permanente Zauberkarte aus deinem Friedhof oben auf dein Deck zurücklegen.",
 			"rDe": "<ul><li>Der Effekt von „Nubische Garde“ wird nach der Schadensberechnung abgehandelt.</li><li>Der Effekt von „Nubische Garde“ wählt ein Monster im Friedhof als Ziel, daher wird der Effekt annulliert, wenn „Das Ende von Anubis“ offen auf dem Spielfeld liegt.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Nubische Garde“ wird nach der Schadensberechnung abgehandelt.\n●Der Effekt von „Nubische Garde“ wählt ein Monster im Friedhof als Ziel, daher wird der Effekt annulliert, falls „Das Ende von Anubis“ offen auf dem Spielfeld liegt."
+			"nrDe": "●Der Effekt von „Nubische Garde“ wird nach der Schadensberechnung abgehandelt.\n●Der Effekt von „Nubische Garde“ wählt ein Monster im Friedhof als Ziel, daher wird der Effekt annulliert, falls „Das Ende von Anubis“ offen auf dem Spielfeld liegt.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -23408,7 +24101,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Behüter des Ozeans",
 			"x": "Während eines Kampfes zwischen dieser angreifenden Karte und einem Monster in Verteidigungsposition, dessen DEF niedriger sind als die ATK dieser Karte, füge die Differenz deinem Gegner als Kampfschaden zu. Wenn diese Karte durch Kampf zerstört wird, füge deiner Hand 1 „Tausendäugige Qualle“ oder 1 „Hirnschädelfisch“ von deinem Deck hinzu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -23601,7 +24297,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Rachsüchtiger alter Magier",
 			"x": "FLIPP: Wähle 1 Monster, das dein Gegner kontrolliert; zerstöre jenes gewählte Ziel.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -23782,7 +24481,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Oshaleon",
 			"x": "Solange du diese Karte in offener Angriffsposition kontrollierst, kann dein Gegner kein anderes Monster als „Oshaleon“ angreifen. Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du deiner Hand 1 Monster vom Typ Reptil mit 500 oder weniger ATK von deinem Deck hinzufügen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -23805,6 +24507,9 @@ window.EDCARDS_DE=[
 				"Spirit-Monster sind trotzdem Effektmonster.",
 				"Ein Spirit-Monster muss während der End Phase offen auf dem Spielfeld liegen, um auf die Hand seines Besitzers zurückzukehren. Wurde es zerstört oder aus dem Spiel entfernt, kehrt es nicht auf die Hand seines Besitzers zurück.",
 				"Ein Spirit-Monster kehrt während der End Phase auf die Hand seines Besitzers zurück, auch wenn der Gegner es von seiner Hand gespielt hat (durch den Effekt von „Austausch“)."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -23910,7 +24615,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte durch Kampf mit einem Pyro-Monster zerstört und auf den Friedhof gelegt wird: Jeder Spieler erhält 800 Schaden.",
 			"rDe": "<ul><li>Der Effekt dieser Karte ist ein Trigger-Effekt. An ihn kann mit „Pistolenlauf hinter der Tür“ angekettet werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt dieser Karte ist ein Trigger-Effekt. Auf ihn kann „Pistolenlauf hinter der Tür“ als Kettenglied aktiviert werden."
+			"nrDe": "●Der Effekt dieser Karte ist ein Trigger-Effekt. Auf ihn kann „Pistolenlauf hinter der Tür“ als Kettenglied aktiviert werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -23939,7 +24647,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Paladin des Weißen Drachen",
 			"x": "Du kannst diese Karte mit „Ritual des Weißen Drachen“ als Ritualbeschwörung beschwören. Am Beginn des Damage Steps, falls diese Karte ein Monster in verdeckter Verteidigungsposition angreift: Zerstöre das verdeckte Monster. Du kannst diese Karte als Tribut anbieten; beschwöre 1 „Blauäugiger w. Drache“ als Spezialbeschwörung von deiner Hand oder deinem Deck, aber „Blauäugiger w. Drache“ kann für den Rest dieses Spielzugs nicht angreifen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -23957,7 +24668,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du 800 Life Points zahlen, um 1 Monster der Stufe 4 vom Typ Psi als Spezialbeschwörung von deinem Deck zu beschwören.",
 			"rDe": "<ul><li>800 Life Points zu zahlen sind Kosten. Hast du bei der Abhandlung dieses Effekts keine freie Monsterkartenzone, kannst du kein Monster aus deinem Deck als Spezialbeschwörung beschwören und dein Gegner kann dein Deck nicht überprüfen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Das Zahlen von 800 Life Points sind Kosten. Falls du bei der Abhandlung dieses Effekts keine freien Monsterzonen hast, kannst du kein Monster als Spezialbeschwörung aus deinem Deck beschwören und dein Gegner kann dein Deck nicht überprüfen."
+			"nrDe": "●Das Zahlen von 800 Life Points sind Kosten. Falls du bei der Abhandlung dieses Effekts keine freien Monsterzonen hast, kannst du kein Monster als Spezialbeschwörung aus deinem Deck beschwören und dein Gegner kann dein Deck nicht überprüfen.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -24011,7 +24725,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Parasiten-Parazid",
 			"x": "FLIPP: Mische diese Karte offen ins Deck deines Gegners.\nFalls du diese Karte ziehst, nachdem sie deinem Deck durch ihren Effekt hinzugefügt wurde: Beschwöre sie als Spezialbeschwörung in die Verteidigungsposition und falls du dies tust, erhältst du 1000 Schaden. Alle Monster, die der Spieler kontrolliert, der diese Karte durch ihren Effekt beschworen hat, werden zu Insekt-Monstern.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -24101,7 +24818,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Du kannst bis zu 2 Monster auf dem Spielfeld wählen; gib die gewählten Ziele auf die Hand zurück.",
 			"rDe": "<ul><li>Du kannst wählen, 0, 1 oder 2 Monster auf die Hände ihrer Besitzer zurückzugeben.</li><li>Du kannst Spielmarkenmonster als Ziel wählen; sie werden vom Spielfeld entfernt, statt auf die Hand zurückzukehren.</li><li>Spirit-Monster können durch den Effekt von „Pinguinsoldat“ trotzdem auf die Hände ihrer Besitzer zurückgegeben werden, auch wenn „Maschine der Ruhigen Geistesenergie“ im Spiel ist.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Du kannst wählen, 0, 1 oder 2 Monster auf die Hände ihrer Besitzer zurückzugeben.\n●Du kannst Monsterspielmarken als Ziel wählen; sie werden vom Spielfeld genommen, statt auf die Hand zurückzukehren.\n●Spirit-Monster können durch den Effekt von „Pinguinsoldat“ trotzdem auf die Hände ihrer Besitzer zurückgegeben werden, selbst falls „Maschine der Ruhigen Geistesenergie“ im Spiel ist."
+			"nrDe": "●Du kannst wählen, 0, 1 oder 2 Monster auf die Hände ihrer Besitzer zurückzugeben.\n●Du kannst Monsterspielmarken als Ziel wählen; sie werden vom Spielfeld genommen, statt auf die Hand zurückzukehren.\n●Spirit-Monster können durch den Effekt von „Pinguinsoldat“ trotzdem auf die Hände ihrer Besitzer zurückgegeben werden, selbst falls „Maschine der Ruhigen Geistesenergie“ im Spiel ist.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -24209,7 +24929,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Phantomungeheuer Felseidechse",
 			"x": "Falls du ein „Phantomungeheuer“-Monster oder „Gazelle, König der mythischen Bestien“ als Tribut anbietest, kann diese Karte mit 1 Tribut als Normalbeschwörung beschworen werden. Wenn diese Karte ein Monster durch Kampf zerstört, füge deinem Gegner 500 Schaden zu. Wenn diese Karte durch einen Karteneffekt deines Gegners zerstört und auf den Friedhof gelegt wird, füge deinem Gegner 2000 Schaden zu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -24235,7 +24958,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Lege 1 verdecktes Monster vom Spielfeld auf das Deck seines Besitzers zurück.",
 			"rDe": "<ul><li>Der Effekt dieser Karte wählt 1 verdecktes Monster als Ziel.</li><li>Wird das gewählte Monster durch einen an den Effekt dieser Karte angeketteten Effekt offen gedreht, wird es nicht oben auf das Deck seines Besitzers zurückgelegt.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt dieser Karte wählt 1 verdecktes Monster als Ziel.\n●Falls das als Ziel gewählte Monster durch einen als Kettenglied auf den Effekt dieser Karte aktivierten Effekt aufgedeckt wird, wird es nicht oben auf das Deck seines Besitzers zurückgelegt."
+			"nrDe": "●Der Effekt dieser Karte wählt 1 verdecktes Monster als Ziel.\n●Falls das als Ziel gewählte Monster durch einen als Kettenglied auf den Effekt dieser Karte aktivierten Effekt aufgedeckt wird, wird es nicht oben auf das Deck seines Besitzers zurückgelegt.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -24345,7 +25071,10 @@ window.EDCARDS_DE=[
 				"Die Einschränkungen für die Spezialbeschwörung von „Phönixianische Büschelamaryllis“ sind keine 'Effekte'.",
 				"„Phönixianische Büschelamaryllis“ zerstört sich unmittelbar nach der Schadensberechnung selbst, gleichzeitig mit dem Zufügen des Schadens. Das ist z. B. derselbe Zeitpunkt wie bei „Parshath, der Luftritter“. Der Effekt von „Phönixianische Büschelamaryllis“ ist jedoch ein Dauereffekt und kommt nicht in eine Kette, daher wird er früher angewendet als der von „Parshath, der Luftritter“, obwohl Aktivierung/Zeitpunkt als gleich gelten."
 			],
-			"dn": "-123"
+			"dn": "-123",
+			"dsDe": [
+				"Sonderfall · verpflichtend · als angreifendes Monster: der 1. Effekt (Dauereffekt) gilt zu Beginn von Teilschritt 5 (Nach der Schadensberechnung) und beginnt keine Kette · als angegriffenes Monster, wenn es durch Kampf zerstört wird: Teilschritt 7 (Ende des Damage Step)"
+			]
 		}
 	},
 	{
@@ -24552,7 +25281,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Giftige Mumie",
 			"x": "FLIPP: Füge den Life Points deines Gegners 500 Punkte Schaden zu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -24913,7 +25645,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Prinzessin von Tsurugi",
 			"x": "FLIPP: Füge den Life Points deines Gegners 500 Punkte Schaden zu für jede Zauber- und Fallenkarte auf seiner Spielfeldseite.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -25255,7 +25990,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn ein Monster in Verteidigungsposition durch Kampf zerstört und auf den Friedhof gelegt wird, füge deinem Gegner 500 Schaden zu.",
 			"rDe": "<ul><li>Ist „Verfolgender Jäger“ in Verteidigungsposition, wenn er im Kampf zerstört wird, wird sein Effekt nicht aktiviert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Falls „Verfolgender Jäger“ in Verteidigungsposition ist, wenn er durch Kampf zerstört wird, aktiviert sich sein Effekt nicht."
+			"nrDe": "●Falls „Verfolgender Jäger“ in Verteidigungsposition ist, wenn er durch Kampf zerstört wird, aktiviert sich sein Effekt nicht.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -25283,7 +26021,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 Zombie-Monster mit 2000 oder weniger DEF als Spezialbeschwörung von deinem Deck beschwören.",
 			"rDe": "<ul><li>Du darfst mit dem Effekt von „Pyramidenschildkröte“ ein Monster hoher Stufe als Spezialbeschwörung beschwören (wie „Vampirlord“ oder „Ryu Kokki“), aber kein Monster, das nur als Spezialbeschwörung beschworen werden kann (wie „Geist des Pharao“).</li></ul>",
 			"npDe": "① Falls durch Kampf zerstört und auf den Friedhof gelegt:\nDu kannst 1 Zombie mit 2000 DEF oder weniger als Spezialbeschwörung aus deinem Deck beschwören.",
-			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden."
+			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -25450,7 +26191,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, zerstöre alle verdeckten und Nicht-LICHT Monster.",
 			"rDe": "<ul><li>Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“."
+			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -25458,7 +26202,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Rafflesia-Verführung",
 			"x": "FLIPP: Übernimm die Kontrolle über 1 offenes Monster auf der Spielfeldseite deines Gegners bis zum Ende des Spielzugs.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -25478,7 +26225,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, zerstöre alle verdeckten und Nicht-ERDE Monster.",
 			"rDe": "<ul><li>Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“."
+			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -25498,7 +26248,10 @@ window.EDCARDS_DE=[
 			"x": "Diese Karte kann direkt angreifen. Falls diese Karte deinem Gegner Kampfschaden durch einen direkten Angriff zufügt: Sie erhält 1000 ATK.",
 			"rDe": "<ul><li>Die +1000 ATK halten an, solange „Kobold der tobenden Flammen“ offen auf dem Spielfeld bleibt. „Kobold der tobenden Flammen“ kann jedes Mal, wenn er erfolgreich direkt angreift, weitere +1000 ATK erhalten (und hat dann 1100 ATK, dann 2100 ATK usw.).</li><li>Der Effekt von „Kobold der tobenden Flammen“ ist ein Dauereffekt, an den nicht angekettet werden kann.</li><li>Der Effekt von „Kobold der tobenden Flammen“ wird nach der Schadensberechnung und vor der Abhandlung von Flipp-Effekten abgehandelt (das Timing ist also dasselbe wie bei „Don Zaloog“ und „Parshath, der Luftritter“).</li><li>Ist „Kobold der tobenden Flammen“ mit „Tryce, Zwillingsschwerter des Blitzenden Lichts“ ausgerüstet, steigen seine ATK nach jedem erfolgreichen Angriff um 1000 Punkte („Kobold der tobenden Flammen“ muss trotzdem mit jedem Angriff mindestens 1 Schadenspunkt zufügen, damit sein Effekt gilt). Der zweite Angriff erfolgt also mit +1000 ATK, und nach Abschluss des zweiten Angriffs erhält er weitere +1000 ATK.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Die +1000 ATK halten an, solange „Kobold der tobenden Flammen“ offen auf dem Spielfeld bleibt. „Kobold der tobenden Flammen“ kann jedes Mal weitere +1000 ATK erhalten, wenn er erfolgreich direkt angreift (er wird zu ATK 1100, dann ATK 2100 usw.).\n●Der Effekt von „Kobold der tobenden Flammen“ ist ein Dauereffekt, auf den keine Kettenglieder aktiviert werden können.\n●Der Effekt von „Kobold der tobenden Flammen“ wird nach der Schadensberechnung und vor der Abhandlung von Flipp-Effekten abgehandelt (der Zeitpunkt ist also derselbe wie bei Don Zaloog und „Parshath, der Luftritter“).\n●Falls „Kobold der tobenden Flammen“ mit Twin Swords of Flashing Light – Tryce ausgerüstet ist, erhöht sich seine ATK nach jedem erfolgreichen Angriff um 1000 Punkte („Kobold der tobenden Flammen“ muss weiterhin mit jedem Angriff mindestens 1 Punkt Schaden zufügen, damit sein Effekt angewendet wird). Der zweite Angriff erfolgt also mit +1000 ATK, und nach Abschluss des zweiten Angriffs erhält er weitere +1000 ATK."
+			"nrDe": "●Die +1000 ATK halten an, solange „Kobold der tobenden Flammen“ offen auf dem Spielfeld bleibt. „Kobold der tobenden Flammen“ kann jedes Mal weitere +1000 ATK erhalten, wenn er erfolgreich direkt angreift (er wird zu ATK 1100, dann ATK 2100 usw.).\n●Der Effekt von „Kobold der tobenden Flammen“ ist ein Dauereffekt, auf den keine Kettenglieder aktiviert werden können.\n●Der Effekt von „Kobold der tobenden Flammen“ wird nach der Schadensberechnung und vor der Abhandlung von Flipp-Effekten abgehandelt (der Zeitpunkt ist also derselbe wie bei Don Zaloog und „Parshath, der Luftritter“).\n●Falls „Kobold der tobenden Flammen“ mit Twin Swords of Flashing Light – Tryce ausgerüstet ist, erhöht sich seine ATK nach jedem erfolgreichen Angriff um 1000 Punkte („Kobold der tobenden Flammen“ muss weiterhin mit jedem Angriff mindestens 1 Punkt Schaden zufügen, damit sein Effekt angewendet wird). Der zweite Angriff erfolgt also mit +1000 ATK, und nach Abschluss des zweiten Angriffs erhält er weitere +1000 ATK.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -25526,7 +26279,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Rai-Mei",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du deiner Hand 1 LICHT Monster der Stufe 2 oder niedriger von deinem Deck hinzufügen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -25826,7 +26582,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 Fallenkarte auf dem Spielfeld und zerstöre sie. Wenn die gewählte Karte verdeckt ist, decke die entsprechende Karte auf. Ist die Karte eine Fallenkarte, wird sie zerstört. Ist die Karte eine Zauberkarte, wird sie wieder verdeckt.",
 			"rDe": "<ul><li>Diese Karte kann eine Fallenkarte auf jeder Seite des Spielfelds zerstören. Hat dein Gegner also keine Fallenkarten und keine gesetzten Zauber- oder Fallenkarten, musst du eine Karte auf deiner Spielfeldseite zerstören. Ist es eine verdeckte Zauberkarte, musst du sie deinem Gegner zeigen, und sie wird nicht zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Diese Karte kann eine Fallenkarte auf beiden Spielfeldseiten zerstören. Falls dein Gegner also keine Fallenkarten und keine gesetzten Zauber- oder Fallenkarten hat, musst du eine Karte auf deiner Spielfeldseite zerstören. Falls es eine verdeckte Zauberkarte ist, musst du sie deinem Gegner zeigen, und sie wird nicht zerstört."
+			"nrDe": "●Diese Karte kann eine Fallenkarte auf beiden Spielfeldseiten zerstören. Falls dein Gegner also keine Fallenkarten und keine gesetzten Zauber- oder Fallenkarten hat, musst du eine Karte auf deiner Spielfeldseite zerstören. Falls es eine verdeckte Zauberkarte ist, musst du sie deinem Gegner zeigen, und sie wird nicht zerstört.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -25835,7 +26594,10 @@ window.EDCARDS_DE=[
 			"de": "Schnitter auf dem Nachtmahr",
 			"x": "„Geister-Sensenmann“ + „Nachtmahr“\nDieses Monster kann nicht als Ergebnis eines Kampfes zerstört werden. Wenn diese Karte als Ziel eines Effekts einer Zauber-, Fallen- oder Effektmonsterkarte bestimmt wird, zerstöre diese Karte. Dieses Monster kann die Life Points deines Gegners direkt angreifen, selbst wenn sich Monster auf der Spielfeldseite deines Gegners befinden. Wenn diese Karte erfolgreich direkt angreift, wirft dein Gegner 1 zufällige Karte aus seiner Hand ab.",
 			"npDe": "„Geister-Sensenmann“ + „Nachtmahr“\n① Kann nicht durch Kampf zerstört werden. \n② Nach der Abhandlung eines Effekts, der diese offene Karte auf dem Spielfeld als Ziel wählt, zerstöre diese Karte. \n③ Kann direkt angreifen.\n④ Falls diese Karte direkten Kampfschaden zufügt: Dein Gegner wirft 1 zufällige Karte ab.",
-			"nrDe": "● Dein Gegner kann „Gorz der Gesandte der Finsternis“ oder „Tragödia“ als Kettenglied auf den Effekt ④ aktivieren. \nDieser Effekt wird abgehandelt (und die zufällige Karte gewählt), nachdem Gorz/„Tragödia“ beschworen wurde.\n● Diese Karte muss nach der Abhandlung der zielwählenden Karte offen sein, um zerstört zu werden.\n(Falls die Aktivierung der zielwählenden Karte annulliert wird, wird diese Karte nicht zerstört).\n(Falls der Effekt der zielwählenden Karte annulliert wird, wird diese Karte trotzdem zerstört).\n● Diese Karte wird durch ihren Effekt ② auch dann zerstört, falls sie von einem Dauereffekt als Ziel gewählt wird.\n(Etwa von einer Ausrüstungszauberkarte oder von „Ruf der Gejagten“)."
+			"nrDe": "● Dein Gegner kann „Gorz der Gesandte der Finsternis“ oder „Tragödia“ als Kettenglied auf den Effekt ④ aktivieren. \nDieser Effekt wird abgehandelt (und die zufällige Karte gewählt), nachdem Gorz/„Tragödia“ beschworen wurde.\n● Diese Karte muss nach der Abhandlung der zielwählenden Karte offen sein, um zerstört zu werden.\n(Falls die Aktivierung der zielwählenden Karte annulliert wird, wird diese Karte nicht zerstört).\n(Falls der Effekt der zielwählenden Karte annulliert wird, wird diese Karte trotzdem zerstört).\n● Diese Karte wird durch ihren Effekt ② auch dann zerstört, falls sie von einem Dauereffekt als Ziel gewählt wird.\n(Etwa von einer Ausrüstungszauberkarte oder von „Ruf der Gejagten“).",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -25929,7 +26691,10 @@ window.EDCARDS_DE=[
 				"Wird der Angriff eines deiner Monster annulliert, z. B. mit „Magischer Zylinder“, wird das Monster in deiner End Phase durch den Effekt von „Rotdrachen-Erzunterweltler“ zerstört.",
 				"Der zweite Effekt von „Rotdrachen-Erzunterweltler“ wird in jeder deiner End Phases aktiviert, selbst wenn jedes Monster, das du kontrollierst, angegriffen hat."
 			],
-			"dn": "-12-"
+			"dn": "-12-",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend · als angreifendes Monster · wenn das angegriffene Monster in Verteidigungsposition ist"
+			]
 		}
 	},
 	{
@@ -25997,7 +26762,10 @@ window.EDCARDS_DE=[
 			"x": "Du kannst diese Karte als Tributbeschwörung in die Angriffsposition beschwören, indem du 1 Zombie-Monster als Tribut anbietest. Wenn diese Karte ein Zombie-Monster durch Kampf zerstört und auf den Friedhof legt: Du kannst das Zombie-Monster als Spezialbeschwörung beschwören.",
 			"rDe": "<ul><li>Der erste Effekt von „Rotäugiger Zombiedrache“ ist ein Dauereffekt. Sein zweiter Effekt ist ein optionaler Trigger-Effekt.</li><li>Das von „Rotäugiger Zombiedrache“ im Kampf zerstörte Monster muss sowohl auf dem Spielfeld als auch im Friedhof ein Monster vom Typ Zombie sein. Ist „DNA-Operation“ mit „Zombie“ als gewähltem Typ aktiv und wird ein Monster, das kein Zombie ist, von „Rotäugiger Zombiedrache“ im Kampf zerstört, wird der Effekt von „Rotäugiger Zombiedrache“ nicht aktiviert, da das Monster im Friedhof wieder kein Zombie ist.</li><li>Greift dein „Rotäugiger Zombiedrache“ die „Pyramidenschildkröte“ deines Gegners an und zerstört sie im Kampf, ist, wenn beide Effekte aktiviert werden, der Effekt von „Rotäugiger Zombiedrache“ Kettenglied 1 und der Effekt von „Pyramidenschildkröte“ Kettenglied 2.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der erste Effekt von „Rotäugiger Zombiedrache“ ist ein Dauereffekt. Sein zweiter Effekt ist ein optionaler Trigger-Effekt.\n●Das von „Rotäugiger Zombiedrache“ im Kampf zerstörte Monster muss sowohl auf dem Spielfeld als auch im Friedhof ein Zombie-Monster sein. Falls „DNA-Operation“ mit Zombie als gewähltem Typ aktiv ist und ein Nicht-Zombie-Monster von „Rotäugiger Zombiedrache“ im Kampf zerstört wird, aktiviert sich der Effekt von „Rotäugiger Zombiedrache“ nicht, weil das Monster im Friedhof wieder ein Nicht-Zombie-Monster ist.\n●Wenn dein „Rotäugiger Zombiedrache“ die „Pyramidenschildkröte“ deines Gegners angreift und im Kampf zerstört, ist, falls beide Effekte aktiviert werden, der Effekt von „Rotäugiger Zombiedrache“ Glied 1 der Kette und der Effekt von „Pyramidenschildkröte“ Glied 2."
+			"nrDe": "●Der erste Effekt von „Rotäugiger Zombiedrache“ ist ein Dauereffekt. Sein zweiter Effekt ist ein optionaler Trigger-Effekt.\n●Das von „Rotäugiger Zombiedrache“ im Kampf zerstörte Monster muss sowohl auf dem Spielfeld als auch im Friedhof ein Zombie-Monster sein. Falls „DNA-Operation“ mit Zombie als gewähltem Typ aktiv ist und ein Nicht-Zombie-Monster von „Rotäugiger Zombiedrache“ im Kampf zerstört wird, aktiviert sich der Effekt von „Rotäugiger Zombiedrache“ nicht, weil das Monster im Friedhof wieder ein Nicht-Zombie-Monster ist.\n●Wenn dein „Rotäugiger Zombiedrache“ die „Pyramidenschildkröte“ deines Gegners angreift und im Kampf zerstört, ist, falls beide Effekte aktiviert werden, der Effekt von „Rotäugiger Zombiedrache“ Glied 1 der Kette und der Effekt von „Pyramidenschildkröte“ Glied 2.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -26266,7 +27034,10 @@ window.EDCARDS_DE=[
 			"de": "Reptilianische Gorgon",
 			"x": "Falls diese Karte ein Monster angreift, nach der Schadensberechnung: Die ATK des Monsters werden zu 0, zusätzlich kann es seine Kampfposition nicht ändern.",
 			"rDe": "<ul><li>Dies ist ein Trigger-Effekt, der nach der Schadensberechnung aktiviert wird</li></ul><ul><li>Zerstört diese Karte ein Monster im Kampf, wird ihr Effekt aktiviert, aber ohne Wirkung abgehandelt.</li></ul><ul><li>Der Effekt von „<a href=\"https://yugioh.fandom.com/wiki/Reptilianne_Gorgon\" rel=\"noopener\" target=\"_blank\">Reptilianische Gorgon</a>“ gilt für ein Monster, gegen das sie kämpft, solange das Monster offen auf dem Spielfeld liegt.<br/><br/></li></ul>",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -26325,7 +27096,10 @@ window.EDCARDS_DE=[
 			"de": "Reptilianische Scylla",
 			"x": "Falls diese Karte ein Monster mit 0 ATK durch Kampf zerstört, kannst du das Monster als Spezialbeschwörung vom Friedhof auf deine Spielfeldseite in die offene Verteidigungsposition beschwören. Die Effekte des Monsters werden annulliert.",
 			"rDe": "<ul><li>Dies ist ein Trigger-Effekt. Er wählt kein Ziel.</li><li>Beschwörst du ein Monster wie „<a href=\"https://yugioh.fandom.com/wiki/Exiled_Force\" rel=\"noopener\" target=\"_blank\">Truppen im Exil</a>“, das einen Effekt hat, der auf dem Spielfeld aktiviert wird, und aktivierst dann seinen Effekt, wird er trotzdem annulliert. Beschwörst du ein Monster wie „<a href=\"https://yugioh.fandom.com/wiki/Sangan\" rel=\"noopener\" target=\"_blank\">Sangan</a>“ mit einem Effekt, der im Friedhof aktiviert wird, wird er nicht annulliert.</li></ul><ul><li>Diese Karte betrachtet die ATK des zerstörten Monsters während der Schadensberechnung. Wird ein Monster mit ursprünglichen ATK von 0 im Kampf mit „<a href=\"https://yugioh.fandom.com/wiki/Reptilianne_Scylla\" rel=\"noopener\" target=\"_blank\">Reptilianische Scylla</a>“ zerstört, während seine ATK durch einen anderen Effekt erhöht sind, kannst du es nicht als Spezialbeschwörung beschwören. Wird ein Monster, dessen ATK durch einen Effekt wie „<a href=\"https://yugioh.fandom.com/wiki/Twin_Swords_of_Flashing_Light_-_Tryce\" rel=\"noopener\" target=\"_blank\">Tryce, Zwillingsschwerter des Blitzenden Lichts</a>“ auf 0 reduziert sind, im Kampf mit „<a href=\"https://yugioh.fandom.com/wiki/Reptilianne_Scylla\" rel=\"noopener\" target=\"_blank\">Reptilianische Scylla</a>“ zerstört, kannst du es als Spezialbeschwörung beschwören.<br/><br/></li></ul>",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -26523,7 +27297,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1000 Life Points zahlen; beschwöre sie während der Standby Phase deines nächsten Spielzugs als Spezialbeschwörung in die offene Verteidigungsposition.",
 			"rDe": "<ul><li>Aktivierst du „Überläufer“, um die Kontrolle über „Wiederbelebungsschleim“ zu übernehmen, und wird er als Folge eines Kampfes auf den Friedhof gelegt, erhält der Besitzer (nicht du) die Option, 1000 Life Points zu zahlen, um „Wiederbelebungsschleim“ auf seine Spielfeldseite als Spezialbeschwörung zu beschwören.</li><li>Die Kosten von 1000 Life Points werden gezahlt, wenn „Wiederbelebungsschleim“ als Folge eines Kampfes auf den Friedhof gelegt wird. Wird „Wiederbelebungsschleim“ vor deiner nächsten Standby Phase durch Karten wie „Verschwinden“ aus dem Friedhof entfernt, erhältst du deine Life Points nicht zurück.</li><li>Zahlst du 1000 Life Points, wenn dein „Wiederbelebungsschleim“ auf den Friedhof gelegt wird, aktivierst dann vor deiner nächsten Standby Phase „Ruf der Gejagten“, um ihn auf das Spielfeld zurückzubringen, und wird er erneut zerstört, musst du weitere 1000 Life Points zahlen, wenn er während deiner nächsten Standby Phase zurückkehren soll. Seine Bedingung wurde zurückgesetzt, als er durch den Effekt von „Ruf der Gejagten“ aus dem Friedhof geholt wurde.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Falls du Change of Heart aktivierst, um die Kontrolle über „Wiederbelebungsschleim“ zu übernehmen, und er als Ergebnis eines Kampfes auf den Friedhof gelegt wird, erhält der Besitzer (nicht du) die Option, 1000 Life Points zu zahlen, um „Wiederbelebungsschleim“ auf seiner Spielfeldseite als Spezialbeschwörung zu beschwören.\n●Die Kosten von 1000 Life Points werden gezahlt, wenn „Wiederbelebungsschleim“ als Ergebnis eines Kampfes auf den Friedhof gelegt wird. Falls „Wiederbelebungsschleim“ vor deiner nächsten Standby Phase durch Karten wie „Verschwinden“ aus dem Friedhof entfernt wird, erhältst du deine Life Points nicht zurück.\n●Falls du 1000 Life Points zahlst, wenn dein „Wiederbelebungsschleim“ auf den Friedhof gelegt wird, und dann „Ruf der Gejagten“ aktivierst, um ihn vor deiner nächsten Standby Phase aufs Spielfeld zurückzubringen, und er erneut zerstört wird, musst du weitere 1000 Life Points zahlen, wenn er während deiner nächsten Standby Phase zurückkehren soll. Seine Bedingung wurde zurückgesetzt, als er durch den Effekt von „Ruf der Gejagten“ aus dem Friedhof genommen wurde."
+			"nrDe": "●Falls du Change of Heart aktivierst, um die Kontrolle über „Wiederbelebungsschleim“ zu übernehmen, und er als Ergebnis eines Kampfes auf den Friedhof gelegt wird, erhält der Besitzer (nicht du) die Option, 1000 Life Points zu zahlen, um „Wiederbelebungsschleim“ auf seiner Spielfeldseite als Spezialbeschwörung zu beschwören.\n●Die Kosten von 1000 Life Points werden gezahlt, wenn „Wiederbelebungsschleim“ als Ergebnis eines Kampfes auf den Friedhof gelegt wird. Falls „Wiederbelebungsschleim“ vor deiner nächsten Standby Phase durch Karten wie „Verschwinden“ aus dem Friedhof entfernt wird, erhältst du deine Life Points nicht zurück.\n●Falls du 1000 Life Points zahlst, wenn dein „Wiederbelebungsschleim“ auf den Friedhof gelegt wird, und dann „Ruf der Gejagten“ aktivierst, um ihn vor deiner nächsten Standby Phase aufs Spielfeld zurückzubringen, und er erneut zerstört wird, musst du weitere 1000 Life Points zahlen, wenn er während deiner nächsten Standby Phase zurückkehren soll. Seine Bedingung wurde zurückgesetzt, als er durch den Effekt von „Ruf der Gejagten“ aus dem Friedhof genommen wurde.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -26598,7 +27375,11 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Erbarmungsloser Plünderer",
 			"x": "FLIPP: Jeder Spieler wirft 1 Karte ab.\nFalls diese Karte durch Kampf zerstört wird: Das Monster, das sie zerstört hat, verliert 500 ATK und DEF.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster",
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -26634,7 +27415,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Rinyan, Lichtverpflichteter Schlingel",
 			"x": "FLIPP: Wähle 1 „Lichtverpflichtet“-Monster in deinem Friedhof; mische das gewählte Ziel in dein Deck, dann ziehe 1 Karte.",
-			"npDe": "① FLIPP: Wähle 1 „Lichtverpflichtet“-Monster in deinem Friedhof; mische dieses Ziel in dein Deck und ziehe dann 1 Karte."
+			"npDe": "① FLIPP: Wähle 1 „Lichtverpflichtet“-Monster in deinem Friedhof; mische dieses Ziel in dein Deck und ziehe dann 1 Karte.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -26934,7 +27718,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Racketen-Krieger",
 			"x": "Während deiner Battle Phase kann diese Karte nicht durch Kampf zerstört werden und du erhältst keinen Kampfschaden aus Angriffen, an denen diese Karte beteiligt ist. Falls diese Karte ein Monster angreift, nach der Schadensberechnung: Das Angriffsziel verliert bis zum Ende dieses Spielzugs 500 ATK.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -26944,7 +27731,10 @@ window.EDCARDS_DE=[
 			"x": "Du erhältst keinen Kampfschaden aus Kämpfen mit dieser Karte. Wenn diese angreifende Karte durch Kampf zerstört und auf den Friedhof gelegt wird, beschwöre 2 „Felsbrocken-Spielmarken“ (Typ Fels/ERDE/Stufe 1/ATK 0/DEF 0) als Spezialbeschwörung. Diese Spielmarken können nicht als Tribut für eine Tributbeschwörung angeboten werden.",
 			"rDe": "<ul><li>Greifst du mit „Felsbrockenkrieger“ an und aktiviert dein Gegner „Dimensionsmauer“, erhältst du durch den Effekt von „Felsbrockenkrieger“ trotzdem keinen Schaden aus dem Angriff.</li><li>Du kannst „Felsbrocken-Spielmarken“ nicht für ein Tributsetzen verwenden, da dies weiterhin eine Tributbeschwörung ist.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Falls du mit „Felsbrockenkrieger“ angreifst und dein Gegner „Dimensionsmauer“ aktiviert, erhältst du durch den Effekt von „Felsbrockenkrieger“ trotzdem keinen Schaden aus dem Angriff.\n●Du kannst „Felsbrocken-Spielmarken“ nicht für ein Tributsetzen verwenden, weil das weiterhin eine Tributbeschwörung ist."
+			"nrDe": "●Falls du mit „Felsbrockenkrieger“ angreifst und dein Gegner „Dimensionsmauer“ aktiviert, erhältst du durch den Effekt von „Felsbrockenkrieger“ trotzdem keinen Schaden aus dem Angriff.\n●Du kannst „Felsbrocken-Spielmarken“ nicht für ein Tributsetzen verwenden, weil das weiterhin eine Tributbeschwörung ist.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -27029,7 +27819,10 @@ window.EDCARDS_DE=[
 			"x": "Kann nicht als Spezialbeschwörung beschworen werden. Am Beginn deiner Battle Phase erhält diese Karte während jeder Battle Phase in diesem Spielzug 1 zusätzlichen Angriff für jedes Pflanze-Monster, das dein Gegner derzeit kontrolliert. Jedes Mal, wenn diese Karte ein Pflanze-Monster durch Kampf zerstört: Füge deinem Gegner 300 Schaden zu.",
 			"rDe": "<ul><li>Die Einschränkung gegen die Spezialbeschwörung von „Rosententakel“ ist kein ‚Effekt‘.</li><li>Der Effekt von „Rosententakel“, Schaden zuzufügen, geschieht am Ende des Damage Step.</li><li>Du kannst den Effekt von „Rosententakel“ mit „Wunderklee“ kombinieren.</li><li>Kontrolliert dein Gegner 0 Pflanzen, könnte „Rosententakel“ zweimal angreifen. Kontrolliert dein Gegner 1 Pflanze, könnte „Rosententakel“ zweimal angreifen.</li><li>Kontrolliert dein Gegner 2 Pflanzen, könnte „Rosententakel“ 3-mal angreifen.</li><li>Erhält „Rosententakel“ zu Beginn deiner Battle Phase zusätzliche Angriffe, wird aber verdeckt gedreht oder verlässt vorübergehend das Spielfeld, bevor es angreift, kann es während dieser Battle Phase nur einmal angreifen, nachdem es zurückkehrt oder wieder offen gedreht wird.</li><li>Die Anzahl der Angriffe, die „Rosententakel“ durchführen kann, wird zu Beginn der Battle Phase festgelegt.</li><li>Ändert sich die Anzahl der Pflanzen, ändert sich die Anzahl der Angriffe, die „Rosententakel“ durchführen kann, nicht. </li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Die Einschränkung gegen die Spezialbeschwörung von „Rosententakel“ ist kein „Effekt“.\n●Der schadenzufügende Effekt von „Rosententakel“ geschieht am Ende des Damage Steps.\n●Du kannst den Effekt von „Rosententakel“ mit „Wunderklee“ kombinieren\n●Falls dein Gegner 0 Pflanzen kontrolliert, könnte „Rosententakel“ zweimal angreifen. Falls dein Gegner 1 Pflanze kontrolliert, könnte „Rosententakel“ zweimal angreifen.\n●Falls dein Gegner 2 Pflanzen kontrolliert, könnte „Rosententakel“ 3-mal angreifen\n●. Falls „Rosententakel“ zu Beginn deiner Battle Phase zusätzliche Angriffe erhält, dann aber verdeckt geflippt wird oder vorübergehend das Spielfeld verlässt, bevor es angreift, kann es während dieser Battle Phase nach seiner Rückkehr bzw. dem erneuten Aufdecken nur einmal angreifen.\n●Die Anzahl der Angriffe, die „Rosententakel“ durchführen kann, wird zu Beginn der Battle Phase bestimmt.\n●Falls sich die Anzahl der Pflanzen ändert, ändert sich die Anzahl der Angriffe, die „Rosententakel“ durchführen kann, nicht."
+			"nrDe": "●Die Einschränkung gegen die Spezialbeschwörung von „Rosententakel“ ist kein „Effekt“.\n●Der schadenzufügende Effekt von „Rosententakel“ geschieht am Ende des Damage Steps.\n●Du kannst den Effekt von „Rosententakel“ mit „Wunderklee“ kombinieren\n●Falls dein Gegner 0 Pflanzen kontrolliert, könnte „Rosententakel“ zweimal angreifen. Falls dein Gegner 1 Pflanze kontrolliert, könnte „Rosententakel“ zweimal angreifen.\n●Falls dein Gegner 2 Pflanzen kontrolliert, könnte „Rosententakel“ 3-mal angreifen\n●. Falls „Rosententakel“ zu Beginn deiner Battle Phase zusätzliche Angriffe erhält, dann aber verdeckt geflippt wird oder vorübergehend das Spielfeld verlässt, bevor es angreift, kann es während dieser Battle Phase nach seiner Rückkehr bzw. dem erneuten Aufdecken nur einmal angreifen.\n●Die Anzahl der Angriffe, die „Rosententakel“ durchführen kann, wird zu Beginn der Battle Phase bestimmt.\n●Falls sich die Anzahl der Pflanzen ändert, ändert sich die Anzahl der Angriffe, die „Rosententakel“ durchführen kann, nicht.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -27037,7 +27830,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Rose, Kriegerin der Rache",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt: Füge deinem Gegner 300 Schaden zu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -27090,7 +27886,10 @@ window.EDCARDS_DE=[
 			"x": "Einmal pro Spielzug kannst du diese Karte in die verdeckte Verteidigungsposition bringen. Wenn diese Karte aufgedeckt wird, erhält sie bis zum Ende des Spielzugs 300 ATK und DEF. (Falls sie angegriffen wurde, wird dieser Effekt nach der Schadensberechnung aufgelöst.)",
 			"rDe": "<ul><li>Der Effekt von „Königlicher Hüter“ ist kein Flipp-Effekt.</li><li>Wird ein verdeckter „Königlicher Hüter“ angegriffen und offen gedreht, wird sein +300-ATK-Effekt NACH der Schadensberechnung angewendet.</li><li>Aktiviert dein Gegner „Bodenlose Fallgrube“ gegen „Königlicher Hüter“, wird der +300-ATK-Effekt von „Königlicher Hüter“ nach „Bodenlose Fallgrube“ abgehandelt.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Königlicher Hüter“ ist kein Flipp-Effekt.\n●Wenn ein verdeckter „Königlicher Hüter“ angegriffen und aufgedeckt wird, wird sein +300-ATK-Effekt NACH der Schadensberechnung angewendet.\n●Wenn dein Gegner „Bodenlose Fallgrube“ gegen „Königlicher Hüter“ aktiviert, wird der +300-ATK-Effekt von „Königlicher Hüter“ nach „Bodenlose Fallgrube“ abgehandelt."
+			"nrDe": "●Der Effekt von „Königlicher Hüter“ ist kein Flipp-Effekt.\n●Wenn ein verdeckter „Königlicher Hüter“ angegriffen und aufgedeckt wird, wird sein +300-ATK-Effekt NACH der Schadensberechnung angewendet.\n●Wenn dein Gegner „Bodenlose Fallgrube“ gegen „Königlicher Hüter“ aktiviert, wird der +300-ATK-Effekt von „Königlicher Hüter“ nach „Bodenlose Fallgrube“ abgehandelt.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -27100,7 +27899,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte ein Monster als Ergebnis eines Kampfes zerstört und es auf den Friedhof legt, erhöhe deine Life Points um die DEF des zerstörten Monsters.",
 			"rDe": "<ul><li>Damit sein Effekt aktiviert wird, muss „Königlicher Ritter“ auf dem Spielfeld sein, wenn das von ihm zerstörte Monster auf den Friedhof gelegt wird. Sein Effekt wird nicht aktiviert, wenn er gegen ein Monster mit gleichen ATK kämpft und beide zerstört werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Damit sich sein Effekt aktiviert, muss „Königlicher Ritter“ auf dem Spielfeld sein, wenn das von ihm zerstörte Monster auf den Friedhof gelegt wird. Sein Effekt aktiviert sich nicht, falls er gegen ein Monster mit gleicher ATK kämpft und beide zerstört werden."
+			"nrDe": "●Damit sich sein Effekt aktiviert, muss „Königlicher Ritter“ auf dem Spielfeld sein, wenn das von ihm zerstörte Monster auf den Friedhof gelegt wird. Sein Effekt aktiviert sich nicht, falls er gegen ein Monster mit gleicher ATK kämpft und beide zerstört werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -27222,6 +28024,9 @@ window.EDCARDS_DE=[
 				"Du wählst, ob du eine Karte zerstörst, wenn der Effekt von „Ryko, Lichtverpflichteter Jäger“ aktiviert wird. Entscheidest du dich, eine Karte zu zerstören, wählt dieser Effekt die zu zerstörende Karte als Ziel.",
 				"Hast du noch 2 oder weniger Karten in deinem Deck, werden diese auf den Friedhof gelegt.",
 				"Wird „Peten, dunkler Clown“ von „Ryko, Lichtverpflichteter Jäger“ zerstört, kann sein Effekt nicht aktiviert werden. Wird „Peten, dunkler Clown“ durch den Effekt von „Ryko, Lichtverpflichteter Jäger“ von oben vom Deck auf den Friedhof gelegt, kann sein Effekt aktiviert werden, wenn keine weiteren Effekte in der Kette verbleiben."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -27343,7 +28148,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte ein Monster deines Gegners durch Kampf zerstört, kann dein Gegner während des nächsten Spielzugs keine Zauberkarten aktivieren.",
 			"rDe": "<ul><li>Dieser Effekt wird zur selben Zeit aktiviert, zu der das im Kampf zerstörte Monster auf den Friedhof gelegt wird.</li><li>Dieser Effekt wird auch aktiviert, wenn diese Karte ein Spielmarkenmonster zerstört, da der Text nicht verlangt, dass das zerstörte Monster auf den Friedhof gelegt wird.</li><li>Zerstört diese Karte „Verkörperung von Apophis“, wird dieser Effekt aktiviert.</li><li>Dieser Effekt wird aktiviert, wenn du dein Monster zerstörst, das von deinem Gegner kontrolliert wird.</li><li>Die Effekte offener permanenter Karten können aktiviert werden, auch während der Effekt dieser Karte angewendet wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Dieser Effekt aktiviert sich gleichzeitig damit, dass das durch Kampf zerstörte Monster auf den Friedhof gelegt wird.\n●Dieser Effekt aktiviert sich auch, falls diese Karte eine Monsterspielmarke zerstört, weil der Text nicht verlangt, dass das zerstörte Monster auf den Friedhof gelegt wird.\n●Falls diese Karte „Verkörperung von Apophis“ zerstört, aktiviert sich dieser Effekt.\n●Dieser Effekt aktiviert sich, falls du dein von deinem Gegner kontrolliertes Monster zerstörst.\n●Die Effekte offener permanenter Karten können aktiviert werden, auch während der Effekt dieser Karte angewendet wird."
+			"nrDe": "●Dieser Effekt aktiviert sich gleichzeitig damit, dass das durch Kampf zerstörte Monster auf den Friedhof gelegt wird.\n●Dieser Effekt aktiviert sich auch, falls diese Karte eine Monsterspielmarke zerstört, weil der Text nicht verlangt, dass das zerstörte Monster auf den Friedhof gelegt wird.\n●Falls diese Karte „Verkörperung von Apophis“ zerstört, aktiviert sich dieser Effekt.\n●Dieser Effekt aktiviert sich, falls du dein von deinem Gegner kontrolliertes Monster zerstörst.\n●Die Effekte offener permanenter Karten können aktiviert werden, auch während der Effekt dieser Karte angewendet wird.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -27353,7 +28161,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte ein Monster deines Gegners durch Kampf zerstört, kann dein Gegner während des nächsten Spielzugs keine Fallenkarten aktivieren.",
 			"rDe": "<ul><li>Dieser Effekt wird zur selben Zeit aktiviert, zu der das im Kampf zerstörte Monster auf den Friedhof gelegt wird.</li><li>Dieser Effekt wird auch aktiviert, wenn diese Karte ein Spielmarkenmonster zerstört, da der Text nicht verlangt, dass das zerstörte Monster auf den Friedhof gelegt wird.</li><li>Zerstört diese Karte „Verkörperung von Apophis“, wird dieser Effekt aktiviert.</li><li>Dieser Effekt wird aktiviert, wenn du dein Monster zerstörst, das von deinem Gegner kontrolliert wird.</li><li>Die Effekte offener permanenter Karten können aktiviert werden, auch während der Effekt dieser Karte angewendet wird.</li></ul>",
 			"npDe": "① Falls diese Karte ein Monster des Gegners durch Kampf zerstört: \nDein Gegner kann während des nächsten Spielzugs keine Fallenkarten aktivieren.",
-			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat."
+			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -27487,7 +28298,10 @@ window.EDCARDS_DE=[
 				"Kontrollierst du den „Sangan“ deines Gegners und wird er zerstört, erhält dein Gegner den Effekt, da er in seinem Friedhof aktiviert wird.",
 				"Du kannst an den Effekt von „Sangan“ ketten."
 			],
-			"dn": "1-"
+			"dn": "1-",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf oder durch einen Effekt zerstört wird"
+			]
 		}
 	},
 	{
@@ -27527,7 +28341,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Sasuke-Samurai #3",
 			"x": "Wenn diese Karte den gegnerischen Life Points Kampfschaden zufügt, zieht dein Gegner Karten, bis er 7 Karten auf seiner Hand hält.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -27536,7 +28353,10 @@ window.EDCARDS_DE=[
 			"de": "Sasuke-Samurai #4",
 			"x": "Falls diese Karte gegen ein Monster kämpft, wirf vor der Schadensberechnung eine Münze und wähle Kopf oder Zahl. Wenn du richtig vorausgesagt hast, zerstöre das Monster deines Gegners durch diesen Effekt.",
 			"rDe": "<ul><li>Du aktivierst den Effekt von „Sasuke-Samurai #4“ zu Beginn des Damage Step, bevor das Monster offen gedreht wird. Ein durch den Effekt von „Sasuke-Samurai #4“ zerstörtes Monster wird nicht als Folge eines Kampfes zerstört. Es gibt keine Schadensberechnung. Es wird nicht offen gedreht. Seine Flipp-Effekte werden nicht aktiviert.</li><li>Greift „Sasuke-Samurai #4“ einen offenen „Reflektor-Lump“ in Angriffsposition an, wird der Effekt von „Sasuke-Samurai #4“ vor dem Effekt von „Reflektor-Lump“ abgehandelt.</li></ul>",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 3 (Vor der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -27546,7 +28366,10 @@ window.EDCARDS_DE=[
 			"x": "Am Beginn des Damage Steps, falls diese Karte ein Monster in verdeckter Verteidigungsposition angreift: Zerstöre das verdeckte Monster.",
 			"rDe": "<ul><li>Greift „Sasuke-Samurai“ ein verdecktes Monster an, wende seinen Effekt nach Betreten des Damage Step an, aber bevor das verdeckte Monster aufgedeckt wird. Das Monster wird nicht geflippt. Flipp-Effekte werden nicht aktiviert. Monster wie „Kisetai“ und „Riesige Axt-Mumie“ aktivieren ihre Effekte nicht.</li><li>Greift „Sasuke-Samurai“ ein verdecktes Monster an, gibt es keine Schadensberechnung. „Sasuke-Samurai“ zerstört das Monster, bevor die Schadensberechnung erreicht wird.</li><li>Zerstört „Sasuke-Samurai“ ein verdecktes Monster mit seinem Effekt, wird das verdeckte Monster NICHT „als Folge eines Kampfes zerstört“, sondern durch den Effekt von „Sasuke-Samurai“. „Mystische Tomate“, „Helpoemer“ usw. aktivieren ihre Effekte also nicht. Monster wie „Sangan“ aktivieren ihre Effekte jedoch trotzdem.</li><li>Greift „Sasuke-Samurai“ ein verdecktes Monster an und wird während des Battle Step „Waffenstillstand“ aktiviert, um es offen zu drehen, zerstört „Sasuke-Samurai“ es nicht mit seinem Effekt, und die Schadensberechnung wird normal durchgeführt. Das Monster muss zu Beginn des Damage Step verdeckt liegen, damit „Sasuke-Samurai“ seinen Effekt aktivieren kann.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Falls „Sasuke-Samurai“ ein verdecktes Monster angreift, wende seinen Effekt nach dem Betreten des Damage Steps an, aber bevor das verdeckte Monster aufgedeckt wird. Das Monster wird nicht aufgedeckt. Flipp-Effekte werden nicht aktiviert. Monster wie Kisetai und „Riesige Axt-Mumie“ aktivieren ihre Effekte nicht.\n●Falls „Sasuke-Samurai“ ein verdecktes Monster angreift, gibt es keine Schadensberechnung. „Sasuke-Samurai“ zerstört das Monster, bevor die Schadensberechnung erreicht wird.\n●Falls „Sasuke-Samurai“ mit seinem Effekt ein verdecktes Monster zerstört, wird das verdeckte Monster NICHT als Ergebnis eines Kampfes zerstört, sondern durch den Effekt von „Sasuke-Samurai“. „Mystische Tomate“, Helpoemer usw. aktivieren ihre Effekte also nicht. Monster wie Sangan aktivieren ihre Effekte jedoch trotzdem.\n●Falls „Sasuke-Samurai“ ein verdecktes Monster angreift und während des Battle Steps „Waffenstillstand“ aktiviert wird, um es aufzudecken, zerstört „Sasuke-Samurai“ es nicht mit seinem Effekt und die Schadensberechnung wird normal durchgeführt. Das Monster muss zu Beginn des Damage Steps verdeckt sein, damit „Sasuke-Samurai“ seinen Effekt aktivieren kann."
+			"nrDe": "●Falls „Sasuke-Samurai“ ein verdecktes Monster angreift, wende seinen Effekt nach dem Betreten des Damage Steps an, aber bevor das verdeckte Monster aufgedeckt wird. Das Monster wird nicht aufgedeckt. Flipp-Effekte werden nicht aktiviert. Monster wie Kisetai und „Riesige Axt-Mumie“ aktivieren ihre Effekte nicht.\n●Falls „Sasuke-Samurai“ ein verdecktes Monster angreift, gibt es keine Schadensberechnung. „Sasuke-Samurai“ zerstört das Monster, bevor die Schadensberechnung erreicht wird.\n●Falls „Sasuke-Samurai“ mit seinem Effekt ein verdecktes Monster zerstört, wird das verdeckte Monster NICHT als Ergebnis eines Kampfes zerstört, sondern durch den Effekt von „Sasuke-Samurai“. „Mystische Tomate“, Helpoemer usw. aktivieren ihre Effekte also nicht. Monster wie Sangan aktivieren ihre Effekte jedoch trotzdem.\n●Falls „Sasuke-Samurai“ ein verdecktes Monster angreift und während des Battle Steps „Waffenstillstand“ aktiviert wird, um es aufzudecken, zerstört „Sasuke-Samurai“ es nicht mit seinem Effekt und die Schadensberechnung wird normal durchgeführt. Das Monster muss zu Beginn des Damage Steps verdeckt sein, damit „Sasuke-Samurai“ seinen Effekt aktivieren kann.",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -27554,7 +28377,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Satellitenkanone",
 			"x": "Diese Karte kann nicht durch Kampf mit einem Monster der Stufe 7 oder niedriger zerstört werden. Während jeder deiner End Phasen: Diese Karte erhält 1000 ATK. Falls diese Karte angreift, werden diese erhöhten ATK nach der Schadensberechnung auf 0 zurückgesetzt.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -27605,7 +28431,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Scarr, Späher der Finsteren Welt",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Füge deiner Hand 1 „Finsteren Welt“-Monster der Stufe 4 oder niedriger von deinem Deck hinzu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -27731,7 +28560,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Dein Gegner kann für den Rest dieses Spielzugs keine Karten setzen (oder verdecken).",
 			"rDe": "<ul><li>Wird der Flipp-Effekt von „Suchlichtmann“ aktiviert und später der Flipp-Effekt von „Cyberdose“, müssen alle passenden Monster, die dein Gegner aufnimmt, in offener Angriffsposition als Spezialbeschwörung beschworen werden.</li><li>Nach der Abhandlung des Effekts von „Suchlichtmann“ könnte dein Gegner „Mystischer Schwertkämpfer LV4“ oder LV6 nicht als Normalbeschwörung beschwören, da diese in verdeckter Verteidigungsposition als Normalbeschwörung beschworen werden müssen, was als Setzen gilt.</li><li>Greift dein Gegner deinen „Suchlichtmann“ in verdeckter Verteidigungsposition mit „Infernohammer“ an, wird der Flipp-Effekt abgehandelt, bevor er auf den Friedhof gelegt wird, daher kann der Effekt von „Infernohammer“ nicht aktiviert werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Falls der Flipp-Effekt von „Suchlichtmann“ aktiviert wird und später der Flipp-Effekt von „Cyberdose“, müssen alle passenden Monster, die dein Gegner aufnimmt, in Angriffsposition als Spezialbeschwörung beschworen werden.\n●Nachdem der Effekt von „Suchlichtmann“ abgehandelt ist, könnte dein Gegner „Mystischer Schwertkämpfer LV4“ oder LV6 nicht als Normalbeschwörung beschwören, weil sie in verdeckter Verteidigungsposition als Normalbeschwörung beschworen werden müssen, was als Setzen gilt.\n●Falls dein Gegner deinen verdeckten „Suchlichtmann“ in Verteidigungsposition mit „Infernohammer“ angreift, wird der Flipp-Effekt abgehandelt, bevor er auf den Friedhof gelegt wird, daher kann sich der Effekt von „Infernohammer“ nicht aktivieren."
+			"nrDe": "●Falls der Flipp-Effekt von „Suchlichtmann“ aktiviert wird und später der Flipp-Effekt von „Cyberdose“, müssen alle passenden Monster, die dein Gegner aufnimmt, in Angriffsposition als Spezialbeschwörung beschworen werden.\n●Nachdem der Effekt von „Suchlichtmann“ abgehandelt ist, könnte dein Gegner „Mystischer Schwertkämpfer LV4“ oder LV6 nicht als Normalbeschwörung beschwören, weil sie in verdeckter Verteidigungsposition als Normalbeschwörung beschworen werden müssen, was als Setzen gilt.\n●Falls dein Gegner deinen verdeckten „Suchlichtmann“ in Verteidigungsposition mit „Infernohammer“ angreift, wird der Flipp-Effekt abgehandelt, bevor er auf den Friedhof gelegt wird, daher kann sich der Effekt von „Infernohammer“ nicht aktivieren.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -28028,7 +28860,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Schattenbändiger",
 			"x": "(Diese Karte wird immer als „Erzunterweltler“-Karte behandelt.)\nFLIPP: Wähle 1 Monster vom Typ Unterweltler, das dein Gegner kontrolliert; übernimm bis zur End Phase die Kontrolle über das gewählte Ziel.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -28182,7 +29017,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Shiens Fußsoldaten",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 „Sechs Samurai“-Monster der Stufe 3 oder niedriger als Spezialbeschwörung von deinem Deck beschwören.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -28220,7 +29058,10 @@ window.EDCARDS_DE=[
 			"x": "Dieses Monster kann nur als Ritualbeschwörung beschworen werden, indem du die Ritualzauberkarte „Shinatos Arche“ aktivierst. Biete zusätzlich 1 oder mehrere Monster von deiner Hand oder deiner Spielfeldseite als Tribut an, die zusammen 8 oder mehr Stufen haben. Wenn diese Karte ein Monster, das sich in Verteidigungsposition auf der Spielfeldseite deines Gegners befindet, als Ergebnis eines Kampfes zerstört und dieses auf den Friedhof gelegt wird, füge den Life Points deines Gegners Schaden in Höhe der Grund-ATK des zerstörten Monsters zu.",
 			"rDe": "<ul><li>Zerstört dein „Shinato, König einer höheren Ebene“ „Gradius' Option“ oder „Maju Garzett“, erhält dein Gegner keinen Schaden durch den Effekt von „Shinato, König einer höheren Ebene“.</li><li>Wird „Shinato, König einer höheren Ebene“ zerstört, bevor Monster auf den Friedhof gelegt werden, zum Beispiel wenn er durch „D.D. Kriegerin“ aus dem Spiel entfernt wird, wird sein Effekt nicht aktiviert. Greift „Shinato, König einer höheren Ebene“ aber „Yomi-Schiff“ an, fügt „Shinato, König einer höheren Ebene“ den Schaden durch seinen Effekt zu, auch wenn er durch den Effekt von „Yomi-Schiff“ zerstört wird, nachdem „Yomi-Schiff“ auf den Friedhof gelegt wurde.</li><li>Zerstört „Shinato, König einer höheren Ebene“ ein Monster in Verteidigungsposition, kann dein Gegner „Pistolenlauf hinter der Tür“ als Kette an den Effekt von „Shinato, König einer höheren Ebene“ aktivieren.</li><li>Ist dein „Shinato, König einer höheren Ebene“ mit „Elfenmeteoreinschlag“ ausgerüstet und zerstört ein Monster deines Gegners in Verteidigungsposition, fügt „Shinato, König einer höheren Ebene“ zuerst während der Schadensberechnung wegen „Elfenmeteoreinschlag“ den Life Points deines Gegners Kampfschaden zu, und dann, wenn das Monster in Verteidigungsposition auf den Friedhof gelegt wird, fügt der Effekt von „Shinato, König einer höheren Ebene“ Schaden in Höhe der ursprünglichen ATK des zerstörten Monsters zu.</li></ul>",
 			"npDe": "Ⓢ Kann mit ＂„Shinatos Arche“＂ als Ritualbeschwörung beschworen werden. \n① Falls diese Karte ein Monster in Verteidigungsposition durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner Schaden in Höhe der Original-ATK dieses Monsters zu (selbst falls es nicht mehr im Friedhof liegt).",
-			"nrDe": "●Wenn dein „Shinato, König einer höheren Ebene“ Gradius' Option oder Maju Garzett zerstört, erhält dein Gegner keinen Schaden durch den Effekt von „Shinato, König einer höheren Ebene“.\n●Falls „Shinato, König einer höheren Ebene“ zerstört wird, bevor Monster auf den Friedhof gelegt werden, z. B. falls er von D. D. Warrior Lady aus dem Spiel entfernt wird, aktiviert sich sein Effekt nicht. Falls „Shinato, König einer höheren Ebene“ aber „Yomi-Schiff“ angreift, fügt „Shinato, König einer höheren Ebene“ den Schaden seines Effekts zu, obwohl er durch den Effekt von „Yomi-Schiff“ zerstört wird, nachdem „Yomi-Schiff“ auf den Friedhof gelegt wurde.\n●Wenn „Shinato, König einer höheren Ebene“ ein Monster in Verteidigungsposition zerstört, kann dein Gegner „Pistolenlauf hinter der Tür“ als Kettenglied auf den Effekt von „Shinato, König einer höheren Ebene“ aktivieren.\n●Wenn dein „Shinato, König einer höheren Ebene“ mit „Elfenmeteoreinschlag“ ausgerüstet ist und das Monster in Verteidigungsposition deines Gegners zerstört, fügt „Shinato, König einer höheren Ebene“ zuerst während der Schadensberechnung wegen „Elfenmeteoreinschlag“ den Life Points deines Gegners Kampfschaden zu, und dann, wenn das Monster in Verteidigungsposition auf den Friedhof gelegt wird, fügt der Effekt von „Shinato, König einer höheren Ebene“ Schaden in Höhe der Original-ATK des zerstörten Monsters zu."
+			"nrDe": "●Wenn dein „Shinato, König einer höheren Ebene“ Gradius' Option oder Maju Garzett zerstört, erhält dein Gegner keinen Schaden durch den Effekt von „Shinato, König einer höheren Ebene“.\n●Falls „Shinato, König einer höheren Ebene“ zerstört wird, bevor Monster auf den Friedhof gelegt werden, z. B. falls er von D. D. Warrior Lady aus dem Spiel entfernt wird, aktiviert sich sein Effekt nicht. Falls „Shinato, König einer höheren Ebene“ aber „Yomi-Schiff“ angreift, fügt „Shinato, König einer höheren Ebene“ den Schaden seines Effekts zu, obwohl er durch den Effekt von „Yomi-Schiff“ zerstört wird, nachdem „Yomi-Schiff“ auf den Friedhof gelegt wurde.\n●Wenn „Shinato, König einer höheren Ebene“ ein Monster in Verteidigungsposition zerstört, kann dein Gegner „Pistolenlauf hinter der Tür“ als Kettenglied auf den Effekt von „Shinato, König einer höheren Ebene“ aktivieren.\n●Wenn dein „Shinato, König einer höheren Ebene“ mit „Elfenmeteoreinschlag“ ausgerüstet ist und das Monster in Verteidigungsposition deines Gegners zerstört, fügt „Shinato, König einer höheren Ebene“ zuerst während der Schadensberechnung wegen „Elfenmeteoreinschlag“ den Life Points deines Gegners Kampfschaden zu, und dann, wenn das Monster in Verteidigungsposition auf den Friedhof gelegt wird, fügt der Effekt von „Shinato, König einer höheren Ebene“ Schaden in Höhe der Original-ATK des zerstörten Monsters zu.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster in Verteidigungsposition angreift · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -28254,7 +29095,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 LICHT Monster mit 1500 oder weniger ATK als Spezialbeschwörung von deinem Deck in die offene Angriffsposition beschwören.",
 			"rDe": "<ul><li>Greifst du mit deinem „Glänzender Elf“ an und wird er als Folge eines Kampfes zerstört, darfst du mit dem durch „Glänzender Elf“ als Spezialbeschwörung beschworenen Monster angreifen, bevor du Main Phase 2 betrittst.</li><li>Kontrolliert dein Gegner deinen „Glänzender Elf“ und wird er als Folge eines Kampfes zerstört, erhältst du den Effekt von „Glänzender Elf“, NICHT dein Gegner.</li><li>Da die Spezialbeschwörung während des Damage Step erfolgt, können „Reißender Tribut“ usw. nicht eingesetzt werden.</li></ul>",
 			"npDe": "① Falls durch Kampf zerstört und auf den Friedhof gelegt:\nDu kannst 1 LICHT-Monster mit 1500 ATK oder weniger als Spezialbeschwörung in Angriffsposition aus deinem Deck beschwören.",
-			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden."
+			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -28368,7 +29212,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, zerstöre alle verdeckten und Nicht-WASSER Monster.",
 			"rDe": "<ul><li>Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“."
+			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -28577,7 +29424,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Skelengel",
 			"x": "FLIPP: Ziehe 1 Karte.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -28661,7 +29511,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte durch Kampf zerstört wird: Lege 2 WASSER Monster von deinem Deck auf den Friedhof.",
 			"rDe": "<ul><li>Der Effekt von „Kreischen“ wird am Ende des Damage Step aktiviert, wenn im Kampf zerstörte Monster auf den Friedhof gelegt werden, aber „Kreischen“ muss nicht „auf den Friedhof gelegt“ werden. Der Effekt von „Kreischen“ wird im Friedhof seines Besitzers (oder im Bereich der entfernten Karten usw.) aktiviert.</li><li>Übernimmst du die Kontrolle über das „Kreischen“ deines Gegners und wird es als Folge eines Kampfes zerstört, aktiviert dein Gegner (der ursprüngliche Besitzer) seinen Effekt.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Kreischen“ aktiviert sich am Ende des Damage Steps, wenn durch Kampf zerstörte Monster auf den Friedhof gelegt werden, aber „Kreischen“ muss nicht auf den Friedhof gelegt werden. Der Effekt von „Kreischen“ aktiviert sich im Friedhof (oder in der Zone für entfernte Karten usw.) seines Besitzers.\n●Falls du die Kontrolle über den „Kreischen“ deines Gegners übernimmst und er als Ergebnis eines Kampfes zerstört wird, aktiviert dein Gegner (der ursprüngliche Besitzer) seinen Effekt."
+			"nrDe": "●Der Effekt von „Kreischen“ aktiviert sich am Ende des Damage Steps, wenn durch Kampf zerstörte Monster auf den Friedhof gelegt werden, aber „Kreischen“ muss nicht auf den Friedhof gelegt werden. Der Effekt von „Kreischen“ aktiviert sich im Friedhof (oder in der Zone für entfernte Karten usw.) seines Besitzers.\n●Falls du die Kontrolle über den „Kreischen“ deines Gegners übernimmst und er als Ergebnis eines Kampfes zerstört wird, aktiviert dein Gegner (der ursprüngliche Besitzer) seinen Effekt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -28867,7 +29720,11 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Schieferkrieger",
 			"x": "FLIPP: Diese Karte erhält 500 ATK und DEF.\nFalls diese Karte durch Kampf zerstört wird: Das Monster, das sie zerstört hat, verliert 500 ATK und DEF.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster",
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -29015,6 +29872,9 @@ window.EDCARDS_DE=[
 			"nrDe": "● ① wird ausgelöst, wenn diese Karte aufgedeckt wird; er löst also aus, wenn sie verdeckt angegriffen wird, wenn sie durch einen Karteneffekt aufgedeckt wird oder wenn sie als Flippbeschwörung beschworen wird.\n● Dieser Effekt sagt nicht „Du kannst“, daher ist er ein verpflichtender Effekt. Falls „Schneemannfresser“ als Flippbeschwörung beschworen wird und keine anderen offenen Monster auf dem Spielfeld liegen, muss er sich trotzdem aktivieren und sich selbst als Ziel wählen. \n● Falls diese gesetzte Karte angegriffen und durch diesen Kampf zerstört wird, kann diese Karte sich nicht selbst als Ziel wählen. \n● Falls das Ziel bei der Abhandlung dieses Effekts nicht offen ist, wird es nicht zerstört. Mehr dazu findest du hier: https://edisonformat.net/rules/compendium/both-those-them",
 			"yDe": [
 				"Der Effekt von „Schneemannfresser“ wählt ein Ziel."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -29145,7 +30005,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Dein Gegner kann bis zum Ende der End Phase des nächsten Spielzugs keine Zauberkarten aktivieren.",
 			"rDe": "<ul><li>Aktivierst du „Sonischer Blockierer“ in deinem Spielzug, hält er bis zum Ende der End Phase deines Gegners an. Aktivierst du „Sonischer Blockierer“ im Spielzug deines Gegners, hält er bis zum Ende deiner End Phase an.</li><li>Wird „Kräfte rauben“ aktiviert, nachdem der Effekt von „Sonischer Blockierer“ abgehandelt wurde, wird der Effekt von „Sonischer Blockierer“ nicht annulliert, da „Kräfte rauben“ nicht aktiv war, als „Sonischer Blockierer“ geflippt wurde, seinen Effekt aktivierte und anwendete.</li><li>Solange der Effekt von „Sonischer Blockierer“ angewendet wird, kann dein Gegner weiterhin die Effekte von „Wellenbewegungskanone“ oder „Schwarzer Anhänger“, wenn er auf den Friedhof gelegt wird, oder von Spielfeldzauberkarten wie „Fusionstor“ einsetzen.</li><li>Solange der Effekt von „Sonischer Blockierer“ angewendet wird, kann dein Gegner „Spiritismus“ nicht aktivieren.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Falls du „Sonischer Blockierer“ während deines Spielzugs aktivierst, hält er bis zum Ende der End Phase deines Gegners an. Falls du „Sonischer Blockierer“ während des Spielzugs deines Gegners aktivierst, hält er bis zum Ende deiner End Phase an.\n●Falls „Kräfte rauben“ aktiviert wird, nachdem der Effekt von „Sonischer Blockierer“ abgehandelt wurde, wird der Effekt von „Sonischer Blockierer“ nicht annulliert, weil „Kräfte rauben“ nicht aktiv war, als „Sonischer Blockierer“ aufgedeckt wurde, seinen Effekt aktivierte und anwendete.\n●Während der Effekt von „Sonischer Blockierer“ angewendet wird, kann dein Gegner weiterhin die Effekte von Wave Motion Cannon oder „Schwarzer Anhänger“ (wenn auf den Friedhof gelegt) oder von Spielfeldzauberkarten wie „Fusionstor“ einsetzen.\n●Während der Effekt von „Sonischer Blockierer“ angewendet wird, kann dein Gegner „Spiritismus“ nicht aktivieren."
+			"nrDe": "●Falls du „Sonischer Blockierer“ während deines Spielzugs aktivierst, hält er bis zum Ende der End Phase deines Gegners an. Falls du „Sonischer Blockierer“ während des Spielzugs deines Gegners aktivierst, hält er bis zum Ende deiner End Phase an.\n●Falls „Kräfte rauben“ aktiviert wird, nachdem der Effekt von „Sonischer Blockierer“ abgehandelt wurde, wird der Effekt von „Sonischer Blockierer“ nicht annulliert, weil „Kräfte rauben“ nicht aktiv war, als „Sonischer Blockierer“ aufgedeckt wurde, seinen Effekt aktivierte und anwendete.\n●Während der Effekt von „Sonischer Blockierer“ angewendet wird, kann dein Gegner weiterhin die Effekte von Wave Motion Cannon oder „Schwarzer Anhänger“ (wenn auf den Friedhof gelegt) oder von Spielfeldzauberkarten wie „Fusionstor“ einsetzen.\n●Während der Effekt von „Sonischer Blockierer“ angewendet wird, kann dein Gegner „Spiritismus“ nicht aktivieren.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -29397,7 +30260,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wenn diese Karte, nachdem sie geflippt wurde, vom Spielfeld auf den Friedhof gelegt wird, beschwört jeder Spieler 1 Monster aus dem eigenen Friedhof als Spezialbeschwörung, offen in Angriffsposition oder verdeckt in Verteidigungsposition.",
 			"rDe": "<ul><li>Kannst du ein Monster als Spezialbeschwörung beschwören, dein Gegner aber nicht, beschwörst du trotzdem. Kann dein Gegner ein Monster als Spezialbeschwörung beschwören und du nicht, beschwört dein Gegner trotzdem.</li><li>Die Spezialbeschwörung eines Monsters ist optional.</li><li>„Speer-Idiot“ kann sich nicht selbst aus dem Friedhof als Spezialbeschwörung beschwören, aber ein anderes Exemplar von „Speer-Idiot“.</li><li>Wird „Speer-Idiot“, nachdem er offen gedreht wurde, zusammen mit einem anderen Monster, das du kontrollierst, durch denselben Effekt zerstört, kannst du das andere zerstörte Monster als Spezialbeschwörung beschwören.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Falls du ein Monster als Spezialbeschwörung beschwören kannst, dein Gegner aber nicht, beschwörst du trotzdem. Falls dein Gegner ein Monster als Spezialbeschwörung beschwören kann und du nicht, beschwört dein Gegner trotzdem.\n●Ein Monster als Spezialbeschwörung zu beschwören, ist optional.\n●„Speer-Idiot“ kann sich nicht selbst vom Friedhof als Spezialbeschwörung beschwören, kann aber ein anderes Exemplar von „Speer-Idiot“ als Spezialbeschwörung beschwören.\n●Falls „Speer-Idiot“, nachdem er aufgedeckt wurde, zusammen mit einem anderen Monster, das du kontrollierst, durch denselben Effekt zerstört wird, kannst du das andere zerstörte Monster als Spezialbeschwörung beschwören."
+			"nrDe": "●Falls du ein Monster als Spezialbeschwörung beschwören kannst, dein Gegner aber nicht, beschwörst du trotzdem. Falls dein Gegner ein Monster als Spezialbeschwörung beschwören kann und du nicht, beschwört dein Gegner trotzdem.\n●Ein Monster als Spezialbeschwörung zu beschwören, ist optional.\n●„Speer-Idiot“ kann sich nicht selbst vom Friedhof als Spezialbeschwörung beschwören, kann aber ein anderes Exemplar von „Speer-Idiot“ als Spezialbeschwörung beschwören.\n●Falls „Speer-Idiot“, nachdem er aufgedeckt wurde, zusammen mit einem anderen Monster, das du kontrollierst, durch denselben Effekt zerstört wird, kannst du das andere zerstörte Monster als Spezialbeschwörung beschwören.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -29631,7 +30497,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn „Lichtpyramide“ offen auf dem Spielfeld liegt, kannst du 500 Life Points zahlen, um diese Karte als Spezialbeschwörung zu beschwören. Diese Karte kann in dem Spielzug, in dem sie als Normal- oder Spezialbeschwörung beschworen wurde, nicht angreifen. Diese Karte kann nicht als Spezialbeschwörung vom Friedhof beschworen werden. Wenn diese Karte ein Monster, das sich in Verteidigungsposition befindet, als Ergebnis eines Kampfes zerstört, füge den Life Points deines Gegners Schaden in Höhe der Hälfte der DEF des zerstörten Monsters zu.",
 			"rDe": "<ul><li>Der Effekt dieser Karte, der es dir erlaubt, sie als Spezialbeschwörung zu beschwören, ist ein Effekt mit Zaubergeschwindigkeit 1, den du nur während deiner Main Phase 1 oder 2 aktivieren kannst.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt dieser Karte, mit dem du sie als Spezialbeschwörung beschwören kannst, ist ein Effekt mit Spell Speed 1, den du nur während deiner Main Phase 1 oder 2 aktivieren kannst."
+			"nrDe": "●Der Effekt dieser Karte, mit dem du sie als Spezialbeschwörung beschwören kannst, ist ein Effekt mit Spell Speed 1, den du nur während deiner Main Phase 1 oder 2 aktivieren kannst.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster in Verteidigungsposition angreift"
+			]
 		}
 	},
 	{
@@ -29730,7 +30599,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Geisterrufer",
 			"x": "FLIPP: Du kannst 1 Monster der Stufe 3 oder niedriger aus deinem Friedhof als Spezialbeschwörung auf deiner Spielfeldseite beschwören.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -29877,6 +30749,9 @@ window.EDCARDS_DE=[
 				"Wird „Geister-Sensenmann“ von einer Ausrüstungszauberkarte als Ziel gewählt und wird ein Effekt wie „Staubtornado“ gekettet, um die Ausrüstungszauberkarte vor ihrer Abhandlung zu zerstören, wird „Geister-Sensenmann“ trotzdem zerstört, weil die Aktivierung der Ausrüstungszauberkarte nicht annulliert wurde, auch wenn ihr Effekt nicht angewendet wird. (Würde stattdessen „Magische Störung“ oder „Riryoku-Feld“ verwendet, würde „Geister-Sensenmann“ nicht zerstört, weil diese beiden Karten die Aktivierung der Ausrüstungszauberkarte annullieren.)",
 				"[FORUM] Der Effekt von „Geister-Sensenmann“, durch den er sich selbst zerstört, startet keine Kette.",
 				"[FORUM] Greift „Geister-Sensenmann“ direkt an, während der Gegner „Gorz der Gesandte der Finsternis“ auf der Hand hat, haben beide Spieler Triggereffekte, die durch dasselbe Ereignis aktiviert werden, daher wird eine Kette gebildet. Dafür kommt zuerst der Effekt des Spielers am Zug und dann der Effekt des Gegners in die Kette, die wie gewohnt rückwärts abgehandelt wird. In diesem Fall ist „Geister-Sensenmann“ Glied 1 und „Gorz der Gesandte der Finsternis“ Glied 2. Rückwärts abgehandelt wird zuerst „Gorz der Gesandte der Finsternis“ spezialbeschworen, dann wirft der Spieler, der „Gorz der Gesandte der Finsternis“ beschworen hat, durch den Effekt von „Geister-Sensenmann“ eine zufällige Karte ab. Danach beginnt eine neue Kette für den anderen Effekt von „Gorz der Gesandte der Finsternis“."
+			],
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
 			]
 		}
 	},
@@ -29994,7 +30869,10 @@ window.EDCARDS_DE=[
 			"de": "Spyder-Spinne",
 			"x": "Wenn diese Karte ein Monster deines Gegners in Verteidigungsposition durch Kampf zerstört, kannst du 1 Monster der Stufe 4 oder niedriger vom Typ Insekt von deinem Friedhof wählen und als Spezialbeschwörung beschwören.",
 			"rDe": "<ul><li>Dies ist ein Trigger-Effekt, der 1 Monster vom Typ Insekt der Stufe 4 oder niedriger in deinem Friedhof als Ziel wählt.</li></ul><ul><li>Solange das Monster deines Gegners während der Schadensberechnung in Verteidigungsposition war, kannst du diesen Effekt aktivieren.</li></ul>",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster in Verteidigungsposition angreift · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -30373,7 +31251,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Stygische Sicherheitseinheit",
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Beschwöre 1 Monster vom Typ Unterweltler der Stufe 1 als Spezialbeschwörung von deinem Deck.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -30382,7 +31263,10 @@ window.EDCARDS_DE=[
 			"de": "Stygische Unteroffiziere",
 			"x": "1 Empfänger-Monster vom Typ Unterweltler + 1 oder mehr Nicht-Empfänger-Monster\nWenn diese Karte ein Monster deines Gegners durch Kampf zerstört und auf den Friedhof legt: Du kannst diese Karte bis zum Ende der Battle Phase 800 ATK erhalten lassen, zusätzlich kann diese Karte sofort einen zweiten Angriff durchführen.",
 			"npDe": "1 Unterweltler-Empfänger + 1 oder mehr Nicht-Empfänger\n① Falls diese Karte ein Monster des Gegners durch Kampf zerstört und auf den Friedhof legt: Du kannst diesen Effekt aktivieren; in dieser Battle Phase erhält diese Karte 800 ATK, außerdem kann sie direkt hintereinander erneut angreifen.",
-			"nrDe": "● „Sie kann direkt hintereinander erneut angreifen“ bedeutet, dass diese Karte weiter angreifen kann, bis ihre Bedingung für einen erneuten Angriff nicht mehr erfüllt ist. Sie kann auf diese Weise einen zweiten, dritten, vierten usw. Angriff durchführen.\n● Der Effekt dieser Karte besagt „und auf den Friedhof legt“. Er löst am Ende des Damage Steps aus, aber nicht, falls das zerstörte Monster nicht auf den Friedhof gelegt wurde oder diese Karte nicht mehr offen auf dem Spielfeld liegt."
+			"nrDe": "● „Sie kann direkt hintereinander erneut angreifen“ bedeutet, dass diese Karte weiter angreifen kann, bis ihre Bedingung für einen erneuten Angriff nicht mehr erfüllt ist. Sie kann auf diese Weise einen zweiten, dritten, vierten usw. Angriff durchführen.\n● Der Effekt dieser Karte besagt „und auf den Friedhof legt“. Er löst am Ende des Damage Steps aus, aber nicht, falls das zerstörte Monster nicht auf den Friedhof gelegt wurde oder diese Karte nicht mehr offen auf dem Spielfeld liegt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -30496,7 +31380,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Biete 1 anderes Monster als Tribut an und falls du dies tust, beschwöre 1 Fusionsmonster als Spezialbeschwörung von deinem Extra Deck, aber zerstöre es während der End Phase dieses Spielzugs.",
 			"rDe": "<ul><li>1 Monster als Tribut anzubieten sind Kosten.</li><li>Du musst den Effekt von „Bote der Illusionen“ verwenden, wenn er aufgedeckt wird, entweder durch Flippbeschwörung oder dadurch, dass er angegriffen wird. Wenn du keine Karten in deinem Extra-Deck hast, kann der Effekt nicht aktiviert werden, und du bietest kein Monster als Tribut an.</li><li>Wenn du „Dimensionsloch“ auf das durch den Effekt dieser Karte beschworene Fusionsmonster anwendest, kehrt es während deiner nächsten Standby Phase zurück und wird nicht zerstört.</li><li>Wenn das durch den Effekt dieser Karte beschworene Fusionsmonster in die verdeckte Position gedreht wird, wird es während deiner End Phase nicht zerstört, da die Bedingung zurückgesetzt wird, wenn das Monster verdeckt wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●1 Monster als Tribut anzubieten, sind Kosten.\n●Du musst den Effekt von „Bote der Illusionen“ einsetzen, wenn er aufgedeckt wird, entweder durch Flippbeschwörung oder dadurch, dass er angegriffen wird. Falls du keine Karten in deinem Extra Deck hast, kann sich der Effekt nicht aktivieren und du bietest kein Monster als Tribut an.\n●Falls du „Dimensionsloch“ auf das durch den Effekt dieser Karte beschworene Fusionsmonster einsetzt, kehrt es während deiner nächsten Standby Phase zurück und wird nicht zerstört.\n●Falls das durch den Effekt dieser Karte beschworene Fusionsmonster verdeckt geflippt wird, wird es während deiner End Phase nicht zerstört, da die Bedingung zurückgesetzt wird, wenn das Monster verdeckt wird."
+			"nrDe": "●1 Monster als Tribut anzubieten, sind Kosten.\n●Du musst den Effekt von „Bote der Illusionen“ einsetzen, wenn er aufgedeckt wird, entweder durch Flippbeschwörung oder dadurch, dass er angegriffen wird. Falls du keine Karten in deinem Extra Deck hast, kann sich der Effekt nicht aktivieren und du bietest kein Monster als Tribut an.\n●Falls du „Dimensionsloch“ auf das durch den Effekt dieser Karte beschworene Fusionsmonster einsetzt, kehrt es während deiner nächsten Standby Phase zurück und wird nicht zerstört.\n●Falls das durch den Effekt dieser Karte beschworene Fusionsmonster verdeckt geflippt wird, wird es während deiner End Phase nicht zerstört, da die Bedingung zurückgesetzt wird, wenn das Monster verdeckt wird.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -30603,7 +31490,10 @@ window.EDCARDS_DE=[
 			"de": "Superflinker Megahamster",
 			"x": "FLIPP: Du kannst 1 Ungeheuer-Monster der Stufe 3 oder niedriger als Spezialbeschwörung von deinem Deck in die verdeckte Verteidigungsposition beschwören.",
 			"npDe": "① FLIPP: Du kannst 1 Ungeheuer der Stufe 3 oder niedriger in verdeckter Verteidigungsposition als Spezialbeschwörung aus deinem Deck beschwören.",
-			"nrDe": "FLIPP-Effekte müssen aktiviert werden. \n● Dieser Effekt aktiviert sich, selbst falls keine Ungeheuer in deinem Deck sind. \n● Dieser Effekt aktiviert sich, selbst falls du keine Spezialbeschwörung durchführen kannst.\n\nDu entscheidest bei der Abhandlung des Effekts, ob du ein Monster beschwörst oder nicht."
+			"nrDe": "FLIPP-Effekte müssen aktiviert werden. \n● Dieser Effekt aktiviert sich, selbst falls keine Ungeheuer in deinem Deck sind. \n● Dieser Effekt aktiviert sich, selbst falls du keine Spezialbeschwörung durchführen kannst.\n\nDu entscheidest bei der Abhandlung des Effekts, ob du ein Monster beschwörst oder nicht.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -30760,7 +31650,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Nimm 2 Fusionsmaterial-Monster auf deine Hand zurück, die als Ergebnis einer Fusionsbeschwörung auf den Friedhof gelegt wurden.",
 			"rDe": "<ul><li>Du musst 2 Fusionsmaterial-Monster in DEINEM Friedhof haben, sonst verpufft der Effekt dieser Karte, wenn sie geflippt wird.</li><li>Wenn du im Laufe des Duells 2 Fusionsmonster als Fusionsbeschwörung beschworen hast, kannst du mit dem Effekt dieser Karte je 1 Fusionsmaterial-Monster von jedem davon zurückgeben. Anders gesagt: Die zurückgegebenen Fusionsmaterial-Monster müssen nicht Teil derselben Fusion gewesen sein.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Du musst 2 Fusionsmaterial-Monster in DEINEM Friedhof haben, sonst entfällt der Effekt dieser Karte, wenn sie aufgedeckt wird.\n●Falls du im Verlauf des Duells 2 Fusionsmonster als Fusionsbeschwörung beschworen hast, darfst du mit dem Effekt dieser Karte von jedem davon 1 Fusionsmaterial-Monster zurücknehmen. Mit anderen Worten: Die zurückgenommenen Fusionsmaterial-Monster müssen nicht Teil derselben Fusion sein."
+			"nrDe": "●Du musst 2 Fusionsmaterial-Monster in DEINEM Friedhof haben, sonst entfällt der Effekt dieser Karte, wenn sie aufgedeckt wird.\n●Falls du im Verlauf des Duells 2 Fusionsmonster als Fusionsbeschwörung beschworen hast, darfst du mit dem Effekt dieser Karte von jedem davon 1 Fusionsmaterial-Monster zurücknehmen. Mit anderen Worten: Die zurückgenommenen Fusionsmaterial-Monster müssen nicht Teil derselben Fusion sein.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -31396,7 +32289,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Versuchsaffe",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du 1 „Gladiatorungeheuer“-Monster der Stufe 4 oder niedriger von deinem Deck als Spezialbeschwörung beschwören.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -31542,7 +32438,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Bistro-Schlächter",
 			"x": "Wenn diese Karte den Life Points deines Gegners Kampfschaden zufügt, zieht er 2 Karten von seinem Deck.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -31835,7 +32734,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Erhöhe deine Life Points um 3000 Punkte. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird, verlierst du 5000 Life Points.",
 			"rDe": "<ul><li>Der Besitzer von „Unsterblicher des Donners“ verliert 5000 Lebenspunkte.</li><li>Wenn „Unsterblicher des Donners“ zerstört wird, während er verdeckt ist, verliert sein Besitzer keine 5000 Lebenspunkte.</li><li>Wenn dein Gegner die Kontrolle über deinen verdeckten „Unsterblicher des Donners“ übernimmt und ihn als Flippbeschwörung beschwört, erhält er 3000 Lebenspunkte. Wenn er auf den Friedhof gelegt wird, verlierst du 5000 Lebenspunkte.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Besitzer von „Unsterblicher des Donners“ verliert 5000 Life Points.\n●Wird „Unsterblicher des Donners“ verdeckt zerstört, verliert sein Besitzer keine 5000 Life Points.\n●Übernimmt dein Gegner die Kontrolle über deinen verdeckten „Unsterblicher des Donners“ und führt eine Flippbeschwörung durch, erhält er 3000 Life Points. Wird er auf den Friedhof gelegt, verlierst du 5000 Life Points."
+			"nrDe": "●Der Besitzer von „Unsterblicher des Donners“ verliert 5000 Life Points.\n●Wird „Unsterblicher des Donners“ verdeckt zerstört, verliert sein Besitzer keine 5000 Life Points.\n●Übernimmt dein Gegner die Kontrolle über deinen verdeckten „Unsterblicher des Donners“ und führt eine Flippbeschwörung durch, erhält er 3000 Life Points. Wird er auf den Friedhof gelegt, verlierst du 5000 Life Points.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -32062,7 +32964,10 @@ window.EDCARDS_DE=[
 				"Ein „Six Samurai“-Monster, das gerade zerstört wird, kann nicht zerstört werden, um ein anderes „Six Samurai“-Monster zu retten. Kontrollierst du zum Beispiel Yariza, Nisashi und Irou alle in Angriffsposition und aktiviert dein Gegner „Spiegelkraft“, kannst du keines dieser 3 statt eines anderen zerstören.",
 				"Du kannst den Effekt von „Six Samurai“-Monstern nutzen, um ihre Zerstörung durch die Effekte von „Ruf der Gejagten“ oder „Voreiliges Begräbnis“ zu verhindern. Wird also ein „Six Samurai“ (oder „Großer Shogun Shien“) von „Ruf der Gejagten“ als Ziel gewählt und „Ruf der Gejagten“ zerstört, kannst du statt des von „Ruf der Gejagten“ gewählten Monsters ein anderes „Six Samurai“-Monster zerstören."
 			],
-			"dn": "1-2"
+			"dn": "1-2",
+			"dsDe": [
+				"Teilschritt 1 (Beginn des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -32163,7 +33068,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Strenger Mystiker",
 			"x": "FLIPP: Zeige alle verdeckten Karten auf dem Spielfeld vor (Flippeffekte werden nicht aktiviert), dann lege sie in ihre originalen Positionen zurück.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -32340,7 +33248,10 @@ window.EDCARDS_DE=[
 				"Du kannst den Effekt von „Gedankenherrscher-Erzunterweltler“ ketten, wenn ein Psycho-Monster im Friedhof als Ziel gewählt wird.",
 				"Der Effekt von „Gedankenherrscher-Erzunterweltler“ kann während des Damage Steps aktiviert werden."
 			],
-			"dn": "-12"
+			"dn": "-12",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -32566,7 +33477,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn dieses Monster ein Monster auf der Spielfeldseite deines Gegners als Ergebnis eines Kampfes zerstört, überspringe die Main Phase 1 des nächsten Spielzugs deines Gegners.",
 			"rDe": "<ul><li>Wenn deine Main Phase 1 wegen „Zeitfresser“ übersprungen wird, kannst du deine Battle Phase betreten (auch wenn du keine Monster auf dem Spielfeld hast) und von dort zur Main Phase 2 übergehen. Wenn du deine Battle Phase nicht betreten kannst (wegen eines anderen Karteneffekts wie „Große Langnase“ oder „Gefrorene Seele“), musst du sofort von der Standby Phase zur End Phase übergehen.</li><li>Wenn dein „Zeitfresser“ und das Monster deines Gegners sich infolge eines Kampfes gegenseitig zerstören, wird der Effekt von „Zeitfresser“ trotzdem aktiviert.</li></ul>",
 			"npDe": "① Falls diese Karte ein Monster des Gegners durch Kampf zerstört:\nDein Gegner überspringt seine nächste Main Phase 1.",
-			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat."
+			"nrDe": "● Dieser Effekt nennt nicht „und legt es auf den Friedhof“. Er wird am Ende des Damage Steps ausgelöst, auch wenn diese Karte nach der Schadensberechnung zerstört wurde (durch Kampf oder Effekt), solange sie ein Monster durch Kampf zerstört hat.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -32662,7 +33576,10 @@ window.EDCARDS_DE=[
 			"de": "Toon-Elfenzwillinge",
 			"x": "Diese Karte kann nicht in dem Spielzug angreifen, in dem sie beschworen wurde. Falls „Toon-Welt“ auf dem Spielfeld zerstört wird, zerstöre diese Karte. Solange du „Toon-Welt“ kontrollierst und dein Gegner keine Toon-Monster kontrolliert, kann diese Karte deinen Gegner direkt angreifen. Falls diese Karte deinem Gegner Kampfschaden zufügt: Wirf 1 zufällige Karte von der Hand deines Gegners ab.",
 			"rDe": "<ul><li>Du musst „Toon-Welt“ nicht auf dem Spielfeld haben, um „Toon-Elfenzwillinge“ zu beschwören oder zu setzen oder mit ihnen anzugreifen.</li><li>Die Beschwörung von „Toon-Elfenzwillinge“ ist eine Normalbeschwörung, keine Spezialbeschwörung (selbst wenn du „Toon-Welt“ auf dem Spielfeld hast). Du kannst sie also in offener Angriffsposition als Normalbeschwörung beschwören oder in verdeckter Verteidigungsposition setzen.</li><li>Du zahlst keine Lebenspunkte, um mit „Toon-Elfenzwillinge“ anzugreifen. Wenn dein Gegner ein Toon-Monster auf dem Spielfeld hat, müssen „Toon-Elfenzwillinge“ es nicht angreifen. Es verhindert jedoch, dass „Toon-Elfenzwillinge“ direkt angreifen können.</li><li>„Toon-Elfenzwillinge“ können direkt angreifen, aber nur, solange „Toon-Welt“ auf deiner Spielfeldseite liegt. (Anders als frühere Toon-Monster, die auch ohne „Toon-Welt“ direkt angreifen können.)</li></ul>",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -32678,7 +33595,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Toon-Maskierter Hexenmeister",
 			"x": "Diese Karte kann nicht in dem Spielzug angreifen, in dem sie beschworen wurde. Falls „Toon-Welt“ auf dem Spielfeld zerstört wird, zerstöre diese Karte. Solange du „Toon-Welt“ kontrollierst und dein Gegner keine Toon-Monster kontrolliert, kann diese Karte deinen Gegner direkt angreifen. Falls diese Karte deinem Gegner Kampfschaden zufügt: Ziehe 1 Karte.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -32737,7 +33657,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Tornadovogel",
 			"x": "FLIPP: Gib 2 Zauber- oder Fallenkarten auf dem Spielfeld auf die Hand ihrer Besitzer zurück.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -32939,7 +33862,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Zerstört eine Fallenkarte auf dem Spielfeld. Wenn das Ziel dieser Karte verdeckt ist, decke die entsprechende Karte auf. Ist die Karte eine Fallenkarte, wird sie zerstört. Ist dies nicht der Fall, wird sie wieder umgedreht. Eine so aufgedeckte Karte wird nicht aktiviert.",
 			"rDe": "<ul><li>Diese Karte kann eine Fallenkarte auf jeder Spielfeldseite zerstören. Wenn dein Gegner also keine Fallenkarten und keine gesetzten Zauber- oder Fallenkarten hat, musst du eine Karte auf deiner Spielfeldseite zerstören. Ist es eine verdeckte Zauberkarte, musst du sie deinem Gegner zeigen, und sie wird nicht zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Diese Karte kann eine Fallenkarte auf beiden Spielfeldseiten zerstören. Falls dein Gegner also keine Fallenkarten und keine gesetzten Zauber- oder Fallenkarten hat, musst du eine Karte auf deiner Spielfeldseite zerstören. Falls es eine verdeckte Zauberkarte ist, musst du sie deinem Gegner zeigen, und sie wird nicht zerstört."
+			"nrDe": "●Diese Karte kann eine Fallenkarte auf beiden Spielfeldseiten zerstören. Falls dein Gegner also keine Fallenkarten und keine gesetzten Zauber- oder Fallenkarten hat, musst du eine Karte auf deiner Spielfeldseite zerstören. Falls es eine verdeckte Zauberkarte ist, musst du sie deinem Gegner zeigen, und sie wird nicht zerstört.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -33160,7 +34086,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Motor-Dreirad",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du 1 „Motor-Zweirad“ als Spezialbeschwörung von deiner Hand oder deinem Deck beschwören.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -33216,7 +34145,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Drachentruppen",
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Beschwöre 1 „Drachentruppen“ als Spezialbeschwörung von deinem Deck.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -33226,7 +34158,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte ein Monster deines Gegner durch Kampf zerstört und auf den Friedhof legt: Rüste diese Karte mit dem zerstörten Monster aus. Diese Karte erhält ATK in Höhe der kombinierten ATK der Monster, die sie durch diesen Effekt ausrüsten.",
 			"rDe": "<ul><li>Wenn dein Gegner eines deiner Monster kontrolliert und du dieses Monster im Kampf mit „Truckroid“ zerstörst, wird das zerstörte Monster trotzdem an „Truckroid“ angerüstet.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Kontrolliert dein Gegner eines deiner Monster und zerstörst du dieses Monster im Kampf mit „Truckroid“, wird das zerstörte Monster trotzdem an „Truckroid“ angelegt.\n● Der Effekt dieser Karte legt fest „und es auf den Friedhof legt“. Er wird am Ende des Damage Steps ausgelöst, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder diese Karte nicht mehr offen auf dem Spielfeld liegt."
+			"nrDe": "●Kontrolliert dein Gegner eines deiner Monster und zerstörst du dieses Monster im Kampf mit „Truckroid“, wird das zerstörte Monster trotzdem an „Truckroid“ angelegt.\n● Der Effekt dieser Karte legt fest „und es auf den Friedhof legt“. Er wird am Ende des Damage Steps ausgelöst, aber nicht, wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde oder diese Karte nicht mehr offen auf dem Spielfeld liegt.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -33243,6 +34178,9 @@ window.EDCARDS_DE=[
 				"Spirit-Monster sind trotzdem Effektmonster.",
 				"Ein Spirit-Monster muss während der End Phase offen auf dem Spielfeld liegen, um auf die Hand seines Besitzers zurückzukehren. Wurde es zerstört oder aus dem Spiel entfernt, kehrt es nicht auf die Hand seines Besitzers zurück.",
 				"Ein Spirit-Monster kehrt während der End Phase auf die Hand seines Besitzers zurück, auch wenn der Gegner es von seiner Hand gespielt hat (durch den Effekt von „Austausch“)."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -33336,7 +34274,10 @@ window.EDCARDS_DE=[
 			"x": "Solange diese Karte angreift, kann sie nicht durch Kampf zerstört werden. Falls diese Karte angreift, füge deinem Gegner nach der Schadensberechnung Schaden in Höhe der Hälfte der ATK des Angriffsziels zu.",
 			"rDe": "<ul><li>Wenn „Turborakete“ „Injektionsfee Lily“ angreift und der Beherrscher von „Injektionsfee Lily“ 2000 Lebenspunkte zahlt, um ihren Effekt zu aktivieren, beträgt der durch den Effekt von „Turborakete“ zugefügte Schaden 200, weil er die ATK des Monsters nach dem Ende der Schadensberechnung betrachtet.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Greift „Turborakete“ „Injektionsfee Lily“ an und bezahlt der Beherrscher von „Injektionsfee Lily“ 2000 Life Points, um ihren Effekt zu aktivieren, beträgt der durch den Effekt von „Turborakete“ zugefügte Schaden 200, da er die ATK des Monsters nach dem Ende der Schadensberechnung betrachtet."
+			"nrDe": "●Greift „Turborakete“ „Injektionsfee Lily“ an und bezahlt der Beherrscher von „Injektionsfee Lily“ 2000 Life Points, um ihren Effekt zu aktivieren, beträgt der durch den Effekt von „Turborakete“ zugefügte Schaden 200, da er die ATK des Monsters nach dem Ende der Schadensberechnung betrachtet.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -33482,7 +34423,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte, die du kontrollierst, durch Kampf zerstört und auf deinen Friedhof gelegt wird, kannst du die derzeitigen ATK von 1 offenem Monster, das dein Gegner kontrolliert, bis zur End Phase halbieren.",
 			"rDe": "<ul><li>Der Effekt von „Zwillingsschild-Verteidiger“ wählt 1 offenes Monster, das dein Gegner kontrolliert, als Ziel.</li><li>„Zwillingsschild-Verteidiger“ halbiert die aktuelle ATK des als Ziel gewählten Monsters, einschließlich aller Erhöhungen und/oder Senkungen durch Effekte.<ul><li>Beispiel 1: „Sangan“, ausgerüstet mit „Axt der Verzweiflung“, hat 2000 ATK. Wenn seine ATK durch „Zwillingsschild-Verteidiger“ halbiert wird, hat er 1000 ATK.</li><li>Beispiel 2: Die ursprüngliche ATK von „Sangan“ wird durch „Schrumpfen“ auf 500 ATK halbiert. Wenn seine ATK durch „Zwillingsschild-Verteidiger“ halbiert wird, hat er 250 ATK.</li></ul></li><li>Wenn „Waghalsig voranstürmen“ aktiviert wird, nachdem der Effekt von „Zwillingsschild-Verteidiger“ abgehandelt wurde, wird die durch „Waghalsig voranstürmen“ erhaltene ATK nicht halbiert.</li><li>Wenn „Schrumpfen“ oder „Megawandler“ aktiviert wird, nachdem der Effekt von „Zwillingsschild-Verteidiger“ abgehandelt wurde, verschwindet der Effekt von „Zwillingsschild-Verteidiger“.<ul><li>Beispiel 1: Wenn die ATK von „Sangan“ durch „Zwillingsschild-Verteidiger“ auf 500 ATK halbiert wird und danach seine ursprüngliche ATK durch „Schrumpfen“ halbiert wird, hat er 500 ATK.</li><li>Beispiel 2: Wenn die ATK von „Sangan“ durch „Zwillingsschild-Verteidiger“ auf 500 ATK halbiert wird und er danach mit „Megawandler“ ausgerüstet wird, hat er 500 ATK oder 2000 ATK (abhängig von den Lebenspunkten).</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Zwillingsschild-Verteidiger“ wählt 1 offenes Monster, das dein Gegner kontrolliert, als Ziel.\n●„Zwillingsschild-Verteidiger“ halbiert die aktuelle ATK des gewählten Monsters, einschließlich aller Erhöhungen und/oder Senkungen durch Effekte.\n●Beispiel 1: Mit „Axt der Verzweiflung“ ausgerüsteter Sangan hat 2000 ATK. Wird seine ATK durch „Zwillingsschild-Verteidiger“ halbiert, hat er 1000 ATK.\n●Beispiel 2: Die Original-ATK von Sangan wird durch „Schrumpfen“ auf 500 ATK halbiert. Wird seine ATK durch „Zwillingsschild-Verteidiger“ halbiert, hat er 250 ATK.\n●Wird „Waghalsig voranstürmen“ aktiviert, nachdem der Effekt von „Zwillingsschild-Verteidiger“ aufgelöst wurde, wird die durch „Waghalsig voranstürmen“ erhaltene ATK nicht halbiert.\n●Wird „Schrumpfen“ oder „Megawandler“ aktiviert, nachdem der Effekt von „Zwillingsschild-Verteidiger“ aufgelöst wurde, verschwindet der Effekt von „Zwillingsschild-Verteidiger“.\n●Beispiel 1: Wird die ATK von Sangan durch „Zwillingsschild-Verteidiger“ auf 500 ATK halbiert und danach seine Original-ATK durch „Schrumpfen“ halbiert, hat er 500 ATK.\n●Beispiel 2: Wird die ATK von Sangan durch „Zwillingsschild-Verteidiger“ auf 500 ATK halbiert und wird er danach mit „Megawandler“ ausgerüstet, hat er 500 ATK oder 2000 ATK (abhängig von den Life Points)."
+			"nrDe": "●Der Effekt von „Zwillingsschild-Verteidiger“ wählt 1 offenes Monster, das dein Gegner kontrolliert, als Ziel.\n●„Zwillingsschild-Verteidiger“ halbiert die aktuelle ATK des gewählten Monsters, einschließlich aller Erhöhungen und/oder Senkungen durch Effekte.\n●Beispiel 1: Mit „Axt der Verzweiflung“ ausgerüsteter Sangan hat 2000 ATK. Wird seine ATK durch „Zwillingsschild-Verteidiger“ halbiert, hat er 1000 ATK.\n●Beispiel 2: Die Original-ATK von Sangan wird durch „Schrumpfen“ auf 500 ATK halbiert. Wird seine ATK durch „Zwillingsschild-Verteidiger“ halbiert, hat er 250 ATK.\n●Wird „Waghalsig voranstürmen“ aktiviert, nachdem der Effekt von „Zwillingsschild-Verteidiger“ aufgelöst wurde, wird die durch „Waghalsig voranstürmen“ erhaltene ATK nicht halbiert.\n●Wird „Schrumpfen“ oder „Megawandler“ aktiviert, nachdem der Effekt von „Zwillingsschild-Verteidiger“ aufgelöst wurde, verschwindet der Effekt von „Zwillingsschild-Verteidiger“.\n●Beispiel 1: Wird die ATK von Sangan durch „Zwillingsschild-Verteidiger“ auf 500 ATK halbiert und danach seine Original-ATK durch „Schrumpfen“ halbiert, hat er 500 ATK.\n●Beispiel 2: Wird die ATK von Sangan durch „Zwillingsschild-Verteidiger“ auf 500 ATK halbiert und wird er danach mit „Megawandler“ ausgerüstet, hat er 500 ATK oder 2000 ATK (abhängig von den Life Points).",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional"
+			]
 		}
 	},
 	{
@@ -33588,7 +34532,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Tyler, der große Krieger",
 			"x": "Diese Karte kann nicht als Spezialbeschwörung beschworen werden. Wenn diese Karte ein Monster im Kampf zerstört und auf den Friedhof sendet, füge den gegnerischen Life Points Schaden in Höhe der ATK des zerstörten Monsters zu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -33645,7 +34592,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 FEUER Monster mit 1500 oder weniger ATK als Spezialbeschwörung von deinem Deck in die Angriffsposition beschwören.",
 			"rDe": "<ul><li>Wenn du mit deiner „Ufo-Schildkröte“ angreifst und sie infolge eines Kampfes zerstört wird, darfst du mit dem durch „Ufo-Schildkröte“ als Spezialbeschwörung beschworenen Monster angreifen, bevor du die Main Phase 2 betrittst.</li><li>Wenn dein Gegner deine „Ufo-Schildkröte“ kontrolliert und sie infolge eines Kampfes zerstört wird, erhältst DU den Effekt von „Ufo-Schildkröte“, NICHT dein Gegner.</li><li>Da die Spezialbeschwörung während des Damage Steps erfolgt, können „Reißender Tribut“ usw. nicht eingesetzt werden.</li></ul>",
 			"npDe": "① Falls durch Kampf zerstört und auf den Friedhof gelegt:\nDu kannst 1 FEUER-Monster mit 1500 oder weniger ATK als Spezialbeschwörung von deinem Deck in Angriffsposition beschwören.",
-			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden."
+			"nrDe": "● Dieser Effekt wird im Damage Step aktiviert, daher kann er niemals durch „Unterdrückungsherrschaft“ annulliert werden. \nKarten wie „Bodenlose Fallgrube“ und „Reißender Tribut“ können niemals als Antwort auf diese Beschwörung verwendet werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -33665,7 +34615,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte als Ergebnis eines Kampfes zerstört und auf den Friedhof gelegt wird, kannst du 1 Monster vom Typ Maschine mit einer ATK von 1500 oder weniger als Spezialbeschwörung von deinem Deck offen in Angriffsposition beschwören. Mische dein Deck anschließend.",
 			"rDe": "<ul><li>Wenn „UFOroid“ eine „Pyramidenschildkröte“ in Angriffsposition angreift, entscheidet zuerst der Zugspieler, ob er den Effekt von „UFOroid“ aktiviert oder nicht; tut er es, ist es Kettenglied 1. Tut er es nicht, hat der Gegner die Möglichkeit, den Effekt von „Pyramidenschildkröte“ als Kettenglied 1 zu aktivieren. Tut er das, ist es für den Zugspieler zu spät, sich für die Aktivierung des Effekts von „UFOroid“ zu entscheiden.</li><li>Wenn du dich nicht entscheidest, eine Maschine als Spezialbeschwörung zu beschwören, wird der Effekt dieser Karte nicht aktiviert und startet keine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Greift „UFOroid“ eine „Pyramidenschildkröte“ in Angriffsposition an, entscheidet zuerst der Spieler am Zug, ob er den Effekt von „UFOroid“ aktiviert, und falls ja, ist es Glied 1. Falls nicht, hat der Gegner die Möglichkeit, den Effekt von „Pyramidenschildkröte“ als Glied 1 zu aktivieren. Tut er das, ist es für den Spieler am Zug zu spät, den Effekt von „UFOroid“ zu aktivieren.\n●Entscheidest du dich, keine Maschine als Spezialbeschwörung zu beschwören, wird der Effekt dieser Karte nicht aktiviert und startet keine Kette."
+			"nrDe": "●Greift „UFOroid“ eine „Pyramidenschildkröte“ in Angriffsposition an, entscheidet zuerst der Spieler am Zug, ob er den Effekt von „UFOroid“ aktiviert, und falls ja, ist es Glied 1. Falls nicht, hat der Gegner die Möglichkeit, den Effekt von „Pyramidenschildkröte“ als Glied 1 zu aktivieren. Tut er das, ist es für den Spieler am Zug zu spät, den Effekt von „UFOroid“ zu aktivieren.\n●Entscheidest du dich, keine Maschine als Spezialbeschwörung zu beschwören, wird der Effekt dieser Karte nicht aktiviert und startet keine Kette.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -33790,7 +34743,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird, zerstöre alle verdeckten und Nicht-FINSTERNIS Monster.",
 			"rDe": "<ul><li>Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“."
+			"nrDe": "●Der Effekt dieser Karte zerstört „Elementarherrin Doriado“.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -34035,7 +34991,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Vampirlady",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt: Benenne 1 Kartentyp (Monster, Zauber oder Falle); dein Gegner legt 1 Karte des benannten Typs von seinem Deck auf den Friedhof.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -34044,7 +35003,10 @@ window.EDCARDS_DE=[
 			"de": "Vampirlord",
 			"x": "Falls diese Karte deinem Gegner Kampfschaden zufügt: Deklariere 1 Kartentyp (Monster, Zauber oder Falle); dein Gegner legt 1 Karte des Typs von seinem Deck auf den Friedhof. Einmal pro Spielzug, während deiner nächsten Standby Phase, nachdem diese Karte, die dir gehört, durch einen Karteneffekt eines Gegners zerstört und auf deinen Friedhof gelegt wurde: Beschwöre diese Karte als Spezialbeschwörung vom Friedhof.",
 			"rDe": "<ul><li>Dein „Vampirlord“ wird nur dann durch seinen eigenen Effekt als Spezialbeschwörung beschworen, wenn er durch einen Karteneffekt, den dein Gegner kontrolliert, zerstört und auf den Friedhof gelegt wird, nicht durch deine eigenen Karteneffekte oder infolge eines Kampfes.</li><li>„Vampirlord“ kehrt nur dann mit seinem Effekt ins Spiel zurück, wenn der Besitzer ihn kontrolliert, weil „Vampirlord“ „zerstört und auf DEINEN Friedhof gelegt“ werden muss.</li><li>Wenn dein Gegner die Kontrolle über deinen „Vampirlord“ übernimmt und dieser deinen Lebenspunkten Kampfschaden zufügt, wird der erste Effekt von „Vampirlord“ aktiviert. Der zweite Effekt wird jedoch nicht aktiviert, wenn „Vampirlord“ zerstört und auf den Friedhof gelegt wird, während dein Gegner ihn kontrolliert.</li><li>Wenn du „Vampirlord“ beschwörst (außer durch seinen Effekt) und er durch „Horn des Himmels“ oder „Feierliches Urteil“ deines Gegners zerstört wird, wird „Vampirlord“ in deiner nächsten Standby Phase als Spezialbeschwörung beschworen. Wenn er durch seinen eigenen Effekt als Spezialbeschwörung beschworen wird, können „Horn des Himmels“ oder „Feierliches Urteil“ nicht aktiviert werden, weil er durch seinen eigenen Trigger-Effekt beschworen wird, nicht durch einen eingebauten Effekt der Art „so beschwörst du dieses Monster“.</li><li>Wenn „Vampirlord“ (durch einen Karteneffekt) in deiner Hand, in deinem Deck oder auf dem Spielfeld zerstört wird, wird er in deiner nächsten Standby Phase als Spezialbeschwörung beschworen.</li><li>Wenn „Vampirlord“ als Tribut angeboten wird (auch durch deinen Gegner mit „Seelentausch“) oder wenn er „auf den Friedhof gelegt“ wird, wird er nicht durch seinen eigenen Effekt als Spezialbeschwörung beschworen, weil er nicht „zerstört“ wurde.</li><li>Wenn „Vampirlord“ als Spezialbeschwörung beschworen werden soll, deine Standby Phase aber mit „Salomons Gesetzbuch“ oder „Glücksspiel“ übersprungen wird, wird „Vampirlord“ nicht als Spezialbeschwörung beschworen, auch nicht in der folgenden Standby Phase.</li><li>Wenn „Vampirlord“ als Spezialbeschwörung beschworen werden soll, stattdessen aber auf deine Hand oder in dein Deck zurückgegeben wird, wird er nicht als Spezialbeschwörung beschworen.</li><li>Wenn „Vampirlord“ durch den Karteneffekt deines Gegners zerstört und auf den Friedhof gelegt wird, aber im selben Spielzug auf das Spielfeld zurückkehrt und dann auf eine Weise zerstört wird, die keine Spezialbeschwörung erlaubt, wird er nicht als Spezialbeschwörung beschworen.</li><li>Du kannst „Vampirlord“ immer wieder als Spezialbeschwörung beschwören, solange er jedes Mal durch den Karteneffekt deines Gegners zerstört wird.</li><li>„Vampirlord“ wird als Spezialbeschwörung auf deine Spielfeldseite beschworen; du kannst ihn nicht als Spezialbeschwörung auf die Spielfeldseite deines Gegners beschwören.</li><li>Wenn dein „Vampirlord“, durch dein „Voreiliges Begräbnis“ oder deinen „Ruf der Gejagten“ als Spezialbeschwörung beschworen, im Spiel ist und dein Gegner „Voreiliges Begräbnis“ oder „Ruf der Gejagten“ mit „Mystischer Raum-Taifun“ zerstört, wird „Vampirlord“ nicht als Spezialbeschwörung beschworen, weil er durch deinen Karteneffekt zerstört wurde, nicht durch den deines Gegners.</li><li>Wenn dein Gegner deinen „Vampirlord“ mit „Autonome Eingreiftruppe“ kontrolliert und „Autonome Eingreiftruppe“ zerstört wird, wird „Vampirlord“ nicht als Spezialbeschwörung beschworen, weil der Besitzer ihn nicht kontrolliert hat.</li><li>Wenn du „Vampirlord“ mit seinem Effekt als Spezialbeschwörung beschwörst, kann dein Gegner die Spezialbeschwörung mit „Unterdrückungsherrschaft“ annullieren. Da der Effekt von „Vampirlord“ im Friedhof aktiviert wird, wird „Vampirlord“ nie aus dem Friedhof bewegt und daher nie zerstört. (Eine Karte, die bereits im Friedhof liegt, kann nicht zerstört werden.) Da er nicht zerstört wird, wird sein Effekt, sich selbst als Spezialbeschwörung zu beschwören, nicht erneut aktiviert.</li><li>Wenn „Vampirlord“ zerstört wird, während er an „Aufgegeben“ angerüstet ist, wird er nicht als Spezialbeschwörung beschworen, egal wer ihn kontrolliert oder wer ihn zerstört hat.</li><li>Wenn „Vampirlord“ verdeckt durch „Sasuke-Samurai“ zerstört wird, wird „Vampirlord“ durch seinen Effekt als Spezialbeschwörung beschworen.</li><li>„Vampirlord“ kann auch dann durch seinen eigenen Effekt als Spezialbeschwörung beschworen werden, wenn „Tal der Toten“ im Spiel ist.</li><li>Wenn „Vampirlord“ beschworen wird, während „Rivalität der Kriegsherren“ deines Gegners aktiv ist und deine einzigen Monster keine Zombies sind, wird „Vampirlord“ zerstört, gilt aber nicht als durch den Effekt von „Rivalität der Kriegsherren“ zerstört und wird nicht als Spezialbeschwörung beschworen.</li><li>Wenn dein Gegner die Kartenart, die du für „Vampirlord“ deklariert hast, nicht hat, verpufft der Effekt von „Vampirlord“, aber du darfst das Deck deines Gegners ansehen, um es zu überprüfen.</li><li>Es ist der Beherrscher von „Vampirlord“, nicht unbedingt der Besitzer, der eine Kartenart benennt.</li><li>Wenn du für „Vampirlord“ „Zauber“ benennst, umfasst das Normale, Schnell-, Spielfeld-, Ritual-, Permanente und Ausrüstungszauberkarten; dasselbe gilt für Fallen.</li><li>Karten wie „Pinguinritter“, „Schwert der Tiefliegenden“ und „Kakerlakenritter“ aktivieren ihre Effekte, wenn sie durch den Effekt von „Vampirlord“ auf den Friedhof gelegt werden.</li></ul>",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -34054,7 +35016,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 500 Life Points zahlen; beschwöre sie während der Standby Phase des nächsten Spielzugs als Spezialbeschwörung. Wenn du dies tust: Sie erhält 500 ATK.",
 			"rDe": "<ul><li>Du zahlst 500 Lebenspunkte, wenn „Fluch des Vampirs“ auf den Friedhof gelegt wird. 500 Lebenspunkte zu zahlen sind Kosten.</li><li>Der Effekt, der die ATK von „Fluch des Vampirs“ erhöht, startet eine Kette, wenn er durch seinen Effekt als Spezialbeschwörung beschworen wird.</li><li>„Fluch des Vampirs“ wird nicht mit seinem Effekt als Spezialbeschwörung beschworen, wenn er aus dem Spiel entfernt wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Du bezahlst 500 Life Points, wenn „Fluch des Vampirs“ auf den Friedhof gelegt wird. Das Bezahlen von 500 Life Points sind Kosten.\n●Der Effekt, der die ATK von „Fluch des Vampirs“ erhöht, startet eine Kette, wenn er durch seinen Effekt als Spezialbeschwörung beschworen wird.\n●„Fluch des Vampirs“ wird nicht mit seinem Effekt als Spezialbeschwörung beschworen, wenn er aus dem Spiel entfernt wird."
+			"nrDe": "●Du bezahlst 500 Life Points, wenn „Fluch des Vampirs“ auf den Friedhof gelegt wird. Das Bezahlen von 500 Life Points sind Kosten.\n●Der Effekt, der die ATK von „Fluch des Vampirs“ erhöht, startet eine Kette, wenn er durch seinen Effekt als Spezialbeschwörung beschworen wird.\n●„Fluch des Vampirs“ wird nicht mit seinem Effekt als Spezialbeschwörung beschworen, wenn er aus dem Spiel entfernt wird.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -34318,7 +35283,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte ein Monster eines Gegners durch Kampf zerstört: Aktiviere 1 dieser Effekte.\n●Diese Karte erhält 400 ATK.\n●Wähle 1 offene/n Zauber/Falle auf dem Spielfeld; zerstöre das gewählte Ziel.\n●Beschwöre 1 „Möglichkeits-Spielmarke“ als Spezialbeschwörung. Typ, Eigenschaft, Stufe und ATK/DEF der Spielmarke sind immer dieselben wie die dieser Karte, aber zerstöre sie, falls diese Karte nicht mehr offen auf dem Spielfeld liegt.",
 			"rDe": "<ul><li>Wenn „Siegesviper XX03“ das Spielfeld verlässt oder in die verdeckte Position gedreht wird, verschwinden alle ihre Optionsspielmarken. (Beachte, dass sie nicht „zerstört“ werden.)</li><li>Der Effekt von „Siegesviper XX03“ wird während des Damage Steps aktiviert, wenn das Monster, das sie im Kampf zerstört, auf den Friedhof gelegt wird.</li></ul>",
 			"npDe": "① Falls diese Karte ein Monster des Gegners durch Kampf zerstört: Aktiviere 1 dieser Effekte; ● Diese Karte erhält 400 ATK.\n● Wähle 1 offene Zauber/Falle; zerstöre dieses Ziel.\n● Beschwöre 1 „Option-Spielmarke“ als Spezialbeschwörung (Sie hat immer denselben Typ/dasselbe Attribut/dieselbe Stufe/ATK/DEF wie diese Karte).",
-			"nrDe": "● Dieser Effekt legt nicht „und es auf den Friedhof legt“ fest. Er wird am Ende des Damage Steps ausgelöst, selbst wenn sie nach der Schadensberechnung (durch Kampf oder durch Effekt) zerstört wurde, solange sie ein Monster durch Kampf zerstört hat. \n● Ändern sich ATK/DEF/usw. dieser Karte, ändern sich auch die der Spielmarke. Verlässt diese Karte das Spielfeld oder wird sie verdeckt gedreht, wird die Spielmarke vom Spielfeld entfernt (aber nicht „zerstört“)."
+			"nrDe": "● Dieser Effekt legt nicht „und es auf den Friedhof legt“ fest. Er wird am Ende des Damage Steps ausgelöst, selbst wenn sie nach der Schadensberechnung (durch Kampf oder durch Effekt) zerstört wurde, solange sie ein Monster durch Kampf zerstört hat. \n● Ändern sich ATK/DEF/usw. dieser Karte, ändern sich auch die der Spielmarke. Verlässt diese Karte das Spielfeld oder wird sie verdeckt gedreht, wird die Spielmarke vom Spielfeld entfernt (aber nicht „zerstört“).",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -34368,7 +35336,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Violette Hexe",
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Füge deiner Hand 1 Monster vom Typ Pflanze mit 1500 oder weniger DEF von deinem Deck hinzu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -34428,7 +35399,10 @@ window.EDCARDS_DE=[
 			"x": "Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss erst als Spezialbeschwörung (von deiner Hand) beschworen werden, indem du 1 „Dreifacher Glutbeschleuniger“, den du kontrollierst, auf den Friedhof legst. Während der Battle Phase deines Gegners müssen Monster in Angriffsposition, die dein Gegner kontrolliert, diese Karte angreifen, falls möglich. Wenn diese Karte ein Monster durch Kampf zerstört und auf den Friedhof legt: Zerstöre so viele Monster, die dein Gegner kontrolliert, wie möglich und falls du dies tust, füge deinem Gegner für jedes durch diesen Effekt zerstörte Monster 500 Schaden zu.",
 			"rDe": "<ul><li>Diese Karte kann als Spezialbeschwörung vom Friedhof beschworen werden, sofern sie zuerst ordnungsgemäß als Spezialbeschwörung beschworen und dann auf den Friedhof gelegt wurde.</li><li>Durch den Effekt dieser Karte „… zerstöre alle Monster, die dein Gegner kontrolliert, und füge deinem Gegner für jedes durch diesen Effekt zerstörte Monster 500 Schaden zu“ zerstörte Monsterspielmarken zählen als Monster, und pro Spielmarke werden 500 Schaden zugefügt.</li><li>Der Effekt dieser Karte „Wenn diese Karte ein Monster zerstört und auf den Friedhof legt …“ wird nur aktiviert, wenn diese Karte ein Monster durch Kampf zerstört.</li><li>Wenn du „Vulkanisches Verdammnisfeuer“ und ein weiteres mit „Ring des Magnetismus“ ausgerüstetes Monster kontrollierst, müssen alle Monster deines Gegners einen Angriff deklarieren, und das Angriffsziel aller wird auf das mit „Ring des Magnetismus“ ausgerüstete Monster geändert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Diese Karte kann vom Friedhof als Spezialbeschwörung beschworen werden, sofern sie zuerst ordnungsgemäß als Spezialbeschwörung beschworen und dann auf den Friedhof gelegt wurde.\n●Durch den Effekt dieser Karte „…zerstöre alle Monster, die dein Gegner kontrolliert, und füge deinem Gegner 500 Schaden für jedes durch diesen Effekt zerstörte Monster zu“ zerstörte Monsterspielmarken zählen als Monster, und pro Spielmarke werden 500 Schaden zugefügt.\n●Der Effekt dieser Karte „Wenn diese Karte ein Monster zerstört und auf den Friedhof legt…“ wird nur aktiviert, wenn diese Karte ein Monster durch Kampf zerstört.\n●Kontrollierst du „Vulkanisches Verdammnisfeuer“ und ein weiteres, mit „Ring des Magnetismus“ ausgerüstetes Monster, müssen alle Monster deines Gegners einen Angriff erklären, und das Angriffsziel aller wird auf das mit „Ring des Magnetismus“ ausgerüstete Monster geändert."
+			"nrDe": "●Diese Karte kann vom Friedhof als Spezialbeschwörung beschworen werden, sofern sie zuerst ordnungsgemäß als Spezialbeschwörung beschworen und dann auf den Friedhof gelegt wurde.\n●Durch den Effekt dieser Karte „…zerstöre alle Monster, die dein Gegner kontrolliert, und füge deinem Gegner 500 Schaden für jedes durch diesen Effekt zerstörte Monster zu“ zerstörte Monsterspielmarken zählen als Monster, und pro Spielmarke werden 500 Schaden zugefügt.\n●Der Effekt dieser Karte „Wenn diese Karte ein Monster zerstört und auf den Friedhof legt…“ wird nur aktiviert, wenn diese Karte ein Monster durch Kampf zerstört.\n●Kontrollierst du „Vulkanisches Verdammnisfeuer“ und ein weiteres, mit „Ring des Magnetismus“ ausgerüstetes Monster, müssen alle Monster deines Gegners einen Angriff erklären, und das Angriffsziel aller wird auf das mit „Ring des Magnetismus“ ausgerüstete Monster geändert.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
+			]
 		}
 	},
 	{
@@ -34535,7 +35509,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Geladener Kong",
 			"x": "Wenn diese Karte deinem Gegner Kampfschaden zufügt: Lege die oberste Karte vom Deck deines Gegners auf den Friedhof für jedes offene LICHT Monster, das du kontrollierst.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -34602,7 +35579,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte von einem Monster angegriffen wird, nach der Schadensberechnung: Gib das Monster auf die Hand zurück.",
 			"rDe": "<ul><li>Wenn das Monster, das mit „Wand der Illusionen“ kämpft, auf irgendeine Weise während der Schadensberechnung zerstört wird, wird es auf den Friedhof gelegt und NICHT auf die Hand seines Besitzers zurückgegeben.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird das gegen „Wand der Illusionen“ kämpfende Monster während der Schadensberechnung auf irgendeine Weise zerstört, wird es auf den Friedhof gelegt und NICHT auf die Hand des Besitzers zurückgegeben."
+			"nrDe": "●Wird das gegen „Wand der Illusionen“ kämpfende Monster während der Schadensberechnung auf irgendeine Weise zerstört, wird es auf den Friedhof gelegt und NICHT auf die Hand des Besitzers zurückgegeben.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -34612,7 +35592,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Beschwöre 1 „Efeu-Spielmarke“ (Typ Pflanze/ERDE/Stufe 1/ATK 0/DEF 0) als Spezialbeschwörung in Verteidigungsposition auf die Spielfeldseite deines Gegners. Wenn diese Spielmarke zerstört wird, erhält ihr Beherrscher 300 Schaden.",
 			"rDe": "<ul><li>Der Schaden zufügende Effekt der „Efeu-Spielmarke“ startet keine Kette.</li><li>Wenn die „Efeu-Spielmarke“ durch einen Karteneffekt zerstört wird, füge Schaden zu, nachdem der Effekt abgehandelt wurde. Wenn die „Efeu-Spielmarke“ durch Kampf zerstört wird, füge Schaden am Ende des Damage Steps zu, wenn durch Kampf zerstörte Monster auf den Friedhof gelegt werden.</li><li>Wenn „Gehirnwäsche aufheben“ oder „Siegel des Besitzes“ aktiviert wird, geht die Kontrolle über die „Efeu-Spielmarke“ auf den Spieler über, der den Effekt von „Efeumauer“ aktiviert hat.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Schadenseffekt der „Efeuspielmarke“ startet keine Kette.\n●Wird die Efeuspielmarke durch einen Karteneffekt zerstört, füge den Schaden nach der Auflösung des Effekts zu. Wird die Efeuspielmarke durch Kampf zerstört, füge den Schaden am Ende des Damage Steps zu, wenn durch Kampf zerstörte Monster auf den Friedhof gelegt werden.\n●Wird „Gehirnwäsche aufheben“ oder „Siegel des Besitzes“ aktiviert, geht die Kontrolle über die Efeuspielmarke an den Spieler über, der den Effekt von „Efeumauer“ aktiviert hat."
+			"nrDe": "●Der Schadenseffekt der „Efeuspielmarke“ startet keine Kette.\n●Wird die Efeuspielmarke durch einen Karteneffekt zerstört, füge den Schaden nach der Auflösung des Effekts zu. Wird die Efeuspielmarke durch Kampf zerstört, füge den Schaden am Ende des Damage Steps zu, wenn durch Kampf zerstörte Monster auf den Friedhof gelegt werden.\n●Wird „Gehirnwäsche aufheben“ oder „Siegel des Besitzes“ aktiviert, geht die Kontrolle über die Efeuspielmarke an den Spieler über, der den Effekt von „Efeumauer“ aktiviert hat.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -34685,7 +35668,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Kriegerlady der Einöde",
 			"x": "Wenn diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Du kannst 1 ERDE Krieger-Monster mit 1500 oder weniger ATK als Spezialbeschwörung von deinem Deck in die Angriffsposition beschwören.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -34810,7 +35796,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Wetterbericht",
 			"x": "FLIPP: Zerstört alle „Verräterische Schwerter“, die offen auf der Spielfeldseite deines Gegners liegen. Wenn „Verräterische Schwerter“ zerstört wird, kannst du in diesem Zug zwei Battle Phasen durchführen (oder in deinem nächsten Zug, wenn diese Karte im Zug deines Gegners aktiviert wird).",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -34862,7 +35851,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Dein Gegner kann für den Rest dieses Spielzugs keine Zauber- oder Fallenkarten aktivieren.",
 			"rDe": "<ul><li>Nachdem der Flippeffekt von „Wirbelwind-Wiesel“ abgehandelt wurde, können die Effekte bereits offener Zauber- und Fallenkarten wie „Letztes Angebot“ weiterhin aktiviert werden.</li><li>Die Effekte von Zauber- und Fallenkarten, die aktiviert werden, wenn die Karte zerstört wird, wie „Kettenexplosion“ oder „Ojamagie“, werden ebenfalls weiterhin aktiviert. (Anders gesagt: Du kannst keine Karte aktivieren, aber einen Effekt.)</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Nachdem der Flipp-Effekt von „Wirbelwind-Wiesel“ aufgelöst wurde, können die Effekte bereits offener Zauber- und Fallenkarten, wie „Letztes Angebot“, weiterhin aktiviert werden.\n●Die Effekte von Zauber- und Fallenkarten, die aktiviert werden, wenn die Karte zerstört wird, wie „Kettenexplosion“ oder „Ojamagie“, werden ebenfalls weiterhin aktiviert. (Mit anderen Worten: Du kannst keine Karte aktivieren, aber du kannst einen Effekt aktivieren.)"
+			"nrDe": "●Nachdem der Flipp-Effekt von „Wirbelwind-Wiesel“ aufgelöst wurde, können die Effekte bereits offener Zauber- und Fallenkarten, wie „Letztes Angebot“, weiterhin aktiviert werden.\n●Die Effekte von Zauber- und Fallenkarten, die aktiviert werden, wenn die Karte zerstört wird, wie „Kettenexplosion“ oder „Ojamagie“, werden ebenfalls weiterhin aktiviert. (Mit anderen Worten: Du kannst keine Karte aktivieren, aber du kannst einen Effekt aktivieren.)",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -34894,7 +35886,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Weißer Zauberhut",
 			"x": "Wenn diese Karte den Life Points deines Gegners Kampfschaden zufügt, wirft er 1 zufällige Karte aus seiner Hand ab.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -34926,7 +35921,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Weißer Ninja",
 			"x": "FLIPP: Wähle 1 Monster in Verteidigungsposition auf dem Spielfeld; zerstöre das gewählte Ziel.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -34936,7 +35934,10 @@ window.EDCARDS_DE=[
 			"x": "Falls du ein offenes Empfänger-Monster kontrollierst, kann diese Karte nicht durch Kampf zerstört werden. Wenn ein offenes Empfänger-Monster, das du kontrollierst, durch Kampf zerstört und auf den Friedhof gelegt wird, füge deinem Gegner 500 Schaden zu.",
 			"rDe": "<ul><li>Wenn „Weißes Potan“ zu einem Empfänger wird, kann es nicht durch Kampf zerstört werden.</li><li>Wenn ein Monster, das als Empfänger behandelt wird, durch Kampf zerstört und auf den Friedhof gelegt wird, gilt es im Friedhof nicht als Empfänger, und der Schaden zufügende Effekt von „Weißes Potan“ wird nicht aktiviert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird „Weißes Potan“ zum Empfänger, kann es nicht durch Kampf zerstört werden.\n●Wird ein als Empfänger behandeltes Monster durch Kampf zerstört und auf den Friedhof gelegt, gilt es im Friedhof nicht als Empfänger, und der Schadenseffekt von „Weißes Potan“ wird nicht aktiviert."
+			"nrDe": "●Wird „Weißes Potan“ zum Empfänger, kann es nicht durch Kampf zerstört werden.\n●Wird ein als Empfänger behandeltes Monster durch Kampf zerstört und auf den Friedhof gelegt, gilt es im Friedhof nicht als Empfänger, und der Schadenseffekt von „Weißes Potan“ wird nicht aktiviert.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -35082,7 +36083,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Falcos der Geflügelte Gelehrte",
 			"x": "Wenn diese Karte ein Monster deines Gegners in offener Angriffsposition durch Kampf zerstört und auf seinen Friedhof legt: Du kannst das Monster auf sein Deck legen.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster"
+			]
 		}
 	},
 	{
@@ -35098,7 +36102,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Hexendoktor des Chaos",
 			"x": "FLIPP: Wähle 1 Monsterkarte aus deinem oder dem gegnerischen Friedhof und entferne sie aus dem Spiel.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -35237,6 +36244,9 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"yDe": [
 				"Der Effekt von „Wurm Apokalypse“ wählt 1 Zauber- oder Fallenkarte als Ziel."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -35261,7 +36271,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Wurm Cartaros",
 			"x": "FLIPP: Füge deiner Hand 1 „Wurm“-Monster vom Typ Reptil der Stufe 4 oder niedriger von deinem Deck hinzu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -35272,6 +36285,9 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"yDe": [
 				"Wird „Kräfte rauben“ aktiviert, nachdem „Wurm Dimikles“ 300 ATK und DEF erhalten hat, wird der Effekt, ATK und DEF zu erhalten, danach annulliert."
+			],
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
 			]
 		}
 	},
@@ -35328,7 +36344,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Wähle 1 „Elementar-HELD“-Karte und 1 „Polymerisation“ in deinem Friedhof; füge sie deiner Hand hinzu.",
 			"rDe": "<ul><li>Der Effekt von „Wroughtweiler“ wählt Ziele.</li><li>Wenn die benötigten 2 Karten bei der Abhandlung des Effekts von „Wroughtweiler“ nicht im Friedhof liegen, verpufft der Effekt. Auch wenn der Effekt nicht abgehandelt werden kann, startet er trotzdem eine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Effekt von „Wroughtweiler“ wählt ein Ziel.\n●Sind die nötigen 2 Karten bei der Auflösung des Effekts von „Wroughtweiler“ nicht im Friedhof, verschwindet der Effekt. Selbst wenn der Effekt nicht aufgelöst werden kann, startet er trotzdem eine Kette."
+			"nrDe": "●Der Effekt von „Wroughtweiler“ wählt ein Ziel.\n●Sind die nötigen 2 Karten bei der Auflösung des Effekts von „Wroughtweiler“ nicht im Friedhof, verschwindet der Effekt. Selbst wenn der Effekt nicht aufgelöst werden kann, startet er trotzdem eine Kette.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -35346,7 +36365,10 @@ window.EDCARDS_DE=[
 			"x": "FLIPP: Wähle 1 WIND Monster, das dein Gegner kontrolliert; übernimm die Kontrolle über das gewählte Ziel, solange diese Karte offen auf dem Spielfeld liegt.",
 			"rDe": "<ul><li>Wenn dein Gegner „Feindkontrolle“ an die Aktivierung des Flippeffekts einer „Verzaubererin“ kettet und die Kontrolle über die „Verzaubererin“ übernimmt, verpufft der Flippeffekt.</li><li>Wenn du mit einer „Verzaubererin“ die Kontrolle über das Monster des Gegners übernimmst und der Gegner die Kontrolle mit „Überläufer“ zurückholt, geht die Kontrolle nach dem Ende des Effekts von „Überläufer“ trotzdem wieder an dich (obwohl es ursprünglich nicht dein Monster war).</li><li>Wenn dein Gegner mit „Schnappstahl“ die Kontrolle über dein Monster übernimmt und du den Flippeffekt einer „Verzaubererin“ aktivierst, um es zurückzuholen, behältst du die Kontrolle, solange die „Verzaubererin“ offen auf dem Spielfeld liegt.</li><li>Wenn „Buch des Mondes“ an den Flippeffekt einer „Verzaubererin“ gekettet wird, um das Zielmonster in die verdeckte Position zu drehen, verpufft der Effekt der „Verzaubererin“.</li><li>Wenn eine „Verzaubererin“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt wird, wird ihr Effekt nicht erneut angewendet, wenn sie auf das Spielfeld zurückkehrt.</li><li>Wenn „DNA Transplantat“ die Eigenschaft eines Monsters so ändert, dass es von einer „Verzaubererin“ übernommen werden kann, und „DNA Transplantat“ dann zerstört wird, sodass die Eigenschaft des Monsters nicht mehr dem Effekt der „Verzaubererin“ entspricht, verliert der Beherrscher der „Verzaubererin“ die Kontrolle über das Monster.</li><li>Wenn der Zugspieler eine „Verzaubererin“ und ein durch ihren Effekt kontrolliertes Monster kontrolliert, „Angriff auf das Hauptquartier“ aktiviert und das kontrollierte Monster als Ziel wählt und der Gegner einen Effekt daran kettet, um die „Verzaubererin“ zu zerstören, kehrt das kontrollierte Monster unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Kettet dein Gegner „Feindkontrolle“ an die Aktivierung des Flippeffekts einer „Bezaubernden“ und übernimmt die Kontrolle über die „Bezaubernde“, verpufft der Flippeffekt.\n●Übernimmst du mit einer „Bezaubernden“ die Kontrolle über das Monster des Gegners und übernimmt der Gegner mit „Überläufer“ die Kontrolle zurück, geht die Kontrolle nach Ablauf des Effekts von „Überläufer“ trotzdem wieder auf dich über (obwohl es ursprünglich nicht dein Monster war).\n●Übernimmt dein Gegner mit „Schnappstahl“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt einer „Bezaubernden“, um es zurückzuholen, behältst du die Kontrolle, solange die „Bezaubernde“ offen auf dem Spielfeld liegt.\n●Wird „Buch des Mondes“ an den Flippeffekt einer „Bezaubernden“ angekettet, um das Zielmonster verdeckt zu drehen, verpufft der Effekt der „Bezaubernden“.\n●Wird eine „Bezaubernde“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird ihr Effekt bei der Rückkehr auf das Spielfeld nicht erneut angewendet.\n●Ändert „DNA Transplantat“ die Eigenschaft eines Monsters so, dass es von einer „Bezaubernden“ übernommen werden kann, und wird „DNA Transplantat“ dann zerstört, sodass die Eigenschaft des Monsters nicht mehr dem Effekt der „Bezaubernden“ entspricht, verliert der Beherrscher der „Bezaubernden“ die Kontrolle über das Monster.\n●Kontrolliert der Spieler am Zug eine „Bezaubernde“ und ein durch ihren Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ mit dem kontrollierten Monster als Ziel, und kettet der Gegner einen Effekt an, um die „Bezaubernde“ zu zerstören, kehrt das kontrollierte Monster unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört."
+			"nrDe": "●Kettet dein Gegner „Feindkontrolle“ an die Aktivierung des Flippeffekts einer „Bezaubernden“ und übernimmt die Kontrolle über die „Bezaubernde“, verpufft der Flippeffekt.\n●Übernimmst du mit einer „Bezaubernden“ die Kontrolle über das Monster des Gegners und übernimmt der Gegner mit „Überläufer“ die Kontrolle zurück, geht die Kontrolle nach Ablauf des Effekts von „Überläufer“ trotzdem wieder auf dich über (obwohl es ursprünglich nicht dein Monster war).\n●Übernimmt dein Gegner mit „Schnappstahl“ die Kontrolle über dein Monster und aktivierst du den Flippeffekt einer „Bezaubernden“, um es zurückzuholen, behältst du die Kontrolle, solange die „Bezaubernde“ offen auf dem Spielfeld liegt.\n●Wird „Buch des Mondes“ an den Flippeffekt einer „Bezaubernden“ angekettet, um das Zielmonster verdeckt zu drehen, verpufft der Effekt der „Bezaubernden“.\n●Wird eine „Bezaubernde“ mit „Interdimensionaler Materietransporter“ aus dem Spiel entfernt, wird ihr Effekt bei der Rückkehr auf das Spielfeld nicht erneut angewendet.\n●Ändert „DNA Transplantat“ die Eigenschaft eines Monsters so, dass es von einer „Bezaubernden“ übernommen werden kann, und wird „DNA Transplantat“ dann zerstört, sodass die Eigenschaft des Monsters nicht mehr dem Effekt der „Bezaubernden“ entspricht, verliert der Beherrscher der „Bezaubernden“ die Kontrolle über das Monster.\n●Kontrolliert der Spieler am Zug eine „Bezaubernde“ und ein durch ihren Effekt kontrolliertes Monster, aktiviert „Angriff auf das Hauptquartier“ mit dem kontrollierten Monster als Ziel, und kettet der Gegner einen Effekt an, um die „Bezaubernde“ zu zerstören, kehrt das kontrollierte Monster unter die Kontrolle des Gegners zurück, wird aber trotzdem durch den Effekt von „Angriff auf das Hauptquartier“ zerstört.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -35388,7 +36410,10 @@ window.EDCARDS_DE=[
 			"de": "X-Säbel Axel",
 			"x": "Solange du diese offene Karte kontrollierst, wenn ein „Säbel“-Monster durch Kampf zerstört und auf den Friedhof gelegt wird, ziehe 1 Karte.",
 			"npDe": "① Falls ein „Säbel“-Monster durch Kampf zerstört und auf den Friedhof gelegt wird: Ziehe 1 Karte.\n(Diese Karte muss offen auf dem Spielfeld bleiben, um diesen Effekt zu aktivieren und aufzulösen.)",
-			"nrDe": "● Wird diese Karte durch Kampf zerstört, wird dieser Effekt nicht aktiviert.\n\n● Dieser Effekt wird aktiviert, wenn das „Säbel“-Monster deines Gegners durch Kampf zerstört und auf den Friedhof gelegt wird.\n\n● Ist diese Karte nicht offen, wenn dieser Effekt aufgelöst würde (z. B. wenn „Raigeki-Brecher“ angekettet wird), ziehst du keine Karte.\n\n● Zerstören sich zwei „Säbel“-Monster gegenseitig durch Kampf, wird dieser Effekt in derselben Kette zweimal in verschiedenen Gliedern ausgelöst."
+			"nrDe": "● Wird diese Karte durch Kampf zerstört, wird dieser Effekt nicht aktiviert.\n\n● Dieser Effekt wird aktiviert, wenn das „Säbel“-Monster deines Gegners durch Kampf zerstört und auf den Friedhof gelegt wird.\n\n● Ist diese Karte nicht offen, wenn dieser Effekt aufgelöst würde (z. B. wenn „Raigeki-Brecher“ angekettet wird), ziehst du keine Karte.\n\n● Zerstören sich zwei „Säbel“-Monster gegenseitig durch Kampf, wird dieser Effekt in derselben Kette zweimal in verschiedenen Gliedern ausgelöst.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -35411,7 +36436,10 @@ window.EDCARDS_DE=[
 			"rDe": "<ul><li>Der verpflichtende Trigger-Effekt (1) wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird in Unterschritt 5 – Nach der Schadensberechnung aktiviert.</li><li>Dieser Effekt wird nur aktiviert, wenn dein Gegner 4 oder mehr Karten in der Hand hat.</li><li>Dieser Effekt gibt eine Karte zurück, selbst wenn dein Gegner nicht mehr 4 oder mehr Karten in der Hand hat.</li></ul></li></ul>",
 			"npDe": "1 Empfänger + 1 oder mehr Nicht-Empfänger\n① Falls diese Karte deinem Gegner Kampfschaden zufügt, während er 4 oder mehr Karten auf der Hand hat: \nLege 1 zufällige Karte von seiner Hand oben auf sein Deck.",
 			"nrDe": "● „Gorz der Gesandte der Finsternis“ kann an diesen Effekt angekettet werden. Gorz wird zuerst aufgelöst, und danach wird die abzuwerfende Karte gewählt (selbst wenn er dadurch weniger als 4 Karten auf der Hand hat).",
-			"dn": "-1"
+			"dn": "-1",
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
+			]
 		}
 	},
 	{
@@ -35424,6 +36452,9 @@ window.EDCARDS_DE=[
 			"yDe": [
 				"„X-Säbel Uruz“ zu tributieren sind Kosten.",
 				"Der Effekt, die zerstörte Karte zurückzuholen, wählt kein Ziel."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster durch Kampf zerstört und es auf den Friedhof legt; nicht, wenn eines der beiden Monster vor Teilschritt 7 das Spielfeld verlassen hat"
 			]
 		}
 	},
@@ -35445,6 +36476,9 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"yDe": [
 				"[FORUM] Der Effekt von „XX-Säbel-Emmersklinge“ wird nicht während der Schadensberechnung aktiviert. Er wird aktiviert, wenn im Damage Step Karten auf den Friedhof gelegt werden. Der Effekt von „Rotdrachen-Erzunterweltler“ wird aktiviert und abgehandelt, bevor „XX-Säbel-Emmersklinge“ aktiviert wird."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · wenn diese Karte durch Kampf zerstört wird"
 			]
 		}
 	},
@@ -35467,7 +36501,10 @@ window.EDCARDS_DE=[
 			"rDe": "<ul><li>Dieser optionale Trigger-Effekt (1) wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird zu Beginn des Battle Steps – Angriffsdeklaration aktiviert (wie „Spiegelkraft“).</li><li>„<em>Einmal, solange diese Karte offen auf dem Spielfeld liegt</em>“ ist eine Bedingung. Sie kann nicht annulliert werden.</li><li>Wenn diese Karte in die verdeckte Position gedreht wird / das Spielfeld verlässt, kann dieser Effekt erneut verwendet werden.</li></ul></li><li>Der optionale Trigger-Effekt (2) wird in Unterschritt 7 – Ende des Damage Steps aktiviert.<ul><li>Dieser Effekt wählt ein X-/XX-Säbel-Monster in deinem Friedhof als Ziel; er wird durch „Tal der Toten“ annulliert [<a href=\"https://www.pojo.biz/board/showthread.php?t=848277\" rel=\"noopener\" target=\"_blank\">REF</a>].<br/></li><li>Dieser Effekt wird aktiviert und abgehandelt, selbst wenn „XX-Säbel-Fulhelmritter“ das Spielfeld verlässt [<a href=\"https://www.pojo.biz/board/showthread.php?t=835785\" rel=\"noopener\" target=\"_blank\">REF1</a>, <a href=\"https://www.pojo.biz/board/showthread.php?t=825682\" rel=\"noopener\" target=\"_blank\">REF2</a>].<ul><li>Beispiel: „Ryko, Lichtverpflichteter Jäger“ wird durch Kampf zerstört, sein Flippeffekt zerstört Fulhelmritter während Unterschritt 6 – Effekte abhandeln, und der Effekt von Fulhelmritter wird in Unterschritt 7 – Ende des Damage Steps aktiviert) [<a href=\"https://www.pojo.biz/board/showthread.php?t=835785\" rel=\"noopener\" target=\"_blank\">REF1</a>, <a href=\"https://www.pojo.biz/board/showthread.php?t=825682\" rel=\"noopener\" target=\"_blank\">REF2</a>].</li></ul></li></ul></li></ul>",
 			"npDe": "① Einmal, solange diese Karte offen auf dem Spielfeld liegt,   falls ein Monster des Gegners einen Angriff erklärt: \nDu kannst dieses angreifende Monster wählen; annulliere den Angriff.\n② Falls diese Karte ein Monster in Verteidigungsposition durch Kampf zerstört: \nDu kannst 1 „X-Säbel“-Monster der Stufe 4 oder niedriger in deinem Friedhof wählen; beschwöre dieses Ziel als Spezialbeschwörung.",
 			"nrDe": "● Der ②-Effekt wird ausgelöst, selbst wenn das zerstörte Monster nicht auf den Friedhof gelegt wurde.\n● Karten mit „Falls diese Karte ein Monster durch Kampf zerstört:“ ohne „und es auf den Friedhof legt“ \nwerden ausgelöst, selbst wenn sie nach der Schadensberechnung durch einen Effekt zerstört werden.\n(Zum Beispiel wird der ②-Effekt dieser Karte aktiviert, selbst wenn sie beim Angriff auf einen gesetzten Ryko zerstört wird).",
-			"dn": "1-2"
+			"dn": "1-2",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster · nur wenn diese Karte ein Monster in Verteidigungsposition angreift · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat\n„XX-Säbel-Fulhelmritter“ kann sogar sich selbst im Friedhof als Ziel wählen, wenn er in einem früheren Teilschritt zerstört wurde, solange er ein Monster durch Kampf zerstört hat."
+			]
 		}
 	},
 	{
@@ -35602,6 +36639,9 @@ window.EDCARDS_DE=[
 				"Spirit ist kein Monstertyp; du kannst „Spirit“ für den Effekt von „DNA-Operation“ nicht ansagen.",
 				"Spirit-Monster sind trotzdem Effektmonster.",
 				"Ein Spirit-Monster kehrt während der End Phase auf die Hand seines Besitzers zurück, auch wenn der Gegner es von seiner Hand gespielt hat (durch den Effekt von „Austausch“)."
+			],
+			"dsDe": [
+				"Teilschritt 5 (Nach der Schadensberechnung) · verpflichtend"
 			]
 		}
 	},
@@ -35619,6 +36659,9 @@ window.EDCARDS_DE=[
 				"Spirit-Monster sind trotzdem Effektmonster.",
 				"Ein Spirit-Monster muss während der End Phase offen auf dem Spielfeld liegen, um auf die Hand seines Besitzers zurückzukehren. Wurde es zerstört oder aus dem Spiel entfernt, kehrt es nicht auf die Hand seines Besitzers zurück.",
 				"Ein Spirit-Monster kehrt während der End Phase auf die Hand seines Besitzers zurück, auch wenn der Gegner es von seiner Hand gespielt hat (durch den Effekt von „Austausch“)."
+			],
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional · als angreifendes Monster"
 			]
 		}
 	},
@@ -35662,7 +36705,10 @@ window.EDCARDS_DE=[
 			"x": "Wenn ein Monster vom Typ Ungeheuer, das du kontrollierst, durch Kampf zerstört und auf den Friedhof gelegt wird, kannst du 2 Monster vom Typ Ungeheuer in deinem Friedhof aus dem Spiel entfernen, um diese Karte als Spezialbeschwörung von deiner Hand zu beschwören.",
 			"rDe": "<ul><li>Der optionale Trigger-Effekt (1) wird in der Hand aktiviert und abgehandelt.<ul><li>2 Monster vom Typ Ungeheuer in deinem Friedhof aus dem Spiel zu entfernen sind Kosten [<a href=\"https://www.pojo.biz/board/showthread.php?p=16906277\" rel=\"noopener\" target=\"_blank\">REF</a>].</li><li>Das durch Kampf zerstörte Monster vom Typ Ungeheuer muss auf deiner Spielfeldseite (unter deiner Kontrolle) sein.</li><li>Dieser Effekt wird in Unterschritt 7 – Ende des Damage Steps aktiviert.</li></ul></li><li>Dieser Effekt wird nicht ausgelöst:<ul><li>wenn dein Gegner eines deiner Monster vom Typ Ungeheuer kontrolliert (durch „Kreaturentausch“).</li><li>wenn das durch Kampf zerstörte Ungeheuer das Spielfeld durch einen Effekt verlässt (wie „Rotdrachen-Erzunterweltler“).</li><li>wenn das durch Kampf zerstörte Ungeheuer (durch „D.D. Kriegerin“) aus dem Spiel entfernt wird.</li><li>wenn das durch Kampf zerstörte Ungeheuer durch „Makrokosmos“ aus dem Spiel entfernt wird.</li></ul></li></ul>",
 			"npDe": "① Falls sich diese Karte auf deiner Hand befindet, falls ein Ungeheuer, das du kontrollierst, durch Kampf zerstört und auf den Friedhof gelegt wird:\nDu kannst 2 Ungeheuer von deinem Friedhof verbannen; beschwöre diese Karte als Spezialbeschwörung.",
-			"nrDe": "● Du kannst pro Kette nur 1 Trigger-Effekt auf deiner Hand aktivieren.\n(Du kannst den ①-Effekt dieser Karte nicht mehr als einmal pro Kette aktivieren, selbst wenn du mehrere Exemplare auf der Hand hast).\n● Wurde das zerstörte Monster nicht auf den Friedhof gelegt, kann dieser Effekt nicht aktiviert werden."
+			"nrDe": "● Du kannst pro Kette nur 1 Trigger-Effekt auf deiner Hand aktivieren.\n(Du kannst den ①-Effekt dieser Karte nicht mehr als einmal pro Kette aktivieren, selbst wenn du mehrere Exemplare auf der Hand hast).\n● Wurde das zerstörte Monster nicht auf den Friedhof gelegt, kann dieser Effekt nicht aktiviert werden.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · optional"
+			]
 		}
 	},
 	{
@@ -35689,7 +36735,10 @@ window.EDCARDS_DE=[
 			"x": "Falls diese Karte durch Kampf zerstört und auf den Friedhof gelegt wird: Zerstöre das Monster, das diese Karte zerstört hat.",
 			"rDe": "<ul><li>Diese Karte wählt KEIN Ziel. Sie zerstört also einen Drachen, selbst wenn „Herr der Drachen“ im Spiel ist usw.</li><li>Wenn es durch „Dunkler Herrscher Ha Des“ usw. zerstört wird, wird der Effekt von „Yomi-Schiff“ annulliert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Diese Karte wählt KEIN Ziel. Sie zerstört also einen Drachen, selbst wenn „Herr der Drachen“ im Spiel ist usw.\n●Wird sie durch „Dunkler Herrscher Ha Des“ usw. zerstört, wird der Effekt von „Yomi-Schiff“ annulliert."
+			"nrDe": "●Diese Karte wählt KEIN Ziel. Sie zerstört also einen Drachen, selbst wenn „Herr der Drachen“ im Spiel ist usw.\n●Wird sie durch „Dunkler Herrscher Ha Des“ usw. zerstört, wird der Effekt von „Yomi-Schiff“ annulliert.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			]
 		}
 	},
 	{
@@ -35699,7 +36748,10 @@ window.EDCARDS_DE=[
 			"x": "Kann nicht als Normalbeschwörung beschworen oder gesetzt werden. Muss mit „Yubel“ als Spezialbeschwörung beschworen werden und kann nicht auf andere Art als Spezialbeschwörung beschworen werden. Diese Karte kann nicht durch Kampf zerstört werden. Du erhältst keinen Kampfschaden aus Kämpfen mit dieser Karte. Vor der Schadensberechnung, wenn diese Karte in offener Angriffsposition von einem Monster deines Gegners angegriffen wird: Füge deinem Gegner Schaden in Höhe der ATK des Monsters zu. Während deiner End Phase: Zerstöre alle anderen Monster auf dem Spielfeld. Wenn diese offene Karte das Spielfeld verlässt: Du kannst 1 „Yubel - Der ultimative Albtraum“ als Spezialbeschwörung von deiner Hand, deinem Deck oder deinem Friedhof beschwören.",
 			"rDe": "<ul><li>Alle anderen Monster während der End Phase zu zerstören ist ein Trigger-Effekt.</li><li>Wenn eine offene „Yubel - Terrorinkarnation“ auf den Friedhof gelegt, aus dem Spiel entfernt oder auf die Hand ihres Besitzers zurückgegeben wird, wird ihr Effekt aktiviert, „Yubel - Der ultimative Albtraum“ als Spezialbeschwörung zu beschwören. Dieser Effekt kann nicht aktiviert werden, wenn sie in das Deck ihres Besitzers zurückgelegt wird.</li><li>Wenn „Yubel - Terrorinkarnation“ vom Spielfeld entfernt wird, aktiviert ihr Besitzer ihren Effekt. (Wenn dein Gegner deine „Yubel - Terrorinkarnation“ kontrolliert, wenn sie vom Spielfeld entfernt wird, erhältst du den Effekt, nicht dein Gegner.)</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Das Zerstören aller anderen Monster während der End Phase ist ein Trigger-Effekt.\n●Wird eine offene „Yubel - Terrorinkarnation“ auf den Friedhof gelegt, aus dem Spiel entfernt oder auf die Hand ihres Besitzers zurückgegeben, wird ihr Effekt aktiviert, „Yubel - Der ultimative Albtraum“ als Spezialbeschwörung zu beschwören. Dieser Effekt kann nicht aktiviert werden, wenn sie in das Deck ihres Besitzers zurückgelegt wird.\n●Wird „Yubel - Terrorinkarnation“ vom Spielfeld entfernt, aktiviert ihr Besitzer ihren Effekt. (Kontrolliert dein Gegner deine „Yubel - Terrorinkarnation“, wenn sie vom Spielfeld entfernt wird, erhältst du den Effekt, nicht dein Gegner.)"
+			"nrDe": "●Das Zerstören aller anderen Monster während der End Phase ist ein Trigger-Effekt.\n●Wird eine offene „Yubel - Terrorinkarnation“ auf den Friedhof gelegt, aus dem Spiel entfernt oder auf die Hand ihres Besitzers zurückgegeben, wird ihr Effekt aktiviert, „Yubel - Der ultimative Albtraum“ als Spezialbeschwörung zu beschwören. Dieser Effekt kann nicht aktiviert werden, wenn sie in das Deck ihres Besitzers zurückgelegt wird.\n●Wird „Yubel - Terrorinkarnation“ vom Spielfeld entfernt, aktiviert ihr Besitzer ihren Effekt. (Kontrolliert dein Gegner deine „Yubel - Terrorinkarnation“, wenn sie vom Spielfeld entfernt wird, erhältst du den Effekt, nicht dein Gegner.)",
+			"dsDe": [
+				"Teilschritt 3 (Vor der Schadensberechnung) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -35719,7 +36771,10 @@ window.EDCARDS_DE=[
 			"x": "Diese Karte kann nicht durch Kampf zerstört werden. Du erhältst keinen Kampfschaden aus Kämpfen mit dieser Karte. Vor der Schadensberechnung, wenn diese Karte in offener Angriffsposition von einem Monster deines Gegners angegriffen wird: Füge deinem Gegner Schaden in Höhe der ATK des Monsters zu. Während deiner End Phase: Biete 1 anderes Monster als Tribut an oder zerstöre diese Karte. Wenn diese Karte zerstört wird, außer durch ihren eigenen Effekt: Ihr Besitzer kann 1 „Yubel - Terrorinkarnation“ als Spezialbeschwörung von seiner Hand, seinem Deck oder seinem Friedhof beschwören.",
 			"rDe": "<ul><li>Der Schaden zufügende Effekt von „Yubel“ ist ein Trigger-Effekt, der vor der Schadensberechnung aktiviert wird.</li><li>1 Monster als Tribut anzubieten oder „Yubel“ zu zerstören ist ein Trigger-Effekt, der während deiner End Phase aktiviert wird. Du triffst deine Wahl, wenn der Effekt abgehandelt wird.</li><li>Wenn „Yubel“ in der Hand oder im Deck zerstört wird, wird ihr Effekt aktiviert. Wenn sie verdeckt zerstört wird, wird ihr Effekt aktiviert.</li><li>Der Besitzer von „Yubel“ aktiviert den Effekt. (Wenn dein Gegner deine „Yubel“ kontrolliert, wenn sie zerstört wird, erhältst du den Effekt, nicht dein Gegner.)</li><li>Wenn „Yubel“ während des Damage Steps zerstört wird, kann ihr Effekt aktiviert werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Der Schadenseffekt von Yubel ist ein Trigger-Effekt, der vor der Schadensberechnung aktiviert wird.\n●Das Als-Tribut-Anbieten von 1 Monster oder das Zerstören von Yubel ist ein Trigger-Effekt, der während deiner End Phase aktiviert wird. Du triffst deine Wahl bei der Auflösung des Effekts.\n●Wird Yubel auf der Hand/im Deck zerstört, wird ihr Effekt aktiviert. Wird sie verdeckt zerstört, wird ihr Effekt aktiviert.\n●Der Besitzer von Yubel aktiviert den Effekt. (Kontrolliert dein Gegner deine Yubel, wenn sie zerstört wird, erhältst du den Effekt, nicht dein Gegner.)\n●Wird Yubel während des Damage Steps zerstört, kann ihr Effekt aktiviert werden."
+			"nrDe": "●Der Schadenseffekt von Yubel ist ein Trigger-Effekt, der vor der Schadensberechnung aktiviert wird.\n●Das Als-Tribut-Anbieten von 1 Monster oder das Zerstören von Yubel ist ein Trigger-Effekt, der während deiner End Phase aktiviert wird. Du triffst deine Wahl bei der Auflösung des Effekts.\n●Wird Yubel auf der Hand/im Deck zerstört, wird ihr Effekt aktiviert. Wird sie verdeckt zerstört, wird ihr Effekt aktiviert.\n●Der Besitzer von Yubel aktiviert den Effekt. (Kontrolliert dein Gegner deine Yubel, wenn sie zerstört wird, erhältst du den Effekt, nicht dein Gegner.)\n●Wird Yubel während des Damage Steps zerstört, kann ihr Effekt aktiviert werden.",
+			"dsDe": [
+				"Teilschritt 3 (Vor der Schadensberechnung) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{
@@ -35905,7 +36960,10 @@ window.EDCARDS_DE=[
 			"x": "Kann deinen Gegner nicht direkt angreifen. Falls diese Karte ein Monster durch Kampf zerstört: Diese Karte verliert 200 ATK.",
 			"rDe": "<ul><li>Wenn dieses Monster in die verdeckte Position gedreht wird, wird sein Effekt zurückgesetzt (seine ATK beträgt wieder 2100).</li><li>Du kannst den Lebenspunkten deines Gegners Schaden zufügen, indem du ein Monster des Gegners mit niedrigerer ATK als „Zombyra, der Dunkle“ angreifst, aber du kannst mit ihm nicht direkt angreifen.</li><li>Wenn „Zombyra, der Dunkle“ das Ziel von „Dunkler Geist der Stille“ ist und dein Gegner keine Monster kontrolliert, darf er direkt angreifen.</li><li>Die Senkung der ATK erfolgt unmittelbar nachdem das gegnerische Monster zerstört wurde.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "●Wird dieses Monster verdeckt gedreht, wird sein Effekt zurückgesetzt (seine ATK beträgt wieder 2100).\n●Du kannst den Life Points deines Gegners Schaden zufügen, indem du ein Monster des Gegners mit niedrigerer ATK als „Zombyra, der Dunkle“ angreifst, aber du kannst mit ihm nicht direkt angreifen.\n●Ist „Zombyra, der Dunkle“ das Ziel von „Dunkler Geist der Stille“ und kontrolliert dein Gegner keine Monster, kann er direkt angreifen.\n●Die Senkung der ATK erfolgt unmittelbar nachdem das gegnerische Monster zerstört wurde."
+			"nrDe": "●Wird dieses Monster verdeckt gedreht, wird sein Effekt zurückgesetzt (seine ATK beträgt wieder 2100).\n●Du kannst den Life Points deines Gegners Schaden zufügen, indem du ein Monster des Gegners mit niedrigerer ATK als „Zombyra, der Dunkle“ angreifst, aber du kannst mit ihm nicht direkt angreifen.\n●Ist „Zombyra, der Dunkle“ das Ziel von „Dunkler Geist der Stille“ und kontrolliert dein Gegner keine Monster, kann er direkt angreifen.\n●Die Senkung der ATK erfolgt unmittelbar nachdem das gegnerische Monster zerstört wurde.",
+			"dsDe": [
+				"Teilschritt 7 (Ende des Damage Step) · verpflichtend · als angreifendes Monster · auch wenn diese Karte nicht mehr offen auf dem Spielfeld ist, solange sie ein Monster durch Kampf zerstört hat"
+			]
 		}
 	},
 	{
@@ -35988,7 +37046,10 @@ window.EDCARDS_DE=[
 		"page": {
 			"de": "Magier des Glaubens",
 			"x": "FLIPP: Wähle 1 Zauber in deinem Friedhof; füge das gewählte Ziel deiner Hand hinzu.",
-			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
+			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
+			"dsDe": [
+				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			]
 		}
 	},
 	{

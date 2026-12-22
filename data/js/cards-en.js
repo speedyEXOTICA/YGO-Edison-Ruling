@@ -33,7 +33,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-10-20",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Destroy all Level 4 monsters your opponent controls."
+			"ct": "FLIP: Destroy all Level 4 monsters your opponent controls.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -99,7 +102,10 @@ window.EDCARDS=[
 			"ct": "FLIP: Select 1 Trap Card from your Deck and place it on top of your Deck. If \"Necrovalley\" is on the field, you can add the selected Trap Card to your hand instead.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "FLIP: Select 1 Trap Card from your Deck and place it on top of your Deck. If Necrovalley is on the field, you can add the selected Trap Card to your hand instead.\n●Show the card to your opponent.\n●If Imperial Order & Necrovalley are both active, and A Cat of Ill Omen is flipped, you add the card to your hand because Necrovalley is face-up on the field, even though its effect is negated.\n●If Mystical Space Typhoon is chained to the effect to destroy Necrovalley, so that Necrovalley is not on the field when this effect resolves, you can't place the card in your hand.\n●You select the card for this effect when the effect resolves, not when it activates."
+			"nr": "FLIP: Select 1 Trap Card from your Deck and place it on top of your Deck. If Necrovalley is on the field, you can add the selected Trap Card to your hand instead.\n●Show the card to your opponent.\n●If Imperial Order & Necrovalley are both active, and A Cat of Ill Omen is flipped, you add the card to your hand because Necrovalley is face-up on the field, even though its effect is negated.\n●If Mystical Space Typhoon is chained to the effect to destroy Necrovalley, so that Necrovalley is not on the field when this effect resolves, you can't place the card in your hand.\n●You select the card for this effect when the effect resolves, not when it activates.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -343,7 +349,10 @@ window.EDCARDS=[
 			"ct": "(1) When this card destroys a monster and sends it to the Graveyard as a result of battle, increase your Life Points by the Level of the destroyed monster x 300 points.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "●The ●This effect activates in Substep 7 - End of the Damage Step.\n●This card must be face-up on the field to activate this effect.\n●The Level is the original Level printed on the card."
+			"nr": "●The ●This effect activates in Substep 7 - End of the Damage Step.\n●This card must be face-up on the field to activate this effect.\n●The Level is the original Level printed on the card.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -466,7 +475,10 @@ window.EDCARDS=[
 			"ct": "(1) If an opponent's monster attacks this face-down Defense Position card, this card becomes an Equip Card equipped to the attacking monster, without applying damage calculation. (2) Destroy the equipped monster during the Standby Phase of your opponent's next turn.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "●The ●This effect activates in Substep 3 - Before Damage Calculation.\n●If “Mystic Swordsman LV2” attacks, its effect won't activate.\n●If “Drillroid” attacks it, its effect will activate.\n●If this face-down card is attacked by “Horus the Black Flame Dragon LV6” or “Guardian Kay’est”, it will still be equipped to the attacker, but it won't destroy the equipped monster during the Standby Phase.\n●The Continuous Effect applies on the field.\n●This effect is treated as the effect of an Equip Spell Card."
+			"nr": "●The ●This effect activates in Substep 3 - Before Damage Calculation.\n●If “Mystic Swordsman LV2” attacks, its effect won't activate.\n●If “Drillroid” attacks it, its effect will activate.\n●If this face-down card is attacked by “Horus the Black Flame Dragon LV6” or “Guardian Kay’est”, it will still be equipped to the attacker, but it won't destroy the equipped monster during the Standby Phase.\n●The Continuous Effect applies on the field.\n●This effect is treated as the effect of an Equip Spell Card.",
+			"ds": [
+				"Substep 3 (Before Damage Calculation) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -600,7 +612,10 @@ window.EDCARDS=[
 			"ct": "(1) During battle between this attacking card and a Defense Position monster whose DEF is lower than the ATK of this card, inflict the difference as Battle Damage to your opponent. (2) When this card inflicts Battle Damage to your opponent, draw 1 card.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "●The ●This effect won't apply if Total Defense Shogun attacks this card from Defense Position.\n●The mandatory Trigger Effect activates & resolves on the field.\n●This effect activates in Substep 5 - After Damage Calculation.\n●Drawing a card is not optional. You must draw 1 card any time Airknight Parshath inflicts Battle Damage to the opponent’s Life Points. This includes direct attacks, and when it battles with a monster with a lower ATK or DEF.\n●If the opponent activates Waboku or Kuriboh to reduce the Battle Damage to 0, you don't draw.\n●When Airknight Parshath attacks a face-down monster with a Flip Effect and inflicts Battle Damage, you draw 1 card before the Flip Effect is activated (in Substep 6 - Resolve Effects)."
+			"nr": "●The ●This effect won't apply if Total Defense Shogun attacks this card from Defense Position.\n●The mandatory Trigger Effect activates & resolves on the field.\n●This effect activates in Substep 5 - After Damage Calculation.\n●Drawing a card is not optional. You must draw 1 card any time Airknight Parshath inflicts Battle Damage to the opponent’s Life Points. This includes direct attacks, and when it battles with a monster with a lower ATK or DEF.\n●If the opponent activates Waboku or Kuriboh to reduce the Battle Damage to 0, you don't draw.\n●When Airknight Parshath attacks a face-down monster with a Flip Effect and inflicts Battle Damage, you draw 1 card before the Flip Effect is activated (in Substep 6 - Resolve Effects).",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -692,7 +707,11 @@ window.EDCARDS=[
 			"ct": "FLIP: Place 1 A-Counter on 1 face-up monster on your opponent's side of the field. ((1) If a monster with an A-Counter battles an \"Alien\" monster, it loses 300 ATK and DEF for each A-Counter during damage calculation only.) (2) After this card has been flipped face-up, when it is destroyed by battle and sent to the Graveyard, draw 1 card.",
 			"pg": "individual-rulings-a-c",
 			"np": "① FLIP: Target 1 face-up monster your opponent controls; place 1 A-Counter on that target.\n② Monsters with A-Counters lose 300 ATK/DEF for each A-Counter on them, while battling an 'Alien' monster, during Damage Calculation only.\n③ After this card has been flipped face-up, if it is destroyed by battle and sent to the GY: Draw 1 card.",
-			"nr": "●While you control 2 copies of this card, a battling monster with 1 A-Counter will lose 600 ATK/DEF."
+			"nr": "●While you control 2 copies of this card, a battling monster with 1 A-Counter will lose 600 ATK/DEF.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster",
+				"Substep 7 (End of the Damage Step) · mandatory"
+			]
 		}
 	},
 	{
@@ -706,7 +725,10 @@ window.EDCARDS=[
 			"ct": "(1) If this card destroys a monster with an A-Counter by battle, it can attack once again in a row.",
 			"pg": "individual-rulings-a-c",
 			"np": "① If this card destroys a monster with an A-Counter by battle: This card can attack again in a row.",
-			"nr": "●“It can attack again in a row” means that this card can keep attacking until its condition to attack again is no longer fulfilled. It can make a second, third, fourth, etc attack this way."
+			"nr": "●“It can attack again in a row” means that this card can keep attacking until its condition to attack again is no longer fulfilled. It can make a second, third, fourth, etc attack this way.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -772,7 +794,10 @@ window.EDCARDS=[
 			"ct": "(1) If this card destroys a monster with an A-Counter by battle and sends it to the Graveyard, Special Summon the destroyed monster to your side of the field at the end of the Battle Phase. (2) When this card is removed from the field, all monsters that were Special Summoned by this card's effect are destroyed.",
 			"pg": "individual-rulings-a-c",
 			"np": "① At the end of a Battle Phase in which this card destroyed a monster(s) with an A-Counter by battle and sent it to the GY: You can Special Summon that monster(s).\n② If this card leaves the field, destroy that monster(s).",
-			"nr": "●This effect continuously targets that monster●If this card becomes set, it no longer targets those monsters.\n● If 'Skill Drain' is applying, those monsters aren't destroyed when it leaves the field."
+			"nr": "●This effect continuously targets that monster●If this card becomes set, it no longer targets those monsters.\n● If 'Skill Drain' is applying, those monsters aren't destroyed when it leaves the field.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -844,7 +869,10 @@ window.EDCARDS=[
 			"d": "2006-08-16",
 			"np": "① If this card is destroyed by battle with a monster and sent to the GY: Put 2 A-Counters on that monster.\n② Monsters with A-Counters lose 300 ATK/DEF for each A-Counter on them, while battling an 'Alien' monster, during Damage Calculation only.",
 			"nr": "●While you control 2 copies of this card, a battling monster with 1 A-Counter will lose 600 ATK/DEF.",
-			"ct": "When this card is destroyed by battle and sent to the GY, place 2 A-Counters on the monster that destroyed it. (If a monster with an A-Counter battles an \"Alien\" monster, it loses 300 ATK and DEF for each A-Counter during damage calculation only.)"
+			"ct": "When this card is destroyed by battle and sent to the GY, place 2 A-Counters on the monster that destroyed it. (If a monster with an A-Counter battles an \"Alien\" monster, it loses 300 ATK and DEF for each A-Counter during damage calculation only.)",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -942,7 +970,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/ally-of-justice-catastor/"
+			"yu": "https://ygoretroformat.com/rulings/ally-of-justice-catastor/",
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · mandatory · not if either monster is face-down (Set monsters are only flipped face-up in substep 2)\nAlso, Ally of Justice Catastor's effect will not trigger at all if it's not battling a DARK monster."
+			]
 		}
 	},
 	{
@@ -1103,7 +1134,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/amazoness-chain-master/"
+			"yu": "https://ygoretroformat.com/rulings/amazoness-chain-master/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -1253,7 +1287,10 @@ window.EDCARDS=[
 			"t": "Fusion Monster",
 			"d": "2006-08-16",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "\"Rescueroid\" + \"Ambulanceroid\"\nThis monster Cannot be Special Summoned except by Fusion Summon. Once per turn, when a monster on your side of the field is destroyed by battle and sent to the GY, you can Special Summon that monster in Defense Position."
+			"ct": "\"Rescueroid\" + \"Ambulanceroid\"\nThis monster Cannot be Special Summoned except by Fusion Summon. Once per turn, when a monster on your side of the field is destroyed by battle and sent to the GY, you can Special Summon that monster in Defense Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional"
+			]
 		}
 	},
 	{
@@ -1373,7 +1410,10 @@ window.EDCARDS=[
 			"ct": "FLIP: Select 1 Field Spell Card from your Deck and place it on top of your Deck. If \"Necrovalley\" is on the field, you can add the selected Field Spell Card to your hand instead.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "FLIP: Select 1 Field Spell Card from your Deck and place it on top of your Deck. If Necrovalley is on the field, you can add the selected Field Spell Card to your hand instead.\n●Show the card to your opponent.\n●If Imperial Order & Necrovalley are both active, and An Owl of Luck is flipped, you add the card to your hand because Necrovalley is face-up on the field, even though its effect is negated.\n●If Mystical Space Typhoon is chained to the effect to destroy Necrovalley, so that Necrovalley is not on the field when this effect resolves, you can't place the card in your hand.\n●You select the card for this effect when the effect resolves, not when it activates."
+			"nr": "FLIP: Select 1 Field Spell Card from your Deck and place it on top of your Deck. If Necrovalley is on the field, you can add the selected Field Spell Card to your hand instead.\n●Show the card to your opponent.\n●If Imperial Order & Necrovalley are both active, and An Owl of Luck is flipped, you add the card to your hand because Necrovalley is face-up on the field, even though its effect is negated.\n●If Mystical Space Typhoon is chained to the effect to destroy Necrovalley, so that Necrovalley is not on the field when this effect resolves, you can't place the card in your hand.\n●You select the card for this effect when the effect resolves, not when it activates.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -1462,7 +1502,8 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/ancient-fairy-dragon/"
+			"yu": "https://ygoretroformat.com/rulings/ancient-fairy-dragon/",
+			"er": "<strong>[Ignition]</strong><em> Once per turn, you can Special Summon 1 Level 4 or lower monster from your hand. You cannot conduct your Battle Phase the turn you activate this effect.</em><br/><strong>[Ignition]</strong><em> Once per turn, you can destroy a Field Spell Card. If you do, gain 1000 Life Points, and you can add 1 Field Spell Card from your Deck to your hand.</em><br/><ul><li>The 2nd [Ignition] effect to destroy a Field Spell Card does not target.</li><li>If the 2nd [Ignition] effect to destroy a Field Spell Card does not destroy it, do not gain 1000 Life Points and do not add 1 Field Spell Card from your Deck to your hand.</li><li>The 2nd [Ignition] effect to destroy a Field Spell Card and gain 1000 Life Points resolve simultaneously. However, if you choose to resolve the \"add 1 Field Spell Card from your Deck to your hand\" effect, then that occurs afterwards.</li></ul>"
 		}
 	},
 	{
@@ -1575,7 +1616,10 @@ window.EDCARDS=[
 			"ct": "(1) Negate the effect of any Trap Card that targets this card, and destroy that Trap Card. (2) If this card attacks, your opponent cannot activate any Spell or Trap Cards until the end of Damage Step. (3) When this card attacks, destroy 1 Spell or Trap Card on your opponent's side of the field at the end of the Damage Step.",
 			"pg": "individual-rulings-a-c",
 			"np": "① Negate any Trap effect that targets this card, and if you do, destroy that Trap Card.\n② If this card attacks, your opponent cannot activate any Spell/Trap cards until the end of the Damage Step.\n③ At the end of the Damage Step, if this card attacked: Target 1 Spell/Trap your opponent controls; destroy that target.",
-			"nr": "About the ① effect:\n● It is a Continuous Effect, it cannot apply while this card is face-down (e.g. if \"Book of Moon\" is chained to the Trap)\n\nAbout the ② effect:\n● It is a Continuous Effect, it applies from attack declaration until the Damage Step ends.\n● Spell/Trap effects may still be activated (e.g. the effect of an already activated \"Ultimate Offerring\"/\"Royal Oppression\" or the GY effect of \"Skill Successor\"), the Continuous Effect of Traps will also continue to apply.\n● After the Damage Step ends, it returns to the Battle Step. Then, the turn player retains priority to declare an attack, there is not a window for the opponent to activate a Spell/Trap inbetween two consecutive \"Ancient Gear\" attacks.\n● If this card is destroyed by battle, this effect stops applying at the start of substep 6 of the Damage Step.\n\nAbout the ③ effect:\n● This mandatory Trigger Effect starts a chain and targets a Spell/Trap your opponent controls.\n● This card must remain face-up on the field to activate this effect, it will not activate if this card is destroyed by battle."
+			"nr": "About the ① effect:\n● It is a Continuous Effect, it cannot apply while this card is face-down (e.g. if \"Book of Moon\" is chained to the Trap)\n\nAbout the ② effect:\n● It is a Continuous Effect, it applies from attack declaration until the Damage Step ends.\n● Spell/Trap effects may still be activated (e.g. the effect of an already activated \"Ultimate Offerring\"/\"Royal Oppression\" or the GY effect of \"Skill Successor\"), the Continuous Effect of Traps will also continue to apply.\n● After the Damage Step ends, it returns to the Battle Step. Then, the turn player retains priority to declare an attack, there is not a window for the opponent to activate a Spell/Trap inbetween two consecutive \"Ancient Gear\" attacks.\n● If this card is destroyed by battle, this effect stops applying at the start of substep 6 of the Damage Step.\n\nAbout the ③ effect:\n● This mandatory Trigger Effect starts a chain and targets a Spell/Trap your opponent controls.\n● This card must remain face-up on the field to activate this effect, it will not activate if this card is destroyed by battle.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -1810,7 +1854,10 @@ window.EDCARDS=[
 			"r": "<ul><li>The (1) Continuous Effect does not start a Chain.<ul><li>This effect applies while this card is face-up on the field.</li></ul></li><li>The (2) Continuous Effect does not start a Chain.<ul><li>This effect applies while this card is face-up on the field.</li></ul></li><li>The (3) Trigger Effect is optional. It activates &amp; resolves in the Graveyard.<ul><li>Paying 1000 Life Points is a cost to activate the effect.</li><li>This effect activates in Substep 7 - End of the Damage Step.</li><li>This effect does not target, it will not be negated by \"Necrovalley\".</li></ul></li></ul>",
 			"ct": "(1) While your Life Points are higher than your opponent's, this card gains ATK equal to the difference. (2) While your Life Points are lower than your opponent's, this card loses ATK equal to the difference. (3) When this card is destroyed by battle and sent to the Graveyard, you can pay 1000 Life Points to Special Summon this card.",
 			"pg": "individual-rulings-a-c",
-			"np": "1 LIGHT Tuner + 1 or more non-Tuners\n① While your LP is higher than your opponent's, this card gains ATK equal to the difference.\n② While your LP is lower than your opponent's, this card loses ATK equal to the difference. \n③ When this card is destroyed by battle and sent to the GY: You can pay 1000 LP; Special Summon this card."
+			"np": "1 LIGHT Tuner + 1 or more non-Tuners\n① While your LP is higher than your opponent's, this card gains ATK equal to the difference.\n② While your LP is lower than your opponent's, this card loses ATK equal to the difference. \n③ When this card is destroyed by battle and sent to the GY: You can pay 1000 LP; Special Summon this card.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -1835,7 +1882,10 @@ window.EDCARDS=[
 			"ct": "(1) You can pay 500 Life Points to Special Summon this card when \"Pyramid of Light\" is on the field. (2) This card cannot attack during the turn that it is Normal Summoned or Special Summoned. (C) This card cannot be Special Summoned from the Graveyard. (3) If this card destroys a Defense Position monster as a result of battle, inflict damage to your opponent's Life Points equal to half of the ATK of the destroyed monster.",
 			"pg": "individual-rulings-a-c",
 			"np": "Ⓢ If ＂Pyramid of Light＂ is on the field, you can pay 500 LP to Special Summon this card (from your hand).\nⒸ Cannot be Special Summoned from the GY.\n① can't attack during the turn it is Normal/Special Summoned.\n② If this card destroys a Defence Position monster by battle: Inflict damage to your opponent equal to that monster's original ATK.",
-			"nr": "●The Ignition Effect activates & resolves in the hand.\n●This card’s effect which allows you to Special Summon it is a Spell Speed 1 effect that you can only activate during your Main Phase 1 or 2.\n●Paying 500 Life Points is a cost.\n●The Continuous Effect applies while this card is face-up on the field.\n●This effect can be negated by Skill Drain.\n●The Condition can't be negated.\n●This card in the GY Cannot be Special Summoned face-down by The Shallow Grave.\n●This banished card can be Special Summoned by Return from the Different Dimension.\n●This card can be Special Summoned from the Deck by Reasoning.\n●The Trigger Effect is mandatory.\n●This effect activates & resolves on the field in Substep 7 - End of the Damage Step.\n●This effect activates even if this card is flipped face-down / leaves the field."
+			"nr": "●The Ignition Effect activates & resolves in the hand.\n●This card’s effect which allows you to Special Summon it is a Spell Speed 1 effect that you can only activate during your Main Phase 1 or 2.\n●Paying 500 Life Points is a cost.\n●The Continuous Effect applies while this card is face-up on the field.\n●This effect can be negated by Skill Drain.\n●The Condition can't be negated.\n●This card in the GY Cannot be Special Summoned face-down by The Shallow Grave.\n●This banished card can be Special Summoned by Return from the Different Dimension.\n●This card can be Special Summoned from the Deck by Reasoning.\n●The Trigger Effect is mandatory.\n●This effect activates & resolves on the field in Substep 7 - End of the Damage Step.\n●This effect activates even if this card is flipped face-down / leaves the field.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it attacks a Defense Position monster"
+			]
 		}
 	},
 	{
@@ -2019,7 +2069,10 @@ window.EDCARDS=[
 			"ct": "(1) When this card is Summoned, place 1 Spell Counter on a face-up card that you can place a Spell Counter on. (2) When this card is destroyed by battle, you can Special Summon 1 Level 2 or lower Spellcaster-Type monster from your Deck in face-down Defense Position.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "●The Trigger Effect is mandatory. It activates & resolves on the field.\n●This effect activates whenever this card is (Normal / Flip / Special) Summoned face-up.\n●If you Special Summon Apprentice Magician face-down (such as with Apprentice Magician’s” effect) then you don't place a Spell Counter.\n●For effects that place a Spell Counter, you can chain to the activation of those effects. The Spell Counter is actually placed when the effect resolves.\n●The Trigger Effect is optional. It activates & resolves in the GY (or banished).\n●You must show your opponent the monster you Special Summon.\n●This effect activates in Substep 7 - End of the Damage Step.\n●“Apprentice Magician’s” effect activates at the same time as when monsters are sent to the GY. But it does not have to be sent to the GY; you get to Special Summon a new monster when Apprentice Magician is destroyed as a result of battle, even if Banisher of the Light is in play.\n●If you take control of your opponent's Apprentice Magician, and it is destroyed as a result of battle, then your opponent (the original owner) will get to Special Summon. Because “Apprentice Magician” is no longer on your side of the field, it is now in the opponent’s GY / banished."
+			"nr": "●The Trigger Effect is mandatory. It activates & resolves on the field.\n●This effect activates whenever this card is (Normal / Flip / Special) Summoned face-up.\n●If you Special Summon Apprentice Magician face-down (such as with Apprentice Magician’s” effect) then you don't place a Spell Counter.\n●For effects that place a Spell Counter, you can chain to the activation of those effects. The Spell Counter is actually placed when the effect resolves.\n●The Trigger Effect is optional. It activates & resolves in the GY (or banished).\n●You must show your opponent the monster you Special Summon.\n●This effect activates in Substep 7 - End of the Damage Step.\n●“Apprentice Magician’s” effect activates at the same time as when monsters are sent to the GY. But it does not have to be sent to the GY; you get to Special Summon a new monster when Apprentice Magician is destroyed as a result of battle, even if Banisher of the Light is in play.\n●If you take control of your opponent's Apprentice Magician, and it is destroyed as a result of battle, then your opponent (the original owner) will get to Special Summon. Because “Apprentice Magician” is no longer on your side of the field, it is now in the opponent’s GY / banished.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -2089,7 +2142,10 @@ window.EDCARDS=[
 			"d": "2007-08-15",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "These rulings apply to all Gemini Monsters: https://edisonformat.net/rules/compendium/gemini-monsters \n● This card’s effect specifies “and sends it to the GY”. It triggers at the end of the Damage Step, but not if the destroyed monster wasn’t sent to the GY, or if this card is no longer face-up on the field.",
-			"ct": "This card is treated as a Normal Monster while face-up on the field or in the GY. While this card is face-up on the field, you can Normal Summon it to have it be treated as an Effect Monster with this effect:\n● When this card destroys an opponent's monster by battle and sends it to the GY, they discard 1 random card."
+			"ct": "This card is treated as a Normal Monster while face-up on the field or in the GY. While this card is face-up on the field, you can Normal Summon it to have it be treated as an Effect Monster with this effect:\n● When this card destroys an opponent's monster by battle and sends it to the GY, they discard 1 random card.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -2142,7 +2198,10 @@ window.EDCARDS=[
 			"ct": "(C) This card cannot be Normal Summoned or Set. (U) This card cannot be Special Summoned except by sending 3 monsters you control to the Graveyard. (1) When this card is Special Summoned, toss a coin: ● Heads: When this card destroys an opponent's monster by battle and sends it to the Graveyard, you can add 1 card from your Graveyard to your hand. ● Tails: When an effect of a Spell, Trap or Effect Monster's effect that targets this card is activated, negate its activation and destroy it, and this card loses 1000 ATK.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "●The Unclassified Effect applies in the hand (this Special Summon does not start a Chain).\n●Sending 3 monsters you control to the GY is a cost. You can't send Monster Tokens or a face-up Battle Fader (Special Summoned by its effect) to the GY.\n●You can't Special Summon this card from the GY / banished, even if properly Summoned.\n●You can't Special Summon this card from the hand / Deck by another effect.\n●The ●When this effect resolves, this card gains the corresponding Effect. The corresponding effect can be negated by Skill Drain, but this card won't forget which effect is gained while face-up.\n●If the heads / tails effect of Arcana Force EX - The Light Ruler is activated and an effect is chained that removes it from the field, the effect of Arcana Force EX - The Light Ruler still resolves.\n●When Arcana Force EX - The Light Ruler is Special Summoned and its effect activates, if an effect is chained that flips it face-down or removes it from the field, the effect of Arcana Force EX - The Light Ruler disappears and you don't toss a coin.\n●If Skill Drain is activated after Arcana Force EX - The Light Ruler is Special Summoned, the effect of Arcana Force EX - The Light Ruler is negated. If Skill Drain is later negated or removed from the field, the effect of Arcana Force EX - The Light Ruler is not reapplied.\n●The (HEADS) Trigger Effect is optional, it activates & resolves on the field.\n●This effect can activate if this card is face-up on the field in Substep 7 - End of the Damage Step\n●This effect targets 1 card in the GY, it will be negated by Necrovalley.\n●The (TAILS) Quick Effect is mandatory, it activates & resolves on the field.\n●This effect can activate multiple times in the same Chain.\n●While the tails effect of Arcana Force EX - The Light Ruler is being applied, it is mandatory. If you activate a Spell, Trap, or Effect Monster's effect that targets your Arcana Force EX - The Light Ruler while its tails effect is being applied, it will negate the effect of your Spell, Trap, or Effect Monster Card and destroy it.\n●If Reverse Trap  is being applied while the tails effect of Arcana Force EX - The Light Ruler is being applied, Arcana Force EX - The Light Ruler will gain 1000 ATK instead of losing 1000 ATK when its effect resolves. After the turn ends, all gained ATK becomes an ATK loss.\n●If an effect targets Arcana Force EX - The Light Ruler while its ATK is less than 1000 and its tails effect is being applied, Arcana Force EX - The Light Ruler's tails effect still activates. If Arcana Force EX - The Light Ruler's ATK is less than 1000 when its tails effect resolves, its effect disappears."
+			"nr": "●The Unclassified Effect applies in the hand (this Special Summon does not start a Chain).\n●Sending 3 monsters you control to the GY is a cost. You can't send Monster Tokens or a face-up Battle Fader (Special Summoned by its effect) to the GY.\n●You can't Special Summon this card from the GY / banished, even if properly Summoned.\n●You can't Special Summon this card from the hand / Deck by another effect.\n●The ●When this effect resolves, this card gains the corresponding Effect. The corresponding effect can be negated by Skill Drain, but this card won't forget which effect is gained while face-up.\n●If the heads / tails effect of Arcana Force EX - The Light Ruler is activated and an effect is chained that removes it from the field, the effect of Arcana Force EX - The Light Ruler still resolves.\n●When Arcana Force EX - The Light Ruler is Special Summoned and its effect activates, if an effect is chained that flips it face-down or removes it from the field, the effect of Arcana Force EX - The Light Ruler disappears and you don't toss a coin.\n●If Skill Drain is activated after Arcana Force EX - The Light Ruler is Special Summoned, the effect of Arcana Force EX - The Light Ruler is negated. If Skill Drain is later negated or removed from the field, the effect of Arcana Force EX - The Light Ruler is not reapplied.\n●The (HEADS) Trigger Effect is optional, it activates & resolves on the field.\n●This effect can activate if this card is face-up on the field in Substep 7 - End of the Damage Step\n●This effect targets 1 card in the GY, it will be negated by Necrovalley.\n●The (TAILS) Quick Effect is mandatory, it activates & resolves on the field.\n●This effect can activate multiple times in the same Chain.\n●While the tails effect of Arcana Force EX - The Light Ruler is being applied, it is mandatory. If you activate a Spell, Trap, or Effect Monster's effect that targets your Arcana Force EX - The Light Ruler while its tails effect is being applied, it will negate the effect of your Spell, Trap, or Effect Monster Card and destroy it.\n●If Reverse Trap  is being applied while the tails effect of Arcana Force EX - The Light Ruler is being applied, Arcana Force EX - The Light Ruler will gain 1000 ATK instead of losing 1000 ATK when its effect resolves. After the turn ends, all gained ATK becomes an ATK loss.\n●If an effect targets Arcana Force EX - The Light Ruler while its ATK is less than 1000 and its tails effect is being applied, Arcana Force EX - The Light Ruler's tails effect still activates. If Arcana Force EX - The Light Ruler's ATK is less than 1000 when its tails effect resolves, its effect disappears.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -2210,7 +2269,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/arcana-force-vii-the-chariot/"
+			"yu": "https://ygoretroformat.com/rulings/arcana-force-vii-the-chariot/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -2624,7 +2686,10 @@ window.EDCARDS=[
 			"ct": "FLIP: Destroy 1 Spell Card on the field. If the card is face-down, look at the card and destroy it if it is a Spell Card. If it is a Trap Card, return it to its original position.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "FLIP: Destroy 1 Spell Card on the field. If the card is face-down, look at the card and destroy it if it is a Spell Card. If it is a Trap Card, return it to its original position.\n●This card can destroy a Spell Card on either side of the field. So if your opponent has no Spell Cards and no Set Spell or Trap Cards, you must destroy a card on your side of the field. If it is face-down Trap Card you must reveal it to your opponent, and it is not destroyed."
+			"nr": "FLIP: Destroy 1 Spell Card on the field. If the card is face-down, look at the card and destroy it if it is a Spell Card. If it is a Trap Card, return it to its original position.\n●This card can destroy a Spell Card on either side of the field. So if your opponent has no Spell Cards and no Set Spell or Trap Cards, you must destroy a card on your side of the field. If it is face-down Trap Card you must reveal it to your opponent, and it is not destroyed.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -2652,7 +2717,10 @@ window.EDCARDS=[
 			"ct": "(1) If you control another face-up WATER monster, negate the effects of the monster that battled with this card, after damage calculation. (2) If this card would be destroyed, you can destroy 1 face-up Level 3 or lower WATER monster you control instead.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "●The Trigger Effect is mandatory, it activates & resolves on the field.\n●This effect activates in Substep 5 - After Damage Calculation.\n●This effect does not target.\n●This effect activates even if “Armed Sea Hunter” is destroyed by the battle.\n●This effect is continuously applied to the destroyed monster, even in the GY. If it destroys “Treeborn Frog,” its effect in the GY can be activated, but it will resolve negated.\n●The Continuous Effect applies while is card is face-up on the field, it does not start a Chain.\n●You can't choose to destroy monsters that can't be destroyed (due to “Aegis of the Ocean Dragon Lord”) as substitute for this card."
+			"nr": "●The Trigger Effect is mandatory, it activates & resolves on the field.\n●This effect activates in Substep 5 - After Damage Calculation.\n●This effect does not target.\n●This effect activates even if “Armed Sea Hunter” is destroyed by the battle.\n●This effect is continuously applied to the destroyed monster, even in the GY. If it destroys “Treeborn Frog,” its effect in the GY can be activated, but it will resolve negated.\n●The Continuous Effect applies while is card is face-up on the field, it does not start a Chain.\n●You can't choose to destroy monsters that can't be destroyed (due to “Aegis of the Ocean Dragon Lord”) as substitute for this card.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory"
+			]
 		}
 	},
 	{
@@ -2732,7 +2800,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/armored-axon-kicker/"
+			"yu": "https://ygoretroformat.com/rulings/armored-axon-kicker/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -2842,7 +2913,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/armory-arm/"
+			"yu": "https://ygoretroformat.com/rulings/armory-arm/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -2895,7 +2969,10 @@ window.EDCARDS=[
 			"ct": "FLIP: Add 1 card that includes \"Guardian\" in its card name from your Deck to your hand. You cannot add \"Celtic Guardian\", \"Winged Dragon, Guardian of the Fortress #1\", \"Winged Dragon, Guardian of the Fortress #2\", \"Guardian of of the Labyrinth\", or \"The Reliable Guardian\".",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "FLIP: Add 1 card that includes Guardian in its card name from your Deck to your hand. You can't add Celtic Guardian, Winged Dragon, Guardian of the Fortress #1, Winged Dragon, Guardian of the Fortress #2, Guardian of of the Labyrinth, or The Reliable Guardian.\n●The FLIP Effect is mandatory, it activates & resolves on the field.\n●You must show your opponent the card you retrieved with Arsenal Summoner.\n●If you don't have any Guardian monsters you can retrieve when you activate Arsenal Summoner's effect, you must show your Deck to your opponent to prove it.\n●You can add a card to your hand with Guardian in its name as long as it's not listed on Arsenal Summoner, such as Guardian of the Throne Room or Guardian Sphinx."
+			"nr": "FLIP: Add 1 card that includes Guardian in its card name from your Deck to your hand. You can't add Celtic Guardian, Winged Dragon, Guardian of the Fortress #1, Winged Dragon, Guardian of the Fortress #2, Guardian of of the Labyrinth, or The Reliable Guardian.\n●The FLIP Effect is mandatory, it activates & resolves on the field.\n●You must show your opponent the card you retrieved with Arsenal Summoner.\n●If you don't have any Guardian monsters you can retrieve when you activate Arsenal Summoner's effect, you must show your Deck to your opponent to prove it.\n●You can add a card to your hand with Guardian in its name as long as it's not listed on Arsenal Summoner, such as Guardian of the Throne Room or Guardian Sphinx.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -3135,7 +3212,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/aswan-apparition/"
+			"yu": "https://ygoretroformat.com/rulings/aswan-apparition/",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -3308,7 +3388,10 @@ window.EDCARDS=[
 			"ct": "FLIP: Take control of 1 EARTH monster on your opponent's side of the field, for as long as this card remains face-up on the field.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "FLIP: Take control of 1 EARTH monster on your opponent's side of the field, for as long as this card remains face-up on the field.\n●The FLIP Effect is mandatory, it activates & resolves on the field.\n●This effect activates (starting a Chain) even if there isn't a legal target on the field.\n●This effect targets 1 EARTH monster your opponent controls.\n●If “Enemy Controller” is chained to this effect and your opponent takes control of the “Charmer”, the Flip Effect disappears.\n●If your opponent takes control of the target with “Mind Control”, control still reverts to you after the effect of “Mind Control” expires (even though it wasn’t your monster originally).\n●If your opponent takes control of your monster with “Brain Control”, and you activate the Flip Effect of a “Charmer” to take it back, you keep control while the “Charmer” is face-up on the field.\n●If “Book of Moon” is chained to the Flip Effect of a “Charmer” to flip the target monster face-down, the effect of the “Charmer” disappears.\n●If a “Charmer” is removed from play with “Interdimensional Matter Transporter”, its effect is not re-applied when it’s back on the field.\n●If “DNA Transplant” changes a monster’s Attribute so that it can be taken by a “Charmer”, and then “DNA Transplant” is destroyed so that the monster’s Attribute no longer corresponds to the effect of the “Charmer”, the controller of the “Charmer” loses control of the monster.\n●If the turn player controls a “Charmer” and a monster controlled by its effect, and activates “Assault on GHQ” and targets the controlled monster, and the opponent chains an effect to destroy the “Charmer”, the controlled monster returns to the opponent’s control, but is still destroyed by the effect of “Assault on GHQ”."
+			"nr": "FLIP: Take control of 1 EARTH monster on your opponent's side of the field, for as long as this card remains face-up on the field.\n●The FLIP Effect is mandatory, it activates & resolves on the field.\n●This effect activates (starting a Chain) even if there isn't a legal target on the field.\n●This effect targets 1 EARTH monster your opponent controls.\n●If “Enemy Controller” is chained to this effect and your opponent takes control of the “Charmer”, the Flip Effect disappears.\n●If your opponent takes control of the target with “Mind Control”, control still reverts to you after the effect of “Mind Control” expires (even though it wasn’t your monster originally).\n●If your opponent takes control of your monster with “Brain Control”, and you activate the Flip Effect of a “Charmer” to take it back, you keep control while the “Charmer” is face-up on the field.\n●If “Book of Moon” is chained to the Flip Effect of a “Charmer” to flip the target monster face-down, the effect of the “Charmer” disappears.\n●If a “Charmer” is removed from play with “Interdimensional Matter Transporter”, its effect is not re-applied when it’s back on the field.\n●If “DNA Transplant” changes a monster’s Attribute so that it can be taken by a “Charmer”, and then “DNA Transplant” is destroyed so that the monster’s Attribute no longer corresponds to the effect of the “Charmer”, the controller of the “Charmer” loses control of the monster.\n●If the turn player controls a “Charmer” and a monster controlled by its effect, and activates “Assault on GHQ” and targets the controlled monster, and the opponent chains an effect to destroy the “Charmer”, the controlled monster returns to the opponent’s control, but is still destroyed by the effect of “Assault on GHQ”.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -3438,7 +3521,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2008-01-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "Cannot be Normal Summoned/Set. Must be Special Summoned by banishing 1 Insect monster from your GY, and Cannot be Special Summoned by other ways. If this card inflicts battle damage to your opponent: Send the top card of their Deck to the GY."
+			"ct": "Cannot be Normal Summoned/Set. Must be Special Summoned by banishing 1 Insect monster from your GY, and Cannot be Special Summoned by other ways. If this card inflicts battle damage to your opponent: Send the top card of their Deck to the GY.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -3934,7 +4020,11 @@ window.EDCARDS=[
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If Batteryman Micro-Cell is flipped face-up with Ceasefire, etc., you will still draw 1 card when it is destroyed in battle and sent to the GY.",
-			"ct": "FLIP: Special Summon 1 Level 4 or lower \"Batteryman\" monster from your Deck, except \"Batteryman Micro-Cell\". After this card has been flipped face-up, when it is destroyed by battle and sent to the GY, draw 1 card."
+			"ct": "FLIP: Special Summon 1 Level 4 or lower \"Batteryman\" monster from your Deck, except \"Batteryman Micro-Cell\". After this card has been flipped face-up, when it is destroyed by battle and sent to the GY, draw 1 card.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster",
+				"Substep 7 (End of the Damage Step) · mandatory"
+			]
 		}
 	},
 	{
@@ -4596,7 +4686,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2010-02-12",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY, you can Special Summon 1 \"Unicycular\" from your hand/Deck."
+			"ct": "When this card is destroyed by battle and sent to the GY, you can Special Summon 1 \"Unicycular\" from your hand/Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -4646,7 +4739,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-06-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Look at up to 5 cards from the top of your Deck, then place them on the top of the Deck in any order."
+			"ct": "FLIP: Look at up to 5 cards from the top of your Deck, then place them on the top of the Deck in any order.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -4732,7 +4828,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2003-07-18",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can add 1 \"Harpie Lady\" from your Deck to your hand."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can add 1 \"Harpie Lady\" from your Deck to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -4754,7 +4853,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-10-20",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Change the battle position of 1 face-up monster on the field."
+			"ct": "FLIP: Change the battle position of 1 face-up monster on the field.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -5302,7 +5404,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/blackwing-shura-the-blue-flame/"
+			"yu": "https://ygoretroformat.com/rulings/blackwing-shura-the-blue-flame/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -5491,7 +5596,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2008-01-16",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this face-down Defense Position card was attacked by an opponent's monster, before damage calculation: Equip this card to the attacking monster. Then, during your opponent's next Standby Phase: Destroy the monster this card is equipped to, and if you do, inflict damage to your opponent equal to the ATK the destroyed monster had on the field."
+			"ct": "If this face-down Defense Position card was attacked by an opponent's monster, before damage calculation: Equip this card to the attacking monster. Then, during your opponent's next Standby Phase: Destroy the monster this card is equipped to, and if you do, inflict damage to your opponent equal to the ATK the destroyed monster had on the field.",
+			"ds": [
+				"Substep 3 (Before Damage Calculation) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -5661,7 +5769,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/blizzard-warrior/"
+			"yu": "https://ygoretroformat.com/rulings/blizzard-warrior/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -5679,7 +5790,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/blizzed-defender-of-the-ice-barrier/"
+			"yu": "https://ygoretroformat.com/rulings/blizzed-defender-of-the-ice-barrier/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -5805,7 +5919,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-a-c",
 			"np": "① If this destroys an opponent's monster by battle: \nSpecial Summon 1 \"Thunder Option Token\" \n(Machine / LIGHT / LV4 / ATK 1500 / DEF 1500)\n(It can’t be Tributed for a Tribute Summon).",
 			"nr": "● This effect does not specify “and sends it to the GY”. It triggers at the end of the Damage Step, even if destroyed after Damage Calculation (either by battle or by effect), as long as it destroyed a monster by battle.",
-			"ct": "If this card destroys an opponent's monster by battle: Special Summon 1 \"Thunder Option Token\" (Machine/LIGHT/Level 4/ATK 1500/DEF 1500). This Token can't be Tributed for a Tribute Summon."
+			"ct": "If this card destroys an opponent's monster by battle: Special Summon 1 \"Thunder Option Token\" (Machine/LIGHT/Level 4/ATK 1500/DEF 1500). This Token can't be Tributed for a Tribute Summon.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -5849,7 +5966,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-10-20",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Pick up and see 1 face-down Defense Position Monster Card on your opponent's side of the field. If it is an Effect Monster, destroy it (its Flip Effect is not activated), and if the card is not, return it to its original position."
+			"ct": "FLIP: Pick up and see 1 face-down Defense Position Monster Card on your opponent's side of the field. If it is an Effect Monster, destroy it (its Flip Effect is not activated), and if the card is not, return it to its original position.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -6224,7 +6344,10 @@ window.EDCARDS=[
 			"ct": "(1) Effects of face-up LIGHT monsters are negated. (2) If this card destroys a LIGHT monster by battle, it can attack once again in a row.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "●The Continuous Effect applies so long as Brain Golem is face-up on the field.\n●This effect only affects LIGHT monsters while they are face-up.\n●The effect of “Sphere of Chaos” is negated if “Brain Golem” is on the field, so “Sphere of Chaos” is not treated as a LIGHT monster.\n●If “Brain Golem” becomes a LIGHT monster, its effect is negated but all other LIGHT monsters are applied normally.\n●“Brain Golem” only negates the effects of face-up LIGHT monsters on the field. If a monster is no longer face-up on the field, its effect is not negated by “Brain Golem.”\n●The Trigger Effect activates in Substep 7 of the Damage Step (End of the Damage Step) when monsters marked for destruction by battle are sent to the GY.\n●If “Brain Golem” destroys a monster that was LIGHT on the field but is no longer LIGHT in the GY (because of “Scroll of Bewitchment” or “DNA Transplant”) it can still attack once again."
+			"nr": "●The Continuous Effect applies so long as Brain Golem is face-up on the field.\n●This effect only affects LIGHT monsters while they are face-up.\n●The effect of “Sphere of Chaos” is negated if “Brain Golem” is on the field, so “Sphere of Chaos” is not treated as a LIGHT monster.\n●If “Brain Golem” becomes a LIGHT monster, its effect is negated but all other LIGHT monsters are applied normally.\n●“Brain Golem” only negates the effects of face-up LIGHT monsters on the field. If a monster is no longer face-up on the field, its effect is not negated by “Brain Golem.”\n●The Trigger Effect activates in Substep 7 of the Damage Step (End of the Damage Step) when monsters marked for destruction by battle are sent to the GY.\n●If “Brain Golem” destroys a monster that was LIGHT on the field but is no longer LIGHT in the GY (because of “Scroll of Bewitchment” or “DNA Transplant”) it can still attack once again.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -6238,7 +6361,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If this monster is attacked while face-down, and is destroyed as a result of battle, its effect does not activate. (Unlike “Kiseitai” because “Kiseitai” has an effect preventing damage calculation.)\n●The effect of “Brain Jacker” that increases Life Points can be chained to.",
-			"ct": "FLIP: Equip this card to a monster on your opponent's side of the field and treat it as an Equip Card. Take control of the equipped monster. Your opponent gains 500 LP during each of their Standby Phases."
+			"ct": "FLIP: Equip this card to a monster on your opponent's side of the field and treat it as an Equip Card. Take control of the equipped monster. Your opponent gains 500 LP during each of their Standby Phases.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -6446,7 +6572,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2005-11-05",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts battle damage to your opponent: You can discard 1 card."
+			"ct": "When this card inflicts battle damage to your opponent: You can discard 1 card.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · optional"
+			]
 		}
 	},
 	{
@@ -6518,7 +6647,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-10-20",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: You can Special Summon 1 \"Bubonic Vermin\" from your Deck in face-down Defense Position. Then shuffle your Deck."
+			"ct": "FLIP: You can Special Summon 1 \"Bubonic Vermin\" from your Deck in face-down Defense Position. Then shuffle your Deck.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -6767,7 +6899,10 @@ window.EDCARDS=[
 			"d": "2008-11-01",
 			"np": "① If this card destroys an opponent's monster by battle: Special Summon 1 \"Needle Token\" \n(Plant/EARTH/Lv1/ATK 500/DEF 500) to your opponent's field in Defense Position.\ndraw 1 card.",
 			"nr": "● This effect does not specify “and sends it to the GY”. It triggers at the end of the Damage Step, even if destroyed after Damage Calculation (either by battle or by effect), as long as it destroyed a monster by battle.",
-			"ct": "If this card destroys an opponent's monster by battle, Special Summon 1 \"Needle Token\" (Plant/EARTH/Level 1/ATK 500/DEF 500) to your opponent's side of the field in Defense Position."
+			"ct": "If this card destroys an opponent's monster by battle, Special Summon 1 \"Needle Token\" (Plant/EARTH/Level 1/ATK 500/DEF 500) to your opponent's side of the field in Defense Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -7123,7 +7258,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-06-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: All Zombie monsters gain 200 ATK and DEF. During each of your next 4 Standby Phases, each of those Zombie monsters gains 200 more ATK and DEF. These effects last as long as this card is face-up on the field."
+			"ct": "FLIP: All Zombie monsters gain 200 ATK and DEF. During each of your next 4 Standby Phases, each of those Zombie monsters gains 200 more ATK and DEF. These effects last as long as this card is face-up on the field.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -7592,7 +7730,10 @@ window.EDCARDS=[
 			"d": "2009-05-02",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "● This card’s effect specifies “and sends it to the GY”. It triggers at the end of the Damage Step, but not if the destroyed monster wasn’t sent to the GY, or if this card is no longer face-up on the field.",
-			"ct": "When this card destroys an opponent's monster by battle and sends it to the GY, you can Special Summon 1 Level 5 or higher monster with 1600 or less ATK from your Deck."
+			"ct": "When this card destroys an opponent's monster by battle and sends it to the GY, you can Special Summon 1 Level 5 or higher monster with 1600 or less ATK from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -7971,7 +8112,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The damage dealt by this card’s effect is Effect Damage, not Battle Damage.\n●This card’s effect is a Trigger Effect. It activates in the GY.\n●If the opponent takes control of your “Chthonian Soldier” with “Snatch Steal” and you attack it next turn, its effect won't activate because when it is sent to your GY, it was not your opponent’s monster that attacked it.",
-			"ct": "When this card is destroyed by an opponent's attacking monster and sent to the GY, the Battle Damage you took from this battle is also inflicted to your opponent."
+			"ct": "When this card is destroyed by an opponent's attacking monster and sent to the GY, the Battle Damage you took from this battle is also inflicted to your opponent.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory"
+			]
 		}
 	},
 	{
@@ -8289,7 +8433,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●When the Poisonous Snake Token is destroyed as a result of battle, it is the opponent of Cobra Jar's controller that takes the damage; so even if the opponent had taken control of the Poisonous Snake Token with Change of Heart, he/she still takes the damage when it is destroyed.",
-			"ct": "FLIP: Special Summon 1 \"Poisonous Snake Token\" (Reptile/EARTH/3 Stars/ATK 1200/DEF 1200). When the \"Poisonous Snake Token\" is destroyed as a result of battle, inflict 500 points of damage to your opponent's LP."
+			"ct": "FLIP: Special Summon 1 \"Poisonous Snake Token\" (Reptile/EARTH/3 Stars/ATK 1200/DEF 1200). When the \"Poisonous Snake Token\" is destroyed as a result of battle, inflict 500 points of damage to your opponent's LP.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -8475,7 +8622,10 @@ window.EDCARDS=[
 			"ct": "(1) This card gains 100 ATK for every Warrior-Type monster in any Graveyard. (2) When this card is destroyed by battle and sent to the Graveyard, you can Special Summon 1 Warrior-Type monster from either player's Graveyard.",
 			"pg": "individual-rulings-a-c",
 			"np": "1 Tuner + 1 or more non-Tuners\n① Gains 100 ATK for each Warrior in the GY(s).\n② If this card is destroyed by battle and sent to the GY: You can target 1 Warrior in either GY; Special Summon it.",
-			"nr": "● This card can target itself in the GY."
+			"nr": "● This card can target itself in the GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -9170,7 +9320,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2004-03-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Target 1 Trap Card on the field; destroy that target. (If the target is Set, reveal it, and destroy it if it is a Trap Card. Otherwise, return it to its original position.)"
+			"ct": "FLIP: Target 1 Trap Card on the field; destroy that target. (If the target is Set, reveal it, and destroy it if it is a Trap Card. Otherwise, return it to its original position.)",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -9488,7 +9641,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-a-c",
 			"np": "① FLIP: Look at the top 2 cards of your deck, add 1 of them to your hand, also place the other on the bottom of the Deck.",
 			"nr": "●If there are less than 2 cards in your deck when this effect resolves, nothing happens.\n●If 'Thunder King Rai-Oh' is applying, this effect still activates. 1 of the cards is sent to the GY and 1 of the cards is returned to the bottom of the Deck.\n●The cards aren't revealed to your opponent \n(on Duelingbook, this can be resolved by drawing 2 cards, then placing 1 of the drawn cards on the bottom).",
-			"ct": "FLIP: Excavate the top 2 cards of your Deck, then add 1 of them to your hand, then place the other on the bottom of your Deck."
+			"ct": "FLIP: Excavate the top 2 cards of your Deck, then add 1 of them to your hand, then place the other on the bottom of your Deck.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -9683,7 +9839,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/cursed-fig/"
+			"yu": "https://ygoretroformat.com/rulings/cursed-fig/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -9882,7 +10041,10 @@ window.EDCARDS=[
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Spirit Monsters, Toon Monsters, Ritual Monsters, etc. are sent to your hand as they Cannot be Special Summoned or must be Special Summoned is a specific way.\n●Both players reveal all 5 cards to each other, and then the turn player may Special Summon his monsters, then the opponent. After revealing the cards, you may shuffle them around so you can Special Summon monsters face-down without the opponent knowing which monster is which.\n●If Sangan or Witch of the Black Forest was destroyed by Cyber Jar’s effect, Special Summon monsters first and then complete Sangan’s effect.\n●If you attacked your opponent’s face-down Cyber Jar, after its effect resolves you can then attack with any monsters you Special Summoned in Attack Position before you enter your Main Phase 2.\n●Torrential Tribute can be used on monsters Summoned by Cyber Jar but not if Cyber Jar was flipped face-up in the Damage Step, since Torrential Tribute can't be activated during the Damage Step.\n●If a player has less than 5 cards in their Deck, they don't lose (since you are picking-up cards, not drawing), they pick up however many cards they have and continue with Cyber Jar’s effect.",
 			"b": 0,
-			"ct": "FLIP: Destroy all monsters on the field, then both players reveal the top 5 cards from their Decks, then Special Summon all revealed Level 4 or lower monsters in Attack Position or face-down Defense Position, also add any remaining cards to their hand. (If either player has less than 5 cards in their Deck, reveal as many as possible.)"
+			"ct": "FLIP: Destroy all monsters on the field, then both players reveal the top 5 cards from their Decks, then Special Summon all revealed Level 4 or lower monsters in Attack Position or face-down Defense Position, also add any remaining cards to their hand. (If either player has less than 5 cards in their Deck, reveal as many as possible.)",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -9980,7 +10142,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/cyber-phoenix/"
+			"yu": "https://ygoretroformat.com/rulings/cyber-phoenix/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -10196,7 +10361,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-a-c",
 			"np": "① When Normal Summoned: Target 1 Level 3 or lower Dragon in your GY; equip it to this card. \n② Gains ATK equal to that equipped monster's original ATK.\n③ If this card would be destroyed by battle, destroy that equipped monster instead.\n④ If this card destroys an opponent's monster by battle: Your opponent takes 300 damage.",
 			"nr": "● This effect does not specify “and sends it to the GY”. It triggers at the end of the Damage Step, even if destroyed after Damage Calculation (either by battle or by effect), as long as it destroyed a monster by battle.",
-			"ct": "If this card is Normal Summoned: Target 1 Level 3 or lower Dragon monster in your GY; equip that Dragon monster to this card. Gains ATK equal to the original ATK of the monster equipped to it by this effect. If this card destroys an opponent's monster by battle: Inflict 300 damage to your opponent. If this card would be destroyed by battle, destroy the monster equipped to it by its effect, instead."
+			"ct": "If this card is Normal Summoned: Target 1 Level 3 or lower Dragon monster in your GY; equip that Dragon monster to this card. Gains ATK equal to the original ATK of the monster equipped to it by this effect. If this card destroys an opponent's monster by battle: Inflict 300 damage to your opponent. If this card would be destroyed by battle, destroy the monster equipped to it by its effect, instead.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -10666,7 +10834,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/dark-blade-the-dragon-knight/"
+			"yu": "https://ygoretroformat.com/rulings/dark-blade-the-dragon-knight/",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · optional"
+			]
 		}
 	},
 	{
@@ -10753,7 +10924,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/dark-cat-with-white-tail/"
+			"yu": "https://ygoretroformat.com/rulings/dark-cat-with-white-tail/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -11001,7 +11175,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/dark-dust-spirit/"
+			"yu": "https://ygoretroformat.com/rulings/dark-dust-spirit/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -11088,7 +11265,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●You can select a face-down monster.\n●When a face-down Dark-Eyes Illusionist is attacked and destroyed, its effect does not activate.\n●If Royal Command is actived after Dark-Eyes Illusionist's effect resolves, Dark-Eyes Illusionist's effect is negated.",
-			"ct": "FLIP: Target 1 monster on the field; it can't attack while this card is face-up on the field."
+			"ct": "FLIP: Target 1 monster on the field; it can't attack while this card is face-up on the field.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -11116,7 +11296,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The damage referred to by Dark Flare Knight is Battle Damage.",
-			"ct": "\"Dark Magician\" + \"Flame Swordsman\"\nYou take no Battle Damage from battles involving this card. When this card is destroyed by battle and sent to the GY: Special Summon 1 \"Mirage Knight\" from your hand/Deck."
+			"ct": "\"Dark Magician\" + \"Flame Swordsman\"\nYou take no Battle Damage from battles involving this card. When this card is destroyed by battle and sent to the GY: Special Summon 1 \"Mirage Knight\" from your hand/Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -11373,7 +11556,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2004-10-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Draw 1 card.\nOnce per turn, during your Standby Phase: You can send this card to the GY; Special Summon 1 \"Dark Mimic LV3\" from your hand/Deck."
+			"ct": "FLIP: Draw 1 card.\nOnce per turn, during your Standby Phase: You can send this card to the GY; Special Summon 1 \"Dark Mimic LV3\" from your hand/Deck.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -11387,7 +11573,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If you take control of your opponent’s Dark Mimic LV1 with Snatch Steal, you can send it to the GY during your Standby Phase to Special Summon your Dark Mimic LV3.\n●You can use Level Up! to send Dark Mimic LV3 to the GY in order to Special Summon Dark Mimic LV1 because it is mentioned in Dark Mimic LV3’s card text.\n●If you use Level Up! and send Dark Mimic LV1 to the GY to Special Summon Dark Mimic LV3, then Dark Mimic LV3 was Special Summoned by the effect of Level Up!, not by the effect of Dark Mimic LV1. So you only draw 1 card when Dark Mimic LV3 is sent to the GY as a result of battle.\n●If Dark Mimic LV3 is Special Summoned by the effect of Dark Mimic LV1, and is then sent to the GY and revived with Monster Reborn, you can't draw 2 cards for Dark Mimic LV3 because it was Special Summoned by the effect of Monster Reborn, not by the effect of Dark Mimic LV1.\n●If Dark Mimic LV3 is Special Summoned by the effect of Dark Mimic LV1 and the opponent Summons Tsukuyomi to flip Dark Mimic LV3 face-down and then attacks it, you will only draw 1 card because its effect was reset when it was flipped face-down.\n●The activation timing of Dark Mimic LV3’s effect when it is sent to the GY (as a result of battle).\n●If your opponent takes control of your Dark Mimic LV3 and it is sent to the GY as a result of battle, the owner draws a card because its effect activates in the GY.",
-			"ct": "If this card is destroyed by battle and sent to the GY: Draw 1 card, but if this card was Special Summoned by the effect of \"Dark Mimic LV1\", draw 2 cards instead."
+			"ct": "If this card is destroyed by battle and sent to the GY: Draw 1 card, but if this card was Special Summoned by the effect of \"Dark Mimic LV1\", draw 2 cards instead.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -11576,7 +11765,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2003-07-18",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts Battle Damage to your opponent: Your opponent sends 1 Spell Card from their Deck to the GY."
+			"ct": "When this card inflicts Battle Damage to your opponent: Your opponent sends 1 Spell Card from their Deck to the GY.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -11587,7 +11779,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2003-12-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts Battle Damage to your opponent, you can activate 1 of these effects:\n● Target 1 card on the field; return that target to the hand.\n● Look at the top card of their Deck, then return it to the top or bottom of the Deck."
+			"ct": "When this card inflicts Battle Damage to your opponent, you can activate 1 of these effects:\n● Target 1 card on the field; return that target to the hand.\n● Look at the top card of their Deck, then return it to the top or bottom of the Deck.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · optional"
+			]
 		}
 	},
 	{
@@ -11607,7 +11802,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/dark-scorpion-cliff-the-trap-remover/"
+			"yu": "https://ygoretroformat.com/rulings/dark-scorpion-cliff-the-trap-remover/",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · optional"
+			]
 		}
 	},
 	{
@@ -11632,7 +11830,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2003-12-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts Battle Damage to your opponent, you can activate 1 of these effects:\n● Target 1 monster your opponent controls; return that target to the top of the Deck.\n● Send the top card of their Deck to the GY."
+			"ct": "When this card inflicts Battle Damage to your opponent, you can activate 1 of these effects:\n● Target 1 monster your opponent controls; return that target to the top of the Deck.\n● Send the top card of their Deck to the GY.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · optional"
+			]
 		}
 	},
 	{
@@ -11646,7 +11847,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●You can use Meanae the Thorn's effect to add a Monster, Spell, or Trap Card to your hand that includes Dark Scorpion in its name, including Mustering of the Dark Scorpions and Dark Scorpion Combination.",
-			"ct": "When this card inflicts Battle Damage to your opponent, you can activate 1 of these effects:\n● Add 1 \"Dark Scorpion\" card from your Deck to your hand.\n● Target 1 \"Dark Scorpion\" card in your GY; add that target to your hand."
+			"ct": "When this card inflicts Battle Damage to your opponent, you can activate 1 of these effects:\n● Add 1 \"Dark Scorpion\" card from your Deck to your hand.\n● Target 1 \"Dark Scorpion\" card in your GY; add that target to your hand.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · optional"
+			]
 		}
 	},
 	{
@@ -11930,7 +12134,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Darkblaze Dragon's effect doubles its original ATK and DEF to create a new current ATK and DEF.\n●Darkblaze Dragon's effect that doubles it original ATK and DEF to create a new current ATK and DEF disappears when Darkblaze Dragon is removed from the field or flipped face-down.\n●If Skill Drain is face-up on the field when Darkblaze Dragon is Special Summoned from the GY, or if Skill Drain is activated after Darkblaze Dragon is Special Summoned from the GY, Skill Drain will negate Darkblaze Dragon's effect that doubles its original ATK and DEF to create a new current ATK and DEF. If Skill Drain is later negated or removed from the field, the original ATK and DEF are not doubled again.\n●If Darkblaze Dragon has its original ATK and DEF doubled to create a new current ATK and DEF and Shrink is used on the “Darkblaze Dragon”, the current ATK of Darkblaze Dragon becomes half of its original ATK. (its ATK would be 600 and its DEF would be 2000)",
-			"ct": "If this card is Special Summoned from the GY: Its ATK and DEF become double its original ATK and DEF. If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to that monster's original ATK."
+			"ct": "If this card is Special Summoned from the GY: Its ATK and DEF become double its original ATK and DEF. If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to that monster's original ATK.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -12027,7 +12234,10 @@ window.EDCARDS=[
 			"d": "2008-01-26",
 			"np": "① Gains 100 ATK for each DARK in your GY.\n② If this card destroys an opponent's monster by battle: You can banish 1 DARK from your GY; draw 1 card.",
 			"nr": "● This effect does not specify “and sends it to the GY”. It triggers at the end of the Damage Step, even if destroyed after Damage Calculation (either by battle or by effect), as long as it destroyed a monster by battle.",
-			"ct": "If this card destroys an opponent's monster by battle: You can banish 1 DARK monster from your GY; draw 1 card. This card gains 100 ATK for each DARK monster in your GY."
+			"ct": "If this card destroys an opponent's monster by battle: You can banish 1 DARK monster from your GY; draw 1 card. This card gains 100 ATK for each DARK monster in your GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -12090,7 +12300,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2004-10-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "After damage calculation, when this card is destroyed by battle with an opponent's monster: Banish that monster, also banish this card."
+			"ct": "After damage calculation, when this card is destroyed by battle with an opponent's monster: Banish that monster, also banish this card.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -12114,7 +12327,10 @@ window.EDCARDS=[
 			"r": "<ul><li>\"D.D. Crazy Beast's\" effect is applied at the end of the Damage Step, removing the destroyed monster from play instead of sending it to the Graveyard.</li></ul><ul><li>If \"D.D. Crazy Beast\" attacks an Attack Position monster with the same ATK and both monsters are destroyed, \"D.D. Crazy Beast's\" effect is not applied.</li></ul>",
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "A monster that this card destroys as a result of battle is removed from play."
+			"ct": "A monster that this card destroys as a result of battle is removed from play.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -12348,7 +12564,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/d-d-warrior-lady/"
+			"yu": "https://ygoretroformat.com/rulings/d-d-warrior-lady/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · optional"
+			]
 		}
 	},
 	{
@@ -12359,7 +12578,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2005-11-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "After damage calculation, when this card battles a monster: Banish that monster, also banish this card."
+			"ct": "After damage calculation, when this card battles a monster: Banish that monster, also banish this card.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory"
+			]
 		}
 	},
 	{
@@ -12701,7 +12923,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The effect of Dekoichi the Battlechanted Locomotive will include any of your opponent’s Bokoichi the Freightening Car that you control on your side of the field.\n●The number of Bokoichi the Freightening Car on your side of the field is counted when this card’s effect resolves. That means if it is flipped, and the opponent chains Ring of Destruction to destroy the only Bokoichi the Freightening Car on your side of the field, you only draw 1 card.",
-			"ct": "FLIP: Draw 1 card, then draw 1 additional card for each face-up \"Bokoichi the Freightening Car\" you control."
+			"ct": "FLIP: Draw 1 card, then draw 1 additional card for each face-up \"Bokoichi the Freightening Car\" you control.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -12862,7 +13087,10 @@ window.EDCARDS=[
 			"r": "<ul><li>\"Des Feral Imp\"'s effect targets a card in the Graveyard.</li></ul>",
 			"pg": "individual-rulings-d-e",
 			"np": "① FLIP: Target 1 card in your GY; shuffle that target into the Deck.",
-			"ct": "FLIP: Target 1 card in your GY; shuffle that target into the Deck."
+			"ct": "FLIP: Target 1 card in your GY; shuffle that target into the Deck.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -12903,7 +13131,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "① FLIP: Inflict 400 damage to your opponent for each card in their hand.",
 			"nr": "●You can chain Barrel Behind the Door to Des Koala's Flip Effect.\n● This effect activates even if your opponent has no cards in their hand.",
-			"ct": "FLIP: Inflict 400 damage to your opponent for each card in their hand."
+			"ct": "FLIP: Inflict 400 damage to your opponent for each card in their hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -12936,7 +13167,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2005-08-20",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card destroys an opponent's monster by battle and sends it to the GY: Inflict 500 damage to your opponent. Each time a Normal or Quick-Play Spell Card resolves, this card gains 200 ATK until the end of this turn."
+			"ct": "If this card destroys an opponent's monster by battle and sends it to the GY: Inflict 500 damage to your opponent. Each time a Normal or Quick-Play Spell Card resolves, this card gains 200 ATK until the end of this turn.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -13027,7 +13261,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●You can't select any Desertapir with Desertapir's effect.\n●If you have Destruction Punch and Desertapir is attacked by a monster with ATK lower than Desertapir's effect, and Desertapir's effect flips the attacking monster face-down, the effect of Destruction Punch is applied and the attacking monster is destroyed.\n●If Mystical Knight of Jackal or Ghost Knight of Jackal attacks, and is flipped face-down by Desertapir, the attacking monster is no longer face-up when Desertapir is sent to the GY (which is when their effects activate), so their effects don't apply to Desertapir.",
-			"ct": "FLIP: Flip 1 face-up monster on the field into face-down Defense Position. You can't select \"Desertapir\"."
+			"ct": "FLIP: Flip 1 face-up monster on the field into face-down Defense Position. You can't select \"Desertapir\".",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -13215,7 +13452,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●When Destiny Hero - Departed is sent to the GY to pay a cost, it is not removed from play.\n●Destiny Hero - Departed's first effect is a Trigger Effect. It is not optional.\n●Destiny Hero - Departed's effect is not activated while King Tiger Wanghu is face-up on the field because an infinite loop would result. If Destiny Hero - Departed's ATK would become greater than 1400 when Special Summoned, because of another card's effect, it is Special Summoned.",
-			"ct": "During your Standby Phase, if this card is in your GY: Special Summon it in Attack Position to your opponent's side of the field. If this card is destroyed by battle, banish it instead of sending it to the GY. If a card effect would send this card to the GY from the hand/Deck, banish it instead."
+			"ct": "During your Standby Phase, if this card is in your GY: Special Summon it in Attack Position to your opponent's side of the field. If this card is destroyed by battle, banish it instead of sending it to the GY. If a card effect would send this card to the GY from the hand/Deck, banish it instead.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory"
+			]
 		}
 	},
 	{
@@ -13323,7 +13563,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Destiny Hero - Dread Servant's second effect targets 1 Spell or Trap Card you control.",
-			"ct": "If this card is Normal Summoned: Place 1 Clock Counter on each \"Clock Tower Prison\". When this card is destroyed by battle and sent to the GY: You can target 1 Spell/Trap you control; destroy that target."
+			"ct": "If this card is Normal Summoned: Place 1 Clock Counter on each \"Clock Tower Prison\". When this card is destroyed by battle and sent to the GY: You can target 1 Spell/Trap you control; destroy that target.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -13462,7 +13705,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card’s effect will destroy “Elemental Mistress Doriado”.",
-			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-WIND monsters."
+			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-WIND monsters.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -13591,7 +13837,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2008-08-09",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Take control of 1 DARK monster your opponent controls, while this card remains face-up on the field."
+			"ct": "FLIP: Take control of 1 DARK monster your opponent controls, while this card remains face-up on the field.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -13652,7 +13901,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2003-07-18",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Both players roll a six-sided die. The player with the lower result takes damage equal to their opponent's roll x 500. However, if the winner rolled a 6, the loser takes 6000 damage. If the rolls are the same, both players roll again."
+			"ct": "FLIP: Both players roll a six-sided die. The player with the lower result takes damage equal to their opponent's roll x 500. However, if the winner rolled a 6, the loser takes 6000 damage. If the rolls are the same, both players roll again.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -13833,7 +14085,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card should say FLIP: Both players can remove from play up to 3 cards from their opponent's GY., not up to 3 monsters.\n●You can use Dimension Jar's effect for zero to three cards, so even if your opponent has less than 3 cards in his GY you can still use Dimension Jar's effect.\n●When Kycoo the Ghost Destroyer is on the field and Dimension Jar is activated, the controller of Kycoo the Ghost Destroyer can remove their opponent's cards in the GY from play.",
-			"ct": "FLIP: Both players can remove from play up to 3 monsters from their opponent's GY."
+			"ct": "FLIP: Both players can remove from play up to 3 monsters from their opponent's GY.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -14105,7 +14360,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Choosing effects when “Divine Dragon – Excelion” is Summoned is a Trigger Effect. Your opponent can chain “Disappear” to remove from play 1 “Divine Dragon – Excelion” in your GY, and you will choose 1 less effect.\n●If “Chain Destruction” is chained to the Trigger Effect when “Divine Dragon – Excelion” is Summoned, “Chain Destruction” will resolve first, so all your copies of “Divine Dragon – Excelion” will be in the GY and you choose a number of effects equal to the new amount.",
-			"ct": "When this card is Normal Summoned, it gets 1 of the following effects for each \"Divine Dragon - Excelion\" in your GY when this effect resolves (your choice). These effects can't accumulate. ● This card gains 1000 ATK. ● If this card destroys an opponent's monster by battle, it can attack once again in a row. ● When this card destroys a monster by battle and sends it to the GY, inflict damage to your opponent equal to the ATK of the destroyed monster."
+			"ct": "When this card is Normal Summoned, it gets 1 of the following effects for each \"Divine Dragon - Excelion\" in your GY when this effect resolves (your choice). These effects can't accumulate. ● This card gains 1000 ATK. ● If this card destroys an opponent's monster by battle, it can attack once again in a row. ● When this card destroys a monster by battle and sends it to the GY, inflict damage to your opponent equal to the ATK of the destroyed monster.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -14141,7 +14399,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2008-05-03",
 			"np": "① After damage calculation, when this card destroys a monster by battle: Banish that monster.",
-			"ct": "After damage calculation, when this card destroys a monster by battle: Banish that monster."
+			"ct": "After damage calculation, when this card destroys a monster by battle: Banish that monster.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -14277,7 +14538,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If “Neo-Spacian Dark Panther” copies the name and effect of this card and is used for a Ritual Summon, you won't be able to draw when the Ritual Monster destroys a monster by battle.\n●The effect to draw when the Ritual Monster destroys a monster by battle is applied even if “Skill Drain” is active.\n●If the Ritual Monster Summoned using this card as one of the Tributes battles a monster with the same ATK, you can't draw with this effect.\n●Even if you remove more than 1 copy of this card for the Ritual Summon of a Ritual Monster you will only draw 1 card each time that Ritual Monster destroys a monster by battle.\n●The effect to draw a card does not start a Chain. It occurs when the monster destroyed by battle is sent to the GY.\n●If the Ritual Monster that was Ritual Summoned using this card is flipped face-down, this card’s effect is no longer applied.\n●If you remove this card from play for the Ritual Summon of “Divine Grace – Northwemko” it counts towards the number of cards you can select for the effect of “Divine Grace – Northwemko.”",
-			"ct": "When you Ritual Summon a monster, you can banish this card from your GY as 1 of the monsters required for the Ritual Summon. If the monster Ritual Summoned using this card destroys a monster by battle, the controller of the Ritual Monster draws 1 card."
+			"ct": "When you Ritual Summon a monster, you can banish this card from your GY as 1 of the monsters required for the Ritual Summon. If the monster Ritual Summoned using this card destroys a monster by battle, the controller of the Ritual Monster draws 1 card.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -14362,7 +14626,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Paying 800 Life Points is a cost.",
-			"ct": "When this card is destroyed by battle and sent to the GY, you can pay 800 LP to add 1 Psychic monster from your Deck to your hand."
+			"ct": "When this card is destroyed by battle and sent to the GY, you can pay 800 LP to add 1 Psychic monster from your Deck to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -14448,7 +14715,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2003-07-18",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts battle damage to your opponent: You can activate 1 of these effects;\r\n● Discard 1 random card from their hand.\r\n● Send the top 2 cards of their Deck to the GY."
+			"ct": "When this card inflicts battle damage to your opponent: You can activate 1 of these effects;\r\n● Discard 1 random card from their hand.\r\n● Send the top 2 cards of their Deck to the GY.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -14459,7 +14729,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2006-02-18",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "Cannot be Normal Summoned or Set. Must be Special Summoned (from your hand) by banishing 2 Insect monsters from your GY, and Cannot be Special Summoned by other ways. When this card inflicts Battle Damage to your opponent: Send the top card of their Deck to the GY."
+			"ct": "Cannot be Normal Summoned or Set. Must be Special Summoned (from your hand) by banishing 2 Insect monsters from your GY, and Cannot be Special Summoned by other ways. When this card inflicts Battle Damage to your opponent: Send the top card of their Deck to the GY.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -14779,7 +15052,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2003-06-06",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Take control of 1 face-up Dragon monster on your opponent's side of the field until the end of the End Phase."
+			"ct": "FLIP: Take control of 1 face-up Dragon monster on your opponent's side of the field until the end of the End Phase.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -14801,7 +15077,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-06-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Destroy all face-up \"Dragon Capture Jar\"(s) on the field. If you destroy any, change all face-up Dragon monsters on the field to Attack Position."
+			"ct": "FLIP: Destroy all face-up \"Dragon Capture Jar\"(s) on the field. If you destroy any, change all face-up Dragon monsters on the field to Attack Position.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -15040,7 +15319,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2002-10-20",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts Battle Damage to your opponent's LP, you can select 1 \"Parasite Paracide\" card from your Deck, shuffle the Deck, and place \"Parasite Paracide\" on top of the Deck."
+			"ct": "When this card inflicts Battle Damage to your opponent's LP, you can select 1 \"Parasite Paracide\" card from your Deck, shuffle the Deck, and place \"Parasite Paracide\" on top of the Deck.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -15111,7 +15393,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●“Drillroid” can use its effect to destroy face-up and face-down Defense Position monsters that it attacks.\n●Note that “Drillroid” does not say “without flipping the monster face-up”. The effect of “Drillroid” is applied after the monster is flipped face-up, but before damage calculation. If the Defense Position monster was face-down and has a Flip Effect, the Flip Effect will activate and resolve normally.\n●The effect of “Drillroid” is a Trigger Effect that can be chained to.\n●If “Drillroid” attacks a face-up “Sasuke Samurai #4”, do the coin toss for “Sasuke Samurai #4” first, at the beginning of the Damage Step. If “Sasuke Samurai #4” destroys “Drillroid” with its effect, the effect of “Drillroid” is not applied. (If “Sasuke Samurai #4” was face-down, then you miss the chance to use its effect.)\n●If “Drillroid” attacks “Dreamsprite”, both are mandatory Trigger Effects with the same timing, so they form a chain with “Dreamsprite” as Chain Link 2. “Dreamsprite” resolves first and, according to her effect, causes damage calculation to happen immediately. Since the effect of “Drillroid” only happens without damage calculation, the effect of “Drillroid” disappears.\n●If “Drillroid” attacks a Defense Position “D.D. Warrior Lady”, the effect of “D.D. Warrior Lady” does not activate, because she has been destroyed by the effect of “Drillroid” by the time her effect would normally activate.\n●If “Drillroid” attacks a face-down Defense Position monster while “Final Attack Orders” is active, the monster is not destroyed because it flips face-up and immediately shifts to Attack Position.\n●“Nightmare Penguin” will activate its effect if attacked by “Drillroid” while face-down. (Just like a Flip Effect.)",
-			"ct": "Before damage calculation, if this card attacks a Defense Position monster: Destroy that monster."
+			"ct": "Before damage calculation, if this card attacks a Defense Position monster: Destroy that monster.",
+			"ds": [
+				"Substep 3 (Before Damage Calculation) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -15161,7 +15446,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●DUCKER Mobile Cannon's effect targets 1 Level 4 monster in your GY.",
-			"ct": "FLIP: Target 1 Level 4 monster in your GY; add that target to your hand."
+			"ct": "FLIP: Target 1 Level 4 monster in your GY; add that target to your hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -15175,7 +15463,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If “Dummy Golem” is attacked, flipped, and destroyed by damage calculation, its effect is not applied because it is destroyed. So control does not switch.\n●If an effect like “Ring of Destruction” is chained to the Flip Effect of “Dummy Golem”, destroying “Dummy Golem”, the effect of “Dummy Golem” disappears.\n●If the opponent only has one monster, and it is “Blindly Loyal Goblin” or “Mataza the Zapper”, and you activate the Flip Effect of “Dummy Golem”, the effect does activate and can be chained to, however its effect disappears because control of “Blindly Loyal Goblin” can't switch.\n●If the opponent has “Blindly Loyal Goblin” and “Gemini Elf” on the field, and you activate the Flip Effect of “Dummy Golem”, the opponent can't select “Blindly Loyal Goblin”. They must select “Gemini Elf”.\n●If control of monsters switches with “Dummy Golem”, it stays switched as long as the cards remain on the field. (Like “Creature Swap”.)\n●The effect of “Dummy Golem” won't resolve if any of the following is true: “Dummy Golem” is not on the field when the effect resolves; “Dummy Golem” has been destroyed before the effect resolves, such as by damage calculation; there is no opponent’s monster when the effect resolves, such as if it was returned to the hand with “Compulsory Evacuation Device”.",
-			"ct": "FLIP: Your opponent selects 1 monster they control. Switch control of the selected monster and this card."
+			"ct": "FLIP: Your opponent selects 1 monster they control. Switch control of the selected monster and this card.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -15211,7 +15502,10 @@ window.EDCARDS=[
 			"ct": "(1) This card's name is treated as \"Des Frog\" while it is face-up on the field. (2) Your opponent cannot select another monster as an attack target. (3) When this card is sent from the field to the Graveyard, you can add 1 \"Frog\" monster except \"Dupe Frog\" or \"Frog the Jam\" from your Deck or Graveyard to your hand.",
 			"pg": "individual-rulings-d-e",
 			"np": "① This card's name becomes \"Des Frog\" while face-up on the field.\n② Your opponent's Monsters can't target any monsters for attacks, except this one. \n③ When sent from the field to the GY: You can add 1 \"Frog\" monster from your Deck/GY to your hand, except \"Dupe Frog\".",
-			"nr": "● If you control 2 or more \"Dupe Frog\", your opponent can't attack any monsters (however, this doesn't prevent them from attacking directly with cards like \"Drill Warrior\").\n● If this card is tributed for the effect of \"Substitoad\", it will miss its timing.\nYou can read more about Timing here:\nhttps://edisonformat.net/rules/compendium/missing-the-timing"
+			"nr": "● If you control 2 or more \"Dupe Frog\", your opponent can't attack any monsters (however, this doesn't prevent them from attacking directly with cards like \"Drill Warrior\").\n● If this card is tributed for the effect of \"Substitoad\", it will miss its timing.\nYou can read more about Timing here:\nhttps://edisonformat.net/rules/compendium/missing-the-timing",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle or by an effect"
+			]
 		}
 	},
 	{
@@ -15327,7 +15621,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If you control an Earthbound Immortal and no other monsters, your opponent can't attack you, because they can't select the Earthbound Immortal as an attack target. (Exception: they can attack with monsters that can attack directly, such as “Submarineroid.”)\n●If the only Earthbound Immortal on the field is an Equip Spell Card, it is not treated as a monster so you can Summon an Earthbound Immortal.\n●If you replace your opponent’s Field Spell Card by activating one of your own, there is a face-up Field Spell Card continuously on the field, so any Earthbound Immortal on the field would not be destroyed.\n●If you activate a new Field Spell Card, replacing your own Field Spell Card, there is a gap when no Field Spell Card is on the field, so any Earthbound Immortal would be destroyed.\n●If you Special Summon an Earthbound Immortal by chaining “Call of the Haunted” or “Revival of the Immortals” to the activation of a Field Spell Card, even though the Field Spell Card has not resolved when the Earthbound Immortal is Special Summoned as Chain Link 2, the Earthbound Immortal will remain on the field, undestroyed.\n●The effect of “Earthbound Immortal Ccapac Apu” that inflicts damage to the opponent activates at the end of the Damage Step, after the destroyed monster has been sent to the GY. So the damage is based off the ATK in the GY (the monster’s original ATK).",
-			"ct": "There can only be 1 \"Earthbound Immortal\" monster on the field. If there is no face-up Field Spell on the field, destroy this card. Your opponent's monsters can't target this card for attacks. This card can attack directly. If this card destroys an opponent's monster by battle: Inflict damage to your opponent equal to the destroyed monster's original ATK."
+			"ct": "There can only be 1 \"Earthbound Immortal\" monster on the field. If there is no face-up Field Spell on the field, destroy this card. Your opponent's monsters can't target this card for attacks. This card can attack directly. If this card destroys an opponent's monster by battle: Inflict damage to your opponent equal to the destroyed monster's original ATK.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -15614,7 +15911,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/ehren-lightsworn-monk/"
+			"yu": "https://ygoretroformat.com/rulings/ehren-lightsworn-monk/",
+			"ds": [
+				"Substep 3 (Before Damage Calculation) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -15806,7 +16106,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "1 \"HERO\" monster + 1 WATER monster\nⓈ Must be Fusion Summoned. \n① Gains 500 ATK for each WATER on the field (except \"Elemental HERO Absolute Zero\"). \n② If this card leaves the field: \nDestroy all monsters your opponent controls.",
 			"nr": "● The ② effect will trigger even if it is returned to the Extra Deck or banished.\n● \"Starlight Road\" can be chained to the ② effect as long as you control at least 2 monsters. \n(However, Stardust will only be summoned if this effect is being activated while in the Extra Deck).\n● The ② effect won't trigger if it was face-down when removed from the field.\n(If it was attacked while face-down, it is flipped face-up, and does activate when destroyed by battle).\n● If this card is tributed to Tribute Summon a monster with a Trigger effect (i.e. any Monarch), the ② effect must be Chain Link 1.",
-			"ct": "1 \"Elemental Hero\", \"Destiny Hero\", or \"Evil Hero\" monster + 1 WATER monster\n(C) This monster cannot be Special Summoned except by Fusion Summon. (1) This card gains 500 ATK for each face-up WATER monster on the field, except \"Elemental Hero Absolute Zero\". (2) When this card is removed from the field, destroy all monsters your opponent controls."
+			"ct": "1 \"Elemental Hero\", \"Destiny Hero\", or \"Evil Hero\" monster + 1 WATER monster\n(C) This monster cannot be Special Summoned except by Fusion Summon. (1) This card gains 500 ATK for each face-up WATER monster on the field, except \"Elemental Hero Absolute Zero\". (2) When this card is removed from the field, destroy all monsters your opponent controls.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle or by an effect"
+			]
 		}
 	},
 	{
@@ -15994,7 +16297,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "Ⓒ Must be Fusion Summoned.\n① If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the original ATK of the destroyed monster (even if it is no longer in the GY)",
 			"nr": "●The damage inflicted by the effect of “Elemental Hero Flame Wingman” is based on the ATK of the destroyed monster in the GY. So it’s the original ATK of the monster.\n●The effect of “Elemental Hero Flame Wingman” is activated when the monster destroyed in battle by it is sent to the GY. You can chain to this effect.\n●If your “Elemental Hero Flame Wingman” destroys your monster that your opponent controlled, the effect is still activated and you inflict the effect damage to your opponent’s Life Points.\n●If your “Elemental Hero Flame Wingman” destroys a “Fusilier Dragon, the Dual-Mode Beast” that was Summoned without Tribute, inflict 2800 damage to your opponent’s Life Points.",
-			"ct": "\"Elemental HERO Avian\" + \"Elemental HERO Burstinatrix\"\nMust be Fusion Summoned and Cannot be Special Summoned by other ways. When this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the ATK of the destroyed monster in the GY."
+			"ct": "\"Elemental HERO Avian\" + \"Elemental HERO Burstinatrix\"\nMust be Fusion Summoned and Cannot be Special Summoned by other ways. When this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the ATK of the destroyed monster in the GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -16083,7 +16389,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2008-07-31",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "Each time this card inflicts Battle Damage to your opponent: It gains 100 ATK and loses 100 DEF. While you control another face-up \"Elemental HERO\" monster, your opponent can't target this card for an attack, and this card can attack your opponent directly."
+			"ct": "Each time this card inflicts Battle Damage to your opponent: It gains 100 ATK and loses 100 DEF. While you control another face-up \"Elemental HERO\" monster, your opponent can't target this card for an attack, and this card can attack your opponent directly.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -16253,7 +16562,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2008-07-31",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "Cannot be Normal Summoned or Set. Must be Special Summoned with \"Rose Bud\" and Cannot be Special Summoned by other ways. Each time this card inflicts Battle Damage to your opponent: It gains 200 ATK and loses 200 DEF. Your opponent can only target \"Elemental HERO Poison Rose\" for attacks."
+			"ct": "Cannot be Normal Summoned or Set. Must be Special Summoned with \"Rose Bud\" and Cannot be Special Summoned by other ways. Each time this card inflicts Battle Damage to your opponent: It gains 200 ATK and loses 200 DEF. Your opponent can only target \"Elemental HERO Poison Rose\" for attacks.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -16307,7 +16619,10 @@ window.EDCARDS=[
 			"t": "Fusion Monster",
 			"d": "2005-11-05",
 			"np": "Ⓒ Must be Fusion Summoned.\n① Gains 300 ATK for each ＂Elemental Hero＂ card in your GY.\n② If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the original ATK of the destroyed monster (even if it is no longer in the GY)",
-			"ct": "\"Elemental HERO Flame Wingman\" + \"Elemental HERO Sparkman\"\nMust be Fusion Summoned and Cannot be Special Summoned by other ways. This card gains 300 ATK for each \"Elemental HERO\" card in your GY. When this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the ATK of the destroyed monster in the GY."
+			"ct": "\"Elemental HERO Flame Wingman\" + \"Elemental HERO Sparkman\"\nMust be Fusion Summoned and Cannot be Special Summoned by other ways. This card gains 300 ATK for each \"Elemental HERO\" card in your GY. When this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the ATK of the destroyed monster in the GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -16340,7 +16655,10 @@ window.EDCARDS=[
 			"t": "Fusion Monster",
 			"d": "2006-02-08",
 			"np": "Ⓒ Must be Fusion Summoned.\n① If this card destroys a monster by battle and sends it to the GY: Gain LP equal to the original ATK of the destroyed monster (even if it is no longer in the GY).",
-			"ct": "\"Elemental HERO Burstinatrix\" + \"Elemental HERO Bubbleman\"\nMust be Fusion Summoned and Cannot be Special Summoned by other ways. When this card destroys a monster by battle and sends it to the GY: Gain LP equal to the ATK of that destroyed monster in the GY."
+			"ct": "\"Elemental HERO Burstinatrix\" + \"Elemental HERO Bubbleman\"\nMust be Fusion Summoned and Cannot be Special Summoned by other ways. When this card destroys a monster by battle and sends it to the GY: Gain LP equal to the ATK of that destroyed monster in the GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -16430,7 +16748,10 @@ window.EDCARDS=[
 			"ct": "(1) When this card inflicts Battle Damage to your opponent, you can Special Summon 1 of your removed from play \"Elemental Hero\" monsters.",
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "●The optional Trigger Effect activates in Substep 5 - After Damage Calculation.\n●This effect targets the Elemental Hero you intend to Special Summon.\n●You can't Special Summon monsters with Conditions like Elemental Hero Mudballman. \n●This effect does not activate if you inflict 0 Battle Damage (by Waboku)."
+			"nr": "●The optional Trigger Effect activates in Substep 5 - After Damage Calculation.\n●This effect targets the Elemental Hero you intend to Special Summon.\n●You can't Special Summon monsters with Conditions like Elemental Hero Mudballman. \n●This effect does not activate if you inflict 0 Battle Damage (by Waboku).",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -16676,7 +16997,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2004-10-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "Each time this card destroys an opponent's monster and sends it to the GY as a result of battle, increase the ATK of this card by 700 points."
+			"ct": "Each time this card destroys an opponent's monster and sends it to the GY as a result of battle, increase the ATK of this card by 700 points.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -17011,7 +17335,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If your opponent chains “Enemy Controller” to the activation of the Flip Effect of a “Charmer”, and takes control of the “Charmer”, the Flip Effect disappears.\n●If you take control of the opponent’s monster with a “Charmer” and the opponent takes control back with “Change of Heart”, control still reverts to you after the effect of “Change of Heart” expires (even though it wasn’t your monster originally).\n●If your opponent takes control of your monster with “Snatch Steal”, and you activate the Flip Effect of a “Charmer” to take it back, you keep control while the “Charmer” is face-up on the field.\n●If “Book of Moon” is chained to the Flip Effect of a “Charmer” to flip the target monster face-down, the effect of the “Charmer” disappears.\n●If a “Charmer” is removed from play with “Interdimensional Matter Transporter”, its effect is not re-applied when it’s back on the field.\n●If “DNA Transplant” changes a monster’s Attribute so that it can be taken by a “Charmer”, and then “DNA Transplant” is destroyed so that the monster’s Attribute no longer corresponds to the effect of the “Charmer”, the controller of the “Charmer” loses control of the monster.\n●If the turn player controls a “Charmer” and a monster controlled by its effect, and activates “Assault on GHQ” and targets the controlled monster, and the opponent chains an effect to destroy the “Charmer”, the controlled monster returns to the opponent’s control, but is still destroyed by the effect of “Assault on GHQ”.",
-			"ct": "FLIP: Target 1 face-up WATER monster your opponent controls; take control of that target while this card is face-up on the field."
+			"ct": "FLIP: Target 1 face-up WATER monster your opponent controls; take control of that target while this card is face-up on the field.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -17180,7 +17507,10 @@ window.EDCARDS=[
 			"r": "<ul><li>The damage inflicted by “Evil Hero Inferno Wing” is determined when the destroyed monster is sent to the Graveyard, and due to this the damage inflicted will be based on the destroyed monsters original ATK or DEF.</li><li>If the destroyed monster’s ATK and DEF are equal, the effect of “Evil Hero Inferno Wing” will still activate and it will inflict damage equal to either the ATK or DEF. (since both are equal, it does not matter which is selected)</li></ul>",
 			"pg": "individual-rulings-d-e",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "\"Elemental HERO Avian\" + \"Elemental HERO Burstinatrix\"\nMust be Special Summoned with \"Dark Fusion\" and Cannot be Special Summoned by other ways. If this card attacks a Defense Position monster, inflict piercing Battle Damage to your opponent. When this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to either the ATK or DEF (whichever is higher) of the destroyed monster in the GY."
+			"ct": "\"Elemental HERO Avian\" + \"Elemental HERO Burstinatrix\"\nMust be Special Summoned with \"Dark Fusion\" and Cannot be Special Summoned by other ways. If this card attacks a Defense Position monster, inflict piercing Battle Damage to your opponent. When this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to either the ATK or DEF (whichever is higher) of the destroyed monster in the GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -17237,7 +17567,10 @@ window.EDCARDS=[
 			"t": "Fusion Monster",
 			"d": "2008-01-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "\"Elemental HERO Avian\" + \"Elemental HERO Wildheart\"\nMust be Special Summoned with \"Dark Fusion\" and Cannot be Special Summoned by other ways. If this card attacks, your opponent can't activate any Spell/Trap Cards until the end of the Damage Step. When this card inflicts Battle Damage to your opponent: Destroy all face-down Spell and Trap Cards your opponent controls."
+			"ct": "\"Elemental HERO Avian\" + \"Elemental HERO Wildheart\"\nMust be Special Summoned with \"Dark Fusion\" and Cannot be Special Summoned by other ways. If this card attacks, your opponent can't activate any Spell/Trap Cards until the end of the Damage Step. When this card inflicts Battle Damage to your opponent: Destroy all face-down Spell and Trap Cards your opponent controls.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -17421,7 +17754,10 @@ window.EDCARDS=[
 			"r": "<ul><li>The (1) mandatory Trigger Effect does not target the monster that destroyed this card.<ul><li>This effect activates in Substep 7 - End of the Damage Step (like \"Masked Dragon\").</li><li>This effect will not activate if this card is removed from play instead of being sent to the Graveyard.</li><li>This effect will not activate if it is destroyed by a card's effect.</li></ul></li><li>The (2) Continuous Effect only applies on your turn, while this card is attacking.</li></ul>",
 			"ct": "(1) When this card is destroyed by battle and sent to the Graveyard, destroy the monster that destroyed it. (2) While this card is attacking, any Battle Damage either player takes from a battle involving this card becomes 0.",
 			"pg": "individual-rulings-d-e",
-			"np": "① if destroyed by battle and sent to the GY: Destroy the face-up monster on the field that destroyed this card.\n② While this card is attacking, any Battle Damage from that attack becomes 0."
+			"np": "① if destroyed by battle and sent to the GY: Destroy the face-up monster on the field that destroyed this card.\n② While this card is attacking, any Battle Damage from that attack becomes 0.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -17434,7 +17770,10 @@ window.EDCARDS=[
 			"r": "<ul><li>\"Exploder Dragonwing\" has a Trigger Effect that activates at the start of Damage Step. (Before a face-down monster is flipped face-up, at the same time as \"Sasuke Samurai\" or \"Ninja Grandmaster Sasuke,\" etc.) You can choose whether or not to activate the effect of “Exploder Dragonwing.” However, you must activate the full effect (destroy without damage calculation + inflict effect damage) or none of it.</li><li>“Exploder Dragonwing” inflicts damage equal to the destroyed monster’s ATK while it was on the field, including any adjustments from continuous effects.</li><li>The effects of “Exploder Dragonwing” to destroy a monster and inflict damage are considered to be simultaneous, although as a practical matter the monster is destroyed first. The effect is considered to have resolved after both parts are completed.<ul><li>If, while the effect is being resolved, the other monster’s ATK becomes higher than that of “Exploder Dragonwing,” the effect of “Exploder Dragonwing” is not applied.</li></ul></li></ul>",
 			"pg": "individual-rulings-d-e",
 			"np": "1 Tuner + 1 or more non-Tuner Dragons\n① At the start of the Damage Step, if this card battles a monster: You can destroy that monster, and if you do, your opponent takes damage equal to that destroyed monster's ATK on the field \n(This card's ATK must be greater than or equal to that monster's ATK to activate and to resolve this effect).",
-			"ct": "1 Tuner + 1 or more non-Tuner Dragon monsters\nAt the start of the Damage Step, if this card battles a monster: You can destroy that monster, and if you do, inflict damage to your opponent equal to the ATK the destroyed monster had on the field. This card's ATK must be greater than or equal to the ATK of that monster to activate and to resolve this effect."
+			"ct": "1 Tuner + 1 or more non-Tuner Dragon monsters\nAt the start of the Damage Step, if this card battles a monster: You can destroy that monster, and if you do, inflict damage to your opponent equal to the ATK the destroyed monster had on the field. This card's ATK must be greater than or equal to the ATK of that monster to activate and to resolve this effect.",
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · optional · not if either monster is face-down (Set monsters are only flipped face-up in substep 2)\nAlso, Exploder Dragonwing's effect does not trigger at all unless the other monster has the correct ATK points."
+			]
 		}
 	},
 	{
@@ -17689,7 +18028,10 @@ window.EDCARDS=[
 			"r": "<ul><li>The effect to Special Summon from the Graveyard targets.</li><li>If “Falchionβ” battles a monster with the same ATK and both are destroyed, it can select and Special Summon itself from the Graveyard.</li><li>The effect of “Falchionβ” is mandatory.<ul><li>If you have no appropriate targets in your Graveyard or appropriate monsters in your Deck, your opponent can check your Deck to verify.</li></ul></li></ul>",
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card destroys an opponent's monster by battle: Activate 1 of these effects.\n● Send 1 LIGHT Machine monster with 1200 or less ATK from your Deck to your GY.\n● Target 1 LIGHT Machine monster with 1200 or less ATK in your GY; Special Summon that target."
+			"ct": "If this card destroys an opponent's monster by battle: Activate 1 of these effects.\n● Send 1 LIGHT Machine monster with 1200 or less ATK from your Deck to your GY.\n● Target 1 LIGHT Machine monster with 1200 or less ATK in your GY; Special Summon that target.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -17714,7 +18056,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2004-07-25",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY: Each player can Special Summon 1 Level 4 monster from their hand."
+			"ct": "When this card is destroyed by battle and sent to the GY: Each player can Special Summon 1 Level 4 monster from their hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -17851,7 +18196,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/featherizer/"
+			"yu": "https://ygoretroformat.com/rulings/featherizer/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -17888,7 +18236,10 @@ window.EDCARDS=[
 			"d": "2004-03-01",
 			"np": "© Cannot be Normal Summoned/Set. \n© Must first be Special Summoned (from your hand) by banishing 2 WATERs from your GY. \n① If this card destroys an opponent's monster by battle: Your opponent skips their next Draw Phase.",
 			"nr": "● As long as this card was initially Special Summoned by its own procedure (and the summon wasn't negated),\nyou can Summon it from the GY with card effects.",
-			"ct": "This card Cannot be Normal Summoned or Set. This card can only be Special Summoned by removing from play 2 WATER monsters in your GY. When this card destroys an opponent's monster as a result of battle, your opponent skips their next Draw Phase."
+			"ct": "This card Cannot be Normal Summoned or Set. This card can only be Special Summoned by removing from play 2 WATER monsters in your GY. When this card destroys an opponent's monster as a result of battle, your opponent skips their next Draw Phase.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -17914,7 +18265,10 @@ window.EDCARDS=[
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●When this card’s effect is activated all cards on the field, in hand, and in the GYs are returned to their owner’s Deck. Fusion Monsters and Synchro Monsters in any of these places are returned to the Extra Deck. Cards removed from play remain removed from play.\n●When the effect of Fiber Jar is activated, Fiber Jar itself is united with the Deck, even if it has been attacked and destroyed as a result of battle.\n●If the effect of Fiber Jar activates during the Battle Phase, it does not end the Battle Phase, although the turn player will have no monsters after the effect resolves.\n●If your opponent’s Parasite Paracide is face-up in your Deck when the effect of Fiber Jar is activated, it will remain there. The opponent should cut your Deck with his / her eyes closed after you shuffle to ensure fairness.\n●If Twin-Headed Behemoth is returned to the Deck by the effect of Fiber Jar and its effect has already been used once this Duel, that condition is not reset. If you again draw and Summon your Twin-Headed Behemoth you may not activate its effect again.",
 			"b": 0,
-			"ct": "FLIP: Each player shuffles all cards from their hand, field, and GY into the Deck, then draws 5 cards."
+			"ct": "FLIP: Each player shuffles all cards from their hand, field, and GY into the Deck, then draws 5 cards.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -18162,7 +18516,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Sending the Special Summoned monster to the GY does not start a Chain.\n●The effect to Special Summon targets the monster you want to Special Summon.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can target 1 Level 5 monster in your GY; Special Summon that target, but its effects are negated, also send it to the GY during the End Phase of this turn."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can target 1 Level 5 monster in your GY; Special Summon that target, but its effects are negated, also send it to the GY during the End Phase of this turn.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -18212,7 +18569,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If you have fewer than 2 cards in your hand when this card is flipped face-up its Flip Effect is not activated.\n●Removing 2 cards from your hand is part of the resolution of this card’s Flip Effect, not part of the cost. So if its Flip Summon is negated by Solemn Judgment you don't remove any cards from your hand.",
-			"ct": "FLIP: Randomly select 2 cards from your hand and remove them from play to inflict 800 points of damage to your opponent's LP."
+			"ct": "FLIP: Randomly select 2 cards from your hand and remove them from play to inflict 800 points of damage to your opponent's LP.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -18276,7 +18636,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card’s effect will destroy “Elemental Mistress Doriado”.",
-			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-FIRE monsters."
+			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-FIRE monsters.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory"
+			]
 		}
 	},
 	{
@@ -18505,7 +18868,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2009-11-05",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY, inflict 500 damage to your opponent. You can remove from play this card in your GY, along with 1 face-up FIRE monster you control, to add 1 \"Flamvell Dragnov\" from your Deck to your hand."
+			"ct": "When this card is destroyed by battle and sent to the GY, inflict 500 damage to your opponent. You can remove from play this card in your GY, along with 1 face-up FIRE monster you control, to add 1 \"Flamvell Dragnov\" from your Deck to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -18534,7 +18900,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/flamvell-firedog/"
+			"yu": "https://ygoretroformat.com/rulings/flamvell-firedog/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -18726,7 +19095,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/flying-kamakiri-1/"
+			"yu": "https://ygoretroformat.com/rulings/flying-kamakiri-1/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -18977,7 +19349,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This effect targets the Fortune Lady monster in your GY.\n●If a Fortune Lady monster you control battles another monster and both are destroyed, you can't activate the effect of Fortune Lady Dark.\n●If Fortune Lady Dark is not face-up when a Fortune Lady monster you control destroys an opponent's monster by battle and sends it to the GY, you can't activate this effect.\n●If the Fortune Lady monster that destroys an opponent's monster by battle is not face-up when the monster is sent to the GY, you can't activate this effect.",
-			"ct": "This card's ATK and DEF are equal to its Level x 400. During each of your Standby Phases, increase the Level of this card by 1 (max 12). When a face-up \"Fortune Lady\" monster you control destroys an opponent's monster by battle and sends it to the GY, you can select and Special Summon 1 \"Fortune Lady\" monster from your GY."
+			"ct": "This card's ATK and DEF are equal to its Level x 400. During each of your Standby Phases, increase the Level of this card by 1 (max 12). When a face-up \"Fortune Lady\" monster you control destroys an opponent's monster by battle and sends it to the GY, you can select and Special Summon 1 \"Fortune Lady\" monster from your GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -19097,7 +19472,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/fossil-dyna-pachycephalo/"
+			"yu": "https://ygoretroformat.com/rulings/fossil-dyna-pachycephalo/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -19123,7 +19501,10 @@ window.EDCARDS=[
 			"d": "2007-08-15",
 			"np": "① If this card destroys a monster by battle and sends it to the GY: Inflict 400 damage to your opponent.",
 			"nr": "● This card’s effect specifies “and sends it to the GY”. It triggers at the end of the Damage Step, but not if the destroyed monster wasn’t sent to the GY, or if this card is no longer face-up on the field.",
-			"ct": "When this card destroys an opponent's monster by battle and sends it to the GY, inflict 400 damage to your opponent."
+			"ct": "When this card destroys an opponent's monster by battle and sends it to the GY, inflict 400 damage to your opponent.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -19442,7 +19823,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/fushi-no-tori/"
+			"yu": "https://ygoretroformat.com/rulings/fushi-no-tori/",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -19709,7 +20093,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●“Gadget Arms” targets 1 “Morphtronic” Spell or Trap Card in your GY.",
-			"ct": "FLIP: Select 1 \"Morphtronic\" Spell or Trap Card in your GY and add it to your hand."
+			"ct": "FLIP: Select 1 \"Morphtronic\" Spell or Trap Card in your GY and add it to your hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -19857,7 +20244,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2004-03-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Target 1 monster your opponent controls; return that target to the hand."
+			"ct": "FLIP: Target 1 monster your opponent controls; return that target to the hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -20341,7 +20731,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/gemini-soldier/"
+			"yu": "https://ygoretroformat.com/rulings/gemini-soldier/",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · optional"
+			]
 		}
 	},
 	{
@@ -20550,7 +20943,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2002-09-16",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY: Inflict 500 damage to your opponent, then you can Special Summon any number of \"Giant Germs\" from your Deck in Attack Position."
+			"ct": "When this card is destroyed by battle and sent to the GY: Inflict 500 damage to your opponent, then you can Special Summon any number of \"Giant Germs\" from your Deck in Attack Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -20589,7 +20985,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "① If destroyed by battle and sent to the GY:\nYou can Special Summon 1 EARTH with 1500 or less ATK from your Deck, in Attack Position.",
 			"nr": "● This effect activates in the Damage Step, so it can never be negated by \"Royal Oppression\". \nCards like \"Bottomless Trap Hole\" and \"Torrential Tribute\" can never be used in response to this Summon.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 EARTH monster with 1500 or less ATK from your Deck, in Attack Position."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 EARTH monster with 1500 or less ATK from your Deck, in Attack Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -20719,7 +21118,10 @@ window.EDCARDS=[
 			"d": "2004-03-01",
 			"np": "Ⓢ Cannot be Normal Summoned/Set. \n① Must first be Special Summoned (from your hand) by banishing 1 EARTH from your GY. \n② If this is destroyed by battle and sent to the GY: \nDestroy all Spells/Traps on the field.",
 			"nr": "● If this card was initially summoned by its Ⓢ procedure, it can later be summoned by a card effect.",
-			"ct": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 1 EARTH monster from your GY. If this card is destroyed by battle and sent to the GY: Destroy all Spells and Traps on the field."
+			"ct": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 1 EARTH monster from your GY. If this card is destroyed by battle and sent to the GY: Destroy all Spells and Traps on the field.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -21010,7 +21412,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/gladiator-beast-gaiodiaz/"
+			"yu": "https://ygoretroformat.com/rulings/gladiator-beast-gaiodiaz/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -21151,7 +21556,10 @@ window.EDCARDS=[
 			"d": "2009-02-28",
 			"np": "① If this card was Special Summoned by the effect of a \"Gladiator Beast\" monster,\nif it destroys an opponent's monster by battle and sends it to the GYL\nYou can add 1 \"Gladiator Beast\" card from your Deck to your hand.\n② At the end of the Battle Phase, if this battled: \nYou can shuffle it into the Deck; Special Summon 1 \"Gladiator Beast\" monster from your Deck (except “Gladiator Beast Samnite”).",
 			"nr": "● This card’s effect specifies “and sends it to the GY”. It triggers at the end of the Damage Step, but not if the destroyed monster wasn’t sent to the GY, or if this card is no longer face-up on the field.\n● If this card has it’s effects negated, it is still considered to be summoned by the effect of a \"Gladiator Beast\" monster.\n● If this card is flipped face-down, it is no longer considered to be summoned by the effect of a \"Gladiator Beast\" monster.\n\nThe ② effect:\n● It can't be activated unless there is a “Gladiator Beast” monster in your Deck.\n● It can activate and resolve while “Skill Drain” is applying (without being negated).\n● It can be negated by “Royal Oppression” (If it is, this card remains in the Deck (it is not destroyed)).\n● “Battling” requires this card to be involved in Damage Calculation\n(If this card's attack is negated, the ② effect can't activate).\n● If multiple “Gladiator Beast” effects are activated at the end of the Battle Phase, \nthey don’t go on the same Chain (they each activate, one after another, each on their own Chain).\n\nVs \"Rivalry of Warlords\"/\"Gozen Match\":\n● If you have a Gladiator Beast of the same Type/Attribute in your Deck, you can activate the ② effect.\nIf you do, you can Summon any Gladiator Beast of any Attribute.",
-			"ct": "If this card was Special Summoned by the effect of a \"Gladiator Beast\" monster, when this card destroys an opponent's monster by battle and sends it to the GY, you can add 1 \"Gladiator Beast\" card from your Deck to your hand. At the end of the Battle Phase, if this card attacked or was attacked, you can return it to the Deck to Special Summon 1 \"Gladiator Beast\" monster from your Deck, except \"Gladiator Beast Samnite\"."
+			"ct": "If this card was Special Summoned by the effect of a \"Gladiator Beast\" monster, when this card destroys an opponent's monster by battle and sends it to the GY, you can add 1 \"Gladiator Beast\" card from your Deck to your hand. At the end of the Battle Phase, if this card attacked or was attacked, you can return it to the Deck to Special Summon 1 \"Gladiator Beast\" monster from your Deck, except \"Gladiator Beast Samnite\".",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -21384,7 +21792,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2008-11-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts Battle Damage to your opponent, you can draw 1 card. If this card attacks, it is changed to Defense Position at the end of the Battle Phase. This card's battle position can't be changed until the end of your next turn, except with a card effect."
+			"ct": "When this card inflicts Battle Damage to your opponent, you can draw 1 card. If this card attacks, it is changed to Defense Position at the end of the Battle Phase. This card's battle position can't be changed until the end of your next turn, except with a card effect.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -21485,7 +21896,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "① If this card inflicts battle damage to your opponent: Send the top card of their Deck to the GY. \n② If sent from the field to your GY: Add 1 Zombie with 1200 or less DEF from your Deck to your hand.",
 			"nr": "● Both of these effects are mandatory.\n● If this card is used as Synchro Material for \"Brionac, Dragon of the Ice Barrier\", \nthis card's ② effect must trigger. Because of this, you don't retain Ignition Priority, \nand can't activate Brionac's effect until Goblin Zombie has finished resolving.",
-			"b": 2
+			"b": 2,
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -21538,7 +21952,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If your opponent has 5 or more cards in their hand when this card inflicts Battle Damage, but 4 or fewer cards in their hand when this card’s effect resolves, (due to another card’s effect, etc.) they will still discard 2 cards at random.",
-			"ct": "When this card inflicts Battle Damage to your opponent: Your opponent must discard 2 random cards. Your opponent must have at least 5 cards in their hand for you to activate and to resolve this effect."
+			"ct": "When this card inflicts Battle Damage to your opponent: Your opponent must discard 2 random cards. Your opponent must have at least 5 cards in their hand for you to activate and to resolve this effect.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -21599,7 +22016,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2006-02-18",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can add 1 Insect monster with 1500 or less ATK from your Deck to your hand."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can add 1 Insect monster with 1500 or less ATK from your Deck to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -21862,7 +22282,10 @@ window.EDCARDS=[
 			"er": "<em>1 Tuner + 1 or more non-Tuner monsters.</em><br/><strong>[Trigger]</strong><em> When this card destroys an opponent’s monster by battle and sends it to the Graveyard, you can Special Summon that monster to your side of the field in face-up Defense Position.</em><br/><ul><li>Non-EARTH Tuner Monsters can be used as material.<br/></li></ul>",
 			"np": "1 Tuner + 1 or more non-Tuners \n① If this card destroys a monster by battle and sends it to the GY: \nYou can Special Summon that monster to your field in Defense Position.",
 			"nr": "● This card does not require an EARTH Tuner. You can use any Tuner (This is an Erratum).\n● This card’s effect specifies “and sends it to the GY”. It triggers at the end of the Damage Step, but not if the destroyed monster wasn’t sent to the GY, or if this card is no longer face-up on the field.",
-			"b": 1
+			"b": 1,
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -22282,7 +22705,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2003-07-18",
 			"np": "① FLIP: Target 1 monster your opponent controls; return that target to the hand.",
-			"ct": "FLIP: Target 1 monster your opponent controls; return that target to the hand."
+			"ct": "FLIP: Target 1 monster your opponent controls; return that target to the hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -22342,7 +22768,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/gravekeepers-spy/"
+			"yu": "https://ygoretroformat.com/rulings/gravekeepers-spy/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -22443,7 +22872,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2007-08-15",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Change the battle positions of all face-up monsters your opponent controls."
+			"ct": "FLIP: Change the battle positions of all face-up monsters your opponent controls.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -22553,7 +22985,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/great-long-nose/"
+			"yu": "https://ygoretroformat.com/rulings/great-long-nose/",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -22590,7 +23025,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2003-10-10",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card inflicts battle damage to your opponent: Declare 1 card name; look at your opponent's hand, and if you do, discard all cards with that name in their hand."
+			"ct": "If this card inflicts battle damage to your opponent: Declare 1 card name; look at your opponent's hand, and if you do, discard all cards with that name in their hand.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -22725,7 +23163,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If there is only 1 face-down Spell or Trap Card on the field when the effect of “Greenkappa” is activated, the effect disappears.\n●You can chain to the effect of “Greenkappa”, even with the targeted Spell or Trap Cards. If only 1 of the 2 cards is chained, “Greenkappa” will still resolve and destroy the other. If “Greenkappa” is destroyed in a chain to its effect (such as with “Torrential Tribute”) its effect still resolves.\n●Since “Greenkappa” targets, you can use “Fake Trap” to save your Trap Card(s) that were targeted by “Greenkappa”.",
-			"ct": "FLIP: Target 2 Set Spell/Trap Cards on the field; destroy those targets."
+			"ct": "FLIP: Target 2 Set Spell/Trap Cards on the field; destroy those targets.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -22862,7 +23303,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If your “Guard Dog’s” Flip Effect resolves, and then later “Cyber Jar” is flipped face-up, your opponent won't be able to Special Summon any of the monsters they pick up, and any monsters that would normally be Special Summoned will be destroyed instead.",
-			"ct": "FLIP: Your opponent can't Special Summon for the rest of this turn."
+			"ct": "FLIP: Your opponent can't Special Summon for the rest of this turn.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -22890,7 +23334,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "① If this card destroys a monster by battle and sends it to the GY: Gain LP equal to that monster's original ATK (even if it is no longer in the GY).",
 			"nr": "●The controller (not the owner) of Guardian Angel Joan increases his/her Life Points.\n●When Guardian Angel Joan is destroyed while battling a monster with equal ATK (such as another Guardian Angel Joan), her effect is NOT activated because Guardian Angel Joan has been removed from the field.\n●When Guardian Angel Joan attacks Cyber Jar, Guardian Angel Joan's effect is not activated because she is destroyed before Cyber Jar is sent to the GY.",
-			"ct": "When this card destroys a monster by battle and sends it to the GY: Gain LP equal to the original ATK of that destroyed monster in the GY."
+			"ct": "When this card destroys a monster by battle and sends it to the GY: Gain LP equal to the original ATK of that destroyed monster in the GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -22941,7 +23388,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/guardian-baou/"
+			"yu": "https://ygoretroformat.com/rulings/guardian-baou/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -23289,7 +23739,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The effect to return “Gundari” and the Synchro Monster activates at the start of the Damage Step.\n●If “Gundari” battles a Synchro Monster while “G.B. Hunter” is on the field, “Gundari” is returned to the hand and the Synchro Monster stays on the field.\n●If “Ally of Justice Catastor” battles “Gundari” both of their effects activate and form a Chain. If “Ally of Justice Catastor” attacks “Gundari,” both monsters are returned to the hand or Extra Deck. If “Gundari” attacks “Ally of Justice Catastor,” then “Gundari” is destroyed and “Ally of Justice Catastor” returns to the Extra Deck.",
-			"ct": "This card Cannot be Special Summoned. This card returns to its owner's hand during the End Phase of the turn it is Normal Summoned or flipped face-up. If this card battles a Synchro Monster, return both monsters to their owners' hands at the start of the Damage Step (without damage calculation)."
+			"ct": "This card Cannot be Special Summoned. This card returns to its owner's hand during the End Phase of the turn it is Normal Summoned or flipped face-up. If this card battles a Synchro Monster, return both monsters to their owners' hands at the start of the Damage Step (without damage calculation).",
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · mandatory · not if either monster is face-down (Set monsters are only flipped face-up in substep 2)\nAlso, Gundari's effect does not trigger at all unless the other monster is a Synchro Monster."
+			]
 		}
 	},
 	{
@@ -23375,7 +23828,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2004-10-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: You can return up to 3 monsters on the field to the owner's hand."
+			"ct": "FLIP: You can return up to 3 monsters on the field to the owner's hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -23439,7 +23895,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2006-02-18",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by sending 3 face-up Continuous Spell Cards you control to the GY, and Cannot be Special Summoned by other ways. If this card destroys an opponent's monster by battle and sends it to the GY: Inflict 1000 damage to your opponent. While this card is in face-up Defense Position, monsters your opponent controls can't target monsters for attacks, except this one."
+			"ct": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by sending 3 face-up Continuous Spell Cards you control to the GY, and Cannot be Special Summoned by other ways. If this card destroys an opponent's monster by battle and sends it to the GY: Inflict 1000 damage to your opponent. While this card is in face-up Defense Position, monsters your opponent controls can't target monsters for attacks, except this one.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -23502,7 +23961,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Handcuffs Dragon’s effect does not target when it is activated. However, while equipped to a monster it targets the equipped monster.\n●If Handcuffs Dragon becomes equipped to a monster with its effect, Tailor of the Fickle can't be used to equip it to another monster.",
-			"ct": "When this card is destroyed by battle with an attacking monster your opponent controls and is sent to the GY, you can equip this card to that monster. The equipped monster loses 1800 ATK. When it is destroyed and this card is sent to the GY, you can Special Summon this card."
+			"ct": "When this card is destroyed by battle with an attacking monster your opponent controls and is sent to the GY, you can equip this card to that monster. The equipped monster loses 1800 ATK. When it is destroyed and this card is sent to the GY, you can Special Summon this card.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -23513,7 +23975,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-03-08",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Select 1 monster on the field and return it to its owner's hand."
+			"ct": "FLIP: Select 1 monster on the field and return it to its owner's hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -23754,7 +24219,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2007-02-28",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can target 1 Counter Trap in your GY; add it to your hand."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can target 1 Counter Trap in your GY; add it to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -24372,7 +24840,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If your opponent chains “Enemy Controller” to the activation of the Flip Effect of a “Charmer”, and takes control of the “Charmer”, the Flip Effect disappears.\n●If you take control of the opponent’s monster with a “Charmer” and the opponent takes control back with “Change of Heart”, control still reverts to you after the effect of “Change of Heart” expires (even though it wasn’t your monster originally).\n●If your opponent takes control of your monster with “Snatch Steal”, and you activate the Flip Effect of a “Charmer” to take it back, you keep control while the “Charmer” is face-up on the field.\n●If “Book of Moon” is chained to the Flip Effect of a “Charmer” to flip the target monster face-down, the effect of the “Charmer” disappears.\n●If a “Charmer” is removed from play with “Interdimensional Matter Transporter”, its effect is not re-applied when it’s back on the field.\n●If “DNA Transplant” changes a monster’s Attribute so that it can be taken by a “Charmer”, and then “DNA Transplant” is destroyed so that the monster’s Attribute no longer corresponds to the effect of the “Charmer”, the controller of the “Charmer” loses control of the monster.\n●If the turn player controls a “Charmer” and a monster controlled by its effect, and activates “Assault on GHQ” and targets the controlled monster, and the opponent chains an effect to destroy the “Charmer”, the controlled monster returns to the opponent’s control, but is still destroyed by the effect of “Assault on GHQ”.",
-			"ct": "FLIP: Target 1 face-up FIRE monster your opponent controls; take control of that target while this card is face-up on the field."
+			"ct": "FLIP: Target 1 face-up FIRE monster your opponent controls; take control of that target while this card is face-up on the field.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -24409,7 +24880,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/hino-kagu-tsuchi/"
+			"yu": "https://ygoretroformat.com/rulings/hino-kagu-tsuchi/",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -24442,7 +24916,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-09-16",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Your opponent draws 3 cards. Both players look at the cards. If there are any Spell Cards among them, discard all those Spell Card(s) to the GY."
+			"ct": "FLIP: Your opponent draws 3 cards. Both players look at the cards. If there are any Spell Cards among them, discard all those Spell Card(s) to the GY.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -24546,7 +25023,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If Horseytail is declared with Prohibition after the Horsetail Token is Special Summoned, the discard effect is applied when Horseytail Token is destroyed.\n●If a Horseytail Token is Special Summoned onto your side of the field by the effect of your opponent's Horseytail, when it is destroyed by battle with a Plant-Type monster and you send a card from your hand to the GY, if you send Elephant Statue of Disaster to the GY, its effect does not activate.\n●Sending 1 card from your hand to the GY when Horseytail Token is destroyed by battle with a Plant-Type monster does not start a Chain.\n●If Remove Brainwashing or Owner's Seal is activated, control of the Horseytail Token is shifted to the player that activated the effect of Horseytail.",
-			"ct": "When this card is destroyed by battle and sent to the GY, Special Summon 1 \"Horseytail Token\" (Plant/WIND/Level 1/ATK 0/DEF 0) to your opponent's side of the field in Defense Position. When this Token is destroyed by battle with a Plant monster, its controller sends 1 card from their hand to the GY."
+			"ct": "When this card is destroyed by battle and sent to the GY, Special Summon 1 \"Horseytail Token\" (Plant/WIND/Level 1/ATK 0/DEF 0) to your opponent's side of the field in Defense Position. When this Token is destroyed by battle with a Plant monster, its controller sends 1 card from their hand to the GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -24635,7 +25115,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2004-10-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 Insect monster with 1500 or less ATK from your Deck."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 Insect monster with 1500 or less ATK from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -24782,7 +25265,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "① If this card destroys an opponent's monster by battle and sends it to the GY: You can Special Summon 1 'Hydrogeddon' from your Deck.",
 			"nr": "● This card’s effect specifies “and sends it to the GY”. It triggers at the end of the Damage Step, but not if the destroyed monster wasn’t sent to the GY, or if this card is no longer face-up on the field.",
-			"ct": "When this card destroys an opponent's monster by battle and sends it to the GY: You can Special Summon 1 \"Hydrogeddon\" from your Deck."
+			"ct": "When this card destroys an opponent's monster by battle and sends it to the GY: You can Special Summon 1 \"Hydrogeddon\" from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -24796,7 +25282,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-f-h",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Because the effect of “Hyena” activates in the GY, the owner of “Hyena” gets the effect. So if your opponent controls your “Hyena” and it is destroyed, you get the effect.\n●You can Special Summon more than 1 “Hyena” using this effect.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon any number of \"Hyenas\" from your Deck."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon any number of \"Hyenas\" from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -25398,7 +25887,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2004-11-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card destroys your opponent's monster and sends it to the GY as a result of battle, you can select 1 face-up monster on your opponent's side of the field and flip it into face-down Defense Position."
+			"ct": "When this card destroys your opponent's monster and sends it to the GY as a result of battle, you can select 1 face-up monster on your opponent's side of the field and flip it into face-down Defense Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -25440,7 +25932,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-i-k",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●When Inferno battles with another monster with equal ATK, Inferno's effect is not activated because it must destroy the other monster and send it to the GY, and at that time, Inferno is no longer on the field to activate its effect.\n●If Inferno attacks a face-down Cyber Jar, Inferno is destroyed by the effect of Cyber Jar and Inferno's effect is not activated.",
-			"ct": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 1 FIRE monster from your GY. If this card destroys an opponent's monster by battle and sends it to the GY: Inflict 1500 damage to your opponent."
+			"ct": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 1 FIRE monster from your GY. If this card destroys an opponent's monster by battle and sends it to the GY: Inflict 1500 damage to your opponent.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -25605,7 +26100,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-i-k",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●While Insect Princess is on your side of the field, if you attack your opponent's face-down Insect-Type monster, it is changed to Attack Position after being flipped face-up (before damage calculation).\n●While Insect Princess is on your side of the field, your opponent can change the Battle Position of his Insect-Type monsters once during his turn, but the Battle Position is immediately changed back to Attack Position.\n●When you have Insect Princess and a Defense Position Crass Clown on your side of the field, and DNA Surgery is making Crass Clown an Insect-Type, and your opponent takes control of Crass Clown with Change of Heart, Crass Clown is changed to Attack Position because of Insect Princess' effect and its effect activates.\n●Insect Princess gains 500 ATK if she destroys an Insect-Type Monster Token.",
-			"ct": "All Insect monsters your opponent controls are changed to Attack Position. If this card destroys an Insect monster by battle: This card gains 500 ATK."
+			"ct": "All Insect monsters your opponent controls are changed to Attack Position. If this card destroys an Insect monster by battle: This card gains 500 ATK.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -25807,7 +26305,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-09-16",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Select 1 monster on your opponent's side of the field and switch control of it with this card. This effect can't be activated during the Battle Phase."
+			"ct": "FLIP: Select 1 monster on your opponent's side of the field and switch control of it with this card. This effect can't be activated during the Battle Phase.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -25882,7 +26383,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2003-12-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Add 1 Equip Spell from your Deck to your hand."
+			"ct": "FLIP: Add 1 Equip Spell from your Deck to your hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -25924,7 +26428,10 @@ window.EDCARDS=[
 			"ct": "(1) You can remove from play all \"Iron Chain\" monsters from your Graveyard to have this card gain 200 ATK for each card removed, until the End Phase. (2) When this card inflicts Battle Damage to your opponent, send the top 3 cards of your opponent's Deck to the Graveyard.",
 			"pg": "individual-rulings-i-k",
 			"np": "① You can banish all \"Iron Chain\" monster from your GY, aind if you do, this card gains 200 ATK for each card banished this way, until the End Phase.\n② If this card inflicts Battle Damage to your opponent: Send the top 3 cards of their Deck to the GY.",
-			"nr": "● Banishing monsters is part of the effect, not a cost. It happens when the ① resolves.\n● If there are no \"Iron Chain\" monsters in your GY, you cannot activate the ①.\n●The ② is mandatory."
+			"nr": "● Banishing monsters is part of the effect, not a cost. It happens when the ① resolves.\n● If there are no \"Iron Chain\" monsters in your GY, you cannot activate the ①.\n●The ② is mandatory.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -25938,7 +26445,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-i-k",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Iron Chain Repairman's second effect targets 1 Level 4 or lower Iron Chain monster in your GY.\n●If Iron Chain Repairman attacks and its attack is negated, it can't activate its second effect in Main Phase 2.",
-			"ct": "When this card destroys a monster by battle and sends it to the GY, inflict 300 damage to your opponent. Once per turn, you can Special Summon 1 Level 4 or lower \"Iron Chain\" monster from your GY, except \"Iron Chain Repairman\". This card can't attack the turn you activate this effect."
+			"ct": "When this card destroys a monster by battle and sends it to the GY, inflict 300 damage to your opponent. Once per turn, you can Special Summon 1 Level 4 or lower \"Iron Chain\" monster from your GY, except \"Iron Chain Repairman\". This card can't attack the turn you activate this effect.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -25952,7 +26462,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-i-k",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Iron Chain Snake's first effect targets 1 face-up monster your opponent controls.\n●The player that controlled the equipped monster when it was destroyed sends cards from the top of their Deck to the GY.\n●If Iron Chain Snake is equipped to a monster with another card's effect, the equipped monster does not lose ATK and DEF. However, when the equipped monster is destroyed by battle and sent to the GY, the effect of Iron Chain Snake activates.\n●When the equipped monster is destroyed by battle and sent to the GY, if its controller has fewer cards in their Deck than the Level of the destroyed monster, every card left in their Deck is sent to the GY.",
-			"ct": "During your Main Phase, you can equip this card to 1 face-up monster your opponent controls. That monster loses 800 ATK and DEF. When it is destroyed by battle and sent to the GY, its controller sends cards equal to its Level from the top of their Deck to the GY."
+			"ct": "During your Main Phase, you can equip this card to 1 face-up monster your opponent controls. That monster loses 800 ATK and DEF. When it is destroyed by battle and sent to the GY, its controller sends cards equal to its Level from the top of their Deck to the GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -26136,7 +26649,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-i-k",
 			"er": "<strong>[Continuous]</strong><em> While this card is in Attack Position, face-up Machine-Type monsters you control with 1200 or less ATK cannot be destroyed by the effects of Trap Cards. </em><strong>[Trigger]</strong><em> When this face-up card is destroyed by battle and sent to the Graveyard, you can add 1 Level 4 LIGHT Machine-Type monster from your Deck to your hand.</em><br/><ul><li>This card must be face-up before being selected as an attack target for [Trigger] to meet its activation condition.</li><li>[Trigger] cannot activate if this face-down card is attacked, destroyed by battle and sent to the Graveyard [<a href=\"https://www.pojo.biz/board/showpost.php?p=17414058&amp;postcount=14\" rel=\"noopener\" target=\"_blank\">REF</a>].<br/></li></ul>",
 			"np": "① While this card is in Attack Position, Machines you control with 1200 or less ATK can't be destroyed by Trap effects. \n② If this card is destroyed by battle and sent to the GY, and was face-up at attack declaration: \nYou can add 1 Level 4 LIGHT Machine from your Deck to your hand.",
-			"nr": "● If this Set card was destroyed by battle, you can't activate the ② effect. It must be face-up when targeted for the attack. This ruling also applies to “Cyber Phoenix”."
+			"nr": "● If this Set card was destroyed by battle, you can't activate the ② effect. It must be face-up when targeted for the attack. This ruling also applies to “Cyber Phoenix”.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -26320,7 +26836,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-09-16",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: After this card is flipped, Tribute it during your Standby Phase to destroy all monsters you control and inflict damage equal to half of the total ATK of the destroyed cards (excluding this monster) to your opponent."
+			"ct": "FLIP: After this card is flipped, Tribute it during your Standby Phase to destroy all monsters you control and inflict damage equal to half of the total ATK of the destroyed cards (excluding this monster) to your opponent.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -26420,7 +26939,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-i-k",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●When Jowls of Dark Demise is flipped and its effect activates during your opponent's turn, it ends at the end of your opponent's turn. You take control of a monster, but can’t attack with it because it isn’t your turn.\n●You can take control of a face-down monster with Jowls of Dark Demise.\n●You can Tribute a monster you took control of with Jowls of Dark Demise. .\n●If you take control of a Union Monster with Jowls of Dark Demise, and equip it to your monster, control of the Union Monster Card does not return to your opponent at the end of the turn because it is an Equip Spell Card.",
-			"ct": "FLIP: Take control of 1 monster on your opponent's side of the field until the end of the turn that this card's effect is activated. When the controlled monster attacks, it can attack your opponent's LP directly."
+			"ct": "FLIP: Take control of 1 monster on your opponent's side of the field until the end of the turn that this card's effect is activated. When the controlled monster attacks, it can attack your opponent's LP directly.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -26649,7 +27171,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-i-k",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The Level of the destroyed monster is the original Level.\n●You can use Barrel Behind the Door against KA-2 Des Scissors' effect.",
-			"ct": "When this card destroys a monster and sends it to the GY as a result of battle, inflict damage to your opponent's LP equal to the Level of the destroyed monster x 500 points."
+			"ct": "When this card destroys a monster and sends it to the GY as a result of battle, inflict damage to your opponent's LP equal to the Level of the destroyed monster x 500 points.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -26803,7 +27328,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-i-k",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If you attack “Kangaroo Champ” with “Berserk Gorilla” while “Final Attack Orders” is on the field, “Berserk Gorilla” is changed to Defense Position due to “Kangaroo Champ”, and is destroyed by its own effect before it can be changed to Attack Position again.\n●If “Kangaroo Champ” attacks a Flip Effect Monster, “Kangaroo Champ” is Step 1 of the chain and the Flip Effect Monster is Step 2.\n●If your opponent’s monster is destroyed during damage calculation then you can't apply the effect of “Kangaroo Champ”.\n●The effect of “Kangaroo Champ” can be chained to. After damage calculation, it starts a new chain.",
-			"ct": "A monster that battles with this card is changed to Defense Position after damage calculation."
+			"ct": "A monster that battles with this card is changed to Defense Position after damage calculation.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory"
+			]
 		}
 	},
 	{
@@ -27128,7 +27656,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/kinka-byo/"
+			"yu": "https://ygoretroformat.com/rulings/kinka-byo/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -27214,7 +27745,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2009-09-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY, you can add 1 \"Iron Core of Koa'ki Meiru\" or 1 Level 4 or lower \"Koa'ki Meiru\" monster from your Deck to your hand."
+			"ct": "When this card is destroyed by battle and sent to the GY, you can add 1 \"Iron Core of Koa'ki Meiru\" or 1 Level 4 or lower \"Koa'ki Meiru\" monster from your Deck to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -27228,7 +27762,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-i-k",
 			"np": "① If this card destroys an opponent's monster by battle: You can target 1 \"Koa'ki Meiru\" card in your GY; return it to your hand.\nⓂ During your End Phase, destroy this card unless you reveal 1 Beast-Warrior in your hand, \nor unless you send 1 \"Iron Core of Koa'ki Meiru\" from your hand to the GY.",
 			"nr": "● This effect does not specify “and sends it to the GY”. It triggers at the end of the Damage Step, even if destroyed after Damage Calculation (either by battle or by effect), as long as it destroyed a monster by battle. \n● The Ⓜ in this card's text is a maintenance cost. It is not an effect, does not activate, and can't be negated.",
-			"ct": "During each of your End Phases, destroy this card unless you send 1 \"Iron Core of Koa'ki Meiru\" from your hand to the GY or reveal 1 Beast-Warrior monster in your hand. If this card destroys an opponent's monster by battle, you can add 1 \"Koa'ki Meiru\" card from your GY to your hand."
+			"ct": "During each of your End Phases, destroy this card unless you send 1 \"Iron Core of Koa'ki Meiru\" from your hand to the GY or reveal 1 Beast-Warrior monster in your hand. If this card destroys an opponent's monster by battle, you can add 1 \"Koa'ki Meiru\" card from your GY to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -27659,7 +28196,10 @@ window.EDCARDS=[
 			"r": "<ul><li>The (1) optional Trigger Effect activates in Substep 5 - After Damage Calculation.<ul><li>This effect targets up to 2 Monsters in your opponent's Graveyard.</li><li>This effect cannot activate while \"Necrovalley\" is active.</li></ul></li><li>The (2) Continuous Effect does not activate.<ul><li>Your opponent cannot activate cards / effects that remove cards in the Graveyard(s) from play, whether as cost or as part of their effect.</li><li>Your opponent cannot Summon monsters like \"Chaos Sorcerer\".</li></ul></li></ul>",
 			"ct": "(1) When this card inflicts Battle Damage to your opponent, you can remove from play up to 2 Monster Cards from their Graveyard. (2) Your opponent cannot remove from play cards from either player’s Graveyard.",
 			"pg": "individual-rulings-i-k",
-			"np": "① If this card inflicts Battle Damage: \nYou can target up to 2 Monsters in their GY; Banish those targets.\n② Your opponent can't banish cards from either GY."
+			"np": "① If this card inflicts Battle Damage: \nYou can target up to 2 Monsters in their GY; Banish those targets.\n② Your opponent can't banish cards from either GY.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -27723,7 +28263,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If you have fewer than 3 cards in your Deck when this card is flipped face-up its Flip Effect does not activate.\n●Removing 3 cards from the top of your Deck is part of the resolution of this card’s Flip Effect, not part of the cost. So if its Flip Summon is negated by Solemn Judgment you don't remove any cards from the top of your Deck.",
-			"ct": "FLIP: Banish the top 3 cards of your Deck; inflict 800 damage to your opponent."
+			"ct": "FLIP: Banish the top 3 cards of your Deck; inflict 800 damage to your opponent.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -28000,7 +28543,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If your Legacy Hunter attacks your monster (controlled by your opponent) on your opponent's side of the field, Legacy Hunter's effect still activates and your opponent returns a card to the Deck.\n●If Legacy Hunter attacks a face-down Man-Eater Bug or Cyber Jar, Legacy Hunter's effect is not applied because Legacy Hunter's effect activates when the monster he destroyed is sent to the GY, and Legacy Hunter will no longer be on the field in these instances.\n●The monster that Legacy Hunter attacks must be face-down at the start of the Damage Step for Legacy Hunter's effect to activate. So if Legacy Hunter attacks a face-down Defense Position monster and your opponent activates Ceasefire to flip the monster face-up, Legacy Hunter’s effect is NOT applied. Also, if Legacy Hunter attacks a face-up monster and Book of Moon flips it face-down, Legacy Hunter's effect DOES apply.",
-			"ct": "When this card attacks a face-down Defense Position monster and destroys it and sends it to the GY as a result of battle, your opponent returns 1 random card from their hand to their Deck. Their Deck is then shuffled."
+			"ct": "When this card attacks a face-down Defense Position monster and destroys it and sends it to the GY as a result of battle, your opponent returns 1 random card from their hand to their Deck. Their Deck is then shuffled.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -28947,7 +29493,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "① If this card destroys an opponent's monster by battle: Activate 1 of these effects;\n● Once per turn, this card can attack again in a row.\n● Target 1 Set card on the field; destroy that target.\n● Special Summon 1 \"Multi Token\" (Machine/LIGHT/Lv4/ATK 1200/DEF 1200).",
 			"nr": "● This effect does not specify “and sends it to the GY”. It triggers at the end of the Damage Step, even if destroyed after Damage Calculation (either by battle or by effect), as long as it destroyed a monster by battle.",
-			"ct": "If this card destroys an opponent's monster by battle, select and activate 1 of these effects:\n● You can attack once again in a row. ● Select and destroy 1 Set card on the field. ● Special Summon 1 \"Multi Token\" (Machine/LIGHT/Level 4/ATK 1200/DEF 1200)."
+			"ct": "If this card destroys an opponent's monster by battle, select and activate 1 of these effects:\n● You can attack once again in a row. ● Select and destroy 1 Set card on the field. ● Special Summon 1 \"Multi Token\" (Machine/LIGHT/Level 4/ATK 1200/DEF 1200).",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -28986,7 +29535,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●No card called Lord Poison can be Special Summoned by Lord Poison's effect; either the one that was destroyed and sent to the GY as a result of battle, or another copy of Lord Poison that was already in the GY.",
-			"ct": "If this card is destroyed by battle and sent to the GY: Target 1 Plant monster in your GY, except \"Lord Poison\"; Special Summon that target."
+			"ct": "If this card is destroyed by battle and sent to the GY: Target 1 Plant monster in your GY, except \"Lord Poison\"; Special Summon that target.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -29054,7 +29606,10 @@ window.EDCARDS=[
 			"d": "2007-08-15",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "These rulings apply to all Gemini Monsters: https://edisonformat.net/rules/compendium/gemini-monsters\n● This card’s effect specifies “and sends it to the GY”. It triggers at the end of the Damage Step, but not if the destroyed monster wasn’t sent to the GY, or if this card is no longer face-up on the field.",
-			"ct": "This card is treated as a Normal Monster while face-up on the field or in the GY. While this card is face-up on the field, you can Normal Summon it to have it be treated as an Effect Monster with this effect:\n● When this card destroys an opponent's monster by battle and sends it to the GY, draw 1 card."
+			"ct": "This card is treated as a Normal Monster while face-up on the field or in the GY. While this card is face-up on the field, you can Normal Summon it to have it be treated as an Effect Monster with this effect:\n● When this card destroys an opponent's monster by battle and sends it to the GY, draw 1 card.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -29148,7 +29703,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This is a Trigger Effect that activates when Battle Damage is inflicted.\n●This effect activates even if you have no Normal Monsters in your GY when this card inflicts Battle Damage, although the effect will do no damage.",
-			"ct": "This card can only be Ritual Summoned with the Ritual Spell Card, \"Synthesis Spell\". When this card inflicts Battle Damage to your opponent, inflict 200 damage to your opponent for each Normal Monster in your GY."
+			"ct": "This card can only be Ritual Summoned with the Ritual Spell Card, \"Synthesis Spell\". When this card inflicts Battle Damage to your opponent, inflict 200 damage to your opponent for each Normal Monster in your GY.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -29236,7 +29794,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/machina-defender/"
+			"yu": "https://ygoretroformat.com/rulings/machina-defender/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -29280,7 +29841,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/machina-fortress/"
+			"yu": "https://ygoretroformat.com/rulings/machina-fortress/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -29832,7 +30396,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "FLIP: Excavate cards from the top of your Deck until you excavate a Spell/Trap Card, then add that card to your hand, also send the remaining cards to the GY.",
 			"nr": "●If you pick up your entire Deck and there were no Spell/Trap Cards, the rest of the cards are shuffled back into the Deck.\nIf \"Thunder King Rai-Oh\" is applying, all the revealed cards, including the Spell/Trap, are sent to the GY.",
-			"ct": "FLIP: Excavate cards from the top of your Deck until you excavate a Spell/Trap, then add that card to your hand, also send the remaining cards to the GY."
+			"ct": "FLIP: Excavate cards from the top of your Deck until you excavate a Spell/Trap, then add that card to your hand, also send the remaining cards to the GY.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -29846,7 +30413,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "FLIP: Place 1 Spell Counter on each face-up card on the field that you can place a Spell Counter on.",
 			"nr": "●\"Each face-up card\" includes your opponent's cards.",
-			"ct": "FLIP: Place 1 Spell Counter on each face-up card on the field that you can place a Spell Counter on."
+			"ct": "FLIP: Place 1 Spell Counter on each face-up card on the field that you can place a Spell Counter on.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -29968,7 +30538,10 @@ window.EDCARDS=[
 			"t": "Tuner Monster",
 			"d": "2008-08-05",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card inflicts battle damage to your opponent: It gains 200 ATK."
+			"ct": "If this card inflicts battle damage to your opponent: It gains 200 ATK.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -30001,7 +30574,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2008-01-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Destroy all face-up Machine monsters on the field."
+			"ct": "FLIP: Destroy all face-up Machine monsters on the field.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -30060,7 +30636,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2008-08-09",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "Each time this card destroys an opponent's monster by battle, place 1 Spell Counter on it. This card gains 200 ATK for each Spell Counter on it."
+			"ct": "Each time this card destroys an opponent's monster by battle, place 1 Spell Counter on it. This card gains 200 ATK for each Spell Counter on it.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -30371,7 +30950,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If Man-Eater Bug is the only monster on the field when it is flipped, it destroys itself.",
-			"ct": "FLIP: Target 1 monster on the field; destroy it."
+			"ct": "FLIP: Target 1 monster on the field; destroy it.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -30563,7 +31145,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/marshmallon/"
+			"yu": "https://ygoretroformat.com/rulings/marshmallon/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -30613,7 +31198,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-06-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Target 1 Trap in your GY; add that target to your hand."
+			"ct": "FLIP: Target 1 Trap in your GY; add that target to your hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -30702,7 +31290,10 @@ window.EDCARDS=[
 			"d": "2007-01-02",
 			"np": "① If this card destroys an opponent's monster by battle: Your opponent takes 2000 damage.",
 			"nr": "● This effect does not specify “and sends it to the GY”. It triggers at the end of the Damage Step, even if destroyed after Damage Calculation (either by battle or by effect), as long as it destroyed a monster by battle.",
-			"ct": "If this card destroys an opponent's monster by battle, inflict 2000 damage to your opponent."
+			"ct": "If this card destroys an opponent's monster by battle, inflict 2000 damage to your opponent.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -30714,7 +31305,10 @@ window.EDCARDS=[
 			"d": "2004-10-01",
 			"np": "① If destroyed by battle and sent to the GY:\nYou can Special Summon 1 Dragon with 1500 or less ATK from your Deck.",
 			"nr": "● This effect activates in the Damage Step, so it can never be negated by \"Royal Oppression\". \nCards like \"Bottomless Trap Hole\" and \"Torrential Tribute\" can never be used in response to this Summon.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 Dragon monster with 1500 or less ATK from your Deck."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 Dragon monster with 1500 or less ATK from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -30728,7 +31322,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The effect of Masked Sorcerer includes Battle Damage caused when it is attacked in Defense Position by a monster with ATK lower than Masked Sorcerer’s DEF.",
-			"ct": "When this card inflicts Battle Damage to your opponent's LP, draw 1 card from your Deck."
+			"ct": "When this card inflicts Battle Damage to your opponent's LP, draw 1 card from your Deck.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -30877,7 +31474,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The effect to change the Level and halve the ATK/DEF of this card is a Trigger Effect that activates at the end of the Damage Step.\n●If “Max Warrior” has its Level and ATK/DEF changed by its own effect and your next Standby Phase is skipped, the Level and ATK/DEF of “Max Warrior” will return to normal at the start of Main Phase 1.\n●If you use the effect of “Assault Armor” to let “Max Warrior” attack twice and destroy two monsters, its Level will be 2 and its original ATK/DEF will be ¼ of their printed value.\n●You choose when during your Standby Phase to return “Max Warrior’s” Level and original ATK/DEF to normal. It does not start a chain.\n●The halved ATK/DEF is considered the original ATK/DEF while “Max Warrior’s” effect is being applied.",
-			"ct": "If this card attacks an opponent's monster, this card gains 400 ATK during the Damage Step only. If this card destroys an opponent's monster by battle, until your next Standby Phase: this card becomes Level 2 and its original ATK and DEF are halved."
+			"ct": "If this card attacks an opponent's monster, this card gains 400 ATK during the Damage Step only. If this card destroys an opponent's monster by battle, until your next Standby Phase: this card becomes Level 2 and its original ATK and DEF are halved.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -30916,7 +31516,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Mecha Bunny's effect targets 1 card on the field. If an effect is chained that removes the selected card from the field, Mecha Bunny's effect disappears.",
-			"ct": "When this card is flipped face-up, select 1 card on the field and inflict 500 damage to its controller. When this card is destroyed by battle and sent to the GY, you can Special Summon 1 \"Mecha Bunny\" from your Deck in face-down Defense Position."
+			"ct": "When this card is flipped face-up, select 1 card on the field and inflict 500 damage to its controller. When this card is destroyed by battle and sent to the GY, you can Special Summon 1 \"Mecha Bunny\" from your Deck in face-down Defense Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -30930,7 +31533,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If “Mecha-Dog Marron” is destroyed in the middle of a chain, its effect starts a new chain when the current chain has finished resolving.\n●You can use “Barrel Behind the Door” against either effect of “Mecha-Dog Marron”.",
-			"ct": "When this card is destroyed by battle and sent to the GY, inflict 1000 damage to both players. When this card on the field is destroyed and sent to the GY except by battle, inflict 1000 damage to your opponent."
+			"ct": "When this card is destroyed by battle and sent to the GY, inflict 1000 damage to both players. When this card on the field is destroyed and sent to the GY except by battle, inflict 1000 damage to your opponent.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -31013,7 +31619,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2003-12-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card attacks a Defense Position monster, inflict piercing battle damage. If this card inflicts battle damage to your opponent: Make your opponent discard 1 random card."
+			"ct": "If this card attacks a Defense Position monster, inflict piercing battle damage. If this card inflicts battle damage to your opponent: Make your opponent discard 1 random card.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -31512,7 +32121,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The effect of “Millennium Scorpion” is a Trigger Effect. Each time it destroys a monster on your opponent’s side of the field and sends it to the GY as a result of battle, it activates. This effect can be chained to. You can activate “Divine Wrath” against it.\n●If “Millennium Scorpion” attacks and destroys a Monster Token, the effect of “Millennium Scorpion” does not activate because a Monster Token isn’t sent to the GY.\n●If “Millennium Scorpion” has an ATK boost from its effect, but is removed from play with “Interdimensional Matter Transporter”, or flipped face-down, the effect is reset and its ATK returns to normal.",
-			"ct": "Each time this card destroys 1 monster on your opponent's side of the field by battle and sends it to the GY, this card gains 500 ATK."
+			"ct": "Each time this card destroys 1 monster on your opponent's side of the field by battle and sends it to the GY, this card gains 500 ATK.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -31702,7 +32314,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The effect of “Mine Golem” is a Trigger Effect that activates when “Mine Golem” is sent to the GY after having been destroyed as a result of battle. It can be chained to.",
-			"ct": "When this card is destroyed by battle and sent to the GY, inflict 500 damage to your opponent."
+			"ct": "When this card is destroyed by battle and sent to the GY, inflict 500 damage to your opponent.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -31800,7 +32415,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If Miracle Flipper is destroyed by a Spell or Trap Card while face-down, its effect to destroy 1 monster activates. This effect targets the monster to be destroyed.\n●If you have a Miracle Flipper face-up on your side of the field, you can't Special Summon another copy of Miracle Flipper with Monster Reborn or The Shallow Grave.\n●If Miracle Flipper is removed from play when it is destroyed in battle, its effect will still activate and it will be Special Summoned onto the opponent's side of the field.",
-			"ct": "If you control a \"Miracle Flipper\", you can't Summon this card. Your opponent can't select another face-up monster as an attack target. If this card is destroyed by battle, Special Summon it to your opponent's side of the field at the end of the Battle Phase. If this card is destroyed by the effect of a Spell or Trap Card, destroy 1 monster your opponent controls."
+			"ct": "If you control a \"Miracle Flipper\", you can't Summon this card. Your opponent can't select another face-up monster as an attack target. If this card is destroyed by battle, Special Summon it to your opponent's side of the field at the end of the Battle Phase. If this card is destroyed by the effect of a Spell or Trap Card, destroy 1 monster your opponent controls.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -32262,7 +32880,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2009-03-10",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY, you can add 1 Level 4 Beast monster from your GY to your hand."
+			"ct": "When this card is destroyed by battle and sent to the GY, you can add 1 Level 4 Beast monster from your GY to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -32549,7 +33170,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/morphing-jar-2/"
+			"yu": "https://ygoretroformat.com/rulings/morphing-jar-2/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -32564,7 +33188,10 @@ window.EDCARDS=[
 			"np": "① FLIP: Each player discards their hand, then draws 5 cards.",
 			"nr": "● Discarding happens before drawing, which can cause cards like \"Jinzo - Returner\" to miss their timing.\nYou can read more about Timing here:\nhttps://edisonformat.net/rules/compendium/missing-the-timing",
 			"b": 1,
-			"ct": "FLIP: Both players discard as many cards as possible from their hands, then each player draws 5 cards."
+			"ct": "FLIP: Both players discard as many cards as possible from their hands, then each player draws 5 cards.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -32645,7 +33272,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●While Skill Drain is active, the Attack Position and Defense Position effects of Morphtronic Cameran can't be activated, because the While in Attack Position and While in Defense Position effects are negated. If Morphtronic Cameran is destroyed by battle while in Attack Position, its effect won't activate because it was destroyed by battle while its While in Attack Position effect was being negated.",
-			"ct": "● While in Attack Position: When this card is destroyed by battle, you can Special Summon 1 Level 4 or lower \"Morphtronic\" monster from your hand or GY, except \"Morphtronic Cameran\". ● While in Defense Position: \"Morphtronic\" monsters on the field can't be targeted by effects."
+			"ct": "● While in Attack Position: When this card is destroyed by battle, you can Special Summon 1 Level 4 or lower \"Morphtronic\" monster from your hand or GY, except \"Morphtronic Cameran\". ● While in Defense Position: \"Morphtronic\" monsters on the field can't be targeted by effects.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -32916,7 +33546,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "① If destroyed by battle and sent to the GY:\nYou can Special Summon 1 WATER with 1500 or less ATK from your Deck, in Attack Position.",
 			"nr": "● This effect activates in the Damage Step, so it can never be negated by \"Royal Oppression\". \nCards like \"Bottomless Trap Hole\" and \"Torrential Tribute\" can never be used in response to this Summon.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 WATER monster with 1500 or less ATK from your Deck, in Attack Position."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 WATER monster with 1500 or less ATK from your Deck, in Attack Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -33157,7 +33790,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2003-06-06",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Target 1 face-up monster on the field, and if you control a face-up Warrior monster, you can target 1 additional face-up monster on the field; return the first target to the top of the Deck, then return the additional target (if any) to the hand if you still control a face-up Warrior monster."
+			"ct": "FLIP: Target 1 face-up monster on the field, and if you control a face-up Warrior monster, you can target 1 additional face-up monster on the field; return the first target to the top of the Deck, then return the additional target (if any) to the hand if you still control a face-up Warrior monster.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -33265,7 +33901,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "① At the start of the Damage Step, if this card is attacking a Set monster: Destroy that Set monster. \n② During the End Phase, if this card destroyed a monster by battle this turn: You can send this face-up card to the GY; Special Summon 1 \"Mystic Swordsman LV4\" from your hand/Deck.",
 			"nr": "●The start of the Damage Step is before monsters are flipped face-up.\n●If this card destroys a Set monster with its effect, this card's ② can't be activated.",
-			"ct": "At the start of the Damage Step, if this card attacked a face-down Defense Position monster: Destroy that monster. During the End Phase, if this card destroyed a monster by battle this turn: You can send this face-up card to the GY; Special Summon 1 \"Mystic Swordsman LV4\" from your hand/Deck."
+			"ct": "At the start of the Damage Step, if this card attacked a face-down Defense Position monster: Destroy that monster. During the End Phase, if this card destroyed a monster by battle this turn: You can send this face-up card to the GY; Special Summon 1 \"Mystic Swordsman LV4\" from your hand/Deck.",
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -33279,7 +33918,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The Normal Summon of this card is always considered a Set. If Light of Intervention is active, you can't Normal Summon Mystic Swordsman LV4 because it can only be Normal Summoned face-down, which Light of Intervention makes impossible to do.\n●If Mystic Swordsman LV4 attacks a face-down Defense Position monster, you destroy the monster with Mystic Swordsman LV4’s effect before flipping the monster face-up. Effects like D. D. Warrior Lady can't activate.\n●If a level monster fulfills its condition to Special Summon the next-highest level (for example, if Armed Dragon LV5 destroys a monster as a result of battle), and the level monster is then flipped face-down, or removed from play permanently, or sent to the GY and then Special Summoned from the GY, then its condition is reset and it is no longer considered to have met the condition to level up to the next level.",
-			"ct": "Cannot be Normal Summoned (but can be Normal Set). At the start of the Damage Step, if this card attacked a face-down Defense Position monster: Destroy that monster. During the End Phase, if this card destroyed a monster by battle this turn: You can send this face-up card to the GY; Special Summon 1 \"Mystic Swordsman LV6\" from your hand/Deck."
+			"ct": "Cannot be Normal Summoned (but can be Normal Set). At the start of the Damage Step, if this card attacked a face-down Defense Position monster: Destroy that monster. During the End Phase, if this card destroyed a monster by battle this turn: You can send this face-up card to the GY; Special Summon 1 \"Mystic Swordsman LV6\" from your hand/Deck.",
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -33293,7 +33935,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The Normal Summon (Tribute Summon) of this monster is the same as, and always considered, a Tribute Set. This card must be in face-down Defense Position when it is Normal Summoned (Tribute Summoned). If you Normal Summon (Tribute Summon) this monster, it is placed face-down on the field; you don't have to show your opponent what monster it is.\n●If your Mystic Swordsman LV6 destroys your own monster that is being controlled by your opponent, that monster is sent to the GY. You can't return it to the top of your opponent’s Deck or the top of your own Deck.\n●If you activate the effect of Mystic Swordsman LV6 to place a face-down monster on top of your opponent’s Deck, you don't get to look at it.\n●If Mystic Swordsman LV6 attacks a face-down monster, its effect activates at the beginning of the Damage Step, before the monster is flipped face-up. If Ceasefire was activated during the Battle Step to flip the monster face-up, then the effect of Mystic Swordsman LV6 is not activated.\n●A monster destroyed by the effect of Mystic Swordsman LV6 is not destroyed as a result of battle. There is no damage calculation. It is not flipped face-up. Any Flip Effects it has are not activated.",
-			"ct": "Cannot be Normal Summoned (but can be Normal Set). At the start of the Damage Step, if this card attacked a face-down Defense Position monster: Destroy that monster, and if you do, you can place it on top of your opponent's Deck instead of sending it to the GY."
+			"ct": "Cannot be Normal Summoned (but can be Normal Set). At the start of the Damage Step, if this card attacked a face-down Defense Position monster: Destroy that monster, and if you do, you can place it on top of your opponent's Deck instead of sending it to the GY.",
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -33307,7 +33952,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "① If destroyed by battle and sent to the GY:\nYou can Special Summon 1 DARK with 1500 or less ATK from your Deck, in Attack Position.",
 			"nr": "● This effect activates in the Damage Step, so it can never be negated by \"Royal Oppression\". \nCards like \"Bottomless Trap Hole\" and \"Torrential Tribute\" can never be used in response to this Summon.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 DARK monster with 1500 or less ATK from your Deck, in Attack Position."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 DARK monster with 1500 or less ATK from your Deck, in Attack Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -33346,7 +33994,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●In order to activate the effect of Mystical Knight of Jackal, the monster that Mystical Knight of Jackal destroyed as a result of battle must be your opponent’s own monster, not one of your monsters that your opponent controls.\n●Mystical Knight of Jackal sends a monster to the GY as a result of battle, and THEN returns it to the top of the deck, so Sangan or Witch of the Black Forest, etc., will activate their effects.\n●If Banisher of the Light is in play, the monster is removed from play and Mystical Knight of Jackal does not activate its effect so the monster does not return to the top of the Deck.\n●If Mystical Knight of Jackal attacks a face-down Man-Eater Bug, and Man-Eater Bug destroys Mystical Knight of Jackal, then the effect of Mystical Knight of Jackal is not applied.\n●Mystical Knight of Jackal does activate its effect even if Necrovalley is in play.\n●When Mystical Knight of Jackal attacks Mystic Tomato, during the End Step both effects activate simultaneously once Mystic Tomato is sent to the GY, so they form a chain. The turn player’s effect is Step 1 of a chain, and the opponent’s is Step 2; so Mystic Tomato resolves first, and a monster is Special Summoned and the Deck shuffled. Then the turn player chooses whether to place Mystic Tomato on top of the owner’s Deck with the effect of Mystical Knight of Jackal.",
-			"ct": "When this card destroys 1 monster on your opponent's side of the field and sends it to your opponent's GY as a result of battle, you can then return the card to the top of your opponent's Deck."
+			"ct": "When this card destroys 1 monster on your opponent's side of the field and sends it to your opponent's GY as a result of battle, you can then return the card to the top of your opponent's Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -33746,7 +34397,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The Level of the destroyed monster is the original Level.\n●You can use Barrel Behind the Door against Needle Burrower's effect.",
-			"ct": "When this card destroys a monster and sends it to the GY as a result of battle, inflict damage to your opponent's LP equal to the Level of the destroyed monster x 500 points."
+			"ct": "When this card destroys a monster and sends it to the GY as a result of battle, inflict damage to your opponent's LP equal to the Level of the destroyed monster x 500 points.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -33788,7 +34442,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If there are fewer than 5 cards in your opponent’s Deck when this card’s Flip Effect is activated, all remaining cards in the Deck are placed in the GY. The opponent does not lose immediately, but will lose if unable to draw a card when required (such as during their next Draw Phase).",
-			"ct": "FLIP: Send the top 5 cards of your opponent's Deck to the GY."
+			"ct": "FLIP: Send the top 5 cards of your opponent's Deck to the GY.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -33924,7 +34581,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2007-02-28",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "You can Special Summon this card (from your hand) by Tributing 1 \"Airknight Parshath\". If this card attacks a Defense Position monster, inflict piercing battle damage. If this card inflicts battle damage to your opponent: Draw 1 card. While \"The Sanctuary in the Sky\" is on the field and your LP is higher than your opponent's, this card gains ATK/DEF equal to the difference in LP."
+			"ct": "You can Special Summon this card (from your hand) by Tributing 1 \"Airknight Parshath\". If this card attacks a Defense Position monster, inflict piercing battle damage. If this card inflicts battle damage to your opponent: Draw 1 card. While \"The Sanctuary in the Sky\" is on the field and your LP is higher than your opponent's, this card gains ATK/DEF equal to the difference in LP.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -34034,7 +34694,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "① At the start of the Damage Step, if this card battles an opponent's monster: You can return both battling monsters to the hand.",
 			"nr": "● The start of the Damage Step is before monsters are flipped face-up. \n● If this Set card is attacked, its effect can't be activated.\n● If one of those monsters does not return to the hand, the other also does not return.",
-			"b": 1
+			"b": 1,
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · optional"
+			]
 		}
 	},
 	{
@@ -34126,7 +34789,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This effect targets 1 monster.\n●You can destroy a face-down monster with Newdoria.",
-			"ct": "If this card is destroyed by battle and sent to the GY: Target 1 monster on the field; destroy that target."
+			"ct": "If this card is destroyed by battle and sent to the GY: Target 1 monster on the field; destroy that target.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -34195,7 +34861,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/night-assailant/"
+			"yu": "https://ygoretroformat.com/rulings/night-assailant/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -34244,7 +34913,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2004-11-20",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "All face-up WATER monsters you control gain 200 ATK. When this card is flipped face-up: Target 1 card your opponent controls; return that target to the hand."
+			"ct": "All face-up WATER monsters you control gain 200 ATK. When this card is flipped face-up: Target 1 card your opponent controls; return that target to the hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -34299,7 +34971,10 @@ window.EDCARDS=[
 			"r": "<ul><li>The owner of \"Nimble Momonga\" activates its effect because it activates in its owner's Graveyard.</li><li>Gaining Life Points is mandatory, but Special Summoning \"Nimble Momonga\" from the Deck is not. You Special Summon the \"Nimble Momonga\" when you gain the Life Points.</li></ul>",
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY: Gain 1000 LP, then you can Special Summon any number of \"Nimble Momongas\" from your Deck in face-down Defense Position."
+			"ct": "When this card is destroyed by battle and sent to the GY: Gain 1000 LP, then you can Special Summon any number of \"Nimble Momongas\" from your Deck in face-down Defense Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -34310,7 +34985,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2008-05-03",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY, inflict 500 damage to your opponent. You can also Special Summon up to 2 \"Nimble Musasabi\" from your Deck to your opponent's side of the field in Attack Position. This card can't be Tributed for a Tribute Summon."
+			"ct": "When this card is destroyed by battle and sent to the GY, inflict 500 damage to your opponent. You can also Special Summon up to 2 \"Nimble Musasabi\" from your Deck to your opponent's side of the field in Attack Position. This card can't be Tributed for a Tribute Summon.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -34335,7 +35013,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Ninja Grandmaster Sasuke’s effect activates at the beginning of the Damage Step, before the monster is flipped face-up. So if Ninja Grandmaster Sasuke attacks a face-down Defense Position monster, Ninja Grandmaster Sasuke won't destroy it with his effect because it is not flipped face-up until after Ninja Grandmaster Sasuke’s effect would activate.\n●A face-up Defense Position Spirit Reaper will be destroyed by the effect of Ninja Grandmaster Sasuke. Ninja Grandmaster Sasuke’s effect does not target. So if Ninja Grandmaster Sasuke attacks Spirit Reaper, Spirit Reaper is destroyed by Ninja Grandmaster Sasuke’s effect, not by Spirit Reaper’s effect.\n●If Ninja Grandmaster Sasuke attacks a face-up Defense Position D. D. Warrior Lady, D. D. Warrior Lady is destroyed by the effect of Ninja Grandmaster Sasuke and D. D. Warrior Lady’s effect is not activated.\n●If Ninja Grandmaster Sasuke attacks a face-up Defense Position monster, and you flip it face-down during the Battle Step with Book of Moon, the monster is face-down at the start of the Damage Step so Ninja Grandmaster Sasuke won't destroy it with his effect.\n●If Ninja Grandmaster Sasuke attacks a face-down Defense Position monster, and Ceasefire is activated during the Battle Step, the monster is face-up at the start of the Damage Step so it will be destroyed by Ninja Grandmaster Sasuke’s effect.",
-			"ct": "At the start of the Damage Step, if this card attacks a face-up Defense Position monster: Destroy that monster."
+			"ct": "At the start of the Damage Step, if this card attacks a face-up Defense Position monster: Destroy that monster.",
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · mandatory · as the attacking monster · not if either monster is face-down (Set monsters are only flipped face-up in substep 2)"
+			]
 		}
 	},
 	{
@@ -34413,7 +35094,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/nitro-warrior/"
+			"yu": "https://ygoretroformat.com/rulings/nitro-warrior/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · optional · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -34452,7 +35136,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If you activate the effect of Nobleman-Eater Bug and select 2 monsters, then Ring of Destruction is chained and destroys 1 of the selected monsters, you still destroy the remaining monster when Nobleman-Eater Bug’s effect resolves.\n●If Nobleman-Eater Bug is the only monster on the field and it is flipped face-up, then it destroys itself with its effect.",
-			"ct": "FLIP: Destroy 2 monsters on the field."
+			"ct": "FLIP: Destroy 2 monsters on the field.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -34563,7 +35250,10 @@ window.EDCARDS=[
 			"d": "2007-02-28",
 			"np": "① If destroyed by battle and sent to the GY:\nYou can Special Summon 1 LIGHT Fairy monster with 1500 or less ATK from your Deck, \nor, if \"Sanctuary in the Sky\" is on the field, you can Special Summon 1 \"Airknight Parshath\", instead.",
 			"nr": "● This effect activates in the Damage Step, so it can never be negated by \"Royal Oppression\". \nCards like \"Bottomless Trap Hole\" and \"Torrential Tribute\" can never be used in response to this Summon.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 LIGHT Fairy monster with 1500 or less ATK from your Deck. If \"The Sanctuary in the Sky\" is on the field, you can Special Summon 1 \"Airknight Parshath\" instead."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 LIGHT Fairy monster with 1500 or less ATK from your Deck. If \"The Sanctuary in the Sky\" is on the field, you can Special Summon 1 \"Airknight Parshath\" instead.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -34588,7 +35278,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Nubian Guard's effect is resolved after damage calculation.\n●Nubian Guard's effect does target a monster in the GY, so the effect will be negated if The End of Anubis is face-up on the field.",
-			"ct": "If this card inflicts Battle Damage to your opponent's LP, you can return 1 Continuous Spell Card from your GY to the top of your Deck."
+			"ct": "If this card inflicts Battle Damage to your opponent's LP, you can return 1 Continuous Spell Card from your GY to the top of your Deck.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -34709,7 +35402,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2007-08-15",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "During battle between this attacking card and a Defense Position monster whose DEF is lower than the ATK of this card, inflict the difference as Battle Damage to your opponent. When this card is destroyed by battle, add 1 \"Thousand-Eyes Jellyfish\" or 1 \"Cranium Fish\" from your Deck to your hand."
+			"ct": "During battle between this attacking card and a Defense Position monster whose DEF is lower than the ATK of this card, inflict the difference as Battle Damage to your opponent. When this card is destroyed by battle, add 1 \"Thousand-Eyes Jellyfish\" or 1 \"Cranium Fish\" from your Deck to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -34978,7 +35674,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2003-10-10",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Target 1 monster your opponent controls; destroy that target."
+			"ct": "FLIP: Target 1 monster your opponent controls; destroy that target.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -35238,7 +35937,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2009-11-17",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "While you control this Attack Position card, your opponent can't select a monster other than \"Oshaleon\" as an attack target. When this card is destroyed by battle and sent to the GY, you can add 1 Reptile monster with 500 or less ATK from your Deck to your hand."
+			"ct": "While you control this Attack Position card, your opponent can't select a monster other than \"Oshaleon\" as an attack target. When this card is destroyed by battle and sent to the GY, you can add 1 Reptile monster with 500 or less ATK from your Deck to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -35284,7 +35986,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/otohime/"
+			"yu": "https://ygoretroformat.com/rulings/otohime/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -35430,7 +36135,10 @@ window.EDCARDS=[
 			"pg": "individual-rulings-l-o",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card’s effect is a Trigger Effect. It can be chained to with “Barrel Behind the Door”.",
-			"ct": "If this card is destroyed by battle with a Pyro monster and sent to the GY: Each player takes 800 damage."
+			"ct": "If this card is destroyed by battle with a Pyro monster and sent to the GY: Each player takes 800 damage.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -35470,7 +36178,10 @@ window.EDCARDS=[
 			"t": "Ritual Effect Monster",
 			"d": "2003-10-10",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "You can Ritual Summon this card with \"White Dragon Ritual\". At the start of the Damage Step, if this card attacks a face-down Defense Position monster: Destroy that face-down monster. You can Tribute this card; Special Summon 1 \"Blue-Eyes White Dragon\" from your hand/Deck, but \"Blue-Eyes White Dragons\" can't attack for the rest of this turn."
+			"ct": "You can Ritual Summon this card with \"White Dragon Ritual\". At the start of the Damage Step, if this card attacks a face-down Defense Position monster: Destroy that face-down monster. You can Tribute this card; Special Summon 1 \"Blue-Eyes White Dragon\" from your hand/Deck, but \"Blue-Eyes White Dragons\" can't attack for the rest of this turn.",
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -35495,7 +36206,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Paying 800 Life Points is a cost. If you have no open Monster Card Zones when this effect resolves, you can't Special Summon a monster from your Deck and your opponent can't check your Deck.",
-			"ct": "When this card is destroyed by battle and sent to the GY, you can pay 800 LP to Special Summon 1 Level 4 Psychic monster from your Deck."
+			"ct": "When this card is destroyed by battle and sent to the GY, you can pay 800 LP to Special Summon 1 Level 4 Psychic monster from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -35570,7 +36284,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-10-20",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Put this card face-up in your opponent's Deck and shuffle it. When your opponent draws this card, it is Special Summoned to their side of the field in face-up Defense Position, and inflicts 1000 damage to them. Then, while this card is face-up on the field, all monsters your opponent controls become Insect monsters."
+			"ct": "FLIP: Put this card face-up in your opponent's Deck and shuffle it. When your opponent draws this card, it is Special Summoned to their side of the field in face-up Defense Position, and inflicts 1000 damage to them. Then, while this card is face-up on the field, all monsters your opponent controls become Insect monsters.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -35695,7 +36412,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●You may choose to return 0, 1, or 2 monsters to their owners’ hands.\n●You may target Monster Tokens, and they will be taken off the field, instead of returning to the hand.\n●Spirit Monsters can still be returned to their owners’ hands by the effect of Penguin Soldier even if Spiritual Energy Settle Machine is in play.",
-			"ct": "FLIP: You can target up to 2 monsters on the field; return those targets to the hand."
+			"ct": "FLIP: You can target up to 2 monsters on the field; return those targets to the hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -35844,7 +36564,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2007-06-25",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If you're Tributing a \"Phantom Beast\" monster or \"Gazelle the King of Mythical Beasts\", this card can be Normal Summoned with 1 Tribute. When this card destroys a monster by battle, inflict 500 damage to your opponent. When this card is destroyed and sent to the GY by an opponent's card effect, inflict 2000 damage to your opponent."
+			"ct": "If you're Tributing a \"Phantom Beast\" monster or \"Gazelle the King of Mythical Beasts\", this card can be Normal Summoned with 1 Tribute. When this card destroys a monster by battle, inflict 500 damage to your opponent. When this card is destroyed and sent to the GY by an opponent's card effect, inflict 2000 damage to your opponent.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -35880,7 +36603,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card’s effect targets 1 face-down monster.\n●If the targeted monster is flipped face-up by an effect chained to this card’s effect, it won't be returned to the top of its owner’s Deck.",
-			"ct": "FLIP: Return 1 face-down monster from the field to the top of its owner's Deck."
+			"ct": "FLIP: Return 1 face-down monster from the field to the top of its owner's Deck.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -36051,7 +36777,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/phoenixian-cluster-amaryllis/"
+			"yu": "https://ygoretroformat.com/rulings/phoenixian-cluster-amaryllis/",
+			"ds": [
+				"Special case · mandatory · when attacking: its 1st effect (continuous) applies at the start of substep 5 (After Damage Calculation) and does not start a chain · when attacked and destroyed by battle: substep 7 (End of the Damage Step)"
+			]
 		}
 	},
 	{
@@ -36348,7 +37077,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2003-07-18",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Inflict 500 damage to your opponent."
+			"ct": "FLIP: Inflict 500 damage to your opponent.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -36933,7 +37665,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-06-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Inflict 500 damage to your opponent for each Spell and Trap Card on your opponent's side of the field."
+			"ct": "FLIP: Inflict 500 damage to your opponent for each Spell and Trap Card on your opponent's side of the field.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -37462,7 +38197,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If Pursuit Chaser is in Defense Position when it is destroyed by battle, its effect does not activate.",
-			"ct": "When a Defense Position monster is destroyed by battle and sent to the GY, inflict 500 damage to your opponent."
+			"ct": "When a Defense Position monster is destroyed by battle and sent to the GY, inflict 500 damage to your opponent.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory"
+			]
 		}
 	},
 	{
@@ -37501,7 +38239,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "① If destroyed by battle and sent to the GY:\nYou can Special Summon 1 Zombie with 2000 or less DEF from your Deck.",
 			"nr": "● This effect activates in the Damage Step, so it can never be negated by \"Royal Oppression\". \nCards like \"Bottomless Trap Hole\" and \"Torrential Tribute\" can never be used in response to this Summon.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 Zombie monster with 2000 or less DEF from your Deck."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 Zombie monster with 2000 or less DEF from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -37736,7 +38477,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card’s effect will destroy “Elemental Mistress Doriado”.",
-			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-LIGHT monsters."
+			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-LIGHT monsters.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -37747,7 +38491,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2004-10-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Take control of 1 face-up monster on your opponent's side of the field until the end of this turn."
+			"ct": "FLIP: Take control of 1 face-up monster on your opponent's side of the field until the end of this turn.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -37775,7 +38522,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card’s effect will destroy “Elemental Mistress Doriado”.",
-			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-EARTH monsters."
+			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-EARTH monsters.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -37803,7 +38553,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The +1000 ATK lasts as long as Raging Flame Sprite remains face-up on the field. Raging Flame Sprite can continue to get +1000 ATK each time it successfully attacks directly (becoming ATK 1100, then ATK 2100, etc.).\n●The effect of Raging Flame Sprite is a Continuous Effect that can't be chained to.\n●The effect of Raging Flame Sprite is resolved after damage calculation and before Flip Effects are resolved (so the timing is the same as Don Zaloog and Airknight Parshath).\n●If Raging Flame Sprite is equipped with Twin Swords of Flashing Light – Tryce, its ATK will increase by 1000 points after each successful attack (Raging Flame Sprite must still deal at least 1 point of damage with each attack for its effect to apply). So the second attack will be with +1000 ATK, and it will gain another +1000 ATK after the completion of the second attack.",
-			"ct": "This card can attack your opponent directly. If this card inflicts battle damage to your opponent by a direct attack: This card gains 1000 ATK."
+			"ct": "This card can attack your opponent directly. If this card inflicts battle damage to your opponent by a direct attack: This card gains 1000 ATK.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -37842,7 +38595,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2008-11-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the Graveyard, you can add 1 Level 2 or lower LIGHT monster from your Deck to your hand."
+			"ct": "When this card is destroyed by battle and sent to the Graveyard, you can add 1 Level 2 or lower LIGHT monster from your Deck to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -38265,7 +39021,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card can destroy a Trap Card on either side of the field. So if your opponent has no Trap Cards and no Set Spell or Trap Cards, you must destroy a card on your side of the field. If it is face-down Spell Card you must reveal it to your opponent, and it is not destroyed.",
-			"ct": "FLIP: Select 1 Trap Card on the field and destroy it. If the selected card is Set, pick up and see the card. If it is a Trap Card, it is destroyed. If it is a Spell Card, return it to its original position."
+			"ct": "FLIP: Select 1 Trap Card on the field and destroy it. If the selected card is Set, pick up and see the card. If it is a Trap Card, it is destroyed. If it is a Spell Card, return it to its original position.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -38277,7 +39036,10 @@ window.EDCARDS=[
 			"d": "2003-07-18",
 			"np": "\"Spirit Reaper\" + \"Nightmare Horse\"\n① Cannot be destroyed by battle. \n② After resolving an effect that targets this face-up card on the field, destroy this card. \n③ Can attack directly.\n④ If this card inflicts Direct Battle Damage: Your opponent discards 1 random card.",
 			"nr": "● Your opponent can chain \"Gorz the Emissary of Darkness\" or \"Tragoedia\" to the ④ effect. \nThis effect resolves (and the random card is chosen) after the Gorz/Tragoedia is Summoned.\n● This must be face-up after the targeting card resolves in order to be destroyed.\n(If the targeting card’s activation is negated, this card is not destroyed).\n(If the targeting card’s effect is negated, this card is still destroyed).\n● This card will be destroyed by its ② effect even if targeted by a continuous effect.\n(Such as an Equip Spell Card, or by “Call of the Haunted”).",
-			"ct": "\"Spirit Reaper\" + \"Nightmare Horse\"\nThis card is not destroyed as a result of battle. Destroy this card when it is targeted by the effect of a Spell, Trap, or Effect Monster. This card can attack your opponent's LP directly even if there is a monster on your opponent's side of the field. If this card successfully attacks your opponent's LP directly, your opponent discards 1 card randomly from his/her hand."
+			"ct": "\"Spirit Reaper\" + \"Nightmare Horse\"\nThis card is not destroyed as a result of battle. Destroy this card when it is targeted by the effect of a Spell, Trap, or Effect Monster. This card can attack your opponent's LP directly even if there is a monster on your opponent's side of the field. If this card successfully attacks your opponent's LP directly, your opponent discards 1 card randomly from his/her hand.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -38416,7 +39178,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/red-dragon-archfiend/"
+			"yu": "https://ygoretroformat.com/rulings/red-dragon-archfiend/",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory · as the attacking monster · if the attacked monster is in Defense Position"
+			]
 		}
 	},
 	{
@@ -38509,7 +39274,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Red-Eyes Zombie Dragon's first effect is a Continuous Effect. Its second effect is an optional Trigger Effect.\n●The monster destroyed in battle by Red-Eyes Zombie Dragon must be a Zombie-Type monster both on the field and in the GY. If DNA Surgery is active, with Zombie-Type chosen, and a Non-Zombie-Type monster is destroyed in battle by Red-Eyes Zombie Dragon, Red-Eyes Zombie Dragon's effect does not activate because the monster reverts to a Non-Zombie-Type monster in the GY.\n●When your Red-Eyes Zombie Dragon attacks and destroys your opponent's Pyramid Turtle in battle, if both effects are activated, Red-Eyes Zombie Dragon's effect is Chain Link 1 and Pyramid Turtle's effect is Chain Link 2.",
-			"ct": "You can Tribute Summon this card in Attack Position by Tributing 1 Zombie monster. When this card destroys a Zombie monster by battle and sends it to the GY: You can Special Summon that Zombie monster."
+			"ct": "You can Tribute Summon this card in Attack Position by Tributing 1 Zombie monster. When this card destroys a Zombie monster by battle and sends it to the GY: You can Special Summon that Zombie monster.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -38903,7 +39671,10 @@ window.EDCARDS=[
 			"r": "<ul><li>This is a Trigger Effect that activates following damage calculation</li></ul><ul><li>If this card destroys a monster by battle, its effect will activate but will resolve without effect.</li></ul><ul><li>The effect of \"<a href=\"https://yugioh.fandom.com/wiki/Reptilianne_Gorgon\" rel=\"noopener\" target=\"_blank\">Reptilianne Gorgon</a>\" will apply to a monster it battles as long as the monster is face-up on the field.<br/><br/></li></ul>",
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card attacks a monster, after damage calculation: The ATK of that monster becomes 0, also it can't change its battle position."
+			"ct": "If this card attacks a monster, after damage calculation: The ATK of that monster becomes 0, also it can't change its battle position.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -38989,7 +39760,10 @@ window.EDCARDS=[
 			"r": "<ul><li>This is a Trigger Effect. It does not target.</li><li>If you Summon a monster like \"<a href=\"https://yugioh.fandom.com/wiki/Exiled_Force\" rel=\"noopener\" target=\"_blank\">Exiled Force</a>\" that has an effect that activates on the field and then activate its effect, it will still be negated. If you Summon a monster like \"<a href=\"https://yugioh.fandom.com/wiki/Sangan\" rel=\"noopener\" target=\"_blank\">Sangan</a>\" with an effect that activates in the Graveyard, it will not be negated.</li></ul><ul><li>This card looks at the ATK of the destroyed monster during damage calculation. If a monster with an original ATK of 0 is destroyed by battle with \"<a href=\"https://yugioh.fandom.com/wiki/Reptilianne_Scylla\" rel=\"noopener\" target=\"_blank\">Reptilianne Scylla</a>\" while its ATK is increased by another effect, you cannot Special Summon it. If a monster whose ATK is reduced to 0 by an effect like \"<a href=\"https://yugioh.fandom.com/wiki/Twin_Swords_of_Flashing_Light_-_Tryce\" rel=\"noopener\" target=\"_blank\">Twin Swords of Flashing Light - Tryce</a>\" is destroyed by battle with \"<a href=\"https://yugioh.fandom.com/wiki/Reptilianne_Scylla\" rel=\"noopener\" target=\"_blank\">Reptilianne Scylla</a>\", you can Special Summon it.<br/><br/></li></ul>",
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card destroys a monster with 0 ATK by battle, you can Special Summon that monster from the GY to your side of the field in face-up Defense Position. The effect(s) of that monster is negated."
+			"ct": "If this card destroys a monster with 0 ATK by battle, you can Special Summon that monster from the GY to your side of the field in face-up Defense Position. The effect(s) of that monster is negated.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -39284,7 +40058,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If you activate Change of Heart to take control of Revival Jam, and it is sent to the GY as a result of battle, the owner (not you) gets the option to pay 1000 Life Points to Special Summon Revival Jam to their side of the field.\n●The cost of 1000 Life Points is paid when Revival Jam is sent to the GY as a result of battle. If Revival Jam is removed from the GY before your next Standby Phase by cards like Disappear you don't get your Life Points returned to you.\n●If you pay 1000 Life Points when your Revival Jam is sent to the GY, and then activate Call of the Haunted to return it to the field before your next Standby Phase, and it is again destroyed you must pay another 1000 Life Points if you want it to return during your next Standby Phase. Its condition was reset when it was taken out of the GY by the effect of Call of the Haunted.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can pay 1000 LP; Special Summon it in face-up Defense Position during your next turn's Standby Phase."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can pay 1000 LP; Special Summon it in face-up Defense Position during your next turn's Standby Phase.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -39394,7 +40171,11 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2008-05-12",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Each player discards 1 card.\nIf this card is destroyed by battle: The monster that destroyed it loses 500 ATK and DEF."
+			"ct": "FLIP: Each player discards 1 card.\nIf this card is destroyed by battle: The monster that destroyed it loses 500 ATK and DEF.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster",
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -39445,7 +40226,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2009-11-17",
 			"np": "① FLIP: Target 1 \"Lightsworn\" monster in your GY; shuffle that target into your Deck, then draw 1 card.",
-			"ct": "FLIP: Target 1 \"Lightsworn\" monster in your GY; shuffle that target into your Deck, then draw 1 card."
+			"ct": "FLIP: Target 1 \"Lightsworn\" monster in your GY; shuffle that target into your Deck, then draw 1 card.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -39914,7 +40698,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2005-09-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "During your Battle Phase, this card can't be destroyed by battle and you take no battle damage from attacks involving this card. If this card attacks a monster, after damage calculation: That attack target loses 500 ATK until the end of this turn."
+			"ct": "During your Battle Phase, this card can't be destroyed by battle and you take no battle damage from attacks involving this card. If this card attacks a monster, after damage calculation: That attack target loses 500 ATK until the end of this turn.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -39928,7 +40715,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If you attack with “Rockstone Warrior” and your opponent activates “Dimension Wall,” you still stake no damage from the attack, due to “Rockstone Warrior’s” effect.\n●You can't use “Rockstone Tokens” for a Tribute Set because that is still a Tribute Summon.",
-			"ct": "You take no Battle Damage from battles involving this card. When this attacking card is destroyed by battle and sent to the GY, Special Summon 2 \"Rockstone Tokens\" (Rock/EARTH/Level 1/ATK 0/DEF 0). These Tokens can't be Tributed for a Tribute Summon."
+			"ct": "You take no Battle Damage from battles involving this card. When this attacking card is destroyed by battle and sent to the GY, Special Summon 2 \"Rockstone Tokens\" (Rock/EARTH/Level 1/ATK 0/DEF 0). These Tokens can't be Tributed for a Tribute Summon.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory"
+			]
 		}
 	},
 	{
@@ -40049,7 +40839,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The restriction against Special Summoning “Rose Tentacles” is not an ‘effect’.\n●The effect of “Rose Tentacles” to inflict damage happens at the end of the Damage Step.\n●You can combine the effect of “Rose Tentacles” with “Wonder Clover:”\n●If your opponent controls 0 Plants, “Rose Tentacles” could attack twice. If your opponent controls 1 Plant, “Rose Tentacles” could attack twice.\n●If your opponent controls 2 Plants, “Rose Tentacles” could attack 3 times\n●. If “Rose Tentacles” gains extra attacks at the start of your Battle Phase, but is then flipped face-down or temporarily leaves the field before it attacks, it can only attack once during that Battle Phase after it returns or is flipped face-up again.\n●The number of attacks that “Rose Tentacles” can perform is determined at the start of the Battle Phase.\n●If the number of Plants changes, the number of attacks “Rose Tentacles” can perform doesn’t change.",
-			"ct": "Cannot be Special Summoned. At the start of your Battle Phase, for each Plant monster your opponent currently controls, this card gains 1 additional attack during each Battle Phase this turn. Each time this card destroys a Plant monster by battle: Inflict 300 damage to your opponent."
+			"ct": "Cannot be Special Summoned. At the start of your Battle Phase, for each Plant monster your opponent currently controls, this card gains 1 additional attack during each Battle Phase this turn. Each time this card destroys a Plant monster by battle: Inflict 300 damage to your opponent.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -40060,7 +40853,10 @@ window.EDCARDS=[
 			"t": "Tuner Monster",
 			"d": "2008-11-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts battle damage to your opponent: Inflict 300 damage to your opponent."
+			"ct": "When this card inflicts battle damage to your opponent: Inflict 300 damage to your opponent.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -40138,7 +40934,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The effect of Royal Keeper is not a Flip Effect.\n●When a face-down Royal Keeper is attacked and flipped face-up, its +300 ATK effect is applied AFTER damage calculation.\n●When your opponent activates Bottomless Trap Hole against Royal Keeper, the +300 ATK effect of Royal Keeper resolves after Bottomless Trap Hole.",
-			"ct": "Once per turn, you can flip this card into face-down Defense Position. When this card is flipped face-up, it gains 300 ATK and DEF until the end of the turn. (If attacked, this effect resolves after damage calculation.)"
+			"ct": "Once per turn, you can flip this card into face-down Defense Position. When this card is flipped face-up, it gains 300 ATK and DEF until the end of the turn. (If attacked, this effect resolves after damage calculation.)",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -40152,7 +40951,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-p-r",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●For its effect to activate, “Royal Knight” must be on the field when the monster it destroyed is sent to the GY. Its effect won't activate if it battles a monster with equal ATK and they are both destroyed.",
-			"ct": "When this card destroys a monster by battle and sends it to the GY, gain LP equal to the DEF of the destroyed monster."
+			"ct": "When this card destroys a monster by battle and sends it to the GY, gain LP equal to the DEF of the destroyed monster.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -40361,7 +41163,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/ryko-lightsworn-hunter/"
+			"yu": "https://ygoretroformat.com/rulings/ryko-lightsworn-hunter/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -40528,7 +41333,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This effect activates at the same time that the monster destroyed by battle is sent to the GY.\n●This effect will activate even if this card destroys a Monster Token, because the text does not require the destroyed monster to be sent to the GY.\n●If this card destroys “Embodiment of Apophis”, this effect will activate.\n●This effect will activate if you destroy your monster controlled by your opponent.\n●The effects of face-up Continuous Cards can be activated even while the effect of this card is being applied.",
-			"ct": "If this card destroys an opponent's monster by battle, your opponent can't activate Spell Cards during the next turn."
+			"ct": "If this card destroys an opponent's monster by battle, your opponent can't activate Spell Cards during the next turn.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -40542,7 +41350,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "① If this card destroys an opponent's monster by battle: \nYour opponent can't activate Trap Cards during the next turn.",
 			"nr": "● This effect does not specify “and sends it to the GY”. It triggers at the end of the Damage Step, even if destroyed after Damage Calculation (either by battle or by effect), as long as it destroyed a monster by battle.",
-			"ct": "If this card destroys an opponent's monster by battle, your opponent can't activate Trap Cards during the next turn."
+			"ct": "If this card destroys an opponent's monster by battle, your opponent can't activate Trap Cards during the next turn.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -40735,7 +41546,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/sangan/"
+			"yu": "https://ygoretroformat.com/rulings/sangan/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle or by an effect"
+			]
 		}
 	},
 	{
@@ -40793,7 +41607,10 @@ window.EDCARDS=[
 			"d": "2004-03-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nn": "Sasuke Samurai 3",
-			"ct": "When this card inflicts Battle Damage to your opponent's LP, your opponent draws cards until his/her hand has 7 cards."
+			"ct": "When this card inflicts Battle Damage to your opponent's LP, your opponent draws cards until his/her hand has 7 cards.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -40807,7 +41624,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nn": "Sasuke Samurai 4",
-			"ct": "If this card battles a monster, toss a coin and call heads or tails before damage calculation. If you call it right, destroy the opponent's monster with this effect."
+			"ct": "If this card battles a monster, toss a coin and call heads or tails before damage calculation. If you call it right, destroy the opponent's monster with this effect.",
+			"ds": [
+				"Substep 3 (Before Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -40821,7 +41641,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If Sasuke Samurai attacks a face-down monster, apply its effect after entering the Damage Step, but before flipping up the face-down monster. The monster is not flipped. Flip Effects are not activated. Monsters like Kisetai and Giant Axe Mummy don't activate their effects.\n●If Sasuke Samurai attacks a face-down monster, there is no damage calculation. Sasuke Samurai destroys the monster before damage calculation is reached.\n●If Sasuke Samurai destroys a face-down monster using its effect, the face-down monster is NOT destroyed as a result of battle, it is destroyed by Sasuke Samurai’s effect. So Mystic Tomato, Helpoemer, etc. won't activate their effects. However, monsters like Sangan will still activate their effects.\n●If Sasuke Samurai attacks a face-down monster, and Ceasefire is activated during the Battle Step to flip it face-up, Sasuke Samurai does not destroy it with its effect and damage calculation is applied normally. The monster must be face-down at the beginning of the Damage Step in order for Sasuke Samurai to activate its effect.",
-			"ct": "At the start of the Damage Step, if this card attacks a face-down Defense Position monster: Destroy that face-down monster."
+			"ct": "At the start of the Damage Step, if this card attacks a face-down Defense Position monster: Destroy that face-down monster.",
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -40832,7 +41655,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2006-11-11",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "This card can't be destroyed by battle with a Level 7 or lower monster. During each of your End Phases: This card gains 1000 ATK. If this card attacks, this increased ATK returns to 0, after damage calculation."
+			"ct": "This card can't be destroyed by battle with a Level 7 or lower monster. During each of your End Phases: This card gains 1000 ATK. If this card attacks, this increased ATK returns to 0, after damage calculation.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -40907,7 +41733,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2005-11-05",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY: Add 1 Level 4 or lower \"Dark World\" monster from your Deck to your hand."
+			"ct": "When this card is destroyed by battle and sent to the GY: Add 1 Level 4 or lower \"Dark World\" monster from your Deck to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -41081,7 +41910,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If “Searchlightman’s” Flip Effect is activated, and then later “Cyber Jar’s” Flip Effect is activated, all appropriate monsters picked-up by your opponent will have to be Special Summoned in Attack Position.\n●After “Searchlightman’s” effect has resolved, your opponent could not Normal Summon “Mystic Swordsman LV4” or LV6 because they have to be Normal Summoned in face-down Defense Position, which is considered a Set.\n●If your opponent attacks your face-down Defense Position “Searchlightman” with “Inferno Hammer”, the Flip Effect will resolve before it is sent to the GY, so the effect of “Inferno Hammer” can't activate.",
-			"ct": "FLIP: Your opponent can't Set (or flip face-down) any cards for the rest of this turn."
+			"ct": "FLIP: Your opponent can't Set (or flip face-down) any cards for the rest of this turn.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -41496,7 +42328,10 @@ window.EDCARDS=[
 			"d": "2003-06-06",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nn": "Shadow Tamer (Archfiend)",
-			"ct": "(This card is always treated as an \"Archfiend\" card.)\nFLIP: Target 1 Fiend monster your opponent controls; take control of that target until the End Phase."
+			"ct": "(This card is always treated as an \"Archfiend\" card.)\nFLIP: Target 1 Fiend monster your opponent controls; take control of that target until the End Phase.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -41731,7 +42566,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2007-02-28",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 Level 3 or lower \"Six Samurai\" monster from your Deck."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 Level 3 or lower \"Six Samurai\" monster from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -41784,7 +42622,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "Ⓢ Can be Ritual Summoned with ＂Shinato's Ark＂. \n① If this card destroys a Defense Position monster by battle and sends it to the GY: Inflict damage to your opponent equal to that monster's original ATK (even if it is no longer in the GY).",
 			"nr": "●When your Shinato, King of a Higher Plane destroys Gradius' Option or Maju Garzett, your opponent takes no damage from Shinato, King of a Higher Plane's effect.\n●If Shinato, King of a Higher Plane is destroyed before monsters are sent to the GY, for example if removed from play by D. D. Warrior Lady, his effect does not activate. But if Shinato, King of a Higher Plane attacks Yomi Ship, Shinato, King of a Higher Plane inflicts the damage from his effect even though he will be destroyed by Yomi Ship's effect after Yomi Ship is sent to the GY.\n●When Shinato, King of a Higher Plane destroys a Defense Position monster, your opponent can activate Barrel Behind the Door as a chain to Shinato, King of a Higher Plane's effect.\n●When your Shinato, King of a Higher Plane is equipped with Fairy Meteor Crush and destroys your opponent's Defense Position monster, first, during damage calculation, Shinato, King of a Higher Plane inflicts Battle Damage to your opponent's Life Points because of Fairy Meteor Crush, and then, when the Defense Position monster is sent to the GY, Shinato, King of a Higher Plane's effect inflicts damage equal to the original ATK of the destroyed monster.",
-			"ct": "This card can only be Ritual Summoned with the Ritual Spell Card, \"Shinato's Ark\". You must also Tribute monsters whose total Levels equal 8 or more from the field or your hand. When this card destroys a Defense Position monster and sends it to the GY as a result of battle, inflict damage to your opponent's LP equal to the original ATK of the destroyed monster."
+			"ct": "This card can only be Ritual Summoned with the Ritual Spell Card, \"Shinato's Ark\". You must also Tribute monsters whose total Levels equal 8 or more from the field or your hand. When this card destroys a Defense Position monster and sends it to the GY as a result of battle, inflict damage to your opponent's LP equal to the original ATK of the destroyed monster.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it attacks a Defense Position monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -41831,7 +42672,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "① If destroyed by battle and sent to the GY:\nYou can Special Summon 1 LIGHT with 1500 or less ATK from your Deck, in Attack Position.",
 			"nr": "● This effect activates in the Damage Step, so it can never be negated by \"Royal Oppression\". \nCards like \"Bottomless Trap Hole\" and \"Torrential Tribute\" can never be used in response to this Summon.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 LIGHT monster with 1500 or less ATK from your Deck, in Attack Position."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 LIGHT monster with 1500 or less ATK from your Deck, in Attack Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -42010,7 +42854,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card’s effect will destroy “Elemental Mistress Doriado”.",
-			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-WATER monsters."
+			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-WATER monsters.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -42322,7 +43169,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2006-03-23",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Draw 1 card."
+			"ct": "FLIP: Draw 1 card.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -42515,7 +43365,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●“Skreech's” effect activates at the end of Damage Step, when monsters destroyed by battle are sent to the GY, but Skreech does not have to be sent to the GY. Skreech's effect activates in its owner's GY (or Removed Zone, etc.)\n●If you take control of your opponent's Skreech, and it is destroyed as a result of battle, then your opponent (the original owner) will activate its effect.",
-			"ct": "If this card is destroyed by battle: Send 2 WATER monsters from your Deck to the GY."
+			"ct": "If this card is destroyed by battle: Send 2 WATER monsters from your Deck to the GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -42824,7 +43677,11 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2004-02-10",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: This card gains 500 ATK and DEF.\nIf this card is destroyed by battle: The monster that destroyed it loses 500 ATK and DEF."
+			"ct": "FLIP: This card gains 500 ATK and DEF.\nIf this card is destroyed by battle: The monster that destroyed it loses 500 ATK and DEF.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster",
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -43038,7 +43895,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/snowman-eater/"
+			"yu": "https://ygoretroformat.com/rulings/snowman-eater/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -43230,7 +44090,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If you activate Sonic Jammer during your turn, it lasts until the end of your opponent's End Phase. If you activate Sonic Jammer during your opponent's turn, it lasts until the end of your End Phase.\n●If Skill Drain is activated after Sonic Jammer's effect has resolved, the effect of Sonic Jammer is not negated because Skill Drain was not active when Sonic Jammer was flipped, activated its effect, and applied its effect.\n●While Sonic Jammer's effect is applied, your opponent can still use the effects of Wave Motion Cannon, or Black Pendant when sent to the GY, or Field Spell Cards like Fusion Gate.\n●While Sonic Jammer's effect is applied, your opponent can't activate Spiritualism.",
-			"ct": "FLIP: Your opponent can't activate any Spell Cards until the end of the End Phase of the next turn."
+			"ct": "FLIP: Your opponent can't activate any Spell Cards until the end of the End Phase of the next turn.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -43582,7 +44445,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If you can Special Summon a monster but your opponent can't, you will still Special Summon. If your opponent can Special Summon a monster and you can't, your opponent will still Special Summon.\n●Special Summoning a monster is optional.\n●Spear Cretin can't Special Summon itself from the GY, but it can Special Summon another copy of Spear Cretin.\n●After Spear Cretin is flipped face-up, if it and another monster you control are destroyed by the same effect, you can Special Summon the other destroyed monster.",
-			"ct": "FLIP: When this card is sent to the GY after being flipped, each player selects 1 monster from their GY, and Special Summons it in Attack Position or face-down Defense Position."
+			"ct": "FLIP: When this card is sent to the GY after being flipped, each player selects 1 monster from their GY, and Special Summons it in Attack Position or face-down Defense Position.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -43918,7 +44784,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card’s effect which allows you to Special Summon it is a Spell Speed 1 effect that you can only activate during your Main Phase 1 or 2.",
-			"ct": "You can pay 500 LP to Special Summon this card when \"Pyramid of Light\" is on the field. This card can't attack during the turn that it is Normal Summoned or Special Summoned. This card Cannot be Special Summoned from the GY. If this card destroys a Defense Position monster as a result of battle, inflict damage to your opponent's LP equal to half of the DEF of the destroyed monster."
+			"ct": "You can pay 500 LP to Special Summon this card when \"Pyramid of Light\" is on the field. This card can't attack during the turn that it is Normal Summoned or Special Summoned. This card Cannot be Special Summoned from the GY. If this card destroys a Defense Position monster as a result of battle, inflict damage to your opponent's LP equal to half of the DEF of the destroyed monster.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it attacks a Defense Position monster"
+			]
 		}
 	},
 	{
@@ -44056,7 +44925,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2004-06-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: You can Special Summon 1 Level 3 or lower Normal Monster from your GY to your side of the field."
+			"ct": "FLIP: You can Special Summon 1 Level 3 or lower Normal Monster from your GY to your side of the field.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -44316,7 +45188,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/spirit-reaper/"
+			"yu": "https://ygoretroformat.com/rulings/spirit-reaper/",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -44482,7 +45357,10 @@ window.EDCARDS=[
 			"r": "<ul><li>This is a Trigger Effect that targets 1 Level 4 or lower Insect-Type monster in your Graveyard.</li></ul><ul><li>As long as your opponent's monster was in Defense Position during damage calculation, you can activate this effect.</li></ul>",
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card destroys an opponent's Defense Position monster by battle, you can select and Special Summon 1 Level 4 or lower Insect monster from your GY."
+			"ct": "When this card destroys an opponent's Defense Position monster by battle, you can select and Special Summon 1 Level 4 or lower Insect monster from your GY.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it attacks a Defense Position monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -45085,7 +45963,10 @@ window.EDCARDS=[
 			"t": "Tuner Monster",
 			"d": "2010-02-23",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card is destroyed by battle and sent to the GY: Special Summon 1 Level 1 Fiend monster from your Deck."
+			"ct": "If this card is destroyed by battle and sent to the GY: Special Summon 1 Level 1 Fiend monster from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -45097,7 +45978,10 @@ window.EDCARDS=[
 			"d": "2010-02-23",
 			"np": "1 Fiend Tuner + 1 or more non-Tuners\n① If this card destroys an opponent's monster by battle and sends it to the GY: You can activate this effect; this Battle Phase, this card gains 800 ATK, also it can attack again in a row.",
 			"nr": "● “It can attack again in a row” means that this card can keep attacking until its condition to attack again is no longer fulfilled. It can make a second, third, fourth, etc attack this way.\n● This card’s effect specifies “and sends it to the GY”. It triggers at the end of the Damage Step, but not if the destroyed monster wasn’t sent to the GY, or if this card is no longer face-up on the field.",
-			"ct": "1 Fiend Tuner + 1 or more non-Tuner monsters\nWhen this card destroys an opponent's monster by battle and sends it to the GY: You can have this card gain 800 ATK until the end of the Battle Phase, also this card can make a second attack in a row."
+			"ct": "1 Fiend Tuner + 1 or more non-Tuner monsters\nWhen this card destroys an opponent's monster by battle and sends it to the GY: You can have this card gain 800 ATK until the end of the Battle Phase, also this card can make a second attack in a row.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -45260,7 +46144,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Tributing 1 monster is a cost.\n●You must use Summoner of Illusions’ effect when it is flipped face-up, either by Flip Summon or by being attacked. If you have no cards in your Extra Deck, the effect can't activate and you don't Tribute 1 monster.\n●If you use Dimensionhole on the Fusion Monster summoned by this card’s effect, it will return during your next Standby Phase and not be destroyed.\n●If the Fusion Monster summoned by this card’s effect is flipped face-down it won't be destroyed during your End Phase, since the condition is reset when the monster becomes face-down.",
-			"ct": "FLIP: Tribute 1 other monster, and if you do, Special Summon 1 Fusion Monster from your Extra Deck, but destroy it during the End Phase of this turn."
+			"ct": "FLIP: Tribute 1 other monster, and if you do, Special Summon 1 Fusion Monster from your Extra Deck, but destroy it during the End Phase of this turn.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -45419,7 +46306,10 @@ window.EDCARDS=[
 			"d": "2010-02-12",
 			"np": "① FLIP: You can Special Summon 1 Level 3 or lower Beast from your Deck in face-down Defense Position.",
 			"nr": "FLIP effects are mandatory to activate. \n● This effect will activate even if there are no Beasts in your Deck. \n● This effect will activate even if you can't Special Summon.\n\nYou choose whether or not to Summon a monster when the effect resolves.",
-			"ct": "FLIP: You can Special Summon 1 Level 3 or lower Beast monster from your Deck in face-down Defense Position."
+			"ct": "FLIP: You can Special Summon 1 Level 3 or lower Beast monster from your Deck in face-down Defense Position.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -45662,7 +46552,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●You must have 2 Fusion Material Monsters in YOUR GY otherwise this card’s effect will disappear when flipped.\n●If you have Fusion Summoned 2 Fusion Monsters during the course of the Duel, you may return 1 Fusion Material Monster from each of them with this card’s effect. In other words, the returned Fusion Material Monsters don't need to be part of the same Fusion.",
-			"ct": "FLIP: Return 2 Fusion-Material monsters that were sent to the GY as a result of a Fusion Summon to your hand."
+			"ct": "FLIP: Return 2 Fusion-Material monsters that were sent to the GY as a result of a Fusion Summon to your hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -46593,7 +47486,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2007-11-14",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY, you can Special Summon 1 Level 4 or lower \"Gladiator Beast\" monster from your Deck."
+			"ct": "When this card is destroyed by battle and sent to the GY, you can Special Summon 1 Level 4 or lower \"Gladiator Beast\" monster from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -46800,7 +47696,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2002-06-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts Battle Damage to your opponent, your opponent draws 2 cards."
+			"ct": "When this card inflicts Battle Damage to your opponent, your opponent draws 2 cards.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -47231,7 +48130,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The owner of The Immortal of Thunder loses 5000 Life Points.\n●If The Immortal of Thunder is destroyed while face-down, its owner does not lose 5000 Life Points.\n●If your opponent takes control of your face-down The Immortal of Thunder and Flip Summons it, they gain 3000 Life Points. When it is sent to the GY, you lose 5000 Life Points.",
-			"ct": "FLIP: Increase your LP by 3000 points. When this card is sent from the field to the GY, you lose 5000 LP."
+			"ct": "FLIP: Increase your LP by 3000 points. When this card is sent from the field to the GY, you lose 5000 LP.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -47566,7 +48468,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/the-six-samurai-irou/"
+			"yu": "https://ygoretroformat.com/rulings/the-six-samurai-irou/",
+			"ds": [
+				"Substep 1 (Start of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -47735,7 +48640,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-03-29",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Reveal all face-down cards on the field (Flip Effects are not activated), then return them to their original positions."
+			"ct": "FLIP: Reveal all face-down cards on the field (Flip Effects are not activated), then return them to their original positions.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -47986,7 +48894,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/thought-ruler-archfiend/"
+			"yu": "https://ygoretroformat.com/rulings/thought-ruler-archfiend/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -48315,7 +49226,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "① If this card destroys an opponent's monster by battle:\nYour opponent skips their next Main Phase 1.",
 			"nr": "● This effect does not specify “and sends it to the GY”. It triggers at the end of the Damage Step, even if destroyed after Damage Calculation (either by battle or by effect), as long as it destroyed a monster by battle.",
-			"ct": "If this card destroys an opponent's monster by battle: Your opponent skips their next Main Phase 1."
+			"ct": "If this card destroys an opponent's monster by battle: Your opponent skips their next Main Phase 1.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -48449,7 +49363,10 @@ window.EDCARDS=[
 			"r": "<ul><li>You do not have to have \"Toon World\" on the field to Summon or Set \"Toon Gemini Elf\", or to attack with it.</li><li>The Summon of \"Toon Gemini Elf\" is a Normal Summon, not a Special Summon (even if you have \"Toon World\" on the field). So you can Normal Summon it in face-up Attack Position, or Set it in face-down Defense Position.</li><li>You don't pay Life Points to attack with \"Toon Gemini Elf\". If your opponent has a Toon Monster on the field, \"Toon Gemini Elf\" does not have to attack it. However, it will prevent \"Toon Gemini Elf\" from being able to attack directly.</li><li>\"Toon Gemini Elf\" can attack directly, but only while \"Toon World\" is on your side of the field. (Unlike previous Toon Monsters, which can attack directly even without \"Toon World\".)</li></ul>",
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "can't attack the turn it is Summoned. If \"Toon World\" on the field is destroyed, destroy this card. While you control \"Toon World\" and your opponent controls no Toon monsters, this card can attack your opponent directly. If this card inflicts battle damage to your opponent: Discard 1 random card from your opponent's hand."
+			"ct": "can't attack the turn it is Summoned. If \"Toon World\" on the field is destroyed, destroy this card. While you control \"Toon World\" and your opponent controls no Toon monsters, this card can attack your opponent directly. If this card inflicts battle damage to your opponent: Discard 1 random card from your opponent's hand.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -48471,7 +49388,10 @@ window.EDCARDS=[
 			"t": "Toon Monster",
 			"d": "2005-07-27",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "can't attack the turn it is Summoned. If \"Toon World\" on the field is destroyed, destroy this card. While you control \"Toon World\" and your opponent controls no Toon monsters, this card can attack your opponent directly. If this card inflicts battle damage to your opponent: Draw 1 card."
+			"ct": "can't attack the turn it is Summoned. If \"Toon World\" on the field is destroyed, destroy this card. While you control \"Toon World\" and your opponent controls no Toon monsters, this card can attack your opponent directly. If this card inflicts battle damage to your opponent: Draw 1 card.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -48557,7 +49477,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2003-03-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Return 2 Spell or Trap Cards on the field to their owners' hands."
+			"ct": "FLIP: Return 2 Spell or Trap Cards on the field to their owners' hands.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -48852,7 +49775,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card can destroy a Trap Card on either side of the field. So if your opponent has no Trap Cards and no Set Spell or Trap Cards, you must destroy a card on your side of the field. If it is face-down Spell Card you must reveal it to your opponent, and it is not destroyed.",
-			"ct": "FLIP: Select 1 Trap Card on the field and destroy it. If the selected card is Set, pick up and see the card. If it is a Trap Card, it is destroyed. If it is a Spell Card, return it to its original position."
+			"ct": "FLIP: Select 1 Trap Card on the field and destroy it. If the selected card is Set, pick up and see the card. If it is a Trap Card, it is destroyed. If it is a Spell Card, return it to its original position.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -49175,7 +50101,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2010-02-12",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY, you can Special Summon 1 \"Bicular\" from your hand/Deck."
+			"ct": "When this card is destroyed by battle and sent to the GY, you can Special Summon 1 \"Bicular\" from your hand/Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -49253,7 +50182,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2003-06-06",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card is destroyed by battle and sent to the GY: Special Summon 1 \"Troop Dragon\" from your Deck."
+			"ct": "If this card is destroyed by battle and sent to the GY: Special Summon 1 \"Troop Dragon\" from your Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -49267,7 +50199,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If your opponent controls one of your monsters and you destroy that monster in battle with “Truckroid”, the destroyed monster will still be equipped to “Truckroid”.\n● This card’s effect specifies “and sends it to the GY”. It triggers at the end of the Damage Step, but not if the destroyed monster wasn’t sent to the GY, or if this card is no longer face-up on the field.",
-			"ct": "When this card destroys an opponent's monster by battle and sends it to the GY: Equip the destroyed monster to this card. This card gains ATK equal to the combined ATK of the monsters equipped to it by this effect."
+			"ct": "When this card destroys an opponent's monster by battle and sends it to the GY: Equip the destroyed monster to this card. This card gains ATK equal to the combined ATK of the monsters equipped to it by this effect.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -49305,7 +50240,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/tsukuyomi/"
+			"yu": "https://ygoretroformat.com/rulings/tsukuyomi/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -49434,7 +50372,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If “Turbo Rocket” attacks “Injection Fairy Lily” and the controller of “Injection Fairy Lily” pays 2000 Life Points to activate its effect, the damage dealt by the effect of “Turbo Rocket” will be 200 because it looks at the ATK of the monster after damage calculation is over.",
-			"ct": "While attacking, this card can't be destroyed by battle. If this card attacks, after damage calculation, inflict damage equal to half the ATK of the attack target to your opponent."
+			"ct": "While attacking, this card can't be destroyed by battle. If this card attacks, after damage calculation, inflict damage equal to half the ATK of the attack target to your opponent.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -49641,7 +50582,10 @@ window.EDCARDS=[
 			"pg": "individual-card-rulings-s-t",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Twin-Shield Defender's effect targets 1 face-up monster your opponent controls.\n●Twin-Shield Defender halves the current ATK of the targeted monster, including any gains and/or losses from effects.\n●Example 1: Sangan equipped with Axe of Despair has 2000 ATK. If its ATK is halved by Twin-Shield Defender it will have 1000 ATK.\n●Example 2: Sangan's original ATK is halved by Shrink to 500 ATK. If its ATK is halved by Twin-Shield Defender, it will have 250 ATK.\n●If Rush Recklessly is activated after Twin-Shield Defender's effect resolves, the ATK gained from Rush Recklessly is not halved.\n●If Shrink or Megamorph is activated after Twin-Shield Defender's effect resolves, Twin-Shield Defender's effect disappears.\n●Example 1: If Sangan's ATK is halved by Twin-Shield Defender to 500 ATK and afterwards its original ATK is halved by Shrink, it will have 500 ATK.\n●Example 2: If Sangan's ATK is halved by Twin-Shield Defender to 500 ATK and afterwards it is equipped with Megamorph, it will have 500 ATK or 2000 ATK (depending on Life Points).",
-			"ct": "When this card you control is destroyed by battle and sent to your GY, you can halve the current ATK of 1 face-up monster your opponent controls, until the End Phase."
+			"ct": "When this card you control is destroyed by battle and sent to your GY, you can halve the current ATK of 1 face-up monster your opponent controls, until the End Phase.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional"
+			]
 		}
 	},
 	{
@@ -49789,7 +50733,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2005-08-05",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "This monster Cannot be Special Summoned. When this card destroys a monster as a result of battle and sends it to the GY, inflict damage to your opponent's LP equal to the ATK of the destroyed monster."
+			"ct": "This monster Cannot be Special Summoned. When this card destroys a monster as a result of battle and sends it to the GY, inflict damage to your opponent's LP equal to the ATK of the destroyed monster.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -49873,7 +50820,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "① If destroyed by battle and sent to the GY:\nYou can Special Summon 1 FIRE with 1500 or less ATK from your Deck, in Attack Position.",
 			"nr": "● This effect activates in the Damage Step, so it can never be negated by \"Royal Oppression\". \nCards like \"Bottomless Trap Hole\" and \"Torrential Tribute\" can never be used in response to this Summon.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 FIRE monster with 1500 or less ATK from your Deck, in Attack Position."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 FIRE monster with 1500 or less ATK from your Deck, in Attack Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -49901,7 +50851,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If “UFOroid” attacks an Attack Position “Pyramid Turtle”, first the turn player decides whether to activate the effect of “UFOroid” or not, and if he does, it will be Chain Link 1. If he doesn’t, the opponent has a chance to activate “Pyramid Turtle’s” effect and be Chain Link 1. If he does, it is too late for the turn player to decide to activate “UFOroid’s” effect.\n●If you don't choose to Special Summon a Machine, this card’s effect won't activate or start a chain.",
-			"ct": "When this card is destroyed by battle and sent to the GY, you can Special Summon 1 Machine monster with 1500 or less ATK from your Deck in Attack Position."
+			"ct": "When this card is destroyed by battle and sent to the GY, you can Special Summon 1 Machine monster with 1500 or less ATK from your Deck in Attack Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -50092,7 +51045,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card’s effect will destroy “Elemental Mistress Doriado”.",
-			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-DARK monsters."
+			"ct": "When this card is destroyed by battle and sent to the GY, destroy all face-down and non-DARK monsters.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -50438,7 +51394,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2004-06-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts battle damage to your opponent: Declare 1 card type (Monster, Spell, or Trap); your opponent sends 1 card of that type from their Deck to the GY."
+			"ct": "When this card inflicts battle damage to your opponent: Declare 1 card type (Monster, Spell, or Trap); your opponent sends 1 card of that type from their Deck to the GY.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -50451,7 +51410,10 @@ window.EDCARDS=[
 			"r": "<ul><li>Your Vampire Lord will only be Special Summoned by his own effect when destroyed and sent to the Graveyard by a card effect that your opponent controls, not by your own card effects or as a result of battle.</li><li>Vampire Lord will only return to play with his effect when the owner controls it, because Vampire Lord must be “destroyed and sent to YOUR Graveyard”.</li><li>When your opponent takes control of your Vampire Lord, and it inflicts Battle Damage to your Life Points, then the first effect of Vampire Lord is activated. But the second effect will not be activated if Vampire Lord is destroyed and sent to the Graveyard while your opponent controls him.</li><li>If you Summon \"Vampire Lord\" (except by its effect) and he is destroyed by your opponent's \"Horn of Heaven\" or \"Solemn Judgment\", \"Vampire Lord\" will be Special Summoned in your next Standby Phase. When it is Special Summoned by its own effect “Horn of Heaven” or “Solemn Judgment” cannot be activated, because it is being Summoned by its own Trigger Effect, not by a built-in “this is how you Summon this monster” effect.</li><li>When Vampire Lord is destroyed (by a card effect) while in your hand, in your Deck, or on the field, he will be Special Summoned in your next Standby Phase.</li><li>When Vampire Lord is Tributed (including by your opponent with Soul Exchange), or when he is “sent to the Graveyard”, he will not be Special Summoned by his own effect because he was not “destroyed”.</li><li>If Vampire Lord is supposed to be Special Summoned, but your Standby Phase is skipped with Solomon’s Lawbook or Gamble, Vampire Lord won’t be Special Summoned, not even on the following Standby Phase.</li><li>If Vampire Lord is supposed to be Special Summoned, but gets returned to your hand or Deck instead, he won’t be Special Summoned.</li><li>If Vampire Lord is destroyed and sent to the Graveyard by your opponent’s card effect, but returns to the field that same turn and is then destroyed in a manner that would not allow him to be Special Summoned, then he is not Special Summoned.</li><li>You can keep Special Summoning Vampire Lord as long as each time he is destroyed by your opponent’s card effect.</li><li>Vampire Lord is Special Summoned to your side of the field; you cannot Special Summon him to your opponent’s side of the field.</li><li>When you have your Vampire Lord in play, Special Summoned by your Premature Burial or Call of the Haunted, and your opponent destroys Premature Burial or Call of the Haunted with Mystical Space Typhoon, the Vampire Lord won’t be Special Summoned because it was destroyed by your card effect, not by your opponent’s.</li><li>If your opponent controls your Vampire Lord with Autonomous Action Unit, and Autonomous Action Unit is destroyed, Vampire Lord won’t be Special Summoned because the owner did not control him.</li><li>When you Special Summon Vampire Lord with his effect, your opponent can negate the Special Summon with \"Royal Oppression\". Since the effect of \"Vampire Lord\" activates in the Graveyard, \"Vampire Lord\" is never moved from the Graveyard, so it is never destroyed. (A card already in the Graveyard cannot be destroyed). Because it is not destroyed, its effect to Special Summon itself does not activate again.</li><li>If Vampire Lord is destroyed while equipped to Relinquished, he won’t be Special Summoned, no matter who controls him or who destroyed him.</li><li>If Vampire Lord is destroyed while face-down by Sasuke Samurai, Vampire Lord will be Special Summoned by his effect.</li><li>Vampire Lord can be Special Summoned by his own effect even while Necrovalley is in play.</li><li>When Vampire Lord is Summoned while your opponent’s Rivalry of Warlords is active and your only monsters are non-Zombie, Vampire Lord is destroyed, but is not considered destroyed by Rivalry of Warlords’ effect and won’t be Special Summoned.</li><li>When your opponent doesn’t have the type of card that you declared for Vampire Lord, the effect of Vampire Lord disappears but you get to look at your opponent’s Deck to confirm it.</li><li>It is the controller of Vampire Lord, not necessarily the owner, that names a card type.</li><li>When you name “Spell” for Vampire Lord, it includes Normal, Quick-Play, Field, Ritual, Continuous, and Equip Spell Cards, and the same is true for Traps.</li><li>Card effects like Penguin Knight, Sword of Deep-Seated, and Cockroach Knight will activate their effects when sent to the Graveyard by Vampire Lord’s effect.</li></ul>",
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card inflicts battle damage to your opponent: Declare 1 type of card (Monster, Spell, or Trap); your opponent sends 1 card of that type from their Deck to the GY. Once per turn, during your next Standby Phase after this card in your possession was destroyed and sent to your GY by an opponent's card effect: Special Summon this card from the GY."
+			"ct": "If this card inflicts battle damage to your opponent: Declare 1 type of card (Monster, Spell, or Trap); your opponent sends 1 card of that type from their Deck to the GY. Once per turn, during your next Standby Phase after this card in your possession was destroyed and sent to your GY by an opponent's card effect: Special Summon this card from the GY.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -50465,7 +51427,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●You pay 500 Life Points when Vampire's Curse is sent to the GY. Paying 500 Life Points is a cost.\n●The effect that increases Vampire's Curse's ATK starts a Chain when it is Special Summoned by its effect.\n●Vampire's Curse is not Special Summoned with its effect if it is removed from play.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can pay 500 LP; Special Summon it during the Standby Phase of the next turn. When you do: It gains 500 ATK."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can pay 500 LP; Special Summon it during the Standby Phase of the next turn. When you do: It gains 500 ATK.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -50834,7 +51799,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "① If this card destroys an opponent's monster by battle: Activate 1 of these effects; ● This card gains 400 ATK.\n● Target 1 face-up Spell/Trap; destroy that target.\n● Special Summon 1 \"Option Token\" (It always has the same Type/Attribute/Level/AT/DEF as this card).",
 			"nr": "● This effect does not specify “and sends it to the GY”. It triggers at the end of the Damage Step, even if destroyed after Damage Calculation (either by battle or by effect), as long as it destroyed a monster by battle. \n● If this card's ATK/DEF/etc change, the token's also change. If this card leaves the field or is flipped face-down, the token is removed from the field (but not \"destroyed\").",
-			"ct": "If this card destroys an opponent's monster by battle: Activate 1 of these effects.\n● This card gains 400 ATK.\n● Target 1 face-up Spell/Trap Card on the field; destroy that target.\n● Special Summon 1 \"Option Token\". Its Type, Attribute, Level, ATK and DEF are always the same as this card, but it leaves the field if this card is no longer face-up on the field."
+			"ct": "If this card destroys an opponent's monster by battle: Activate 1 of these effects.\n● This card gains 400 ATK.\n● Target 1 face-up Spell/Trap Card on the field; destroy that target.\n● Special Summon 1 \"Option Token\". Its Type, Attribute, Level, ATK and DEF are always the same as this card, but it leaves the field if this card is no longer face-up on the field.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -50924,7 +51892,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2009-02-28",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "If this card is destroyed by battle and sent to the GY: Add 1 Plant monster with 1500 or less DEF from your Deck to your hand."
+			"ct": "If this card is destroyed by battle and sent to the GY: Add 1 Plant monster with 1500 or less DEF from your Deck to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -51011,7 +51982,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card can be Special Summoned from the GY, as long as it was properly Special Summon first, and then sent to the GY.\n●Monster Tokens destroyed by this card’s effect “…destroy all monsters your opponent controls and inflict 500 damage to your opponent for each monster destroyed by this effect” count as monsters, and 500 damage will be inflicted per Token.\n●This card’s effect “When this card destroys a monster and sends it to the GY…” only activates when this card destroys a monster by battle.\n●If you control Volcanic Doomfire and another monster equipped with Ring of Magnetism, all your opponent's monsters must declare an attack, and the attack target for all of them will be changed to the monster equipped with Ring of Magnetism.",
-			"ct": "This card Cannot be Normal Summoned or Set. This card can only be Special Summoned by sending a face-up \"Tri-Blaze Accelerator\" you control to the GY. During your opponent's Battle Phase, your opponent must attack this monster with any Attack Position monsters they control. When this card destroys a monster and sends it to the GY, destroy all monsters your opponent controls and inflict 500 damage to your opponent for each monster destroyed by this effect."
+			"ct": "This card Cannot be Normal Summoned or Set. This card can only be Special Summoned by sending a face-up \"Tri-Blaze Accelerator\" you control to the GY. During your opponent's Battle Phase, your opponent must attack this monster with any Attack Position monsters they control. When this card destroys a monster and sends it to the GY, destroy all monsters your opponent controls and inflict 500 damage to your opponent for each monster destroyed by this effect.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -51162,7 +52136,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2008-09-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts Battle Damage to your opponent: Send 1 card from the top of your opponent's Deck to the GY for each face-up LIGHT monster you control."
+			"ct": "When this card inflicts Battle Damage to your opponent: Send 1 card from the top of your opponent's Deck to the GY for each face-up LIGHT monster you control.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -51253,7 +52230,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If the monster battling with Wall of Illusion is somehow destroyed during Damage Calculation, it is sent to the GY and NOT returned to the owner’s hand.",
-			"ct": "If this card is attacked by a monster, after damage calculation: Return that monster to the hand."
+			"ct": "If this card is attacked by a monster, after damage calculation: Return that monster to the hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -51267,7 +52247,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●“Ivy Token’s” effect to inflict damage does not start a Chain.\n●If the Ivy Token is destroyed by a card effect, inflict damage after the effect resolves. If the Ivy Token is destroyed by battle, inflict damage at the end of the Damage Step, when monsters destroyed by battle are sent to the GY.\n●If Remove Brainwashing or Owner's Seal is activated, control of the Ivy Token is shifted to the player that activated Wall of Ivy's effect.",
-			"ct": "FLIP: Special Summon 1 \"Ivy Token\" (Plant/EARTH/Level 1/ATK 0/DEF 0) in Defense Position to your opponent's side of the field. When this Token is destroyed, its controller takes 300 damage."
+			"ct": "FLIP: Special Summon 1 \"Ivy Token\" (Plant/EARTH/Level 1/ATK 0/DEF 0) in Defense Position to your opponent's side of the field. When this Token is destroyed, its controller takes 300 damage.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -51369,7 +52352,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2005-10-28",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 EARTH Warrior monster with 1500 or less ATK from your Deck, in Attack Position."
+			"ct": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 EARTH Warrior monster with 1500 or less ATK from your Deck, in Attack Position.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -51545,7 +52531,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2002-09-16",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Destroys all of your opponent's face-up \"Swords of Revealing Light\" on the field. If \"Swords of Revealing Light\" is destroyed, you can perform your Battle Phase twice this turn (or your next turn, if activated during your opponent's turn)."
+			"ct": "FLIP: Destroys all of your opponent's face-up \"Swords of Revealing Light\" on the field. If \"Swords of Revealing Light\" is destroyed, you can perform your Battle Phase twice this turn (or your next turn, if activated during your opponent's turn).",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -51617,7 +52606,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●After “Whirlwind Weasel’s” Flip Effect has resolved, the effects of already face-up Spell and Trap Cards, like “Ultimate Offering”, can still be activated.\n●The effects of Spell and Trap Cards that activate when the card is destroyed, such as “Blast with Chain” or “Ojamagic” will also still be activated. (In other words, you can't activate a card, but you can activate an effect.)",
-			"ct": "FLIP: Your opponent can't activate any Spell or Trap Cards for the rest of this turn."
+			"ct": "FLIP: Your opponent can't activate any Spell or Trap Cards for the rest of this turn.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -51661,7 +52653,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2002-06-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card inflicts Battle Damage to your opponent's LP, your opponent discards 1 card randomly from his/her hand."
+			"ct": "When this card inflicts Battle Damage to your opponent's LP, your opponent discards 1 card randomly from his/her hand.",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -51711,7 +52706,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2005-05-28",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Target 1 Defense Position monster on the field; destroy that target."
+			"ct": "FLIP: Target 1 Defense Position monster on the field; destroy that target.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -51725,7 +52723,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If “White Potan” becomes a Tuner, it can't be destroyed by battle.\n●If a monster being treated as a Tuner is destroyed by battle and sent to the GY, it is not considered a Tuner in the GY, and the effect of “White Potan” to inflict damage won't activate.",
-			"ct": "If you control a face-up Tuner monster, this card can't be destroyed by battle. When a face-up Tuner monster you control is destroyed by battle and sent to the GY, inflict 500 damage to your opponent."
+			"ct": "If you control a face-up Tuner monster, this card can't be destroyed by battle. When a face-up Tuner monster you control is destroyed by battle and sent to the GY, inflict 500 damage to your opponent.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory"
+			]
 		}
 	},
 	{
@@ -51930,7 +52931,10 @@ window.EDCARDS=[
 			"t": "Effect Monster",
 			"d": "2003-07-18",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "When this card destroys an opponent's Attack Position monster by battle and sends it to their GY: You can place that monster on top of their Deck."
+			"ct": "When this card destroys an opponent's Attack Position monster by battle and sends it to their GY: You can place that monster on top of their Deck.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -51952,7 +52956,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2004-03-01",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Select 1 Monster Card from you or your opponent's GY. Remove it from play."
+			"ct": "FLIP: Select 1 Monster Card from you or your opponent's GY. Remove it from play.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -52152,7 +53159,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/worm-apocalypse/"
+			"yu": "https://ygoretroformat.com/rulings/worm-apocalypse/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -52185,7 +53195,10 @@ window.EDCARDS=[
 			"t": "Flip Effect Monster",
 			"d": "2009-11-05",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"ct": "FLIP: Add 1 Level 4 or lower Reptile \"Worm\" monster from your Deck to your hand."
+			"ct": "FLIP: Add 1 Level 4 or lower Reptile \"Worm\" monster from your Deck to your hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -52203,7 +53216,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/worm-dimikles/"
+			"yu": "https://ygoretroformat.com/rulings/worm-dimikles/",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -52286,7 +53302,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●The effect of “Wroughtweiler” targets.\n●If the necessary 2 cards are not in the GY when the effect of “Wroughtweiler” resolves, the effect disappears. Even if the effect can't resolve, it still starts a chain.",
-			"ct": "When this card is destroyed by battle and sent to the GY: Target 1 \"Elemental HERO\" card and 1 \"Polymerization\" in your GY; add both those targets to your hand."
+			"ct": "When this card is destroyed by battle and sent to the GY: Target 1 \"Elemental HERO\" card and 1 \"Polymerization\" in your GY; add both those targets to your hand.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -52311,7 +53330,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If your opponent chains “Enemy Controller” to the activation of the Flip Effect of a “Charmer”, and takes control of the “Charmer”, the Flip Effect disappears.\n●If you take control of the opponent’s monster with a “Charmer” and the opponent takes control back with “Change of Heart”, control still reverts to you after the effect of “Change of Heart” expires (even though it wasn’t your monster originally).\n●If your opponent takes control of your monster with “Snatch Steal”, and you activate the Flip Effect of a “Charmer” to take it back, you keep control while the “Charmer” is face-up on the field.\n●If “Book of Moon” is chained to the Flip Effect of a “Charmer” to flip the target monster face-down, the effect of the “Charmer” disappears.\n●If a “Charmer” is removed from play with “Interdimensional Matter Transporter”, its effect is not re-applied when it’s back on the field.\n●If “DNA Transplant” changes a monster’s Attribute so that it can be taken by a “Charmer”, and then “DNA Transplant” is destroyed so that the monster’s Attribute no longer corresponds to the effect of the “Charmer”, the controller of the “Charmer” loses control of the monster.\n●If the turn player controls a “Charmer” and a monster controlled by its effect, and activates “Assault on GHQ” and targets the controlled monster, and the opponent chains an effect to destroy the “Charmer”, the controlled monster returns to the opponent’s control, but is still destroyed by the effect of “Assault on GHQ”.",
-			"ct": "FLIP: While this card is face-up on the field, take control of 1 WIND monster your opponent controls."
+			"ct": "FLIP: While this card is face-up on the field, take control of 1 WIND monster your opponent controls.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -52375,7 +53397,10 @@ window.EDCARDS=[
 			"d": "2009-11-05",
 			"np": "① If an \"Saber\" monster is destroyed by battle and sent to the GY: Draw 1 card.\n(This card must remain face-up on the field to activate and to resolve this effect.)",
 			"nr": "● If this card is destroyed by battle, this effect will not activate.\n\n● This effect will activate if your opponent's \"Saber\" monster is destroyed by battle and sent to the GY.\n\n● If this card is not face-up when this effect would resolve (e.g. if \"Raigeki Break\" is chained), you do not draw a card.\n\n● If two \"Saber\" monsters destroy eachother by battle, this effect will trigger twice within the same chain on different chain links.",
-			"ct": "While you control this face-up card, when a \"Saber\" monster is destroyed by battle and sent to the GY, draw 1 card."
+			"ct": "While you control this face-up card, when a \"Saber\" monster is destroyed by battle and sent to the GY, draw 1 card.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory"
+			]
 		}
 	},
 	{
@@ -52408,7 +53433,10 @@ window.EDCARDS=[
 			"ct": "(1) When this card inflicts Battle Damage to your opponent while they have 4 or more cards in their hand, place 1 random card from their hand on top of their Deck.",
 			"pg": "rules-u-z",
 			"np": "1 Tuner + 1 or more non-Tuners\n① If this card inflicts Battle Damage to your opponent while they have 4 or more cards in their hand: \nPlace 1 random card from their hand on top of their Deck.",
-			"nr": "● \"Gorz the Emissary of Darkness\" can be chained to this effect. Gorz will resolve first, and after that, the card to discard is chosen (even if this results in them having less than 4 cards in hand)."
+			"nr": "● \"Gorz the Emissary of Darkness\" can be chained to this effect. Gorz will resolve first, and after that, the card to discard is chosen (even if this results in them having less than 4 cards in hand).",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -52431,7 +53459,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/x-saber-uruz/"
+			"yu": "https://ygoretroformat.com/rulings/x-saber-uruz/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it destroys a monster by battle and sends it to the GY; not if either monster left the field before substep 7"
+			]
 		}
 	},
 	{
@@ -52463,7 +53494,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/xx-saber-emmersblade/"
+			"yu": "https://ygoretroformat.com/rulings/xx-saber-emmersblade/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -52491,7 +53525,10 @@ window.EDCARDS=[
 			"ct": "(1) Once, while this card is face-up on the field; you can negate the attack of 1 of your opponent’s monsters. (2) If this card destroys a Defense Position monster your opponent controls by battle, you can Special Summon 1 Level 4 or lower “X-Saber” monster from your Graveyard.",
 			"pg": "rules-u-z",
 			"np": "① Once while this card is face-up on the field,   if an opponent's monster declares an attack: \nYou can target that attacking monster; negate the attack.\n② If this card destroys a Defense Position monster by battle: \nYou can target 1 level 4 or lower “X-Saber” monster in your GY; Special Summon that target.",
-			"nr": "● The ② effect will trigger even if the destroyed monster was not sent to the GY.\n● Cards stating “If this card destroys a monster by battle:”, without “and sends it to the GY”, \nwill trigger even if they are destroyed by an effect after Damage Calculation.\n(For example, this card’s ② effect will activate even if it is destroyed attacking a set Ryko)."
+			"nr": "● The ② effect will trigger even if the destroyed monster was not sent to the GY.\n● Cards stating “If this card destroys a monster by battle:”, without “and sends it to the GY”, \nwill trigger even if they are destroyed by an effect after Damage Calculation.\n(For example, this card’s ② effect will activate even if it is destroyed attacking a set Ryko).",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster · only if it attacks a Defense Position monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle\nXX-Saber Fulhelmknight can even target itself in the GY if it was destroyed in an earlier substep, as long as it destroyed a monster by battle."
+			]
 		}
 	},
 	{
@@ -52728,7 +53765,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/yamata-dragon/"
+			"yu": "https://ygoretroformat.com/rulings/yamata-dragon/",
+			"ds": [
+				"Substep 5 (After Damage Calculation) · mandatory"
+			]
 		}
 	},
 	{
@@ -52765,7 +53805,10 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/yamato-no-kami/"
+			"yu": "https://ygoretroformat.com/rulings/yamato-no-kami/",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional · as the attacking monster"
+			]
 		}
 	},
 	{
@@ -52839,7 +53882,10 @@ window.EDCARDS=[
 			"ct": "(1) When a Beast-Type monster you control is destroyed by battle and sent to the Graveyard, you can remove from play 2 Beast-Type monsters in your Graveyard to Special Summon this card from your hand.",
 			"pg": "rules-u-z",
 			"np": "① If this card is in your hand, If a Beast you control is destroyed by battle and sent to the GY:\nYou can banish 2 Beasts from your GY; Special Summon this card.",
-			"nr": "● You can only activate 1 Trigger Effect in your hand per chain.\n(You can't activate the ① effect of this card more that once per chain, even if you have multiple copies in your hand).\n● If the destroyed monster was not sent to the GY, this effect can't be activated."
+			"nr": "● You can only activate 1 Trigger Effect in your hand per chain.\n(You can't activate the ① effect of this card more that once per chain, even if you have multiple copies in your hand).\n● If the destroyed monster was not sent to the GY, this effect can't be activated.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · optional"
+			]
 		}
 	},
 	{
@@ -52876,7 +53922,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●This card does NOT target. So it will destroy a Dragon even if Lord of D. is in play, etc.\n●If destroyed by Dark Ruler Ha Des, etc., the effect of Yomi Ship is negated.",
-			"ct": "If this card is destroyed by battle and sent to the GY: Destroy the monster that destroyed this card."
+			"ct": "If this card is destroyed by battle and sent to the GY: Destroy the monster that destroyed this card.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
+			]
 		}
 	},
 	{
@@ -52890,7 +53939,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Destroying all other monsters during the End Phase is a Trigger Effect.\n●When a face-up Yubel - Terror Incarnate is sent to GY, removed from play, or returned to its owner's hand, its effect to Special Summon Yubel - The Ultimate Nightmare activates. This effect can't be activated when it is returned to its owner's Deck.\n●When Yubel - Terror Incarnate is removed from the field, its owner activates its effect. (If your opponent controls your Yubel - Terror Incarnate when it is removed from the field, you get the effect, not your opponent.)",
-			"ct": "Cannot be Normal Summoned or Set. Must be Special Summoned by \"Yubel\", and Cannot be Special Summoned by other ways. This card can't be destroyed by battle. You take no Battle Damage from battles involving this card. Before damage calculation, when this Attack Position card is attacked by an opponent's monster: Inflict damage to your opponent equal to that monster's ATK. During your End Phase: Destroy all other monsters on the field. When this face-up card leaves the field: You can Special Summon 1 \"Yubel - The Ultimate Nightmare\" from your hand, Deck, or GY."
+			"ct": "Cannot be Normal Summoned or Set. Must be Special Summoned by \"Yubel\", and Cannot be Special Summoned by other ways. This card can't be destroyed by battle. You take no Battle Damage from battles involving this card. Before damage calculation, when this Attack Position card is attacked by an opponent's monster: Inflict damage to your opponent equal to that monster's ATK. During your End Phase: Destroy all other monsters on the field. When this face-up card leaves the field: You can Special Summon 1 \"Yubel - The Ultimate Nightmare\" from your hand, Deck, or GY.",
+			"ds": [
+				"Substep 3 (Before Damage Calculation) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -52918,7 +53970,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●Yubel's damage inflicting effect is a Trigger Effect that activates before damage calculation.\n●Tributing 1 monster or destroying Yubel is a Trigger Effect that activates during your End Phase. You make your choice when the effect resolves.\n●When Yubel is destroyed while in the hand/Deck, its effect activates. If it is destroyed while face-down, its effect activates.\n●The owner of Yubel activates the effect. (If your opponent controls your Yubel when it is destroyed, you get the effect, not your opponent.)\n●When Yubel is destroyed during the Damage Step, its effect can be activated.",
-			"ct": "This card can't be destroyed by battle. You take no Battle Damage from battles involving this card. Before damage calculation, when this Attack Position card is attacked by an opponent's monster: Inflict damage to your opponent equal to that monster's ATK. During your End Phase: Tribute 1 other monster or destroy this card. When this card is destroyed, except by its own effect: Its owner can Special Summon 1 \"Yubel - Terror Incarnate\" from their hand, Deck, or GY."
+			"ct": "This card can't be destroyed by battle. You take no Battle Damage from battles involving this card. Before damage calculation, when this Attack Position card is attacked by an opponent's monster: Inflict damage to your opponent equal to that monster's ATK. During your End Phase: Tribute 1 other monster or destroy this card. When this card is destroyed, except by its own effect: Its owner can Special Summon 1 \"Yubel - Terror Incarnate\" from their hand, Deck, or GY.",
+			"ds": [
+				"Substep 3 (Before Damage Calculation) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
@@ -53189,7 +54244,10 @@ window.EDCARDS=[
 			"pg": "rules-u-z",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"nr": "●If this monster is flipped face-down its effect is reset (its ATK will again be 2100).\n●You can damage your opponent’s Life Points by attacking an opponent’s monster with a lower ATK than Zombyra the Dark, but you can't attack directly with him.\n●If Zombyra the Dark is the target of Dark Spirit of the Silent and your opponent controls no monsters, it may attack directly.\n●The reduction in ATK occurs immediately after the opposing monster is destroyed.",
-			"ct": "This card can't attack your opponent directly. If this card destroys a monster by battle: This card loses 200 ATK."
+			"ct": "This card can't attack your opponent directly. If this card destroys a monster by battle: This card loses 200 ATK.",
+			"ds": [
+				"Substep 7 (End of the Damage Step) · mandatory · as the attacking monster · also if this card is no longer face-up on the field, as long as it destroyed a monster by battle"
+			]
 		}
 	},
 	{
@@ -53309,7 +54367,10 @@ window.EDCARDS=[
 			"d": "2002-06-26",
 			"np": "No Edison-Accurate PSCT available for this card.",
 			"b": 0,
-			"ct": "FLIP: Target 1 Spell in your GY; add that target to your hand."
+			"ct": "FLIP: Target 1 Spell in your GY; add that target to your hand.",
+			"ds": [
+				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
+			]
 		}
 	},
 	{
