@@ -21,6 +21,7 @@
 - **Als App installierbar** (Handy und PC) und danach auch ohne Internet nutzbar; Updates erscheinen beim nächsten Öffnen
 - **Link-Vorschau** mit Bild beim Teilen in WhatsApp, Discord & Co.
 - Läuft komplett offline: `index.html` per Doppelklick öffnen
+- **Wöchentliche Prüfung der Quellen** auf GitHub: jeden Montag um 00:01 Uhr; Änderungen landen als Textdateien in `data/update/` (siehe unten)
 
 ### Quellen
 | Quelle | Inhalt |
@@ -46,6 +47,7 @@
 - **Installable as an app** (phone and desktop), then usable without internet; updates show up the next time you open it
 - **Link preview** with image when shared on WhatsApp, Discord & co.
 - Works fully offline: just double-click `index.html`
+- **Weekly source check** on GitHub: every Monday at 00:01 (German time); changes are written to text files in `data/update/` (see below)
 
 ### Sources
 | Source | Content |
@@ -83,10 +85,51 @@ data/
     icon-512.png            App-Symbol                                     / App icon
     icon-maskable-512.png   App-Symbol Android (randlos)                   / App icon Android (full bleed)
     preview.png             Vorschaubild beim Teilen (1200×630)            / Share preview image (1200×630)
+  update/                   Wöchentliche Prüfung (nicht für die Seite)     / Weekly check (not used by the page)
+    pruefung.py             Prüfskript, läuft auf GitHub                   / Check script, runs on GitHub
+    rulings-pruefung.yml    Vorlage zum Kopieren (Einrichtung Schritt 2)   / Template to copy (setup step 2)
+    rulings.txt             Geänderte Rulings, Errata, Bannliste           / Changed rulings, errata, banlist
+    text.txt                Geänderte Effekttexte (Kartentext, PSCT)       / Changed effect texts (card text, PSCT)
+    faq.txt                 Geänderte FAQs und Regelthemen                 / Changed FAQs and rule topics
+.github/                    Versteckter Ordner für GitHub                  / Hidden folder for GitHub
+  workflows/
+    rulings-pruefung.yml    Zeitplan: montags 00:01 Uhr                    / Schedule: Mondays 00:01
+  rulings-stand/            Gespeicherter Stand der Quellen (automatisch)  / Saved state of the sources (automatic)
 ```
+`rulings.txt`, `text.txt` und `faq.txt` gibt es nur, wenn sich etwas geändert hat. / These three files only exist when something changed.
 
-Die Struktur muss so bleiben: `data/` liegt neben `index.html`, darin `css/style.css`, `js/` mit den vier Datendateien und `img/` mit den Bildern. `README.md`, `sw.js`, `manifest.webmanifest`, `404.html`, `CNAME` und `.nojekyll` liegen ebenfalls neben `index.html`.
-Keep this structure: `data/` sits next to `index.html` and contains `css/style.css`, `js/` with the four data files and `img/` with the images. `README.md`, `sw.js`, `manifest.webmanifest`, `404.html`, `CNAME` and `.nojekyll` also sit next to `index.html`.
+Die Struktur muss so bleiben: `data/` liegt neben `index.html`, darin `css/style.css`, `js/` mit den vier Datendateien und `img/` mit den Bildern. `README.md`, `sw.js`, `manifest.webmanifest`, `404.html`, `CNAME` und `.nojekyll` liegen ebenfalls neben `index.html`. `data/update/` und `.github/` braucht die Seite nicht; sie sind für die wöchentliche Prüfung.
+Keep this structure: `data/` sits next to `index.html` and contains `css/style.css`, `js/` with the four data files and `img/` with the images. `README.md`, `sw.js`, `manifest.webmanifest`, `404.html`, `CNAME` and `.nojekyll` also sit next to `index.html`. The page does not need `data/update/` or `.github/`; they are for the weekly check.
+
+### Wöchentliche Aktualisierung / Weekly updates
+**Deutsch:** Jeden Montag um 00:01 Uhr (deutsche Zeit) vergleicht GitHub alle Quellen mit dem zuletzt gespeicherten Stand. Das macht das Skript `data/update/pruefung.py`, gestartet von `.github/workflows/rulings-pruefung.yml`. Es übersetzt nichts und ändert nichts an `data/js/`. Hat sich etwas geändert, legt es in `data/update/` bis zu drei Textdateien ab und eröffnet auf GitHub ein Issue „Ruling-Änderungen vom …“, über das du benachrichtigt wirst:
+
+| Datei | Inhalt |
+|---|---|
+| `rulings.txt` | Card Rulings von edisonformat.com und edisonformat.net, Errata, ygoretroformat, Damage Step, Bannliste |
+| `text.txt` | Kartentext (edisonformat.com) und Edison-PSCT (edisonformat.net), neue oder entfernte Karten |
+| `faq.txt` | FAQs und Regelthemen von edisonrulings.org |
+
+Die drei Dateien ersetzen jeweils die der letzten Prüfung mit Änderungen. So liest du einen Eintrag:
+- Er nennt die Datei in `data/js/`, die Karte (`"name"`) bzw. die FAQ (`"i"`), das Feld und die Zeile.
+- **ENGLISCH** zeigt ALT und NEU aus der Quelle. **DEUTSCH** zeigt den jetzigen Text; an der neuen Stelle steht `»HIER DEUTSCH EINTRAGEN«` für deine Übersetzung.
+- ALT und NEU stehen so da wie in der Datei: `\"` ist ein Anführungszeichen, `\n` ein Zeilenumbruch. Deutsche „ “ kannst du direkt schreiben, gerade Anführungszeichen als `\"`.
+- Am besten von unten nach oben abarbeiten, dann stimmen die Zeilennummern weiter oben noch.
+
+Verglichen wird immer Quelle mit Quelle. Deine eigenen Korrekturen und von Hand eingetragene Texte tauchen deshalb nicht jede Woche wieder auf. Ist eine Quelle nicht erreichbar oder lässt sich eine Datei in `data/js/` nicht lesen (zum Beispiel ein vergessenes `\"`), zeigt der Lauf ein rotes X, GitHub schickt dir eine E-Mail, und im Issue steht, was los ist.
+
+#### Einmalig auf GitHub einrichten (ca. 5 Minuten)
+1. **Dateien hochladen:** den Inhalt dieses ZIPs wie gewohnt in dein Repository hochladen. Neu ist der Ordner `data/update/` mit `pruefung.py` und `rulings-pruefung.yml`.
+2. **Zeitplan anlegen:** Repository öffnen → **Add file** → **Create new file**. Als Namen genau `.github/workflows/rulings-pruefung.yml` eintippen (die Schrägstriche legen die Ordner an). Den ganzen Inhalt von `data/update/rulings-pruefung.yml` hineinkopieren (mit TextEdit öffnen, alles markieren, kopieren) → **Commit changes…** → **Commit changes**. Der Ordner `.github` ist am Mac versteckt, deshalb dieser Weg statt Hochladen. Gibt es `.github/workflows/rulings-pruefung.yml` in deinem Repository schon, ist dieser Schritt erledigt.
+3. **Schreiben erlauben:** **Settings** → links **Actions** → **General** → ganz unten bei **Workflow permissions** „**Read and write permissions**“ wählen → **Save**.
+4. **Einmal von Hand starten:** Reiter **Actions** → links **Rulings prüfen** → rechts **Run workflow** → grüner Knopf **Run workflow**. Erscheint stattdessen ein Hinweis, dass Workflows ausgeschaltet sind, zuerst auf den grünen Knopf zum Einschalten klicken. Nach etwa 5 Minuten ist der Lauf grün, und der Ausgangsstand liegt in `.github/rulings-stand/`. Ab jetzt läuft die Prüfung jeden Montag um 00:01 Uhr von selbst.
+
+Danach gilt: Beim Hochladen eines neuen ZIPs die Ordner `.github/` und `data/update/` nicht löschen. GitHub speichert nach jedem Lauf eine kurze Zeile in `.github/rulings-stand/protokoll.txt`; dadurch bleibt der Zeitplan aktiv (GitHub schaltet ihn sonst nach 60 Tagen ohne Änderung im Repository ab).
+
+**English:** Every Monday at 00:01 (German time) GitHub compares all sources with the last saved state, using `data/update/pruefung.py` started by `.github/workflows/rulings-pruefung.yml`. Nothing is translated and nothing in `data/js/` is changed. If something changed, up to three text files appear in `data/update/` (`rulings.txt`: rulings from edisonformat.com/.net, errata, ygoretroformat, Damage Step, banlist; `text.txt`: card text and Edison PSCT, new or removed cards; `faq.txt`: FAQs and rule topics from edisonrulings.org) and a GitHub issue “Ruling-Änderungen vom …” notifies you.
+- Each entry names the file in `data/js/`, the card (`"name"`) or FAQ (`"i"`), the field and the line. **ENGLISCH** shows OLD (ALT) and NEW (NEU) from the source; **DEUTSCH** shows the current German text, and the new spot holds `»HIER DEUTSCH EINTRAGEN«` for your translation.
+- ALT and NEU are written exactly as in the file (`\"` = quotation mark, `\n` = line break). Work from the bottom up so the line numbers stay correct.
+- One-time setup: (1) upload this ZIP as usual, (2) **Add file → Create new file** named `.github/workflows/rulings-pruefung.yml` with the content of `data/update/rulings-pruefung.yml`, (3) **Settings → Actions → General → Workflow permissions: Read and write permissions**, (4) **Actions → Rulings prüfen → Run workflow** once to save the starting state. Do not delete `.github/` or `data/update/` when uploading a new ZIP.
 
 ### Als App installieren / Install as an app
 - **Android (Chrome):** Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm hinzufügen“ / Menu ⋮ → “Install app”
