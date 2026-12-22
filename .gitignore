@@ -6,4 +6,6 @@ desktop.ini
 __pycache__/
 node_modules/
 sw.js linguist-vendored
+CNAME linguist-vendored
+.* linguist-vendored
 Die Sprachanzeige (Languages) rechts im GitHub-Repository, 
