@@ -621,10 +621,37 @@
 					const h = location.hash && location.hash !== "#" ? location.hash : "";
 					b.href = url({ title: T("Fehler: ", "Error: "), link: h ? SITE + h : "" });
 				}
+				// Bricht ein Knopftext in der Fusszeile um (am Handy bei DE+EN), waere der Knopf sonst so breit wie die ganze
+				// Zeile und rechts bliebe leerer Platz. fit() setzt die Breite des Textes auf seine laengste Zeile.
+				function fit() {
+					document.querySelectorAll("#ghBar .ghB > a > span").forEach((s) => {
+						s.style.width = "";
+						const tw = document.createTreeWalker(s, NodeFilter.SHOW_TEXT),
+							r = document.createRange(),
+							tops = new Set();
+						let n,
+							right = 0;
+						while ((n = tw.nextNode())) {
+							if (!n.data.trim()) continue;
+							r.selectNodeContents(n);
+							for (const x of r.getClientRects()) {
+								right = Math.max(right, x.right);
+								tops.add(Math.round(x.top));
+							}
+						}
+						if (tops.size > 1) s.style.width = Math.ceil(right - s.getBoundingClientRect().left) + "px";
+					});
+				}
 				document.addEventListener("DOMContentLoaded", () => {
 					const b = document.getElementById("ghNew");
-					if (!b) return;
-					["pointerdown", "focus", "click", "contextmenu"].forEach((e) => b.addEventListener(e, gen));
+					if (b) ["pointerdown", "focus", "click", "contextmenu"].forEach((e) => b.addEventListener(e, gen));
+					// neu anpassen beim Aufklappen, bei anderer Breite (Drehen, Fenster) und beim Sprachwechsel
+					const bar = document.getElementById("ghBar");
+					if (!bar) return;
+					if (window.ResizeObserver) new ResizeObserver(fit).observe(bar);
+					else addEventListener("resize", fit);
+					bar.addEventListener("toggle", fit);
+					document.addEventListener("edgl", fit);
 				});
 			})();
 		</script>
