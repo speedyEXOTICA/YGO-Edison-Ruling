@@ -22,7 +22,7 @@
 - Für **Smartphone, Tablet und PC** optimiert, mit Dunkelmodus; beim ersten Aufruf zeigt eine **Ladeanzeige**, dass die Kartendaten (ca. 2 MB) geladen werden; FAQ und Regeln (ca. 2 MB) kommen danach im Hintergrund
 - **Als App installierbar** (Handy und PC) und danach auch ohne Internet nutzbar; jede neue Fassung erscheint beim nächsten Öffnen von selbst (unten auf der Seite steht der **Stand**)
 - **Link-Vorschau** mit Bild beim Teilen in WhatsApp, Discord & Co.
-- **Fehler melden** an jeder Karte und jeder FAQ: öffnet auf GitHub eine Meldung, in der Karte und Link schon eingetragen sind; unten auf der Seite steht der kompakte Block **Mitmachen auf GitHub · Contribute on GitHub** mit **Fehler melden**, **Sicherheitslücke melden (nicht öffentlich)**, **Diskussionen** (Fragen und Ideen) und **Änderungsvorschläge** (Pull Requests); die Beschriftung folgt der Sprachauswahl (auf Englisch Report an error, Report a Vulnerability (private), Discussions, Pull Requests)
+- **Fehler melden** an jeder Karte und jeder FAQ: öffnet auf GitHub eine Meldung, in der Karte und Link schon eingetragen sind; ganz unten auf der Seite (unter Quellen und Stand) steht der kompakte Block **Mitmachen auf GitHub · Contribute on GitHub** mit **Fehler melden**, **Sicherheitslücke melden (nicht öffentlich)**, **Diskussionen** (Fragen und Ideen) und **Änderungsvorschläge** (Pull Requests); die Beschriftung folgt der Sprachauswahl (auf Englisch Report an error, Report a Vulnerability (private), Discussions, Pull Requests)
 - Läuft komplett offline: `index.html` per Doppelklick öffnen
 - **Wöchentliche Prüfung der Quellen** auf GitHub: jeden Montag um 00:01 Uhr; Änderungen landen als Textdateien in `data/update/` (siehe unten)
 
@@ -60,7 +60,7 @@
 - Optimized for **phone, tablet and desktop**, with dark mode; on the first visit a **loading indicator** shows while the card data (about 2 MB) loads; FAQ and rules (about 2 MB) follow in the background
 - **Installable as an app** (phone and desktop), then usable without internet; every new version shows up by itself the next time you open it (the **As of** date is at the bottom of the page)
 - **Link preview** with image when shared on WhatsApp, Discord & co.
-- **Report an error** on every card and every FAQ: opens a report on GitHub with the card and link already filled in; at the bottom of the page a compact **Contribute on GitHub** block with **Report an error**, **Report a Vulnerability (private)**, **Discussions** (questions and ideas) and **Pull Requests**; the button labels follow the language selection
+- **Report an error** on every card and every FAQ: opens a report on GitHub with the card and link already filled in; at the very bottom of the page (below sources and date) a compact **Contribute on GitHub** block with **Report an error**, **Report a Vulnerability (private)**, **Discussions** (questions and ideas) and **Pull Requests**; the button labels follow the language selection
 - Works fully offline: just double-click `index.html`
 - **Weekly source check** on GitHub: every Monday at 00:01 (German time); changes are written to text files in `data/update/` (see below)
 

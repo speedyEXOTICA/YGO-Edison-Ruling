@@ -1864,15 +1864,21 @@ footer .gh svg {
 		border-color: var(--acc);
 	}
 }
+/* Fusszeile: Linie ueber den Quellen (Abstand wie frueher ueber dem GitHub-Block), GitHub-Block ganz unten */
+footer .ft-de,
+footer .ft-en {
+	margin-top: 4px;
+	padding-top: 14px;
+	border-top: 1px solid var(--line);
+}
 footer .gh {
 	display: flex;
 	flex-wrap: wrap;
 	align-items: center;
 	gap: 8px;
-	margin: 4px 0 16px;
-	padding: 14px 0;
+	margin: 11px 0 0;
+	padding: 14px 0 0;
 	border-top: 1px solid var(--line);
-	border-bottom: 1px solid var(--line);
 }
 footer .gh .ghT {
 	display: flex;
