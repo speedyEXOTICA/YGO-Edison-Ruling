@@ -2015,6 +2015,7 @@ footer .gh small {
 html {
 	-webkit-text-size-adjust: 100%;
 	text-size-adjust: 100%;
+	scroll-padding-top: calc(var(--hdrH, 0px) + 8px);
 }
 .tags,
 .tag.ok,
@@ -2176,4 +2177,16 @@ details.pe > .src {
 	overflow: hidden;
 	clip: rect(0 0 0 0);
 	white-space: nowrap;
+}
+/* Hochkontrast (Windows): aktiven Knopf sichtbar lassen, Hintergrundfarben werden dort entfernt */
+@media (forced-colors: active) {
+	#tabs button.on,
+	#glang button.on,
+	#lay button.on,
+	#ftags button.on,
+	#rnav a.on {
+		forced-color-adjust: none;
+		background: Highlight;
+		color: HighlightText;
+	}
 }

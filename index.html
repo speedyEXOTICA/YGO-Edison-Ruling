@@ -53,7 +53,7 @@
 					><button type="button" data-v="faq" data-de1="💬 FAQ (DE)" data-en="💬 FAQ (EN)">
 						💬 FAQ (DE) - FAQ (EN)</button
 					><button type="button" data-v="rules" data-de1="📖 Regeln" data-en="📖 Rules">📖 Regeln · Rules</button
-					><span class="glang" id="glang" title="Sprache · Language"
+					><span class="glang" id="glang" role="group" aria-label="Sprache · Language" title="Sprache · Language"
 						><button type="button" data-g="de">DE</button><button type="button" data-g="en">EN</button
 						><button type="button" data-g="both">DE+EN</button></span
 					>
@@ -87,7 +87,7 @@
 						<button type="button" id="optT" aria-expanded="false">
 							<span data-en="⚙️ Filters &amp; View">⚙️ Filter &amp; Ansicht</span> <span id="optA"></span
 							><b>▾</b></button
-						><span id="count"></span>
+						><span id="count" role="status"></span>
 					</div>
 					<div class="opts" id="optBox" hidden>
 						<label class="chk"
@@ -205,7 +205,7 @@
 						data-en-ph-s="e.g. “Sangan”"
 						autocomplete="off"
 					/>
-					<div class="fmeta"><span id="fcount"></span><span id="ftotal"></span></div>
+					<div class="fmeta" role="status"><span id="fcount"></span><span id="ftotal"></span></div>
 					<button type="button" class="fxt" id="fxT" aria-expanded="false"></button>
 					<div class="fx">
 						<hr />
@@ -2453,7 +2453,9 @@
 					const en = EN(),
 						bo = ED.g === "both";
 					let h =
-						'<button type="button" class="rnt"></button><a href="#rules" data-r="">' +
+						'<button type="button" class="rnt" aria-expanded="' +
+						nav.classList.contains("open") +
+						'"></button><a href="#rules" data-r="">' +
 						(en ? "Overview" : "Übersicht" + (bo ? "<small>Edison Rules</small>" : "")) +
 						"</a>";
 					rSort(en).forEach((t) => {
@@ -2591,8 +2593,9 @@
 					setView(v);
 				});
 				$("rnav").addEventListener("click", (e) => {
-					if (e.target.closest(".rnt")) {
-						$("rnav").classList.toggle("open");
+					const rt = e.target.closest(".rnt");
+					if (rt) {
+						rt.setAttribute("aria-expanded", $("rnav").classList.toggle("open"));
 						return;
 					}
 					const a = e.target.closest("a");
@@ -2600,6 +2603,7 @@
 					e.preventDefault();
 					if (a.dataset.r !== curRule) navPush(a.dataset.r ? "#rules/" + a.dataset.r : "#rules");
 					$("rnav").classList.remove("open");
+					$("rnav").querySelector(".rnt").setAttribute("aria-expanded", "false");
 					showRule(a.dataset.r, "jump");
 				});
 				$("rbody").addEventListener("click", (e) => {
