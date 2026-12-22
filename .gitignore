@@ -4,3 +4,7 @@
 Thumbs.db
 desktop.ini
 __pycache__/
+node_modules/
+sw.js linguist-vendored
+CNAME linguist-vendored
+.* linguist-vendored
