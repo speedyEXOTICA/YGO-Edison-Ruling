@@ -1,7 +1,8 @@
 /* cards-de.js - Kartendaten DEUTSCH (Uebersetzung). Gehoert zu cards-en.js, gleiche Reihenfolge, "name" = EN-Name zur Kontrolle.
 	page.de Name, page.x Kartentext, page.dn Nummern, page.rDe/.erDe Rulings/Errata .com, page.npDe/.nrDe PSCT/Rulings .net,
 	page.ctDe Kartentext (Ersatz), page.dsDe Damage-Step-Teilschritte (gleiche Reihenfolge wie page.ds),
-	page.yDe ygoretroformat-Rulings (gleiche Reihenfolge wie page.y in cards-en.js).
+	page.yDe ygoretroformat-Rulings (gleiche Reihenfolge wie page.y in cards-en.js),
+	page.arDe Archiv-Rulings (gleiche Reihenfolge wie page.ar in cards-en.js).
 	Je Karte nur name + page (die Felder, die die Seite anzeigt). */
 window.EDCARDS_DE=[
 	{
@@ -795,6 +796,9 @@ window.EDCARDS_DE=[
 			],
 			"dsDe": [
 				"Teilschritt 7 (Ende des Damage Steps) · verpflichtend · wenn diese Karte durch Kampf zerstört wird"
+			],
+			"arDe": [
+				"So läuft „Amazonische Kettenmeisterin“ richtig ab: 1. Wird diese Karte durch Kampf zerstört und auf den Friedhof gelegt, entscheidest du, ob du ihren Effekt aktivierst. 2. Aktivierst du den Effekt, zahlst du 1500 Lebenspunkte und aktivierst ihn. Dann wird geprüft, ob dein Gegner an den Effekt ketten möchte. 3. Nachdem die Kette (falls es eine gibt) abgehandelt ist, wird der Effekt abgehandelt. 3A. Sieh dir die Hand deines Gegners an und wähle 1 Monsterkarte. Gibt es dort keine Monsterkarte, verfällt der Effekt. 3B. Nimm die gewählte Monsterkarte auf deine Hand. Jetzt kannst du sie wie dein eigenes Monster verwenden."
 			]
 		}
 	},
@@ -1376,7 +1380,10 @@ window.EDCARDS_DE=[
 			"x": "Beide Spieler müssen Zauberkarten setzen, bevor sie sie aktivieren, und sie können diese bis zu ihrem nächsten Spielzug nach dem Setzen nicht aktivieren.",
 			"rDe": "<ul><li>„Benutzen“ bedeutet im Text dieser Karte „aktivieren“. Du darfst also Zauberkarten von deiner Hand als Kosten für andere Karten abwerfen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
-			"nrDe": "Beide Spieler müssen Zauberkarten setzen, bevor sie sie aktivieren, und können sie erst in ihrem nächsten Spielzug aktivieren.\n●„Verwenden“ bedeutet im Text dieser Karte „aktivieren“. Du kannst also Zauberkarten von deiner Hand für die Kosten anderer Karten abwerfen."
+			"nrDe": "Beide Spieler müssen Zauberkarten setzen, bevor sie sie aktivieren, und können sie erst in ihrem nächsten Spielzug aktivieren.\n●„Verwenden“ bedeutet im Text dieser Karte „aktivieren“. Du kannst also Zauberkarten von deiner Hand für die Kosten anderer Karten abwerfen.",
+			"yDe": [
+				"[FORUM] Nachdem „Antimagischer Duft“ erfolgreich abgehandelt wurde, müssen beide Spieler ihre Zauberkarten zuerst setzen. Die Karte annulliert nicht die Aktivierung von Karten, die schon in der Kette sind. Diese Karten sind bereits aktiviert, daher hat „Antimagischer Duft“ keine Auswirkung auf sie."
+			]
 		}
 	},
 	{
@@ -3362,7 +3369,10 @@ window.EDCARDS_DE=[
 				"Wird die ATK eines Monsters durch „Schwarzer Garten“ halbiert und wird es danach mit „Megawandler“ ausgerüstet, beträgt seine ATK das Doppelte seiner Original-ATK. Wird „Megawandler“ später annulliert oder vom Spielfeld entfernt, kehrt die ATK des Monsters auf die Hälfte zurück (wie vor der Ausrüstung mit „Megawandler“).",
 				"Spezialbeschwören du und dein Gegner mit demselben Effekt Monster, wird bei der Abhandlung des Effekts von „Schwarzer Garten“ die ATK jedes spezialbeschworenen Monsters halbiert, und je 1 Rosen-Spielmarke wird auf deine und die Spielfeldseite deines Gegners spezialbeschworen. Hat ein Spieler keine freie Monsterzone, erhält sein Gegner trotzdem eine Rosen-Spielmarke.",
 				"Ist ein Monster, das von Effekten von Zauberkarten nicht betroffen ist, auch ein Pflanzen-Monster, wird es bei der Abhandlung des zweiten Effekts von „Schwarzer Garten“ nicht zerstört, und seine ATK zählt nicht zur gesamten ATK der zerstörten Pflanzen-Monster.",
-				"Wird der zweite Effekt von „Schwarzer Garten“ aktiviert und „Ruf der Gejagten“ gekettet, um „Fossiler Pachycephalosaurier“ spezialzubeschwören, kann der Effekt von „Schwarzer Garten“ kein Monster spezialbeschwören, aber es und alle offenen Pflanzen-Monster auf dem Spielfeld werden trotzdem zerstört."
+				"Wird der zweite Effekt von „Schwarzer Garten“ aktiviert und „Ruf der Gejagten“ gekettet, um „Fossiler Pachycephalosaurier“ spezialzubeschwören, kann der Effekt von „Schwarzer Garten“ kein Monster spezialbeschwören, aber es und alle offenen Pflanzen-Monster auf dem Spielfeld werden trotzdem zerstört.",
+				"Wird ein Monster als Normal- oder Spezialbeschwörung beschworen, werden Dauereffekte, die seine ATK erhöhen oder senken, angewendet, bevor seine ATK durch den Effekt von „Schwarzer Garten“ halbiert wird. Wird zum Beispiel „Gebieterischer Ritter“ als Normal- oder Spezialbeschwörung beschworen, halbiert „Schwarzer Garten“ auch die ATK, die „Gebieterischer Ritter“ durch seinen eigenen Effekt erhalten hat. Ist „Bürde des Mächtigen“ aktiv, halbiert „Schwarzer Garten“ die bereits gesenkte ATK des Monsters.",
+				"Wird „König der Totenkopfdiener“ als Normal- oder Spezialbeschwörung beschworen, wird zuerst seine Original-ATK durch seinen Effekt festgelegt. Halbiert „Schwarzer Garten“ seine ATK, wird diese Original-ATK halbiert. Auch wenn sich danach die Anzahl von „König der Totenkopfdiener“ und/oder „Totenkopfdiener“ im Friedhof ändert, bleibt die ATK von „König der Totenkopfdiener“ bei dem von „Schwarzer Garten“ halbierten Wert.",
+				"Wird „Tyranno Infinit“ als Normal- oder Spezialbeschwörung beschworen, wird zuerst seine Original-ATK durch seinen Effekt festgelegt. Halbiert „Schwarzer Garten“ seine ATK, wird diese Original-ATK halbiert. Auch wenn sich danach die Anzahl der Dinosaurier-Monster im Friedhof seines Beherrschers ändert, bleibt die ATK von „Tyranno Infinit“ bei dem von „Schwarzer Garten“ halbierten Wert."
 			]
 		}
 	},
@@ -9789,7 +9799,8 @@ window.EDCARDS_DE=[
 				"Du kannst „Göttlicher Zorn“ nicht aktivieren, wenn „Riesenork“, „Goblin Angriffstrupp“ oder „Speer-Drache“ in Verteidigungsposition wechseln, weil das als Dauereffekt gilt.",
 				"Du kannst „Göttlicher Zorn“ aktivieren, wenn „Lava-Golem“ deinen Life Points Schaden zufügt, aber nicht, wenn „Lava-Golem“ spezialbeschworen wird.",
 				"Du kannst „Göttlicher Zorn“ aktivieren, wenn ein „LV“-Monster auf den Friedhof gelegt wird, um die nächsthöhere Stufe spezialzubeschwören (ein Aktivierungseffekt); „Göttlicher Zorn“ annulliert diesen Effekt, auch wenn es das „LV“-Monster nicht zerstören kann, weil es schon im Friedhof ist.",
-				"Nachdem du den Effekt von „Unheil verkündende Schlange“ mit „Göttlicher Zorn“ annulliert hast, kann dein Gegner den Effekt von „Unheil verkündende Schlange“ erneut aktivieren, um ihn auf seine Hand zurückzuholen, sogar in derselben Standby Phase."
+				"Nachdem du den Effekt von „Unheil verkündende Schlange“ mit „Göttlicher Zorn“ annulliert hast, kann dein Gegner den Effekt von „Unheil verkündende Schlange“ erneut aktivieren, um ihn auf seine Hand zurückzuholen, sogar in derselben Standby Phase.",
+				"Du kannst „Göttlicher Zorn“ aktivieren, wenn ein Union-Monster seinen Effekt aktiviert, um sich als Ausrüstungskarte an ein anderes Monster anzulegen, denn das ist ein Zündeffekt. Du kannst „Göttlicher Zorn“ jedoch nicht aktivieren, wenn ein Union-Monster sich selbst wieder als Monster spezialbeschwört, denn das ist ein Effekt einer Ausrüstungszauberkarte."
 			]
 		}
 	},
@@ -18712,7 +18723,8 @@ window.EDCARDS_DE=[
 				"Der Effekt von „Königstiger Wanghu“ gilt für beide Spielfeldseiten.",
 				"Betragen die ATK eines Monsters bei seiner Beschwörung durch den Effekt anderer Karten weniger als 1400, z. B. durch eine Spielfeldzauberkarte, die seine ATK senkt, wird es durch den Effekt von „Königstiger Wanghu“ zerstört (wende also alle bestehenden Modifikatoren an, bevor du entscheidest, ob das Monster zerstört wird). Wird „Gebieterischer Ritter“ beschworen, erhöht es seine eigenen ATK auf 1600, bevor „Königstiger Wanghu“ es zerstören kann.",
 				"Der Effekt von „Königstiger Wanghu“ umfasst auch Spielmarken mit 1400 ATK oder weniger.",
-				"Liegt „Königstiger Wanghu“ auf dem Spielfeld und wird „Truppen im Exil“ beschworen, wird der Effekt von „Königstiger Wanghu“ sofort aktiviert. Da an „Truppen im Exil“ nicht gekettet werden kann, zerstört „Königstiger Wanghu“ „Truppen im Exil“, bevor der Spieler am Zug „Truppen im Exil“ mit seinem Effekt als Tribut anbieten kann."
+				"Liegt „Königstiger Wanghu“ auf dem Spielfeld und wird „Truppen im Exil“ beschworen, wird der Effekt von „Königstiger Wanghu“ sofort aktiviert. Da an „Truppen im Exil“ nicht gekettet werden kann, zerstört „Königstiger Wanghu“ „Truppen im Exil“, bevor der Spieler am Zug „Truppen im Exil“ mit seinem Effekt als Tribut anbieten kann.",
+				"Wird „Königstiger Wanghu“ als Normal- oder Spezialbeschwörung beschworen und ist seine eigene ATK durch einen schon angewendeten Effekt unter 1400 gesenkt, zerstört er sich bei seiner Beschwörung selbst. (Beispiel: „Königstiger Wanghu“ und „Klingenfliege“ werden durch „Cyberdose“ gleichzeitig als Spezialbeschwörung beschworen. „Königstiger Wanghu“ hat dann 1300 ATK und wird durch seinen eigenen Effekt zerstört, und „Klingenfliege“ wird ebenfalls durch den Effekt von „Königstiger Wanghu“ zerstört.)"
 			],
 			"dn": "1-"
 		}
@@ -19669,6 +19681,9 @@ window.EDCARDS_DE=[
 				"Danach beschwört er „Drache des Lichts und der Finsternis“ als Tributbeschwörung. Spieler B aktiviert „Bodenlose Fallgrube“. Der Effekt von „Drache des Lichts und der Finsternis“ wird aktiviert, annulliert „Bodenlose Fallgrube“ und erhält 500 ATK und DEF. In der Battle Phase greift Spieler A mit „Drache des Lichts und der Finsternis“ an. Spieler B aktiviert „Sakuretsu-Rüstung“. Der zweite Effekt von „Drache des Lichts und der Finsternis“ wird nicht aktiviert und er wird von „Sakuretsu-Rüstung“ zerstört.",
 				"[FORUM] Der Effekt von „Geister-Sensenmann“, der verhindert, dass er durch Kampf zerstört wird, ist ein Dauereffekt und verwendet keine Kette. Der Effekt von „Drache des Lichts und der Finsternis“ kann ihn nicht annullieren.",
 				"[FORUM] Annulliert „Drache des Lichts und der Finsternis“ den Effekt eines 'Madolche'-Monsters, sich bei Zerstörung ins Deck zu mischen, wird der Effekt nicht erneut aktiviert. Der Unterschied zwischen einem 'Madolche'-Effekt und einem 'Lightsworn'-Effekt liegt darin, ob etwas während eines Zeitraums geschieht (Lightsworn) oder wenn ein bestimmtes auslösendes Ereignis eintritt (Madolche)."
+			],
+			"arDe": [
+				"Wird „Drache des Lichts und der Finsternis“ beschworen oder offen umgedreht, während „Kräfte rauben“ aktiv ist, wird sein erster Effekt annulliert. Sein zweiter Effekt wird trotzdem jedes Mal aktiviert, wenn eine Zauberkarte, eine Fallenkarte oder der Effekt eines Effektmonsters aktiviert wird, aber der Effekt von „Drache des Lichts und der Finsternis“ wird annulliert. Die Aktivierung der Zauberkarte, Fallenkarte oder des Effekts wird also nicht annulliert, und „Drache des Lichts und der Finsternis“ verliert keine ATK oder DEF. Sein dritter Effekt, der aktiviert wird, wenn er zerstört und auf den Friedhof gelegt wird, wird nicht annulliert, da dieser Effekt aktiviert und abgehandelt wird, während „Drache des Lichts und der Finsternis“ nicht auf dem Spielfeld ist."
 			]
 		}
 	},
@@ -23335,7 +23350,12 @@ window.EDCARDS_DE=[
 				"[FORUM] „Tal der Toten“ hindert „Schatteneinsperrender Spiegel“ nicht daran, den Effekt von „Sangan“ zu annullieren.",
 				"[FORUM] „Tal der Toten“ hindert „Solemn Warning“ nicht daran, die Beschwörung von „Maschinenwesen Festung“ oder „Grapha, Dragon Lord of Dark World“ aus dem Friedhof zu annullieren."
 			],
-			"dn": "321-"
+			"dn": "321-",
+			"arDe": [
+				"„Tal der Toten“ annulliert jeden Effekt, der eine oder mehrere Karten im Friedhof als Ziel wählt. Daher annulliert „Tal der Toten“ SEHR WOHL den Effekt von: „Wiedergeburt“, „Voreiliges Begräbnis“, „Ruf der Gejagten“, „Frage“, „Ersatzsoldat“, „Speer-Idiot“, „Seichtes Grab“, „Magier des Glaubens“, „Gewebekrug“, „Pinguinritter“ und „Agido“.",
+				"„Tal der Toten“ annulliert KEINE Effekte, die keine Karte im Friedhof als Ziel wählen. Daher annulliert „Tal der Toten“ NICHT die Effekte von „Dunkle Todesfurcht“ (wenn sie zerstört und auf den Friedhof gelegt wird), „Wiederbelebungsschleim“, „Falcos der Geflügelte Gelehrte“, „Zweiköpfiger Behemoth“, „Mystischer Schakalritter“ und „Vampirbaby“ (früher Red-Moon Baby).",
+				"Liegt „Tal der Toten“ auf dem Spielfeld, kannst du „Gilasaurus“ mit seinem Effekt als Spezialbeschwörung beschwören, aber der Effekt, durch den dein Gegner eine Spezialbeschwörung durchführen darf, wird annulliert."
+			]
 		}
 	},
 	{
@@ -29675,6 +29695,13 @@ window.EDCARDS_DE=[
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
 			"yDe": [
 				"Kartenname aktualisiert von „Frog the Jam“"
+			],
+			"arDe": [
+				"Du kannst diese Karte nicht mit dem Effekt von „Täuschungsfrosch“ von deinem Deck auf deine Hand nehmen.",
+				"Du kannst eine Kopie dieser Karte nicht mit dem Effekt von „Täuschungsfrosch“ von deinem Friedhof auf deine Hand nehmen.",
+				"Mit der zusätzlichen Normalbeschwörung von „Austauschfrosch“ kannst du diese Karte nicht als Normalbeschwörung beschwören.",
+				"Diese Karte („Frog the Jam“, heute „Schleimkröte“) zählt nicht zu den „Frosch“-Monstern, die du kontrollierst, wenn der Effekt von „Flipp-Flopp-Frosch“ abgehandelt wird. „Flipp-Flopp-Frosch“ zählt sich selbst aber als „Frosch“-Monster, auch wenn er durch Kampf zerstört wurde.",
+				"Für die Aktivierung des Effekts von „Einhornfrosch“, der eine Zauber- oder Fallenkarte deines Gegners zerstört, gilt diese Karte nicht als „Frosch“-Monster, und sie wird auch sonst nie als „Frosch“-Monster behandelt. Um den Effekt aktivieren zu dürfen, muss der Spieler von „Einhornfrosch“ ein anderes offenes „Frosch“-Monster kontrollieren."
 			]
 		}
 	},
