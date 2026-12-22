@@ -3,6 +3,8 @@
 	page.en Name, page.t Typ, page.d Datum, page.b Bannliste, page.ct Kartentext .com, page.r/.er Rulings/Errata .com,
 	page.np PSCT .net, page.nr Rulings .net, page.ds Damage-Step-Teilschritte (Rule Compendium, Substep Triggers),
 	page.y ygoretroformat [EN,""], page.pg/.yu Quellseiten, page.erNote Hinweis zu den Errata,
+	page.ar Archiv-Rulings [EN,""] (alte Konami-Card-FAQ 2008/09 bzw. alte edisonformat.net-Rulings 2023, nur noch auf
+	web.archive.org), page.au Quellseite dazu,
 	page.nn Name auf edisonformat.net, page.al fruehere Namen, page.g Sammel-Eintrag (Gruppe),
 	page.fs erstes TCG-Set [Kartennummer, Set, Datum] (YGOPRODeck, tools/erstes_set.py),
 	page.pe gedruckter Text vor der Errata, nur wenn anders als ct (YGO_ProxyForge, tools/text_vor_errata.py).
@@ -1524,7 +1526,14 @@ window.EDCARDS=[
 			"yu": "https://ygoretroformat.com/rulings/amazoness-chain-master/",
 			"ds": [
 				"Substep 7 (End of the Damage Step) · mandatory · when this card is destroyed by battle"
-			]
+			],
+			"ar": [
+				[
+					"Here's the proper sequence for \"Amazoness Chain Master\": 1. When this card is destroyed and sent to the Graveyard as a result of battle, choose to activate its effect or not. 2. If you choose to activate the effect, pay 1500 Life Points and activate it. Then see if your opponent wants to chain to the effect. 3. After the chain is resolved (if any), resolve the effect. 3A. Look at your opponent's hand and choose 1 Monster Card. If there are no Monster Cards, the effect disappears. 3B. Add the Monster Card you chose to your hand. Now you can use it like your monster.",
+					""
+				]
+			],
+			"au": "https://web.archive.org/web/20081215031016/http://www.yugioh-card.com/en/gameplay/faqs/cardfaqs/default_ac.html"
 		}
 	},
 	{
@@ -2659,7 +2668,14 @@ window.EDCARDS=[
 			"ct": "Both players must Set Spell Cards before activating them, and cannot activate them until their next turn.",
 			"pg": "individual-rulings-a-c",
 			"np": "No Edison-Accurate PSCT available for this card.",
-			"nr": "Both players must Set Spell Cards before activating them, and can't activate them until their next turn.\n●The use in this card's text means activate. So you may discard Spell Cards from your hand for the cost of other cards."
+			"nr": "Both players must Set Spell Cards before activating them, and can't activate them until their next turn.\n●The use in this card's text means activate. So you may discard Spell Cards from your hand for the cost of other cards.",
+			"y": [
+				[
+					"[FORUM] \"Anti-Spell Fragrance\" makes it so both players must first Set their Spell Cards after it successfully resolves. It does not negate the activation of cards already on the Chain. In addition, the cards on the chain are already activated so \"Anti-Spell Fragrance\" will not have any effect on them.",
+					""
+				]
+			],
+			"yu": "https://ygoretroformat.com/rulings/anti-spell-fragrance/"
 		}
 	},
 	{
@@ -6534,6 +6550,18 @@ window.EDCARDS=[
 				],
 				[
 					"If the second effect of \"Black Garden\" is activated and \"Call of the Haunted\" is chained, Special Summoning \"Fossil Dyna Pachycephalo\", the effect of \"Black Garden\" cannot Special Summon a monster, but it and all face-up Plant-Type monsters on the field are still destroyed.",
+					""
+				],
+				[
+					"When a monster is Normal or Special Summoned, any Continuous Effects that increase or decrease the monster's ATK are applied before halving the monster's ATK with the effect of \"Black Garden\". For example, If \"Command Knight\" is Normal or Special Summoned, when \"Black Garden\" halves its ATK it also halves the ATK \"Command Knight\" gained from its effect. If \"Burden of the Mighty\" is active, the monster's reduced ATK is halved by \"Black Garden\".",
+					""
+				],
+				[
+					"If \"King of the Skull Servants\" is Normal or Special Summoned, first its original ATK is set by its effect. When \"Black Garden\" halves its ATK, it will halve the original ATK, and even if the number of \"King of the Skull Servants\" and/or \"Skull Servant\" in the GY changes afterwards, the ATK of the \"King of the Skull Servants\" remains at the halved value set by \"Black Garden\".",
+					""
+				],
+				[
+					"If \"Tyranno Infinity\" is Normal or Special Summoned, first its original ATK is set by its effect. When \"Black Garden\" halves its ATK, it will halve the original ATK, and even if the number of Dinosaur-Type monsters in its controller's GY changes, the ATK of \"Tyranno Infinity\" remains at the halved value set by \"Black Garden\".",
 					""
 				]
 			],
@@ -19276,6 +19304,10 @@ window.EDCARDS=[
 				],
 				[
 					"After you negate the effect of \"Sinister Serpent\" with \"Divine Wrath\", your opponent can activate the effect of \"Sinister Serpent\" again to return it to his hand, even during the same Standby Phase.",
+					""
+				],
+				[
+					"You can activate \"Divine Wrath\" when any Union Monster activates its effect to equip itself to another monster, because that is an Ignition Effect. However, you cannot activate \"Divine Wrath\" when a Union Monster Special Summons itself back as a monster, because that is an effect of an Equip Spell Card.",
 					""
 				]
 			],
@@ -36821,6 +36853,10 @@ window.EDCARDS=[
 				[
 					"If \"King Tiger Wanghu\" is on the field, and \"Exiled Force\" is Summoned, the effect of \"King Tiger Wanghu\" immediately activates. Since \"Exiled Force\" cannot be chained, \"King Tiger Wanghu\" will destroy \"Exiled Force\" before the turn player can Tribute \"Exiled Force\" using its effect.",
 					""
+				],
+				[
+					"If \"King Tiger Wanghu\" is Normal Summoned or Special Summoned, and its own ATK is reduced below 1400 by a pre-existing effect, then it destroys itself when Summoned. (Example: \"King Tiger Wanghu\" and \"Bladefly\" are Special Summoned simultaneously by \"Cyber Jar\". The ATK of \"King Tiger Wanghu\" is 1300, and it is destroyed by its own effect (and \"Bladefly\" is also destroyed by the effect of \"King Tiger Wanghu\").",
+					""
 				]
 			],
 			"yu": "https://ygoretroformat.com/rulings/king-tiger-wanghu/"
@@ -38745,7 +38781,14 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/light-and-darkness-dragon/"
+			"yu": "https://ygoretroformat.com/rulings/light-and-darkness-dragon/",
+			"ar": [
+				[
+					"If \"Light and Darkness Dragon\" is Summoned or flipped face-up while \"Skill Drain\" is active, \"Light and Darkness Dragon's\" first effect will be negated. Its second effect will still activate whenever a Spell, Trap, or effect of an Effect Monster is activated, but the effect of \"Light and Darkness Dragon\" will be negated so the activation of the Spell, Trap, or effect of Effect Monster will not be negated and \"Light and Darkness Dragon\" will not lose ATK or DEF. Its third effect that activates when it is destroyed and sent to the Graveyard will not be negated because this effect activates and resolves while \"Light and Darkness Dragon\" is not on the field.",
+					""
+				]
+			],
+			"au": "https://web.archive.org/web/20090116081601/http://www.yugioh-card.com/en/gameplay/faqs/cardfaqs/default_lo.html"
 		}
 	},
 	{
@@ -45884,7 +45927,22 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/necrovalley/"
+			"yu": "https://ygoretroformat.com/rulings/necrovalley/",
+			"ar": [
+				[
+					"\"Necrovalley\" negates any effect that targets a card or cards in the Graveyard. So \"Necrovalley\" WILL negate the effect of: \"Monster Reborn\", \"Premature Burial\", \"Call of the Haunted\", \"Question\", \"Backup Soldier\", \"Spear Cretin\", \"The Shallow Grave\", \"Magician of Faith\", \"Fiber Jar\", \"Penguin Knight\", and \"Agido\".",
+					""
+				],
+				[
+					"\"Necrovalley\" will NOT negate effects that do not target a card or cards in the Graveyard. So \"Necrovalley\" will NOT negate the effects of \"Dark Necrofear\" (when destroyed and sent to the Graveyard), \"Revival Jam\", \"Winged Sage Falcos\", \"Twin-Headed Behemoth\", \"Mystical Knight of Jackal\", and \"Red-Moon Baby\".",
+					""
+				],
+				[
+					"If \"Necrovalley\" is on the field, you can Special Summon \"Gilasaurus\" using its effect, but the effect that lets your opponent Special Summon is negated.",
+					""
+				]
+			],
+			"au": "https://web.archive.org/web/20090116081601/http://www.yugioh-card.com/en/gameplay/faqs/cardfaqs/default_lo.html"
 		}
 	},
 	{
@@ -58345,7 +58403,30 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/slime-toad/"
+			"yu": "https://ygoretroformat.com/rulings/slime-toad/",
+			"ar": [
+				[
+					"You cannot add this card from your Deck to your hand via the effect of 'Dupe Frog'.",
+					""
+				],
+				[
+					"You may not add a copy of this card from your GY to your hand by using the effect of 'Dupe Frog'.",
+					""
+				],
+				[
+					"When using the effect of 'Swap Frog', it is not possible to normal summon this card, using the 'additional frog summon'.",
+					""
+				],
+				[
+					"This card - namely, 'Frog the Jam', also known as 'Slime Toad', is not counted among the quantity of 'Frog' monsters you control when resolving the effect of the 'Flip Flop Frog'. However, a 'Flip Flop Frog' will consider itself a 'Frog' Monster, even under such circumstance that it were to be considered a monster destroyed via the art of combat.",
+					""
+				],
+				[
+					"In regards to the procedure surrounding the legal activation of the triggered effect of 'Unifrog' (that which destroys a Spell Card or Trap Card the opponent controls in their Spell Card and Trap Card Zone), this card is not treated as a monster utilizing the 'Frog' epithet; conversely, this monster is not, nor ever, treated as a 'Frog' monster; in order to legally declare the activation of the aforementioned activated trigger effect, another 'Frog' monster face-up under the 'Unifrog' player's control would be required.",
+					""
+				]
+			],
+			"au": "https://web.archive.org/web/20231019210042/https://edisonformat.net/data/json/rulings.json"
 		}
 	},
 	{

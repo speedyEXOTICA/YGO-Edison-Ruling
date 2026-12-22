@@ -519,6 +519,11 @@ mark {
 	color: var(--mut);
 	margin: 2px 0 6px;
 }
+/* Woerter ganz lassen, nur lange Adressen umbrechen (sonst greift break-all aus .sec .src / .net .src) */
+.sec .yrf .src {
+	word-break: normal;
+	overflow-wrap: anywhere;
+}
 .yrf ul {
 	margin: 4px 0;
 	padding-left: 20px;
@@ -526,6 +531,18 @@ mark {
 .tag.y {
 	border-color: #8e5bb5;
 	color: #8653ad;
+}
+/* Archiv-Rulings (alte Konami-Card-FAQ, fruehere edisonformat.net-Rulings): wie .yrf, nur grau */
+.yrf.arc {
+	border-color: #6b7280;
+	background: color-mix(in srgb, #6b7280 6%, var(--card));
+}
+.yrf.arc .yt {
+	color: #5b6270;
+}
+.tag.a {
+	border-color: #6b7280;
+	color: #5b6270;
 }
 footer {
 	font-size: 12px;
@@ -1420,6 +1437,9 @@ body:not(.faqv) #faqView {
 	.yrf {
 		background: var(--card) linear-gradient(rgba(142, 91, 181, 0.06), rgba(142, 91, 181, 0.06));
 	}
+	.yrf.arc {
+		background: var(--card) linear-gradient(rgba(107, 114, 128, 0.06), rgba(107, 114, 128, 0.06));
+	}
 	.col.cen {
 		color: var(--fg);
 	}
@@ -1569,6 +1589,14 @@ summary .pc {
 	}
 	.tag.y {
 		border-color: #b48ddb;
+	}
+	.yrf.arc .yt,
+	.tag.a {
+		color: #a3abb8;
+	}
+	.yrf.arc,
+	.tag.a {
+		border-color: #8b93a1;
 	}
 	.tag.ok {
 		border-color: #4fbf7f;
@@ -1839,6 +1867,11 @@ footer .sw.sy {
 }
 footer .sw.sf {
 	background: #4a5fc1;
+}
+footer .sw.sa {
+	border: 1px dashed #6b7280;
+	background: rgba(107, 114, 128, 0.3);
+	background: color-mix(in srgb, #6b7280 30%, transparent);
 }
 footer .gh svg {
 	width: 14px;

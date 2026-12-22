@@ -332,6 +332,11 @@
 						Quellenangabe, bei Widerspruch gilt edisonformat.net)
 					</li>
 					<li>
+						<i class="sw sa"></i><b>Grau:</b> Archiv, einzelne offizielle Rulings aus Konamis alter Card-FAQ (2008/09)
+						und frühere Rulings von edisonformat.net, beide nur noch auf
+						<a href="https://web.archive.org/" target="_blank" rel="noopener">web.archive.org</a>
+					</li>
+					<li>
 						<i class="sw sf"></i><b>Blau:</b> <span class="nFaq"></span>FAQs von
 						<a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> („geprüft“ = dort
 						verifiziert)
@@ -374,6 +379,11 @@
 						<i class="sw sy"></i><b>Purple:</b> further Pre-UTW rulings from
 						<a href="https://ygoretroformat.com/rulings/" target="_blank" rel="noopener">ygoretroformat.com</a> (no
 						source cited; in case of conflict, edisonformat.net applies)
+					</li>
+					<li>
+						<i class="sw sa"></i><b>Grey:</b> archive, a few official rulings from Konami's old card FAQ (2008/09) and
+						earlier rulings from edisonformat.net, both only available on
+						<a href="https://web.archive.org/" target="_blank" rel="noopener">web.archive.org</a>
 					</li>
 					<li>
 						<i class="sw sf"></i><b>Blue:</b> <span class="nFaq"></span>FAQs from
@@ -705,7 +715,7 @@
 					c.k = [c.en, c.de, ...al].map(tight).join("|");
 					c.kw = [c.en, c.de, ...al].map(norm).join(" | ");
 				}
-				const hasR = (c) => !!(c.r || c.er || c.nr || c.np || c.fq || c.y);
+				const hasR = (c) => !!(c.r || c.er || c.nr || c.np || c.fq || c.y || c.ar);
 				C.forEach((c, i) => {
 					keys(c, i);
 					c.hasR = hasR(c);
@@ -865,6 +875,7 @@
 					if (c.r) tags.push('<span class="tag r">Rulings</span>');
 					if (c.er) tags.push('<span class="tag e">Errata</span>');
 					if (c.y) tags.push('<span class="tag y">ygoretroformat</span>');
+					if (c.ar) tags.push('<span class="tag a">' + T("Archiv", "Archive") + "</span>");
 					if (c.nm) tags.push('<span class="tag gap">' + T("DE-Name fehlt", "no German name") + "</span>");
 					if (c.g && !c.gf) tags.push('<span class="tag">' + T("Allgemein", "General") + "</span>");
 					if (c.np || c.nr) tags.push('<span class="tag n">edisonformat.net</span>');
@@ -1128,6 +1139,7 @@
 								"</p>") +
 						dsB(c) +
 						(c.y ? yrf(c) : "") +
+						(c.ar ? arB(c) : "") +
 						"</section>"
 					);
 				}
@@ -1194,6 +1206,50 @@
 							false,
 						) +
 						mkLeg(mkVis(c.y.map((x) => x[0]).join(" "), c.y.map((x) => x[1] || "").join(" ")), new Set()) +
+						"</div>"
+					);
+				}
+				// Archiv-Rulings (page.ar/.au): alte Konami-Card-FAQ 2008/09 oder alte edisonformat.net-Rulings, nur noch auf web.archive.org
+				function arB(c) {
+					const ul = (a) => "<ul>" + a.map((x) => "<li>" + esc(x).replace(/&quot;/g, '"') + "</li>").join("") + "</ul>";
+					const k = /yugioh-card\.com/.test(c.au || ""),
+						de = c.ar.every((x) => x[1]);
+					return (
+						'<div class="yrf arc"><div class="yt">' +
+						(k ? "Konami Card FAQ <span>" : "Edisonformat.net <span>") +
+						(k
+							? T("(Archiv, Stand Dez. 2008/Jan. 2009)", "(archive, Dec 2008/Jan 2009)")
+							: T("(Archiv, frühere Rulings, Stand Okt. 2023)", "(archive, earlier rulings, Oct 2023)")) +
+						'</span></div><div class="src">' +
+						T("Quelle:", "Source:") +
+						' <a href="' +
+						esc(c.au) +
+						'" title="' +
+						esc(c.au) +
+						'" target="_blank" rel="noopener">web.archive.org · ' +
+						(k ? "yugioh-card.com" : "edisonformat.net") +
+						"</a> · " +
+						(k
+							? T(
+									"Offizielle Rulings von Konami (Kopie der Upper-Deck-Datenbank) aus der Zeit vor dem Edison-Format, die sonst nirgends auf dieser Seite stehen. Konami hat die Seite später entfernt.",
+									"Official Konami rulings (copy of the Upper Deck database) from before the Edison Format that are not listed anywhere else on this site. Konami later removed the page.",
+								)
+							: T(
+									"Frühere Rulings von edisonformat.net, die dort heute nicht mehr stehen.",
+									"Earlier rulings from edisonformat.net that are no longer listed there.",
+								)) +
+						T(" Bei Widerspruch gilt edisonformat.net.", " In case of conflict, edisonformat.net takes precedence.") +
+						"</div>" +
+						both(
+							bx(ul(c.ar.map((x) => x[0]))),
+							de
+								? bx(ul(c.ar.map((x) => x[1])))
+								: c.ar.some((x) => x[1])
+									? bx(ul(c.ar.map((x) => x[1] || "(Übersetzung folgt) " + x[0])))
+									: "",
+							false,
+						) +
+						mkLeg(mkVis(c.ar.map((x) => x[0]).join(" "), c.ar.map((x) => x[1] || "").join(" ")), new Set()) +
 						"</div>"
 					);
 				}
@@ -1443,6 +1499,7 @@
 							) +
 							"</p>";
 					if (c.y && c.g) h += yrf(c);
+					if (c.ar && c.g) h += arB(c);
 					h += "</section>" + (c.g ? "" : net(c)) + (c.fq ? faq(c) : "") + (c.g ? "" : "</div>");
 					h += window.ED_GH ? ED_GH.card(c) : "";
 					b.innerHTML = h;
@@ -1529,6 +1586,10 @@
 								(c.ds || []).join(" ") +
 								" " +
 								(c.dsDe || []).join(" ") +
+								" " +
+								(c.y || []).map((x) => x[0] + " " + x[1]).join(" ") +
+								" " +
+								(c.ar || []).map((x) => x[0] + " " + x[1]).join(" ") +
 								" " +
 								(c.fq || [])
 									.map((j) => {
@@ -2697,6 +2758,8 @@
 							for (const k in d.page) {
 								if (k === "yDe") {
 									if (e.page.y) e.page.y = e.page.y.map((r, j) => [r[0], d.page.yDe[j] || ""]);
+								} else if (k === "arDe") {
+									if (e.page.ar) e.page.ar = e.page.ar.map((r, j) => [r[0], d.page.arDe[j] || ""]);
 								} else e.page[k] = d.page[k];
 							}
 					});

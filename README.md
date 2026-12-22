@@ -39,6 +39,7 @@
 | [edisonformat.net](https://edisonformat.net) | Überarbeitete Rulings (Post-UTW), Edison-PSCT, Regeln, Damage-Step-Teilschritte, Originaldokumente |
 | [edisonrulings.org](https://edisonrulings.org) | FAQ / Karten-Interaktionen |
 | [ygoretroformat](https://ygoretroformat.com) | Zusätzliche Rulings |
+| [web.archive.org](https://web.archive.org) | Archiv: einzelne Rulings aus Konamis alter Card-FAQ (2008/09) und frühere Rulings von edisonformat.net, Regelbuch 7.1, Gameplay-FAQ und Turnierstrafen von Konami |
 | [edisonformat.com/legal-sets](https://www.edisonformat.com/legal-sets.html) | Legale Sets |
 | [YGOPRODeck](https://ygoprodeck.com/) | Erstes TCG-Set je Karte |
 | [YGO_ProxyForge](https://github.com/GregorioCavulla/YGO_ProxyForge) | Gedruckter Text vor der Errata (MIT-Lizenz) |
@@ -77,6 +78,7 @@
 | [edisonformat.net](https://edisonformat.net) | Revised rulings (post-UTW), Edison PSCT, rules, Damage Step substeps, original documents |
 | [edisonrulings.org](https://edisonrulings.org) | FAQ / card interactions |
 | [ygoretroformat](https://ygoretroformat.com) | Additional rulings |
+| [web.archive.org](https://web.archive.org) | Archive: a few rulings from Konami's old card FAQ (2008/09) and earlier edisonformat.net rulings, rulebook 7.1, gameplay FAQ and tournament penalties from Konami |
 | [edisonformat.com/legal-sets](https://www.edisonformat.com/legal-sets.html) | Legal sets |
 | [YGOPRODeck](https://ygoprodeck.com/) | First TCG set per card |
 | [YGO_ProxyForge](https://github.com/GregorioCavulla/YGO_ProxyForge) | Printed text before errata (MIT license) |
