@@ -1,0 +1,4 @@
+# Sprachstatistik auf GitHub (Linguist): diese Dateien zählen nicht mit
+sw.js linguist-vendored
+CNAME linguist-vendored
+.* linguist-vendored
