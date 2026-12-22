@@ -33,6 +33,8 @@
 		<link rel="apple-touch-icon" href="data/img/apple-touch-icon.png" />
 		<link rel="manifest" href="data/css/manifest.webmanifest" />
 		<meta name="apple-mobile-web-app-title" content="Edison Rulings" />
+		<!-- Stand der Seite (Fusszeile). Setzt die GitHub Action "Seite aktualisieren" bei jeder Aenderung selbst. -->
+		<meta name="ed-stand" content="2026-12-22" />
 		<link rel="stylesheet" href="data/css/style.css" />
 	</head>
 	<body>
@@ -303,11 +305,18 @@
 						Quellenangabe, bei Widerspruch gilt edisonformat.net)
 					</li>
 					<li>
-						<i class="sw sf"></i><b>Blau:</b> 10.952 FAQs von
+						<i class="sw sf"></i><b>Blau:</b> <span class="nFaq"></span>FAQs von
 						<a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> („geprüft“ = dort
 						verifiziert)
 					</li>
 				</ul>
+				<p>
+					<b>Außerdem:</b> legale Sets von
+					<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>,
+					erstes TCG-Set je Karte von <a href="https://ygoprodeck.com/" target="_blank" rel="noopener">YGOPRODeck</a>,
+					gedruckter Text vor der Errata von
+					<a href="https://github.com/GregorioCavulla/YGO_ProxyForge" target="_blank" rel="noopener">YGO_ProxyForge</a>
+				</p>
 				<p>
 					<b>Bannliste (März 2010, edisonformat.net):</b> <span class="tag b0">Verboten</span>
 					<span class="tag b1">Limitiert</span> <span class="tag b2">Semi-limitiert</span>
@@ -321,7 +330,7 @@
 					<b>Übersetzung:</b> Rulings, PSCT und FAQs sind im Original englisch, die deutsche Fassung ist von Übersetzern
 					&amp; KI übersetzt. Deutsche Kartennamen und Kartentexte stammen aus der deutschen Kartenliste.
 				</p>
-				<p><b>Stand:</b> 22.12.2026</p>
+				<p><b>Stand:</b> <span class="stand"></span></p>
 			</div>
 			<div class="ft-en">
 				<p><b>Sources</b></p>
@@ -340,11 +349,18 @@
 						source cited; in case of conflict, edisonformat.net applies)
 					</li>
 					<li>
-						<i class="sw sf"></i><b>Blue:</b> 10,952 FAQs from
+						<i class="sw sf"></i><b>Blue:</b> <span class="nFaq"></span>FAQs from
 						<a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> (“verified” =
 						verified there)
 					</li>
 				</ul>
+				<p>
+					<b>Also:</b> legal sets from
+					<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>,
+					first TCG set per card from <a href="https://ygoprodeck.com/" target="_blank" rel="noopener">YGOPRODeck</a>,
+					printed text before errata from
+					<a href="https://github.com/GregorioCavulla/YGO_ProxyForge" target="_blank" rel="noopener">YGO_ProxyForge</a>
+				</p>
 				<p>
 					<b>Banlist (March 2010, edisonformat.net):</b> <span class="tag b0">Forbidden</span>
 					<span class="tag b1">Limited</span> <span class="tag b2">Semi-Limited</span>
@@ -358,7 +374,7 @@
 					<b>Translation:</b> Rulings, PSCT and FAQs are originally in English; the German version is translated by
 					translators &amp; AI. German card names and card texts come from the German card list.
 				</p>
-				<p><b>As of:</b> 2026-12-22</p>
+				<p><b>As of:</b> <span class="stand"></span></p>
 			</div>
 		</footer>
 		<script>
@@ -413,7 +429,18 @@
 					const b = e.target.closest("button");
 					if (b && b.dataset.g !== ED.g) ED.set(b.dataset.g);
 				});
-				/* fix_runde9: Ladeanzeige, bis die Daten da sind (erster Aufruf ca. 4 MB), start() ersetzt sie durch die Liste. Reiter-Klick waehrend des Ladens wird gemerkt und nach dem Start ausgefuehrt (boot). */
+				// Stand der Seite in der Fusszeile (aus <meta name="ed-stand">, setzt die GitHub Action)
+				{
+					const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(
+						(document.querySelector('meta[name="ed-stand"]') || {}).content || "",
+					);
+					if (m) {
+						document.querySelectorAll(".ft-de .stand").forEach((e) => (e.textContent = m[3] + "." + m[2] + "." + m[1]));
+						document.querySelectorAll(".ft-en .stand").forEach((e) => (e.textContent = m[0]));
+					}
+				}
+				// Ladeanzeige, bis die Kartendaten da sind; start() ersetzt sie durch die Liste. Ein Reiter-Klick waehrend
+				// des Ladens wird gemerkt und nach dem Start ausgefuehrt (boot).
 				{
 					const l = document.getElementById("list");
 					if (l && !l.firstChild) {
@@ -431,7 +458,7 @@
 					window.edWantTab = b.dataset.v;
 					document.querySelectorAll("#tabs button[data-v]").forEach((x) => x.classList.toggle("on", x === b));
 				});
-				/* fix_runde9: kurzer Platzhalter (data-ph-s), wenn der lange nicht ins Suchfeld passt (Handy 320-360 px) */
+				// kurzer Platzhalter (data-ph-s), wenn der lange nicht ins Suchfeld passt (Handy 320-360 px)
 				{
 					const C = document.createElement("canvas").getContext("2d");
 					const fit = (el) => {
@@ -457,8 +484,9 @@
 			})();
 		</script>
 		<script>
-			/* fix_github11: GitHub-Knoepfe. "Fehler melden" oeffnet ein neues Issue mit der Vorlage .github/ISSUE_TEMPLATE/fehler-melden.yml;
-title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids der Felder in der Vorlage). Repository-Adresse nur hier und in der Fusszeile. */
+			/* GitHub-Knoepfe. "Fehler melden" oeffnet ein neues Issue mit der Vorlage .github/ISSUE_TEMPLATE/fehler-melden.yml;
+				title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids der Felder in der Vorlage).
+				Repository-Adresse nur hier und in der Fusszeile. */
 			(function () {
 				const REPO = "https://github.com/speedyexotica/YGO-Edison-Ruling",
 					SITE = "https://rulings.speedy-tools.info/",
@@ -556,18 +584,9 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 				});
 			})();
 		</script>
-		<script>
-			window.ED_FILES = [
-				["EDCARDS", "cards-en.js"],
-				["EDCARDS_DE", "cards-de.js"],
-				["EDFAQ", "faq-en.js"],
-				["EDFAQ_DE", "faq-de.js"],
-			];
-		</script>
+		<!-- Kartendaten sofort, FAQ und Regeln (faq-en.js, faq-de.js) laedt boot() erst nach der Kartenliste nach -->
 		<script src="data/js/cards-en.js"></script>
 		<script src="data/js/cards-de.js"></script>
-		<script src="data/js/faq-en.js"></script>
-		<script src="data/js/faq-de.js"></script>
 		<script>
 			function start(D) {
 				const C = D.cards;
@@ -589,9 +608,13 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					tmp.innerHTML = h || "";
 					return tmp.textContent;
 				};
-				const F = window.EDFAQ || { tags: [], items: [], slug: {} };
-				const FTL = new Map(F.tags.map((x) => [x.id, x.de || x.label]));
-				if (FTL.has("missing-timing")) FTL.set("missing-timing", "Zeitpunkt verpassen");
+				// FAQ und Regeln kommen erst nach der Kartenliste: faqInit() baut alles Abhaengige neu, sobald faq-en.js
+				// und faq-de.js geladen sind. Bis dahin zeigen FAQ- und Regel-Reiter eine Ladeanzeige.
+				let F = { tags: [], items: [], slug: {} },
+					R = { topics: [] },
+					faqOk = false,
+					faqSt = 0; // 0 FAQ wird geladen, 1 da, 2 fehlt
+				const FTL = new Map();
 				const FTLE = {
 					segoc: "SEGOC",
 					priority: "Priority",
@@ -616,9 +639,6 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					"battle-phase": "Battle Phase",
 					"battle-replay": "Battle Replay",
 				};
-				F.tags.forEach((x) => {
-					if (x.label && !FTLE[x.id]) FTLE[x.id] = x.label;
-				});
 				const tl = (id) =>
 					window.ED_UI.g === "en"
 						? FTLE[id] || id.charAt(0).toUpperCase() + id.slice(1).replace(/-/g, " ")
@@ -631,26 +651,6 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					t: "Gruppe",
 					fq: [],
 				};
-				{
-					const byEn = new Map();
-					C.forEach((c) => {
-						byEn.set(tight(c.en), c);
-						if (c.nn) byEn.set(tight(c.nn), c);
-					});
-					F.items.forEach((it, j) => {
-						let hit = 0;
-						(it.c || []).forEach((n) => {
-							const c = byEn.get(tight(n));
-							if (c) {
-								if (!c.fq) c.fq = [];
-								if (!c.fq.includes(j)) c.fq.push(j);
-								hit = 1;
-							}
-						});
-						if (!hit) GEN.fq.push(j);
-					});
-					if (GEN.fq.length) C.push(GEN);
-				}
 				const xAl = (c) => {
 					const o = [];
 					[c.en, c.de].forEach((s) => {
@@ -669,12 +669,16 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					if (m) o.push((m[1] === "Elemental" ? "E-HERO" : "D-HERO") + m[2]);
 					return o;
 				};
-				C.forEach((c, i) => {
+				function keys(c, i) {
 					c.i = i;
 					const al = (c.al || []).concat(xAl(c));
 					c.k = [c.en, c.de, ...al].map(tight).join("|");
 					c.kw = [c.en, c.de, ...al].map(norm).join(" | ");
-					c.hasR = !!(c.r || c.er || c.nr || c.np || c.fq || c.y);
+				}
+				const hasR = (c) => !!(c.r || c.er || c.nr || c.np || c.fq || c.y);
+				C.forEach((c, i) => {
+					keys(c, i);
+					c.hasR = hasR(c);
 				});
 				const byName = new Map();
 				C.forEach((c) => {
@@ -724,12 +728,13 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 				const PAGE = 60,
 					PAGE_M = 20;
 				const pgN = () => ($("open").checked && matchMedia("(max-width:900px)").matches ? PAGE_M : PAGE);
+				const ldBox = (m) => '<div class="ldg" role="status"><i aria-hidden="true"></i><b>' + m + "</b></div>";
 				const esc = (s) =>
 					String(s).replace(
 						/[&<>"']/g,
 						(m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[m],
 					);
-				/* fix_runde7 21.12.2026 */
+				// Suchbegriff als Muster fuer die Markierung: Umlaute, ae/oe/ue und ss/ß gelten als gleich
 				function hlP(t) {
 					const Q = {
 							a: "[aàáâãäå]",
@@ -788,7 +793,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						.join("");
 				}
 				function linkify(html) {
-					// make quoted card names clickable (fix_seite14: auch innere ‚Namen‘)
+					// Kartennamen in Anfuehrungszeichen anklickbar machen (auch innere ‚Namen‘)
 					const one = (a, n, b) => {
 						const c = byName.get(tight(n));
 						return c ? a + '<a class="x" href="#" data-n="' + esc(c.en) + '">' + n + "</a>" + b : null;
@@ -802,7 +807,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 									? a + n.replace(/(‚)([^‚‘<]{2,80})(‘)/g, (m2, a2, n2, b2) => one(a2, n2, b2) || m2) + b
 									: m),
 						);
-					/* fix_runde9: nur Text zwischen den Tags, nicht in Attributen (data-r="prohibition") und nicht in vorhandenen Links */
+					// nur Text zwischen den Tags, nicht in Attributen (data-r="prohibition") und nicht in vorhandenen Links
 					let inA = 0;
 					return String(html)
 						.split(/(<[^>]*>)/)
@@ -849,14 +854,10 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						'<span class="tags">' +
 						tags.join("") +
 						"</span></summary>";
-					d.addEventListener(
-						"toggle",
-						() => {
-							if (d.open && !d.querySelector(".body")) d.appendChild(body(c));
-							if (d.open) alignBan(d);
-						},
-						{ once: false },
-					);
+					d.addEventListener("toggle", () => {
+						if (d.open && !d.querySelector(".body")) d.appendChild(body(c));
+						if (d.open) alignBan(d);
+					});
 					if (d.open) {
 						d.appendChild(body(c));
 						requestAnimationFrame(() => alignBan(d));
@@ -1019,7 +1020,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 				function compLink(slug, en) {
 					let id = slug.toLowerCase();
 					id = CMAP[id] || id;
-					const t = ((window.EDRULES || {}).topics || []).find((x) => x.id === id);
+					const t = R.topics.find((x) => x.id === id);
 					if (!t) return null;
 					return (
 						'<a class="rl" href="#rules/' + id + '" data-r="' + id + '">📖 ' + esc(en ? t.t : t.td || t.t) + "</a>"
@@ -1034,10 +1035,9 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						.replace(/(https?:\/\/[^\s<"]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
 				}
 				const SLUGEN = {};
-				for (const k in F.slug || {}) SLUGEN[F.slug[k]] = k;
 				function fixLinks(h) {
 					if (!h) return h;
-					const ids = ((window.EDRULES || {}).topics || []).map((t) => t.id);
+					const ids = R.topics.map((t) => t.id);
 					return String(h)
 						.replace(/<a\b[^>]*href="http:\/\/localhost:3000\/cards\/([^"#?]+)"[^>]*>/g, (m, sl) =>
 							SLUGEN[sl] ? '<a class="rc" href="#" data-n="' + esc(SLUGEN[sl]) + '">' : m,
@@ -1101,7 +1101,6 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						"</section>"
 					);
 				}
-				/* fix_runde8 22.12.2026 */
 				function dsL(a) {
 					return (
 						'<div class="bx"><ul>' +
@@ -1333,6 +1332,15 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 							'<div class="meta">' +
 							esc(ty(c.t)) +
 							(c.d ? T(" · seit ", " · since ") + esc(EN() ? c.d : deD(c.d)) : "") +
+							(c.fs
+								? T(" · erstes TCG-Set: ", " · first TCG set: ") +
+									'<span class="fset">' +
+									esc(c.fs[1]) +
+									" (" +
+									esc(c.fs[0]) +
+									(c.fs[2] !== c.d ? ", " + esc(EN() ? c.fs[2] : deD(c.fs[2])) : "") +
+									")</span>"
+								: "") +
 							(c.pc ? ' <span class="pcm">· Passcode ' + pcH(c, pcQ(tight(q.value))) + "</span>" : "") +
 							(c.al ? T(" · früher: ", " · formerly: ") + esc(c.al.join(" / ")) : "") +
 							(banH ? " " + banH : "") +
@@ -1359,6 +1367,20 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 									)
 								: '<pre class="ps">' + mkWrap(esc(eff(circ(tde)))) + "</pre>") + mkLeg(mkVis(c.ct, tde), sc);
 					}
+					if (c.pe)
+						h +=
+							'<details class="pe"><summary>' +
+							T("Gedruckter Text vor der Errata", "Printed text before errata") +
+							'</summary><pre class="ps" lang="en">' +
+							esc(eff(c.pe)) +
+							'</pre><div class="src">' +
+							T("Quelle:", "Source:") +
+							' <a href="https://github.com/GregorioCavulla/YGO_ProxyForge" target="_blank" rel="noopener">YGO_ProxyForge</a> ' +
+							T(
+								"(so stand der Text in der Edison-Zeit auf der Karte; nur Englisch)",
+								"(the text as printed on the card in the Edison era)",
+							) +
+							"</div></details>";
 					if (c.er)
 						h +=
 							"<h2>" +
@@ -1392,13 +1414,12 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 							"</p>";
 					if (c.y && c.g) h += yrf(c);
 					h += "</section>" + (c.g ? "" : net(c)) + (c.fq ? faq(c) : "") + (c.g ? "" : "</div>");
-					h += window.ED_GH ? ED_GH.card(c) : ""; /* fix_github11 */
+					h += window.ED_GH ? ED_GH.card(c) : "";
 					b.innerHTML = h;
 					return b;
 				}
-				/* fix_passcode 21.12.2026 */
+				// Passcode-Suche: fuehrende Nullen duerfen fehlen
 				const pcN = (p) => String(p).replace(/^0+(?=\d)/, "");
-				/* fix_passcode2 21.12.2026 */
 				function pcQ(tq) {
 					return /^\d+$/.test(tq) ? tq : "";
 				}
@@ -1428,8 +1449,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						})
 						.join(" / ");
 				}
-				/* fix_runde3 21.12.2026 */
-				/* 1 reine Nullen wörtlich, 2 Passcode-Teiltreffer hinter Namenstreffern (ganz 100, Anfang 48, Teil 45, kurz 40) */
+				// Passcode-Treffer: reine Nullen woertlich; Teiltreffer hinter Namenstreffern (ganz 100, Anfang 48, Teil 45, kurz 40)
 				function pcS(c, pq) {
 					const z = /^0/.test(pq);
 					if (pq.length < 4) return c.pc.some((p) => p.startsWith(pq) || (!z && pcN(p).startsWith(pq))) ? 40 : 0;
@@ -1450,7 +1470,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						0,
 					);
 				}
-				/* 9 Volltext im Hintergrund vorbereiten (fix_runde3) */
+				// Volltext (Rulings, Texte, FAQs einer Karte) im Hintergrund vorbereiten
 				function ftB(c) {
 					if (c.ft === undefined)
 						c.ft = norm(
@@ -1465,6 +1485,8 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 								(c.x || "") +
 								" " +
 								(c.ct || "") +
+								" " +
+								(c.pe || "") +
 								" " +
 								(c.nr || "") +
 								" " +
@@ -1512,7 +1534,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					};
 					ric(step);
 				}
-				var wantOpen = false; /* fix_seite14: Karte nach Kartenlink (#Name) aufklappen */
+				let wantOpen = false; // Karte nach Kartenlink (#Name) aufklappen
 				function hashOpen() {
 					const tq = tight(q.value);
 					if (!tq || !res.length) return;
@@ -1535,11 +1557,11 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						ftWarm();
 						const m = T("Ruling-Text wird vorbereitet …", "Preparing ruling text …");
 						cnt.textContent = m;
-						list.innerHTML = '<div class="ldg" role="status"><i aria-hidden="true"></i><b>' + m + "</b></div>";
+						list.innerHTML = ldBox(m);
 						shown = 0;
 						more.hidden = true;
 						return;
-					} /* fix_runde9: alte Liste weg */
+					}
 					const words = nq.split(" ").filter(Boolean);
 					const lq = raw.toLowerCase();
 					const pcq = pcQ(tq);
@@ -1556,10 +1578,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 							const en = tight(c.en),
 								de = tight(c.de);
 							if (en === tq || de === tq)
-								s =
-									lq && (c.en.toLowerCase() === lq || (c.de || "").toLowerCase() === lq)
-										? 101
-										: 100; /* fix_runde9: exakt vor Schreibvariante */
+								s = lq && (c.en.toLowerCase() === lq || (c.de || "").toLowerCase() === lq) ? 101 : 100; // exakte Schreibweise vor Variante
 							else if (en.startsWith(tq) || de.startsWith(tq)) s = 80;
 							else if (c.k.includes(tq)) s = 60;
 							else if (words.every((w) => c.kw.includes(w))) s = 50;
@@ -1611,6 +1630,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 							: tot === 1
 								? T(" Karte angezeigt.", " card shown.")
 								: T(" Karten angezeigt.", " cards shown."));
+					if (!faqSt) cnt.textContent += T(" FAQs werden geladen …", " Loading FAQs …");
 					if (window.edOptAct) window.edOptAct();
 					if (wantOpen) {
 						wantOpen = false;
@@ -1630,27 +1650,73 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						(res.length - shown).toLocaleString(EN() ? "en-US" : "de-DE") +
 						T(" weitere)", " more)");
 				}
+				// alle Klicks in der Kartenliste: Tipp-Knoepfe, Themen-Chips, weitere FAQs, Regel- und Kartenlinks
 				list.addEventListener("click", (e) => {
 					const x = e.target.closest(".empty button[data-x]");
-					if (!x) return;
-					const k = x.dataset.x,
-						el = $(k); /* fix_seite14 */
-					if (k === "full") el.checked = true;
-					else if (k === "onlyR") el.checked = false;
-					else el.value = "";
-					el.dispatchEvent(new Event("change"));
+					if (x) {
+						const k = x.dataset.x,
+							el = $(k);
+						if (k === "full") el.checked = true;
+						else if (k === "onlyR") el.checked = false;
+						else el.value = "";
+						el.dispatchEvent(new Event("change"));
+						return;
+					}
+					const ch = e.target.closest(".chip");
+					if (ch) {
+						e.preventDefault();
+						$("topic").value = ch.dataset.t;
+						search();
+						window.scrollTo(0, 0);
+						return;
+					}
+					const fm = e.target.closest(".fmore");
+					if (fm) {
+						const d = fm.closest("details");
+						const c = C[+d.dataset.i];
+						const k = +fm.dataset.k;
+						const [h, n] = faqItems(c, k);
+						fm.previousElementSibling.insertAdjacentHTML("beforeend", h);
+						const k2 = k + FSTEP;
+						if (k2 >= n) fm.remove();
+						else {
+							fm.dataset.k = k2;
+							fm.textContent = T("Weitere FAQs anzeigen (", "Show more FAQs (") + (n - k2) + ")";
+						}
+						return;
+					}
+					const rl = e.target.closest("a.rl");
+					if (rl) {
+						e.preventDefault();
+						navPush("#rules/" + rl.dataset.r);
+						setView("rules", rl.dataset.r);
+						return;
+					}
+					const a = e.target.closest("a.x");
+					if (a) {
+						e.preventDefault();
+						openCard(a.dataset.n);
+					}
 				});
+				// Karte aus einem Link (Kartenliste, FAQ, Regeln) in der Kartensuche oeffnen
+				function openCard(n) {
+					navPush("#" + encodeURIComponent(n));
+					setView("cards");
+					q.value = n;
+					$("onlyR").checked = false;
+					search();
+					const f = list.querySelector("details");
+					if (f) f.open = true;
+					window.scrollTo(0, 0);
+				}
 				let tm;
 				q.addEventListener("input", () => {
+					$("qClear").hidden = !q.value;
 					clearTimeout(tm);
 					tm = setTimeout(() => {
 						search();
 						qHash();
 					}, 80);
-				});
-				/* fix_leeren 21.12.2026 */
-				q.addEventListener("input", () => {
-					$("qClear").hidden = !q.value;
 				});
 				$("qClear").addEventListener("click", () => {
 					q.value = "";
@@ -1698,31 +1764,6 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						});
 					sel.value = v;
 				}
-				topicOpts();
-				list.addEventListener("click", (e) => {
-					const ch = e.target.closest(".chip");
-					if (ch) {
-						e.preventDefault();
-						$("topic").value = ch.dataset.t;
-						search();
-						window.scrollTo(0, 0);
-						return;
-					}
-					const fm = e.target.closest(".fmore");
-					if (fm) {
-						const d = fm.closest("details");
-						const c = C[+d.dataset.i];
-						const k = +fm.dataset.k;
-						const [h, n] = faqItems(c, k);
-						fm.previousElementSibling.insertAdjacentHTML("beforeend", h);
-						const k2 = k + FSTEP;
-						if (k2 >= n) fm.remove();
-						else {
-							fm.dataset.k = k2;
-							fm.textContent = T("Weitere FAQs anzeigen (", "Show more FAQs (") + (n - k2) + ")";
-						}
-					}
-				});
 				function setLay(l) {
 					document.body.classList.toggle("side", l === "side");
 					document.querySelectorAll("#lay button").forEach((b) => b.classList.toggle("on", b.dataset.l === l));
@@ -1740,36 +1781,14 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					if (b) setLay(b.dataset.l);
 				});
 				more.addEventListener("click", page);
-				list.addEventListener("click", (e) => {
-					const rl = e.target.closest("a.rl");
-					if (rl) {
-						e.preventDefault();
-						navPush("#rules/" + rl.dataset.r);
-						setView("rules", rl.dataset.r);
-						return;
-					}
-					const a = e.target.closest("a.x");
-					if (!a) return;
-					e.preventDefault();
-					navPush("#" + encodeURIComponent(a.dataset.n));
-					q.value = a.dataset.n;
-					$("onlyR").checked = false;
-					search();
-					const f = list.querySelector("details");
-					if (f) {
-						f.open = true;
-					}
-					window.scrollTo(0, 0);
-				});
 
-				// ---- Interactions (FAQ) view (wie edisonrulings.org) ----
+				// ---- Ansicht Karten-Interaktionen (FAQ), aufgebaut wie edisonrulings.org ----
 				const FBYEN = new Map();
 				C.forEach((c) => {
 					if (c.gf) return;
 					FBYEN.set(tight(c.en), c);
 					if (c.nn) FBYEN.set(tight(c.nn), c);
 				});
-				const FTAGEN = {};
 				let fres = [],
 					fshown = 0,
 					fready = false,
@@ -1805,7 +1824,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					}
 				}
 				function ftopic(tg) {
-					const t = (window.EDRULES || { topics: [] }).topics.find((x) => (x.tags || []).includes(tg));
+					const t = R.topics.find((x) => (x.tags || []).includes(tg));
 					return t ? t.id : "";
 				}
 				function fcol(de, en) {
@@ -1914,6 +1933,19 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 				}
 				function fsearch(keep) {
 					if (keep && fready) return;
+					if (!faqOk) {
+						$("flist").innerHTML = faqSt
+							? '<div class="empty">' +
+								T(
+									"Die FAQ-Datei (faq-en.js) konnte nicht geladen werden.",
+									"The FAQ file (faq-en.js) could not be loaded.",
+								) +
+								"</div>"
+							: ldBox(T("FAQs werden geladen …", "Loading FAQs …"));
+						$("fmore2").hidden = true;
+						$("fcount").textContent = $("ftotal").textContent = "";
+						return;
+					}
 					fready = true;
 					const W = norm($("fqq").value).split(" ").filter(Boolean);
 					const out = [];
@@ -1976,14 +2008,62 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						(o ? " ▴" : " ▾");
 					b.setAttribute("aria-expanded", o);
 				}
+				let fcnt = {},
+					NAMES = [];
+				// Themen-Zaehler und Kartennamen fuer die Filter (neu, sobald die FAQ geladen ist)
+				function fBuild() {
+					fcnt = {};
+					F.items.forEach((it) => it.t.forEach((x) => (fcnt[x] = (fcnt[x] || 0) + 1)));
+					NAMES = [];
+					const seen = new Set();
+					F.items.forEach((it) =>
+						(it.c || []).forEach((n) => {
+							const k = tight(n);
+							if (!seen.has(k)) {
+								seen.add(k);
+								const c = fcard(n);
+								NAMES.push([n, norm(n + " " + ((c && c.de) || ""))]);
+							}
+						}),
+					);
+				}
+				function ftagsR() {
+					$("ftags").innerHTML = F.tags
+						.filter((t) => fcnt[t.id])
+						.map(
+							(t) =>
+								'<button type="button" data-t="' +
+								esc(t.id) +
+								'" title="' +
+								fcnt[t.id] +
+								(fcnt[t.id] === 1 ? T(" Interaktion", " interaction") : T(" Interaktionen", " interactions")) +
+								'">' +
+								esc(tl(t.id)) +
+								"</button>",
+						)
+						.join("");
+				}
 				function fparse(hs) {
 					const i = hs.indexOf("?");
 					if (i < 0) return;
 					const pr = new URLSearchParams(hs.slice(i + 1));
-					$("fqq").value = pr.get("q") || "";
-					fSelT = (pr.get("tag") || "").split(",").filter(Boolean);
-					fSelC = pr.getAll("card");
-					fOne = pr.get("i") || "";
+					const qv = pr.get("q") || "",
+						tg = (pr.get("tag") || "").split(",").filter(Boolean),
+						cd = pr.getAll("card"),
+						one = pr.get("i") || "";
+					// dieselben Filter wie angezeigt (die Zurueck-Taste meldet popstate und hashchange): nicht neu aufbauen
+					if (
+						fready &&
+						qv === $("fqq").value.trim() &&
+						one === fOne &&
+						tg.join(",") === fSelT.join(",") &&
+						cd.join("\n") === fSelC.join("\n")
+					)
+						return;
+					$("fqq").value = qv;
+					fSelT = tg;
+					fSelC = cd;
+					fOne = one;
 					fready = false;
 				}
 				{
@@ -1997,25 +2077,6 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						ftm = setTimeout(re, 120);
 					});
 					$("flang").addEventListener("change", re);
-					const cnt = {};
-					F.items.forEach((it) => it.t.forEach((x) => (cnt[x] = (cnt[x] || 0) + 1)));
-					const ftagsR = () => {
-						$("ftags").innerHTML = F.tags
-							.filter((t) => cnt[t.id])
-							.map(
-								(t) =>
-									'<button type="button" data-t="' +
-									esc(t.id) +
-									'" title="' +
-									cnt[t.id] +
-									(cnt[t.id] === 1 ? T(" Interaktion", " interaction") : T(" Interaktionen", " interactions")) +
-									'">' +
-									esc(tl(t.id)) +
-									"</button>",
-							)
-							.join("");
-					};
-					ftagsR();
 					document.addEventListener("edgl", () => {
 						const n = document.querySelectorAll("#flist .fitem").length;
 						let a = null;
@@ -2054,20 +2115,6 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						$("fsug").hidden = true;
 						re();
 					});
-					const NAMES = [];
-					{
-						const seen = new Set();
-						F.items.forEach((it) =>
-							(it.c || []).forEach((n) => {
-								const k = tight(n);
-								if (!seen.has(k)) {
-									seen.add(k);
-									const c = fcard(n);
-									NAMES.push([n, norm(n + " " + ((c && c.de) || ""))]);
-								}
-							}),
-						);
-					}
 					$("fcq").addEventListener("input", () => {
 						const v = norm($("fcq").value);
 						const sg = $("fsug");
@@ -2136,19 +2183,12 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						const a = e.target.closest("a.x");
 						if (a) {
 							e.preventDefault();
-							navPush("#" + encodeURIComponent(a.dataset.n));
-							setView("cards");
-							q.value = a.dataset.n;
-							$("onlyR").checked = false;
-							search();
-							const f = list.querySelector("details");
-							if (f) f.open = true;
-							window.scrollTo(0, 0);
+							openCard(a.dataset.n);
 						}
 					});
 				}
-				const R = window.EDRULES || { topics: [] };
-				let curRule = "";
+				let curRule = "",
+					rShown = null;
 				function safeDec(s) {
 					try {
 						return decodeURIComponent(s);
@@ -2173,13 +2213,16 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 				function route(st) {
 					const hh = location.hash;
 					if (hh.startsWith("#rules")) {
-						curRule = safeDec(hh.slice(7));
+						const id = safeDec(hh.slice(7));
+						// schon angezeigt (die Zurueck-Taste meldet popstate und hashchange): nichts tun
+						if (curV() === "rules" && id === curRule && rShown === id) return;
+						curRule = id;
 						setView("rules", curRule);
 						return;
 					}
 					if (hh.startsWith("#faq")) {
 						fparse(hh);
-						fready = false;
+						if (curV() === "faq" && fready) return;
 						setView("faq");
 						return;
 					}
@@ -2269,6 +2312,19 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 				function showRule(id, how) {
 					curRule = id;
 					const b = $("rbody");
+					if (!faqOk) {
+						rShown = null;
+						b.innerHTML = faqSt
+							? '<div class="empty">' +
+								T(
+									"Die Regeln stehen in faq-en.js, und diese Datei konnte nicht geladen werden.",
+									"The rules are in faq-en.js, and this file could not be loaded.",
+								) +
+								"</div>"
+							: ldBox(T("Regeln werden geladen …", "Loading rules …"));
+						return;
+					}
+					rShown = id;
 					const t = R.topics.find((x) => x.id === id);
 					document.querySelectorAll("#rnav a").forEach((a) => a.classList.toggle("on", a.dataset.r === (t ? id : "")));
 					if (!t) {
@@ -2289,7 +2345,9 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 							T("Quelle:", "Source:") +
 							' <a href="https://edisonrulings.org/rules/compendium" target="_blank" rel="noopener">edisonrulings.org – Rule Compendium</a>' +
 							T("; „Ryko“ und „Originaldokumente“: ", "; “Ryko” and “Original Documents”: ") +
-							'<a href="https://edisonformat.net/rules/rulebook" target="_blank" rel="noopener">edisonformat.net</a></p>';
+							'<a href="https://edisonformat.net/rules/rulebook" target="_blank" rel="noopener">edisonformat.net</a>' +
+							T("; „Legale Sets“: ", "; “Legal Sets”: ") +
+							'<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a></p>';
 					} else {
 						const cnt = (tg) => F.items.reduce((n, it) => n + (it.t.includes(tg) ? 1 : 0), 0);
 						let meta = t.tags
@@ -2365,14 +2423,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					const a = e.target.closest("a.rc");
 					if (a) {
 						e.preventDefault();
-						navPush("#" + encodeURIComponent(a.dataset.n));
-						setView("cards");
-						q.value = a.dataset.n;
-						$("onlyR").checked = false;
-						search();
-						const f = list.querySelector("details");
-						if (f) f.open = true;
-						window.scrollTo(0, 0);
+						openCard(a.dataset.n);
 						return;
 					}
 					const r = e.target.closest("a.rl");
@@ -2392,7 +2443,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						window.scrollTo(0, 0);
 					}
 				});
-				/* fix_runde6 21.12.2026 */
+				// Zustand der Liste (geoeffnete Karten, zugeklappte Abschnitte, Scrollstelle) beim Neuzeichnen behalten
 				function keepSt() {
 					const st = { n: shown, o: [], a: null };
 					list.querySelectorAll("details[open]").forEach((d) => {
@@ -2447,45 +2498,81 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 				});
 				window.addEventListener("popstate", (e) => route(e.state));
 				window.addEventListener("hashchange", () => route(history.state));
+				// FAQ und Regeln sind da (oder fehlen endgueltig): alles davon Abhaengige neu aufbauen und neu zeichnen
+				function faqDone() {
+					if (window.EDFAQ && !faqOk) {
+						F = window.EDFAQ;
+						R = window.EDRULES || R;
+						faqOk = true;
+						// FAQs den Karten zuordnen; FAQs ohne Edison-Karte kommen in die Gruppe "Allgemeine FAQ"
+						const byEn = new Map();
+						C.forEach((c) => {
+							byEn.set(tight(c.en), c);
+							if (c.nn) byEn.set(tight(c.nn), c);
+						});
+						F.items.forEach((it, j) => {
+							let hit = 0;
+							(it.c || []).forEach((n) => {
+								const c = byEn.get(tight(n));
+								if (c) {
+									if (!c.fq) c.fq = [];
+									if (!c.fq.includes(j)) c.fq.push(j);
+									hit = 1;
+								}
+							});
+							if (!hit) GEN.fq.push(j);
+						});
+						if (GEN.fq.length) {
+							C.push(GEN);
+							keys(GEN, C.length - 1);
+						}
+						C.forEach((c) => {
+							c.hasR = hasR(c);
+							delete c.ft;
+						});
+						ftI = 0;
+						for (const k in F.slug || {}) SLUGEN[F.slug[k]] = k;
+						const n = (sel, lc) =>
+							document.querySelectorAll(sel).forEach((e) => (e.textContent = F.items.length.toLocaleString(lc) + " "));
+						n(".ft-de .nFaq", "de-DE");
+						n(".ft-en .nFaq", "en-US");
+					}
+					if (faqOk) {
+						// Themennamen und Suchschluessel neu (auch wenn faq-de.js erst spaeter ueber die Dateiauswahl kommt)
+						F.tags.forEach((x) => {
+							FTL.set(x.id, x.de || x.label);
+							if (x.label && !FTLE[x.id]) FTLE[x.id] = x.label;
+						});
+						if (FTL.has("missing-timing")) FTL.set("missing-timing", "Zeitpunkt verpassen");
+						F.items.forEach((it) => (it.k1 = it.k2 = undefined));
+						fBuild();
+					}
+					faqSt = faqOk ? 1 : 2;
+					window.edFaqOk = faqOk;
+					topicOpts();
+					ftagsR();
+					ruleNav();
+					const st = keepSt();
+					search();
+					restSt(st);
+					if (curV() === "faq") {
+						fready = false;
+						fsearch();
+					}
+					if (curV() === "rules") showRule(curRule, "keep");
+				}
 				const h = safeDec(location.hash.slice(1));
-				if (h.startsWith("rules")) {
-					search();
-					setView("rules", h.slice(6));
-				} else if (h.startsWith("faq")) {
-					search();
+				if (h && !h.startsWith("rules") && !h.startsWith("faq")) {
+					q.value = h;
+					wantOpen = true;
+				}
+				search();
+				if (h.startsWith("rules")) setView("rules", h.slice(6));
+				else if (h.startsWith("faq")) {
 					fparse(h);
 					setView("faq");
-				} else {
-					if (h) {
-						q.value = h;
-						wantOpen = true;
-					}
 				}
-				if (!h.startsWith("rules") && !h.startsWith("faq")) search();
-			}
-			/* fix_runde3 21.12.2026: 5 fehlende Leerzeichen in Kartentexten (nur Anzeige, Daten unverändert) */
-			function edFix(cards) {
-				const by = {};
-				cards.forEach((c) => {
-					by[c.en] = c;
-				});
-				[
-					["Light and Darkness Dragon", "x", "FINSTERNIS.Einmal", "FINSTERNIS. Einmal"],
-					["The World Tree", "x", "Karte.Du", "Karte. Du"],
-					["Card Trooper", "ct", "card.The (2)", "card. The (2)"],
-					["The Six Samurai - Zanji", "ct", "Step.(2) If", "Step. (2) If"],
-					["Gladiator Beast Spartacus", "np", "Summoned:Add", "Summoned: Add"],
-					["Chain Material", "ct", " [CONDITION]", "\n[CONDITION]"],
-					[
-						"X-Saber Urbellum",
-						"ct",
-						"(1) When this card inflicts",
-						"1 Tuner + 1 or more non-Tuner monsters\n(1) When this card inflicts",
-					],
-				].forEach(([n, f, a, b]) => {
-					const c = by[n];
-					if (c && typeof c[f] === "string") c[f] = c[f].split(a).join(b);
-				});
+				return faqDone;
 			}
 			/* 4 DE-Nummern ①②③ von Hand für Karten, bei denen die Zeilen-Zuordnung nicht reicht (Nummer folgt dem Inhalt des EN-Texts) */
 			function numFix(c) {
@@ -2528,7 +2615,6 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 							["Einmal pro Kette", "② Einmal pro Kette"],
 							["Wenn diese Karte zerstört", "③ Wenn diese Karte zerstört"],
 						],
-						/* Kartentexte nach Vollständigkeitsprüfung 21.12.2026 abends ergänzt (fix_daten.py 6) */
 						"Alien Hypno": [
 							["● Während deiner Main Phase", "● ① Während deiner Main Phase"],
 							["Während jeder deiner End Phasen", "② Während jeder deiner End Phasen"],
@@ -2619,22 +2705,25 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					});
 				}
 			}
-			function boot(arr, isPages) {
+			const NEED = [
+				["EDCARDS", "cards-en.js"],
+				["EDCARDS_DE", "cards-de.js"],
+				["EDFAQ", "faq-en.js"],
+				["EDFAQ_DE", "faq-de.js"],
+			];
+			const LT = (de, en) => (window.ED_UI && window.ED_UI.g === "en" ? en : de);
+			let faqDone = null;
+			function boot() {
 				mergeDE();
-				const cards = (
-					isPages
-						? arr.slice()
-						: arr
-								.map((e) => {
-									const p = e.page;
-									if (p && e.passcode && !p.pc) p.pc = [].concat(e.passcode).map(String);
-									return p;
-								})
-								.filter(Boolean)
-				).sort((a, b) => a.en.toLowerCase().localeCompare(b.en.toLowerCase()));
-				edFix(cards);
+				const cards = window.EDCARDS.map((e) => {
+					const p = e.page;
+					if (p && e.passcode && !p.pc) p.pc = [].concat(e.passcode).map(String);
+					return p;
+				})
+					.filter(Boolean)
+					.sort((a, b) => a.en.toLowerCase().localeCompare(b.en.toLowerCase()));
 				document.getElementById("loadbox").hidden = true;
-				start({ cards });
+				faqDone = start({ cards });
 				window.edStarted = true;
 				const w = window.edWantTab;
 				window.edWantTab = null;
@@ -2642,42 +2731,67 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					const b = document.querySelector('#tabs button[data-v="' + w + '"]');
 					if (b) b.click();
 				}
+				faqLoad();
 			}
-			const LT = (de, en) => (window.ED_UI && window.ED_UI.g === "en" ? en : de);
-			function edNeed() {
-				return (
-					window.ED_FILES || [
-						["EDCARDS", "cards-en.js"],
-						["EDCARDS_DE", "cards-de.js"],
-						["EDFAQ", "faq-en.js"],
-						["EDFAQ_DE", "faq-de.js"],
-					]
-				);
+			// FAQ und Regeln erst nach der Kartenliste laden: Beim ersten Aufruf erscheint die Liste nach gut der Haelfte
+			// der Daten. Der Service Worker (sw.js) wird erst danach angemeldet und findet die Dateien schon im Browser-Cache.
+			function faqLoad() {
+				const miss = NEED.slice(2).filter((x) => !window[x[0]]);
+				let n = miss.length;
+				if (!n) return faqFertig();
+				miss.forEach((x) => {
+					const sc = document.createElement("script");
+					sc.src = "data/js/" + x[1];
+					sc.onload = sc.onerror = () => {
+						if (--n === 0) faqFertig();
+					};
+					document.body.appendChild(sc);
+				});
+			}
+			function faqFertig() {
+				mergeDE();
+				edMiss();
+				const lb = document.getElementById("loadbox");
+				if (!window.EDFAQ && location.protocol === "file:") {
+					lb.hidden = false;
+					lbRender();
+					document.getElementById("lbGo").hidden = true;
+				} else lb.hidden = true;
+				if (faqDone) faqDone();
 			}
 			function edMissTxt(m) {
 				const nm = m.map((x) => x[1]).join(", ");
 				const p = [];
-				if (m.some((x) => /_DE$/.test(x[0]))) p.push(LT("deutsche Texte fehlen", "German texts are missing"));
-				if (m.some((x) => x[0] === "EDFAQ")) p.push(LT("die FAQ fehlt", "the FAQ is missing"));
+				const has = (v) => !m.some((x) => x[0] === v);
+				if (!has("EDCARDS_DE") || (!has("EDFAQ_DE") && has("EDFAQ")))
+					p.push(LT("deutsche Texte fehlen", "German texts are missing"));
+				if (m.some((x) => x[0] === "EDFAQ")) p.push(LT("FAQ und Regeln fehlen", "FAQ and rules are missing"));
 				return (
 					LT("Hinweis: ohne " + nm + " gestartet – ", "Note: started without " + nm + " – ") +
 					p.join(LT(" und ", " and ")) +
 					"."
 				);
 			}
-			function edMiss(m) {
-				const d = document.createElement("div");
-				d.className = "mwarn";
-				d.id = "mwarn";
-				d._m = m;
+			// Hinweis oben, solange eine Datei fehlt (erst nach dem Laden von FAQ und Regeln)
+			function edMiss() {
+				const m = NEED.filter((x) => !window[x[0]]);
+				let d = document.getElementById("mwarn");
+				if (!m.length) {
+					if (d) d.remove();
+					return;
+				}
+				if (!d) {
+					d = document.createElement("div");
+					d.className = "mwarn";
+					d.id = "mwarn";
+					document.querySelector("header .wrap").appendChild(d);
+				}
 				d.textContent = edMissTxt(m);
-				document.querySelector("header .wrap").appendChild(d);
 			}
 			function lbRender() {
-				const NEED = edNeed();
 				const cd = (x) => "<code>" + x + "</code>";
 				const fl = NEED.map((x) => cd(x[1]));
-				const lst = fl.length > 1 ? fl.slice(0, -1).join(", ") + LT(" und ", " and ") + fl[fl.length - 1] : fl[0];
+				const lst = fl.slice(0, -1).join(", ") + LT(" und ", " and ") + fl[fl.length - 1];
 				const g = (id) => document.getElementById(id);
 				{
 					const ms = NEED.filter((x) => !window[x[0]]);
@@ -2709,7 +2823,15 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						") and load automatically.",
 				);
 				g("lbS").innerHTML = NEED.map(
-					(x) => cd(x[1]) + ": <b>" + (window[x[0]] ? LT("geladen ✓", "loaded ✓") : LT("fehlt", "missing")) + "</b>",
+					(x, i) =>
+						cd(x[1]) +
+						": <b>" +
+						(window[x[0]]
+							? LT("geladen ✓", "loaded ✓")
+							: i > 1 && !window.edStarted
+								? LT("wird nach dem Start geladen", "loads after the start")
+								: LT("fehlt", "missing")) +
+						"</b>",
 				).join(" · ");
 				g("lbL").textContent = LT(
 					"Dateien hier auswählen (alle .js-Dateien aus dem Ordner data/js, auch mehrere zugleich):",
@@ -2721,15 +2843,11 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 					"On a smartphone: unzip the ZIP first. If the file manager opens the page without data, simply select all four .js files from the data/js folder here (several at once).",
 				);
 			}
+			// Start, sobald die Kartendaten da sind (FAQ und Regeln folgen); fehlen sie, die Dateiauswahl zeigen
 			function tryBoot(force) {
-				const lb = document.getElementById("loadbox");
-				const miss = edNeed().filter((x) => !window[x[0]]);
-				if (window.EDCARDS && (!miss.length || force)) {
-					boot(window.EDCARDS, false);
-					if (miss.length) edMiss(miss);
-					return;
-				}
-				lb.hidden = false;
+				const miss = NEED.slice(0, 2).filter((x) => !window[x[0]]);
+				if (window.EDCARDS && (!miss.length || force)) return boot();
+				document.getElementById("loadbox").hidden = false;
 				lbRender();
 				document.getElementById("lbGo").hidden = !window.EDCARDS;
 				const ld = document.getElementById("ldg");
@@ -2737,17 +2855,34 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 			}
 			document.addEventListener("edgl", () => {
 				if (!document.getElementById("loadbox").hidden) lbRender();
-				const w = document.getElementById("mwarn");
-				if (w && w._m) w.textContent = edMissTxt(w._m);
+				if (document.getElementById("mwarn")) edMiss();
 			});
-			function readData(txt, name) {
+			// Notfall-Ladefenster: liest die gewaehlten Dateien nur als Daten. Aus einer .js-Datei werden die Zeilen
+			// "window.NAME=…;" als JSON gelesen, nur fuer die bekannten Namen; ausgefuehrt wird nichts.
+			const DATA_VARS = NEED.map((x) => x[0]).concat(["EDRULES", "EDRULES_DE"]);
+			function readData(txt) {
 				txt = txt.replace(/^\uFEFF/, "");
 				if (/^\s*[\[{]/.test(txt)) {
 					const o = JSON.parse(txt);
 					if (Array.isArray(o)) window.EDCARDS = o;
 					else if (o && o.items) window.EDFAQ = o;
 					else throw new Error(LT("unbekanntes Format", "unknown format"));
-				} else new Function(txt)();
+					return;
+				}
+				const hits = [...txt.matchAll(/^window\.([A-Z_]+)\s*=/gm)];
+				if (!hits.length) throw new Error(LT("keine Edison-Daten gefunden", "no Edison data found"));
+				const got = {};
+				hits.forEach((m, k) => {
+					if (!DATA_VARS.includes(m[1])) throw new Error(LT("unbekannter Name ", "unknown name ") + m[1]);
+					const end = k + 1 < hits.length ? hits[k + 1].index : txt.length;
+					got[m[1]] = JSON.parse(
+						txt
+							.slice(m.index + m[0].length, end)
+							.trim()
+							.replace(/;$/, ""),
+					);
+				});
+				Object.assign(window, got);
 			}
 			const readF = (f) =>
 				f.text
@@ -2763,13 +2898,14 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 				msg.textContent = "";
 				for (const f of ev.target.files) {
 					try {
-						readData(await readF(f), f.name);
+						readData(await readF(f));
 					} catch (e) {
 						msg.textContent = LT("Konnte " + f.name + " nicht lesen: ", "Could not read " + f.name + ": ") + e.message;
 					}
 				}
 				ev.target.value = "";
-				tryBoot(false);
+				if (window.edStarted) faqFertig();
+				else tryBoot(false);
 			});
 			document.getElementById("lbGo").addEventListener("click", () => tryBoot(true));
 			tryBoot(false);
@@ -2837,7 +2973,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 			})();
 		</script>
 		<script>
-			/* fix_runde5: Abschnitte ein-/ausklappen */
+			/* Abschnitte ein-/ausklappen */
 			(function () {
 				function tg(nt) {
 					const s = nt.parentNode;
@@ -2860,7 +2996,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 			})();
 		</script>
 		<script>
-			/* fix_runde6: aktive Knoepfe fuer Bildschirmleser */
+			/* aktive Knoepfe fuer Bildschirmleser */
 			(function () {
 				function sy() {
 					document.querySelectorAll("#tabs button[data-v],#glang button,#lay button,#ftags button").forEach((b) => {
@@ -2882,7 +3018,8 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 			})();
 		</script>
 		<script>
-			/* fix_seite10: installierbare App. sw.js speichert die Seite fuer offline (nur http/https, nicht file://). Neue Fassung angekommen: unten "Neue Version geladen" + Knopf zum Neuladen. */
+			/* Installierbare App: sw.js speichert die Seite fuer offline (nur http/https, nicht file://).
+				Neue Fassung angekommen: unten "Neue Version geladen" mit Knopf zum Neuladen. */
 			(function () {
 				if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
 				let had = !!navigator.serviceWorker.controller; // erste Uebernahme beim Erstbesuch ist kein Update

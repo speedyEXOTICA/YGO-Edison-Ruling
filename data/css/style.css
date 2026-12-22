@@ -1178,7 +1178,6 @@ body:not(.faqv) #faqView {
 		margin-top: 10px;
 	}
 }
-/* fix_pruefung 21.12.2026 */
 .tags {
 	flex-wrap: wrap;
 	justify-content: flex-end;
@@ -1326,7 +1325,6 @@ body:not(.faqv) #faqView {
 		color: #141416;
 	}
 }
-/* fix_links 21.12.2026 */
 .nolink {
 	color: var(--mut);
 }
@@ -1336,7 +1334,6 @@ body:not(.faqv) #faqView {
 	border-radius: 14px;
 	padding: 2px 9px;
 }
-/* fix_runde2 21.12.2026 */
 /* 1 Querformat am Handy: Kopf nicht fest, kompakt */
 @media (max-height: 500px) and (orientation: landscape) {
 	header {
@@ -1434,7 +1431,6 @@ body:not(.faqv) #faqView {
 		}
 	}
 }
-/* fix_zaehler_platz 21.12.2026 */
 .opts.optRow {
 	column-gap: 8px;
 }
@@ -1448,7 +1444,7 @@ body:not(.faqv) #faqView {
 	margin-left: 0;
 	text-align: right;
 	line-height: 1.3;
-} /* fix_passcode 21.12.2026 */
+}
 summary .pc {
 	font-size: 12px;
 	color: var(--mut);
@@ -1456,7 +1452,7 @@ summary .pc {
 }
 .meta .pcm {
 	white-space: nowrap;
-} /* fix_leeren 21.12.2026 */
+}
 .qwrap {
 	position: relative;
 	margin-top: 6px;
@@ -1503,7 +1499,6 @@ summary .pc {
 .qclr[hidden] {
 	display: none;
 }
-/* fix_runde3 21.12.2026 */
 /* 7 Laptop/iPad quer: Kopf scrollt mit */
 @media (min-width: 701px) and (max-height: 860px) {
 	header {
@@ -1515,7 +1510,6 @@ summary .pc {
 		max-height: calc(100vh - 16px);
 	}
 }
-/* fix_runde4 21.12.2026 */
 /* 6 Kontrast (WCAG AA 4,5:1) */
 :root {
 	--spell: #17786a;
@@ -1634,7 +1628,6 @@ abbr.mk {
 	color: var(--fg);
 	font-size: 15px;
 }
-/* fix_runde5 21.12.2026 */
 /* Abschnitte einklappbar */
 .sec > .nt {
 	cursor: pointer;
@@ -1716,7 +1709,6 @@ abbr.mk {
 		display: none;
 	}
 }
-/* fix_runde6 21.12.2026 */
 :root {
 	color-scheme: light dark;
 }
@@ -1777,7 +1769,7 @@ abbr.mk {
 	padding: 6px 8px;
 	font-weight: 400;
 }
-/* fix_github11: Fehler melden + GitHub-Leiste in der Fusszeile */
+/* Fehler melden + GitHub-Leiste in der Fusszeile */
 .repr {
 	display: flex;
 	justify-content: flex-end;
@@ -1948,7 +1940,7 @@ footer .gh small {
 		display: none;
 	}
 }
-/* fix_runde9 22.12.2026: Funde Geraete-Pruefung (Tippziele >= 24 px, Schrift >= 12 px, iPhone quer, iPad-Zoom, Ladeanzeige) */
+/* Handy und Tablet: Tippziele >= 24 px, Schrift >= 12 px, iPhone quer, iPad-Zoom, Ladeanzeige */
 html {
 	-webkit-text-size-adjust: 100%;
 	text-size-adjust: 100%;
@@ -2046,4 +2038,50 @@ a.rl {
 		animation: none;
 		border-top-color: var(--line);
 	}
+}
+/* Erstes TCG-Set in der Kopfzeile einer Karte, gedruckter Text vor der Errata */
+.meta .fset {
+	text-transform: none;
+	letter-spacing: normal;
+}
+details.pe {
+	margin: 8px 0 4px;
+}
+details.pe > summary {
+	cursor: pointer;
+	font-size: 13px;
+	color: var(--mut);
+	min-height: 24px;
+	display: list-item;
+}
+details.pe > .ps {
+	margin-top: 4px;
+}
+details.pe > .src {
+	margin-top: 4px;
+}
+/* Tabellen in Regelthemen (z. B. Legale Sets) */
+#rbody .tw {
+	overflow-x: auto;
+	margin: 6px 0 12px;
+}
+#rbody table {
+	border-collapse: collapse;
+	width: 100%;
+	font-size: 13px;
+}
+#rbody th,
+#rbody td {
+	text-align: left;
+	vertical-align: top;
+	padding: 4px 8px;
+	border-bottom: 1px solid var(--line);
+}
+#rbody th {
+	color: var(--mut);
+	font-weight: 600;
+}
+#rbody td:first-child {
+	white-space: nowrap;
+	font-family: ui-monospace, Menlo, Consolas, monospace;
 }

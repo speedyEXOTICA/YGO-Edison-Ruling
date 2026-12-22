@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: Seite holen
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
 
       - name: Gespeicherten Stand holen (Branch rulings-stand)
         run: |
@@ -49,12 +49,13 @@ jobs:
           echo "STAND=$STAND" >> "$GITHUB_ENV"
 
       - name: Python einrichten
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
           python-version: '3.12'
 
       - name: Werkzeuge installieren
-        run: pip install --quiet beautifulsoup4 lxml
+        # Feste Versionen: ein neues Paket kann die Prüfung nicht unbemerkt verändern
+        run: pip install --quiet beautifulsoup4==4.15.0 lxml==6.2.1 soupsieve==4.1.6 typing-extensions==4.16.0
 
       - name: Quellen prüfen
         run: python -I data/update/pruefung.py --stand "$STAND" --issue "$RUNNER_TEMP/issue.md"
@@ -98,7 +99,16 @@ jobs:
               echo "Stand unverändert."
             else
               git -C "$STAND" commit --quiet -m "Stand der Ruling-Prüfung $DATUM"
-              git -C "$STAND" push --quiet origin rulings-stand
+              OK=""
+              for i in 1 2 3 4; do
+                if git -C "$STAND" push --quiet origin rulings-stand; then OK=1; break; fi
+                echo "Stand nicht gespeichert, noch einmal ($i/4)."
+                sleep $((i * 5))
+              done
+              if [ -z "$OK" ]; then
+                echo "::error::Stand (Branch rulings-stand) nicht gespeichert. Die Textdateien sind gespeichert; die nächste Prüfung meldet dieselben Änderungen noch einmal."
+                exit 1
+              fi
             fi
           fi
 
