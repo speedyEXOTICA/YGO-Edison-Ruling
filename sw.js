@@ -6,7 +6,7 @@
 	diese Datei, der Browser laedt beim naechsten Oeffnen die neue Fassung im Hintergrund und zeigt sie ab dem
 	naechsten Start (index.html blendet dann "Neue Version geladen" mit einem Knopf zum Neuladen ein).
 	Beim Oeffnen per Doppelklick (file://) wird er nicht benutzt. */
-const VERSION = "7978a8753704";
+const VERSION = "ab8035fc7a7a";
 const CACHE = "edison-" + VERSION;
 const FILES = [
 	"./",
@@ -21,7 +21,7 @@ const FILES = [
 	"data/img/apple-touch-icon.png",
 	"data/img/icon-192.png",
 ];
-
+ 
 self.addEventListener("install", (event) => {
 	// "no-cache": beim Server nachfragen, unveraenderte Dateien kommen trotzdem aus dem Browser-Cache (kein doppelter Download)
 	event.waitUntil(
@@ -31,7 +31,7 @@ self.addEventListener("install", (event) => {
 			.then(() => self.skipWaiting()),
 	);
 });
-
+ 
 self.addEventListener("activate", (event) => {
 	// alte Fassungen loeschen
 	event.waitUntil(
@@ -41,7 +41,7 @@ self.addEventListener("activate", (event) => {
 			.then(() => self.clients.claim()),
 	);
 });
-
+ 
 self.addEventListener("fetch", (event) => {
 	const req = event.request;
 	if (req.method !== "GET") return;
