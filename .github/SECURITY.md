@@ -4,7 +4,7 @@
 
 **Bitte melde Sicherheitslücken nicht öffentlich** (nicht als Issue, in den Discussions oder in einem Pull Request), sondern vertraulich über GitHub:
 
-- auf der Seite [rulings.speedy-tools.info](https://rulings.speedy-tools.info/) ganz unten auf **Sicherheitslücke melden (nicht öffentlich)** tippen, oder
+- auf der Seite [rulings.speedy-tools.info](https://rulings.speedy-tools.info/) ganz unten **Mitmachen auf GitHub** aufklappen und auf **Sicherheitslücke melden (nicht öffentlich)** tippen, oder
 - hier im Repository oben den Reiter **Security** öffnen → **Report a vulnerability**, oder
 - direkt: [Sicherheitslücke privat melden](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new)
 
@@ -41,7 +41,7 @@ Nur die aktuelle Fassung auf [rulings.speedy-tools.info](https://rulings.speedy-
 
 **Please do not report security vulnerabilities publicly** (not as an issue, in Discussions or in a pull request). Report them privately through GitHub instead:
 
-- on the site [rulings.speedy-tools.info](https://rulings.speedy-tools.info/), tap **Report a Vulnerability (private)** at the very bottom, or
+- on the site [rulings.speedy-tools.info](https://rulings.speedy-tools.info/), expand **Contribute on GitHub** at the very bottom and tap **Report a Vulnerability (private)**, or
 - open the **Security** tab of this repository → **Report a vulnerability**, or
 - directly: [Report a vulnerability privately](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new)
 

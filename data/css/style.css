@@ -1897,24 +1897,61 @@ footer .gh svg {
 		border-color: var(--acc);
 	}
 }
-footer .gh {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	gap: 8px;
-	margin: 4px 0 16px;
-	padding: 14px 0;
+/* Fusszeile: Linie ueber den Quellen (Abstand wie frueher ueber dem GitHub-Block), GitHub-Block ganz unten */
+footer .ft-de,
+footer .ft-en {
+	margin-top: 4px;
+	padding-top: 14px;
 	border-top: 1px solid var(--line);
-	border-bottom: 1px solid var(--line);
+}
+/* "Mitmachen auf GitHub" ist ein <details>: zugeklappt nur die Ueberschrift mit Pfeil, aufgeklappt die Knoepfe (.ghB) */
+footer .gh {
+	margin: 11px 0 0;
+	padding: 10px 0 0;
+	border-top: 1px solid var(--line);
 }
 footer .gh .ghT {
 	display: flex;
 	align-items: center;
 	gap: 6px;
-	margin-right: 6px;
+	width: fit-content;
+	min-height: 28px;
+	list-style: none;
+	cursor: pointer;
 	color: var(--fg);
 	font-size: 13px;
 	font-weight: 600;
+	user-select: none;
+	-webkit-user-select: none;
+}
+footer .gh .ghT::-webkit-details-marker {
+	display: none;
+}
+/* Pfeil hinter der Ueberschrift: zu = nach rechts, auf = nach unten */
+footer .gh .ghT::after {
+	content: "";
+	width: 6px;
+	height: 6px;
+	margin-left: 4px;
+	border-right: 2px solid currentColor;
+	border-bottom: 2px solid currentColor;
+	transform: rotate(-45deg);
+	transition: transform 0.15s;
+}
+footer .gh[open] > .ghT::after {
+	transform: translateY(-2px) rotate(45deg);
+}
+@media (hover: hover) {
+	footer .gh .ghT:hover {
+		color: var(--acc);
+	}
+}
+footer .gh .ghB {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 0 0;
 }
 footer .gh a {
 	display: inline-flex;
@@ -1960,15 +1997,11 @@ footer .gh small {
 		font-size: 13px;
 		padding: 7px 12px;
 	}
-	footer .gh {
+	footer .gh .ghB {
 		gap: 8px 6px;
 	}
 	footer .gh a {
 		padding: 8px 13px;
-	}
-	footer .gh .ghT {
-		flex-basis: 100%;
-		margin-right: 0;
 	}
 }
 @media print {
@@ -2075,6 +2108,9 @@ a.rl {
 	.ldg i {
 		animation: none;
 		border-top-color: var(--line);
+	}
+	footer .gh .ghT::after {
+		transition: none;
 	}
 }
 /* Erstes TCG-Set in der Kopfzeile einer Karte, gedruckter Text vor der Errata */
