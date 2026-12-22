@@ -2136,12 +2136,12 @@ details.pe > .ps {
 details.pe > .src {
 	margin-top: 4px;
 }
-/* Thema ohne Quelle und ohne FAQ-Knöpfe (z. B. Time Rules): keine leere Zeile unter der Überschrift */
+/* Thema ohne Quelle und ohne FAQ-Knöpfe (z. B. Zeitregeln): keine leere Zeile unter der Überschrift */
 #rbody .rmeta:empty {
 	display: none;
 }
-/* Kurzfassung oben in einem Regelthema (z. B. Time Rules) */
-#rbody .kurz {
+/* Hervorgehobener Absatz oben in einem Regelthema (z. B. Zeitregeln) */
+#rbody .kasten {
 	background: var(--accbg);
 	border-left: 3px solid var(--acc);
 	border-radius: 6px;
@@ -2168,6 +2168,9 @@ details.pe > .src {
 	vertical-align: top;
 	padding: 4px 8px;
 	border-bottom: 1px solid var(--line);
+	/* Wörter in Tabellen nicht mitten im Wort trennen („Gegne-r“); wird es zu eng, scrollt die Tabelle (.tw) */
+	overflow-wrap: normal;
+	word-break: normal;
 }
 #rbody th {
 	color: var(--mut);

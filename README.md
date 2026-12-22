@@ -31,7 +31,7 @@
 - **Link kopieren** und **Fehler melden** an jeder FAQ. FAQs, die zu keiner Edison-Karte gehören, findet die Kartensuche unter „Allgemeine FAQ (ohne bestimmte Karte)“.
 
 **Regeln-Reiter**
-- 29 Regelthemen, alphabetisch sortiert: das Edison-Regelwerk (u. a. Priorität, Den Zeitpunkt verpassen, Damage Step, Konjunktionen, Zwillingsmonster), **Legale Sets** (Code, Name, Erscheinungsdatum), „Ryko“, **Time Rules** (Zeitablauf im Turnier: 45 Minuten, 0-1-2-3-Regel, Zusatzduell, Sudden Death) und ganz am Ende die **Originaldokumente**: Regelbuch 7.0 (Dez. 2008) und 7.1 (Feb. 2010), Errata-Liste, Konamis Ruling-Dokumente zu den damaligen Sets, Konamis Gameplay-FAQ und Card-FAQ sowie die Turnierstrafen ab 1. April 2010
+- 29 Regelthemen, alphabetisch sortiert: das Edison-Regelwerk (u. a. Priorität, Den Zeitpunkt verpassen, Damage Step, Konjunktionen, Zwillingsmonster), **Legale Sets** (Code, Name, Erscheinungsdatum), „Ryko“, die **Zeitregeln** (45 Minuten, 0-1-2-3-Regel, Entscheidungsduell, Sudden Death, mit Quellen) und ganz am Ende die **Originaldokumente**: Regelbuch 7.0 (Dez. 2008) und 7.1 (Feb. 2010), Errata-Liste, Konamis Ruling-Dokumente zu den damaligen Sets, Konamis Gameplay-FAQ und Card-FAQ sowie die Turnierstrafen ab 1. April 2010
 - Bei den meisten Themen ein Knopf zu den passenden FAQs
 
 **Seite und App**
@@ -90,7 +90,7 @@ Rulings, PSCT und FAQs sind im Original englisch; die deutsche Fassung ist von �
 - **Copy link** and **Report an error** on every FAQ. FAQs that belong to no Edison card are listed in the card search as “General FAQ (no specific card)”.
 
 **Rules tab**
-- 29 rule topics in alphabetical order: the Edison rule set (e.g. Priority, Missing the Timing, Damage Step, Conjunctions, Gemini Monsters), **Legal Sets** (code, name, release date), “Ryko”, **Time Rules** (time in tournaments: 45 minutes, 0-1-2-3 procedure, tiebreaker Duel, Sudden Death) and, at the very end, the **Original Documents**: rulebook 7.0 (Dec 2008) and 7.1 (Feb 2010), errata list, Konami's ruling documents for the sets of that time, Konami's gameplay FAQ and card FAQ and the tournament penalty guidelines valid as of April 1, 2010
+- 29 rule topics in alphabetical order: the Edison rule set (e.g. Priority, Missing the Timing, Damage Step, Conjunctions, Gemini Monsters), **Legal Sets** (code, name, release date), “Ryko”, the **Edison Format Time Rules** (45 minutes, 0-1-2-3 procedure, tiebreaker Duel, Sudden Death, with sources) and, at the very end, the **Original Documents**: rulebook 7.0 (Dec 2008) and 7.1 (Feb 2010), errata list, Konami's ruling documents for the sets of that time, Konami's gameplay FAQ and card FAQ and the tournament penalty guidelines valid as of April 1, 2010
 - Most topics have a button to the matching FAQs
 
 **Site and app**
