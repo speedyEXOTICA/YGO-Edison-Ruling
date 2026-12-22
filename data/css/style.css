@@ -60,7 +60,8 @@ h1 small {
 	font-weight: 400;
 	color: var(--mut);
 	font-size: 13px;
-	margin-left: 6px;
+	/* Quellenzeile nur als Ganzes umbrechen (kein einzelnes "·" am Zeilenende); Abstand kommt vom Leerzeichen davor */
+	white-space: nowrap;
 }
 #q {
 	width: 100%;
@@ -1408,7 +1409,7 @@ body:not(.faqv) #faqView {
 		display: block;
 		margin-top: 2px;
 	}
-	#faqView .hero h2 .fh2en .dot {
+	#faqView .hero h2 .fh2en .sep {
 		display: none;
 	}
 }

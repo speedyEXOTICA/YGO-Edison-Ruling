@@ -52,7 +52,7 @@
 						🔎 Suche - Search</button
 					><button type="button" data-v="faq" data-de1="💬 FAQ (DE)" data-en="💬 FAQ (EN)">
 						💬 FAQ (DE) - FAQ (EN)</button
-					><button type="button" data-v="rules" data-de1="📖 Regeln" data-en="📖 Rules">📖 Regeln · Rules</button
+					><button type="button" data-v="rules" data-de1="📖 Regeln" data-en="📖 Rules">📖 Regeln - Rules</button
 					><span class="glang" id="glang" role="group" aria-label="Sprache · Language" title="Sprache · Language"
 						><button type="button" data-g="de">DE</button><button type="button" data-g="en">EN</button
 						><button type="button" data-g="both">DE+EN</button></span
@@ -179,7 +179,7 @@
 					<h2>
 						<span data-en="Card Interactions (FAQ)">Karten-Interaktionen (FAQ)</span>
 						<span class="g-both fh2en" style="font-weight: 400; color: var(--mut); font-size: 16px"
-							><span class="dot">· </span>Card Interactions (FAQ)</span
+							><span class="sep">· </span>Card Interactions (FAQ)</span
 						>
 					</h2>
 					<p class="subt" data-en="Search interaction scenarios by card name, ruling text or reference.">
@@ -1129,7 +1129,7 @@
 						.replace(/(https?:\/\/[^\s<"]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
 				}
 				const SLUGEN = {};
-				function fixLinks(h) {
+				function fixLinks(h, self) {
 					if (!h) return h;
 					const ids = R.topics.map((t) => t.id);
 					return String(h)
@@ -1144,7 +1144,10 @@
 							(m, sl) => {
 								let id = sl ? sl.toLowerCase() : "end-of-turn-discard";
 								id = CMAP[id] || id;
-								return ids.includes(id) ? '<a class="rl" href="#rules/' + id + '" data-r="' + id + '">' : m;
+								// Link auf das gerade gezeigte Thema = Quelle auf edisonformat.net: extern lassen
+								return ids.includes(id) && id !== self
+									? '<a class="rl" href="#rules/' + id + '" data-r="' + id + '">'
+									: m;
 							},
 						)
 						.replace(/https:\/\/edisonrulings\.org\/home\//g, "https://www.edisonformat.com/home/")
@@ -1842,10 +1845,23 @@
 						openCard(a.dataset.n);
 					}
 				});
+				// FAQ-Thema-Filter loesen, wenn die Karte keine FAQ zu diesem Thema hat (sonst "Keine Karte gefunden")
+				function topicFit(n) {
+					const tp = $("topic").value,
+						tn = tight(n);
+					if (
+						tp &&
+						!C.some(
+							(c) => (tight(c.en) === tn || tight(c.de) === tn) && c.fq && c.fq.some((j) => F.items[j].t.includes(tp)),
+						)
+					)
+						$("topic").value = "";
+				}
 				// Karte aus einem Link (Kartenliste, FAQ, Regeln) in der Kartensuche oeffnen
 				function openCard(n) {
 					navPush("#" + encodeURIComponent(n));
 					setView("cards");
+					topicFit(n);
 					q.value = n;
 					search();
 					const f = list.querySelector("details");
@@ -2412,6 +2428,7 @@
 					const want = st && st.q != null ? st.q : safeDec(hh.slice(1));
 					setView("cards");
 					if (q.value !== want) {
+						if (!st || st.q == null) topicFit(want);
 						q.value = want;
 						if (!st || st.q == null) wantOpen = true;
 						search();
@@ -2552,7 +2569,7 @@
 							.join("");
 						if (t.src) {
 							const su =
-								!t.net && /edisonformat\.net\/rules\/compendium/i.test(t.src)
+								!t.net && !t.old && /edisonformat\.net\/rules\/compendium/i.test(t.src)
 									? "https://edisonrulings.org/rules/compendium"
 									: t.src.charAt(0) === "/"
 										? "https://edisonrulings.org" + t.src
@@ -2567,7 +2584,7 @@
 							'<div class="rmeta">' +
 							meta +
 							"</div>" +
-							rcols(fixLinks(t.hd), fixLinks(t.h));
+							rcols(fixLinks(t.hd, t.id), fixLinks(t.h, t.id));
 					}
 					const want = t ? "#rules/" + id : "#rules";
 					if (location.hash !== want) history.replaceState(null, "", want);
@@ -3266,7 +3283,7 @@
 							? ["Neue Version geladen.", "Neu laden", "Schließen"]
 							: g === "en"
 								? ["New version available.", "Reload", "Close"]
-								: [["Neue Version", "New version"], "Neu laden · Reload", "Schließen · Close"];
+								: [["Neue Version", "New version"], "Neu laden - Reload", "Schließen - Close"];
 					const d = document.createElement("div");
 					d.id = "upd";
 					d.setAttribute("role", "status");
