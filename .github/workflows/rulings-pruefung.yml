@@ -3,21 +3,21 @@
 # (.github/rulings-stand/). Bei Änderungen: rulings.txt, text.txt, faq.txt in data/update/ und ein Issue als Hinweis.
 # Skript: data/update/pruefung.py. Es übersetzt nichts und ändert nichts an data/js/.
 name: Rulings prüfen
- 
+
 on:
   schedule:
     - cron: '1 0 * * 1'
       timezone: 'Europe/Berlin'
   workflow_dispatch:
- 
+
 permissions:
   contents: write
   issues: write
- 
+
 concurrency:
   group: rulings-pruefung
   cancel-in-progress: false
- 
+
 jobs:
   pruefen:
     runs-on: ubuntu-latest
@@ -25,18 +25,18 @@ jobs:
     steps:
       - name: Seite holen
         uses: actions/checkout@v6
- 
+
       - name: Python einrichten
         uses: actions/setup-python@v6
         with:
           python-version: '3.12'
- 
+
       - name: Werkzeuge installieren
         run: pip install --quiet beautifulsoup4 lxml
- 
+
       - name: Quellen prüfen
         run: python -I data/update/pruefung.py --issue "$RUNNER_TEMP/issue.md"
- 
+
       - name: Ergebnis speichern
         if: always()
         run: |
@@ -49,7 +49,7 @@ jobs:
             git commit -m "Ruling-Prüfung $(TZ=Europe/Berlin date +%d.%m.%Y)"
             git push
           fi
- 
+
       - name: Hinweis als Issue
         if: always()
         env:

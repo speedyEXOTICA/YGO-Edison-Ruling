@@ -11,9 +11,9 @@ body:
       value: |
         **Danke, dass du hilfst, die Edison Rulings besser zu machen!** Bitte schreib kurz, was falsch ist und was richtig wäre. Eine Quelle hilft sehr beim Prüfen.
         **Thanks for helping to improve the Edison Rulings!** Please describe briefly what is wrong and what would be correct. A source helps a lot.
- 
+
         Frage oder Idee statt Fehler? Dann bitte in den [Discussions](https://github.com/speedyexotica/YGO-Edison-Ruling/discussions). · Question or idea instead of an error? Please use [Discussions](https://github.com/speedyexotica/YGO-Edison-Ruling/discussions).
- 
+
         Seite · Site: https://rulings.speedy-tools.info/
   - type: input
     id: karte
@@ -54,7 +54,7 @@ body:
       placeholder: |
         Auf der Seite steht: …
         Richtig wäre: …
- 
+
         The site says: …
         Correct would be: …
     validations:
@@ -70,4 +70,3 @@ body:
       label: "Gerät und Browser · Device and browser"
       description: "Nur bei Problemen mit der Seite. · Only for problems with the site."
       placeholder: "z. B. · e.g. iPhone 15, Safari"
- 
