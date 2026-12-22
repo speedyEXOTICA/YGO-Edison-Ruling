@@ -127,6 +127,11 @@ test("GitHub-Knöpfe unten: Reihenfolge, Ziele, Sprachen", async (t) => {
 				neu: a.target === "_blank" && /noopener/.test(a.rel),
 			})),
 		);
+	assert.equal(
+		await pg.evaluate(() => document.querySelector("footer").lastElementChild.id),
+		"ghBar",
+		"Block „Mitmachen auf GitHub“ steht nicht ganz unten",
+	);
 	let k = await knoepfe();
 	assert.deepEqual(
 		k.map((x) => x.id),
