@@ -155,6 +155,29 @@ test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) =
 		await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
 		"Seite breiter als der Bildschirm",
 	);
+	// Bricht ein Knopftext um (DE+EN am Handy), sitzt der Knopf trotzdem eng um den Text: kein leerer Platz rechts
+	const platzRechts = () =>
+		pg.$$eval("#ghBar .ghB > a > span", (ss) =>
+			ss.map((s) => {
+				const tw = document.createTreeWalker(s, NodeFilter.SHOW_TEXT),
+					r = document.createRange();
+				let n,
+					rechts = 0;
+				while ((n = tw.nextNode())) {
+					r.selectNodeContents(n);
+					for (const x of r.getClientRects()) rechts = Math.max(rechts, x.right);
+				}
+				return Math.round(s.getBoundingClientRect().right - rechts);
+			}),
+		);
+	for (const breite of [320, 390]) {
+		await pg.setViewportSize({ width: breite, height: 800 });
+		const p = await platzRechts();
+		assert.ok(
+			p.every((x) => x <= 2),
+			breite + " px, Platz rechts in den Knöpfen: " + p.join(", "),
+		);
+	}
 	await pg.click('#glang button[data-g="de"]');
 	k = await knoepfe();
 	assert.deepEqual(
