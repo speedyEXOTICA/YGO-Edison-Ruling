@@ -2,11 +2,12 @@
 	Muss neben index.html liegen: Ein Service Worker wirkt nur auf seinen eigenen Ordner und alles darunter.
 	Beim ersten Besuch (nur ueber https) legt er index.html, data/css/style.css, data/css/manifest.webmanifest,
 	die vier Dateien aus data/js und die Symbole im Browser ab. Danach startet die Seite aus diesem Speicher, auch ohne Internet.
-	Updates: VERSION wird beim Bauen aus dem Inhalt aller Dateien berechnet. Aendert sich eine Datei, aendert sich
-	diese Datei, der Browser laedt beim naechsten Oeffnen die neue Fassung im Hintergrund und zeigt sie ab dem
-	naechsten Start (index.html blendet dann "Neue Version geladen" mit einem Knopf zum Neuladen ein).
+	Updates: VERSION berechnet die GitHub Action "Seite aktualisieren" (tools/seite_aktualisieren.py) nach jedem
+	Hochladen aus dem Inhalt aller Dateien in FILES. Aendert sich eine Datei, aendert sich diese Datei, der Browser
+	laedt beim naechsten Oeffnen die neue Fassung im Hintergrund und zeigt sie ab dem naechsten Start (index.html
+	blendet dann "Neue Version geladen" mit einem Knopf zum Neuladen ein). Von Hand: VERSION nicht aendern.
 	Beim Oeffnen per Doppelklick (file://) wird er nicht benutzt. */
-const VERSION = "bf6f6130b866";
+const VERSION = "b83f314f7253";
 const CACHE = "edison-" + VERSION;
 const FILES = [
 	"./",
@@ -37,7 +38,9 @@ self.addEventListener("activate", (event) => {
 	event.waitUntil(
 		caches
 			.keys()
-			.then((keys) => Promise.all(keys.filter((k) => k.startsWith("edison-") && k !== CACHE).map((k) => caches.delete(k))))
+			.then((keys) =>
+				Promise.all(keys.filter((k) => k.startsWith("edison-") && k !== CACHE).map((k) => caches.delete(k))),
+			)
 			.then(() => self.clients.claim()),
 	);
 });

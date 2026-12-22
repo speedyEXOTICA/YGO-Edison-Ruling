@@ -1,0 +1,141 @@
+// Kurztest der Seite im Browser (läuft in der GitHub Action "Seite testen", lokal siehe README, Abschnitt Entwicklung).
+// Startet einen kleinen Webserver für den Hauptordner und prüft mit Chrome: Kartenliste und Suche, Kartendetails,
+// FAQ und Regeln (werden nach der Liste geladen), Sprachwahl, keine Skriptfehler, und dass das Notfall-Ladefenster
+// gewählte Dateien nur als Daten liest und nie als Code ausführt.
+// Aufruf im Hauptordner:
+//   npm install --no-save --prefix tests playwright-core@1.66.1
+//   node --test tests/seite.test.mjs
+// Browser: installiertes Google Chrome; anderer Pfad über die Umgebungsvariable CHROME_PATH.
+import { test, before, after } from "node:test";
+import assert from "node:assert/strict";
+import { createServer } from "node:http";
+import { readFile } from "node:fs/promises";
+import { join, normalize, extname, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { chromium } from "playwright-core";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const TYP = {
+	".html": "text/html; charset=utf-8",
+	".js": "text/javascript; charset=utf-8",
+	".css": "text/css; charset=utf-8",
+	".json": "application/json",
+	".webmanifest": "application/manifest+json",
+	".svg": "image/svg+xml",
+	".png": "image/png",
+};
+let server, browser, BASE;
+
+before(async () => {
+	server = createServer(async (req, res) => {
+		const p = decodeURIComponent(new URL(req.url, "http://x").pathname);
+		const f = normalize(join(ROOT, p.endsWith("/") ? p + "index.html" : p));
+		if (!f.startsWith(ROOT)) return res.writeHead(403).end();
+		try {
+			const body = await readFile(f);
+			res.writeHead(200, { "content-type": TYP[extname(f)] || "application/octet-stream" }).end(body);
+		} catch {
+			res.writeHead(404).end("nicht gefunden");
+		}
+	});
+	await new Promise((ok) => server.listen(0, "127.0.0.1", ok));
+	BASE = "http://127.0.0.1:" + server.address().port + "/";
+	browser = await chromium.launch(
+		process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: "chrome" },
+	);
+});
+
+after(async () => {
+	await browser?.close();
+	server?.close();
+});
+
+// Neue Seite ohne Service Worker; sammelt Skriptfehler (404 nur, wenn erlaubt)
+async function seite(t, { breite = 390, ohne = null } = {}) {
+	const ctx = await browser.newContext({ viewport: { width: breite, height: 800 }, serviceWorkers: "block" });
+	t.after(() => ctx.close());
+	const pg = await ctx.newPage();
+	const fehler = [];
+	pg.on("pageerror", (e) => fehler.push(e.message));
+	pg.on("console", (m) => {
+		if (m.type() === "error" && !(ohne && /404|Failed to load/.test(m.text()))) fehler.push(m.text());
+	});
+	if (ohne) await pg.route(ohne, (r) => r.fulfill({ status: 404, body: "fehlt" }));
+	return { pg, fehler };
+}
+
+const bereit = (pg) => pg.waitForFunction(() => window.edStarted && window.edFaqOk === true, null, { timeout: 30000 });
+
+test("Kartenliste, Suche und Kartendetails", async (t) => {
+	const { pg, fehler } = await seite(t);
+	await pg.goto(BASE);
+	await bereit(pg);
+	const alle = Number((await pg.textContent("#count")).replace(/\D/g, ""));
+	assert.ok(alle > 3000, "Kartenzahl: " + alle);
+	await pg.fill("#q", "Spirit Reaper");
+	await pg.waitForFunction(() => /^1 /.test(document.getElementById("count").textContent));
+	await pg.click("#list details summary");
+	await pg.waitForSelector("#list details[open] .meta .fset");
+	assert.match(await pg.textContent("#list details[open] .meta .fset"), /PGD-076/);
+	assert.equal(await pg.locator("#list details[open] details.pe").count(), 1, "Text vor der Errata fehlt");
+	await pg.fill("#q", "Geister-Sensenmann");
+	await pg.waitForFunction(() => /^1 /.test(document.getElementById("count").textContent));
+	assert.deepEqual(fehler, []);
+});
+
+test("FAQ, Regeln und Legale Sets", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	await pg.goto(BASE + "#faq");
+	await bereit(pg);
+	await pg.waitForSelector("#flist .fitem");
+	assert.ok((await pg.locator("#flist .fitem").count()) > 0);
+	await pg.goto(BASE + "#rules/legal-sets");
+	await pg.waitForFunction(() => document.querySelectorAll("#rbody table").length >= 5);
+	assert.match(await pg.textContent("#rbody h2"), /Legale Sets|Legal Sets/);
+	assert.ok((await pg.locator("#rnav a").count()) > 20, "Regelmenü zu kurz");
+	assert.deepEqual(fehler, []);
+});
+
+test("Sprachwahl DE, EN, DE+EN", async (t) => {
+	const { pg, fehler } = await seite(t);
+	await pg.goto(BASE);
+	await bereit(pg);
+	const tab = () => pg.textContent('#tabs button[data-v="cards"]');
+	await pg.click('#glang button[data-g="en"]');
+	assert.match(await tab(), /Search/);
+	assert.doesNotMatch(await tab(), /Suche/);
+	assert.match(await pg.textContent("#count"), /cards/);
+	await pg.click('#glang button[data-g="de"]');
+	assert.match(await tab(), /Suche/);
+	assert.doesNotMatch(await tab(), /Search/);
+	assert.match(await pg.textContent("#count"), /Karten/);
+	await pg.click('#glang button[data-g="both"]');
+	assert.match(await tab(), /Suche.*Search/);
+	assert.deepEqual(fehler, []);
+});
+
+test("Notfall-Ladefenster liest Dateien nur als Daten", async (t) => {
+	const { pg, fehler } = await seite(t, { ohne: "**/data/js/*.js" });
+	await pg.goto(BASE);
+	await pg.waitForSelector("#loadbox:not([hidden])");
+	const datei = (name, text) => ({ name, mimeType: "text/javascript", buffer: Buffer.from(text) });
+	// Code in einer Datendatei: darf nicht laufen
+	await pg.setInputFiles("#lbFile", [
+		datei("boese1.js", "window.EDCARDS=(function(){window.pwn=1;return []})();"),
+		datei("boese2.js", "window.alert=function(){};window.EDCARDS=[];"),
+		datei("boese3.js", 'document.title="pwn";'),
+	]);
+	await pg.waitForFunction(() => document.getElementById("lbMsg").textContent || window.pwn || window.edStarted, null, {
+		timeout: 10000,
+	});
+	assert.equal(await pg.evaluate(() => window.pwn), undefined, "Code aus der Datei wurde ausgeführt");
+	assert.notEqual(await pg.title(), "pwn");
+	assert.equal(await pg.evaluate(() => window.EDCARDS), undefined);
+	assert.equal(await pg.isVisible("#loadbox"), true);
+	// Die echten Kartendateien: Seite startet (FAQ und Regeln fehlen absichtlich)
+	await pg.setInputFiles("#lbFile", [join(ROOT, "data/js/cards-en.js"), join(ROOT, "data/js/cards-de.js")]);
+	await pg.waitForFunction(() => window.edStarted && window.edFaqOk === false, null, { timeout: 30000 });
+	assert.ok(Number((await pg.textContent("#count")).replace(/\D/g, "")) > 3000);
+	assert.match(await pg.textContent("#mwarn"), /faq-en\.js/);
+	assert.deepEqual(fehler, []);
+});
