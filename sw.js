@@ -7,7 +7,7 @@
 	laedt beim naechsten Oeffnen die neue Fassung im Hintergrund und zeigt sie ab dem naechsten Start (index.html
 	blendet dann "Neue Version geladen" mit einem Knopf zum Neuladen ein). Von Hand: VERSION nicht aendern.
 	Beim Oeffnen per Doppelklick (file://) wird er nicht benutzt. */
-const VERSION = "5e2585785f1f";
+const VERSION = "192a6ceedb6f";
 const CACHE = "edison-" + VERSION;
 const FILES = [
 	"./",
