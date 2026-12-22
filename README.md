@@ -10,78 +10,118 @@
 ## 🇩🇪 Deutsch
 
 ### Funktionen
-- **Live-Suche** nach deutschem oder englischem Kartennamen und nach **Passcode** (ab der ersten Ziffer, mit oder ohne führende Null); ohne Treffer zeigt die Seite Tipps (z. B. auch im Ruling-Text suchen)
-- **Kartenlinks:** `https://rulings.speedy-tools.info/#Sangan` öffnet die Karte direkt (auch der Link in jeder Fehlermeldung)
-- **Über 3.600 Karten** und 8 Gruppen-Einträge mit Kartentext (PSCT), Rulings und Errata
-- **Über 10.900 FAQs** zu Karten-Interaktionen, vollständig ins Deutsche übersetzt (die genauen Zahlen zeigt die Seite)
-- **Erstes TCG-Set** an jeder Karte (Set-Code, Name, Erscheinungsdatum) und bei vielen Karten mit Errata der **gedruckte Text vor der Errata** (aufklappbar)
-- Anzeige **DE**, **EN** oder **DE + EN** nebeneinander
-- **Edison-Bannliste** (Verboten, Limitiert, Semi-limitiert, Nicht erlaubt) an jeder Karte
+
+**Suche**
+- **Live-Suche** nach deutschem oder englischem Kartennamen, nach früheren Kartennamen und nach **Passcode** (ab der ersten Ziffer, mit oder ohne führende Null). Ohne Treffer zeigt die Seite Tipps, etwa „Auch im Ruling-Text suchen“.
+- **Filter & Ansicht** (Knopf unter dem Suchfeld): nur Karten mit Rulings oder PSCT (voreingestellt), auch im Ruling-Text suchen (Rulings, Kartentexte, Errata, Damage Step, Archiv und die FAQs der Karte, auf Deutsch und Englisch), alle aufklappen, nach FAQ-Thema filtern, Abschnitte untereinander oder nebeneinander (die Seite merkt sich die Anordnung und ob das Feld offen ist).
+- **Direktlinks:** `https://rulings.speedy-tools.info/#Sangan` öffnet eine Karte, `#faq?i=<FAQ-Nummer>` eine FAQ und `#rules/<Thema>` ein Regelthema (z. B. `#rules/legal-sets`). Die Zurück-Taste des Browsers funktioniert dabei wie gewohnt.
+
+**Karten**
+- **Über 3.600 Karten** und 8 Gruppen-Einträge (z. B. Spirit-Monster, Fallenmonster)
+- **Infozeile** jeder Karte: Kartentyp, Erscheinungsdatum, **erstes TCG-Set** (Set-Name, Kartennummer, Datum), Passcode, frühere Namen und der Stand auf der **Edison-Bannliste** (Verboten, Limitiert, Semi-limitiert, Nicht erlaubt)
+- **Abschnitte nach Quelle**, farbig markiert und einzeln einklappbar: **Grün** edisonformat.com (Kartentext, Pre-UTW-Rulings, Errata), **Gold** edisonformat.net (Edison-PSCT, überarbeitete Post-UTW-Rulings, Damage Step), **Lila** ygoretroformat.com (weitere Rulings), **Grau** Archiv, **Blau** FAQs von edisonrulings.org
 - **Damage Step:** für über 350 Karten, in welchem Teilschritt der Effekt aktiviert wird (verpflichtend/optional, Bedingungen)
-- **Regeln-Reiter** mit dem Edison-Regelwerk, den **legalen Sets** (Code, Name, Erscheinungsdatum), dem Thema „Ryko“ und Links zu den Originaldokumenten (Regelbuch April 2010, Errata-Liste, Konami-Ruling-Dokumente)
-- Für **Smartphone, Tablet und PC** optimiert, mit Dunkelmodus; beim ersten Aufruf zeigt eine **Ladeanzeige**, dass die Kartendaten (ca. 2 MB) geladen werden; FAQ und Regeln (ca. 2 MB) kommen danach im Hintergrund
-- **Als App installierbar** (Handy und PC) und danach auch ohne Internet nutzbar; jede neue Fassung erscheint beim nächsten Öffnen von selbst (unten auf der Seite steht der **Stand**)
+- **Gedruckter Text vor der Errata** bei über 40 Karten (aufklappbar, nur Englisch)
+- **Archiv** (grauer Kasten): einzelne offizielle Rulings aus Konamis alter Card-FAQ (Dez. 2008/Jan. 2009) und frühere Rulings von edisonformat.net (Stand Okt. 2023), die es nur noch auf web.archive.org gibt
+- **Kürzel** im PSCT, erklärt unten auf der Seite: Ⓒ Bedingung, Ⓢ Beschwörung (keine Kette), Ⓤ nicht klassifizierter Effekt, Ⓜ Erhaltungskosten, Ⓛ fortdauernder Effekt, ①②③ nummerierte Effekte
+
+**FAQ-Reiter**
+- **Über 10.900 FAQs** zu Karten-Interaktionen von edisonrulings.org, vollständig ins Deutsche übersetzt (die genauen Zahlen zeigt die Seite)
+- Suche nach Kartenname, Ruling-Text oder Verweis, Filter „Muss bestimmte Karte(n) enthalten“ und Filter nach Regelthema (Mehrfachauswahl); „geprüft“ markiert FAQs, die auf edisonrulings.org verifiziert sind
+- **Link kopieren** und **Fehler melden** an jeder FAQ. FAQs, die zu keiner Edison-Karte gehören, findet die Kartensuche unter „Allgemeine FAQ (ohne bestimmte Karte)“.
+
+**Regeln-Reiter**
+- 28 Regelthemen, alphabetisch sortiert: das Edison-Regelwerk (u. a. Priorität, Den Zeitpunkt verpassen, Damage Step, Konjunktionen, Zwillingsmonster), **Legale Sets** (Code, Name, Erscheinungsdatum), „Ryko“ und ganz am Ende die **Originaldokumente**: Regelbuch 7.0 (Dez. 2008) und 7.1 (Feb. 2010), Errata-Liste, Konamis Ruling-Dokumente zu den damaligen Sets, Konamis Gameplay-FAQ und Card-FAQ sowie die Turnierstrafen ab 1. April 2010
+- Bei den meisten Themen ein Knopf zu den passenden FAQs
+
+**Seite und App**
+- Anzeige **DE**, **EN** oder **DE + EN** nebeneinander (gilt für Inhalte und Bedienung, die Seite merkt sich die Wahl)
+- Für **Smartphone, Tablet und PC** optimiert, Dunkelmodus nach Geräteeinstellung, am Handy ein Knopf „Nach oben“
+- Beim ersten Aufruf zeigt eine **Ladeanzeige**, dass die Kartendaten (ca. 2 MB) geladen werden; FAQ und Regeln (ca. 2 MB) kommen danach im Hintergrund
+- **Als App installierbar** (Handy und PC) und danach auch ohne Internet nutzbar. Eine neue Fassung lädt die Seite beim nächsten Öffnen im Hintergrund und zeigt dann „Neue Version geladen“ mit einem Knopf zum Neuladen. Unten auf der Seite steht der **Stand**.
 - **Link-Vorschau** mit Bild beim Teilen in WhatsApp, Discord & Co.
-- **Fehler melden** an jeder Karte und jeder FAQ: öffnet auf GitHub eine Meldung, in der Karte und Link schon eingetragen sind; ganz unten auf der Seite (unter Quellen und Stand) steht der Block **Mitmachen auf GitHub · Contribute on GitHub**; er ist beim Öffnen der Seite zugeklappt, ein Tipp auf die Überschrift klappt ihn auf, mit **Fehler melden**, **Sicherheitslücke melden (nicht öffentlich)**, **Diskussionen** (Fragen und Ideen) und **Änderungsvorschläge** (Pull Requests); die Beschriftung folgt der Sprachauswahl (auf Englisch Report an error, Report a Vulnerability (private), Discussions, Pull Requests)
-- Läuft komplett offline: `index.html` per Doppelklick öffnen
+- **Ohne Internet als Datei:** Repository herunterladen (**Code** → **Download ZIP**), entpacken und `index.html` per Doppelklick öffnen. Dann gibt es keinen App-Speicher, und „Link kopieren“ kopiert den Link auf edisonrulings.org. Findet die Seite ihre Datendateien nicht (z. B. wenn `index.html` allein geöffnet wird), zeigt sie ein Fenster, in dem man die Dateien aus `data/js/` auswählen kann.
+- **Fehler melden** an jeder Karte und jeder FAQ. Ganz unten auf der Seite (unter Quellen und Stand) steht der Block **Mitmachen auf GitHub · Contribute on GitHub**. Er ist beim Öffnen zugeklappt, ein Tipp auf die Überschrift klappt ihn auf, mit **Fehler melden**, **Sicherheitslücke melden (nicht öffentlich)**, **Diskussionen** (Fragen und Ideen) und **Änderungsvorschläge** (Pull Requests). Die Beschriftung folgt der Sprachauswahl.
 - **Wöchentliche Prüfung der Quellen** auf GitHub: jeden Montag um 00:01 Uhr; Änderungen landen als Textdateien in `data/update/` (siehe unten)
 
 ### Fehler melden und mitmachen
-- **Fehler gefunden?** Auf der Seite die Karte öffnen und ganz unten auf **Fehler melden** tippen. Auf GitHub öffnet sich eine Meldung, in der Karte und Link schon stehen; du schreibst nur noch, was falsch ist und was richtig wäre, am besten mit Quelle. Bei FAQs steht der Knopf neben „Link kopieren“, für alles andere gibt es ihn unten auf der Seite. Direkt auf GitHub: **Issues** → **New issue** → **Fehler melden**. Dafür braucht man ein kostenloses GitHub-Konto.
-- **Frage oder Idee?** Unten auf der Seite auf **Diskussionen** tippen. Dort kann man Fragen zu Rulings stellen, Ideen für die Seite vorschlagen und sich austauschen.
-- **Sicherheitslücke gefunden?** Bitte nicht als Meldung (Issues sind öffentlich), sondern ganz unten auf der Seite **Mitmachen auf GitHub** aufklappen und auf **Sicherheitslücke melden (nicht öffentlich)** tippen. Auf GitHub öffnet sich ein vertrauliches Formular, das nur du und der Betreiber sehen. Was als Sicherheitslücke zählt, steht in [`.github/SECURITY.md`](.github/SECURITY.md).
-- **Selbst ändern:** Wer sich mit GitHub auskennt, kann die Dateien in `data/js/` bearbeiten und auf GitHub einen **Pull Request** stellen (Reiter **Pull requests** im Repository oder unten auf der Seite **Änderungsvorschläge**). Englische Texte stehen in `cards-en.js` und `faq-en.js`, deutsche in `cards-de.js` und `faq-de.js`. Jeder Pull Request wird auf GitHub automatisch getestet (siehe **Entwicklung**).
+- **Fehler gefunden?** Auf der Seite die Karte öffnen und ganz unten auf **Fehler melden** tippen. Auf GitHub öffnet sich eine Meldung, in der Karte und Link schon stehen; du schreibst nur noch, was falsch ist und was richtig wäre, am besten mit Quelle. Bei FAQs steht der Knopf neben „Link kopieren“, für alles andere gibt es ihn unten auf der Seite im Block **Mitmachen auf GitHub**. Direkt auf GitHub: **Issues** → **New issue** → **Fehler melden · Report an error**. Dafür braucht man ein kostenloses GitHub-Konto.
+- **Frage oder Idee?** Unten auf der Seite **Mitmachen auf GitHub** aufklappen und auf **Diskussionen** tippen. Dort kann man Fragen zu Rulings stellen, Ideen für die Seite vorschlagen und sich austauschen.
+- **Sicherheitslücke gefunden?** Bitte nicht als Meldung (Issues sind öffentlich), sondern unten auf der Seite **Mitmachen auf GitHub** aufklappen und auf **Sicherheitslücke melden (nicht öffentlich)** tippen. Auf GitHub öffnet sich ein vertrauliches Formular, das nur du und der Betreiber sehen. Was als Sicherheitslücke zählt, steht in [`.github/SECURITY.md`](.github/SECURITY.md).
+- **Selbst ändern:** Wer sich mit GitHub auskennt, kann die Dateien in `data/js/` bearbeiten und einen **Pull Request** stellen (Reiter **Pull requests** im Repository oder unten auf der Seite **Änderungsvorschläge**). Englische Texte stehen in `cards-en.js` und `faq-en.js`, deutsche in `cards-de.js` und `faq-de.js` (Felder siehe **Datenfelder**). Jeder Pull Request wird auf GitHub automatisch getestet (siehe **Entwicklung**).
 
 ### Quellen
 | Quelle | Inhalt |
 |---|---|
-| [edisonformat.com](https://www.edisonformat.com) | Historische Rulings (Pre-UTW) |
-| [edisonformat.net](https://edisonformat.net) | Überarbeitete Rulings (Post-UTW), Edison-PSCT, Regeln, Damage-Step-Teilschritte, Originaldokumente |
-| [edisonrulings.org](https://edisonrulings.org) | FAQ / Karten-Interaktionen |
-| [ygoretroformat](https://ygoretroformat.com) | Zusätzliche Rulings |
+| [edisonformat.com](https://www.edisonformat.com) | Kartentext, historische Rulings (Pre-UTW) und Errata |
+| [edisonformat.net](https://edisonformat.net) | Überarbeitete Rulings (Post-UTW), Edison-PSCT, Bannliste (März 2010), Regeln, Damage-Step-Teilschritte, Originaldokumente |
+| [edisonrulings.org](https://edisonrulings.org) | FAQ / Karten-Interaktionen und Regelthemen |
+| [ygoretroformat](https://ygoretroformat.com) | Zusätzliche Rulings (ohne Quellenangabe; bei Widerspruch gilt edisonformat.net) |
 | [web.archive.org](https://web.archive.org) | Archiv: einzelne Rulings aus Konamis alter Card-FAQ (2008/09) und frühere Rulings von edisonformat.net, Regelbuch 7.1, Gameplay-FAQ und Turnierstrafen von Konami |
 | [edisonformat.com/legal-sets](https://www.edisonformat.com/legal-sets.html) | Legale Sets |
 | [YGOPRODeck](https://ygoprodeck.com/) | Erstes TCG-Set je Karte |
 | [YGO_ProxyForge](https://github.com/GregorioCavulla/YGO_ProxyForge) | Gedruckter Text vor der Errata (MIT-Lizenz) |
+
+Rulings, PSCT und FAQs sind im Original englisch; die deutsche Fassung ist von Übersetzern und KI übersetzt. Deutsche Kartennamen und Kartentexte stammen aus der deutschen Kartenliste.
 
 ---
 
 ## 🇬🇧 English
 
 ### Features
-- **Live search** by German or English card name and by **passcode** (from the first digit, with or without leading zero); with no results the page shows tips (e.g. also search the ruling text)
-- **Card links:** `https://rulings.speedy-tools.info/#Sangan` opens the card directly (also the link in every error report)
-- **More than 3,600 cards** and 8 group entries with card text (PSCT), rulings and errata
-- **More than 10,900 FAQs** on card interactions, fully translated into German (the page shows the exact numbers)
-- **First TCG set** on every card (set code, name, release date) and, for many cards with errata, the **printed text before the errata** (expandable)
-- View in **DE**, **EN** or **DE + EN** side by side
-- **Edison banlist** (Forbidden, Limited, Semi-Limited, Not allowed) on every card
+
+**Search**
+- **Live search** by German or English card name, by former card names and by **passcode** (from the first digit, with or without leading zero). With no results the page shows tips such as “Also search ruling text”.
+- **Filters & View** (button below the search box): only cards with rulings or PSCT (default), also search ruling text (rulings, card texts, errata, Damage Step, archive and the card's FAQs, in German and English), expand all, filter by FAQ topic, sections stacked or side by side (the page remembers the layout and whether the panel is open).
+- **Direct links:** `https://rulings.speedy-tools.info/#Sangan` opens a card, `#faq?i=<FAQ number>` an FAQ and `#rules/<topic>` a rule topic (e.g. `#rules/legal-sets`). The browser's back button works as usual.
+
+**Cards**
+- **More than 3,600 cards** and 8 group entries (e.g. Spirit Monsters, Trap Monsters)
+- **Info line** on every card: card type, release date, **first TCG set** (set name, card number, date), passcode, former names and the status on the **Edison banlist** (Forbidden, Limited, Semi-Limited, Not allowed)
+- **Sections by source**, colour-coded and collapsible one by one: **green** edisonformat.com (card text, pre-UTW rulings, errata), **gold** edisonformat.net (Edison PSCT, revised post-UTW rulings, Damage Step), **purple** ygoretroformat.com (further rulings), **grey** archive, **blue** FAQs from edisonrulings.org
 - **Damage Step:** for more than 350 cards, the substep in which the effect activates (mandatory/optional, conditions)
-- **Rules tab** with the Edison rule set, the **legal sets** (code, name, release date), the topic “Ryko” and links to the original documents (April 2010 rulebook, errata list, Konami ruling documents)
-- Optimized for **phone, tablet and desktop**, with dark mode; on the first visit a **loading indicator** shows while the card data (about 2 MB) loads; FAQ and rules (about 2 MB) follow in the background
-- **Installable as an app** (phone and desktop), then usable without internet; every new version shows up by itself the next time you open it (the **As of** date is at the bottom of the page)
+- **Printed text before errata** for more than 40 cards (expandable, English only)
+- **Archive** (grey box): a few official rulings from Konami's old card FAQ (Dec 2008/Jan 2009) and earlier edisonformat.net rulings (Oct 2023) that are only available on web.archive.org today
+- **Markers** in the PSCT, explained at the bottom of the page: Ⓒ Condition, Ⓢ Summon (no Chain), Ⓤ Unclassified Effect, Ⓜ Maintenance Cost, Ⓛ Lingering Effect, ①②③ numbered effects
+
+**FAQ tab**
+- **More than 10,900 FAQs** on card interactions from edisonrulings.org, fully translated into German (the page shows the exact numbers)
+- Search by card name, ruling text or reference, filter “Must include specific card(s)” and filter by rule topic (multiple selection); “verified” marks FAQs verified on edisonrulings.org
+- **Copy link** and **Report an error** on every FAQ. FAQs that belong to no Edison card are listed in the card search as “General FAQ (no specific card)”.
+
+**Rules tab**
+- 28 rule topics in alphabetical order: the Edison rule set (e.g. Priority, Missing the Timing, Damage Step, Conjunctions, Gemini Monsters), **Legal Sets** (code, name, release date), “Ryko” and, at the very end, the **Original Documents**: rulebook 7.0 (Dec 2008) and 7.1 (Feb 2010), errata list, Konami's ruling documents for the sets of that time, Konami's gameplay FAQ and card FAQ and the tournament penalty guidelines valid as of April 1, 2010
+- Most topics have a button to the matching FAQs
+
+**Site and app**
+- View in **DE**, **EN** or **DE + EN** side by side (content and controls, the page remembers the choice)
+- Optimized for **phone, tablet and desktop**, dark mode following the device setting, a “Back to top” button on phones
+- On the first visit a **loading indicator** shows while the card data (about 2 MB) loads; FAQ and rules (about 2 MB) follow in the background
+- **Installable as an app** (phone and desktop), then usable without internet. A new version is downloaded in the background the next time you open the page, which then shows “New version available” with a reload button. The **As of** date is at the bottom of the page.
 - **Link preview** with image when shared on WhatsApp, Discord & co.
-- **Report an error** on every card and every FAQ: opens a report on GitHub with the card and link already filled in; at the very bottom of the page (below sources and date) the **Contribute on GitHub** block, collapsed when the page opens (tap the heading to expand), with **Report an error**, **Report a Vulnerability (private)**, **Discussions** (questions and ideas) and **Pull Requests**; the button labels follow the language selection
-- Works fully offline: just double-click `index.html`
+- **Offline as a file:** download the repository (**Code** → **Download ZIP**), unzip it and double-click `index.html`. There is no app storage then, and “Copy link” copies the edisonrulings.org link. If the page cannot find its data files (e.g. when `index.html` is opened on its own), it shows a window where you can select the files from `data/js/`.
+- **Report an error** on every card and every FAQ. At the very bottom of the page (below sources and date) is the **Contribute on GitHub** block. It is collapsed when the page opens (tap the heading to expand) and holds **Report an error**, **Report a Vulnerability (private)**, **Discussions** (questions and ideas) and **Pull Requests**. The labels follow the language selection.
 - **Weekly source check** on GitHub: every Monday at 00:01 (German time); changes are written to text files in `data/update/` (see below)
 
 ### Report errors and contribute
-- **Found an error?** Open the card on the site and tap **Report an error** at the very bottom. A report opens on GitHub with the card and link already filled in; just write what is wrong and what would be correct, ideally with a source. For FAQs the button sits next to “Copy link”, for everything else use the one at the bottom of the page. Directly on GitHub: **Issues** → **New issue** → **Fehler melden · Report an error**. You need a free GitHub account.
-- **Question or idea?** Tap **Discussions** at the bottom of the page to ask about rulings, suggest ideas for the site and chat.
-- **Found a security vulnerability?** Please do not open an issue (issues are public); expand **Contribute on GitHub** at the very bottom of the page and tap **Report a Vulnerability (private)** instead. A private form opens on GitHub that only you and the maintainer can see. What counts as a vulnerability is described in [`.github/SECURITY.md`](.github/SECURITY.md).
-- **Change it yourself:** If you know GitHub, edit the files in `data/js/` and open a **pull request** on GitHub (**Pull requests** tab of the repository, or **Pull Requests** at the bottom of the page). English texts are in `cards-en.js` and `faq-en.js`, German texts in `cards-de.js` and `faq-de.js`. Every pull request is tested automatically on GitHub (see **Development**).
+- **Found an error?** Open the card on the site and tap **Report an error** at the very bottom. A report opens on GitHub with the card and link already filled in; just write what is wrong and what would be correct, ideally with a source. For FAQs the button sits next to “Copy link”, for everything else use the one in the **Contribute on GitHub** block at the bottom of the page. Directly on GitHub: **Issues** → **New issue** → **Fehler melden · Report an error**. You need a free GitHub account.
+- **Question or idea?** Expand **Contribute on GitHub** at the bottom of the page and tap **Discussions** to ask about rulings, suggest ideas for the site and chat.
+- **Found a security vulnerability?** Please do not open an issue (issues are public); expand **Contribute on GitHub** at the bottom of the page and tap **Report a Vulnerability (private)** instead. A private form opens on GitHub that only you and the maintainer can see. What counts as a vulnerability is described in [`.github/SECURITY.md`](.github/SECURITY.md).
+- **Change it yourself:** If you know GitHub, edit the files in `data/js/` and open a **pull request** (**Pull requests** tab of the repository, or **Pull Requests** at the bottom of the page). English texts are in `cards-en.js` and `faq-en.js`, German texts in `cards-de.js` and `faq-de.js` (see **Data fields**). Every pull request is tested automatically on GitHub (see **Development**).
 
 ### Sources
 | Source | Content |
 |---|---|
-| [edisonformat.com](https://www.edisonformat.com) | Historical rulings (pre-UTW) |
-| [edisonformat.net](https://edisonformat.net) | Revised rulings (post-UTW), Edison PSCT, rules, Damage Step substeps, original documents |
-| [edisonrulings.org](https://edisonrulings.org) | FAQ / card interactions |
-| [ygoretroformat](https://ygoretroformat.com) | Additional rulings |
+| [edisonformat.com](https://www.edisonformat.com) | Card text, historical rulings (pre-UTW) and errata |
+| [edisonformat.net](https://edisonformat.net) | Revised rulings (post-UTW), Edison PSCT, banlist (March 2010), rules, Damage Step substeps, original documents |
+| [edisonrulings.org](https://edisonrulings.org) | FAQ / card interactions and rule topics |
+| [ygoretroformat](https://ygoretroformat.com) | Additional rulings (no source cited; in case of conflict, edisonformat.net applies) |
 | [web.archive.org](https://web.archive.org) | Archive: a few rulings from Konami's old card FAQ (2008/09) and earlier edisonformat.net rulings, rulebook 7.1, gameplay FAQ and tournament penalties from Konami |
 | [edisonformat.com/legal-sets](https://www.edisonformat.com/legal-sets.html) | Legal sets |
 | [YGOPRODeck](https://ygoprodeck.com/) | First TCG set per card |
 | [YGO_ProxyForge](https://github.com/GregorioCavulla/YGO_ProxyForge) | Printed text before errata (MIT license) |
+
+Rulings, PSCT and FAQs are originally in English; the German version is translated by translators and AI. German card names and card texts come from the German card list.
 
 ---
 
@@ -90,7 +130,7 @@
 ```
 index.html                  Die Seite (HTML + JavaScript)                  / The page (HTML + JavaScript)
 README.md                   Diese Beschreibung                             / This description
-404.html                    Falsche Adresse → zur Startseite               / Wrong address → back to start page
+404.html                    Falsche Adresse → nach 3 s zur Startseite      / Wrong address → start page after 3 s
 sw.js                       Offline-Speicher der App                       / Offline storage for the app
 CNAME                       Eigene Domain rulings.speedy-tools.info        / Custom domain
 .nojekyll                   Leer: GitHub Pages ohne Jekyll                 / Empty: GitHub Pages without Jekyll
@@ -101,7 +141,7 @@ data/
     style.css               Gestaltung der Seite                           / Page styles
     manifest.webmanifest    App-Name, Symbole, Farben                      / App name, icons, colors
   js/
-    cards-en.js             Kartendaten Englisch (Typ, Datum, Bannliste)   / Card data English (type, date, banlist)
+    cards-en.js             Kartendaten Englisch + alle Angaben ohne Sprache / Card data English + language-neutral fields
     cards-de.js             Kartendaten Deutsch                            / Card data German
     faq-en.js               FAQ und Regeln Englisch                        / FAQ and rules English
     faq-de.js               FAQ und Regeln Deutsch                         / FAQ and rules German
@@ -115,14 +155,14 @@ data/
     preview.png             Vorschaubild beim Teilen (1200×630)            / Share preview image (1200×630)
   update/                   Wöchentliche Prüfung (nicht für die Seite)     / Weekly check (not used by the page)
     pruefung.py             Prüfskript, läuft auf GitHub                   / Check script, runs on GitHub
-    rulings-pruefung.yml    Vorlage zum Kopieren (Einrichtung Schritt 2)   / Template to copy (setup step 2)
+    rulings-pruefung.yml    Sichtbare Kopie des Zeitplans (muss gleich bleiben) / Visible copy of the schedule (must stay identical)
     rulings.txt             Geänderte Rulings, Errata, Bannliste           / Changed rulings, errata, banlist
     text.txt                Geänderte Effekttexte (Kartentext, PSCT)       / Changed effect texts (card text, PSCT)
     faq.txt                 Geänderte FAQs und Regelthemen                 / Changed FAQs and rule topics
     protokoll.txt           Eine Zeile je Prüfung (automatisch)            / One line per check (automatic)
-  github/                   Vorlage für GitHub (nicht für die Seite)       / Template for GitHub (not used by the page)
-    fehler-melden.yml       Meldevorlage zum Kopieren (siehe unten)        / Report template to copy (see below)
-    config.yml              Verweis auf Discussions zum Kopieren           / Link to Discussions, to copy
+  github/                   Sichtbare Kopien für GitHub (nicht für die Seite) / Visible copies for GitHub (not used by the page)
+    fehler-melden.yml       Kopie der Meldevorlage                         / Copy of the report form
+    config.yml              Kopie der Auswahl bei „New issue“              / Copy of the “New issue” chooser
 tools/                      Werkzeuge für die Daten (nicht für die Seite)  / Data tools (not used by the page)
   daten.py                  Datendateien lesen, prüfen, schreiben          / Read, check, write the data files
   seite_aktualisieren.py    VERSION in sw.js und Stand setzen              / Set VERSION in sw.js and the date
@@ -134,21 +174,21 @@ tests/
 .github/                    Versteckter Ordner für GitHub                  / Hidden folder for GitHub
   SECURITY.md               Sicherheitslücken privat melden                / Report vulnerabilities privately
   workflows/
-    rulings-pruefung.yml    Zeitplan: montags 00:01 Uhr                    / Schedule: Mondays 00:01
+    rulings-pruefung.yml    Rulings prüfen: montags 00:01 Uhr              / Check rulings: Mondays 00:01
     seite-aktualisieren.yml Nach jedem Hochladen: neue Fassung setzen      / After every upload: set new version
     seite-testen.yml        Kurztest bei Pull Requests und Uploads         / Quick test for pull requests and uploads
   ISSUE_TEMPLATE/
     fehler-melden.yml       Formular „Fehler melden“                       / “Report an error” form
     config.yml              Auswahl bei „New issue“ mit Discussions        / Chooser on “New issue” with Discussions
 ```
-`rulings.txt`, `text.txt` und `faq.txt` gibt es nur, wenn sich etwas geändert hat. / These three files only exist when something changed.
-Der gespeicherte Stand der Quellen liegt nicht in diesem Ordner, sondern im eigenen Branch `rulings-stand` (legt GitHub selbst an). / The saved state of the sources lives in its own branch `rulings-stand` (created by GitHub).
+`rulings.txt`, `text.txt` und `faq.txt` gibt es nur, wenn sich etwas geändert hat. Der gespeicherte Stand der Quellen liegt nicht in diesem Ordner, sondern im eigenen Branch `rulings-stand` (bitte nicht löschen).
+`rulings.txt`, `text.txt` and `faq.txt` only exist when something changed. The saved state of the sources lives in its own branch `rulings-stand` (please do not delete it).
 
-Die Struktur muss so bleiben: `data/` liegt neben `index.html`, darin `css/` mit `style.css` und `manifest.webmanifest`, `js/` mit den vier Datendateien und `img/` mit den Bildern. `README.md`, `sw.js`, `404.html`, `CNAME`, `.nojekyll` und `.gitignore` liegen ebenfalls neben `index.html`. `data/update/`, `data/github/`, `tools/`, `tests/` und `.github/` braucht die Seite nicht; sie sind für die wöchentliche Prüfung, die Meldevorlage und die Pflege (siehe **Entwicklung**). `sw.js` muss im Hauptordner bleiben, sonst funktioniert der Offline-Speicher nicht. `manifest.webmanifest` lag bis 22.12.2026 im Hauptordner; liegt dort noch eine alte Datei, kann sie gelöscht werden.
-Keep this structure: `data/` sits next to `index.html` and contains `css/` with `style.css` and `manifest.webmanifest`, `js/` with the four data files and `img/` with the images. `README.md`, `sw.js`, `404.html`, `CNAME`, `.nojekyll` and `.gitignore` also sit next to `index.html`. The page does not need `data/update/`, `data/github/`, `tools/`, `tests/` or `.github/`; they are for the weekly check, the report template and maintenance (see **Development**). `sw.js` must stay in the main folder, otherwise offline storage does not work. `manifest.webmanifest` sat in the main folder until 2026-12-22; if an old copy is still there, it can be deleted.
+Die Seite braucht nur `index.html`, `sw.js`, `404.html` und den Ordner `data/` mit `css/`, `js/` und `img/`, alles genau so wie oben. `sw.js` muss neben `index.html` liegen, sonst funktioniert der Offline-Speicher nicht. `data/update/`, `data/github/`, `tools/`, `tests/` und `.github/` sind für die wöchentliche Prüfung, die Meldevorlage und die Pflege (siehe **Entwicklung**).
+The page only needs `index.html`, `sw.js`, `404.html` and the `data/` folder with `css/`, `js/` and `img/`, exactly as above. `sw.js` must sit next to `index.html`, otherwise offline storage does not work. `data/update/`, `data/github/`, `tools/`, `tests/` and `.github/` are for the weekly check, the report form and maintenance (see **Development**).
 
-### Wöchentliche Aktualisierung / Weekly updates
-**Deutsch:** Jeden Montag um 00:01 Uhr (deutsche Zeit) vergleicht GitHub alle Quellen mit dem zuletzt gespeicherten Stand. Das macht das Skript `data/update/pruefung.py`, gestartet von `.github/workflows/rulings-pruefung.yml`. Es übersetzt nichts und ändert nichts an `data/js/`. Hat sich etwas geändert, legt es in `data/update/` bis zu drei Textdateien ab und eröffnet auf GitHub ein Issue „Ruling-Änderungen vom …“, über das du benachrichtigt wirst:
+### Wöchentliche Prüfung / Weekly check
+**Deutsch:** Jeden Montag um 00:01 Uhr (deutsche Zeit) vergleicht die GitHub Action **Rulings prüfen** (`.github/workflows/rulings-pruefung.yml`, Skript `data/update/pruefung.py`) die Quellen mit dem zuletzt gespeicherten Stand: edisonformat.com (Rulings-Seiten und Errata), edisonformat.net (Karten, PSCT, Rulings, Damage Step, Bannliste), edisonrulings.org (FAQs, Regelthemen, Themen) und ygoretroformat.com. Sie übersetzt nichts und ändert nichts an `data/js/`. Hat sich etwas geändert, legt sie in `data/update/` bis zu drei Textdateien ab und eröffnet auf GitHub ein Issue „Ruling-Änderungen vom …“, über das du benachrichtigt wirst:
 
 | Datei | Inhalt |
 |---|---|
@@ -164,77 +204,85 @@ Eine Datei wird nur ersetzt, wenn es in ihrem Bereich neue Änderungen gibt; die
 
 Verglichen wird immer Quelle mit Quelle. Deine eigenen Korrekturen und von Hand eingetragene Texte tauchen deshalb nicht jede Woche wieder auf. Ist eine Quelle nicht erreichbar oder lässt sich eine Datei in `data/js/` nicht lesen (zum Beispiel ein vergessenes `\"`), zeigt der Lauf ein rotes X, GitHub schickt dir eine E-Mail, und im Issue steht, was los ist. Lädst du genau während der Prüfung etwas hoch, holt sie deinen Upload nach und speichert danach; klappt das nicht, gibt es ebenfalls ein rotes X und dieselben Änderungen kommen nächste Woche wieder. Ist eine Karte bei edisonformat.net einmal nicht abrufbar, merkt sich die Prüfung ihren alten Text und vergleicht beim nächsten Mal weiter.
 
-#### Einmalig auf GitHub einrichten (ca. 5 Minuten)
-1. **Dateien hochladen:** den Inhalt dieses ZIPs wie gewohnt in dein Repository hochladen. Neu ist der Ordner `data/update/` mit `pruefung.py` und `rulings-pruefung.yml`.
-2. **Zeitplan anlegen:** Repository öffnen → **Add file** → **Create new file**. Als Namen genau `.github/workflows/rulings-pruefung.yml` eintippen (die Schrägstriche legen die Ordner an). Den ganzen Inhalt von `data/update/rulings-pruefung.yml` hineinkopieren (mit TextEdit öffnen, alles markieren, kopieren) → **Commit changes…** → **Commit changes**. Der Ordner `.github` ist am Mac versteckt, deshalb dieser Weg statt Hochladen. Gibt es `.github/workflows/rulings-pruefung.yml` in deinem Repository schon, ist dieser Schritt erledigt.
-3. **Schreiben erlauben:** **Settings** → links **Actions** → **General** → ganz unten bei **Workflow permissions** „**Read and write permissions**“ wählen → **Save**.
-4. **Einmal von Hand starten:** Reiter **Actions** → links **Rulings prüfen** → rechts **Run workflow** → grüner Knopf **Run workflow**. Erscheint stattdessen ein Hinweis, dass Workflows ausgeschaltet sind, zuerst auf den grünen Knopf zum Einschalten klicken. Nach etwa 5 Minuten ist der Lauf grün, und der Ausgangsstand liegt im Branch `rulings-stand`. Ab jetzt läuft die Prüfung jeden Montag um 00:01 Uhr von selbst.
+Nicht wöchentlich geprüft werden das Archiv, die Legalen Sets, das erste TCG-Set, der Text vor der Errata und die eigenen Regelthemen „Ryko“ und „Originaldokumente“. Legale Sets, erstes Set und Text vor der Errata frischen bei Bedarf die Werkzeuge in `tools/` auf (siehe **Entwicklung**).
 
-Danach gilt: Den gespeicherten Stand legt GitHub im eigenen Branch `rulings-stand` ab (oben links bei **main** ▾ zu sehen). Er gehört nicht zur Seite, und ein Upload in den Hauptzweig kann ihn nicht löschen; den Branch selbst bitte nicht löschen. Beim Hochladen eines neuen ZIPs die Ordner `.github/` und `data/update/` nicht löschen. GitHub schreibt nach jedem Lauf eine kurze Zeile in `data/update/protokoll.txt`; dadurch bleibt der Zeitplan aktiv (GitHub schaltet ihn sonst nach 60 Tagen ohne Änderung im Repository ab).
+Die Prüfung läuft seit dem 22.12.2026. Ihren Stand legt sie im Branch `rulings-stand` ab (oben links bei **main** ▾ zu sehen); er gehört nicht zur Seite, und ein Upload in den Hauptzweig kann ihn nicht löschen. Nach jedem Lauf schreibt sie eine Zeile in `data/update/protokoll.txt`; dadurch bleibt der Zeitplan aktiv (GitHub schaltet ihn sonst nach 60 Tagen ohne Änderung im Repository ab). Von Hand starten: **Actions** → **Rulings prüfen** → **Run workflow**. Wer den Zeitplan ändert, ändert `data/update/rulings-pruefung.yml` genauso mit (die Action **Seite testen** prüft, dass beide gleich sind).
 
-**Umstieg (wer die Prüfung schon eingerichtet hat, Stand 22.12.2026):** Bis jetzt lag der Stand in `.github/rulings-stand/` und wurde von einem Upload mitgelöscht. Einmal die Datei `.github/workflows/rulings-pruefung.yml` auf GitHub öffnen → Stift-Symbol → den ganzen Inhalt durch den von `data/update/rulings-pruefung.yml` ersetzen → **Commit changes**. Danach **Actions** → **Rulings prüfen** → **Run workflow**: Der Lauf legt den Branch `rulings-stand` mit einem neuen Ausgangsstand an (ein noch vorhandener alter Stand wird übernommen und aus dem Hauptzweig entfernt).
-
-**English:** Every Monday at 00:01 (German time) GitHub compares all sources with the last saved state, using `data/update/pruefung.py` started by `.github/workflows/rulings-pruefung.yml`. Nothing is translated and nothing in `data/js/` is changed. If something changed, up to three text files appear in `data/update/`; only the file of an area with new changes is replaced, the others keep their open entries, and the links in the issue always point to exactly that run (`rulings.txt`: rulings from edisonformat.com/.net, errata, ygoretroformat, Damage Step, banlist; `text.txt`: card text and Edison PSCT, new or removed cards; `faq.txt`: FAQs and rule topics from edisonrulings.org) and a GitHub issue “Ruling-Änderungen vom …” notifies you.
+**English:** Every Monday at 00:01 (German time) the GitHub action **Rulings prüfen** (`.github/workflows/rulings-pruefung.yml`, script `data/update/pruefung.py`) compares the sources with the last saved state: edisonformat.com (ruling pages and errata), edisonformat.net (cards, PSCT, rulings, Damage Step, banlist), edisonrulings.org (FAQs, rule topics, topics) and ygoretroformat.com. Nothing is translated and nothing in `data/js/` is changed. If something changed, up to three text files appear in `data/update/` (`rulings.txt`: rulings from edisonformat.com/.net, errata, ygoretroformat, Damage Step, banlist; `text.txt`: card text and Edison PSCT, new or removed cards; `faq.txt`: FAQs and rule topics from edisonrulings.org) and a GitHub issue “Ruling-Änderungen vom …” notifies you. Only the file of an area with new changes is replaced, the others keep their open entries, and the links in the issue always point to exactly that run.
 - Each entry names the file in `data/js/`, the card (`"name"`) or FAQ (`"i"`), the field and the line. **ENGLISCH** shows OLD (ALT) and NEW (NEU) from the source; **DEUTSCH** shows the current German text, and the new spot holds `»HIER DEUTSCH EINTRAGEN«` for your translation.
 - ALT and NEU are written exactly as in the file (`\"` = quotation mark, `\n` = line break). Work from the bottom up so the line numbers stay correct.
-- One-time setup: (1) upload this ZIP as usual, (2) **Add file → Create new file** named `.github/workflows/rulings-pruefung.yml` with the content of `data/update/rulings-pruefung.yml`, (3) **Settings → Actions → General → Workflow permissions: Read and write permissions**, (4) **Actions → Rulings prüfen → Run workflow** once to save the starting state. The saved state lives in its own branch `rulings-stand`, so an upload to the main branch cannot delete it; do not delete that branch. Do not delete `.github/` or `data/update/` when uploading a new ZIP; each run adds a line to `data/update/protokoll.txt`, which keeps the schedule active. Already set up before 22.12.2026? Replace the content of `.github/workflows/rulings-pruefung.yml` with `data/update/rulings-pruefung.yml` once and click **Run workflow**.
+- Not checked weekly: the archive, legal sets, first TCG set, printed text before errata and the own rule topics “Ryko” and “Original Documents”. Legal sets, first set and printed text before errata can be refreshed with the tools in `tools/` (see **Development**).
+- Running since 2026-12-22. The saved state lives in its own branch `rulings-stand`, so an upload to the main branch cannot delete it; do not delete that branch. Each run adds a line to `data/update/protokoll.txt`, which keeps the schedule active. Start by hand: **Actions → Rulings prüfen → Run workflow**. If you change the schedule, change `data/update/rulings-pruefung.yml` the same way (**Seite testen** checks that both are identical).
 
-### Fehlermeldungen über GitHub / Error reports via GitHub
-**Deutsch:** Die Knöpfe **Fehler melden** (an jeder Karte, an jeder FAQ im FAQ-Reiter und unten auf der Seite) und **Diskussionen** (unten auf der Seite im Block „Mitmachen auf GitHub“) führen zum Repository [speedyexotica/YGO-Edison-Ruling](https://github.com/speedyexotica/YGO-Edison-Ruling). „Fehler melden“ öffnet ein neues Issue mit der Vorlage `.github/ISSUE_TEMPLATE/fehler-melden.yml`. Titel, Karte bzw. FAQ und Link zur Stelle sind schon eingetragen; das Formular fragt außerdem, was falsch ist (Ruling, Übersetzung, Kartentext, Kartenname, Errata, Bannliste, FAQ, Regeln, Seite, Sonstiges), nach einer Beschreibung und nach der Quelle. Meldungen bekommen das Label `bug` (gibt es in neuen Repositories schon). Die Knöpfe folgen der Sprachauswahl: DE „Fehler melden“, „Diskussionen“, „Änderungsvorschläge“, EN „Report an error“, „Discussions“, „Pull Requests“, DE+EN z. B. „Diskussionen - Discussions“. Die Liste aller Meldungen (auch die Issues der wöchentlichen Prüfung, „Ruling-Änderungen vom …“) steht auf GitHub im Reiter **Issues**, eingereichte Änderungen im Reiter **Pull requests**; dorthin führt auch der Knopf **Änderungsvorschläge** unten auf der Seite. Fragen und Ideen gehören in die **Discussions**; darauf verweisen das Formular und die Auswahl bei **New issue** (`.github/ISSUE_TEMPLATE/config.yml`).
+### Fehlermeldungen und Sicherheitslücken über GitHub / Error and vulnerability reports via GitHub
+**Deutsch:** Alle Knöpfe führen zum Repository [speedyexotica/YGO-Edison-Ruling](https://github.com/speedyexotica/YGO-Edison-Ruling); die Adresse steht in `index.html` (Suche nach `YGO-Edison-Ruling`).
+- **Fehler melden** (an jeder Karte, an jeder FAQ und unten auf der Seite) öffnet ein neues Issue mit dem Formular `.github/ISSUE_TEMPLATE/fehler-melden.yml`. Titel, Karte bzw. FAQ und Link zur Stelle sind schon eingetragen; das Formular fragt außerdem, was falsch ist (Ruling, Übersetzung, Kartentext, Kartenname, Errata, Bannliste, FAQ, Regeln, Seite, Sonstiges), nach einer Beschreibung, nach der Quelle und bei Problemen mit der Seite nach Gerät und Browser. Meldungen bekommen das Label `bug`. Ist eine Meldung erledigt, die Stelle in `data/js/` korrigieren und das Issue mit **Close issue** schließen.
+- **Diskussionen** sind für Fragen und Ideen; darauf verweisen das Formular und die Auswahl bei **New issue** (`.github/ISSUE_TEMPLATE/config.yml`).
+- **Sicherheitslücke melden (nicht öffentlich)** öffnet das vertrauliche Meldeformular von GitHub ([`security/advisories/new`](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new)). Die Meldung sehen nur der Melder und der Betreiber. Die Regeln dazu stehen in [`.github/SECURITY.md`](.github/SECURITY.md); GitHub zeigt sie im Reiter **Security** und bei **New issue** an. Neue Meldungen kündigt GitHub per E-Mail an; sie stehen unter **Security** → **Advisories**.
+- **Änderungsvorschläge** öffnet die Liste der Pull Requests.
+- Die Beschriftung folgt der Sprachauswahl: DE „Fehler melden“, „Sicherheitslücke melden (nicht öffentlich)“, „Diskussionen“, „Änderungsvorschläge“; EN „Report an error“, „Report a Vulnerability (private)“, „Discussions“, „Pull Requests“; DE+EN beides mit „ - “.
+- `data/github/` enthält sichtbare Kopien von `fehler-melden.yml` und `config.yml` (am Mac ist `.github` versteckt). Wer das Formular ändert, ändert beide Fassungen gleich.
 
-**Einmalig einrichten (ca. 3 Minuten):**
-1. **Vorlage anlegen:** Repository öffnen → **Add file** → **Create new file**. Als Namen genau `.github/ISSUE_TEMPLATE/fehler-melden.yml` eintippen (die Schrägstriche legen die Ordner an). Den ganzen Inhalt von `data/github/fehler-melden.yml` hineinkopieren (mit TextEdit öffnen, alles markieren, kopieren) → **Commit changes…** → **Commit changes**. Wie beim Zeitplan ist der Ordner `.github` am Mac versteckt, deshalb dieser Weg. Gibt es die Datei schon, ist der Schritt erledigt.
-2. **Verweis auf Discussions anlegen:** genauso eine zweite Datei `.github/ISSUE_TEMPLATE/config.yml` mit dem Inhalt von `data/github/config.yml`.
-3. **Issues und Discussions einschalten:** **Settings** → **General** → Abschnitt **Features** → Haken bei **Issues** (bei neuen Repositories schon gesetzt) und Haken bei **Discussions** (ist anfangs aus). Danach oben den Reiter **Discussions** öffnen; GitHub schlägt einen ersten Begrüßungsbeitrag vor, den einfach speichern.
+**English:** All buttons lead to the repository [speedyexotica/YGO-Edison-Ruling](https://github.com/speedyexotica/YGO-Edison-Ruling); the address is set in `index.html` (search for `YGO-Edison-Ruling`). **Report an error** opens a new issue with the form `.github/ISSUE_TEMPLATE/fehler-melden.yml`, with title, card or FAQ and link already filled in; the form also asks what is wrong, for a description, a source and, for site problems, device and browser. Reports get the label `bug`. **Discussions** is for questions and ideas; the form and the **New issue** chooser (`.github/ISSUE_TEMPLATE/config.yml`) point there. **Report a Vulnerability (private)** opens GitHub's private reporting form; only the reporter and the maintainer can see the report. The policy is in [`.github/SECURITY.md`](.github/SECURITY.md); new reports arrive by e-mail and are listed under **Security → Advisories**. **Pull Requests** opens the list of submitted changes. `data/github/` holds visible copies of `fehler-melden.yml` and `config.yml` (`.github` is hidden on a Mac); keep both versions identical.
 
-Zum Testen auf der Seite eine Karte öffnen und **Fehler melden** antippen: Das Formular „Fehler melden · Report an error“ erscheint mit Titel, Karte und Link. Ist eine Meldung erledigt, die Stelle in `data/js/` korrigieren, hochladen und das Issue mit **Close issue** schließen. Die Adresse des Repositorys steht in `index.html` (Suche nach `YGO-Edison-Ruling`).
+### Einstellungen auf GitHub / GitHub settings
+Diese Einstellungen braucht die Seite; alle sind eingeschaltet (Stand 22.12.2026). Nur bei einem neuen Repository muss man sie wieder setzen.
+The site needs these settings; all of them are switched on (as of 2026-12-22). Only a new repository needs them set again.
 
-**English:** The buttons **Report an error** (on every card, on every FAQ in the FAQ tab and at the bottom of the page) and **Discussions** (at the bottom of the page in the “Contribute on GitHub” block) lead to the repository [speedyexotica/YGO-Edison-Ruling](https://github.com/speedyexotica/YGO-Edison-Ruling). “Report an error” opens a new issue with the template `.github/ISSUE_TEMPLATE/fehler-melden.yml`, with title, card or FAQ and link already filled in; the form also asks what is wrong, for a description and for a source. Reports get the label `bug`. **Discussions** is for questions and ideas; the form and the **New issue** chooser (`.github/ISSUE_TEMPLATE/config.yml`) point there. **Pull Requests** at the bottom of the page opens the list of submitted changes. One-time setup: (1) **Add file → Create new file** named `.github/ISSUE_TEMPLATE/fehler-melden.yml` with the content of `data/github/fehler-melden.yml`, (2) the same for `.github/ISSUE_TEMPLATE/config.yml` with the content of `data/github/config.yml`, (3) **Settings → General → Features**: tick **Issues** (on by default) and **Discussions** (off by default), then open the **Discussions** tab once and save the suggested welcome post. The repository address is set in `index.html` (search for `YGO-Edison-Ruling`).
-
-### Sicherheitslücken privat melden / Reporting vulnerabilities privately
-**Deutsch:** Der Knopf **Sicherheitslücke melden (nicht öffentlich)** unten auf der Seite (im Block „Mitmachen auf GitHub“, der beim Öffnen zugeklappt ist, zwischen **Fehler melden** und **Diskussionen**) öffnet auf GitHub das vertrauliche Meldeformular des Repositorys ([`security/advisories/new`](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new)). Anders als ein Issue sehen die Meldung nur der Melder und der Betreiber; man braucht ein GitHub-Konto. Die Regeln dazu (was als Sicherheitslücke zählt, was in die Meldung gehört, wie es weitergeht) stehen in [`.github/SECURITY.md`](.github/SECURITY.md); GitHub zeigt sie im Reiter **Security** und bei **New issue** an. Auch das Formular „Fehler melden“ weist darauf hin. Die Beschriftung folgt der Sprachauswahl: DE „Sicherheitslücke melden (nicht öffentlich)“, EN „Report a Vulnerability (private)“, DE+EN beides mit „ - “.
-
-**Einmalig einschalten (1 Minute):** Repository → **Settings** → in der linken Leiste unter **Security** auf **Advanced Security** → bei **Private vulnerability reporting** auf **Enable** ([direkt dorthin](https://github.com/speedyexotica/YGO-Edison-Ruling/settings/security_analysis)). Ohne diese Einstellung landen Besucher beim Knopf auf einer Fehlerseite. Neue Meldungen kündigt GitHub per E-Mail an; sie stehen im Reiter **Security** unter **Advisories**. Dort kann man nachfragen, die Lücke beheben und danach einen Sicherheitshinweis veröffentlichen oder die Meldung schließen.
-
-**English:** The **Report a Vulnerability (private)** button at the bottom of the page (in the “Contribute on GitHub” block, collapsed when the page opens, between **Report an error** and **Discussions**) opens the repository's private reporting form on GitHub ([`security/advisories/new`](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new)). Unlike an issue, only the reporter and the maintainer can see the report; a GitHub account is needed. The policy is in [`.github/SECURITY.md`](.github/SECURITY.md), shown by GitHub in the **Security** tab and on **New issue**; the “Report an error” form points there too. One-time setup: **Settings → Advanced Security** (sidebar, under **Security**) → **Private vulnerability reporting** → **Enable** ([direct link](https://github.com/speedyexotica/YGO-Edison-Ruling/settings/security_analysis)). Without it, visitors get an error page. GitHub sends an e-mail for new reports; they are listed under **Security → Advisories**.
-
-### Systemdateien fernhalten (.gitignore) / Keep system files out
-**Deutsch:** `.gitignore` sagt Git, welche Dateien nicht ins Repository gehören: `.DS_Store` (legt der Mac in jedem Ordner an), `Thumbs.db` und `desktop.ini` (Windows) sowie `__pycache__/` und `node_modules/` (entstehen bei Tests am eigenen Rechner). Am Mac ist die Datei wie `.github` versteckt, deshalb am einfachsten: **Add file** → **Create new file** → Name `.gitignore` → diesen Inhalt hineinkopieren → **Commit changes**:
-```
-.DS_Store
-._*
-Thumbs.db
-desktop.ini
-__pycache__/
-node_modules/
-```
-Sie wirkt bei Git und GitHub Desktop. Beim Hochladen im Browser kommt eine `.DS_Store` trotzdem mit, wenn man einen ganzen Ordner hineinzieht; dann lieber die Dateien im Ordner markieren und hineinziehen. Die `.DS_Store`, die schon im Repository liegt, einmal löschen: auf GitHub anklicken → **⋯** → **Delete file** → **Commit changes**.
-
-**English:** `.gitignore` keeps `.DS_Store` (Mac), `Thumbs.db`, `desktop.ini` (Windows), `__pycache__/` and `node_modules/` out of the repository when using Git or GitHub Desktop. It is hidden on a Mac, so create it with **Add file → Create new file** named `.gitignore` and the six lines above. Browser uploads of whole folders can still include `.DS_Store`; delete the one already in the repository via **⋯ → Delete file**.
+| Einstellung / Setting | Wo / Where | Wofür / What for |
+|---|---|---|
+| **Workflow permissions: Read and write permissions** | Settings → Actions → General | Rulings prüfen und Seite aktualisieren speichern ihre Ergebnisse / save their results |
+| **Issues** | Settings → General → Features | Fehler melden, Hinweise der Wochenprüfung / error reports, weekly check notices |
+| **Discussions** | Settings → General → Features | Knopf / button Diskussionen |
+| **Private vulnerability reporting** | Settings → Advanced Security ([direkt / direct](https://github.com/speedyexotica/YGO-Edison-Ruling/settings/security_analysis)) | Knopf / button Sicherheitslücke melden; ohne sie landet man auf einer Fehlerseite / without it the button leads to an error page |
+| **GitHub Pages** mit eigener Domain / with custom domain | Settings → Pages | Seite unter / site at rulings.speedy-tools.info (Datei / file `CNAME`) |
+| **Allow squash merging** (Merge-Commits aus / merge commits off) | Settings → General → Pull Requests | Ein Pull Request wird ein Commit / a pull request becomes one commit |
 
 ### 🛠️ Entwicklung / Development
 **Deutsch:**
-- **Das Repository ist die einzige Quelle der Seite.** Änderungen werden direkt hier gemacht: im Browser auf GitHub (Stift-Symbol), per Pull Request oder mit Git. Ein älteres ZIP bitte nicht mehr über die Dateien hochladen, sonst gehen neuere Änderungen verloren.
-- **Neue Fassung für alle Besucher (automatisch):** Nach jedem Hochladen von `index.html`, `sw.js` oder Dateien in `data/css/`, `data/js/`, `data/img/` oder `tools/` in den Hauptzweig startet GitHub die Action **Seite aktualisieren** (`.github/workflows/seite-aktualisieren.yml`). Sie prüft die Datendateien (lesbar, Deutsch und Englisch mit denselben Karten in derselben Reihenfolge), berechnet `VERSION` in `sw.js` aus dem Inhalt aller Dateien, die die App offline speichert, und setzt den **Stand** (unten auf der Seite) auf das heutige Datum. Hat sich etwas geändert, speichert sie einen kleinen Commit „Neue Fassung für Besucher (sw.js, Stand)“. Browser und installierte App holen die neue Fassung dann beim nächsten Öffnen von selbst. `VERSION` und Stand nie von Hand ändern. Ist eine Datendatei kaputt (z. B. ein fehlendes Komma), wird der Lauf rot und nennt Datei und Zeile; die Seite zeigt dann bis zur Korrektur die alte Fassung aus dem Offline-Speicher. Die Action braucht dieselbe Einstellung wie die wöchentliche Prüfung: **Settings → Actions → General → Workflow permissions: Read and write permissions**.
-- **Kurztest (automatisch):** Die Action **Seite testen** (`.github/workflows/seite-testen.yml`) läuft bei jedem Pull Request und nach jedem Hochladen. Sie prüft die Datendateien, vergleicht `data/update/rulings-pruefung.yml` mit `.github/workflows/rulings-pruefung.yml` (beide müssen gleich sein) und öffnet die Seite in Chrome: Kartenliste, Suche, Kartendetails, FAQ, Regeln, Legale Sets, Sprachwahl, die GitHub-Knöpfe unten auf der Seite und das Notfall-Ladefenster (liest gewählte Dateien nur als Daten und führt nie Code aus).
-- **Datenformat:** Jede Datei in `data/js/` besteht aus einem Kommentar oben und Zeilen `window.NAME=<JSON>;` (`EDCARDS`, `EDCARDS_DE`, `EDFAQ` und `EDRULES`, `EDFAQ_DE` und `EDRULES_DE`). Nur JSON, kein JavaScript-Code: Das Notfall-Ladefenster liest die Dateien als JSON. Die Felder einer Karte stehen im Kommentar oben in `cards-en.js`.
+- **Das Repository ist die einzige Quelle der Seite.** GitHub Pages veröffentlicht den Hauptzweig `main`. Änderungen werden direkt hier gemacht: im Browser auf GitHub (Stift-Symbol), per Pull Request oder mit Git. Ein älteres ZIP oder einen alten Klon bitte nicht über die Dateien hochladen, sonst gehen neuere Änderungen verloren; vorher immer den neuesten Stand holen (`git pull`). Beim Hochladen im Browser am Mac nicht den ganzen Ordner hineinziehen, sonst kommt eine `.DS_Store` mit; lieber die Dateien im Ordner markieren und hineinziehen.
+- **Neue Fassung für alle Besucher (automatisch):** Nach jedem Hochladen von `index.html`, `sw.js` oder Dateien in `data/css/`, `data/js/`, `data/img/` oder `tools/` in den Hauptzweig startet die Action **Seite aktualisieren** (`.github/workflows/seite-aktualisieren.yml`). Sie prüft die Datendateien (lesbar, Deutsch und Englisch mit denselben Karten in derselben Reihenfolge), berechnet `VERSION` in `sw.js` aus dem Inhalt aller Dateien, die die App offline speichert, und setzt den **Stand** (unten auf der Seite) auf das heutige Datum. Hat sich etwas geändert, speichert sie einen kleinen Commit „Neue Fassung für Besucher (sw.js, Stand)“. Browser und installierte App holen die neue Fassung dann beim nächsten Öffnen von selbst. `VERSION` und Stand nie von Hand ändern. Ist eine Datendatei kaputt (z. B. ein fehlendes Komma), wird der Lauf rot und nennt Datei und Zeile; die Seite zeigt dann bis zur Korrektur die alte Fassung aus dem Offline-Speicher.
+- **Kurztest (automatisch):** Die Action **Seite testen** (`.github/workflows/seite-testen.yml`) läuft bei jedem Pull Request und nach jedem Hochladen von `index.html`, `sw.js` oder Dateien in `data/`, `tools/`, `tests/` oder `.github/workflows/`. Sie prüft die Datendateien, vergleicht `data/update/rulings-pruefung.yml` mit `.github/workflows/rulings-pruefung.yml` (beide müssen gleich sein) und öffnet die Seite in Chrome: Kartenliste, Suche (auch mit deutschem Namen), Kartendetails mit erstem TCG-Set und Text vor der Errata, FAQ, Regeln, Legale Sets, Sprachwahl, den GitHub-Block unten auf der Seite (zugeklappt, Reihenfolge, Ziele, Beschriftung) und das Notfall-Ladefenster (liest gewählte Dateien nur als Daten und führt nie Code aus). Keine Skriptfehler erlaubt.
+- **Datenformat:** Jede Datei in `data/js/` besteht aus einem Kommentar oben und Zeilen `window.NAME=<JSON>;` (`EDCARDS` in `cards-en.js`, `EDCARDS_DE` in `cards-de.js`, `EDFAQ` und `EDRULES` in `faq-en.js`, `EDFAQ_DE` und `EDRULES_DE` in `faq-de.js`). Nur JSON, kein JavaScript-Code: Das Notfall-Ladefenster liest die Dateien als JSON. `cards-en.js` und `cards-de.js` haben dieselben Karten in derselben Reihenfolge; deutsche FAQs und Regelthemen gehören über `i` bzw. `id` zu den englischen. Die Felder stehen unter **Datenfelder** und im Kommentar oben in jeder Datei.
 - **Werkzeuge** (Python 3.11 oder neuer, keine Installation nötig), im Hauptordner aufrufen:
   - `python3 -I tools/daten.py`: Datendateien nur prüfen
   - `python3 -I tools/seite_aktualisieren.py`: dasselbe wie die Action (mit `--pruefen` nur prüfen, ob `VERSION` passt)
-  - `python3 -I tools/legale_sets.py`: Regelthema „Legale Sets“ neu von edisonformat.com holen
-  - `python3 -I tools/erstes_set.py`: erstes TCG-Set je Karte neu von YGOPRODeck holen
-  - `python3 -I tools/text_vor_errata.py`: gedruckten Text vor der Errata neu von YGO_ProxyForge holen
+  - `python3 -I tools/legale_sets.py`: Regelthema „Legale Sets“ neu von edisonformat.com holen (`--datei X.html` nimmt eine gespeicherte Seite)
+  - `python3 -I tools/erstes_set.py`: erstes TCG-Set je Karte neu von YGOPRODeck holen (`--quelle ORDNER` nimmt gespeicherte Daten)
+  - `python3 -I tools/text_vor_errata.py`: gedruckten Text vor der Errata neu von YGO_ProxyForge holen (`--datei X.json` nimmt eine gespeicherte Datei)
 - **Tests am eigenen Rechner** (Node.js 22 und Google Chrome): `npm install --no-save --prefix tests playwright-core@1.66.1`, danach `node --test tests/seite.test.mjs`. Für einen anderen Chrome oder Chromium: `CHROME_PATH=/pfad/zu/chrome node --test tests/seite.test.mjs`.
-- **Code-Format:** `index.html`, `sw.js` und `data/css/style.css` sind mit Prettier formatiert (Einstellungen in `.prettierrc.json`): `npx prettier@3.10.3 --write index.html sw.js data/css/style.css tests/seite.test.mjs`. Die Dateien in `data/js/` nicht mit Prettier formatieren.
+- **Code-Format:** `index.html`, `sw.js`, `data/css/style.css` und `tests/seite.test.mjs` sind mit Prettier formatiert (Einstellungen in `.prettierrc.json`): `npx prettier@3.10.3 --write index.html sw.js data/css/style.css tests/seite.test.mjs`. Die Dateien in `data/js/` nicht mit Prettier formatieren.
 
 **English:**
-- **The repository is the single source of the site.** Make changes here directly: in the browser on GitHub (pencil icon), via pull request or with Git. Please do not upload an older ZIP over the files any more, or newer changes get lost.
-- **New version for all visitors (automatic):** After every upload of `index.html`, `sw.js` or files in `data/css/`, `data/js/`, `data/img/` or `tools/` to the main branch, the action **Seite aktualisieren** (`.github/workflows/seite-aktualisieren.yml`) checks the data files, computes `VERSION` in `sw.js` from the content of every file the app stores offline and sets the **As of** date at the bottom of the page. If anything changed it commits “Neue Fassung für Besucher (sw.js, Stand)”, and browsers and the installed app pick up the new version the next time they open. Never edit `VERSION` or the date by hand. If a data file is broken, the run turns red and names the file and line; the site keeps showing the previous version until it is fixed. It needs the same setting as the weekly check (**Read and write permissions**).
-- **Quick test (automatic):** the action **Seite testen** (`.github/workflows/seite-testen.yml`) runs for every pull request and after every upload: data check, `data/update/rulings-pruefung.yml` must equal `.github/workflows/rulings-pruefung.yml`, and the page in Chrome (list, search, card details, FAQ, rules, legal sets, language switch, the GitHub buttons at the bottom, and the emergency loader, which reads selected files only as data and never runs code).
-- **Data format:** every file in `data/js/` is a comment followed by lines `window.NAME=<JSON>;`. JSON only, no JavaScript code. The card fields are listed in the comment at the top of `cards-en.js`.
+- **The repository is the single source of the site.** GitHub Pages publishes the `main` branch. Make changes here directly: in the browser on GitHub (pencil icon), via pull request or with Git. Do not upload an older ZIP or an old clone over the files, or newer changes get lost; always get the latest state first (`git pull`). When uploading in the browser on a Mac, select the files inside a folder instead of dragging the whole folder, or a `.DS_Store` comes along.
+- **New version for all visitors (automatic):** After every upload of `index.html`, `sw.js` or files in `data/css/`, `data/js/`, `data/img/` or `tools/` to the main branch, the action **Seite aktualisieren** (`.github/workflows/seite-aktualisieren.yml`) checks the data files, computes `VERSION` in `sw.js` from the content of every file the app stores offline and sets the **As of** date at the bottom of the page. If anything changed it commits “Neue Fassung für Besucher (sw.js, Stand)”, and browsers and the installed app pick up the new version the next time they open. Never edit `VERSION` or the date by hand. If a data file is broken, the run turns red and names the file and line; the site keeps showing the previous version until it is fixed.
+- **Quick test (automatic):** the action **Seite testen** (`.github/workflows/seite-testen.yml`) runs for every pull request and after every upload of `index.html`, `sw.js` or files in `data/`, `tools/`, `tests/` or `.github/workflows/`: data check, `data/update/rulings-pruefung.yml` must equal `.github/workflows/rulings-pruefung.yml`, and the page in Chrome (list, search incl. German name, card details with first TCG set and printed text before errata, FAQ, rules, legal sets, language switch, the GitHub block at the bottom: collapsed, order, targets, labels, and the emergency loader, which reads selected files only as data and never runs code). No script errors allowed.
+- **Data format:** every file in `data/js/` is a comment followed by lines `window.NAME=<JSON>;`. JSON only, no JavaScript code. `cards-en.js` and `cards-de.js` hold the same cards in the same order; German FAQs and rule topics belong to the English ones via `i` and `id`. The fields are listed under **Data fields** and in the comment at the top of each file.
 - **Tools** (Python 3.11+, nothing to install), run in the main folder: `tools/daten.py` (check only), `tools/seite_aktualisieren.py` (same as the action; `--pruefen` only checks `VERSION`), `tools/legale_sets.py`, `tools/erstes_set.py`, `tools/text_vor_errata.py` (refresh legal sets, first TCG set, printed text before errata), each as `python3 -I tools/<name>.py`.
 - **Tests on your own computer** (Node.js 22 and Google Chrome): `npm install --no-save --prefix tests playwright-core@1.66.1`, then `node --test tests/seite.test.mjs` (other Chrome or Chromium: set `CHROME_PATH`).
-- **Code format:** `index.html`, `sw.js` and `data/css/style.css` use Prettier with `.prettierrc.json`: `npx prettier@3.10.3 --write index.html sw.js data/css/style.css tests/seite.test.mjs`. Do not run Prettier on `data/js/`.
+- **Code format:** `index.html`, `sw.js`, `data/css/style.css` and `tests/seite.test.mjs` use Prettier with `.prettierrc.json`: `npx prettier@3.10.3 --write index.html sw.js data/css/style.css tests/seite.test.mjs`. Do not run Prettier on `data/js/`.
+
+### Datenfelder / Data fields
+Jede Karte in `cards-en.js` hat `name` (englischer Name), `passcode` und `page`; in `cards-de.js` `name` (englischer Name zur Kontrolle) und `page`. Es stehen nur Felder da, die die Karte auch hat.
+Every card in `cards-en.js` has `name` (English name), `passcode` and `page`; in `cards-de.js` `name` (English name as a check) and `page`. Only fields the card actually has are present.
+
+| `page` in `cards-en.js` | Inhalt / Content | `page` in `cards-de.js` |
+|---|---|---|
+| `en` | Name / name | `de` |
+| `t`, `d` | Kartentyp, Erscheinungsdatum JJJJ-MM-TT / card type, release date YYYY-MM-DD | |
+| `b` | Bannliste / banlist: 0 Verboten / Forbidden, 1 Limitiert / Limited, 2 Semi-limitiert / Semi-Limited, 3 Nicht erlaubt / Not allowed | |
+| `fs` | Erstes TCG-Set / first TCG set `[Kartennummer, Set, JJJJ-MM-TT]` | |
+| `ct` | Kartentext / card text (edisonformat.com) | `x` (offizieller deutscher Text / official German text), `ctDe` (Ersatz / fallback), `dn` (Nummern ①②③ / numbers) |
+| `r`, `er`, `erNote` | Rulings, Errata und Hinweis dazu (edisonformat.com, HTML) / rulings, errata and a note on them | `rDe`, `erDe` |
+| `np`, `nr` | Edison-PSCT, Rulings (edisonformat.net) | `npDe`, `nrDe` |
+| `ds` | Damage-Step-Teilschritte (Liste) / Damage Step substeps (list) | `dsDe` (gleiche Reihenfolge / same order) |
+| `y`, `yu` | ygoretroformat-Rulings `[[EN, ""], …]`, Quellseite / source page | `yDe` (gleiche Reihenfolge / same order) |
+| `ar`, `au` | Archiv-Rulings `[[EN, ""], …]`, Quellseite / archive rulings, source page | `arDe` (gleiche Reihenfolge / same order) |
+| `pe` | Gedruckter Text vor der Errata (nur Englisch) / printed text before errata (English only) | |
+| `pg`, `nn`, `al` | Seite auf edisonformat.com, Name auf edisonformat.net (wenn anders), frühere Namen / page on edisonformat.com, name on edisonformat.net (if different), former names | |
+| `g` | Gruppen-Eintrag / group entry | |
+
+FAQs: `EDFAQ.items` in `faq-en.js` mit / with `i` (FAQ-Nummer / number), `c` (Karten / cards), `t` (Themen / topics), `q`, `s`, `a` (Frage, Situation, Antwort / question, situation, answer), `v` (1 = geprüft / verified); deutsch in `EDFAQ_DE.items` in `faq-de.js` mit / with `i`, `qd`, `sd`, `ad`. Regelthemen / rule topics: `EDRULES.topics` mit / with `id`, `t` (Titel / title), `h` (HTML), `src` (Quelle / source), `tags` (FAQ-Themen / FAQ topics), `old` (älterer Eintrag / older entry); deutsch in `EDRULES_DE.topics` mit / with `id`, `td`, `hd`.
 
 ### Als App installieren / Install as an app
 - **Android (Chrome):** Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm hinzufügen“ / Menu ⋮ → “Install app”
