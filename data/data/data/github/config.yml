@@ -1,8 +1,0 @@
-# Auswahl beim Klick auf „New issue“ · Chooser shown after clicking “New issue”
-# Liegt im Repository unter .github/ISSUE_TEMPLATE/config.yml (neben fehler-melden.yml)
-# Zeigt unter der Vorlage „Fehler melden“ einen Verweis auf Discussions (dafür Discussions in den Settings einschalten).
-blank_issues_enabled: true
-contact_links:
-  - name: "Fragen und Ideen · Questions and ideas"
-    url: https://github.com/speedyexotica/YGO-Edison-Ruling/discussions
-    about: "Fragen zu Rulings, Ideen für die Seite und Austausch bitte in den Discussions. · Please use Discussions for ruling questions, ideas for the site and general chat."
