@@ -2136,6 +2136,22 @@ details.pe > .ps {
 details.pe > .src {
 	margin-top: 4px;
 }
+/* Thema ohne Quelle und ohne FAQ-Knöpfe (z. B. Time Rules): keine leere Zeile unter der Überschrift */
+#rbody .rmeta:empty {
+	display: none;
+}
+/* Kurzfassung oben in einem Regelthema (z. B. Time Rules) */
+#rbody .kurz {
+	background: var(--accbg);
+	border-left: 3px solid var(--acc);
+	border-radius: 6px;
+	padding: 8px 12px;
+	margin: 6px 0 12px;
+}
+/* Begriff nicht umbrechen (z. B. „0-1-2-3-Regel“) */
+#rbody .nw {
+	white-space: nowrap;
+}
 /* Tabellen in Regelthemen (z. B. Legale Sets) */
 #rbody .tw {
 	overflow-x: auto;

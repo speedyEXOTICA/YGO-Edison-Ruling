@@ -2477,7 +2477,7 @@
 						"</a>";
 					rSort(en).forEach((t) => {
 						const ti = en ? t.t : t.td || t.t,
-							sub = bo && t.td ? esc(t.t) : "",
+							sub = bo && t.td && t.td !== t.t ? esc(t.t) : "",
 							old = t.old ? T("älterer Eintrag", "older entry") : "";
 						h +=
 							'<a href="#rules/' +
@@ -2580,7 +2580,7 @@
 							"<h2>" +
 							esc(EN() ? t.t : t.td || t.t) +
 							"</h2>" +
-							(t.td && ED.g === "both" ? '<div class="sub">' + esc(t.t) + "</div>" : "") +
+							(t.td && t.td !== t.t && ED.g === "both" ? '<div class="sub">' + esc(t.t) + "</div>" : "") +
 							'<div class="rmeta">' +
 							meta +
 							"</div>" +

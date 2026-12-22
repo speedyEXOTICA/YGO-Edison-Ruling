@@ -220,6 +220,40 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	assert.deepEqual(fehler, []);
 });
 
+test("Regelthema Time Rules: DE, EN und DE+EN, Tabelle passt aufs Handy", async (t) => {
+	const { pg, fehler } = await seite(t);
+	await pg.goto(BASE + "#rules/time-rules");
+	await bereit(pg);
+	await pg.waitForSelector("#rbody .kurz");
+	const stand = () =>
+		pg.evaluate(() => ({
+			h2: document.querySelector("#rbody h2").textContent,
+			sub: !!document.querySelector("#rbody .sub"),
+			text: document.querySelector("#rbody").textContent,
+			tabellen: document.querySelectorAll("#rbody table").length,
+			ueber: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+			menue: document.querySelector('#rnav a[data-r="time-rules"]').textContent,
+		}));
+	for (const [g, ja, nein, n] of [
+		["de", /Kurzfassung.*Sudden Death.*Ein Unentschieden gibt es nicht/s, /Summary/, 1],
+		["en", /Summary.*Sudden Death.*There are no draws/s, /Kurzfassung/, 1],
+		["both", /Kurzfassung.*Summary/s, null, 2],
+	]) {
+		await pg.click(`#glang button[data-g="${g}"]`);
+		await pg.waitForFunction((n) => document.querySelectorAll("#rbody table").length === n, n);
+		const s = await stand();
+		assert.equal(s.h2, "Time Rules");
+		assert.match(s.text, ja);
+		if (nein) assert.doesNotMatch(s.text, nein);
+		assert.equal(s.tabellen, n);
+		assert.equal(s.ueber, 0, "Seite breiter als das Handy");
+		// Gleicher Titel auf Deutsch und Englisch: keine doppelte Unterzeile
+		assert.equal(s.sub, false);
+		assert.equal(s.menue, "Time Rules");
+	}
+	assert.deepEqual(fehler, []);
+});
+
 test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 320 });
 	await pg.goto(BASE);
