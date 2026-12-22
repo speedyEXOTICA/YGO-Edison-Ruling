@@ -112,8 +112,8 @@
 							<option value="de">nur Deutsch</option>
 							<option value="en">nur Englisch</option>
 						</select>
-						<label class="layL"
-							><span data-en="Sections:">Abschnitte:</span>
+						<span class="layL" role="group" aria-labelledby="layLbl"
+							><span id="layLbl" data-en="Sections:">Abschnitte:</span>
 							<span class="lay" id="lay"
 								><button
 									type="button"
@@ -132,7 +132,7 @@
 								>
 									nebeneinander
 								</button></span
-							></label
+							></span
 						>
 					</div>
 				</div>
@@ -164,6 +164,7 @@
 				><span id="lbL"></span> <input type="file" id="lbFile" accept=".js,.json" multiple
 			/></label>
 			<button type="button" id="lbGo" hidden></button>
+			<button type="button" id="lbRe" hidden></button>
 			<div id="lbMsg" style="color: var(--warn); margin-top: 8px"></div>
 			<p id="lbP" style="font-size: 13px; color: var(--mut); margin: 12px 0 0"></p>
 		</div>
@@ -221,6 +222,7 @@
 								autocomplete="off"
 							/>
 							<div class="sugg" id="fsug" hidden></div>
+							<span class="vh" id="fsugN" aria-live="polite"></span>
 						</div>
 						<hr />
 						<p data-en="Filter by rule topic. Multiple selection possible.">
@@ -499,6 +501,18 @@
 					window.edWantTab = b.dataset.v;
 					document.querySelectorAll("#tabs button[data-v]").forEach((x) => x.classList.toggle("on", x === b));
 				});
+				// Höhe des festen Kopfs (nur wenn er klebt) für FAQ-Filter und Regel-Menü (CSS-Variable --hdrH)
+				{
+					const hd = document.querySelector("header");
+					const hset = () =>
+						document.documentElement.style.setProperty(
+							"--hdrH",
+							(getComputedStyle(hd).position === "sticky" ? hd.offsetHeight : 0) + "px",
+						);
+					hset();
+					if (window.ResizeObserver) new ResizeObserver(hset).observe(hd);
+					addEventListener("resize", hset);
+				}
 				// kurzer Platzhalter (data-ph-s), wenn der lange nicht ins Suchfeld passt (Handy 320-360 px)
 				{
 					const C = document.createElement("canvas").getContext("2d");
@@ -915,10 +929,14 @@
 					d.innerHTML =
 						'<summary><span class="dot ' +
 						dotCls(c.t) +
-						'"></span><span class="en">' +
+						'"></span><span class="en" lang="' +
+						(gde ? "de" : "en") +
+						'">' +
 						hl(gde ? c.de : c.en, terms) +
 						"</span>" +
-						(c.de && c.de !== c.en ? '<span class="de">' + hl(gde ? c.en : c.de, terms) + "</span>" : "") +
+						(c.de && c.de !== c.en
+							? '<span class="de" lang="' + (gde ? "en" : "de") + '">' + hl(gde ? c.en : c.de, terms) + "</span>"
+							: "") +
 						(() => {
 							const pq = pcQ(tight(q.value));
 							return pq && c.pc && pcS(c, pq) ? '<span class="pc">Passcode ' + pcH(c, pq) + "</span>" : "";
@@ -1045,9 +1063,9 @@
 					const W = (h) => (wrap ? '<div class="err">' + h + "</div>" : h);
 					if (L === "both" && de)
 						return (
-							'<div class="cols"><div class="col"><div class="lang">Deutsch</div>' +
+							'<div class="cols"><div class="col" lang="de"><div class="lang">Deutsch</div>' +
 							W(linkify(de)) +
-							'</div><div class="col cen"><div class="lang">English</div>' +
+							'</div><div class="col cen" lang="en"><div class="lang">English</div>' +
 							W(linkify(en)) +
 							"</div></div>"
 						);
@@ -1060,7 +1078,11 @@
 								: '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>");
 					}
 					if (L !== "de" || !de) {
-						h += (L === "both" || (L === "de" && !de) ? '<div class="lang">English</div>' : "") + W(linkify(en));
+						h +=
+							'<div lang="en">' +
+							(L === "both" || (L === "de" && !de) ? '<div class="lang">English</div>' : "") +
+							W(linkify(en)) +
+							"</div>";
 					}
 					return h;
 				}
@@ -1300,11 +1322,11 @@
 					const L = $("lang").value;
 					const P = '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>";
 					if (L === "en") return linkify(en);
-					if (L === "de") return de ? linkify(de) : P + linkify(en);
+					if (L === "de") return de ? linkify(de) : P + '<div lang="en">' + linkify(en) + "</div>";
 					return (
-						'<div class="cols"><div class="col"><div class="lang">Deutsch</div>' +
+						'<div class="cols"><div class="col" lang="de"><div class="lang">Deutsch</div>' +
 						(de ? linkify(de) : P) +
-						'</div><div class="col cen"><div class="lang">English</div>' +
+						'</div><div class="col cen" lang="en"><div class="lang">English</div>' +
 						linkify(en) +
 						"</div></div>"
 					);
@@ -1687,7 +1709,7 @@
 					const words = nq.split(" ").filter(Boolean);
 					const lq = raw.toLowerCase();
 					const pcq = pcQ(tq);
-					let pool = only ? C.filter((c) => c.hasR) : C;
+					let pool = only ? C.filter((c) => c.hasR || (tq && (tight(c.en) === tq || tight(c.de) === tq))) : C;
 					const tp = $("topic").value;
 					if (tp) pool = pool.filter((c) => c.fq && c.fq.some((j) => F.items[j].t.includes(tp)));
 					if (!tq) {
@@ -1825,10 +1847,12 @@
 					navPush("#" + encodeURIComponent(n));
 					setView("cards");
 					q.value = n;
-					$("onlyR").checked = false;
 					search();
 					const f = list.querySelector("details");
-					if (f) f.open = true;
+					if (f) {
+						f.open = true;
+						f.querySelector("summary").focus({ preventScroll: true });
+					}
 					window.scrollTo(0, 0);
 				}
 				let tm;
@@ -1953,11 +1977,11 @@
 					const L = $("flang").value;
 					const P = '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>";
 					if (L === "en") return en;
-					if (L === "de") return de || P + en;
+					if (L === "de") return de || P + '<div lang="en">' + en + "</div>";
 					return (
-						'<div class="cols"><div class="col"><div class="lang">Deutsch</div>' +
+						'<div class="cols"><div class="col" lang="de"><div class="lang">Deutsch</div>' +
 						(de || P) +
-						'</div><div class="col cen"><div class="lang">English</div>' +
+						'</div><div class="col cen" lang="en"><div class="lang">English</div>' +
 						en +
 						"</div></div>"
 					);
@@ -1969,16 +1993,20 @@
 						L === "en"
 							? esc(circ(it.q))
 							: it.qd
-								? esc(circ(it.qd)) + (L === "both" ? "<small>" + esc(circ(it.q)) + "</small>" : "")
+								? esc(circ(it.qd)) + (L === "both" ? '<small lang="en">' + esc(circ(it.q)) + "</small>" : "")
 								: esc(circ(it.q));
 					const vb = it.v
-						? '<button type="button" class="vb ok" title="' +
+						? '<button type="button" class="vb ok" aria-expanded="false" aria-label="' +
+							T("Geprüft – Erklärung", "Verified – explanation") +
+							'" title="' +
 							T(
 								"Von einer Person geprüft, die sich mit den Yu-Gi-Oh!-Regeln auskennt. Geprüfte Interaktionen geben die Ruling-Logik mit höherer Wahrscheinlichkeit richtig wieder.",
 								"Verified by someone familiar with the Yu-Gi-Oh! rules. Verified interactions are more likely to reflect the correct ruling logic.",
 							) +
 							'">✓</button>'
-						: '<button type="button" class="vb no" title="' +
+						: '<button type="button" class="vb no" aria-expanded="false" aria-label="' +
+							T("Ungeprüft – Erklärung", "Not verified – explanation") +
+							'" title="' +
 							T(
 								"Diese Interaktion ist noch nicht geprüft. Bis zur Bestätigung als vorläufig betrachten.",
 								"This interaction has not been verified yet. Treat it as provisional until confirmed.",
@@ -2249,6 +2277,7 @@
 							.map((x) => '<button type="button" data-c="' + esc(x[0]) + '">' + esc(fname(x[0])) + "</button>")
 							.join("");
 						sg.hidden = !hit.length;
+						$("fsugN").textContent = hit.length ? hit.length + T(" Vorschläge", " suggestions") : "";
 					});
 					$("fsug").addEventListener("click", (e) => {
 						const b = e.target.closest("button");
@@ -2264,6 +2293,22 @@
 						fSelC = fSelC.filter((c) => c !== b.dataset.c);
 						re();
 					});
+					// Kartenfilter: Enter nimmt den ersten Vorschlag, Pfeil runter springt in die Liste, Esc schließt
+					$("fcq").addEventListener("keydown", (e) => {
+						const sg = $("fsug"),
+							b = sg.hidden ? null : sg.querySelector("button");
+						if (e.key === "Enter" && b) {
+							e.preventDefault();
+							b.click();
+						} else if (e.key === "ArrowDown" && b) {
+							e.preventDefault();
+							b.focus();
+						} else if (e.key === "Escape") sg.hidden = true;
+					});
+					// Vorschläge schließen, sobald woanders hingetippt wird
+					document.addEventListener("pointerdown", (e) => {
+						if (!e.target.closest("#faqView .ac")) $("fsug").hidden = true;
+					});
 					$("fmore2").addEventListener("click", fpage);
 					$("fxT").addEventListener("click", () => {
 						$("fxT").parentNode.classList.toggle("fxo");
@@ -2271,6 +2316,22 @@
 					});
 					fxLbl();
 					$("flist").addEventListener("click", (e) => {
+						// ✓ / ! antippen: Erklärung (Text aus dem title) unter der Frage ein-/ausblenden
+						const vbn = e.target.closest(".vb");
+						if (vbn) {
+							const fh = vbn.closest(".fh");
+							let x = fh.nextElementSibling;
+							if (!x || !x.classList.contains("vbx")) {
+								x = document.createElement("p");
+								x.className = "vbx";
+								x.textContent = vbn.title;
+								x.hidden = true;
+								fh.after(x);
+							}
+							x.hidden = !x.hidden;
+							vbn.setAttribute("aria-expanded", String(!x.hidden));
+							return;
+						}
 						const t = e.target.closest(".rtg");
 						if (t) {
 							if (t.dataset.r) {
@@ -2424,9 +2485,9 @@
 					if (L === "de") return '<div class="rcols one"><div class="rcol">' + circ(pd) + "</div></div>";
 					if (L === "en") return '<div class="rcols one"><div class="rcol">' + circ(en) + "</div></div>";
 					return (
-						'<div class="rcols"><div class="rcol"><div class="lh">Deutsch</div>' +
+						'<div class="rcols"><div class="rcol" lang="de"><div class="lh">Deutsch</div>' +
 						circ(pd) +
-						'</div><div class="rcol"><div class="lh">English</div>' +
+						'</div><div class="rcol" lang="en"><div class="lh">English</div>' +
 						circ(en) +
 						"</div></div>"
 					);
@@ -2562,6 +2623,8 @@
 						$("topic").value = c.dataset.t;
 						q.value = "";
 						search();
+						const s1 = list.querySelector("summary");
+						if (s1) s1.focus({ preventScroll: true });
 						window.scrollTo(0, 0);
 					}
 				});
@@ -2625,6 +2688,15 @@
 					if (window.EDFAQ && !faqOk) {
 						F = window.EDFAQ;
 						R = window.EDRULES || R;
+						// Robust gegen Fehler bei der Handpflege: fehlende Listen als leer behandeln statt FAQ und Regeln abzubrechen
+						if (!Array.isArray(F.tags)) F.tags = [];
+						F.items.forEach((it) => {
+							if (!Array.isArray(it.t)) it.t = [];
+							if (!Array.isArray(it.c)) it.c = [];
+						});
+						(R.topics || []).forEach((t) => {
+							if (!Array.isArray(t.tags)) t.tags = [];
+						});
 						faqOk = true;
 						// FAQs den Karten zuordnen; FAQs ohne Edison-Karte kommen in die Gruppe "Allgemeine FAQ"
 						const byEn = new Map();
@@ -2911,6 +2983,13 @@
 					document.querySelector("header .wrap").appendChild(d);
 				}
 				d.textContent = edMissTxt(m);
+				if (/^https?:$/.test(location.protocol)) {
+					const b = document.createElement("button");
+					b.type = "button";
+					b.textContent = LT("Neu laden", "Reload");
+					b.addEventListener("click", () => location.reload());
+					d.append(" ", b);
+				}
 			}
 			function lbRender() {
 				const cd = (x) => "<code>" + x + "</code>";
@@ -2962,6 +3041,18 @@
 					"Select the files here (all .js files from the data/js folder, several at once):",
 				);
 				g("lbGo").textContent = LT("Mit den vorhandenen Dateien starten", "Start with the available files");
+				// Website statt lokaler Datei: meist nur kurz keine Verbindung, daher zuerst "Erneut versuchen"
+				const web = /^https?:$/.test(location.protocol);
+				g("lbRe").hidden = !web;
+				g("lbP").hidden = web;
+				if (web) {
+					g("lbH").textContent = LT("Daten konnten nicht geladen werden.", "Data could not be loaded.");
+					g("lbI").textContent = LT(
+						"Meist war die Internetverbindung kurz weg. Bitte erneut versuchen.",
+						"The connection probably dropped for a moment. Please try again.",
+					);
+					g("lbRe").textContent = LT("Erneut versuchen", "Try again");
+				}
 				g("lbP").textContent = LT(
 					"Am Smartphone: das ZIP zuerst entpacken. Öffnet der Dateimanager die Seite ohne Daten, hier einfach alle vier .js-Dateien aus dem Ordner data/js auswählen (mehrere auf einmal möglich).",
 					"On a smartphone: unzip the ZIP first. If the file manager opens the page without data, simply select all four .js files from the data/js folder here (several at once).",
@@ -3032,6 +3123,7 @@
 				else tryBoot(false);
 			});
 			document.getElementById("lbGo").addEventListener("click", () => tryBoot(true));
+			document.getElementById("lbRe").addEventListener("click", () => location.reload());
 			tryBoot(false);
 		</script>
 		<script>
@@ -3093,7 +3185,12 @@
 					},
 					{ passive: true },
 				);
-				b.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+				b.addEventListener("click", () =>
+					window.scrollTo({
+						top: 0,
+						behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+					}),
+				);
 			})();
 		</script>
 		<script>

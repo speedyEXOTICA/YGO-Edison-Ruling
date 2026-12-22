@@ -108,6 +108,17 @@ def alle_pruefen():
     for n in ('EDFAQ', 'EDFAQ_DE'):
         if not isinstance(w[n].get('items'), list):
             raise DatenFehler(f'window.{n}: "items" fehlt.')
+    # Pflichtfelder je FAQ und Regelthema: fehlt eines, bleiben FAQ und Regeln im Browser leer
+    for k, it in enumerate(w['EDFAQ']['items'], 1):
+        if not isinstance(it, dict) or not isinstance(it.get('i'), str) or not it['i']:
+            raise DatenFehler(f'faq-en.js, FAQ Nr. {k}: "i" (ID) fehlt.')
+        for feld, typ in (('t', list), ('c', list), ('q', str), ('s', str), ('a', str)):
+            if not isinstance(it.get(feld), typ):
+                raise DatenFehler(f'faq-en.js, FAQ {it["i"]}: "{feld}" fehlt oder ist kein(e) {"Liste" if typ is list else "Text"}.')
+    for t in w['EDRULES'].get('topics', []):
+        for feld, typ in (('t', str), ('h', str), ('tags', list)):
+            if not isinstance(t.get(feld), typ):
+                raise DatenFehler(f'faq-en.js, Regelthema "{t.get("id")}": "{feld}" fehlt.')
     ids = [t.get('id') for t in w['EDRULES'].get('topics', [])]
     if len(ids) != len(set(ids)) or not all(ids):
         raise DatenFehler('window.EDRULES: jedes Regelthema braucht eine eigene "id".')

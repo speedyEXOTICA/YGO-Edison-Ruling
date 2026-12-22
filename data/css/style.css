@@ -813,8 +813,8 @@ body:not(.faqv) #faqView {
 }
 #faqView .fpanel {
 	position: sticky;
-	top: 120px;
-	max-height: calc(100vh - 140px);
+	top: calc(var(--hdrH, 120px) + 8px);
+	max-height: calc(100vh - var(--hdrH, 120px) - 16px);
 	overflow: auto;
 	background: var(--card);
 	border: 1px solid var(--line);
@@ -1082,8 +1082,8 @@ body:not(.faqv) #faqView {
 }
 #rnav {
 	position: sticky;
-	top: 120px;
-	max-height: calc(100vh - 140px);
+	top: calc(var(--hdrH, 120px) + 8px);
+	max-height: calc(100vh - var(--hdrH, 120px) - 16px);
 	overflow: auto;
 	border: 1px solid var(--line);
 	border-radius: 10px;
@@ -2158,4 +2158,22 @@ details.pe > .src {
 #rbody td:first-child {
 	white-space: nowrap;
 	font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+/* Pruef-Symbol in der FAQ: Erklaerung zum Antippen */
+#faqView .vb {
+	cursor: pointer;
+}
+#faqView .vbx {
+	margin: 6px 0 0;
+	font-size: 13px;
+	color: var(--mut);
+}
+/* nur fuer Bildschirmleser */
+.vh {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
 }
