@@ -1,0 +1,57 @@
+# Kurztest der Seite: läuft bei jedem Pull Request, nach jedem Hochladen von Seite, Daten, Werkzeugen oder Tests in den
+# Hauptzweig und von Hand über "Run workflow". Ändert nichts im Repository.
+# 1. Datendateien in data/js prüfen (tools/daten.py: lesbar, Deutsch und Englisch passen zusammen).
+# 2. Die sichtbare Vorlage data/update/rulings-pruefung.yml muss gleich .github/workflows/rulings-pruefung.yml sein.
+# 3. Die Seite in Chrome öffnen (tests/seite.test.mjs): Liste, Suche, Karte, FAQ, Regeln, Sprachwahl, Notfall-Ladefenster.
+name: Seite testen
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - sw.js
+      - data/**
+      - tools/**
+      - tests/**
+      - .github/workflows/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seite-testen-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  testen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Seite holen
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Daten prüfen
+        run: python3 -I tools/daten.py
+
+      - name: Vorlage der Wochenprüfung gleich dem Zeitplan
+        run: |
+          if ! cmp -s .github/workflows/rulings-pruefung.yml data/update/rulings-pruefung.yml; then
+            echo "::error::data/update/rulings-pruefung.yml und .github/workflows/rulings-pruefung.yml sind verschieden. Beide müssen gleich sein."
+            exit 1
+          fi
+
+      - name: Node einrichten
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: '22'
+
+      - name: Browser-Steuerung installieren (feste Version)
+        run: npm install --no-save --no-fund --no-audit --prefix tests playwright-core@1.66.1
+
+      - name: Seite in Chrome testen
+        run: node --test tests/seite.test.mjs
