@@ -2144,6 +2144,14 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 							history.replaceState(null, "", location.pathname + location.search);
 					}
 				}
+				function rSort(en) {
+					const ti = (x) => (en ? x.t : x.td || x.t),
+						last = R.topics.filter((x) => x.id === "original-documents");
+					return R.topics
+						.filter((x) => x.id !== "original-documents")
+						.sort((a, b) => ti(a).localeCompare(ti(b), en ? "en" : "de", { numeric: true, sensitivity: "base" }))
+						.concat(last);
+				}
 				function ruleNav() {
 					const nav = $("rnav");
 					const en = EN(),
@@ -2152,7 +2160,7 @@ title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids 
 						'<button type="button" class="rnt"></button><a href="#rules" data-r="">' +
 						(en ? "Overview" : "Übersicht" + (bo ? "<small>Edison Rules</small>" : "")) +
 						"</a>";
-					R.topics.forEach((t) => {
+					rSort(en).forEach((t) => {
 						const ti = en ? t.t : t.td || t.t,
 							sub = bo && t.td ? esc(t.t) : "",
 							old = t.old ? T("älterer Eintrag", "older entry") : "";
