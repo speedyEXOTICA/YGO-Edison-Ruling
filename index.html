@@ -5,6 +5,34 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="color-scheme" content="light dark" />
 		<title>Edison-Format – Individual Card Rulings</title>
+		<meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)" />
+		<!-- Vorschau beim Teilen (WhatsApp, Discord, Telegram ...). Bild und Adresse muessen vollstaendige https-Adressen sein. -->
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="YGO Edison Rulings" />
+		<meta property="og:title" content="Edison-Format – Individual Card Rulings (DE/EN)" />
+		<meta
+			property="og:description"
+			content="Alle Yu-Gi-Oh! Individual Card Rulings des Edison-Formats auf Deutsch und Englisch, mit Live-Suche nach Kartenname oder Passcode, FAQs und Regeln."
+		/>
+		<meta property="og:url" content="https://rulings.speedy-tools.info/" />
+		<meta property="og:image" content="https://rulings.speedy-tools.info/data/img/preview.png" />
+		<meta property="og:image:type" content="image/png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta
+			property="og:image:alt"
+			content="Edison-Format – Individual Card Rulings, alle Rulings auf Deutsch und Englisch"
+		/>
+		<meta property="og:locale" content="de_DE" />
+		<meta property="og:locale:alternate" content="en_US" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<!-- Symbole (Browser-Tab, Handy-Startbildschirm) und App (manifest.webmanifest + sw.js neben index.html) -->
+		<link rel="icon" href="data/img/favicon-32.png" sizes="32x32" type="image/png" />
+		<link rel="icon" href="data/img/favicon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" href="data/img/apple-touch-icon.png" />
+		<link rel="manifest" href="manifest.webmanifest" />
+		<meta name="apple-mobile-web-app-title" content="Edison Rulings" />
 		<link rel="stylesheet" href="data/css/style.css" />
 	</head>
 	<body>
@@ -2521,6 +2549,52 @@
 					if (e) mo.observe(e, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
 				});
 				sy();
+			})();
+		</script>
+		<script>
+			/* fix_seite10: installierbare App. sw.js speichert die Seite fuer offline (nur http/https, nicht file://). Neue Fassung angekommen: unten "Neue Version geladen" + Knopf zum Neuladen. */
+			(function () {
+				if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
+				let had = !!navigator.serviceWorker.controller; // erste Uebernahme beim Erstbesuch ist kein Update
+				navigator.serviceWorker.addEventListener("controllerchange", () => {
+					if (had) upd();
+					had = true;
+				});
+				window.addEventListener("load", () => {
+					navigator.serviceWorker.register("sw.js").catch(() => {});
+				});
+				function upd() {
+					if (document.getElementById("upd")) return;
+					let g = "both";
+					try {
+						g = localStorage.getItem("edGL") || "both";
+					} catch (e) {}
+					const t =
+						g === "de"
+							? ["Neue Version geladen.", "Neu laden", "Schließen"]
+							: g === "en"
+								? ["New version available.", "Reload", "Close"]
+								: [["Neue Version", "New version"], "Neu laden · Reload", "Schließen · Close"];
+					const d = document.createElement("div");
+					d.id = "upd";
+					d.setAttribute("role", "status");
+					const s = document.createElement("span");
+					if (Array.isArray(t[0])) s.append(t[0][0], document.createElement("br"), t[0][1]);
+					else s.textContent = t[0];
+					const b = document.createElement("button");
+					b.type = "button";
+					b.textContent = t[1];
+					b.addEventListener("click", () => location.reload());
+					const x = document.createElement("button");
+					x.type = "button";
+					x.className = "x";
+					x.textContent = "✕";
+					x.title = t[2];
+					x.setAttribute("aria-label", t[2]);
+					x.addEventListener("click", () => d.remove());
+					d.append(s, b, x);
+					document.body.appendChild(d);
+				}
 			})();
 		</script>
 	</body>

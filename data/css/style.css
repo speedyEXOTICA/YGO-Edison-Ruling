@@ -1665,3 +1665,60 @@ abbr.mk {
 :root {
 	color-scheme: light dark;
 }
+#upd {
+	position: fixed;
+	left: 12px;
+	bottom: calc(18px + env(safe-area-inset-bottom));
+	z-index: 10;
+	max-width: calc(100% - 84px);
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 5px 5px 5px 14px;
+	border: 1px solid var(--acc);
+	border-radius: 999px;
+	background: var(--card);
+	color: var(--fg);
+	font-size: 14px;
+	box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+}
+#upd span {
+	min-width: 0;
+}
+@media (max-width: 480px) {
+	#upd {
+		right: 12px;
+		max-width: none;
+		bottom: calc(74px + env(safe-area-inset-bottom));
+		font-size: 13px;
+		gap: 6px;
+		padding-left: 12px;
+		border-radius: 18px;
+	}
+	#upd span {
+		flex: 1;
+	}
+	#upd button {
+		padding: 6px 10px;
+	}
+	#upd button.x {
+		padding: 6px 6px;
+	}
+}
+#upd button {
+	flex: none;
+	font: inherit;
+	font-weight: 600;
+	border: 0;
+	border-radius: 999px;
+	padding: 6px 12px;
+	background: var(--acc);
+	color: var(--bg);
+	cursor: pointer;
+}
+#upd button.x {
+	background: none;
+	color: var(--mut);
+	padding: 6px 8px;
+	font-weight: 400;
+}
