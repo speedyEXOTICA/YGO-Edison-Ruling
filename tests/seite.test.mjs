@@ -1,7 +1,7 @@
 // Kurztest der Seite im Browser (läuft in der GitHub Action "Seite testen", lokal siehe README, Abschnitt Entwicklung).
 // Startet einen kleinen Webserver für den Hauptordner und prüft mit Chrome: Kartenliste und Suche, Kartendetails,
-// FAQ und Regeln (werden nach der Liste geladen), Sprachwahl, keine Skriptfehler, und dass das Notfall-Ladefenster
-// gewählte Dateien nur als Daten liest und nie als Code ausführt.
+// FAQ und Regeln (werden nach der Liste geladen), Sprachwahl, GitHub-Knöpfe in der Fußzeile, keine Skriptfehler,
+// und dass das Notfall-Ladefenster gewählte Dateien nur als Daten liest und nie als Code ausführt.
 // Aufruf im Hauptordner:
 //   npm install --no-save --prefix tests playwright-core@1.66.1
 //   node --test tests/seite.test.mjs
@@ -111,6 +111,52 @@ test("Sprachwahl DE, EN, DE+EN", async (t) => {
 	assert.match(await pg.textContent("#count"), /Karten/);
 	await pg.click('#glang button[data-g="both"]');
 	assert.match(await tab(), /Suche.*Search/);
+	assert.deepEqual(fehler, []);
+});
+
+test("GitHub-Knöpfe unten: Reihenfolge, Ziele, Sprachen", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 320 });
+	await pg.goto(BASE);
+	await bereit(pg);
+	const knoepfe = () =>
+		pg.$$eval("#ghBar > a", (as) =>
+			as.map((a) => ({
+				id: a.id,
+				href: a.href,
+				text: a.textContent.replace(/\s+/g, " ").trim(),
+				neu: a.target === "_blank" && /noopener/.test(a.rel),
+			})),
+		);
+	let k = await knoepfe();
+	assert.deepEqual(
+		k.map((x) => x.id),
+		["ghNew", "ghSec", "ghDisc", "ghPR"],
+	);
+	assert.match(k[1].href, /\/YGO-Edison-Ruling\/security\/advisories\/new$/);
+	assert.match(k[3].href, /\/YGO-Edison-Ruling\/pulls$/);
+	assert.ok(
+		k.every((x) => x.neu),
+		"Knöpfe öffnen nicht im neuen Tab mit noopener",
+	);
+	assert.equal(k[1].text, "Sicherheitslücke melden (nicht öffentlich) - Report a Vulnerability (private)");
+	// Auch auf einem schmalen Handy (320 px) ragt nichts über den Rand
+	assert.ok(
+		await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
+		"Seite breiter als der Bildschirm",
+	);
+	await pg.click('#glang button[data-g="de"]');
+	k = await knoepfe();
+	assert.deepEqual(
+		k.map((x) => x.text),
+		["Fehler melden", "Sicherheitslücke melden (nicht öffentlich)", "Diskussionen", "Änderungsvorschläge"],
+	);
+	await pg.click('#glang button[data-g="en"]');
+	k = await knoepfe();
+	assert.deepEqual(
+		k.map((x) => x.text),
+		["Report an error", "Report a Vulnerability (private)", "Discussions", "Pull Requests"],
+	);
+	assert.match(await pg.getAttribute("#ghSec", "title"), /privately/);
 	assert.deepEqual(fehler, []);
 });
 
