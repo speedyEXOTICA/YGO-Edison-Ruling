@@ -192,6 +192,34 @@ test("Fokus nicht unter dem Kopf, Ansagen für Bildschirmleser, Regel-Menü", as
 	assert.deepEqual(fehler, []);
 });
 
+test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	await pg.goto(BASE);
+	await bereit(pg);
+	// FAQ-Thema "Damage Step" gefiltert, dann Kartenlink auf eine Karte ohne Damage-Step-FAQ: Karte wird trotzdem gezeigt
+	await pg.click("#optT");
+	await pg.selectOption("#topic", "damage-step");
+	await pg.click('#tabs button[data-v="faq"]');
+	await pg.waitForSelector('#flist a.x[data-n="Dark Grepher"]');
+	await pg.click('#flist a.x[data-n="Dark Grepher"]');
+	await pg.waitForSelector("#list details[open]");
+	assert.match(await pg.textContent("#list details[open] summary"), /Dark Grepher/);
+	assert.equal(await pg.inputValue("#topic"), "");
+	// Passt die Karte zum Thema, bleibt der Filter
+	await pg.selectOption("#topic", "damage-step");
+	await pg.click('#tabs button[data-v="faq"]');
+	await pg.click('#flist a.x[data-n="Sangan"]');
+	await pg.waitForSelector("#list details[open]");
+	assert.equal(await pg.inputValue("#topic"), "damage-step");
+	// Älteres Regelthema: Hinweis-Link und "Quelle" führen zur Quelle auf edisonformat.net, nicht auf das Thema selbst
+	await pg.click('#tabs button[data-v="rules"]');
+	await pg.click('#rnav a[data-r="priority"]');
+	const ziele = await pg.$$eval("#rbody .rmeta a, #rbody em a", (as) => as.map((a) => a.getAttribute("href")));
+	assert.ok(ziele.length >= 2, "Quell-Links fehlen");
+	for (const z of ziele) assert.equal(z, "https://edisonformat.net/rules/compendium/Priority");
+	assert.deepEqual(fehler, []);
+});
+
 test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 320 });
 	await pg.goto(BASE);
