@@ -156,7 +156,7 @@ data/
     preview.png             Vorschaubild beim Teilen (1200×630)            / Share preview image (1200×630)
   policy/                   Konami-Turnierregeln 02/2010, verlinkt bei „Time Rule“ / Konami tournament policy 02/2010, linked from “Time Rule”
     KDE_YuGiOh_Policy1-0_EN.pdf  Original (Englisch)                        / Original (English)
-    KDE_YuGiOh_Policy_DE.pdf     Deutsche Übersetzung                       / German translation
+    KDE_YuGiOh_Policy1-0_DE.pdf  Deutsche Übersetzung                       / German translation
   update/                   Wöchentliche Prüfung (nicht für die Seite)     / Weekly check (not used by the page)
     pruefung.py             Prüfskript, läuft auf GitHub                   / Check script, runs on GitHub
     rulings-pruefung.yml    Sichtbare Kopie des Zeitplans (muss gleich bleiben) / Visible copy of the schedule (must stay identical)

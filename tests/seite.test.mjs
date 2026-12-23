@@ -255,7 +255,7 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		both: ["ÜbersichtOverview", "Originaldokumente (April 2010)Original Documents (April 2010)", "Time Rule"],
 	};
 	// Konami-Policy als eigene PDF: Deutsch = Übersetzung + englisches Original, Englisch = Original
-	const PDF_DE = BASE + "data/policy/KDE_YuGiOh_Policy_DE.pdf",
+	const PDF_DE = BASE + "data/policy/KDE_YuGiOh_Policy1-0_DE.pdf",
 		PDF_EN = BASE + "data/policy/KDE_YuGiOh_Policy1-0_EN.pdf";
 	for (const [g, ja, nein, n, pdfs] of [
 		["de", nurDe, /Rounds last/, 1, [PDF_DE, PDF_EN]],
