@@ -2,3 +2,6 @@
 sw.js linguist-vendored
 CNAME linguist-vendored
 .* linguist-vendored
+
+# PDFs immer als Binärdateien behandeln (sonst zeigt Git eine PDF ohne Null-Bytes als riesige Textänderung)
+*.pdf binary
