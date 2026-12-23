@@ -220,7 +220,7 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	assert.deepEqual(fehler, []);
 });
 
-test("Regelthema Time Rule: DE, EN und DE+EN, Menü oben, Quellen, Tabelle passt aufs Handy", async (t) => {
+test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tabellen am Handy", async (t) => {
 	const { pg, fehler } = await seite(t);
 	await pg.goto(BASE + "#rules/time-rules");
 	await bereit(pg);
@@ -231,7 +231,8 @@ test("Regelthema Time Rule: DE, EN und DE+EN, Menü oben, Quellen, Tabelle passt
 			sub: document.querySelector("#rbody .sub")?.textContent || "",
 			text: document.querySelector("#rbody").textContent,
 			tabellen: document.querySelectorAll("#rbody table").length,
-			quellen: [...document.querySelectorAll("#rbody .rcol li a")].map((a) => a.getAttribute("href")),
+			quellen: [...document.querySelectorAll('#rbody .rcol li a[target="_blank"]')].map((a) => a.getAttribute("href")),
+			karten: [...document.querySelectorAll("#rbody a.rc")].map((a) => a.dataset.n),
 			// Kopfzeile der Tabelle einzeilig: kein Umbruch mitten im Wort („Spiele-r“)
 			kopf: [...document.querySelectorAll("#rbody th")].every((th) => {
 				const r = document.createRange();
@@ -241,8 +242,8 @@ test("Regelthema Time Rule: DE, EN und DE+EN, Menü oben, Quellen, Tabelle passt
 			ueber: document.documentElement.scrollWidth - document.documentElement.clientWidth,
 			menue: [...document.querySelectorAll("#rnav a")].slice(0, 4).map((a) => [a.dataset.r, a.textContent]),
 		}));
-	const nurDe = /Eine Runde dauert 45 Minuten.*Sudden Death.*Ein Unentschieden ist nicht möglich.*Quellen:/s,
-		nurEn = /Rounds last 45 minutes.*Sudden Death.*Draws are not possible.*Sources:/s;
+	const nurDe = /Eine Runde dauert 45 Minuten.*Side Deck.*Unentschieden ist nicht möglich.*5\. Beispiele.*Quellen/s,
+		nurEn = /Rounds last 45 minutes.*Side Deck.*Draws are not possible.*5\. Examples.*Sources/s;
 	// Menü: Übersicht, Originaldokumente und Time Rule fest oben, danach A bis Z
 	const oben = {
 		de: ["Übersicht", "Originaldokumente (April 2010)", "Time Rule"],
@@ -255,7 +256,8 @@ test("Regelthema Time Rule: DE, EN und DE+EN, Menü oben, Quellen, Tabelle passt
 		["both", /Eine Runde dauert.*Rounds last/s, null, 2],
 	]) {
 		await pg.click(`#glang button[data-g="${g}"]`);
-		await pg.waitForFunction((n) => document.querySelectorAll("#rbody table").length === n, n);
+		// je Sprache zwei Tabellen: Zugfolge und Side Deck
+		await pg.waitForFunction((n) => document.querySelectorAll("#rbody table").length === 2 * n, n);
 		const s = await stand();
 		assert.equal(s.h2, "Time Rule");
 		// Gleicher Titel auf Deutsch und Englisch: keine doppelte Unterzeile
@@ -266,7 +268,8 @@ test("Regelthema Time Rule: DE, EN und DE+EN, Menü oben, Quellen, Tabelle passt
 		);
 		assert.match(s.text, ja);
 		if (nein) assert.doesNotMatch(s.text, nein);
-		assert.equal(s.tabellen, n);
+		assert.equal(s.tabellen, 2 * n);
+		assert.deepEqual(s.karten, Array(n).fill(["Poison of the Old Man", "Secret Barrel"]).flat());
 		assert.equal(s.quellen.length, 4 * n, "Quellen-Links je Sprache");
 		for (const q of s.quellen) assert.match(q, /^https:\/\//);
 		assert.equal(s.ueber, 0, "Seite breiter als das Handy");
@@ -277,6 +280,12 @@ test("Regelthema Time Rule: DE, EN und DE+EN, Menü oben, Quellen, Tabelle passt
 	await pg.click('#rnav a[data-r="battle-phase"]');
 	assert.equal(await pg.locator("#rbody .sub").count(), 0);
 	assert.equal(await pg.locator('#rnav a[data-r="battle-phase"] small').count(), 0);
+	// Kartenlink im Beispiel öffnet die Karte in der Suche
+	await pg.click("#rnav .rnt");
+	await pg.click('#rnav a[data-r="time-rules"]');
+	await pg.click('#rbody a.rc[data-n="Secret Barrel"]');
+	await pg.waitForSelector("#list details[open]");
+	assert.match(await pg.textContent("#list details[open] summary"), /Secret Barrel/);
 	assert.deepEqual(fehler, []);
 });
 

@@ -2180,6 +2180,10 @@ details.pe > .src {
 	white-space: nowrap;
 	font-family: ui-monospace, Menlo, Consolas, monospace;
 }
+/* Tabelle mit Wörtern statt Codes in der ersten Spalte (z. B. Side Deck bei Time Rule) */
+#rbody table.normal td:first-child {
+	font-family: inherit;
+}
 /* Pruef-Symbol in der FAQ: Erklaerung zum Antippen */
 #faqView .vb {
 	cursor: pointer;
