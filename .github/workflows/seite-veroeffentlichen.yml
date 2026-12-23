@@ -1,0 +1,111 @@
+# Seite veröffentlichen: stellt den Hauptzweig auf rulings.speedy-tools.info online, aber nur nach bestandener Prüfung.
+# Sind die Datendateien in data/js kaputt (z. B. ein fehlendes Komma), wird der Lauf rot, nennt Datei und Zeile und
+# veröffentlicht nichts: Alle Besucher sehen weiter die letzte geprüfte Fassung.
+#
+# Läuft
+#   - nach jedem Hochladen in den Hauptzweig (auch README, 404.html, CNAME),
+#   - nach jedem erfolgreichen Lauf von "Seite aktualisieren" (dessen Commit "Neue Fassung für Besucher" startet sonst
+#     keine Action, weil Commits der Actions keine weiteren Läufe auslösen),
+#   - nach jedem Lauf von "Rulings prüfen" (Commit der Wochenprüfung in data/update/),
+#   - von Hand über "Run workflow".
+# Jeder Lauf nimmt den neuesten Stand des Hauptzweigs, prüft ihn (tools/daten.py) und prüft, dass VERSION in sw.js zum
+# Inhalt passt (tools/seite_aktualisieren.py --pruefen). Passt VERSION noch nicht, setzt "Seite aktualisieren" sie gerade:
+# Dann wartet dieser Lauf, und veröffentlicht wird gleich danach.
+# Voraussetzung: Settings → Pages → Source "GitHub Actions". Steht dort noch "Deploy from a branch", prüft der Lauf nur
+# und veröffentlicht nichts (GitHub stellt den Hauptzweig dann wie früher ungeprüft selbst online).
+name: Seite veröffentlichen
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    # "pr*" statt "prüfen": derselbe Name, nur ohne Umlaut in der Suche
+    workflows: ['Seite aktualisieren', 'Rulings pr*']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Immer nur eine Veröffentlichung gleichzeitig; ein wartender Lauf wird durch einen neueren ersetzt (beide nehmen ohnehin
+# den neuesten Stand). Eine laufende Veröffentlichung wird nie abgebrochen.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  pruefen:
+    name: Prüfen und packen
+    # Nach einem roten "Seite aktualisieren" nicht noch einmal rot werden (der Fehler steht dort schon). Die Wochenprüfung
+    # speichert auch bei einem Fehler ihr Protokoll, deshalb danach immer.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success' ||
+      github.event.workflow_run.path == '.github/workflows/rulings-pruefung.yml'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      bereit: ${{ steps.pruefen.outputs.bereit }}
+    steps:
+      - name: Neuesten Stand des Hauptzweigs holen
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Daten und VERSION prüfen
+        id: pruefen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # python3 -B: keine __pycache__-Ordner anlegen, die sonst mit in die Seite gepackt würden
+        run: |
+          echo "Stand: $(git log -1 --format='%h %s')"
+          if ! python3 -I -B tools/daten.py; then
+            echo "::error::Seite NICHT veröffentlicht: Die Datendateien sind fehlerhaft (Datei und Zeile siehe oben). Online bleibt die letzte geprüfte Fassung."
+            exit 1
+          fi
+          if ! python3 -I -B tools/seite_aktualisieren.py --pruefen; then
+            if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+              echo "::error::VERSION in sw.js passt nicht zum Inhalt. Bitte zuerst Actions → Seite aktualisieren → Run workflow, danach wird von selbst veröffentlicht."
+              exit 1
+            fi
+            echo "::notice::Noch nicht veröffentlicht: Seite aktualisieren setzt gerade VERSION in sw.js. Danach startet diese Action von selbst noch einmal und veröffentlicht."
+            echo "bereit=nein" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          QUELLE="$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type 2>/dev/null || echo unbekannt)"
+          if [ "$QUELLE" = legacy ]; then
+            echo "::warning::Settings → Pages → Source steht noch auf \"Deploy from a branch\": GitHub veröffentlicht den Hauptzweig selbst, ohne diese Prüfung. Bitte auf \"GitHub Actions\" umstellen."
+            echo "bereit=nein" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "bereit=ja" >> "$GITHUB_OUTPUT"
+
+      - name: Seite packen
+        if: steps.pruefen.outputs.bereit == 'ja'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          # Alle Dateien des Hauptzweigs wie bisher, auch .nojekyll und andere Punkt-Dateien (.git und .github nie)
+          path: .
+          include-hidden-files: true
+
+  veroeffentlichen:
+    name: Veröffentlichen
+    needs: pruefen
+    if: needs.pruefen.outputs.bereit == 'ja'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.veroeffentlichung.outputs.page_url }}
+    steps:
+      - name: Auf GitHub Pages veröffentlichen
+        id: veroeffentlichung
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
