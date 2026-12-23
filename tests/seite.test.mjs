@@ -255,8 +255,8 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		both: ["ÜbersichtOverview", "Originaldokumente (April 2010)Original Documents (April 2010)", "Time Rule"],
 	};
 	// Konami-Policy als eigene PDF: Deutsch = Übersetzung + englisches Original, Englisch = Original
-	const PDF_DE = BASE + "data/policy/KDE_YuGiOh_Policy1-0_DE.pdf",
-		PDF_EN = BASE + "data/policy/KDE_YuGiOh_Policy1-0_EN.pdf";
+	const PDF_DE = BASE + "data/pdf/KDE_YuGiOh_Policy1-0_DE.pdf",
+		PDF_EN = BASE + "data/pdf/KDE_YuGiOh_Policy1-0_EN.pdf";
 	for (const [g, ja, nein, n, pdfs] of [
 		["de", nurDe, /Rounds last/, 1, [PDF_DE, PDF_EN]],
 		["en", nurEn, /Eine Runde/, 1, [PDF_EN]],
@@ -281,9 +281,9 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		assert.equal(s.tabellen, n);
 		assert.deepEqual(s.karten, Array(n).fill(["Poison of the Old Man", "Secret Barrel"]).flat());
 		assert.equal(s.quellen.length, 3 * n + pdfs.length - n, "Quellen-Links je Sprache");
-		for (const q of s.quellen) assert.match(q, /^https:\/\/|^http:\/\/127\.0\.0\.1:\d+\/data\/policy\//);
+		for (const q of s.quellen) assert.match(q, /^https:\/\/|^http:\/\/127\.0\.0\.1:\d+\/data\/pdf\//);
 		assert.deepEqual(
-			s.quellen.filter((q) => q.includes("/data/policy/")),
+			s.quellen.filter((q) => q.startsWith(BASE + "data/pdf/")),
 			pdfs,
 			"Konami-Links auf die eigenen PDFs",
 		);
