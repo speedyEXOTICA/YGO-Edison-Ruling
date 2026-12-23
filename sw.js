@@ -2,8 +2,9 @@
 	Muss neben index.html liegen: Ein Service Worker wirkt nur auf seinen eigenen Ordner und alles darunter.
 	Beim ersten Besuch (nur ueber https) legt er index.html, data/css/style.css, data/css/manifest.webmanifest,
 	die vier Dateien aus data/js, die Symbole und die zwei PDFs aus data/pdf (bei "Time Rule" verlinkt) im Browser ab.
-	Die Regelbuecher (data/pdf/RULEBOOK…, zusammen fast 8 MB) fehlen hier absichtlich: Sie werden erst beim Antippen geladen,
-	ohne Internet zeigt nurOnline() (unten) dann einen Hinweis statt der PDF.
+	Die Regelbuecher (data/pdf/RULEBOOK…, zusammen fast 8 MB) fehlen hier absichtlich: Sie werden erst beim Antippen geladen
+	und dabei in einem eigenen Speicher (PDFCACHE) abgelegt, der Updates ueberdauert. Ein Regelbuch, das einmal mit Internet
+	geoeffnet wurde, oeffnet sich danach auch offline; fuer ein noch nie geoeffnetes zeigt nurOnline() (unten) einen Hinweis.
 	Danach startet die Seite aus diesem Speicher, auch ohne Internet.
 	Updates: VERSION berechnet die GitHub Action "Seite aktualisieren" (tools/seite_aktualisieren.py) nach jedem
 	Hochladen aus dem Inhalt aller Dateien in FILES. Aendert sich eine Datei, aendert sich diese Datei, der Browser
@@ -12,6 +13,8 @@
 	Beim Oeffnen per Doppelklick (file://) wird er nicht benutzt. */
 const VERSION = "5fc233524ebd";
 const CACHE = "edison-" + VERSION;
+const PDFCACHE = "edison-pdf"; // beim Antippen gemerkte PDFs (Regelbuecher), bleibt bei neuen Fassungen erhalten
+const PDF = /\/data\/pdf\/[^/]+\.pdf$/i;
 const FILES = [
 	"./",
 	"data/css/style.css",
@@ -39,12 +42,14 @@ self.addEventListener("install", (event) => {
 });
 
 self.addEventListener("activate", (event) => {
-	// alte Fassungen loeschen
+	// alte Fassungen loeschen (die gemerkten Regelbuecher bleiben)
 	event.waitUntil(
 		caches
 			.keys()
 			.then((keys) =>
-				Promise.all(keys.filter((k) => k.startsWith("edison-") && k !== CACHE).map((k) => caches.delete(k))),
+				Promise.all(
+					keys.filter((k) => k.startsWith("edison-") && k !== CACHE && k !== PDFCACHE).map((k) => caches.delete(k)),
+				),
 			)
 			.then(() => self.clients.claim()),
 	);
@@ -58,30 +63,54 @@ self.addEventListener("fetch", (event) => {
 	const scope = new URL("./", location.href).pathname;
 	if (req.mode === "navigate") {
 		// Startseite (auch index.html, ?… und #…) immer aus dem Speicher; andere Adressen online laden
-		// (dort antwortet 404.html), ohne Internet die gespeicherte Datei (z. B. eine PDF aus data/pdf),
-		// eine nicht gespeicherte PDF (Regelbuecher) mit Hinweis "nur mit Internet",
-		// sonst Weiterleitung zur Startseite (unter einer anderen Adresse fände sie ihre Dateien nicht)
+		// (dort antwortet 404.html), ohne Internet die gespeicherte Datei, sonst Weiterleitung zur Startseite
+		// (unter einer anderen Adresse fände sie ihre Dateien nicht); PDFs aus data/pdf eigener Zweig
 		if (url.pathname === scope || url.pathname === scope + "index.html") {
 			event.respondWith(caches.match("./", { cacheName: CACHE }).then((r) => r || fetch(req)));
+		} else if (PDF.test(url.pathname)) {
+			// PDF aus data/pdf: frisch laden, ein Regelbuch dabei fuer spaeter merken (die Policy-PDFs liegen schon in
+			// CACHE); ohne Internet die gespeicherte Fassung, sonst der Hinweis
+			const vorab = FILES.some((f) => new URL(f, location.href).pathname === url.pathname);
+			event.respondWith(
+				fetch(req)
+					.then((r) => {
+						if (r.status === 200 && !vorab) {
+							const kopie = r.clone();
+							event.waitUntil(caches.open(PDFCACHE).then((c) => c.put(url.pathname, kopie)));
+						}
+						return r;
+					})
+					.catch(() =>
+						caches.match(url.pathname, { cacheName: vorab ? CACHE : PDFCACHE }).then((r) => r || nurOnline()),
+					),
+			);
 		} else {
 			event.respondWith(
 				fetch(req).catch(() =>
 					caches
 						.match(req, { cacheName: CACHE, ignoreSearch: true })
-						.then(
-							(r) =>
-								r ||
-								(/\.pdf$/i.test(url.pathname) ? nurOnline() : Response.redirect(new URL("./", location.href).href)),
-						),
+						.then((r) => r || Response.redirect(new URL("./", location.href).href)),
 				),
 			);
 		}
 		return;
 	}
-	event.respondWith(caches.match(req, { cacheName: CACHE, ignoreSearch: true }).then((r) => r || fetch(req)));
+	// alle anderen Dateien zuerst aus dem Speicher; ohne Internet notfalls ein gemerktes Regelbuch
+	// (falls ein PDF-Anzeiger die Datei noch einmal nachlädt)
+	event.respondWith(
+		caches
+			.match(req, { cacheName: CACHE, ignoreSearch: true })
+			.then(
+				(r) =>
+					r ||
+					fetch(req).catch(() =>
+						caches.match(req, { cacheName: PDFCACHE, ignoreSearch: true }).then((p) => p || Response.error()),
+					),
+			),
+	);
 });
 
-// Hinweisseite, wenn ohne Internet eine PDF geoeffnet wird, die nicht im Offline-Speicher liegt (die Regelbuecher).
+// Hinweisseite, wenn ohne Internet eine PDF (ein Regelbuch) geoeffnet wird, die noch nie mit Internet geoeffnet wurde.
 // Zweisprachig wie 404.html; der Service Worker kennt die gewaehlte Sprache der Seite nicht.
 function nurOnline() {
 	const home = new URL("./", location.href).href;
@@ -97,10 +126,10 @@ function nurOnline() {
 		"a,button{display:inline-block;margin:10px 4px 0;padding:8px 16px;border-radius:999px;border:1px solid var(--acc);" +
 		"background:none;color:var(--acc);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}" +
 		'</style></head><body><main><h1>Nur mit Internet verfügbar</h1><p class="en" lang="en">Only available online</p>' +
-		"<p>Diese PDF liegt nicht im Offline-Speicher der App, weil die Regelbücher dafür zu groß sind. " +
-		"Mit Internet öffnet sie sich hier ganz normal.<br>" +
-		'<span class="en" lang="en">This PDF is not stored for offline use because the rulebooks are too large. ' +
-		"It opens here as usual once you are online.</span></p>" +
+		"<p>Dieses Regelbuch ist noch nicht offline gespeichert. Öffne es einmal mit Internet, " +
+		"danach ist es auch ohne Internet verfügbar.<br>" +
+		'<span class="en" lang="en">This rulebook is not saved for offline use yet. Open it once while online, ' +
+		"after that it is available offline too.</span></p>" +
 		'<button type="button" onclick="location.reload()">Erneut versuchen · Try again</button>' +
 		'<a href="' +
 		home +

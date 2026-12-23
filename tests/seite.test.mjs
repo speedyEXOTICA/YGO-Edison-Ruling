@@ -269,18 +269,46 @@ test("Quellenverweise [REF], Quell-Links, Anführungszeichen, PSCT-Leerzeichen, 
 	assert.deepEqual(fehler, []);
 });
 
-test("Ohne Internet: Regelbuch-PDF zeigt einen Hinweis statt der Startseite", async (t) => {
-	const ctx = await browser.newContext({ viewport: { width: 390, height: 800 } });
+test("Ohne Internet: Regelbuch nach dem ersten Öffnen offline, sonst ein Hinweis statt der Startseite", async (t) => {
+	const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, acceptDownloads: true });
 	t.after(() => ctx.close());
 	const pg = await ctx.newPage();
 	await pg.goto(BASE);
 	await bereit(pg);
 	await pg.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 30000 });
+	// Öffnet eine PDF in einem neuen Tab; ohne Bildschirm lädt Chrome sie herunter statt sie anzuzeigen
+	const pdf = async (datei) => {
+		const p = await ctx.newPage();
+		try {
+			const r = await p.goto(BASE + "data/pdf/" + datei);
+			if (/application\/pdf/.test(r.headers()["content-type"] || "")) return "PDF";
+			return "Seite: " + (await p.textContent("h1")) + " " + new URL(p.url()).pathname;
+		} catch (e) {
+			if (/Download is starting/.test(e.message)) return "PDF";
+			throw e;
+		} finally {
+			await p.close();
+		}
+	};
+	// einmal mit Internet öffnen: das Regelbuch wird für später gemerkt
+	assert.equal(await pdf("RULEBOOK7-1_EN.pdf"), "PDF");
+	let gemerkt = false;
+	for (let i = 0; i < 50 && !gemerkt; i++) {
+		gemerkt = await pg.evaluate(
+			async () => !!(await caches.match("/data/pdf/RULEBOOK7-1_EN.pdf", { cacheName: "edison-pdf" })),
+		);
+		if (!gemerkt) await pg.waitForTimeout(200);
+	}
+	assert.ok(gemerkt, "Regelbuch wurde beim Öffnen nicht für offline gemerkt");
 	await ctx.setOffline(true);
+	assert.equal(await pdf("RULEBOOK7-1_EN.pdf"), "PDF");
+	assert.equal(await pdf("KDE_YuGiOh_Policy1-0_DE.pdf"), "PDF");
+	// nie geöffnetes Regelbuch: Hinweis, die Adresse bleibt
+	assert.match(
+		await pdf("RULEBOOK7-0_DE.pdf"),
+		/^Seite: Nur mit Internet verfügbar .*\/data\/pdf\/RULEBOOK7-0_DE\.pdf$/,
+	);
 	const p2 = await ctx.newPage();
-	await p2.goto(BASE + "data/pdf/RULEBOOK7-0_DE.pdf");
-	assert.match(await p2.textContent("h1"), /Nur mit Internet/);
-	assert.equal(new URL(p2.url()).pathname, "/data/pdf/RULEBOOK7-0_DE.pdf");
 	// eine falsche Adresse führt ohne Internet weiter zur Startseite
 	await p2.goto(BASE + "gibt/es/nicht");
 	await p2.waitForSelector("#tabs");
