@@ -25,7 +25,7 @@ UA = 'edison-rulings-werkzeug/1.0'
 
 # Hinweis der Quelle (Englisch) -> deutsche Fassung
 DE = {
-    'the monster it equips to (on activation)': 'das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)',
+    'the monster it equips to (on activation)': 'das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)',
     'the first part of the effect': 'der erste Teil des Effekts',
     'the first effect': 'der erste Effekt',
     'the last effect': 'der letzte Effekt',

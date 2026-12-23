@@ -10,6 +10,13 @@
 			zur Startseite weiter (bleibt stehen, sobald man tippt, klickt oder scrollt). Pfade mit "/" am Anfang, weil die falsche Adresse beliebig tief liegen kann. -->
 		<link rel="icon" href="/data/img/favicon.svg" type="image/svg+xml" />
 		<link rel="icon" href="/data/img/favicon-32.png" sizes="32x32" type="image/png" />
+		<script>
+			// Hell/Dunkel wie auf der Seite gewählt (Schalter ☾ / ☀ im Kopf, localStorage "edTheme"), sonst wie das Gerät
+			try {
+				var t = localStorage.getItem("edTheme");
+				if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+			} catch (e) {}
+		</script>
 		<style>
 			:root {
 				--bg: #f6f5f2;
@@ -18,16 +25,27 @@
 				--card: #fff;
 				--line: #e2e0da;
 				--acc: #8a5a00;
+				color-scheme: light;
 			}
 			@media (prefers-color-scheme: dark) {
-				:root {
+				:root:not([data-theme="light"]) {
 					--bg: #141416;
 					--fg: #ececef;
 					--mut: #9a9aa2;
 					--card: #1e1e22;
 					--line: #33333a;
 					--acc: #f0b54a;
+					color-scheme: dark;
 				}
+			}
+			:root[data-theme="dark"] {
+				--bg: #141416;
+				--fg: #ececef;
+				--mut: #9a9aa2;
+				--card: #1e1e22;
+				--line: #33333a;
+				--acc: #f0b54a;
+				color-scheme: dark;
 			}
 			body {
 				margin: 0;

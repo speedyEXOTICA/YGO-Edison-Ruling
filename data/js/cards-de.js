@@ -41,7 +41,7 @@ window.EDCARDS_DE=[
 		"name": "7 Completed",
 		"page": {
 			"de": "7 vollendet",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Aktiviere diese Karte, indem du ATK oder DEF bestimmst; rüste nur ein Maschine-Monster mit dieser Karte aus. Es erhält 700 ATK oder DEF, abhängig von der Entscheidung.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -959,7 +959,7 @@ window.EDCARDS_DE=[
 		"name": "Amplifier",
 		"page": {
 			"de": "Verstärker",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur „Jinzo“ mit dieser Karte aus. Aktivierung und Effekt dieser Karte können nicht annulliert werden. Der Effekt des ausgerüsteten Monsters „Fallenkarten und ihre Effekte auf dem Spielfeld können nicht aktiviert werden. Annulliere alle Falleneffekte auf dem Spielfeld.“ wird zu „Dein Gegner kann weder Fallenkarten noch ihre Effekte auf dem Spielfeld aktivieren. Annulliere alle Falleneffekte, die dein Gegner kontrolliert.“ Wenn diese Karte das Spielfeld verlässt, zerstöre das ausgerüstete Monster.",
 			"rDe": "<ul><li>Beachte, dass die Aktivierung und der Effekt von „Verstärker“ nicht annulliert werden können. Das steht auf der Karte.</li></ul><ul><li>Fallenkarten aktivieren kann der Beherrscher des mit „Verstärker“ ausgerüsteten „Jinzo“, nicht der Beherrscher von „Verstärker“.</li><li>Rüstest du den „Jinzo“ deines Gegners mit „Verstärker“ aus, kann dein Gegner Fallenkarten aktivieren, und sie werden nicht annulliert.</li><li>Kontrollierst du 2 „Jinzo“ und ist nur 1 mit „Verstärker“ ausgerüstet, kannst du keine Fallenkarten aktivieren.</li><li>Hast du „Jinzo“ mit „Verstärker“, werden deine Fallenkarten nicht annulliert und ihre Effekte angewendet, darunter „Wasserchor“, „Königlicher Befehl“, „Unterdrückungsherrschaft“, „Sargverkäufer“, „Zwangsanforderung“, „Spiegelwand“, „Schwerkraftbindung“, „Rivalität der Kriegsherren“, „Geringerer Goblin-Beamter“, „Letzte Angriffsbefehle“, „Pechschwarzer Energiestein“, „Simochi-Allergie“, „Totenkopfaufforderung“, „Totenkopfhöhle“, „Auge der Wahrheit“, „Einladung des Geistes“, „Ritterliches Spiel“, „Ring der Zerstörung“, „Metallwandler“, „Reißender Tribut“, „Selbstzerstörungsknopf“, „Schwerelosigkeit“ und „Großes Brennen“.</li><li>Aktivierst du „Maske der Beschränkung“ und hast „Jinzo“ mit „Verstärker“, wird „Maske der Beschränkung“ nicht annulliert und ihr Effekt gilt weiterhin, sodass kein Spieler Tribute anbieten darf.</li><li>Hat der Beherrscher von „Jinzo“ mit „Verstärker“ die Effekte von „Regulation of Tribe“, „Räumlicher Einbruch“, „Raubender Goblin“, „Raubender Zombie“, „Fluch der Finsternis“ usw. aktiviert, werden ihre Effekte nicht annulliert; aktiviert sie jedoch der Gegner, WERDEN sie annulliert.</li><li>Wird dein „Verstärker“ mit „Schneider der Wankelmütigen“ von deinem „Jinzo“ auf den „Jinzo“ deines Gegners gewechselt, wird dein Jinzo nicht zerstört.</li></ul><ul><li>Du kannst keine Karte aktivieren, die eine Endlosschleife verursachen würde, weil ihr Effekt nicht vollständig abgehandelt werden kann. Beispiel 1: Du aktivierst „Schnappstahl“ mit dem „Jinzo“ deines Gegners als Ziel. Dann rüstest du „Jinzo“ mit „Verstärker“ aus. Du kannst „Kaiserlicher Befehl“ nicht aktivieren, weil er nicht vollständig abgehandelt werden kann (er würde „Schnappstahl“ annullieren, wodurch „Jinzo“ zu deinem Gegner zurückkehrt, was „Kaiserlicher Befehl“ annullieren würde, sodass „Schnappstahl“ wieder wirken würde). Aktivierst du in einer solchen Situation „Kaiserlicher Befehl“ versehentlich, drehe ihn wieder verdeckt um. Beispiel 2: Du kontrollierst „Jinzo“, ausgerüstet mit „Verstärker“, und „Kräfte rauben“. Dein Gegner kann „Königlicher Erlass“ nicht aktivieren.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -970,7 +970,7 @@ window.EDCARDS_DE=[
 		"name": "Amulet of Ambition",
 		"page": {
 			"de": "Amulett des Ehrgeizes",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Normales Monster mit dieser Karte aus. Falls es gegen ein Monster mit einer höheren Stufe kämpft, erhält das ausgerüstete Monster nur während der Schadensberechnung 500 ATK x die Differenz ihrer Stufen. Wenn diese Karte auf den Friedhof gelegt wird: Du kannst sie auf dein Deck legen.",
 			"rDe": "<ul><li>Die ATK-Erhöhung wird nur während der Schadensberechnung angewendet.</li></ul><ul><li>Der Effekt dieser Karte, sich selbst oben auf das Deck zurückzulegen, beginnt eine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -1152,7 +1152,7 @@ window.EDCARDS_DE=[
 		"name": "Ancient Gear Fist",
 		"page": {
 			"de": "Antike Antriebsfaust",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur 1 „Antiker Antrieb“-Monster mit dieser Karte aus. Zerstöre jedes Monster, das mit ihm kämpft, am Ende des Damage Steps.",
 			"rDe": "<ul><li>Der Effekt dieser Karte wählt das Monster, das er zerstört, nicht als Ziel.</li><li>Dieser Effekt wird in Teilschritt 7 – Ende des Damage Steps aktiviert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -1220,7 +1220,7 @@ window.EDCARDS_DE=[
 		"name": "Ancient Gear Tank",
 		"page": {
 			"de": "Antiker Antriebspanzer",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur 1 „Antiker Antrieb“-Monster mit dieser Karte aus. Es erhält 600 ATK. Wenn diese Karte zerstört und auf den Friedhof gelegt wird, füge deinem Gegner 600 Schaden zu.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -1831,7 +1831,7 @@ window.EDCARDS_DE=[
 		"name": "Armed Changer",
 		"page": {
 			"de": "Bewaffnete Arme",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Lege 1 Ausrüstungszauberkarte aus deiner Hand auf den Friedhof, um diese Karte zu aktivieren. Falls das ausgerüstete Monster ein Monster als Ergebnis eines Kampfes zerstört, kann der Beherrscher dieser Ausrüstungszauberkarte 1 Monster von seinem Friedhof seiner Hand hinzufügen, dessen ATK kleiner oder gleich den ATK des ausgerüsteten Monsters sind.",
 			"rDe": "<ul><li>1 Ausrüstungszauberkarte von deiner Hand auf den Friedhof zu legen, sind Kosten. Du kannst diese Karte nicht aktivieren, solange „Makrokosmos“ aktiv ist, da du die Kosten nicht bezahlen kannst.</li><li>Der triggerähnliche Effekt (1) ist optional, er wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Dieser Effekt wird in Teilschritt 7 – Ende des Damage Steps aktiviert.</li><li>Zerstört das mit dieser Karte ausgerüstete Monster ein Monster wie „Sangan“ oder „Mystische Tomate“, bildet ihr Effekt mit deren Effekten eine Kette nach den Regeln für gleichzeitige Effekte.</li><li>Zerstört das mit dieser Karte ausgerüstete Monster ein Monster mit gleichen ATK, wird ihr Effekt nicht aktiviert, da „Bewaffnete Arme“ zur selben Zeit wie das Monster des Gegners auf den Friedhof gelegt wird.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -2124,7 +2124,7 @@ window.EDCARDS_DE=[
 		"name": "Assault Armor",
 		"page": {
 			"de": "Angriffsrüstung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Monster vom Typ Krieger, welches das einzige Monster ist, das du kontrollierst, mit dieser Karte aus. Es erhält 300 ATK. Während deiner Main Phase kannst du diese ausrüstende Karte auf den Friedhof legen. Falls du dies tust, kann das ausgerüstete Monster während der Battle Phase dieses Spielzugs zweimal angreifen.",
 			"rDe": "<ul><li>Die Bedingung (C) ist kein Effekt, sie kann nicht annulliert werden.<ul><li>Ist „Angriffsrüstung“ an dein Monster ausgerüstet und beschwörst du danach ein weiteres Monster, bleibt „Angriffsrüstung“ auf dem Spielfeld.</li><li>Die Voraussetzung, keine anderen Monster zu kontrollieren, gilt nur für das Ausrüsten von „Angriffsrüstung“. Wird an „Angriffsrüstung“ ein Effekt gekettet, durch den das Ziel kein Krieger mehr ist, kann „Angriffsrüstung“ nicht daran ausgerüstet werden und wird zerstört.</li><li>Ändert sich der Typ des ausgerüsteten Monsters, nachdem „Angriffsrüstung“ bereits daran ausgerüstet ist, bleibt „Angriffsrüstung“ an diesem Monster ausgerüstet.</li></ul></li><li>Der dauerhaft wirkende Effekt (1) gilt, solange diese Karte offen liegt und an ein Monster ausgerüstet ist.<ul><li>Ausrüstungszauberkarten wählen das ausgerüstete Monster dauerhaft als Ziel.</li></ul></li><li>Der zündeffektähnliche Effekt (2) wird auf dem Spielfeld aktiviert und abgehandelt.<ul><li>Diese Karte auf den Friedhof zu legen, sind Kosten. Dieser Effekt kann nicht aktiviert werden, solange „Makrokosmos“ aktiv ist, da du die Kosten nicht bezahlen kannst.</li><li>Dieser Effekt wählt kein Ziel.</li><li>Du kannst „Angriffsrüstung“ nur während der Main Phase 1 auf den Friedhof legen, um ihren Effekt zu aktivieren.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -2398,7 +2398,7 @@ window.EDCARDS_DE=[
 		"name": "Autonomous Action Unit",
 		"page": {
 			"de": "Autonome Eingreiftruppe",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Zahle 1500 Life Points und wähle dann 1 Monster im Friedhof deines Gegners; beschwöre das gewählte Ziel als Spezialbeschwörung auf deine Spielfeldseite in die offene Angriffsposition und rüste es mit dieser Karte aus. Wenn diese Karte das Spielfeld verlässt, zerstöre das ausgerüstete Monster.",
 			"rDe": "<ul><li>1500 Lebenspunkte zu bezahlen, sind Kosten.</li><li>Dieser Effekt wählt 1 Monster im Friedhof deines Gegners als Ziel und wird durch „Tal der Toten“ annulliert.</li><li>Der dauerhaft wirkende Effekt (1) beginnt keine Kette.<ul><li>Kehrt diese Karte auf die Hand zurück (durch „Riesen-Trunade“), zerstöre sofort das ausgerüstete Monster.</li><li>Beschwörst du mit „Autonome Eingreiftruppe“ ein Monster aus dem Friedhof deines Gegners als Spezialbeschwörung und aktivierst dann „Dimensionsloch“, wird „Autonome Eingreiftruppe“ zerstört, und wenn das Monster aufs Spielfeld zurückkehrt, kehrt es unter die Kontrolle des ursprünglichen Besitzers zurück.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -2453,7 +2453,7 @@ window.EDCARDS_DE=[
 		"name": "Axe of Despair",
 		"page": {
 			"de": "Axt der Verzweiflung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "(Diese Karte wird immer als „Erzunterweltler“-Karte behandelt.)\nDas ausgerüstete Monster erhält 1000 ATK. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird: Du kannst 1 Monster als Tribut anbieten; lege diese Karte auf dein Deck.",
 			"rDe": "<ul><li>(Diese Karte wird immer als „Erzunterweltler“-Karte behandelt.)</li><li>Der dauerhaft wirkende Effekt (1) gilt, solange diese Karte auf dem Spielfeld liegt.</li><li>Der Trigger-Effekt (2) ist optional, er wird im Friedhof aktiviert und abgehandelt.<ul><li>1 Monster als Tribut anzubieten, sind Kosten.</li><li>Dieser Effekt wird nicht durch „Tal der Toten“ annulliert.</li><li>Werden alle deine Monster gleichzeitig durch den Effekt von „Cyberdose“, „Raigeki“ usw. auf den Friedhof gelegt und ist „Axt der Verzweiflung“ an eines davon ausgerüstet, kannst du keines dieser Monster als Tribut anbieten, um „Axt der Verzweiflung“ oben auf dein Deck zurückzulegen. Du kannst auch keines der durch den Effekt von „Cyberdose“ als Spezialbeschwörung beschworenen Monster als Tribut anbieten, da der Zeitpunkt verstrichen ist.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -2567,7 +2567,7 @@ window.EDCARDS_DE=[
 		"name": "Ballista of Rampart Smashing",
 		"page": {
 			"de": "Festungsbrecher-Balliste",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Wenn ein Monster, das mit dieser Karte ausgerüstet wird, ein Monster, das sich verdeckt in Verteidigungsposition befindet, angreift, erhöhe die ATK des ausgerüsteten Monsters um 1500 Punkte.",
 			"rDe": "<ul><li>Dieser dauerhaft wirkende Effekt erhöht die ATK in Teilschritt 4 – Schadensberechnung.</li><li>„Festungsbrecher-Balliste“ erhöht die ATK nur für die Schadensberechnung; nach dem Ende der Schadensberechnung verfällt die Erhöhung.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -2946,7 +2946,7 @@ window.EDCARDS_DE=[
 		"name": "Beast Fangs",
 		"page": {
 			"de": "Reißzähne",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein Monster vom Typ Ungeheuer, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -3261,7 +3261,7 @@ window.EDCARDS_DE=[
 		"name": "Big Bang Shot",
 		"page": {
 			"de": "Urknallkanone",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 400 ATK. Falls das ausgerüstete Monster ein Monster in Verteidigungsposition angreift, füge deinem Gegner durchschlagenden Kampfschaden zu. Wenn diese Karte das Spielfeld verlässt, verbanne das ausgerüstete Monster.",
 			"rDe": "<ul><li>Wird das mit „Urknallkanone“ ausgerüstete Monster zerstört und wird „Urknallkanone“ dadurch zerstört, wird das ausgerüstete Monster nicht aus dem Spiel entfernt.</li><li>Der Effekt von „Urknallkanone“, der das ausgerüstete Monster aus dem Spiel entfernt, kann zwischen den Gliedern einer Kette abgehandelt werden. Wählt zum Beispiel „Überläufer“ ein mit „Urknallkanone“ ausgerüstetes Monster als Ziel und wird „Mystischer Raum-Taifun“ an „Überläufer“ gekettet, um „Urknallkanone“ zu zerstören, handle zuerst „Mystischer Raum-Taifun“ ab und zerstöre „Urknallkanone“, entferne dann das ausgerüstete Monster aus dem Spiel und handle DANN „Überläufer“ ab (und der Effekt von „Überläufer“ verfällt).</li><li>Wird ein mit „Urknallkanone“ ausgerüstetes Monster verdeckt umgedreht, ist es kein Ziel von „Urknallkanone“ mehr; „Urknallkanone“ wird also auf den Friedhof gelegt, und das Monster wird nicht aus dem Spiel entfernt.</li><li>Ist „Kaiserlicher Befehl“ aktiv und zerstörst du „Urknallkanone“ mit „Staubtornado“, wird der Effekt von „Urknallkanone“, der das Monster aus dem Spiel entfernen würde, NICHT angewendet.</li><li>Legst du „Urknallkanone“ mit „Notvorräte“ auf den Friedhof, wird das Monster gleichzeitig aus dem Spiel entfernt.</li><li>Ist sie an „Wächter von Ceal“ ausgerüstet und legst du „Urknallkanone“ als Kosten für den Effekt von „Wächter von Ceal“ auf den Friedhof, wird „Wächter von Ceal“ aus dem Spiel entfernt, sein Effekt wird aber trotzdem abgehandelt.</li><li>Ist ein Monster mit „Urknallkanone“ ausgerüstet und wird „Gewebekrug“ aktiviert, werden sowohl „Urknallkanone“ als auch das ausgerüstete Monster ins Deck gemischt, und das ausgerüstete Monster wird nicht aus dem Spiel entfernt, obwohl „Urknallkanone“ vom Spielfeld entfernt wurde.</li><li>Rüstest du deine „Urknallkanone“ an den „Dunkler Magier“ deines Gegners aus und greift „Dunkler Magier“ deinen „Riesen-Steinsoldat“ an, erleidet der Gegner des Besitzers der „Urknallkanone“ den Schaden (also dein Gegner, der mit „Dunkler Magier“ angegriffen hat, erleidet 900 Schadenspunkte).</li><li>Der Kampfschaden, der entsteht, wenn das ausgerüstete Monster ein Monster in Verteidigungsposition angreift, gilt als vom ausgerüsteten Monster stammend, nicht von „Urknallkanone“. Ein mit „Urknallkanone“ ausgerüsteter „Don Zaloog“ könnte den Gegner also trotzdem 1 Karte abwerfen lassen, wenn er ein verdecktes Monster mit niedriger DEF angreift.</li><li>Beschwörst du ein Monster mit „Voreiliges Begräbnis“ als Spezialbeschwörung, rüstest es mit „Urknallkanone“ aus und wird „Schwerer Sturm“ aktiviert, bilden die Effekte von „Voreiliges Begräbnis“ und „Urknallkanone“ eine Kette, wobei der Beherrscher der 2 Karten bestimmt, in welcher Reihenfolge sie in die Kette gelegt und abgehandelt werden. Wählt der Beherrscher „Urknallkanone“ als Glied 2, wird das Monster aus dem Spiel entfernt. Wählt er „Voreiliges Begräbnis“ als Glied 2, wird das Monster zerstört und auf den Friedhof gelegt.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -3500,7 +3500,7 @@ window.EDCARDS_DE=[
 		"name": "Black Pendant",
 		"page": {
 			"de": "Schwarzer Anhänger",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 500 ATK. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird: Füge deinem Gegner 500 Schaden zu.",
 			"rDe": "<ul><li>Wird diese Karte zerstört, während sie verdeckt liegt, fügt sie deinem Gegner trotzdem Schaden zu.</li><li>Wird die Aktivierung dieser Karte annulliert, etwa mit „Magische Störung“ oder „Riryoku-Feld“, fügt sie deinem Gegner keinen Schaden zu.</li><li>„Schwarzer Anhänger“ wird im Friedhof aktiviert; wird er zerstört, während „Kaiserlicher Befehl“ auf dem Spielfeld liegt, fügt er deinem Gegner also trotzdem Schaden zu.</li><li>Du kannst an die Aktivierung des Effekts von „Schwarzer Anhänger“ anketten, wenn er auf den Friedhof gelegt wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -4217,7 +4217,7 @@ window.EDCARDS_DE=[
 		"name": "Book of Secret Arts",
 		"page": {
 			"de": "Buch der geheimen Künste",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein Monster vom Typ Hexer, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -4409,7 +4409,7 @@ window.EDCARDS_DE=[
 		"name": "Break! Draw!",
 		"page": {
 			"de": "Zerbrechen! Ziehen!",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Maschine-Monster mit dieser Karte aus. Falls das ausgerüstete Monster ein Monster eines Gegners durch Kampf zerstört und auf den Friedhof legt: Ziehe 1 Karte. Zerstöre diese Karte während deiner 3. End Phase nach ihrer Aktivierung.",
 			"rDe": "<ul><li>Der Effekt, 1 Karte zu ziehen, beginnt eine Kette. „Zerbrechen! Ziehen!“ während deiner 3. End Phase zu zerstören, ist kein Effekt und kann nicht annulliert werden.</li><li>Das Ziehen geschieht am Ende des Damage Steps, nachdem das Monster des Gegners auf den Friedhof gelegt wurde.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -4465,7 +4465,7 @@ window.EDCARDS_DE=[
 		"name": "Broken Bamboo Sword",
 		"page": {
 			"de": "Zerbrochenes Bambusschwert",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 0 ATK.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -4525,7 +4525,7 @@ window.EDCARDS_DE=[
 		"name": "Bubble Blaster",
 		"page": {
 			"de": "Bubble Strahler",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Du kannst nur „Elementarheld Bubbleman“ mit dieser Karte ausrüsten. Erhöhe die ATK des ausgerüsteten Monsters um 800 Punkte. Falls das ausgerüstete Monster als Ergebnis eines Kampfes zerstört werden würde, zerstöre stattdessen diese Karte und mache den Kampfschaden auf den Beherrscher des ausgerüsteten Monsters zu 0.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -4642,7 +4642,7 @@ window.EDCARDS_DE=[
 		"name": "Burning Spear",
 		"page": {
 			"de": "Brennender Speer",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein FEUER Monster, das mit dieser Karte ausgerüstet wird, erhöht seine ATK um 400 Punkte und verringert seine DEF um 200 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -4685,7 +4685,7 @@ window.EDCARDS_DE=[
 		"name": "Buster Rancher",
 		"page": {
 			"de": "Raketenwerfer",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Nur Monster mit einer ATK von 1000 oder weniger können mit dieser Karte ausgerüstet werden. Ein Monster, das mit dieser Karte ausgerüstet wird, erhöht seine ATK um 2500 Punkte nur während der Schadensberechnung, wenn sich das Monster deines Gegners, gegen das dieses Monster kämpft, in Angriffsposition befindet und eine ATK von 2500 oder mehr hat, ODER wenn sich das Monster deines Gegners, gegen das dieses Monster kämpft, in Verteidigungsposition befindet und eine DEF von 2500 oder mehr hat.",
 			"rDe": "<ul><li>Werden die ATK des ausgerüsteten Monsters durch einen anderen Effekt als den von „Raketenwerfer“ selbst über 1000 Punkte erhöht, wird „Raketenwerfer“ zerstört.</li><li>Du kannst 2 Exemplare von „Raketenwerfer“ an dasselbe Monster ausrüsten; wegen des Effekts von „Raketenwerfer“ wird aber, wenn du die ATK durch den Effekt eines „Raketenwerfer“ erhöhst, der andere „Raketenwerfer“ zerstört.</li><li>Ist „Injektionsfee Lily“ mit „Raketenwerfer“ ausgerüstet und benutzt du ihren Effekt, um ihre ATK zu erhöhen, wird „Raketenwerfer“ zerstört. Kämpft „Injektionsfee Lily“ gegen ein mit „Raketenwerfer“ ausgerüstetes Monster und wird ihr Effekt benutzt, um ihre ATK zu erhöhen, wird der Effekt von „Raketenwerfer“ aktiviert und erhöht die ATK des anderen Monsters.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -4696,7 +4696,7 @@ window.EDCARDS_DE=[
 		"name": "Butterfly Dagger - Elma",
 		"page": {
 			"de": "Elma, Schmetterlingsdolch",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 300 ATK. Wenn diese Karte zerstört und auf den Friedhof gelegt wird, solange sie ausrüstet: Du kannst diese Karte auf die Hand zurückgeben.",
 			"rDe": "<ul><li>Den Zeitpunkt verpassen: Da der Effekt von „Elma, Schmetterlingsdolch“ ein optionaler „wenn … kannst du“-Trigger-Effekt ist, muss das Ablegen von „Elma, Schmetterlingsdolch“ auf den Friedhof das Allerletzte sein, was geschehen ist, damit du ihren Effekt aktivieren kannst. Wird sie also mitten in einer Kette zerstört, kannst du sie nicht auf deine Hand zurücknehmen. Beispiel: Aktiviert der Zugspieler „Topf der Gier“ und kettet der Gegner „Mystischer Raum-Taifun“ an, um „Elma, Schmetterlingsdolch“ während der Kette zu zerstören, kann sie nicht auf die Hand des Besitzers zurückkehren.</li><li>Wird das Monster, an das „Elma, Schmetterlingsdolch“ ausgerüstet ist, als Ergebnis eines Kampfes oder durch einen Karteneffekt wie „Sakuretsu-Rüstung“ oder „Spalt“ zerstört, kann „Elma, Schmetterlingsdolch“ nicht auf deine Hand zurückkehren, da sie an kein Monster mehr ausgerüstet ist. Werden das Monster und „Elma, Schmetterlingsdolch“ jedoch gleichzeitig durch eine Karte wie „Endgültiges Schicksal“ zerstört, kannst du sie auf deine Hand zurücknehmen.</li><li>Wird „Elma, Schmetterlingsdolch“ zerstört und auf den Friedhof gelegt, während „Kaiserlicher Befehl“ aktiv ist, kann sie auf deine Hand zurückkehren.</li><li>Aktivierst du „Elma, Schmetterlingsdolch“ und kettet dein Gegner „Mystischer Raum-Taifun“ an, kann sie nicht auf deine Hand zurückkehren.</li><li>Wird „Elma, Schmetterlingsdolch“ „auf den Friedhof gelegt“, ohne „zerstört“ zu werden, etwa durch „Waldgeist“, kann sie nicht auf deine Hand zurückkehren.</li><li>Wird „Elma, Schmetterlingsdolch“ durch „Ryu Senshi“ oder „Freed, der Unvergleichliche General“ annulliert und zerstört, kann sie nicht auf deine Hand zurückkehren.</li><li>Rüstest du, während „Stärkung der Moral“ aktiv ist, „Gerfried, Eisenritter“ mit „Elma, Schmetterlingsdolch“ aus: 1) Erhöhe deine Lebenspunkte für „Stärkung der Moral“, 2) zerstöre „Elma, Schmetterlingsdolch“ mit dem Effekt von „Gerfried, Eisenritter“, 3) füge Schaden für „Stärkung der Moral“ zu, wenn „Elma, Schmetterlingsdolch“ auf den Friedhof gelegt wird, 4) der Besitzer von „Elma, Schmetterlingsdolch“ kann sie auf seine Hand zurücknehmen.</li><li>Wird „Elma, Schmetterlingsdolch“ im Damage Step zerstört, etwa durch den Effekt von „Dunkler Skorpion - Cliff, Fallenentferner“, kannst du den Effekt, der „Elma, Schmetterlingsdolch“ auf die Hand zurückgibt, nicht aktivieren.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -5137,7 +5137,7 @@ window.EDCARDS_DE=[
 		"name": "Cestus of Dagla",
 		"page": {
 			"de": "Cestus von Dagla",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Fee-Monster mit dieser Karte aus. Es erhält 500 ATK. Falls es deinem Gegner Kampfschaden zufügt: Du erhältst LP in Höhe des zugefügten Schadens.",
 			"rDe": "<ul><li>Fügt ein mit „Cestus von Dagla“ ausgerüsteter „Parshath, der Luftritter“ den Lebenspunkten deines Gegners Schaden zu, kommen die gleichzeitigen Effekte in eine Kette, der Beherrscher entscheidet also, welcher Effekt zuerst abgehandelt wird.</li><li>Sind mehrere Exemplare von „Cestus von Dagla“ an dein Monster ausgerüstet, addieren sich die Effekte.</li><li>Übernimmt dein Gegner die Kontrolle über dein mit deinem „Cestus von Dagla“ ausgerüstetes Monster vom Typ Fee und fügt mit dem Monster deinen Lebenspunkten Schaden zu, erhöht kein Spieler seine Lebenspunkte. Denn der Beherrscher von „Cestus von Dagla“ bist weiterhin du, und der Effekt von „Cestus von Dagla“ wird nur aktiviert, wenn das ausgerüstete Monster den Lebenspunkten deines Gegners Schaden zufügt. Ebenso erhält kein Spieler durch „Cestus von Dagla“ Lebenspunkte, wenn du „Cestus von Dagla“ an das Monster vom Typ Fee deines Gegners ausrüstest.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -5560,7 +5560,7 @@ window.EDCARDS_DE=[
 		"name": "Chthonian Alliance",
 		"page": {
 			"de": "Chthonian Allianz",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Erhöhe die ATK des ausgerüsteten Monsters um 800 Punkte für jedes andere offene Monster auf dem Spielfeld mit dem gleichen Namen wie das ausgerüstete Monster.",
 			"rDe": "<ul><li>Das mit dieser Karte ausgerüstete Monster zählt nicht für den Bonus. Wenn du also 2 „Dunkler Magier“ auf dem Spielfeld hast und 1 davon mit „Chthonian Allianz“ ausgerüstet ist, erhält er +800 ATK.</li><li>Monster auf der Spielfeldseite des Gegners werden für „Chthonian Allianz“ mitgezählt.</li><li>Monster, die so behandelt werden, als hätten sie denselben Namen, wie „Cyberharpyie“ und „Harpyie 3“, zählen beide als „Harpyie“ für „Chthonian Allianz“.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -6247,7 +6247,7 @@ window.EDCARDS_DE=[
 		"name": "Core Blaster",
 		"page": {
 			"de": "Kernsprenger",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein „Koa'ki Meiru“-Monster mit dieser Karte aus. Falls es gegen ein LICHT oder FINSTERNIS Monster kämpft, zerstöre das Monster, ohne Schadensberechnung. Wenn das ausgerüstete Monster vom Spielfeld entfernt und diese Karte auf den Friedhof gelegt wird, kannst du diese Karte auf deine Hand zurückbringen.",
 			"rDe": "<ul><li>Beide Effekte dieser Karte beginnen eine Kette.</li><li>Wird das ausgerüstete Monster mitten in der Abhandlung einer Kette vom Spielfeld entfernt, verpasst du den Zeitpunkt, um den Effekt zu aktivieren, der diese Karte auf deine Hand zurückgibt.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -6691,7 +6691,7 @@ window.EDCARDS_DE=[
 		"name": "Crystal Release",
 		"page": {
 			"de": "Kristallfreisetzung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein „Kristallungeheuer“-Monster mit dieser Karte aus. Es erhält 800 ATK. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird: Du kannst 1 „Kristallungeheuer“-Monster von deinem Deck offen als Permanenten Zauber in deine Zauber- & Fallenzone legen.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -7262,7 +7262,7 @@ window.EDCARDS_DE=[
 		"name": "Cyclon Laser",
 		"page": {
 			"de": "Zyklonenlaser",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Nur „Gradius“ kann mit dieser Karte ausgerüstet werden. Erhöht die ATK dieses „Gradius“ um 300 Punkte. Wenn dieser „Gradius“ ein Monster, das sich in Verteidigungsposition befindet, angreift und die ATK von „Gradius“ größer als die DEF des gegnerischen Monsters ist, füge die Differenz den Life Points deines Gegners als Kampfschaden zu.",
 			"rDe": "<ul><li>Der Effekt dieser Karte gilt nur für den „Gradius“, an den sie ausgerüstet ist.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -7273,7 +7273,7 @@ window.EDCARDS_DE=[
 		"name": "Cyclone Blade",
 		"page": {
 			"de": "Zyklonklinge",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein „Schicksals-HELD“-Monster mit dieser Karte aus. Am Ende des Damage Steps, falls das ausgerüstete Monster angegriffen hat: Wähle 1 Zauber-/Fallenkarte auf dem Spielfeld; zerstöre das gewählte Ziel.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -7282,7 +7282,7 @@ window.EDCARDS_DE=[
 		"name": "Cyclone Boomerang",
 		"page": {
 			"de": "Zyklonenbumerang",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur „Elementar-HELD Wildheart“ mit dieser Karte aus. Er erhält 500 ATK. Wenn das ausgerüstete Monster durch einen Karteneffekt zerstört und auf den Friedhof gelegt wird: Zerstöre alle Zauber- und Fallenkarten auf dem Spielfeld und füge dann deinem Gegner 100 Schaden für jede durch diesen Effekt zerstörte Zauber-/Fallenkarte zu.",
 			"rDe": "<ul><li>Wird ein mit „Zyklonenbumerang“ ausgerüstetes Monster durch einen Karteneffekt zerstört, beginnt sein Effekt eine Kette. „Pistolenlauf hinter der Tür“ kann als Antwort aktiviert werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -7741,7 +7741,7 @@ window.EDCARDS_DE=[
 		"name": "Dark Energy",
 		"page": {
 			"de": "Dunkle Energie",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein Monster vom Typ Unterweltler, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -8675,7 +8675,7 @@ window.EDCARDS_DE=[
 		"name": "D.D.R. - Different Dimension Reincarnation",
 		"page": {
 			"de": "D.D.R. - Reinkarnation aus einer anderen Dimension",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Wirf 1 Karte ab und wähle dann 1 deiner verbannten Monster; beschwöre es als Spezialbeschwörung in die Angriffsposition und rüste es mit dieser Karte aus. Wenn diese Karte das Spielfeld verlässt, zerstöre das Monster.",
 			"npDe": "① Wirf 1 Karte ab und wähle dann 1 deiner verbannten Monster; beschwöre es in Angriffsposition als Spezialbeschwörung und rüste es mit dieser Karte aus.\n② Verlässt diese Karte das Spielfeld, zerstöre dieses Monster.",
 			"yDe": [
@@ -8949,7 +8949,7 @@ window.EDCARDS_DE=[
 		"name": "Demotion",
 		"page": {
 			"de": "Degradierung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Die Stufe des Monsters, das mit dieser Karte ausgerüstet wird, verringert sich um 2.",
 			"rDe": "<ul><li>Die Stufe eines Monsters kann nicht unter 1 fallen. Du kannst 2 „Degradierung“ an ein Monster ausrüsten, um seine Stufe um 4 zu verringern.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -9923,7 +9923,7 @@ window.EDCARDS_DE=[
 		"name": "Divine Sword - Phoenix Blade",
 		"page": {
 			"de": "Göttliches Schwert - Phönixklinge",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Krieger-Monster mit dieser Karte aus. Es erhält 300 ATK. Während deiner Main Phase, falls sich diese Karte in deinem Friedhof befindet: Du kannst 2 Krieger-Monster von deinem Friedhof verbannen; füge diese Karte deiner Hand hinzu.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -10298,7 +10298,7 @@ window.EDCARDS_DE=[
 		"name": "Double Tool C&D",
 		"page": {
 			"de": "Doppelwerkzeug S&B",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur „Werkzeugdrache“ oder ein „Morphtronisch“-Monster vom Typ Maschine der Stufe 4 oder höher, das du kontrollierst, mit dieser Karte aus. Solange es ausgerüstet ist:\n● Während deines Spielzugs: Es erhält 1000 ATK. Falls es angreift, werden die Effekte des Angriffsziels, die auf dem Spielfeld aktiviert oder ausgeführt werden, während der Battle Phase annulliert.\n● Während des Spielzugs deines Gegners: Dein Gegner kann kein anderes Monster als das ausgerüstete Monster angreifen. Ein Monster deines Gegners, das mit dem ausgerüsteten Monster kämpft, wird am Ende des Damage Steps zerstört.",
 			"rDe": "<ul><li>„Doppelwerkzeug S&amp;B“ kann nur an ein Monster ausgerüstet werden, das du kontrollierst. Wechselt die Kontrolle zum Gegner, wird „Doppelwerkzeug S&amp;B“ zerstört.</li><li>Ein mit „Doppelwerkzeug S&amp;B“ ausgerüstetes Monster annulliert den Effekt eines Monsters nur während deines Spielzugs, während die 2 Monster kämpfen. Das bedeutet, es annulliert nur Effekte, die auf dem Spielfeld aktiviert werden oder Dauereffekte auf dem Spielfeld sind.</li><li>Effekte, die im Friedhof aktiviert werden, wie bei „Sangan“, werden nicht annulliert. Der Effekt von „Doppelwerkzeug S&amp;B“, der während des Spielzugs des Gegners ein Monster zerstört, beginnt eine Kette. Greift während des Spielzugs deines Gegners das gegnerische Monster dein mit „Doppelwerkzeug S&amp;B“ ausgerüstetes Monster an und wird im Kampf zerstört, wird der Effekt von „Doppelwerkzeug S&amp;B“, der dieses Monster zerstören würde, nicht aktiviert.</li><li>Hast du zwei Monster, die jeweils mit „Doppelwerkzeug S&amp;B“ ausgerüstet sind, kann dein Gegner nicht angreifen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -10392,7 +10392,7 @@ window.EDCARDS_DE=[
 		"name": "Dragon Treasure",
 		"page": {
 			"de": "Drachenschatz",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein Monster vom Typ Drache, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -10417,7 +10417,7 @@ window.EDCARDS_DE=[
 		"name": "Dragonic Attack",
 		"page": {
 			"de": "Drachenangriff",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Nur Monster vom Typ Krieger können mit dieser Karte ausgerüstet werden. Ein Monster, das mit dieser Karte ausgerüstet wird, wird als Monster vom Typ Drache behandelt. Erhöht außerdem die ATK und DEF des ausgerüsteten Monsters um 500 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -10953,7 +10953,7 @@ window.EDCARDS_DE=[
 		"name": "Ekibyo Drakmord",
 		"page": {
 			"de": "Ekibyo Drakmord",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster kann nicht angreifen. Zerstöre das ausgerüstete Monster am Ende des zweiten Spielzugs seines Beherrschers, nachdem diese Karte aktiviert wurde. Zu diesem Zeitpunkt wird diese Karte auf die Hand ihres Besitzers zurückgegeben.",
 			"rDe": "<ul><li>War „Kaiserlicher Befehl“ am Ende des zweiten Spielzugs aktiv, wird ein mit „Ekibyo Drakmord“ ausgerüstetes Monster nicht zerstört und „Ekibyo Drakmord“ bleibt daran ausgerüstet.</li></ul><ul><li>Wechselt die Kontrolle über ein mit „Ekibyo Drakmord“ ausgerüstetes Monster, wird die Spielzugzählung zurückgesetzt. Wird „Ekibyo Drakmord“ durch „Gesammelte Kraft“ oder „Schneider der Wankelmütigen“ zu einem anderen Monster verschoben, wird die Spielzugzählung zurückgesetzt.</li><li>Ist „Ekibyo Drakmord“ nicht mehr auf dem Spielfeld, wird ein zuvor ausgerüstetes Monster im 2. Spielzug nach dem Ausspielen von „Ekibyo Drakmord“ nicht zerstört.</li></ul><ul><li>Wird „Ekibyo Drakmord“ an „Legendärer Fischer“ ausgerüstet und dann „Umi“ aktiviert, bleibt „Ekibyo Drakmord“ bedeutungslos an „Legendärer Fischer“ ausgerüstet.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -10994,7 +10994,7 @@ window.EDCARDS_DE=[
 		"name": "Electro-Whip",
 		"page": {
 			"de": "Elektropeitsche",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein Monster vom Typ Donner, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -11646,7 +11646,7 @@ window.EDCARDS_DE=[
 		"name": "Elf's Light",
 		"page": {
 			"de": "Elfenlicht",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein LICHT Monster, das mit dieser Karte ausgerüstet wird, erhöht seine ATK um 400 Punkte und verringert seine DEF um 200 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -12357,7 +12357,7 @@ window.EDCARDS_DE=[
 		"name": "Fairy Meteor Crush",
 		"page": {
 			"de": "Elfenmeteoreinschlag",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Falls das ausgerüstete Monster ein Monster in Verteidigungsposition angreift, füge deinem Gegner durchschlagenden Kampfschaden zu.",
 			"rDe": "<ul><li>Du kannst den Effekt von „Elfenmeteoreinschlag“ nicht verdoppeln, indem du zwei Exemplare an dasselbe Monster anlegst.</li><li>Legst du deinen „Elfenmeteoreinschlag“ an ein Monster des Gegners an und greift es ein Monster in Verteidigungsposition auf deiner Spielfeldseite an, dessen DEF niedriger als seine ATK ist, erhält der Gegner die Differenz als Kampfschaden. Das liegt daran, dass „dein Gegner“ der Gegner des Spielers ist, der „Elfenmeteoreinschlag“ kontrolliert, nicht unbedingt der Gegner des Spielers, der das Monster kontrolliert.</li><li>„Kuriboh“ oder „Waboku“ können verwendet werden, um den durch „Elfenmeteoreinschlag“ verursachten Schaden zu verhindern, da es Kampfschaden ist.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -12461,7 +12461,7 @@ window.EDCARDS_DE=[
 		"name": "Falling Down",
 		"page": {
 			"de": "Hinabstürzen",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Aktiviere diese Karte, indem du ein Monster deines Gegners wählst; rüste es mit dieser Karte aus. Übernimm die Kontrolle darüber. Zerstöre diese Karte, es sei denn, du kontrollierst eine „Erzunterweltler“-Karte. Während jeder Standby Phase deines Gegners: Du erhältst 800 Schaden.",
 			"rDe": "<ul><li>Befinden sich keine Erzunterweltler auf deiner Spielfeldseite, wird „Hinabstürzen“ sofort zerstört, auch mitten in einer Kette.</li><li>Der für „Hinabstürzen“ benötigte Erzunterweltler muss kein Monster sein. Karten wie „Axt der Verzweiflung“ oder ein an dein „Aufgegeben“ angelegtes Erzunterweltler-Monster verhindern, dass „Hinabstürzen“ zerstört wird.</li><li>Du kannst „Hinabstürzen“ aktivieren, wenn sich keine Erzunterweltler auf deiner Spielfeldseite befinden, aber es wird sofort zerstört, bevor es an ein Monster angelegt wird.</li><li>Du kannst „Pistolenlauf hinter der Tür“ nicht gegen den Schaden von „Hinabstürzen“ verwenden, da du „Pistolenlauf hinter der Tür“ nicht gegen eine permanente Zauberkarte oder Ausrüstungszauberkarte verwenden kannst.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -12730,7 +12730,7 @@ window.EDCARDS_DE=[
 		"name": "Fighting Spirit",
 		"page": {
 			"de": "Kampfgeist",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 300 ATK für jedes Monster, das dein Gegner kontrolliert. Falls es durch Kampf zerstört würde, kannst du stattdessen diese Karte zerstören.",
 			"rDe": "<ul><li>„Kampfgeist“ zu zerstören, wenn das ausgerüstete Monster zerstört würde, verwendet keine Kette.</li><li>„Kampfgeist“ wird zerstört, wenn das ausgerüstete Monster durch Kampf auf den Friedhof gelegt würde. Wird dieser Effekt verwendet, ist „Kampfgeist“ am Ende des Damage Steps nicht auf dem Spielfeld und kann nicht von Effekten als Ziel gewählt werden, die am Ende des Damage Steps aktiviert werden.</li><li>Ist ein im Kampf zerstörter „Hyper Hammerkopf“ mit „Kampfgeist“ ausgerüstet und wird stattdessen dieser zerstört, bleibt „Hyper Hammerkopf“ auf dem Spielfeld und sein Effekt wird aktiviert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -13161,7 +13161,7 @@ window.EDCARDS_DE=[
 		"name": "Flint",
 		"page": {
 			"de": "Flint",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster verliert 300 ATK und kann weder seine Kampfposition ändern noch einen Angriff deklarieren. Falls diese Karte zerstört wird, weil das ausgerüstete Monster zerstört wird: Wähle 1 Monster auf dem Spielfeld; rüste das Monster mit dieser Karte aus.",
 			"rDe": "<ul><li>Der Effekt von „Flint“, durch den es an ein neues Monster angelegt wird, ist ein Effekt, der ein Ziel wählt. An diesen Effekt kann auch angekettet werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -13267,7 +13267,7 @@ window.EDCARDS_DE=[
 		"name": "Follow Wind",
 		"page": {
 			"de": "Folge dem Wind",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein Monster vom Typ Geflügeltes Ungeheuer, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -13680,7 +13680,7 @@ window.EDCARDS_DE=[
 		"name": "Fuhma Shuriken",
 		"page": {
 			"de": "Fuhma-Shuriken",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein „Ninja“-Monster mit dieser Karte aus. Es erhält 700 ATK. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird: Füge deinem Gegner 700 Schaden zu.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -13689,7 +13689,7 @@ window.EDCARDS_DE=[
 		"name": "Fulfillment of the Contract",
 		"page": {
 			"de": "Vertragserfüllung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Aktiviere diese Karte, indem du 800 LP zahlst, und wähle dann 1 Ritualmonster in deinem Friedhof; beschwöre es als Spezialbeschwörung und rüste es mit dieser Karte aus. Wenn diese Karte zerstört wird, verbanne das ausgerüstete Monster.",
 			"rDe": "<ul><li>Du kannst „Vertragserfüllung“ nicht verwenden, um ein Ritualmonster als Spezialbeschwörung zu beschwören, das aus der Hand abgeworfen oder auf andere Weise nicht ordnungsgemäß beschworen wurde.</li><li>Du kannst an den ersten Teil des Effekts dieser Karte anketten. Der letzte Teil (der das Monster zerstört) beginnt jedoch keine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -13801,7 +13801,7 @@ window.EDCARDS_DE=[
 		"name": "Fusion Sword Murasame Blade",
 		"page": {
 			"de": "Fusionsschwert Murasama-Klinge",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Krieger-Monster mit dieser Karte aus. Es erhält 800 ATK. Solange diese Karte ein Monster ausrüstet, kann sie nicht durch Karteneffekte zerstört werden.",
 			"rDe": "<ul><li>Liegt diese Karte verdeckt auf dem Spielfeld, kann sie durch Effekte zerstört werden, die Zauberkarten zerstören.</li><li>Aktivierst du diese Karte, kann der Gegner eine Karte wie „Magische Störung“ anketten, die ihre Aktivierung annulliert und sie zerstört.</li><li>Rüstest du mit dieser Karte „Freed, der Unvergleichliche General“, „Ryu Senshi“ oder ein Monster vom Typ Krieger aus, das du kontrollierst, während du „Weiser aus den Grenzlanden“ auf dem Spielfeld hast, wird sie annulliert und zerstört.</li><li>Rüstest du mit dieser Karte „Gerfried, Eisenritter“ aus, wird sie nicht zerstört.</li><li>Diese Karte wird weder durch Karten zerstört, die ein Ziel wählen, wie „Mystischer Raum-Taifun“ oder „Staubtornado“, noch durch Karten, die kein Ziel wählen, wie „Schwerer Sturm“, „Harpyien-Flederwisch“ oder „Greifenschwinge“.</li><li>Wird ein mit dieser Karte ausgerüstetes Monster verdeckt gedreht oder vom Spielfeld entfernt, wird diese Karte zerstört.</li><li>Diese Karte kann durch den Effekt von „Beschlagnahme“, „Verbrecher-Duo“ usw. aus deiner Hand oder deinem Deck auf den Friedhof gelegt werden.</li><li>Ist „Kaiserlicher Befehl“ aktiv, kann diese Karte durch „Staubtornado“ usw. zerstört werden.</li><li>Diese Karte kann durch den Effekt von „Riesen-Trunade“ oder „Tornadovogel“ auf die Hand ihres Besitzers zurückgegeben werden.</li><li>Wird der Typ des mit dieser Karte ausgerüsteten Monsters in etwas anderes als Krieger geändert, wird diese Karte zerstört.</li><li>Kettet der Gegner „Mystischer Raum-Taifun“ an die Aktivierung dieser Karte an, wird diese Karte zerstört, bevor ihr Effekt angewendet werden kann.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -13812,7 +13812,7 @@ window.EDCARDS_DE=[
 		"name": "Fusion Weapon",
 		"page": {
 			"de": "Fusionswaffe",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Fusionsmonster der Stufe 6 oder niedriger mit dieser Karte aus. Es erhält 1500 ATK/DEF.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -14418,7 +14418,7 @@ window.EDCARDS_DE=[
 		"name": "Germ Infection",
 		"page": {
 			"de": "Keiminfektion",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein Monster, das nicht vom Typ Maschine ist und mit dieser Karte ausgerüstet wird, verringert seine ATK in jeder Standby Phase des Spielers, der die Keiminfektion kontrolliert, um 300 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -14970,7 +14970,7 @@ window.EDCARDS_DE=[
 		"name": "Gladiator Beast's Battle Archfiend Shield",
 		"page": {
 			"de": "Schlachterzunterweltlerschild des Gladiatorungeheuers",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein „Gladiatorungeheuer“-Monster mit dieser Karte aus. Falls das ausgerüstete Monster zerstört würde, zerstöre stattdessen diese Karte. Wenn diese Karte auf deinen Friedhof gelegt wird, weil das ausgerüstete Monster, das du kontrolliert hast, in dein Deck gemischt wurde: Gib diese Karte auf deine Hand zurück.",
 			"rDe": "<ul><li>Der Effekt von „Schlachterzunterweltlerschild des Gladiatorungeheuers“, sich selbst statt des ausgerüsteten Monsters zu zerstören, beginnt keine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -14981,7 +14981,7 @@ window.EDCARDS_DE=[
 		"name": "Gladiator Beast's Battle Gladius",
 		"page": {
 			"de": "Kampfkurzschwert der Gladiatorungeheuer",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Du kannst nur ein „Gladiatorungeheuer“-Monster mit dieser Karte ausrüsten. Es erhält 300 ATK. Wenn das ausgerüstete Monster von deiner Spielfeldseite ins Deck zurückgelegt und diese Karte auf den Friedhof gelegt wird, bringe diese Karte auf deine Hand zurück.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -15001,7 +15001,7 @@ window.EDCARDS_DE=[
 		"name": "Gladiator Beast's Battle Manica",
 		"page": {
 			"de": "Kampfarmschutz der Gladiatorungeheuer",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Du kannst nur ein „Gladiatorungeheuer“-Monster mit dieser Karte ausrüsten. Es kann nicht durch Kampf zerstört werden (führe die Schadensberechnung normal durch). Wenn das ausgerüstete Monster von deiner Spielfeldseite ins Deck zurückgelegt und diese Karte auf den Friedhof gelegt wird, bringe diese Karte auf deine Hand zurück.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -15827,7 +15827,7 @@ window.EDCARDS_DE=[
 		"name": "Gravity Axe - Grarl",
 		"page": {
 			"de": "Grarl, Schwerkraftaxt",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 500 ATK. Monster, die dein Gegner kontrolliert, können ihre Kampfpositionen nicht ändern.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -16348,7 +16348,7 @@ window.EDCARDS_DE=[
 		"name": "Gust Fan",
 		"page": {
 			"de": "Windgebläse",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein WIND Monster, das mit dieser Karte ausgerüstet wird, erhöht seine ATK um 400 Punkte und verringert seine DEF um 200 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -16734,7 +16734,7 @@ window.EDCARDS_DE=[
 		"name": "Heart of Clear Water",
 		"page": {
 			"de": "Herz des klaren Wassers",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Falls das Monster, das mit dieser Karte ausgerüstet wird, eine ATK von 1300 oder höher hat, zerstöre diese Karte. Das Monster, das mit dieser Karte ausgerüstet wird, wird durch das Ergebnis eines Kampfes oder einen Effekt, der ein Ziel bestimmt, nicht zerstört. Führe die Schadensberechnung normal durch.",
 			"rDe": "<ul><li>Du kannst diese Karte an ein Monster mit 1300 oder mehr ATK anlegen, aber sie wird sofort zerstört.</li><li>Wird die ATK eines mit dieser Karte ausgerüsteten Monsters durch den Effekt von „Waghalsig voranstürmen“ usw. auf über 1299 erhöht, wird diese Karte zerstört.</li><li>Ist dein „Aufgegeben“ oder „Tausendäugiges Opfer“ mit „Herz des klaren Wassers“ ausgerüstet und nutzt du seinen Effekt, um es mit einer Monsterkarte mit 1300 oder mehr ATK auszurüsten, wird „Herz des klaren Wassers“ zerstört.</li><li>Dein mit „Herz des klaren Wassers“ ausgerüstetes Monster wird im Kampf nicht zerstört, aber du erhältst trotzdem jeden Kampfschaden, der deinen Life Points durch den Angriff zugefügt würde.</li><li>Beschwörst du ein Monster mit „Voreiliges Begräbnis“ oder „Ruf der Gejagten“ als Spezialbeschwörung und rüstest es dann mit „Herz des klaren Wassers“ aus, wird das Monster nicht zerstört, wenn „Voreiliges Begräbnis“ bzw. „Ruf der Gejagten“ zerstört wird.</li><li>Ein mit dieser Karte ausgerüstetes Monster kann weiterhin durch Effekte zerstört werden, die kein Ziel wählen, etwa durch die Effekte von „Spalt“, „Schwarzes Loch“, „Aufschlagen“ oder „Reißender Tribut“.</li><li>Ein mit dieser Karte ausgerüstetes Monster kann nicht durch eine Karte zerstört werden, die ein Ziel wählt, kann aber trotzdem als Ziel deklariert werden. Der Gegner kann also „Alptraum-Rad“ oder „Schnappstahl“ mit deinem mit „Herz des klaren Wassers“ ausgerüsteten Monster als Ziel aktivieren.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -17211,7 +17211,7 @@ window.EDCARDS_DE=[
 		"name": "Horn of Light",
 		"page": {
 			"de": "Horn des Lichts",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Erhöhe die DEF des Monsters, das mit dieser Karte ausgerüstet ist, um 800 Punkte. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird, wird diese Karte oben auf dein Deck zurückgelegt, wenn du 500 Life Points zahlst.",
 			"rDe": "<ul><li>Wird ein mit „Horn des Lichts“ ausgerüsteter „Sangan“ oder eine „Hexe vom schwarzen Wald“ als Tribut angeboten und aktivierst du den Effekt von „Horn des Lichts“, kommt „Horn des Lichts“ oben auf dein Deck, und dann wird „Sangan“ bzw. „Hexe vom schwarzen Wald“ abgehandelt. Wird „Sangan“ zerstört (nicht als Tribut angeboten), erfolgen die Effekte von „Sangan“ und „Horn des Lichts“ gleichzeitig und bilden eine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -17222,7 +17222,7 @@ window.EDCARDS_DE=[
 		"name": "Horn of the Unicorn",
 		"page": {
 			"de": "Horn des Einhorns",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 700 ATK und DEF. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird: Lege sie auf das Deck zurück.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -17397,7 +17397,7 @@ window.EDCARDS_DE=[
 		"name": "Hydro Pressure Cannon",
 		"page": {
 			"de": "Wasserdruckkanone",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein WASSER Monster der Stufe 3 oder niedriger mit dieser Karte aus. Falls es ein Monster deines Gegners durch Kampf zerstört, lege 1 zufällige Karte in der Hand deines Gegners auf den Friedhof.",
 			"rDe": "<ul><li>Wird diese Karte an ein Monster angelegt, das von Zauberkarten nicht betroffen ist, wird der Effekt dieser Karte trotzdem angewendet. Der Effekt, 1 zufällige Karte aus der Hand deines Gegners auf den Friedhof zu legen, beginnt eine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -18015,7 +18015,7 @@ window.EDCARDS_DE=[
 		"name": "Instant Neo Space",
 		"page": {
 			"de": "Instant-Neoraum",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Fusionsmonster, das „Elementar-HELD Neos“ als Material aufführt, mit dieser Karte aus. Sein Effekt, der es ins Extra Deck mischt, muss während der End Phase nicht aktiviert werden. Falls das ausgerüstete Monster das Spielfeld verlässt: Du kannst 1 „Elementar-HELD Neos“ als Spezialbeschwörung von deiner Hand, deinem Deck oder deinem Friedhof beschwören.",
 			"rDe": "<ul><li>Werden „Instant-Neoraum“ und das ausgerüstete Monster durch denselben Effekt zerstört, wird der Effekt von „Instant-Neoraum“ nicht aktiviert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -18128,7 +18128,7 @@ window.EDCARDS_DE=[
 		"name": "Invigoration",
 		"page": {
 			"de": "Kräftigung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein ERDE Monster, das mit dieser Karte ausgerüstet wird, erhöht seine ATK um 400 Punkte und verringert seine DEF um 200 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -18228,7 +18228,7 @@ window.EDCARDS_DE=[
 		"name": "Iron Core Armor",
 		"page": {
 			"de": "Eisenkern-Rüstung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein „Koa'ki Meiru“-Monster mit dieser Karte aus. Nur während der Schadensberechnung verlieren Monster, die mit dem ausgerüsteten Monster kämpfen, ATK in Höhe der Stufe des ausgerüsteten Monsters x 100. Falls das ausgerüstete Monster während der End Phase zerstört werden würde, kannst du stattdessen diese Karte auf den Friedhof legen.",
 			"rDe": "<ul><li>Die Effekte dieser Karte wählen kein Ziel.</li><li>Legst du diese Karte an ein Monster deines Gegners an und greifst dann dieses Monster an, verliert dein Monster ATK.</li><li>Du kannst diese Karte auf den Friedhof legen, um zu verhindern, dass dein Monster zerstört wird, weil seine Erhaltungskosten nicht gezahlt wurden.</li><li>Der Effekt, die ATK eines Monsters zu senken, beginnt keine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -18629,7 +18629,7 @@ window.EDCARDS_DE=[
 		"name": "Junk Barrage",
 		"page": {
 			"de": "Gerümpelregen",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Wenn das ausgerüstete Monster ein Monster durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner Schaden in Höhe der Hälfte der ATK des zerstörten Monsters im Friedhof zu.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -19545,7 +19545,7 @@ window.EDCARDS_DE=[
 		"name": "Laser Cannon Armor",
 		"page": {
 			"de": "Laserkanone",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Insekt-Monster mit dieser Karte aus. Es erhält 300 ATK/DEF.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -19686,7 +19686,7 @@ window.EDCARDS_DE=[
 		"name": "Legendary Black Belt",
 		"page": {
 			"de": "Legendärer Schwarzer Gürtel",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Du kannst nur „Chu-Suke, der Maus-Kämpfer“, „Mönchkämpfer“ oder „Meistermönch“ mit dieser Karte ausrüsten. Wenn das ausgerüstete Monster ein Monster deines Gegners als Ergebnis eines Kampfes zerstört und es auf den Friedhof legt, füge den Life Points deines Gegners Schaden in Höhe der DEF des zerstörten Monsters zu.",
 			"rDe": "<ul><li>„Legendärer Schwarzer Gürtel“ fügt Schaden in Höhe der ursprünglichen DEF des zerstörten Monsters (im Friedhof) zu.</li><li>Wird ein mit „Legendärer Schwarzer Gürtel“ ausgerüstetes Monster zerstört, fügt der Effekt von „Legendärer Schwarzer Gürtel“ keinen Schaden zu, da er nicht mehr auf dem Spielfeld ist. Das gilt z. B. auch, wenn es ein Monster mit gleicher ATK angegriffen hat.</li><li>Nachdem das Monster als Folge eines Kampfes zerstört und auf den Friedhof gelegt wurde, kann an den Effekt von „Legendärer Schwarzer Gürtel“, der Effektschaden zufügt, angekettet werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -19697,7 +19697,7 @@ window.EDCARDS_DE=[
 		"name": "Legendary Ebon Steed",
 		"page": {
 			"de": "Legendäres Ebenholzross",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein „Sechs Samurai“-Monster mit dieser Karte aus. Es erhält 200 ATK und DEF. Falls es zerstört werden würde, zerstöre stattdessen diese Karte.",
 			"rDe": "<ul><li>Der Effekt dieser Karte, sich selbst zu zerstören, beginnt keine Kette.</li><li>Kontrollierst du 2 „Sechs Samurai“-Monster und würde eines davon, das mit „Legendäres Ebenholzross“ ausgerüstet ist, zerstört werden, muss der Effekt von „Legendäres Ebenholzross“ genutzt werden. Du kannst nicht stattdessen ein anderes „Sechs Samurai“-Monster zerstören.</li><li>Kontrollierst du 2 „Sechs Samurai“-Monster, eines mit „Legendäres Ebenholzross“ ausgerüstet und eines ohne, und würde das nicht ausgerüstete zerstört werden, kannst du dessen letzten Effekt nutzen, um stattdessen den ausgerüsteten „Sechs Samurai“ zu zerstören. „Legendäres Ebenholzross“ wird dann anstelle dieses „Sechs Samurai“ zerstört.</li><li>Kontrollierst du 2 „Sechs Samurai“-Monster, die gleichzeitig zerstört würden, und ein drittes „Sechs Samurai“-Monster, das mit „Legendäres Ebenholzross“ ausgerüstet ist, kannst du den dritten „Sechs Samurai“ zerstören, um eines der anderen beiden zu retten. Stattdessen würde „Legendäres Ebenholzross“ zerstört. Es ist nicht möglich, den dritten „Sechs Samurai“ zu zerstören und „Legendäres Ebenholzross“ zu zerstören, um die anderen 2 „Sechs Samurai“ zu retten.</li><li>Sind mehrere Exemplare von „Legendäres Ebenholzross“ an dasselbe „Sechs Samurai“-Monster angelegt und würde dieses Monster zerstört werden, werden alle „Legendäres Ebenholzross“ zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -19743,7 +19743,7 @@ window.EDCARDS_DE=[
 		"name": "Legendary Sword",
 		"page": {
 			"de": "Schwert der Legende",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Krieger-Monster mit dieser Karte aus. Es erhält 300 ATK/DEF.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -20033,7 +20033,7 @@ window.EDCARDS_DE=[
 		"name": "Light Laser",
 		"page": {
 			"de": "Lichtlaser",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein LICHT Monster vom Typ Krieger mit dieser Karte aus. Entferne am Ende des Damage Steps alle Monster aus dem Spiel, die mit ihm kämpfen.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -20101,7 +20101,7 @@ window.EDCARDS_DE=[
 		"name": "Lightning Blade",
 		"page": {
 			"de": "Blitzklinge",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Krieger-Monster mit dieser Karte aus. Es erhält 800 ATK. Alle WASSER Monster auf dem Spielfeld verlieren 500 ATK.",
 			"rDe": "<ul><li>Wird der Typ des ausgerüsteten Monsters durch „DNA-Operation“ oder „Zauberschriftrolle“ in etwas anderes als Krieger geändert, wird „Blitzklinge“ zerstört.</li><li>Sind zwei Exemplare dieser Karte an ein einzelnes Monster angelegt, steigt dessen ATK um 1600 Punkte und die ATK aller WASSER-Monster sinkt um 1000 Punkte.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -20364,7 +20364,7 @@ window.EDCARDS_DE=[
 		"name": "Lucky Iron Axe",
 		"page": {
 			"de": "Glückseisenaxt",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 500 ATK. Falls diese offene Karte, die du kontrollierst, durch einen Karteneffekt deines Gegners zerstört und auf deinen Friedhof gelegt wird: Ziehe 1 Karte.",
 			"rDe": "<ul><li>Der zweite Effekt dieser Karte wird im Friedhof aktiviert und beginnt eine Kette.</li><li>Dieser Effekt wird aktiviert, wenn „Glückseisenaxt“ durch eine an ihre Aktivierung angekettete Karte zerstört wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -20598,7 +20598,7 @@ window.EDCARDS_DE=[
 		"name": "Machine Conversion Factory",
 		"page": {
 			"de": "Maschinenumwandlungsfabrik",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Maschine-Monster mit dieser Karte aus. Es erhält 300 ATK/DEF.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -20714,7 +20714,7 @@ window.EDCARDS_DE=[
 		"name": "Mage Power",
 		"page": {
 			"de": "Kraft der Magie",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 500 ATK/DEF für jede/n Zauber/Falle, den oder die du kontrollierst.",
 			"rDe": "<ul><li>„Kraft der Magie“ zählt sich selbst, Spielfeldzauberkarten auf deiner Spielfeldseite und Monster, die wie Ausrüstungszauberkarten wirken, etwa Union-Monster, mit.</li><li>Kontrollierst du „Kanonensoldat“, ausgerüstet mit „Kraft der Magie“, und aktivierst „Begrenzer-Entferner“, beträgt die ATK von „Kanonensoldat“ (1400 + 500 + 500) x 2 = 4800.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -20743,7 +20743,7 @@ window.EDCARDS_DE=[
 		"name": "Magic Formula",
 		"page": {
 			"de": "Magische Formel",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur „Dunkler Magier“ oder „Dunkles Magier-Mädchen“ mit dieser Karte aus. Er oder es erhält 700 ATK. Falls diese Karte vom Spielfeld auf den Friedhof gelegt wird: Du erhältst 1000 LP.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -20882,7 +20882,7 @@ window.EDCARDS_DE=[
 		"name": "Magical Labyrinth",
 		"page": {
 			"de": "Magisches Labyrinth",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur „Labyrinthmauern“ mit dieser Karte aus. Du kannst das ausgerüstete Monster als Tribut anbieten; beschwöre „Mauerschatten“ als Spezialbeschwörung von deinem Deck.",
 			"npDe": "① Nur an „Labyrinthmauern“ anlegen.\n① Du kannst das ausgerüstete Monster als Tribut anbieten; beschwöre „Mauerschatten“ aus deinem Deck als Spezialbeschwörung.",
 			"nrDe": "Du kannst den Effekt zur Beschwörung nicht aktivieren, wenn „Mauerschatten“ nicht in deinem Deck ist."
@@ -21242,7 +21242,7 @@ window.EDCARDS_DE=[
 		"name": "Malevolent Nuzzler",
 		"page": {
 			"de": "Übelwollender Hätschler",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 700 ATK. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird: Du kannst 500 LP zahlen; lege diese Karte auf dein Deck.",
 			"rDe": "<ul><li>Wird ein mit „Übelwollender Hätschler“ ausgerüsteter „Sangan“ oder eine mit ihm ausgerüstete „Hexe vom schwarzen Wald“ als Tribut angeboten und aktivierst du den Effekt von „Übelwollender Hätschler“, kommt „Übelwollender Hätschler“ oben auf dein Deck und dann wird „Sangan“ bzw. „Hexe vom schwarzen Wald“ abgehandelt. Wird „Sangan“ zerstört (nicht als Tribut angeboten), sind die Effekte von „Sangan“ und „Übelwollender Hätschler“ gleichzeitig und bilden eine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -21401,7 +21401,7 @@ window.EDCARDS_DE=[
 		"name": "Mark of the Rose",
 		"page": {
 			"de": "Mal der Rose",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Aktiviere diese Karte, indem du 1 Pflanze-Monster von deinem Friedhof verbannst, und wähle dann 1 offenes Monster, das dein Gegner kontrolliert; rüste es mit dieser Karte aus. Übernimm die Kontrolle über das ausgerüstete Monster. Einmal pro Spielzug, während deiner End Phase: Annulliere den Effekt dieser Karte bis zu deiner nächsten Standby Phase.",
 			"erDe": "<em>Entferne 1 Monster vom Typ Pflanze aus deinem Friedhof aus dem Spiel und lege diese Karte an ein Monster an, das dein Gegner kontrolliert. </em><strong>[Dauereffekt]</strong><em> Übernimm die Kontrolle über das ausgerüstete Monster. </em><strong>[Trigger]</strong> <em>Gib während deiner End Phase die Kontrolle über das ausgerüstete Monster an deinen Gegner. </em><strong>[Trigger] </strong><em>Übernimm während deiner Standby Phase die Kontrolle über das ausgerüstete Monster.</em><br/><ul><li>Es gibt 2 [Trigger]-Effekte, beide beginnen eine Kette.</li><li>Spielt dein Gegner in seinem Spielzug „Kalte Welle“, wird der 2. [Trigger] während deiner Standby Phase nicht aktiviert.<br/></li></ul>",
 			"rDe": "<ul><li>1 Monster vom Typ Pflanze in deinem Friedhof aus dem Spiel zu entfernen sind Kosten.</li><li>Diese Karte wählt 1 Monster, das dein Gegner kontrolliert, als Ziel.</li><li>Der (1) dauereffektähnliche Effekt gilt, sobald diese Karte angelegt ist.<ul><li>Legt „Schneider der Wankelmütigen“ diese Karte während des Spielzugs deines Gegners an ein anderes Monster an, das dein Gegner kontrolliert, übernimm die Kontrolle über dieses Monster, nachdem „Schneider der Wankelmütigen“ abgehandelt wurde.</li><li>Wird das ausgerüstete Monster verdeckt gedreht, bleibt es auf der Spielfeldseite seines aktuellen Beherrschers.</li><li>Wird das ausgerüstete Monster durch „Interdimensionaler Materietransporter“ kurzzeitig verbannt, wird „Mal der Rose“ durch die Spielmechanik zerstört; das Monster kehrt auf das Spielfeld zurück und wechselt nicht den Beherrscher.</li></ul></li><li>Der (2) zwingende triggerähnliche Effekt wird auf dem Spielfeld aktiviert &amp; abgehandelt.<ul><li>Dieser Effekt unterscheidet sich von der heutigen Errata von „Mal der Rose“.</li></ul></li><li>Der (3) zwingende triggerähnliche Effekt* wird auf dem Spielfeld aktiviert &amp; abgehandelt.<ul><li>Dieser Effekt ist in der heutigen Errata von „Mal der Rose“ nicht vorhanden.</li></ul></li><li>(<strong>*</strong>) Konamis Richtlinie zur Kartenlegalität und zu Karten mit <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">Errata </a>(Abschnitt IX, Unterabschnitt G des <a href=\"https://web.archive.org/web/20210821060801/https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">Richtliniendokuments</a>) besagt: „Du musst alle Exemplare deiner Karten gemäß dem aktuellsten Text spielen“. Daher sind der Wortlaut und die Folgen dieses Erratums für authentisches Spiel im Edison-Format wesentlich.</li></ul>",
@@ -21465,7 +21465,7 @@ window.EDCARDS_DE=[
 		"name": "Mask of Brutality",
 		"page": {
 			"de": "Maske der Brutalität",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 1000 ATK und verliert 1000 DEF. Einmal pro Spielzug, während deiner Standby Phase, zahle 1000 LP oder zerstöre diese Karte.",
 			"rDe": "<ul><li>Das Zahlen von 1000 Life Points ist optional, und der Beherrscher von „Maske der Brutalität“, nicht der Beherrscher des ausgerüsteten Monsters, entscheidet, ob gezahlt wird. Entscheidest du dich, keine 1000 Life Points zu zahlen, wird „Maske der Brutalität“ zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -21511,7 +21511,7 @@ window.EDCARDS_DE=[
 		"name": "Mask of the Accursed",
 		"page": {
 			"de": "Maske der Verfluchten",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster kann nicht angreifen. Einmal pro Spielzug, während deiner Standby Phase: Füge dem Beherrscher des ausgerüsteten Monsters 500 Schaden zu.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -21805,7 +21805,7 @@ window.EDCARDS_DE=[
 		"name": "Megamorph",
 		"page": {
 			"de": "Megawandler",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Solange deine LP niedriger sind als die deines Gegners, werden die ATK des ausgerüsteten Monsters gleich dem Doppelten seiner Grund-ATK. Solange deine LP höher sind, werden die ATK des ausgerüsteten Monsters gleich der Hälfte seiner Grund-ATK.",
 			"rDe": "<ul><li>„Megawandler“ ändert die aktuelle ATK des ausgerüsteten Monsters. Er berechnet eine neue aktuelle ATK, indem er die ursprüngliche ATK des ausgerüsteten Monsters halbiert oder verdoppelt.</li><li>Mehrere „Megawandler“ an einem Monster wirken genauso wie einer.</li><li>„Megawandler“ rechnet bei jeder Änderung der Life Points neu. Beispiel: Dein „Jirai Gumo“ ist mit „Megawandler“ ausgerüstet, und du hast 8000 Life Points gegenüber 7000 deines Gegners. Du deklarierst einen Angriff mit „Jirai Gumo“ und verlierst den Münzwurf, wodurch du 4000 Life Points verlierst. Nun wird die ATK von „Jirai Gumo“ vor der Schadensberechnung verdoppelt.</li><li>Sind die Life Points gleich, bleibt die ATK des ausgerüsteten Monsters unverändert.</li><li>Du kannst „Megawandler“ an ein Monster deines Gegners anlegen, aber „deine Life Points“ bezieht sich auf den Beherrscher von „Megawandler“. Hast du also mehr Life Points als dein Gegner, wird die ATK des mit „Megawandler“ ausgerüsteten Monsters deines Gegners halbiert.</li></ul>",
 			"npDe": "① Solange deine LP niedriger sind als die deines Gegners, werden die ATK des ausgerüsteten Monsters zum Doppelten seiner Original-ATK.\n② Solange deine LP höher sind als die deines Gegners, werden die ATK des ausgerüsteten Monsters zur Hälfte seiner Original-ATK."
@@ -22004,7 +22004,7 @@ window.EDCARDS_DE=[
 		"name": "Metalsilver Armor",
 		"page": {
 			"de": "Silbermetallrüstung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Solange du das Monster, das mit dieser Karte ausgerüstet ist, kontrollierst, kann dein Gegner keinen Effekt von Zauber-, Fallen- oder Effektmonsterkarten benutzen, der 1 Monster außer dem mit dieser Karte ausgerüsteten zum Ziel bestimmt.",
 			"rDe": "<ul><li>Dein Gegner kann „Wiedergeburt“ und andere Karten, die ein Ziel wählen, nicht aktivieren, solange du ein mit „Silbermetallrüstung“ ausgerüstetes Monster hast. Dein Gegner kann „Raigeki“, „Spiegelkraft“ und andere Karten aktivieren, die kein Ziel wählen.</li><li>Greifst du mit „Dunkler Magier“ an und kontrollierst ein anderes, mit „Silbermetallrüstung“ ausgerüstetes Monster, kann dein Gegner „Magischer Zylinder“ nicht aktivieren, da „Magischer Zylinder“ ein Ziel wählt und nur das mit „Silbermetallrüstung“ ausgerüstete Monster als Ziel gewählt werden kann (und dieses greift nicht an).</li><li>Ist deine „Silbermetallrüstung“ aktiv, kann dein Gegner auch seine eigenen Monster nicht als Ziel wählen (mit Ausrüstungszauberkarten usw.), auch nicht mit „Voreiliges Begräbnis“.</li><li>Hast du 2 mit „Silbermetallrüstung“ ausgerüstete Monster, kann dein Gegner keine Effekte aktivieren, die 1 Monster als Ziel wählen.</li><li>Hast du ein mit „Silbermetallrüstung“ ausgerüstetes Monster, KANN dein Gegner den Effekt von „Flinker Momonga“ oder „Riesenkeim“ aktivieren, da ihre Effekte nicht 1 Karte als Ziel wählen.</li><li>Hast du ein mit „Silbermetallrüstung“ ausgerüstetes Monster, KANN dein Gegner „Verstärkung für die Armee“ aktivieren.</li><li>Hast du ein mit „Silbermetallrüstung“ ausgerüstetes Monster, KANN dein Gegner den Effekt von „Das Ding im Krater“ aktivieren, da es ein Monster aus deiner HAND als Spezialbeschwörung beschwört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -22504,7 +22504,7 @@ window.EDCARDS_DE=[
 		"name": "Mirror of Yata",
 		"page": {
 			"de": "Spiegel von Yata",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Spirit-Monster mit dieser Karte aus. Der Effekt des ausgerüsteten Monsters, der es auf die Hand zurückgibt, muss nicht aktiviert werden. Falls es durch Kampf zerstört werden würde, zerstöre stattdessen diese Karte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -22559,7 +22559,7 @@ window.EDCARDS_DE=[
 		"name": "Mist Body",
 		"page": {
 			"de": "Nebelkörper",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster kann nicht durch Kampf zerstört werden. (Führe die Schadensberechnung normal durch.)",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -22716,7 +22716,7 @@ window.EDCARDS_DE=[
 		"name": "Molting Escape",
 		"page": {
 			"de": "Aus der Haut fahren",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Monster vom Typ Reptil mit dieser Karte aus. Einmal pro Spielzug, falls das ausgerüstete Monster durch Kampf zerstört werden würde, wird es nicht zerstört. Das ausgerüstete Monster erhält jedes Mal, wenn dieser Effekt angewendet wird, am Ende des Damage Steps 300 ATK.",
 			"rDe": "<ul><li>Ein Monster, das mit 2 „Aus der Haut fahren“ ausgerüstet ist, entgeht der Zerstörung im Kampf trotzdem nur 1 Mal pro Spielzug. Beide Effekte zum Erhalt von 300 ATK werden einzeln angewendet.</li><li>Das ausgerüstete Monster erhält keine 300 ATK, wenn es kämpft, während es durch einen anderen Effekt nicht im Kampf zerstört werden kann.</li><li>Die ATK-Erhöhungen durch „Aus der Haut fahren“ gelten dauerhaft und verschwinden, wenn „Aus der Haut fahren“ nicht mehr angelegt ist.</li><li>Der Effekt zum Erhalt von 300 ATK beginnt eine Kette</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -22959,7 +22959,7 @@ window.EDCARDS_DE=[
 		"name": "Morphtronic Cord",
 		"page": {
 			"de": "Morphtronisches Kabel",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein „Morphtronisch“-Monster mit dieser Karte aus. Jedes Mal, wenn die Kampfposition des ausgerüsteten Monsters geändert wird, zerstöre 1 Zauber- oder Fallenkarte auf dem Spielfeld.",
 			"rDe": "<ul><li>Der Effekt von „Morphtronisches Kabel“ wählt 1 Zauber- oder Fallenkarte als Ziel.</li><li>Der Effekt von „Morphtronisches Kabel“ ist zwingend. Ist es die einzige Zauber- oder Fallenkarte auf dem Spielfeld, wenn die Kampfposition des ausgerüsteten „Morphtronisch“-Monsters geändert wird, muss es sich mit seinem Effekt selbst als Ziel wählen.</li><li>Ist „Morphtronisches Kabel“ an ein „Morphtronisch“-Monster der Stufe 4 oder höher angelegt, während „Stufenbeschränkung - Gebiet B“ aktiv ist, wird das ausgerüstete „Morphtronisch“-Monster sofort zurück in Verteidigungsposition geändert, wenn seine Kampfposition in Angriffsposition geändert wird. In diesem Fall wird der Trigger-Effekt von „Morphtronisches Kabel“ nur einmal aktiviert.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -22980,7 +22980,7 @@ window.EDCARDS_DE=[
 		"name": "Morphtronic Engine",
 		"page": {
 			"de": "Morphtronisches Triebwerk",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein „Morphtronisch“-Monster der Stufe 3 mit dieser Karte aus. Seine ATK werden zum Doppelten seiner Grund-ATK. Während deiner zweiten Standby Phase nach der Aktivierung dieser Karte, zerstöre diese Karte und du erhältst Schaden in Höhe der Grund-ATK des ausgerüsteten Monsters.",
 			"rDe": "<ul><li>Der Effekt von „Morphtronisches Triebwerk“ macht die aktuelle ATK des ausgerüsteten Monsters gleich dem Doppelten seiner ursprünglichen ATK. Der neue ATK-Wert gilt nicht als ursprüngliche ATK des Monsters.</li><li>Ändert sich die Stufe des ausgerüsteten „Morphtronisch“-Monsters auf einen anderen Wert als 3, wird „Morphtronisches Triebwerk“ zerstört.</li><li>Wird deine zweite Standby Phase nach der Aktivierung von „Morphtronisches Triebwerk“ übersprungen oder kann „Morphtronisches Triebwerk“ nicht zerstört werden (wegen „Magischer Reflektor“ usw.), wird „Morphtronisches Triebwerk“ nicht zerstört und bleibt an das „Morphtronisch“-Monster angelegt. Die ursprüngliche ATK des Monsters bleibt verdoppelt.</li><li>Der Effekt, der das ausgerüstete „Morphtronisch“-Monster während deiner zweiten Standby Phase nach der Aktivierung von „Morphtronisches Triebwerk“ zerstört, beginnt eine Kette.</li><li>Ist ein „Morphtronisch“-Monster mit 2 oder mehr Exemplaren von „Morphtronisches Triebwerk“ ausgerüstet, sind die zusätzlichen Exemplare überflüssig, da nur die ursprüngliche ATK des Monsters verdoppelt wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -23074,7 +23074,7 @@ window.EDCARDS_DE=[
 		"name": "Morphtronic Repair Unit",
 		"page": {
 			"de": "Morphtronische Reparatureinheit",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Lege 1 „Morphtronisch“-Monster von deiner Hand auf den Friedhof und wähle 1 „Morphtronisch“-Monster in deinem Friedhof. Beschwöre das gewählte Monster als Spezialbeschwörung und rüste es mit dieser Karte aus. Das ausgerüstete Monster kann seine Kampfposition nicht ändern. Wenn diese Karte vom Spielfeld entfernt wird, zerstöre das ausgerüstete Monster.",
 			"rDe": "<ul><li>Ein „Morphtronisch“-Monster auf den Friedhof zu legen sind Kosten für die Aktivierung von „Morphtronische Reparatureinheit“. Der Effekt wählt 1 „Morphtronisch“-Monster in deinem Friedhof als Ziel.</li><li>Es muss sich ein „Morphtronisch“-Monster in deinem Friedhof befinden, um „Morphtronische Reparatureinheit“ zu aktivieren. Solange jedoch ein gültiges Ziel in deinem Friedhof ist, kannst du ein „Morphtronisch“-Monster aus deiner Hand auf den Friedhof legen und dann das gerade gelegte Monster als Ziel wählen. Befinden sich keine „Morphtronisch“-Monster in deinem Friedhof, kannst du dies nicht tun.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -23085,7 +23085,7 @@ window.EDCARDS_DE=[
 		"name": "Morphtronic Rusty Engine",
 		"page": {
 			"de": "Morphtronische Rostmaschine",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein „Morphtronisch“-Monster mit dieser Karte aus. Falls das ausgerüstete Monster zerstört wird, füge jedem Spieler Schaden in Höhe seiner Grund-ATK zu.",
 			"rDe": "<ul><li>Dieser Effekt beginnt eine Kette, wenn das ausgerüstete Monster zerstört und „Morphtronische Rostmaschine“ auf den Friedhof gelegt (oder wegen „Makrokosmos“ usw. aus dem Spiel entfernt) wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -23464,7 +23464,7 @@ window.EDCARDS_DE=[
 		"name": "Mystical Moon",
 		"page": {
 			"de": "Mystischer Mond",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Monster vom Typ Ungeheuer-Krieger mit dieser Karte aus. Es erhält 300 ATK und DEF.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -23647,7 +23647,7 @@ window.EDCARDS_DE=[
 		"name": "Necklace of Command",
 		"page": {
 			"de": "Gebieterische Halskette",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Wenn ein Monster auf deiner Spielfeldseite, das mit dieser Karte ausgerüstet wird, als Ergebnis eines Kampfes zerstört und diese Karte auf den Friedhof gelegt wird, wähle und aktiviere 1 der folgenden Effekte:\n●Ziehe 1 Karte von deinem Deck.\n●Wirf 1 zufällige Karte aus der Hand deines Gegners auf den Friedhof ab.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -23965,7 +23965,7 @@ window.EDCARDS_DE=[
 		"name": "Neos Force",
 		"page": {
 			"de": "Neos Macht",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur „Elementar-HELD Neos“ mit dieser Karte aus. Er erhält 800 ATK. Wenn er ein Monster durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner Schaden in Höhe der Grund-ATK des zerstörten Monsters im Friedhof zu. Während der End Phase: Mische diese Karte ins Deck.",
 			"rDe": "<ul><li>Der schadenzufügende Effekt dieser Karte beginnt eine Kette.</li><li>Der durch diesen Effekt zugefügte Schaden entspricht der ATK des zerstörten Monsters im Friedhof.</li><li>Der Effekt dieser Karte, sich selbst ins Deck zurückzulegen, wird während der End Phase aktiviert und beginnt eine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -24192,7 +24192,7 @@ window.EDCARDS_DE=[
 		"name": "Nitro Unit",
 		"page": {
 			"de": "Nitroeinheit",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Du kannst nur ein Monster auf der Spielfeldseite deines Gegners mit dieser Karte ausrüsten. Wenn ein Monster das ausgerüstete Monster als Ergebnis eines Kampfes zerstört und es auf den Friedhof legt, füge den Life Points deines Gegners Schaden in Höhe der ATK des ausgerüsteten Monsters zu.",
 			"rDe": "<ul><li>Legst du „Nitroeinheit“ an ein Monster auf der Spielfeldseite deines Gegners an und übernimmst dann die Kontrolle über dieses Monster, wird „Nitroeinheit“ zerstört, da das Monster nicht mehr auf der Spielfeldseite deines Gegners ist.</li><li>Kontrolliert dein Gegner dein Monster und wählst du es mit „Nitroeinheit“ als Ziel, aber dein Gegner kettet „Gehirnwäsche aufheben“ an, wird „Nitroeinheit“ zerstört, da ihr Ziel bei der Abhandlung von „Nitroeinheit“ nicht mehr auf der Spielfeldseite deines Gegners ist.</li><li>Wird das mit „Nitroeinheit“ ausgerüstete Monster als Folge eines Kampfes zerstört und auf den Friedhof gelegt, kann an den Effekt von „Nitroeinheit“ angekettet werden.</li><li>Der durch „Nitroeinheit“ zugefügte Schaden richtet sich nach der ursprünglichen ATK des ausgerüsteten Monsters (im Friedhof).</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -24641,7 +24641,7 @@ window.EDCARDS_DE=[
 		"name": "Omega Goggles",
 		"page": {
 			"de": "Omegabrille",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Monster, das du kontrollierst, mit dieser Karte aus. Einmal pro Spielzug kannst du dir 1 zufällige Karte in der Hand deines Gegners ansehen. Das ausgerüstete Monster kann in dem Spielzug, in dem du diesen Effekt aktivierst, nicht angreifen.",
 			"rDe": "<ul><li>Der Effekt, 1 zufällige Karte in der Hand deines Gegners anzusehen, ist ein Zündeffekt.</li><li>Wird „Omegabrille“ nach dem Einsatz ihres Effekts vom Monster gelöst, kann das Monster in diesem Spielzug angreifen.</li><li>Ist „Omegabrille“ an ein Monster angelegt, das von den Effekten von Zauberkarten nicht betroffen ist, kann das ausgerüstete Monster nach dem Einsatz des Zündeffekts von „Omegabrille“ trotzdem angreifen.</li><li>Wechselt die Kontrolle über das ausgerüstete Monster zu deinem Gegner, bleibt „Omegabrille“ an das Monster angelegt.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -24715,7 +24715,7 @@ window.EDCARDS_DE=[
 		"name": "Opti-Camouflage Armor",
 		"page": {
 			"de": "Rüstung der Optischen Tarnung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Nur Monster der Stufe 1 können mit dieser Karte ausgerüstet werden. Ein Monster, das mit dieser Karte ausgerüstet wird, kann die Life Points deines Gegners direkt angreifen.",
 			"rDe": "<ul><li>Hast du mit deinem mit „Rüstung der Optischen Tarnung“ ausgerüsteten Monster einen direkten Angriff deklariert und wird „Rüstung der Optischen Tarnung“ dann während des Angriffs zerstört, kannst du nicht mehr direkt angreifen und es kommt zu einer Wiederholung.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -24754,7 +24754,7 @@ window.EDCARDS_DE=[
 		"name": "Orb of Yasaka",
 		"page": {
 			"de": "Kugel von Yasaka",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Spirit-Monster mit dieser Karte aus. Wenn es ein Monster deines Gegners durch Kampf zerstört und auf den Friedhof legt, erhältst du Life Points in Höhe der Grund-ATK des Monsters. Wenn das ausgerüstete Monster, das du kontrollierst, auf die Hand zurückgegeben und diese Karte auf den Friedhof gelegt wird, gib diese Karte auf deine Hand zurück.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -25055,7 +25055,7 @@ window.EDCARDS_DE=[
 		"name": "Paralyzing Potion",
 		"page": {
 			"de": "Lähmender Trank",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein Monster, das nicht vom Typ Maschine ist und mit dieser Karte ausgerüstet wird, kann nicht angreifen.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -25244,7 +25244,7 @@ window.EDCARDS_DE=[
 		"name": "Phalanx Pike",
 		"page": {
 			"de": "Phalanxspitze",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 900 ATK für jede Karte in beiden Friedhöfen, die denselben Namen wie das Monster hat.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -25792,7 +25792,7 @@ window.EDCARDS_DE=[
 		"name": "Power of Kaishin",
 		"page": {
 			"de": "Macht von Kaishin",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Aqua-Monster mit dieser Karte aus. Es erhält 300 ATK/DEF.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -25861,7 +25861,7 @@ window.EDCARDS_DE=[
 		"name": "Premature Burial",
 		"page": {
 			"de": "Voreiliges Begräbnis",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Aktiviere diese Karte, indem du 800 LP zahlst, und wähle dann 1 Monster in deinem Friedhof; beschwöre das gewählte Ziel als Spezialbeschwörung in die Angriffsposition und rüste es mit dieser Karte aus. Wenn diese Karte zerstört wird, zerstöre das ausgerüstete Monster.",
 			"rDe": "<ul><li>Du kannst „Schneider der Wankelmütigen“ nicht mit „Voreiliges Begräbnis“ als Ziel aktivieren.</li><li>Du kannst „Elfenhandspiegel“ nicht aktivieren, um deinen Gegner ein anderes Monster wählen zu lassen, wenn er „Voreiliges Begräbnis“ aktiviert.</li><li>Aktivierst du diese Karte und kettet dein Gegner „Kaiserlicher Befehl“ an, wird der Effekt von „Voreiliges Begräbnis“ annulliert und die Spezialbeschwörung findet nie statt, aber du zahlst trotzdem 800 Life Points. Wird „Kaiserlicher Befehl“ aktiviert, nachdem „Voreiliges Begräbnis“ bereits auf dem Spielfeld ist, wird das ausgerüstete Monster NICHT zerstört und „Voreiliges Begräbnis“ bleibt bedeutungslos auf dem Spielfeld. Wird „Voreiliges Begräbnis“ dann zerstört, während „Kaiserlicher Befehl“ noch aktiv ist, bleibt das Monster auf dem Spielfeld; wird aber das Monster zerstört, wird auch „Voreiliges Begräbnis“ zerstört, da es weiterhin an dieses Monster ausgerüstet ist.</li><li>Wird das ausgerüstete Monster verdeckt gedreht, wird „Voreiliges Begräbnis“ zerstört, das Monster aber nicht.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -25904,7 +25904,7 @@ window.EDCARDS_DE=[
 		"name": "Prevention Star",
 		"page": {
 			"de": "Verhinderungsstern",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Monster, das du kontrollierst, mit dieser Karte aus, falls es in diesem Spielzug aus der offenen Angriffsposition in die offene Verteidigungsposition geändert wurde. Wähle 1 Monster, das dein Gegner kontrolliert. Das Monster kann weder angreifen noch seine Kampfposition ändern. Wenn das ausgerüstete Monster zerstört und diese Karte auf den Friedhof gelegt wird, entferne das gewählte Monster aus dem Spiel.",
 			"rDe": "<ul><li>„Verhinderungsstern“ wählt das ausgerüstete Monster und das gewählte Monster des Gegners als Ziel.</li><li>Hat der Gegner keine Monster, die gewählt werden können, kann „Verhinderungsstern“ nicht aktiviert werden.</li><li>„Verhinderungsstern“ kann an jedes Monster ausgerüstet werden, das in diesem Spielzug von offener Angriffsposition in offene Verteidigungsposition gewechselt hat, auch wenn das Monster derzeit in Angriffsposition ist (weil seine Kampfposition erneut gewechselt wurde).</li><li>Werden „Verhinderungsstern“ und das damit ausgerüstete Monster gleichzeitig zerstört, wird der Effekt von „Verhinderungsstern“ nicht aktiviert.</li><li>Der Effekt von „Verhinderungsstern“ beginnt eine Kette (wenn „Verhinderungsstern“ auf den Friedhof gelegt wird).</li><li>Beschwörst du „Gilford die Legende“, während „Stufenbeschränkung - Gebiet B“ aktiv ist, kannst du „Gilford die Legende“ mit „Verhinderungsstern“ ausrüsten, aber „Verhinderungsstern“ wählt kein Monster des Gegners als Ziel und sein Effekt wird nicht aktiviert, wenn es auf den Friedhof gelegt wird.</li><li>Du kannst „Verhinderungsstern“ mit einer Karte wie „Schneider der Wankelmütigen“ verschieben, aber das von „Verhinderungsstern“ als Ziel gewählte Monster des Gegners bleibt Ziel; du wählst kein neues Monster.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -26249,7 +26249,7 @@ window.EDCARDS_DE=[
 		"name": "Psychic Sword",
 		"page": {
 			"de": "Psi-Schwert",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Monster vom Typ Psi mit dieser Karte aus. Solange deine LP niedriger sind als die deines Gegners, erhält das ausgerüstete Monster ATK in Höhe des Unterschieds (max. 2000).",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -26757,7 +26757,7 @@ window.EDCARDS_DE=[
 		"name": "Rainbow Veil",
 		"page": {
 			"de": "Regenbogenschleier",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Falls das ausgerüstete Monster gegen ein gegnerisches Monster kämpft, solange dieses Monster auf dem Spielfeld liegt, werden seine Effekte nur während der Battle Phase annulliert.",
 			"rDe": "<ul><li>Der Effekt von „Regenbogenschleier“ wird ab der Angriffsdeklaration angewendet. Er beginnt keine Kette. Er wählt das Monster des Gegners nicht als Ziel.</li><li>Effekte, die im Friedhof oder im Bereich der entfernten Karten aktiviert werden, werden nicht durch „Regenbogenschleier“ annulliert.</li><li>Wird ein von „Regenbogenschleier“ betroffenes Monster im Kampf nicht zerstört, bleiben seine Effekte für den Rest der Battle Phase annulliert.</li><li>Wird „Regenbogenschleier“ vom Spielfeld entfernt oder annulliert, sind die Effekte des Monsters, gegen das du gekämpft hast, nicht mehr annulliert.</li><li>Greift ein mit „Regenbogenschleier“ ausgerüstetes Monster ein verdecktes Monster an, werden dessen Effekte annulliert, wenn es im Damage Step offen gedreht wird.</li><li>Wird ein von „Regenbogenschleier“ betroffenes Monster nach dem Kampf verdeckt gedreht, sind seine Effekte nicht mehr annulliert.</li><li>Solange „Regenbogenschleier“ an ein Monster ausgerüstet ist, das von den Effekten von Zauberkarten nicht betroffen ist, wird der Effekt von „Regenbogenschleier“ trotzdem angewendet.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -26768,7 +26768,7 @@ window.EDCARDS_DE=[
 		"name": "Raise Body Heat",
 		"page": {
 			"de": "Körpertemperatur erhöhen",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Dinosaurier-Monster mit dieser Karte aus. Es erhält 300 ATK/DEF.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -26856,7 +26856,7 @@ window.EDCARDS_DE=[
 		"name": "Raregold Armor",
 		"page": {
 			"de": "Rüstung aus seltenem Gold",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Solange du das Monster, das mit dieser Karte ausgerüstet ist, kontrollierst, kann dein Gegner kein anderes Monster außer dem mit dieser Karte ausgerüsteten angreifen.",
 			"rDe": "<ul><li>„Rüstung aus seltenem Gold“ &amp; „Silbermetallrüstung“ wenden ihre Effekte nur an, wenn derselbe Spieler die Ausrüstungszauberkarte und das damit ausgerüstete Monster kontrolliert; du kannst diese Karten an ein Monster deines Gegners ausrüsten, aber der Effekt ist dann nicht aktiv.</li><li>Hast du 2 mit „Rüstung aus seltenem Gold“ ausgerüstete Monster, kann dein Gegner nicht angreifen.</li><li>Hast du ein mit „Rüstung aus seltenem Gold“ ausgerüstetes Monster vom Typ Krieger und „Plündernder Hauptmann“, kann dein Gegner nicht angreifen.</li><li>Hast du eine mit „Rüstung aus seltenem Gold“ ausgerüstete Amazone und „Amazonische Tigerdame“, kann dein Gegner nicht angreifen.</li><li>„Ring des Magnetismus“ „sticht“ „Rüstung aus seltenem Gold“, „Amazonische Tigerdame“ und „Plündernder Hauptmann“. Hast du also ein mit „Ring des Magnetismus“ ausgerüstetes Monster und ein mit „Rüstung aus seltenem Gold“ ausgerüstetes Monster, ist das mit „Ring des Magnetismus“ ausgerüstete Monster das Ziel von Angriffen.</li><li>Kontrollierst du „Patrizier der Dunkelheit“ und hast ein mit „Rüstung aus seltenem Gold“ ausgerüstetes Monster, kannst du Angriffe nur auf das mit „Rüstung aus seltenem Gold“ ausgerüstete Monster umleiten, da es das einzige zulässige Ziel ist.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -26903,7 +26903,7 @@ window.EDCARDS_DE=[
 		"name": "Re-Fusion",
 		"page": {
 			"de": "Re-Fusionierung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Aktiviere diese Karte, indem du 800 LP zahlst, und wähle dann 1 Fusionsmonster in deinem Friedhof; beschwöre es als Spezialbeschwörung und rüste es mit dieser Karte aus. Wenn diese Karte zerstört wird, verbanne das ausgerüstete Monster.",
 			"rDe": "<ul><li>Du kannst „Re-Fusionierung“ nicht einsetzen, um ein Fusionsmonster als Spezialbeschwörung zu beschwören, das mit „Magieforscher“ beschworen oder anderweitig nicht ordnungsgemäß als Fusionsbeschwörung beschworen wurde.</li><li>An den ersten Teil des Effekts dieser Karte kann angekettet werden. Der letzte Teil (der das Monster zerstört) beginnt jedoch keine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -27718,7 +27718,7 @@ window.EDCARDS_DE=[
 		"name": "Ribbon of Rebirth",
 		"page": {
 			"de": "Band der Wiedergeburt",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Während der End Phase, falls das ausgerüstete Monster in diesem Spielzug durch Kampf zerstört und auf den Friedhof gelegt wurde: Beschwöre es als Spezialbeschwörung vom Friedhof auf deine Spielfeldseite.",
 			"rDe": "<ul><li>Rüstest du ein Monster deines Gegners mit „Band der Wiedergeburt“ aus und zerstörst das Monster im Kampf, beschwörst du es während der End Phase auf deine Spielfeldseite als Spezialbeschwörung.</li><li>Ist „Band der Wiedergeburt“ während der End Phase nicht im Friedhof oder im Bereich der entfernten Karten, wird sein Effekt nicht aktiviert.</li><li>„Band der Wiedergeburt“ wählt das Monster, das es als Spezialbeschwörung beschwört, nicht als Ziel.</li><li>Wird das mit „Band der Wiedergeburt“ ausgerüstete Monster aus dem Spiel entfernt, wird es nicht als Spezialbeschwörung beschworen. Selbst wenn das Monster im selben Spielzug in den Friedhof zurückgelegt wird, wird es nicht als Spezialbeschwörung beschworen.</li><li>Hast du während der End Phase keine freien Monsterkartenzonen, wird der Effekt deines „Band der Wiedergeburt“ trotzdem aktiviert, verpufft aber bei der Abhandlung.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -27776,7 +27776,7 @@ window.EDCARDS_DE=[
 		"name": "Ring of Magnetism",
 		"page": {
 			"de": "Ring des Magnetismus",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Du kannst nur ein Monster auf deiner Seite des Spielfeldes mit dieser Karte ausrüsten. Diese Karte verringert die ATK und DEF des Monsters um 500 Punkte. Dein Gegner kann nur das Monster angreifen, das mit dieser Karte ausgerüstet ist.",
 			"rDe": "<ul><li>Befindet sich auf der Spielfeldseite des Gegners ein mit „Ring des Magnetismus“ ausgerüstetes Monster, müssen deine Monster, wenn sie angreifen, das ausgerüstete Monster angreifen. Selbst Toon-Monster, „Weißes Kaninchen Inaba“ und Monster wie „Jinzo #7“ und „Doppelgängerin der Königin“, die normalerweise direkt angreifen können, müssen das ausgerüstete Monster angreifen.</li><li>Hast du zwei oder mehr Monster auf deiner Spielfeldseite, die mit deinen „Ring des Magnetismus“-Karten ausgerüstet sind, wählst du, welches Monster angegriffen wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -27923,7 +27923,7 @@ window.EDCARDS_DE=[
 		"name": "Ritual Weapon",
 		"page": {
 			"de": "Ritualwaffe",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Ritualmonster der Stufe 6 oder niedriger mit dieser Karte aus. Es erhält 1500 ATK/DEF.",
 			"rDe": "<ul><li>Die aktuelle Stufe des ausgerüsteten Monsters muss 6 oder weniger betragen, nicht die ursprüngliche Stufe.</li><li>Wird die Stufe des ausgerüsteten Ritualmonsters auf 7 oder mehr erhöht, wird „Ritualwaffe“ zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -28081,7 +28081,7 @@ window.EDCARDS_DE=[
 		"name": "Rocket Pilder",
 		"page": {
 			"de": "Raketenpilder",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Solange das ausgerüstete Monster angreift, kann es nicht durch Kampf zerstört werden. Am Ende des Damage Steps, falls das ausgerüstete Monster angegriffen hat: Das Angriffsziel verliert bis zur End Phase ATK in Höhe der ATK des ausgerüsteten Monsters.",
 			"rDe": "<ul><li>Dieser Effekt wird am Ende des Damage Steps aktiviert und beginnt eine Kette. Werden die ATK eines Monsters durch „Raketenpilder“ verringert und ist es dann von „Schrumpfen“ betroffen, werden die ATK des Monsters zur Hälfte der ursprünglichen ATK.</li><li>Wird „Raketenpilder“ annulliert, nachdem er die ATK eines Monsters verringert hat, kehren die ATK dieses Monsters nicht zum Normalwert zurück.</li><li>Wird „Raketenpilder“ zerstört, nachdem er die ATK eines Monsters verringert hat, kehren die ATK dieses Monsters nicht zum Normalwert zurück.</li><li>Selbst wenn das ausgerüstete Monster sein Angriffsziel zerstört, beginnt der Effekt von „Raketenpilder“ eine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -28119,7 +28119,7 @@ window.EDCARDS_DE=[
 		"name": "Rod of Silence - Kay'est",
 		"page": {
 			"de": "Kay'est, Zepter der Stille",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 500 DEF. Annulliere andere Zaubereffekte, die das ausgerüstete Monster als Ziel wählen, und falls du dies tust, zerstöre die Zauberkarte.",
 			"rDe": "<ul><li>Rüstest du „Kay'est, Zepter der Stille“ an ein Monster aus, das mit anderen Ausrüstungszauberkarten ausgerüstet ist, werden diese Karten zerstört.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -28130,7 +28130,7 @@ window.EDCARDS_DE=[
 		"name": "Rod of the Mind's Eye",
 		"page": {
 			"de": "Zepter des Inneren Auges",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Wenn ein Monster, das mit dieser Karte ausgerüstet ist, deinem Gegner Kampfschaden zufügt, wird dieser Schaden zu 1000 Punkten.",
 			"rDe": "<ul><li>Der durch „Zepter des Inneren Auges“ verursachte Schaden ist Kampfschaden und kann daher mit „Waboku“ oder „Kuriboh“ auf null reduziert werden.</li><li>Rüstest du „Zepter des Inneren Auges“ an „Susa, der Soldat“ oder „Springer der Schatten, Erzunterweltler“ aus, beträgt der Kampfschaden 1000 Punkte.</li><li>Ist „Grabwächters Vasall“ mit „Zepter des Inneren Auges“ ausgerüstet, wird der Effekt nicht aktiviert, da der durch „Grabwächters Vasall“ verursachte Schaden Effektschaden ist.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -28578,7 +28578,7 @@ window.EDCARDS_DE=[
 		"name": "Salamandra",
 		"page": {
 			"de": "Salamandra",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein FEUER Monster mit dieser Karte aus. Es erhält 700 ATK.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -28860,7 +28860,7 @@ window.EDCARDS_DE=[
 		"name": "Scroll of Bewitchment",
 		"page": {
 			"de": "Zauberschriftrolle",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Wähle 1 Eigenschaft. Ändere die Eigenschaft des Monsters, das mit dieser Karte ausgerüstet wird, in die gewählte Eigenschaft.",
 			"rDe": "<ul><li>Wechselst du das Ziel dieser Karte mit „Gesammelte Kraft“ oder „Schneider der Wankelmütigen“, wählst du keine neue Eigenschaft.</li><li>Das neu ausgerüstete Monster erhält die Eigenschaft, die bei der Aktivierung von „Zauberschriftrolle“ ursprünglich gewählt wurde, auch wenn sie der ursprünglichen Eigenschaft des Monsters entspricht.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -29466,7 +29466,7 @@ window.EDCARDS_DE=[
 		"name": "Shine Palace",
 		"page": {
 			"de": "Glanzpalast",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein LICHT Monster mit dieser Karte aus. Es erhält 700 ATK.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -29534,7 +29534,7 @@ window.EDCARDS_DE=[
 		"name": "Shooting Star Bow - Ceal",
 		"page": {
 			"de": "Ceal, Sternschnuppenbogen",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster verliert 1000 ATK, aber es kann deinen Gegner direkt angreifen.",
 			"rDe": "<ul><li>„Ceal, Sternschnuppenbogen“ verringert die aktuellen ATK. Ist also „Injektionsfee Lily“ mit „Ceal, Sternschnuppenbogen“ ausgerüstet und aktiviert ihren Effekt, betragen ihre ATK 2400 ((400 - 1000) + 3000 = 2400).</li><li>Deklariert ein mit „Ceal, Sternschnuppenbogen“ ausgerüstetes Monster einen direkten Angriff und wird „Ceal, Sternschnuppenbogen“ während des Battle Steps mit „Mystischer Raum-Taifun“ oder „Schneider der Wankelmütigen“ vom Monster entfernt, kann das Monster nicht mehr direkt angreifen und es findet eine Wiederholung statt.</li><li>„Drachentyrann“ muss ein Monster angreifen, um seinen zweiten Angriff zu erhalten; ist er also mit „Ceal, Sternschnuppenbogen“ ausgerüstet und greift direkt an, kann er keinen zweiten Angriff erhalten. Ein mit „Ceal, Sternschnuppenbogen“ ausgerüsteter „Drachentyrann“ kann aber ein Monster angreifen und dann direkt angreifen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -29716,7 +29716,7 @@ window.EDCARDS_DE=[
 		"name": "Silver Bow and Arrow",
 		"page": {
 			"de": "Silberpfeil & Bogen",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein Monster vom Typ Fee, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -29733,7 +29733,7 @@ window.EDCARDS_DE=[
 		"name": "Silver Wing",
 		"page": {
 			"de": "Silberflügel",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Synchromonster vom Typ Drache der Stufe 8 oder höher mit dieser Karte aus. Zweimal pro Spielzug kann es nicht durch Kampf zerstört werden. Falls es durch einen Karteneffekt zerstört würde, kannst du stattdessen diese Karte zerstören.",
 			"rDe": "<ul><li>Ist ein mit „Silberflügel“ ausgerüstetes Monster mit „Sprengkugel“ ausgerüstet und würde während der Standby Phase zerstört, werden sowohl „Sprengkugel“ als auch „Silberflügel“ zerstört, das Monster aber nicht, und es wird kein Schaden zugefügt.</li><li>Würden „Silberflügel“ und das damit ausgerüstete Monster gleichzeitig durch einen Karteneffekt zerstört, kannst du den Effekt von „Silberflügel“ nicht einsetzen.</li><li>Mehrere Exemplare von „Silberflügel“ sind nicht kumulativ.</li><li>Zwei an ein einzelnes Monster ausgerüstete Exemplare von „Silberflügel“ schützen das Monster zweimal pro Spielzug vor der Zerstörung durch Kampf, nicht viermal.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -30204,7 +30204,7 @@ window.EDCARDS_DE=[
 		"name": "Smoke Grenade of the Thief",
 		"page": {
 			"de": "Rauchgranate des Diebs",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Wenn diese Karte durch einen Karteneffekt zerstört wird, solange sie ein Monster ausrüstet: Sieh dir die Hand deines Gegners an und wirf 1 Karte von seiner Hand ab.",
 			"rDe": "<ul><li>Diese Karte muss direkt zerstört werden, damit ihr Effekt aktiviert wird, etwa durch die Effekte von „Mystischer Raum-Taifun“, „Schwerer Sturm“ oder „Gerfried, Eisenritter“. Ihr Effekt wird NICHT aktiviert, wenn das damit ausgerüstete Monster zerstört, als Tribut angeboten, verdeckt gedreht oder vom Spielfeld entfernt wird.</li><li>Kettet dein Gegner „Magische Störung“, „Magischer Abfluss“ usw. an, um diese Karte zu annullieren und zu zerstören, wird ihr Effekt nicht aktiviert.</li><li>Kettet der Gegner „Staubtornado“ oder „Mystischer Raum-Taifun“ an die Aktivierung von „Rauchgranate des Diebs“ an, wird sie zerstört und ihr Effekt wird NICHT aktiviert. Das liegt daran, dass sie eine Ausrüstungszauberkarte ist und bei ihrer Abhandlung auf dem Spielfeld sein muss, damit ihr Effekt aktiviert wird.</li><li>Ist „Kaiserlicher Befehl“ auf dem Spielfeld aktiv, wird der Effekt von „Rauchgranate des Diebs“ nicht aktiviert, auch wenn sie durch einen Karteneffekt zerstört wird.</li></ul>",
 			"npDe": "① Falls diese Ausrüstungskarte durch einen Effekt zerstört wird: Sieh dir die Hand deines Gegners an und wirf 1 Karte davon ab.",
@@ -30253,7 +30253,7 @@ window.EDCARDS_DE=[
 		"name": "Snatch Steal",
 		"page": {
 			"de": "Schnappstahl",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Monster, das dein Gegner kontrolliert, mit dieser Karte aus. Übernimm die Kontrolle über das ausgerüstete Monster. Während jeder Standby Phase deines Gegners: Er erhält 1000 Life Points.",
 			"rDe": "<ul><li>Du kannst kein verdecktes Monster deines Gegners wählen.</li><li>Rüstest du ein Monster deines Gegners mit „Schnappstahl“ aus und rüstet dein Gegner später dasselbe Monster mit „Schnappstahl“ aus, übernimmt dein Gegner die Kontrolle über das Monster.</li><li>Kontrollierst du das Monster deines Gegners mit „Schnappstahl“ und übernimmt dein Gegner mit „Gehirnkontrolle“ die Kontrolle darüber, wird das Monster während der End Phase an dich zurückgegeben.</li><li>Kontrollierst du das Monster deines Gegners mit „Schnappstahl“ und übernimmt dein Gegner mit „Gehirnkontrolle“ die Kontrolle darüber, behält dein Gegner das Monster, wenn „Schnappstahl“ vom Spielfeld entfernt wird. Es kehrt während der End Phase nicht zu dir zurück.</li><li>Kontrollierst du das Monster deines Gegners mit „Schnappstahl“ und gibt „Riesen-Trunade“ „Schnappstahl“ auf die Hand seines Besitzers zurück, wird das ausgerüstete Monster an seinen Besitzer zurückgegeben.</li><li>Kontrollierst du das Monster deines Gegners mit „Schnappstahl“ und wird es verdeckt gedreht, während du es kontrollierst, bleibt das Monster unter deiner Kontrolle und kehrt nicht zu deinem Gegner zurück, auch wenn es offen gedreht wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -30640,7 +30640,7 @@ window.EDCARDS_DE=[
 		"name": "Spark Blaster",
 		"page": {
 			"de": "Spark Pistole",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur „Elementar-HELD Sparkman“ mit dieser Karte aus. Während deiner Main Phase: Du kannst 1 offenes Monster wählen; ändere die Kampfposition des gewählten Ziels. Nachdem du diesen Effekt 3 Mal benutzt hast, zerstöre diese Karte.",
 			"rDe": "<ul><li>„Spark Pistole“ wählt ein Ziel.</li><li>Du kannst den Effekt von „Spark Pistole“ in derselben Main Phase mehrmals aktivieren. Du kannst den Effekt von „Spark Pistole“ in demselben Spielzug aktivieren, in dem du sie von deiner Hand gespielt hast.</li><li>Du kannst an „Spark Pistole“ anketten, wenn ihr Effekt eingesetzt wird. Nachdem ihr Effekt 3-mal eingesetzt wurde, kannst du nicht an die Zerstörung von „Spark Pistole“ anketten.</li><li>Ist „Schweigsamer Schwertkämpfer LV7“ auf dem Spielfeld, wenn der Effekt von „Spark Pistole“ zum dritten Mal eingesetzt wird, wird „Spark Pistole“ trotzdem normal zerstört.</li><li>Kettest du an den Effekt von „Spark Pistole“ „Notvorräte“ an und legst „Spark Pistole“ auf deinen Friedhof, verpufft ihr Effekt, da „Spark Pistole“ nicht mehr auf dem Spielfeld ist.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -31001,7 +31001,7 @@ window.EDCARDS_DE=[
 		"name": "Spirit Burner",
 		"page": {
 			"de": "Geisterbrenner",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Einmal pro Spielzug kannst du die Kampfposition des ausgerüsteten Monsters in die Verteidigungsposition ändern. Wenn das ausgerüstete Monster vom Spielfeld auf die Hand zurückgebracht und diese Karte auf den Friedhof gelegt wird, füge deinem Gegner 600 Schaden zu. Falls diese Karte im Friedhof liegt, kannst du sie während deiner Draw Phase deiner Hand hinzufügen, anstatt ein normales Ziehen durchzuführen.",
 			"rDe": "<ul><li>Jeder Effekt dieser Karte beginnt eine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -31482,7 +31482,7 @@ window.EDCARDS_DE=[
 		"name": "Steel Shell",
 		"page": {
 			"de": "Stahlhülle",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein WASSER Monster, das mit dieser Karte ausgerüstet wird, erhöht seine ATK um 400 Punkte und verringert seine DEF um 200 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -31491,7 +31491,7 @@ window.EDCARDS_DE=[
 		"name": "Stim-Pack",
 		"page": {
 			"de": "Stim-Pack",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 700 ATK. Während jeder deiner Standby Phasen verliert das ausgerüstete Monster 200 ATK.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -32253,7 +32253,7 @@ window.EDCARDS_DE=[
 		"name": "Sword of Dark Destruction",
 		"page": {
 			"de": "Schwert der dunklen Zerstörung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein FINSTERNIS Monster mit dieser Karte aus. Es erhält 400 ATK und verliert 200 DEF.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -32262,7 +32262,7 @@ window.EDCARDS_DE=[
 		"name": "Sword of Dark Rites",
 		"page": {
 			"de": "Schwert der finsteren Riten",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein FINSTERNIS Monster mit dieser Karte aus. Es erhält 400 ATK. Wenn das ausgerüstete Monster als Tribut angeboten und diese Karte auf den Friedhof gelegt wird, gib diese Karte auf deine Hand zurück.",
 			"rDe": "<ul><li>Der Effekt dieser Karte, sich selbst auf die Hand zurückzugeben, startet eine Kette.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -32273,7 +32273,7 @@ window.EDCARDS_DE=[
 		"name": "Sword of Deep-Seated",
 		"page": {
 			"de": "Schwert der Tiefliegenden",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 500 ATK/DEF. Falls diese Karte auf den Friedhof gelegt wird: Lege sie auf dein Deck.",
 			"rDe": "<ul><li>Der zweite Effekt von „Schwert der Tiefliegenden“ ist ein Trigger-Effekt.</li><li>Wenn dein mit deinem „Schwert der Tiefliegenden“ ausgerüsteter „Sangan“ auf den Friedhof gelegt wird, bilden die Effekte von „Sangan“ und „Schwert der Tiefliegenden“ eine Kette. Du bestimmst ihre Reihenfolge in der Kette.</li><li>Wenn „Schwert der Tiefliegenden“ während der Abhandlung von „Gedankengang“ auf den Friedhof gelegt wird, startet sein Effekt eine neue Kette, nachdem du „Gedankengang“ fertig abgehandelt hast.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -32284,7 +32284,7 @@ window.EDCARDS_DE=[
 		"name": "Sword of Dragon's Soul",
 		"page": {
 			"de": "Drachenseelen-Schwert",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Krieger-Monster mit dieser Karte aus. Es erhält 700 ATK. Nach der Schadensberechnung, falls das ausgerüstete Monster gegen ein Drache-Monster gekämpft hat: Zerstöre das Monster am Ende der Battle Phase.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -32293,7 +32293,7 @@ window.EDCARDS_DE=[
 		"name": "Sword of Kusanagi",
 		"page": {
 			"de": "Schwert von Kusanagi",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Spirit-Monster mit dieser Karte aus. Während eines Kampfes, wenn es ein Monster in Verteidigungsposition angreift, dessen DEF niedriger sind als die ATK des ausgerüsteten Monsters, füge die Differenz deinem Gegner als Kampfschaden zu. Wenn das ausgerüstete Monster, das du kontrollierst, auf die Hand zurückgegeben und diese Karte auf den Friedhof gelegt wird, gib diese Karte auf deine Hand zurück.",
 			"rDe": "<ul><li>Der zweite Effekt von „Schwert von Kusanagi“ wird im Friedhof aktiviert.</li><li>Wenn du das Spiritmonster deines Gegners kontrollierst und es mit „Schwert von Kusanagi“ ausrüstest, wird der zweite Effekt aktiviert, wenn das Spiritmonster auf die Hand deines Gegners zurückgegeben und „Schwert von Kusanagi“ zerstört wird.</li><li>Wenn du das „Schwert von Kusanagi“ deines Gegners mit „Austausch“ auf deine Hand nimmst und es an ein Spiritmonster anrüstest, das du kontrollierst, wird der Effekt von „Schwert von Kusanagi“ nicht aktiviert, wenn das Spiritmonster auf die Hand seines Besitzers zurückgegeben und „Schwert von Kusanagi“ zerstört wird.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -32315,7 +32315,7 @@ window.EDCARDS_DE=[
 		"name": "Sword of the Soul-Eater",
 		"page": {
 			"de": "Schwert des Seelenfressers",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Du kannst nur ein Monster der Stufe 3 oder niedriger auf deiner Spielfeldseite mit dieser Karte ausrüsten. Wenn du diese Karte aktivierst, biete alle normalen Monster (ausgenommen Monsterspielmarken) auf deiner Spielfeldseite außer dem ausgerüsteten Monster als Tribut an. Erhöhe die ATK des ausgerüsteten Monster um 1000 Punkte für jedes normale Monster, das du als Tribut angeboten hast.",
 			"rDe": "<ul><li>Du kannst „Schwert des Seelenfressers“ auch aktivieren, wenn das Monster, das du damit ausrüstest, das einzige Monster auf dem Spielfeld ist.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -32361,7 +32361,7 @@ window.EDCARDS_DE=[
 		"name": "Symbol of Heritage",
 		"page": {
 			"de": "Erbschaftssymbol",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Du kannst diese Karte nur aktivieren, solange sich 3 Monsterkarten mit dem gleichen Namen in deinem Friedhof befinden. Wähle 1 dieser Monster, beschwöre es als Spezialbeschwörung auf deine Spielfeldseite und rüste es mit dieser Karte aus. Wenn diese Karte zerstört wird, zerstöre das ausgerüstete Monster.",
 			"rDe": "<ul><li>„Erbschaftssymbol“ wählt 1 Monster im Friedhof als Ziel. Wenn dein Gegner „Verschwinden“ daran kettet, um das gewählte Monster aus dem Spiel zu entfernen, wird der Effekt von „Erbschaftssymbol“ nicht abgehandelt. Kettet er „Verschwinden“ jedoch, um ein anderes Monster mit demselben Namen zu entfernen, wird das gewählte Monster trotzdem als Spezialbeschwörung beschworen, obwohl nun nur noch 2 davon im Friedhof liegen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -32372,7 +32372,7 @@ window.EDCARDS_DE=[
 		"name": "Symbols of Duty",
 		"page": {
 			"de": "Symbole der Pflicht",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Lege 1 Normales Monster, das du kontrollierst, auf den Friedhof und wähle dann 1 Monster im Friedhof eines beliebigen Spielers; beschwöre es als Spezialbeschwörung und falls du dies tust, rüste es mit dieser Karte aus. Wenn diese Karte das Spielfeld verlässt, zerstöre das ausgerüstete Monster.",
 			"rDe": "<ul><li>1 Normales Monster, das du kontrollierst, auf den Friedhof zu legen sind Kosten. Dies ist kein Tribut.<ul><li>Verdeckte Normale Monster und offene Zwillingsmonster (die ihre Effekte nicht erhalten haben) können ebenfalls als Kosten auf den Friedhof gelegt werden.</li><li>Spielmarkenmonster können nicht als Kosten auf den Friedhof gelegt werden.</li></ul></li><li>Diese Karte wählt 1 Monster im Friedhof als Ziel.<ul><li>Du kannst das als Kosten auf den Friedhof gelegte Monster als Spezialbeschwörung beschwören.</li></ul></li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -32401,7 +32401,7 @@ window.EDCARDS_DE=[
 		"name": "Synchro Boost",
 		"page": {
 			"de": "Synchro-Stärkung",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 500 ATK und seine Stufe wird um 1 erhöht.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -32581,7 +32581,7 @@ window.EDCARDS_DE=[
 		"name": "Telekinetic Charging Cell",
 		"page": {
 			"de": "Telekinetische Aufladungszelle",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur ein Monster vom Typ Psi mit dieser Karte aus. Du musst keine Life Points zahlen, um seinen Effekt zu aktivieren. Wenn das ausgerüstete Monster zerstört und diese Karte auf den Friedhof gelegt wird, kannst du 1000 Life Points zahlen, um diese Karte auf deine Hand zurückzugeben.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -33679,7 +33679,7 @@ window.EDCARDS_DE=[
 		"name": "Thorn of Malice",
 		"page": {
 			"de": "Dorn der Arglist",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Rüste nur „Schwarzer Rosendrache“ oder ein Pflanze-Monster mit dieser Karte aus. Es erhält 600 ATK. Falls das ausgerüstete Monster ein Monster in Verteidigungsposition angreift, füge deinem Gegner durchschlagenden Kampfschaden zu. Falls das ausgerüstete Monster ein Monster angreift, nach der Schadensberechnung: Das angegriffene Monster verliert 600 ATK/DEF. Ein Monster eines Gegners, das mit dem ausgerüsteten Monster kämpft, kann durch den Kampf nicht zerstört werden.",
 			"rDe": "<ul><li>Der Effekt von „Dorn der Arglist“, der ATK &amp; DEF eines Monsters senkt, startet eine Kette. Die Senkung von ATK &amp; DEF durch „Dorn der Arglist“ hält an, solange das betroffene Monster offen auf dem Spielfeld liegt.</li><li>Effekte wie „Kaiserlicher Befehl“ oder „Entzauberer“ heben die Senkung von ATK &amp; DEF nicht auf.</li><li>Wenn dein mit „Dorn der Arglist“ ausgerüstetes Monster gegen ein Monster mit gleicher ATK kämpft, während beide Monster in Angriffsposition sind, wird dein Monster zerstört, das des Gegners aber nicht, weil der Effekt von „Dorn der Arglist“ verhindert, dass es zerstört wird.</li><li>Wenn dein „Dorn der Arglist“ an ein Monster deines Gegners angerüstet ist, verhindert er nicht, dass deine Monster im Kampf mit dem ausgerüsteten Monster zerstört werden.</li><li>Dein „Dorn der Arglist“ verhindert nur, dass die Monster des Gegners durch dein ausgerüstetes Monster zerstört werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -34474,7 +34474,7 @@ window.EDCARDS_DE=[
 		"name": "Trial of the Princesses",
 		"page": {
 			"de": "Prüfung der Prinzessinnen",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Du kannst nur „Weiße Magierin Pikeru“ oder „Schwarze Magierin Curran“ mit dieser Karte ausrüsten. Erhöhe die ATK des ausgerüsteten Monsters um 800 Punkte. Während eines Spielzuges, in dem das ausgerüstete Monster ein Monster der Stufe 5 oder höher als Ergebnis eines Kampfes zerstört hat, indem du das ausgerüstete Monster als Tribut anbietest, beschwöre als Spezialbeschwörung von deiner Hand oder deinem Deck 1 „Prinzessin Pikeru“, falls du „Weiße Magierin Pikeru“ als Tribut angeboten hast, oder 1 „Prinzessin Curran“, falls du „Schwarze Magierin Curran“ als Tribut angeboten hast.",
 			"rDe": "<ul><li>Du kannst den Effekt von „Prüfung der Prinzessinnen“ nicht aktivieren, um während des Spielzugs deines Gegners eine Spezialbeschwörung durchzuführen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -34900,7 +34900,7 @@ window.EDCARDS_DE=[
 		"name": "Twin Swords of Flashing Light - Tryce",
 		"page": {
 			"de": "Tryce, Zwillingsschwerter des Blitzenden Lichts",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Lege 1 Karte von deiner Hand auf den Friedhof; rüste ein Monster mit dieser Karte aus. Es verliert 500 ATK, aber es kann während jeder Battle Phase einen zweiten Angriff durchführen.",
 			"rDe": "<ul><li>Eine Karte auf den Friedhof zu legen sind Kosten.</li><li>Wenn der erste Angriff eines mit „Tryce, Zwillingsschwerter des Blitzenden Lichts“ ausgerüsteten Monsters durch „Magischer Zylinder“ annulliert wird, kann das Monster trotzdem den zweiten Angriff durchführen.</li><li>Wenn du den zweiten Angriff eines mit „Tryce, Zwillingsschwerter des Blitzenden Lichts“ ausgerüsteten Monsters deklarierst und „Tryce, Zwillingsschwerter des Blitzenden Lichts“ während des Battle Steps mit „Mystischer Raum-Taifun“ zerstört wird, kann das Monster den zweiten Angriff nicht mehr durchführen, und es kommt zu einer Wiederholung.</li><li>Wenn ein Monster, das normalerweise zweimal angreift, wie „Hayabusa-Ritter“, „Grauschwinge“ oder „Drachentyrann“, mit „Tryce, Zwillingsschwerter des Blitzenden Lichts“ ausgerüstet ist, erhält es keinen dritten Angriff.</li><li>Du kannst „Tryce, Zwillingsschwerter des Blitzenden Lichts“ an „Injektionsfee Lily“ anrüsten und ihren Effekt bei jedem Angriff verwenden.</li><li>Wenn „Tryce, Zwillingsschwerter des Blitzenden Lichts“ an ein von „Wellenbewegungsdiffusion“ betroffenes Monster angerüstet ist, kann es nur zweimal angreifen.</li><li>Wenn „Dunkelklinge“, ausgerüstet mit „Kiryu“, auch mit „Tryce, Zwillingsschwerter des Blitzenden Lichts“ ausgerüstet ist, zweimal angreift und „Kiryu“ dann mit „Kombinationsangriff“ „abgetrennt“ wird, kann „Dunkelklinge“ noch 1 weiteres Mal angreifen (nicht 2 weitere Male).</li><li>Wenn „Parshath, der Luftritter“ mit „Tryce, Zwillingsschwerter des Blitzenden Lichts“ ausgerüstet ist und zweimal angreift, kannst du zweimal ziehen.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -35280,7 +35280,7 @@ window.EDCARDS_DE=[
 		"name": "United We Stand",
 		"page": {
 			"de": "Gemeinsam sind wir stark",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 800 ATK/DEF für jedes offene Monster, das du kontrollierst.",
 			"npDe": "① Ein mit dieser Karte ausgerüstetes Monster erhält 800 ATK/DEF für jedes offene Monster, das du kontrollierst."
 		}
@@ -35323,7 +35323,7 @@ window.EDCARDS_DE=[
 		"name": "Unstable Evolution",
 		"page": {
 			"de": "Instabile Evolution",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Solange deine LP niedriger sind als die deines Gegners, werden die Grund-ATK des ausgerüsteten Monsters zu 2400. Solange deine LP größer sind, werden die Grund-ATK des ausgerüsteten Monsters zu 1000.",
 			"rDe": "<ul><li>„Instabile Evolution“ ändert die ursprüngliche ATK des ausgerüsteten Monsters. Wenn das ausgerüstete Monster von „Schrumpfen“ als Ziel gewählt wird, wird seine durch „Instabile Evolution“ bestimmte ursprüngliche ATK halbiert.</li><li>Wende bei der Bestimmung der ATK des ausgerüsteten Monsters den Effekt von „Instabile Evolution“ an und dann alle anderen ATK-Erhöhungen und -Senkungen.</li><li>Wenn das ausgerüstete Monster mit „Waghalsig voranstürmen“ 700 ATK erhält und danach „Instabile Evolution“ vom Spielfeld entfernt oder annulliert wird usw., kehrt die ursprüngliche ATK des Monsters auf den Normalwert zurück, und „Waghalsig voranstürmen“ wird erneut angewendet.</li><li>Wenn das ausgerüstete Monster zusätzlich mit „Megawandler“ ausgerüstet ist, bestimme zuerst seine neue ursprüngliche ATK aufgrund von „Instabile Evolution“ und halbiere oder verdopple sie dann mit „Megawandler“.</li><li>Wenn „Instabile Evolution“ an „König der Totenkopfdiener“ angerüstet ist, wird die ursprüngliche ATK von „König der Totenkopfdiener“ zu dem durch „Instabile Evolution“ bestimmten Wert. Wenn „Instabile Evolution“ annulliert oder vom Spielfeld entfernt wird, wird die ursprüngliche ATK von „König der Totenkopfdiener“ durch seinen Effekt bestimmt.</li><li>Wenn „Instabile Evolution“ an „Megafels-Drache“ angerüstet ist, wird seine ursprüngliche ATK zu dem durch „Instabile Evolution“ bestimmten Wert. Wenn „Instabile Evolution“ annulliert oder vom Spielfeld entfernt wird, wird die ursprüngliche ATK von „Megafels-Drache“ durch seinen eigenen Effekt bestimmt.</li><li>Wenn „Instabile Evolution“ an einen „Fusilier-Drache, die Doppelmodus-Bestie“ angerüstet ist, der ohne Tribut als Normalbeschwörung beschworen oder gesetzt wurde, wird seine ursprüngliche ATK durch „Instabile Evolution“ bestimmt. Wenn „Instabile Evolution“ annulliert oder vom Spielfeld entfernt wird, wird die ATK von „Fusilier-Drache, die Doppelmodus-Bestie“ auf 1400 halbiert.</li><li>Das mit „Instabile Evolution“ ausgerüstete Monster wird nicht durch „Überarbeitet“ zerstört, weil „Instabile Evolution“ die ursprüngliche ATK des Monsters auf einen neuen Wert ändert. Das Monster wird zerstört, wenn ein anderer Effekt seine ATK erhöht.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -35598,7 +35598,7 @@ window.EDCARDS_DE=[
 		"name": "Vengeful Servant",
 		"page": {
 			"de": "Rachsüchtiger Diener",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Wenn die Kontrolle über das ausgerüstete Monster wechselt, füge seinem neuen Beherrscher Schaden in Höhe seiner Grund-ATK zu.",
 			"rDe": "<ul><li>Der Effekt von „Rachsüchtiger Diener“ startet eine Kette, wenn die Kontrolle über das Monster wechselt.</li><li>Wenn ein Dauereffekt das ausgerüstete Monster zuerst zerstören würde (Beispiel: eine ausgerüstete „Donner-Nyan Nyan“ wechselt die Seite und wird sofort zerstört), wird der Effekt von „Rachsüchtiger Diener“ nicht aktiviert und fügt keinen Schaden zu.</li><li>Wenn „Gehirnwäsche aufheben“ aktiv ist und ein mit „Rachsüchtiger Diener“ ausgerüstetes Monster die Seite wechselt, wechselt dieses Monster sofort zurück zum ursprünglichen Beherrscher.</li><li>Der Effekt von „Rachsüchtiger Diener“ startet dann eine Kette (und wird in diesem Fall nur einmal aktiviert), und der ursprüngliche Beherrscher des Monsters erhält Schaden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -35724,7 +35724,7 @@ window.EDCARDS_DE=[
 		"name": "Vicious Claw",
 		"page": {
 			"de": "Teuflische Kralle",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Das ausgerüstete Monster erhält 300 ATK. Falls das ausgerüstete Monster durch Kampf zerstört werden würde, gib stattdessen diese Karte auf die Hand ihres Besitzers zurück. Zerstöre dann 1 Monster, das dein Gegner kontrolliert, außer dem, das gegen das ausgerüstete Monster gekämpft hat, und füge deinem Gegner 600 Schaden zu. Beschwöre danach 1 „Böses-Spielmarke“ (Typ Unterweltler/FINSTERNIS/Stufe 7/ATK 2500/DEF 2500) als Spezialbeschwörung auf die Spielfeldseite deines Gegners. Während des Spielzugs, in dem diese Karte auf deine Hand zurückgegeben wird, kannst du „Teuflische Kralle“ nicht von deiner Hand ausspielen.",
 			"rDe": "<ul><li>„Teuflische Kralle“ wird am Ende des Damage Steps, wenn das ausgerüstete Monster auf den Friedhof gelegt worden wäre, auf die Hand ihres Besitzers zurückgegeben.</li><li>Wenn du „Teuflische Kralle“ nicht auf deine Hand zurückgeben kannst, verpuffen ihre Effekte.</li><li>„Teuflische Kralle“ wählt das Monster, das sie zerstört, nicht als Ziel.</li><li>Wenn du kein Monster zerstören kannst, wird den Lebenspunkten deines Gegners kein Schaden zugefügt.</li><li>In dem Spielzug, in dem „Teuflische Kralle“ auf deine Hand zurückgegeben wird, kannst du sie nicht setzen oder zum Zahlen von Kosten verwenden. Du kannst auch keinen Effekt aktivieren, der als Kosten das Abwerfen deiner gesamten Hand verlangt, und nicht den Effekt von „Jaugen, der Spiritist“, der als Kosten eine zufällige Karte von deiner Hand abwirft.</li><li>Wenn in dem Spielzug, in dem „Teuflische Kralle“ auf deine Hand zurückgegeben wird, eine weitere „Teuflische Kralle“ an ein Monster angerüstet ist, das du kontrollierst, gelten die Effekte der verbleibenden angerüsteten „Teuflische Kralle“ weiterhin.</li><li>Wenn dein Gegner in dem Spielzug, in dem „Teuflische Kralle“ auf deine Hand zurückgegeben wird, die zurückgegebene „Teuflische Kralle“ mit „Austausch“ auf seine Hand nimmt, kann er sie im selben Spielzug verwenden.</li><li>Wenn dein Gegner deine „Teuflische Kralle“ auf seine Hand nimmt und an sein Monster anrüstet, kehrt „Teuflische Kralle“ auf deine Hand zurück, wenn sein ausgerüstetes Monster im Kampf zerstört würde, aber dein Gegner handelt ihre Effekte ab.</li><li>Wenn „Der Goblin aus der Bratpfanne“ an „Teuflische Kralle“ gekettet wird, kann „Teuflische Kralle“, wenn sie auf die Hand ihres Besitzers zurückgegeben wird, für den Rest des Spielzugs nicht aktiviert werden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",
@@ -35760,7 +35760,7 @@ window.EDCARDS_DE=[
 		"name": "Vile Germs",
 		"page": {
 			"de": "Abscheuliche Keime",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Ein Monster vom Typ Pflanze, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -35795,7 +35795,7 @@ window.EDCARDS_DE=[
 		"name": "Violet Crystal",
 		"page": {
 			"de": "Lila Kristall",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "(Diese Karte wird nicht als „Kristall“-Karte behandelt.)\nRüste nur ein Zombie-Monster mit dieser Karte aus. Es erhält 300 ATK/DEF.",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar."
 		}
@@ -36416,7 +36416,7 @@ window.EDCARDS_DE=[
 		"name": "Wicked-Breaking Flamberge - Baou",
 		"page": {
 			"de": "Baou, Wunden reißende Flamberge",
-			"tgnDe": "das Monster, mit dem sie ausgerüstet wird (bei der Aktivierung)",
+			"tgnDe": "das Monster, das mit ihr ausgerüstet wird (bei der Aktivierung)",
 			"x": "Lege 1 Karte von deiner Hand auf den Friedhof und wähle dann 1 Monster auf dem Spielfeld; rüste das gewählte Ziel mit dieser Karte aus. Es erhält 500 ATK. Annulliere die Effekte von Monstern des Gegners, die durch Kampf mit dem ausgerüsteten Monster zerstört werden.",
 			"rDe": "<ul><li>1 Karte auf den Friedhof zu legen sind Kosten. Dies ist kein „Abwerfen“, daher löst es „Zwangsanforderung“ nicht aus, und du kannst die Kosten zahlen, auch wenn „Gieriger Goblin“ im Spiel ist.</li><li>Wenn ein mit „Baou, Wunden reißende Flamberge“ ausgerüstetes Monster „Amazonische Kämpferin“ oder „Amazonische Schwertkämpferin“ angreift und zerstört, werden deren Effekte nicht annulliert, weil sie während der Schadensberechnung eintreten, bevor feststeht, dass sie zerstört wurden.</li></ul>",
 			"npDe": "Kein Edison-Accurate PSCT für diese Karte verfügbar.",

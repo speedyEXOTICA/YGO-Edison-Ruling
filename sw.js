@@ -106,11 +106,15 @@ self.addEventListener("fetch", (event) => {
 					),
 			);
 		} else {
+			// ohne Internet: ein geteilter Kartenlink (Vorschauseite k/<name>/) zur Karte auf der Startseite ("#k/<name>",
+			// index.html sucht die Karte dazu), jede andere Adresse zur Startseite
+			const k = /^k\/([a-z0-9-]+)\/?(?:index\.html)?$/.exec(
+				url.pathname.startsWith(scope) ? url.pathname.slice(scope.length) : "",
+			);
+			const ziel = new URL(k ? "./#k/" + k[1] : "./", location.href).href;
 			event.respondWith(
 				fetch(req).catch(() =>
-					caches
-						.match(req, { cacheName: CACHE, ignoreSearch: true })
-						.then((r) => r || Response.redirect(new URL("./", location.href).href)),
+					caches.match(req, { cacheName: CACHE, ignoreSearch: true }).then((r) => r || Response.redirect(ziel)),
 				),
 			);
 		}
@@ -137,9 +141,12 @@ function nurOnline() {
 	const home = new URL("./", location.href).href;
 	const html =
 		'<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' +
-		'<meta name="color-scheme" content="light dark"><title>Nur mit Internet · Only online – Edison-Format</title><style>' +
-		":root{--bg:#f6f5f2;--fg:#1d1d1f;--mut:#6b6b70;--card:#fff;--line:#e2e0da;--acc:#8a5a00}" +
-		"@media (prefers-color-scheme:dark){:root{--bg:#141416;--fg:#ececef;--mut:#9a9aa2;--card:#1e1e22;--line:#33333a;--acc:#f0b54a}}" +
+		'<meta name="color-scheme" content="light dark"><title>Nur mit Internet · Only online – Edison-Format</title>' +
+		// Hell/Dunkel wie auf der Seite gewählt (Schalter im Kopf, localStorage "edTheme"), sonst wie das Gerät
+		'<script>try{var t=localStorage.getItem("edTheme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script><style>' +
+		":root{--bg:#f6f5f2;--fg:#1d1d1f;--mut:#6b6b70;--card:#fff;--line:#e2e0da;--acc:#8a5a00;color-scheme:light}" +
+		"@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141416;--fg:#ececef;--mut:#9a9aa2;--card:#1e1e22;--line:#33333a;--acc:#f0b54a;color-scheme:dark}}" +
+		":root[data-theme=dark]{--bg:#141416;--fg:#ececef;--mut:#9a9aa2;--card:#1e1e22;--line:#33333a;--acc:#f0b54a;color-scheme:dark}" +
 		"body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;" +
 		"background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}" +
 		"main{max-width:460px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px;text-align:center}" +

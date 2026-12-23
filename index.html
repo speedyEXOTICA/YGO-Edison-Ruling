@@ -1870,12 +1870,10 @@
 					const words = nq.split(" ").filter(Boolean);
 					const lq = raw.toLowerCase();
 					const pcq = pcQ(tq);
-					// Deckliste aktiv: nur die Karten daraus (auch ohne Rulings); sonst wie gewohnt
-					let pool = deck
-						? C.filter((c) => deck.has(c.i))
-						: only
-							? C.filter((c) => c.hasR || (tq && (tight(c.en) === tq || tight(c.de) === tq || c.abk.includes(tq))))
-							: C;
+					// Deckliste aktiv: nur die Karten daraus (auch ohne Rulings); sonst wie gewohnt. Der genaue Name (oder die
+					// Abkürzung) einer Karte findet sie immer, auch ohne Rulings und ausserhalb der Deckliste (Kartenlinks)
+					const genau = (c) => tq && (tight(c.en) === tq || tight(c.de) === tq || c.abk.includes(tq));
+					let pool = deck ? C.filter((c) => deck.has(c.i) || genau(c)) : only ? C.filter((c) => c.hasR || genau(c)) : C;
 					const tp = $("topic").value;
 					if (tp) pool = pool.filter((c) => c.fq && c.fq.some((j) => F.items[j].t.includes(tp)));
 					const kfA = kfOn();
@@ -1924,6 +1922,7 @@
 						if (only && !deck) b.push(k("onlyR", "Auch Karten ohne Rulings zeigen", "Also show cards without rulings"));
 						if (tp) b.push(k("topic", "FAQ-Thema zurücksetzen", "Clear FAQ topic"));
 						if (kfA) b.push(k("kf", "Kartenfilter zurücksetzen", "Clear card filters"));
+						if (deck) b.push(k("deck", "Deckliste schließen (alle Karten)", "Close deck list (all cards)"));
 						const dm = pcq ? [] : dym(tq);
 						list.innerHTML =
 							'<div class="empty">' +
@@ -1947,7 +1946,12 @@
 							"</div>";
 					}
 					const nf = (x) => x.toLocaleString(EN() ? "en-US" : "de-DE"),
-						tot = tp || only || deck || kfA ? pool.length : C.length;
+						aus = deck ? res.filter((c) => !deck.has(c.i)) : [],
+						tot = deck
+							? pool.length - pool.filter((c) => !deck.has(c.i)).length
+							: tp || only || kfA
+								? pool.length
+								: C.length;
 					cnt.textContent =
 						nf(res.length) +
 						T(" von ", " of ") +
@@ -1959,10 +1963,18 @@
 								tl(tp) +
 								T("“ angezeigt.", "” shown.")
 							: deck
-								? T(" Karten aus der Deckliste angezeigt.", " cards from the deck list shown.")
+								? tot === 1
+									? T(" Karte aus der Deckliste angezeigt.", " card from the deck list shown.")
+									: T(" Karten aus der Deckliste angezeigt.", " cards from the deck list shown.")
 								: tot === 1
 									? T(" Karte angezeigt.", " card shown.")
 									: T(" Karten angezeigt.", " cards shown."));
+					// über einen Kartenlink geöffnete Karte, die nicht in der Deckliste steht
+					if (aus.length)
+						cnt.textContent =
+							T("Nicht in der Deckliste: ", "Not in the deck list: ") +
+							aus.map((c) => cname(c)).join(", ") +
+							T(". Suchfeld leeren zeigt wieder die Liste.", ". Clear the search to see the list again.");
 					if (!faqSt) cnt.textContent += T(" FAQs werden geladen …", " Loading FAQs …");
 					if (window.edOptAct) window.edOptAct();
 					if (wantOpen) {
@@ -1998,6 +2010,10 @@
 						if (k === "kf") {
 							kfReset();
 							search();
+							return;
+						}
+						if (k === "deck") {
+							deckShow(false);
 							return;
 						}
 						if (k === "full") el.checked = true;
@@ -2059,17 +2075,16 @@
 						openCard(a.dataset.n);
 					}
 				});
-				// FAQ-Thema-Filter loesen, wenn die Karte keine FAQ zu diesem Thema hat (sonst "Keine Karte gefunden")
+				// Filter loesen, die die Karte eines Kartenlinks ausblenden wuerden (sonst "Keine Karte gefunden"): das FAQ-Thema,
+				// wenn die Karte keine FAQ dazu hat, und die Kartenfilter (Kartenart, Attribut, Typ, Stufe), wenn sie nicht passt.
+				// Eine Karte ausserhalb einer geprüften Deckliste zeigt search() trotzdem (exakter Name).
 				function topicFit(n) {
 					const tp = $("topic").value,
-						tn = tight(n);
-					if (
-						tp &&
-						!C.some(
-							(c) => (tight(c.en) === tn || tight(c.de) === tn) && c.fq && c.fq.some((j) => F.items[j].t.includes(tp)),
-						)
-					)
+						tn = tight(n),
+						gleich = (c) => tight(c.en) === tn || tight(c.de) === tn || c.abk.includes(tn);
+					if (tp && !C.some((c) => gleich(c) && c.fq && c.fq.some((j) => F.items[j].t.includes(tp))))
 						$("topic").value = "";
+					if (kfOn() && !C.some((c) => gleich(c) && kfOk(c))) kfReset();
 				}
 				// Karte aus einem Link (Kartenliste, FAQ, Regeln) in der Kartensuche oeffnen
 				function openCard(n) {
@@ -2304,10 +2319,13 @@
 				function kfReset() {
 					KF.forEach((id) => ($(id).value = ""));
 				}
+				// Auswahl der Kartenfilter neu füllen. Spielbegriffe wie in der Infozeile der Karte (gt: Deutsch nur bei "DE").
+				// Die Zahlen in Klammern zählen wie die Liste: bei "nur Karten mit Rulings" nur diese Karten.
 				function kfOpts() {
 					const o = (v, t) => '<option value="' + esc(v) + '">' + esc(t) + "</option>",
 						all = o("", T("alle", "all")),
-						loc = EN() ? "en" : "de";
+						loc = ED.g === "de" ? "de" : "en",
+						B = $("onlyR").checked ? C.filter((c) => c.hasR) : C;
 					const fill = (id, h) => {
 						const s = $(id),
 							v = s.value;
@@ -2317,7 +2335,7 @@
 					};
 					const zahl = (f) => {
 						const m = {};
-						C.forEach((c) => {
+						B.forEach((c) => {
 							const k = kind(c) === "m" ? f(c) : null;
 							if (k != null && k !== "") m[k] = (m[k] || 0) + 1;
 						});
@@ -2329,12 +2347,12 @@
 							ART.map(
 								([g, a]) =>
 									'<optgroup label="' +
-									esc(T(g[0], g[1])) +
+									esc(gt(g[0], g[1])) +
 									'">' +
 									a
 										.map(([v, de, en]) => {
-											const n = C.reduce((s, c) => s + (kfArt(c, v) ? 1 : 0), 0);
-											return n ? o(v, T(de, en) + " (" + n + ")") : "";
+											const n = B.reduce((s, c) => s + (kfArt(c, v) ? 1 : 0), 0);
+											return n ? o(v, gt(de, en) + " (" + n + ")") : "";
 										})
 										.join("") +
 									"</optgroup>",
@@ -2349,8 +2367,8 @@
 							.sort((a, b) => a[1].localeCompare(b[1], loc))
 							.map(([k, l]) => o(k, l + " (" + m[k] + ")"))
 							.join("");
-					fill("fAt", all + srt(at, (k) => T(ATDE[k] || k, k)));
-					fill("fRa", all + srt(ra, (k) => T(RADE[k] || k, k)));
+					fill("fAt", all + srt(at, (k) => gt(ATDE[k] || k, k)));
+					fill("fRa", all + srt(ra, (k) => gt(RADE[k] || k, k)));
 					fill(
 						"fLv",
 						all +
@@ -2362,6 +2380,12 @@
 				}
 				kfOpts();
 				KF.forEach((id) => $(id).addEventListener("change", search));
+				// "nur Karten mit Rulings" ändert die Zahlen; fällt dabei eine gewählte Auswahl weg, die Liste neu suchen
+				$("onlyR").addEventListener("change", () => {
+					const v = KF.map((id) => $(id).value).join("|");
+					kfOpts();
+					if (KF.map((id) => $(id).value).join("|") !== v) search();
+				});
 
 				// ---- "Meinten Sie …?" bei Tippfehlern (keine Karte gefunden) ----
 				// Abstand nach Damerau (Tauschen zweier Buchstaben zählt 1), bricht ab, sobald er über max liegt
@@ -2543,11 +2567,20 @@
 				// ---- Deckliste prüfen: Text ("3 Kartenname", "Name x3", Passcodes), .ydk-Datei oder ydke://-Link ----
 				let deck = null, // Kartennummern (c.i) der geprüften Liste; null = Liste nicht aktiv
 					deckR = null; // letztes Ergebnis (für den Sprachwechsel)
+				// PCX: Passcode -> Karte; NML: Name genau (klein, ohne doppelte Leerzeichen) -> Karte; NMX: Name ohne Leer- und
+				// Satzzeichen -> Karte (so wie die Suche vergleicht). NML zuerst: "Raimei" und "Rai-Mei" sind zwei Karten.
 				const PCX = new Map(),
+					NML = new Map(),
 					NMX = new Map();
+				const klein = (x) =>
+					String(x || "")
+						.toLowerCase()
+						.replace(/\s+/g, " ")
+						.trim();
 				C.forEach((c) => {
 					if (c.g) return;
 					(c.pc || []).forEach((p) => PCX.set(pcN(p), c));
+					[c.en, c.de, ...(c.al || [])].forEach((n) => n && !NML.has(klein(n)) && NML.set(klein(n), c));
 					c.k.split("|").forEach((k) => k && !NMX.has(k) && NMX.set(k, c));
 				});
 				{
@@ -2595,7 +2628,7 @@
 						const l0 = line.replace(/^[-*•·]\s*/, "");
 						const wer = (x) => {
 							x = x.replace(/^["„“”']+|["„“”']+$/g, "").trim();
-							return /^\d{5,9}$/.test(x) ? PCX.get(pcN(x)) : NMX.get(tight(x));
+							return /^\d{5,9}$/.test(x) ? PCX.get(pcN(x)) : NML.get(klein(x)) || NMX.get(tight(x));
 						};
 						// zuerst die ganze Zeile (Namen wie "7 Colored Fish"), dann "3 Name", "3x Name", "Name x3", "Name (x3)"
 						let n = 1,
@@ -2608,17 +2641,23 @@
 							add(w, c, n);
 							continue;
 						}
-						// Überschriften wie "Main Deck:", "Extra Deck (6)", "Side", "Monsters (17)", "Zauber:"
+						// Überschriften wie "Main Deck:", "Extra Deck (6)", "Side", "Monsters (17)", "Monster Cards", "Effect Monsters",
+						// "Zauber:", "Fusion", "Synchromonster" (Zahlen, Klammern und "Cards"/"Karten" zählen nicht)
 						const hd = lo
 							.replace(/[\d():\-–—[\]]+/g, " ")
+							.replace(/\b(?:cards?|karten)\b/g, " ")
 							.replace(/\s+/g, " ")
 							.trim();
-						const hm =
-							/^(?:(main|haupt|extra|side|neben) ?)?(?:deck)?$|^(?:monsters?|spells?|traps?|spell cards|trap cards|zauber(?:karten)?|fallen(?:karten)?|monsterkarten|effekt ?monster)$/.exec(
-								hd,
-							);
-						if (!hm || !hd) bad.push(l0);
-						else if (hm[1]) w = { main: "main", haupt: "main", extra: "extra", side: "side", neben: "side" }[hm[1]];
+						const hDeck = /^(?:(main|haupt|extra|side|neben) ?)?(?:deck)?$/.exec(hd),
+							hExtra = /^(?:fusions?|synchros?)(?: ?monsters?)?$/.test(hd),
+							hArt =
+								/^(?:(?:effect|effekt|normal|normale|ritual|tuner|flipp?|union|spirit|toon|gemini|zwillings|empfänger) ?)?(?:monsters?|monsterkarten)$|^(?:spells?|traps?|zauber(?:karten)?|fallen(?:karten)?)$/.test(
+									hd,
+								);
+						if (!hd || !(hDeck || hExtra || hArt)) bad.push(l0);
+						else if (hDeck && hDeck[1])
+							w = { main: "main", haupt: "main", extra: "extra", side: "side", neben: "side" }[hDeck[1]];
+						else if (hExtra && w === "main") w = "extra"; // "Fusion"/"Synchro" ohne eigene Überschrift "Extra Deck"
 					}
 					return { z, bad };
 				}
@@ -2647,14 +2686,15 @@
 						nS = sum(z.side);
 					const all = new Map();
 					[z.main, z.extra, z.side].forEach((m) => m.forEach((n, c) => all.set(c, (all.get(c) || 0) + n)));
-					const nm = (c) => "„" + esc(cname(c)) + "“";
+					const nm = (c) => T("„", "“") + esc(cname(c)) + T("“", "”");
 					const P = []; // Probleme
 					if (all.size) {
 						if (nM < 40 || nM > 60)
 							P.push(
 								T("Main Deck: ", "Main Deck: ") +
 									nM +
-									T(" Karten – erlaubt sind 40 bis 60.", " cards – 40 to 60 allowed."),
+									(nM === 1 ? T(" Karte", " card") : T(" Karten", " cards")) +
+									T(" – erlaubt sind 40 bis 60.", " – 40 to 60 allowed."),
 							);
 						if (nE > 15)
 							P.push(T("Extra Deck: ", "Extra Deck: ") + nE + T(" Karten – höchstens 15.", " cards – 15 at most."));
@@ -2702,11 +2742,15 @@
 							nS +
 							"</b> – " +
 							all.size +
-							T(" verschiedene Karten", " different cards") +
+							(all.size === 1
+								? T(" verschiedene Karte", " different card")
+								: T(" verschiedene Karten", " different cards")) +
 							"</p>";
 						if (bad.length) {
 							const sg = (x) => {
-								const d = /^\d+$/.test(x) ? [] : dym(tight(x));
+								// Vorschlag ohne Anzahl ("3 Name", "Name x3")
+								const n = x.replace(/^\d{1,2}\s*[x×]?\s+/i, "").replace(/\s*\(?\s*[x×]\s*\d{1,2}\s*\)?$/i, ""),
+									d = /^\d+$/.test(n) ? [] : dym(tight(n));
 								return d.length ? T(" (meinten Sie „", " (did you mean “") + esc(cname(d[0])) + T("“?)", "”?)") : "";
 							};
 							P.push(
@@ -2716,7 +2760,7 @@
 								) +
 									bad
 										.slice(0, 20)
-										.map((x) => "„" + esc(x) + "“" + sg(x))
+										.map((x) => T("„", "“") + esc(x) + T("“", "”") + sg(x))
 										.join(", ") +
 									(bad.length > 20 ? " …" : ""),
 							);
@@ -2762,7 +2806,8 @@
 				});
 				$("deckX").addEventListener("click", () => {
 					deckShow(false);
-					$("deckT").focus();
+					// Fokus zurück auf "Deckliste prüfen"; ist "Filter & Ansicht" inzwischen zu, auf dessen Knopf
+					($("optBox").hidden ? $("optT") : $("deckT")).focus();
 				});
 				$("deckGo").addEventListener("click", deckCheck);
 				$("deckEd").addEventListener("click", () => {
@@ -2800,6 +2845,14 @@
 					fOne = "";
 				const FSTEP2 = 10;
 				const fcard = (n) => FBYEN.get(tight(n));
+				// Abkürzungen (MST, CD, Plague …) auch in der FAQ: Kürzel (tight) -> seine Karten
+				const FABK = new Map();
+				C.forEach((c) => {
+					if (!c.gf) c.abk.forEach((a) => FABK.set(a, (FABK.get(a) || []).concat(c)));
+				});
+				// "CED" steht in zwei FAQ-Antworten von edisonrulings.org für Compulsory Evacuation Device, gemeint ist hier
+				// aber nur Chaos Emperor Dragon (Nutzer, 23.12.2026): dort nur über die Karte suchen, nicht im Text
+				const FWAUS = new Set(["ced"]);
 				const fname = (n) => {
 					const c = fcard(n);
 					return !EN() && c && c.de && c.de !== c.en ? c.de + " · " + n : n;
@@ -2954,7 +3007,26 @@
 						return;
 					}
 					fready = true;
-					const W = norm($("fqq").value).split(" ").filter(Boolean);
+					const W = [];
+					// ein Kürzel mit Bindestrich ("E-Con" -> "e con") zählt als ein Wort
+					norm($("fqq").value)
+						.split(" ")
+						.filter(Boolean)
+						.forEach((w, i, a) => {
+							if (i && FABK.has(a[i - 1] + w) && W[W.length - 1] === a[i - 1]) W[W.length - 1] += w;
+							else W.push(w);
+						});
+					// Wort = Kürzel einer Karte: passt bei jeder FAQ mit dieser Karte oder als ganzes Wort im Text
+					// (nicht als Wortteil, sonst fände "TT" jedes "Battle"); andere Wörter wie bisher als Wortteil
+					const WA = W.map((w) =>
+						FABK.has(w) ? FABK.get(w).flatMap((c) => [tight(c.en), tight(c.nn || c.en)]) : null,
+					);
+					const passt = (k, cs) =>
+						W.every((w, i) =>
+							WA[i]
+								? WA[i].some((n) => cs.includes(n)) || (!FWAUS.has(w) && (" " + k + " ").includes(" " + w + " "))
+								: k.includes(w),
+						);
 					const out = [];
 					if (fOne && (W.length || fSelT.length || fSelC.length)) fOne = "";
 					F.items.forEach((it, j) => {
@@ -2964,7 +3036,8 @@
 						}
 						if (W.length) {
 							fk(it);
-							if (!W.every((w) => it.k1.includes(w)) && !W.every((w) => it.k2.includes(w))) return;
+							const cs = (it.c || []).map(tight);
+							if (!passt(it.k1, cs) && !passt(it.k2, cs)) return;
 						}
 						if (fSelT.length && !fSelT.every((t) => it.t.includes(t))) return;
 						if (fSelC.length && !fSelC.every((c) => (it.c || []).some((n) => tight(n) === tight(c)))) return;
@@ -2976,17 +3049,29 @@
 					};
 					out.sort((a, b) => (F.items[b].v ? 1 : 0) - (F.items[a].v ? 1 : 0) || ex(a) - ex(b) || a - b);
 					fres = out;
+					// erkannte Kürzel nennen, damit klar ist, wonach gesucht wurde ("MST = Mystical Space Typhoon")
+					const kw = W.filter((w) => FABK.has(w)),
+						kn = (w) =>
+							FABK.get(w)
+								.map((c) => cname(c))
+								.join(" / "),
+						kz = kw.map((w) => FABK.get(w)[0].ab.find((a) => tight(a) === w) + " = " + kn(w));
 					$("flist").innerHTML = out.length
 						? ""
 						: '<div class="empty">' +
-							T("Keine Interaktion passt zu dieser Suche.", "No interaction matches this search.") +
+							(kw.length === 1 && W.length === 1 && !fSelT.length && !fSelC.length
+								? T("Zu „", "There is no interaction with “") +
+									esc(kn(kw[0])) +
+									T("“ gibt es keine Interaktion in der FAQ.", "” in the FAQ.")
+								: T("Keine Interaktion passt zu dieser Suche.", "No interaction matches this search.")) +
 							"</div>";
 					fshown = 0;
 					fpage();
 					const LC = EN() ? "en-US" : "de-DE";
 					$("fcount").textContent =
 						fres.length.toLocaleString(LC) +
-						(fres.length === 1 ? T(" Interaktion", " interaction") : T(" Interaktionen", " interactions"));
+						(fres.length === 1 ? T(" Interaktion", " interaction") : T(" Interaktionen", " interactions")) +
+						(kz.length ? " · " + kz.join(", ") : "");
 					$("ftotal").textContent = F.items.length.toLocaleString(LC) + T(" gesamt", " total");
 					$("fsel").innerHTML = fSelC
 						.map((c) => '<button type="button" data-c="' + esc(c) + '">' + esc(fname(c)) + " ×</button>")
@@ -3029,7 +3114,7 @@
 							if (!seen.has(k)) {
 								seen.add(k);
 								const c = fcard(n);
-								NAMES.push([n, norm(n + " " + ((c && c.de) || ""))]);
+								NAMES.push([n, norm(n + " " + ((c && c.de) || "")), c ? c.abk : [], c && c.ab ? c.ab.join(", ") : ""]);
 							}
 						}),
 					);
@@ -3129,9 +3214,21 @@
 							sg.hidden = true;
 							return;
 						}
-						const hit = NAMES.filter((x) => x[1].includes(v) && !fSelC.includes(x[0])).slice(0, 8);
+						// zuerst Karten, deren Kürzel genau passt (MST, CD …), dann Namen, die den Text enthalten
+						const ta = tight($("fcq").value),
+							frei = (x) => !fSelC.includes(x[0]),
+							ab = NAMES.filter((x) => x[2].includes(ta) && frei(x)),
+							hit = ab.concat(NAMES.filter((x) => x[1].includes(v) && frei(x) && !ab.includes(x))).slice(0, 8);
 						sg.innerHTML = hit
-							.map((x) => '<button type="button" data-c="' + esc(x[0]) + '">' + esc(fname(x[0])) + "</button>")
+							.map(
+								(x) =>
+									'<button type="button" data-c="' +
+									esc(x[0]) +
+									'">' +
+									esc(fname(x[0])) +
+									(ab.includes(x) ? ' <span class="abk">(' + esc(x[3]) + ")</span>" : "") +
+									"</button>",
+							)
 							.join("");
 						sg.hidden = !hit.length;
 						$("fsugN").textContent = hit.length
@@ -3238,6 +3335,18 @@
 						return s;
 					}
 				}
+				// "#k/<ordnername>": so leitet sw.js ohne Internet einen geteilten Kartenlink (Vorschauseite k/<ordnername>/) zur
+				// Startseite weiter. Gibt den Kartennamen zurück (gleiche Regel wie ED_GH.slug) und setzt die Adresse auf "#Name".
+				function kHash(h) {
+					const m = /^k\/([a-z0-9-]+)\/?$/.exec(h);
+					if (!m || !window.ED_GH) return h;
+					const c = C.find((x) => !x.gf && ED_GH.slug(x.en) === m[1]),
+						n = c ? c.en : m[1].replace(/-/g, " ");
+					try {
+						history.replaceState(null, "", location.pathname + location.search + "#" + encodeURIComponent(n));
+					} catch (e) {}
+					return n;
+				}
 				function curV() {
 					return document.body.classList.contains("rules")
 						? "rules"
@@ -3269,7 +3378,7 @@
 						setView("faq");
 						return;
 					}
-					const want = st && st.q != null ? st.q : safeDec(hh.slice(1));
+					const want = st && st.q != null ? st.q : kHash(safeDec(hh.slice(1)));
 					setView("cards");
 					if (q.value !== want) {
 						if (!st || st.q == null) topicFit(want);
@@ -3402,6 +3511,10 @@
 							T(
 								"; „Time Rule“: Konami-Turnierregeln 02/2010 (Quellen im Thema)",
 								"; “Time Rule”: Konami tournament policy 02/2010 (sources in the topic)",
+							) +
+							T(
+								"; „Kartenkürzel“: eigene Liste (Kürzel aus den FAQs von edisonrulings.org und der Edison-Community)",
+								"; “Card Abbreviations”: own list (abbreviations from the edisonrulings.org FAQs and the Edison community)",
 							) +
 							"</p>";
 					} else {
@@ -3620,6 +3733,7 @@
 					faqSt = faqOk ? 1 : 2;
 					window.edFaqOk = faqOk;
 					topicOpts();
+					kfOpts();
 					ftagsR();
 					ruleNav();
 					const st = keepSt();
@@ -3631,7 +3745,7 @@
 					}
 					if (curV() === "rules") showRule(curRule, "keep");
 				}
-				const h = safeDec(location.hash.slice(1));
+				const h = kHash(safeDec(location.hash.slice(1)));
 				if (h && !h.startsWith("rules") && !h.startsWith("faq")) {
 					q.value = h;
 					wantOpen = true;
