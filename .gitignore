@@ -5,6 +5,8 @@ Thumbs.db
 desktop.ini
 __pycache__/
 node_modules/
+# Vorschauseiten je Karte: erzeugt die Action "Seite veröffentlichen" (tools/vorschau_seiten.py), nicht im Repository
+/k/
 
 # Alle versteckten Dateien und Ordner (Name beginnt mit einem Punkt), z. B. .vscode/, .idea/, .env, .Trashes ...
 .*

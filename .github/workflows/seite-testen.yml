@@ -1,8 +1,12 @@
 # Kurztest der Seite: läuft bei jedem Pull Request, nach jedem Hochladen von Seite, Daten, Werkzeugen, Tests oder README
 # in den Hauptzweig und von Hand über "Run workflow". Ändert nichts im Repository.
 # 1. Datendateien in data/js prüfen (tools/daten.py: lesbar, Deutsch und Englisch passen zusammen).
-# 2. Die sichtbare Vorlage data/update/rulings-pruefung.yml muss gleich .github/workflows/rulings-pruefung.yml sein.
-# 3. Die Seite in Chrome öffnen (tests/seite.test.mjs): Liste, Suche, Karte, FAQ, Regeln, Sprachwahl, GitHub-Knöpfe, Notfall-Ladefenster.
+# 2. Vorschauseiten je Karte probeweise erzeugen (tools/vorschau_seiten.py --pruefen: alle Ordnernamen verschieden).
+# 3. Die sichtbare Vorlage data/update/rulings-pruefung.yml muss gleich .github/workflows/rulings-pruefung.yml sein.
+# 4. Die Seite in Chrome öffnen (tests/seite.test.mjs): Liste, Suche, Karte, FAQ, Regeln, Sprachwahl, GitHub-Knöpfe,
+#    Notfall-Ladefenster, Kürzel, "Meinten Sie", Link teilen, Kartenfilter, Deckliste, Hell/Dunkel.
+# Eigener Job "Texte prüfen" (tools/texte_pruefen.py): wiederkehrende Schreibfehler in den Texten. Er ist nur ein Hinweis
+# und hält nichts auf: Veröffentlicht wird unabhängig davon von "Seite veröffentlichen".
 name: Seite testen
 
 on:
@@ -39,6 +43,9 @@ jobs:
       - name: Daten prüfen
         run: python3 -I tools/daten.py
 
+      - name: Vorschauseiten je Karte erzeugen (Probe)
+        run: python3 -I -B tools/vorschau_seiten.py --pruefen
+
       - name: Vorlage der Wochenprüfung gleich dem Zeitplan
         run: |
           if ! cmp -s .github/workflows/rulings-pruefung.yml data/update/rulings-pruefung.yml; then
@@ -56,3 +63,18 @@ jobs:
 
       - name: Seite in Chrome testen
         run: node --test tests/seite.test.mjs
+
+  texte:
+    name: Texte prüfen
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Nur ein Hinweis: Funde stehen als Warnung im Lauf, "Seite testen" bleibt trotzdem grün und nichts wird aufgehalten.
+    continue-on-error: true
+    steps:
+      - name: Seite holen
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Wiederkehrende Schreibfehler suchen (doppelte Leerzeichen, gerade Anführungszeichen, http, englische Namen)
+        run: python3 -I -B tools/texte_pruefen.py

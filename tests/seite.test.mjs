@@ -9,7 +9,9 @@
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
-import { readFile, access, readdir } from "node:fs/promises";
+import { readFile, access, readdir, mkdtemp, rm } from "node:fs/promises";
+import { spawnSync } from "node:child_process";
+import { tmpdir } from "node:os";
 import { join, normalize, extname, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
@@ -630,5 +632,214 @@ test("Notfall-Ladefenster liest Dateien nur als Daten", async (t) => {
 	await pg.waitForFunction(() => window.edStarted && window.edFaqOk === false, null, { timeout: 30000 });
 	assert.ok(Number((await pg.textContent("#count")).replace(/\D/g, "")) > 3000);
 	assert.match(await pg.textContent("#mwarn"), /faq-en\.js/);
+	assert.deepEqual(fehler, []);
+});
+
+test("Kürzel, Meinten Sie, Kartenwerte, zielt, Tab-Titel, Sprungknöpfe, FAQs in der Karte", async (t) => {
+	const { pg, fehler } = await seite(t);
+	await pg.emulateMedia({ reducedMotion: "reduce" });
+	await pg.goto(BASE);
+	await bereit(pg);
+	const erste = () => pg.textContent("#list details summary .en");
+	// Abkürzung: genauer Treffer ganz oben
+	await pg.fill("#q", "MST");
+	await pg.waitForFunction(() =>
+		/Mystical Space Typhoon/.test(document.querySelector("#list summary .en")?.textContent),
+	);
+	await pg.fill("#q", "LADD");
+	await pg.waitForFunction(() => /^1 /.test(document.getElementById("count").textContent));
+	assert.match(await erste(), /Light and Darkness Dragon/);
+	// Tippfehler: keine Karte, aber ein Vorschlag, der die Karte öffnet
+	await pg.fill("#q", "Judgement Dragon");
+	await pg.waitForSelector("#list .dym button");
+	assert.equal(await pg.textContent("#list .dym button"), "Judgment Dragon");
+	await pg.click("#list .dym button");
+	await pg.waitForSelector("#list details[open] .meta");
+	assert.match(await pg.title(), /^Judgment Dragon – Edison-Format Rulings$/);
+	const meta = () => pg.textContent("#list details[open] .meta");
+	assert.match(await meta(), /Effect Monster · LIGHT · Level 8 · Dragon · ATK 3000 \/ DEF 2600/);
+	assert.match(await meta(), /JD/);
+	assert.equal(await pg.textContent("#list details[open] .meta .tgt.n"), "Zielt nicht");
+	// FAQs: am Handy je 10 (Zahl wie im Sprungknopf)
+	const qa = () => pg.locator("#list details[open] .sec.faq .qa").count();
+	assert.equal(await qa(), 10);
+	const n = Number((await pg.textContent('#list details[open] .jmp button[data-j="faq"]')).replace(/\D/g, ""));
+	assert.ok(n > 40, "FAQ-Zahl " + n);
+	assert.equal(await pg.textContent("#list details[open] .fmore"), "Weitere FAQs anzeigen (" + (n - 10) + ")");
+	await pg.click("#list details[open] .fmore");
+	assert.equal(await qa(), 20);
+	assert.equal(await pg.textContent("#list details[open] .fmore"), "Weitere FAQs anzeigen (" + (n - 20) + ")");
+	// Sprungknopf: zugeklappter Abschnitt geht auf und steht oben
+	await pg.click("#list details[open] .sec.net > .nt");
+	assert.equal(await pg.locator("#list details[open] .sec.net.zu").count(), 1);
+	await pg.click('#list details[open] .jmp button[data-j="net"]');
+	assert.equal(await pg.locator("#list details[open] .sec.net.zu").count(), 0);
+	const top = await pg.evaluate(
+		() => document.querySelector("#list details[open] .sec.net").getBoundingClientRect().top,
+	);
+	assert.ok(top >= -2 && top < 150, "Abschnitt .net steht nicht oben: " + top);
+	// Deutsch: Begriffe deutsch, Tab-Titel mit deutschem Namen
+	await pg.click('#glang button[data-g="de"]');
+	await pg.waitForFunction(() =>
+		/LICHT · Stufe 8 · Drache/.test(document.querySelector("#list details[open] .meta")?.textContent),
+	);
+	assert.match(await pg.title(), /^Urteilsdrache – /);
+	// Zauberkarte: Art statt "Zauberkarte", zielt mit Hinweis
+	await pg.fill("#q", "Mystical Space Typhoon");
+	await pg.waitForFunction(() => /Mystical Space Typhoon/.test(document.querySelector("#list summary")?.textContent));
+	await pg.click("#list details summary");
+	await pg.waitForSelector("#list details[open] .meta .tgt.y");
+	assert.match(await meta(), /Schnellzauberkarte/);
+	assert.match(await pg.textContent("#list details[open] .meta .tgt.y"), /Zielt/);
+	// Karte zu: wieder der Seitentitel
+	await pg.click("#list details[open] summary");
+	await pg.waitForFunction(() => document.title === "Edison-Format – Individual Card Rulings");
+	assert.deepEqual(fehler, []);
+});
+
+test("Link teilen, Kartenfilter, Tasten / und Esc, Hell/Dunkel-Schalter", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	await pg.context().grantPermissions(["clipboard-read", "clipboard-write"], { origin: BASE.slice(0, -1) });
+	await pg.goto(BASE + "#Sangan");
+	await bereit(pg);
+	await pg.waitForSelector("#list details[open] .shr");
+	await pg.click("#list details[open] .shr");
+	await pg.waitForFunction(() => /Link kopiert/.test(document.querySelector("#list details[open] .shr").textContent));
+	assert.equal(await pg.evaluate(() => navigator.clipboard.readText()), BASE + "#Sangan");
+	// Kartenfilter: nur Schnellzauber; dann ein Filter ohne Treffer und "Kartenfilter zurücksetzen"
+	await pg.fill("#q", "");
+	await pg.click("#optT");
+	await pg.selectOption("#fArt", "s:Quick-Play");
+	await pg.waitForFunction(() => /Karten angezeigt/.test(document.getElementById("count").textContent));
+	const dots = await pg.$$eval("#list summary .dot", (d) => [...new Set(d.map((x) => x.className))]);
+	assert.deepEqual(dots, ["dot s"]);
+	assert.match(await pg.textContent("#optA"), /1 aktiv/);
+	await pg.selectOption("#fArt", "m");
+	await pg.selectOption("#fAt", "DARK");
+	await pg.selectOption("#fLv", "4");
+	await pg.click("#list details summary");
+	await pg.waitForSelector("#list details[open] .meta");
+	assert.match(await pg.textContent("#list details[open] .meta"), /DARK · Level 4/);
+	await pg.selectOption("#fArt", "t:Counter");
+	await pg.waitForSelector('#list .empty button[data-x="kf"]');
+	await pg.click('#list .empty button[data-x="kf"]');
+	await pg.waitForFunction(
+		() => Number(document.getElementById("count").textContent.replace(/\D/g, "").slice(0, 4)) > 1000,
+	);
+	assert.deepEqual(await pg.$$eval("#kf select", (s) => s.map((x) => x.value)), ["", "", "", ""]);
+	// "/" springt ins Suchfeld, Esc leert es
+	await pg.click("h1");
+	await pg.keyboard.press("/");
+	assert.equal(await pg.evaluate(() => document.activeElement.id), "q");
+	await pg.keyboard.type("Sangan");
+	await pg.waitForFunction(() => /^1 /.test(document.getElementById("count").textContent));
+	await pg.keyboard.press("Escape");
+	assert.equal(await pg.inputValue("#q"), "");
+	// Hell/Dunkel: Gerät hell -> dunkel (gemerkt, auch nach Neuladen), zurück -> wieder wie das Gerät
+	const thema = () =>
+		pg.evaluate(() => [document.documentElement.dataset.theme || "", localStorage.getItem("edTheme")]);
+	assert.deepEqual(await thema(), ["", null]);
+	await pg.click("#thm");
+	assert.deepEqual(await thema(), ["dark", "dark"]);
+	assert.equal(await pg.evaluate(() => getComputedStyle(document.body).backgroundColor), "rgb(20, 20, 22)");
+	await pg.reload();
+	assert.equal(await pg.evaluate(() => document.documentElement.dataset.theme), "dark");
+	await bereit(pg);
+	await pg.click("#thm");
+	assert.deepEqual(await thema(), ["", null]);
+	assert.equal(await pg.evaluate(() => getComputedStyle(document.body).backgroundColor), "rgb(246, 245, 242)");
+	assert.deepEqual(fehler, []);
+});
+
+test("Deckliste prüfen: Text, Passcode, ydke, Bannliste, Deckgröße, Schließen", async (t) => {
+	const { pg, fehler } = await seite(t);
+	await pg.goto(BASE);
+	await bereit(pg);
+	await pg.click("#optT");
+	await pg.click("#deckT");
+	await pg.waitForSelector("#deckBox:not([hidden]) #deckIn");
+	await pg.fill(
+		"#deckIn",
+		[
+			"Main Deck (8):",
+			"2 Judgment Dragon",
+			"57774843",
+			"Mystical Space Typhoon x2",
+			"1x Pot of Greed",
+			"Cyber Dragn",
+			"Extra Deck",
+			"Goyo Guardian",
+			"Sangan",
+		].join("\n"),
+	);
+	await pg.click("#deckGo");
+	await pg.waitForSelector("#deckOut .dkSum");
+	const aus = await pg.textContent("#deckOut");
+	assert.match(aus, /Main 6 · Extra 2 · Side 0/);
+	assert.match(aus, /„Judgment Dragon“: 3 Exemplare/);
+	assert.match(aus, /„Mystical Space Typhoon“: 2 Exemplare/);
+	assert.match(aus, /„Pot of Greed“ – Edison-Bannliste: Verboten/);
+	assert.match(aus, /„Sangan“ gehört ins Main Deck/);
+	assert.match(aus, /erlaubt sind 40 bis 60/);
+	assert.match(aus, /„Cyber Dragn“ \(meinten Sie „Cyber Dragon“\?\)/);
+	// Liste zeigt nur die 5 erkannten Karten
+	await pg.waitForFunction(() =>
+		/^5 von 5 Karten aus der Deckliste/.test(document.getElementById("count").textContent),
+	);
+	assert.match(await pg.textContent("#optA"), /1 aktiv/);
+	// ydke-Link: 1 Judgment Dragon im Main Deck
+	const b = Buffer.alloc(4);
+	b.writeUInt32LE(57774843);
+	await pg.click("#deckEd");
+	await pg.fill("#deckIn", "ydke://" + b.toString("base64") + "!!!");
+	await pg.click("#deckGo");
+	await pg.waitForFunction(() => /Main 1 · Extra 0 · Side 0/.test(document.getElementById("deckOut").textContent));
+	await pg.waitForFunction(() => /^1 von 1 /.test(document.getElementById("count").textContent));
+	// Schließen: wieder alle Karten
+	await pg.click("#deckX");
+	assert.equal(await pg.isHidden("#deckBox"), true);
+	await pg.waitForFunction(
+		() => Number(document.getElementById("count").textContent.replace(/\D/g, "").slice(0, 4)) > 1000,
+	);
+	assert.deepEqual(fehler, []);
+});
+
+test("Vorschauseiten je Karte: gleiche Ordnernamen wie der Knopf Link teilen", async (t) => {
+	const ziel = await mkdtemp(join(tmpdir(), "vorschau-"));
+	t.after(() => rm(ziel, { recursive: true, force: true }));
+	const py = spawnSync(
+		process.platform === "win32" ? "py" : "python3",
+		["-I", "-B", "tools/vorschau_seiten.py", "--ziel", ziel],
+		{
+			cwd: ROOT,
+			encoding: "utf-8",
+		},
+	);
+	assert.equal(py.status, 0, py.stderr || py.stdout);
+	const ordner = new Set(
+		(await readdir(join(ziel, "k"), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name),
+	);
+	const { pg, fehler } = await seite(t);
+	await pg.goto(BASE);
+	await bereit(pg);
+	const js = await pg.evaluate(() => window.EDCARDS.map((e) => window.ED_GH.slug(e.page.en)));
+	assert.equal(new Set(js).size, js.length, "zwei Karten mit demselben Ordnernamen");
+	assert.deepEqual(
+		js.filter((x) => !ordner.has(x)),
+		[],
+		"Ordner fehlen",
+	);
+	assert.equal(ordner.size, js.length);
+	// Inhalt einer Vorschauseite: Titel, Weiterleitung zur Karte
+	const h = await readFile(join(ziel, "k", "judgment-dragon", "index.html"), "utf-8");
+	assert.match(h, /<meta property="og:title" content="Judgment Dragon \(Urteilsdrache\) – Edison-Format Rulings">/);
+	assert.match(h, /<meta property="og:url" content="https:\/\/rulings\.speedy-tools\.info\/k\/judgment-dragon\/">/);
+	assert.match(h, /url=\.\.\/\.\.\/#Judgment%20Dragon"/);
+	// Weiterleitung im Browser (über den Testserver, der den Ordner nicht kennt: Seite direkt laden)
+	const s0 = h.indexOf("<script>"),
+		s1 = h.indexOf("</script>", s0);
+	assert.ok(s0 > 0 && s1 > s0, "Weiterleitungs-Skript fehlt");
+	await pg.setContent(h.slice(0, s0) + h.slice(s1 + "</script>".length));
+	assert.equal(await pg.getAttribute("a", "href"), "../../#Judgment%20Dragon");
 	assert.deepEqual(fehler, []);
 });

@@ -9,7 +9,8 @@
 #   - nach jedem Lauf von "Rulings prüfen" (Commit der Wochenprüfung in data/update/),
 #   - von Hand über "Run workflow".
 # Jeder Lauf nimmt den neuesten Stand des Hauptzweigs, prüft ihn (tools/daten.py) und prüft, dass VERSION in sw.js zum
-# Inhalt passt (tools/seite_aktualisieren.py --pruefen). Passt VERSION noch nicht und "Seite aktualisieren" läuft gerade
+# Inhalt passt (tools/seite_aktualisieren.py --pruefen). Danach erzeugt er die Vorschauseiten je Karte (k/<name>/,
+# tools/vorschau_seiten.py; nur im Paket, nicht im Repository) und packt alles für GitHub Pages. Passt VERSION noch nicht und "Seite aktualisieren" läuft gerade
 # (oder der Hauptzweig ist schon weiter), wartet dieser Lauf grün, und veröffentlicht wird gleich danach. Läuft "Seite
 # aktualisieren" nicht (z. B. weil ihr letzter Lauf rot war), wird dieser Lauf rot, damit eine alte Fassung nicht
 # unbemerkt online bleibt. Fehlt eine Datei aus der Liste FILES in sw.js, wird er ebenfalls rot.
@@ -116,6 +117,16 @@ jobs:
             exit 0
           fi
           echo "bereit=ja" >> "$GITHUB_OUTPUT"
+
+      - name: Vorschauseiten je Karte erzeugen
+        if: steps.pruefen.outputs.bereit == 'ja'
+        # k/<kartenname>/index.html (tools/vorschau_seiten.py): Vorschau beim Teilen eines Kartenlinks. Nicht im Repository,
+        # nur im Paket. Geht das schief, wird trotzdem veröffentlicht, nur ohne diese Seiten (Warnung im Lauf).
+        run: |
+          if ! python3 -I -B tools/vorschau_seiten.py; then
+            rm -rf k
+            echo "::warning::Vorschauseiten je Karte nicht erzeugt (Grund siehe oben). Die Seite wird trotzdem veröffentlicht; geteilte Kartenlinks zeigen bis zur Korrektur die Startseite."
+          fi
 
       - name: Seite packen
         if: steps.pruefen.outputs.bereit == 'ja'

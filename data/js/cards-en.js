@@ -7,7 +7,10 @@
 	web.archive.org), page.au Quellseite dazu,
 	page.nn Name auf edisonformat.net, page.al fruehere Namen, page.g Sammel-Eintrag (Gruppe),
 	page.fs erstes TCG-Set [Kartennummer, Set, Datum] (YGOPRODeck, tools/erstes_set.py),
-	page.pe gedruckter Text vor der Errata, nur wenn anders als ct (YGO_ProxyForge, tools/text_vor_errata.py).
+	page.pe gedruckter Text vor der Errata, nur wenn anders als ct (YGO_ProxyForge, tools/text_vor_errata.py),
+	page.ab Abkürzungen für die Suche (z. B. ["MST"], tools/abkuerzungen.py),
+	page.at/.ra/.lv/.ak/.df Attribut, Typ (bei Zauber/Fallen die Art), Stufe, ATK, DEF (-1 = "?") (YGOPRODeck, tools/kartenwerte.py),
+	page.tg zielt 1/0 und page.tgn welcher Effekt zielt (edisonrulings.org, tools/zielt.py).
 	Nur die Felder, die die Seite anzeigt. */
 window.EDCARDS=[
 	{
@@ -16,6 +19,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "3-Hump Lacooda",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 500,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-070",
@@ -41,6 +50,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "4-Starred Ladybug of Doom",
 			"t": "Flip Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-088",
@@ -60,6 +75,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "7 Colored Fish",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1800,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-098",
@@ -76,6 +97,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "7 Completed",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-004",
@@ -92,6 +116,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "7",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-091",
@@ -110,6 +136,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "8-Claws Scorpion",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 300,
+			"df": 200,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-024",
@@ -129,6 +161,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "A Cat of Ill Omen",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 500,
+			"df": 300,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-070",
@@ -151,6 +189,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "\"A\" Cell Breeding Device",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN043",
@@ -170,6 +210,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "\"A\" Cell Incubator",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN062",
@@ -196,6 +238,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "\"A\" Cell Scatter Burst",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN041",
@@ -215,6 +260,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "A Deal with Dark Ruler",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-030",
@@ -234,6 +281,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "A Feather of the Phoenix",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN037",
@@ -253,6 +302,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "A Feint Plan",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-032",
@@ -272,6 +323,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "A Hero Emerges",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-104",
@@ -291,6 +344,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "A Legendary Ocean",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-078",
@@ -309,6 +364,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "A Major Upset",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN080",
@@ -325,6 +382,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "A Man with Wdjat",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1600,
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-068",
@@ -344,6 +408,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "A Rival Appears!",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN054",
@@ -363,6 +429,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "A-Team: Trap Disposal Unit",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 300,
+			"df": 400,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN033",
@@ -389,6 +461,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "A Wingbeat of Giant Dragon",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-044",
@@ -407,6 +481,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Abaki",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1100,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN013",
@@ -423,6 +503,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Abare Ushioni",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-03-01",
 			"fs": [
 				"FET-EN026",
@@ -442,6 +528,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Absolute End",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN050",
@@ -461,6 +549,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Absorbing Kid from the Sky",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-072",
@@ -483,6 +577,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Abyss Soldier",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1300,
+			"tg": 1,
 			"d": "2004-11-26",
 			"fs": [
 				"CMC-EN001",
@@ -499,6 +599,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Abyssal Designator",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN040",
@@ -518,6 +620,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Abyssal Kingshark",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1700,
+			"df": 600,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN084",
@@ -534,6 +642,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Accumulated Fortune",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN057",
@@ -551,6 +661,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Acid Rain",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-06-30",
 			"fs": [
 				"DL8-EN001",
@@ -567,6 +679,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Acid Trap Hole",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-19",
 			"fs": [
 				"DDS-005",
@@ -586,6 +700,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Acidic Downpour",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN058",
@@ -602,6 +718,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Acrobat Monkey",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-003",
@@ -618,6 +740,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Adhesion Trap Hole",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-050",
@@ -637,6 +761,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Adhesive Explosive",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN011",
@@ -659,6 +790,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Advance Draw",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN047",
@@ -678,6 +811,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Advance Force",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN048",
@@ -697,6 +832,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Advanced Ritual Art",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN045",
@@ -716,6 +853,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aegis of Gaia",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN068",
@@ -732,6 +871,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aegis of the Ocean Dragon Lord",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN076",
@@ -751,6 +892,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "After the Struggle",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-086",
@@ -774,6 +917,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Against the Wind",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN050",
@@ -793,6 +938,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Agido",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1300,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-080",
@@ -819,6 +970,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Airknight Parshath",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-062",
@@ -841,6 +998,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aitsu",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Fairy",
+			"lv": 5,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-056",
@@ -857,6 +1020,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alchemist of Black Spells",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the second part of the effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN082",
@@ -873,6 +1043,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alchemy Cycle",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN068",
@@ -892,6 +1064,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Ammonite",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 1,
+			"ak": 500,
+			"df": 200,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN039",
@@ -911,6 +1090,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Brain",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN075",
@@ -930,6 +1111,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Dog",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN033",
@@ -949,6 +1136,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Grey",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 2,
+			"ak": 300,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN024",
@@ -972,6 +1166,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Hunter",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1600,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN026",
@@ -994,6 +1194,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Hypno",
 			"t": "Gemini Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1600,
+			"df": 700,
+			"tg": 1,
+			"tgn": "all parts of the last effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN035",
@@ -1013,6 +1220,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Infiltrator",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 2,
+			"ak": 800,
+			"df": 500,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN033",
@@ -1029,6 +1243,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Kid",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1600,
+			"df": 700,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN084",
@@ -1048,6 +1268,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Mars",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN034",
@@ -1066,6 +1292,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Mother",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1500,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN028",
@@ -1088,6 +1320,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Overlord",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1600,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN038",
@@ -1107,6 +1345,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Psychic",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 1,
+			"ak": 200,
+			"df": 100,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN031",
@@ -1123,6 +1367,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Shocktrooper",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1900,
+			"df": 800,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN001",
@@ -1139,6 +1389,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Skull",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN025",
@@ -1156,6 +1412,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Telepath",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN034",
@@ -1173,6 +1436,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alien Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN027",
@@ -1193,6 +1462,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "All-Out Attacks",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN075",
@@ -1211,7 +1482,12 @@ window.EDCARDS=[
 		"passcode": "01475311",
 		"page": {
 			"en": "Allure of Darkness",
+			"ab": [
+				"AoD"
+			],
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN084",
@@ -1231,6 +1507,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Allure Queen LV3",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 500,
+			"df": 500,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN006",
@@ -1250,6 +1533,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Allure Queen LV5",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN007",
@@ -1269,6 +1559,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Allure Queen LV7",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 7,
+			"ak": 1500,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN008",
@@ -1288,6 +1585,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ally of Justice Catastor",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 2200,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-06-20",
 			"fs": [
 				"DTP1-EN031",
@@ -1326,6 +1629,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ally of Justice Clausolas",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN014",
@@ -1342,6 +1651,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ally of Justice Garadholg",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN015",
@@ -1358,6 +1673,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ally of Justice Rudra",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN016",
@@ -1374,6 +1695,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Alpha The Magnet Warrior",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-02-16",
 			"fs": [
 				"DOR-001",
@@ -1390,6 +1717,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Altar for Tribute",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-095",
@@ -1409,6 +1738,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amazon of the Seas",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2008-01-08",
 			"fs": [
 				"CP05-EN012",
@@ -1425,6 +1760,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amazoness Archer",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-032",
@@ -1461,6 +1802,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amazoness Archers",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-096",
@@ -1480,6 +1823,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amazoness Blowpiper",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 800,
+			"df": 1500,
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-062",
@@ -1506,6 +1855,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amazoness Chain Master",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1300,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"SP1-EN002",
@@ -1542,6 +1897,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amazoness Fighter",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1300,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-060",
@@ -1576,6 +1937,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amazoness Paladin",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 300,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-059",
@@ -1595,6 +1962,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amazoness Spellcaster",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-084",
@@ -1614,6 +1983,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amazoness Swords Woman",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-061",
@@ -1676,6 +2051,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amazoness Tiger",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-063",
@@ -1706,6 +2087,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ambulance Rescueroid",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1800,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN035",
@@ -1725,6 +2112,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ambulanceroid",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN009",
@@ -1744,6 +2137,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ambush Fangs",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN070",
@@ -1763,6 +2158,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ameba",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 1,
+			"ak": 300,
+			"df": 350,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-010",
@@ -1782,6 +2183,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amphibian Beast",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 6,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-008",
@@ -1798,6 +2205,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amphibious Bugroth MK-3",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1300,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-081",
@@ -1817,6 +2230,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amphibious Bugroth",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 5,
+			"ak": 1850,
+			"df": 1300,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN012",
@@ -1833,6 +2252,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amplifier",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2004-06-01",
 			"fs": [
 				"AST-040",
@@ -1852,6 +2274,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Amulet of Ambition",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN061",
@@ -1871,6 +2296,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "An Owl of Luck",
 			"t": "Flip Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 2,
+			"ak": 300,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-073",
@@ -1893,6 +2324,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "An Unfortunate Report",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN080",
@@ -1912,6 +2345,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Brain",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1000,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-082",
@@ -1928,6 +2367,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient City - Rainbow Ruins",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 1,
+			"tgn": "the fifth effect",
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN045",
@@ -1947,6 +2389,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Crimson Ape",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN038",
@@ -1966,6 +2414,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Elf",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1450,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-024",
@@ -1981,7 +2435,16 @@ window.EDCARDS=[
 		"passcode": "25862681",
 		"page": {
 			"en": "Ancient Fairy Dragon",
+			"ab": [
+				"AFD"
+			],
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2100,
+			"df": 3000,
+			"tg": 0,
 			"d": "2009-08-18",
 			"fs": [
 				"CT06-EN002",
@@ -2013,6 +2476,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Forest",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN048",
@@ -2039,6 +2504,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Beast",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN007",
@@ -2073,6 +2544,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Cannon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN009",
@@ -2092,6 +2569,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Castle",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN047",
@@ -2118,6 +2597,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Drill",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN040",
@@ -2137,6 +2618,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Engineer",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1500,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN003",
@@ -2159,6 +2647,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Explosive",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN019",
@@ -2175,6 +2665,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Factory",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN039",
@@ -2194,6 +2686,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Fist",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN020",
@@ -2213,6 +2708,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Gadjiltron Chimera",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1300,
+			"tg": 0,
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN002",
@@ -2232,6 +2733,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Gadjiltron Dragon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN001",
@@ -2262,6 +2769,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Golem",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 3000,
+			"df": 3000,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN006",
@@ -2291,6 +2804,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Knight",
 			"t": "Gemini Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1800,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN029",
@@ -2308,6 +2827,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Soldier",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1300,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN008",
@@ -2324,6 +2849,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Tank",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN018",
@@ -2340,6 +2868,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear Workshop",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN017",
@@ -2356,6 +2886,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Gear",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 100,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN008",
@@ -2375,6 +2911,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Lamp",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 900,
+			"df": 1400,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-02-18",
 			"fs": [
 				"SP2-EN001",
@@ -2391,6 +2934,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Leaf",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN061",
@@ -2410,6 +2955,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Lizard Warrior",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-050",
@@ -2426,6 +2977,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient One of the Deep Forest",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 6,
+			"ak": 1800,
+			"df": 1900,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-018",
@@ -2442,6 +2999,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Rules",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN037",
@@ -2461,6 +3020,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Sacred Wyvern",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 7,
+			"ak": 2100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN043",
@@ -2482,6 +3047,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ancient Telescope",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-039",
@@ -2498,6 +3065,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Andro Sphinx",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 10,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"EP1-EN002",
@@ -2520,6 +3093,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Angel O7",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 7,
+			"ak": 2500,
+			"df": 1500,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN092",
@@ -2550,6 +3129,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ansatsu",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-016",
@@ -2566,6 +3151,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ante",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-034",
@@ -2585,6 +3172,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Anteatereatingant",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 5,
+			"ak": 2000,
+			"df": 500,
+			"tg": 1,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN022",
@@ -2604,6 +3197,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Anti-Aircraft Flower",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 0,
+			"df": 1600,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-076",
@@ -2623,6 +3222,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Anti-Fusion Device",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN055",
@@ -2642,6 +3243,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Anti Raigeki",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"TP3-002",
@@ -2658,6 +3261,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Anti-Spell Fragrance",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-01-08",
 			"fs": [
 				"PCY-002",
@@ -2684,6 +3289,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Anti-Spell",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-103",
@@ -2703,6 +3310,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Apocatequil",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN022",
@@ -2722,6 +3336,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Appointer of the Red Lotus",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN080",
@@ -2752,6 +3368,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Apprentice Magician",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 400,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-066",
@@ -2774,6 +3397,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Appropriate",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-024",
@@ -2793,6 +3418,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aqua Chorus",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-04-06",
 			"fs": [
 				"PCK-002",
@@ -2809,6 +3436,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aqua Dragon",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 6,
+			"ak": 2250,
+			"df": 1900,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN013",
@@ -2825,6 +3458,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aqua Madoor",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-027",
@@ -2841,6 +3480,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aqua Spirit",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-068",
@@ -2857,6 +3502,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aquarian Alessa",
 			"t": "Gemini Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1500,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN020",
@@ -2877,6 +3528,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Call",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN069",
@@ -2896,6 +3550,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force 0 - The Fool",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN008",
@@ -2912,6 +3572,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force EX - The Dark Ruler",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 10,
+			"ak": 4000,
+			"df": 4000,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN017",
@@ -2931,6 +3597,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force EX - The Light Ruler",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 10,
+			"ak": 4000,
+			"df": 4000,
+			"tg": 1,
+			"tgn": "the Heads effect",
 			"d": "2008-11-05",
 			"fs": [
 				"JUMP-EN027",
@@ -2953,6 +3626,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force I - The Magician",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1100,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN009",
@@ -2972,6 +3651,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force III - The Empress",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1300,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN010",
@@ -2988,6 +3673,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force IV - The Emperor",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN011",
@@ -3004,6 +3695,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force VI - The Lovers",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1600,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN012",
@@ -3020,6 +3717,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force VII - The Chariot",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1700,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN013",
@@ -3049,6 +3752,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force XIV - Temperance",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 6,
+			"ak": 2400,
+			"df": 2400,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN014",
@@ -3075,6 +3784,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force XVIII - The Moon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 7,
+			"ak": 2800,
+			"df": 2800,
+			"tg": 1,
+			"tgn": "the Tails effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN015",
@@ -3094,6 +3810,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Force XXI - The World",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 3100,
+			"df": 3100,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN016",
@@ -3120,6 +3842,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcana Knight Joker",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 9,
+			"ak": 3800,
+			"df": 2500,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN090",
@@ -3146,6 +3874,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcane Apprentice",
 			"t": "Tuner Monster",
+			"at": "FIRE",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 1000,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN022",
@@ -3162,6 +3896,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcane Archer of the Forest",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 900,
+			"df": 1400,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2004-06-01",
 			"fs": [
 				"AST-029",
@@ -3181,6 +3922,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcane Barrier",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN061",
@@ -3200,6 +3943,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcanite Magician",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 7,
+			"ak": 400,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN043",
@@ -3218,6 +3968,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arcanite Magician/Assault Mode",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 9,
+			"ak": 900,
+			"df": 2300,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN021",
@@ -3235,6 +3992,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Archfiend General",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 2100,
+			"df": 800,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN019",
@@ -3254,6 +4017,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Archfiend Marmot of Nefariousness",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 400,
+			"df": 600,
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TP6-EN016",
@@ -3270,6 +4039,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Archfiend of Gilfer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2200,
+			"df": 2500,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2005-01-01",
 			"fs": [
 				"JMP-EN003",
@@ -3286,6 +4062,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Archfiend Soldier",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-057",
@@ -3302,6 +4084,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Archfiend Zombie-Skull",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN042",
@@ -3320,6 +4108,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Archfiend's Oath",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-092",
@@ -3339,6 +4129,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Archfiend's Roar",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-099",
@@ -3358,6 +4150,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Archlord Kristya",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2300,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN096",
@@ -3396,6 +4195,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Archlord Zerato",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2300,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-034",
@@ -3426,6 +4231,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armageddon Knight",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN021",
@@ -3445,6 +4256,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armaill",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 700,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-079",
@@ -3461,6 +4278,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armed Changer",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN045",
@@ -3480,6 +4300,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armed Dragon LV10",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 10,
+			"ak": 3000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-02-08",
 			"fs": [
 				"DP2-EN013",
@@ -3499,6 +4325,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armed Dragon LV3",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 1200,
+			"df": 900,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN013",
@@ -3518,6 +4350,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armed Dragon LV5",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 2400,
+			"df": 1700,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN014",
@@ -3548,6 +4387,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armed Dragon LV7",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN015",
@@ -3574,6 +4419,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armed Ninja",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 1,
+			"ak": 300,
+			"df": 300,
+			"tg": 1,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-106",
@@ -3596,6 +4447,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armed Samurai - Ben Kei",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 500,
+			"df": 800,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN023",
@@ -3615,6 +4472,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armed Sea Hunter",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 4,
+			"ak": 1800,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN025",
@@ -3637,6 +4500,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armityle the Chaos Phantasm",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 12,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN091",
@@ -3655,6 +4524,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armor Break",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-055",
@@ -3671,6 +4542,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armor Breaker",
 			"t": "Union Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 800,
+			"df": 800,
+			"tg": 1,
+			"tgn": "both when it becomes an Equip Card and the second effect",
 			"d": "2008-01-26",
 			"fs": [
 				"DP06-EN009",
@@ -3697,6 +4575,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armor Exe",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 2400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-075",
@@ -3716,6 +4600,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armored Axon Kicker",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN029",
@@ -3745,6 +4635,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armored Cybern",
 			"t": "Union Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 0,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "both when it becomes an Equip Card and the second effect",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN009",
@@ -3764,6 +4661,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armored Glass",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-019",
@@ -3780,6 +4679,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armored Lizard",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-005",
@@ -3796,6 +4701,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armored Starfish",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 850,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-116",
@@ -3812,6 +4723,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armored Zombie",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1500,
+			"df": 0,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-013",
@@ -3828,6 +4745,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armoroid",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 2700,
+			"df": 2000,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN099",
@@ -3847,6 +4770,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Armory Arm",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2009-02-24",
 			"fs": [
 				"DP08-EN016",
@@ -3893,6 +4823,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Array of Revealing Light",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-029",
@@ -3912,6 +4844,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arsenal Bug",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 2000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-007",
@@ -3931,6 +4869,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arsenal Robber",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-048",
@@ -3947,6 +4887,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Arsenal Summoner",
 			"t": "Flip Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-004",
@@ -3969,6 +4915,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ascending Soul",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN059",
@@ -3999,6 +4947,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Assault Armor",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN092",
@@ -4018,6 +4969,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Assault Beast",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN024",
@@ -4034,6 +4991,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Assault Counter",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN075",
@@ -4050,6 +5009,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Assault Mercenary",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 300,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN023",
@@ -4069,6 +5034,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Assault Mode Activate",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN063",
@@ -4088,6 +5055,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Assault on GHQ",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN056",
@@ -4107,6 +5077,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Assault Overload",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN051",
@@ -4126,6 +5098,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Assault Revival",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN053",
@@ -4145,6 +5120,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Assault Slash",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN074",
@@ -4161,6 +5138,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Assault Teleport",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN052",
@@ -4180,6 +5159,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Astral Barrier",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN059",
@@ -4199,6 +5180,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Asura Priest",
 			"t": "Spirit Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-071",
@@ -4253,6 +5240,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aswan Apparition",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 500,
+			"df": 500,
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-064",
@@ -4282,6 +5275,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "At One With the Sword",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN079",
@@ -4308,6 +5304,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Athena",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 7,
+			"ak": 2600,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN018",
@@ -4327,6 +5330,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Atlantean Pikeman",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 2,
+			"ak": 1400,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN002",
@@ -4343,6 +5352,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Atomic Firefly",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 100,
+			"df": 200,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-024",
@@ -4369,6 +5384,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Attack and Receive",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-054",
@@ -4395,6 +5412,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Attack of the Cornered Rat",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN075",
@@ -4414,6 +5433,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Attack Pheromones",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN048",
@@ -4433,6 +5454,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Attack Reflector Unit",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN051",
@@ -4452,6 +5475,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aurkus, Lightsworn Druid",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast-Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN081",
@@ -4486,6 +5515,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aussa the Earth Charmer",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 500,
+			"df": 1500,
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN026",
@@ -4508,6 +5543,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Automatic Laser",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN074",
@@ -4527,6 +5564,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Autonomous Action Unit",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-032",
@@ -4553,6 +5593,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Avalanching Aussa",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 800,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "continuously only after the monster is Summoned",
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN026",
@@ -4583,6 +5630,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Avatar of The Pot",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1200,
+			"df": 1300,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-016",
@@ -4602,6 +5655,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Avenging Knight Parshath",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2600,
+			"df": 2100,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN000",
@@ -4627,6 +5687,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Axe of Despair",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-002",
@@ -4646,6 +5709,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Axe Raider",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1150,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-002",
@@ -4662,6 +5731,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Aztekipede, the Worm Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1900,
+			"df": 400,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN089",
@@ -4681,6 +5756,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Baby Dragon",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 1200,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-061",
@@ -4697,6 +5778,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Babycerasaurus",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN022",
@@ -4713,6 +5800,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Back to Square One",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN044",
@@ -4729,6 +5818,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Backfire",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-046",
@@ -4748,6 +5839,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Backs to the Wall",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN052",
@@ -4767,6 +5860,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Backup Soldier",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-028",
@@ -4793,6 +5888,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bad Reaction to Simochi",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-093",
@@ -4823,6 +5920,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bait Doll",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-096",
@@ -4849,6 +5948,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ballista of Rampart Smashing",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN046",
@@ -4868,6 +5970,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Balloon Lizard",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 500,
+			"df": 1900,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-072",
@@ -4894,6 +6002,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bamboo Scrap",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN075",
@@ -4913,6 +6023,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Banisher of the Light",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-078",
@@ -4939,6 +6055,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Banisher of the Radiance",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 1600,
+			"df": 0,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN022",
@@ -4956,6 +6078,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Banner of Courage",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-089",
@@ -4975,6 +6099,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bark of Dark Ruler",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-010",
@@ -4994,6 +6120,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Baron of the Fiend Sword",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1550,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-036",
@@ -5010,6 +6142,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Barrel Behind the Door",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-095",
@@ -5029,6 +6163,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Barrel Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2600,
+			"df": 2200,
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-126",
@@ -5045,6 +6185,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Barrier Statue of the Abyss",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN018",
@@ -5099,6 +6245,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Barrier Statue of the Drought",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN022",
@@ -5118,6 +6270,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Barrier Statue of the Heavens",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN023",
@@ -5137,6 +6295,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Barrier Statue of the Inferno",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN020",
@@ -5156,6 +6320,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Barrier Statue of the Stormwinds",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN021",
@@ -5175,6 +6345,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Barrier Statue of the Torrent",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN019",
@@ -5194,6 +6370,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Basic Insect",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 500,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-008",
@@ -5210,6 +6392,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battery Charger",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN041",
@@ -5229,6 +6413,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Batteryman AA",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 3,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN030",
@@ -5245,6 +6435,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Batteryman C",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 2,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN030",
@@ -5264,6 +6460,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Batteryman Charger",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN030",
@@ -5280,6 +6482,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Batteryman D",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 1,
+			"ak": 0,
+			"df": 1900,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN030",
@@ -5296,6 +6504,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Batteryman Industrial Strength",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 8,
+			"ak": 2600,
+			"df": 0,
+			"tg": 1,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN031",
@@ -5315,6 +6529,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Batteryman Micro-Cell",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN032",
@@ -5338,6 +6558,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battle Fader",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN006",
@@ -5376,6 +6602,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battle Footballer",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1000,
+			"df": 2100,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-001",
@@ -5392,6 +6624,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battle Mania",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN063",
@@ -5442,6 +6676,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battle of the Elements",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN075",
@@ -5461,6 +6697,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battle Ox",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-005",
@@ -5477,6 +6719,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battle-Scarred",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-097",
@@ -5496,6 +6740,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battle Steer",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-064",
@@ -5512,6 +6762,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battle Teleportation",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN072",
@@ -5531,6 +6783,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battle Tuned",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN048",
@@ -5557,6 +6812,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Battlestorm",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN000",
@@ -5573,6 +6835,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bazoo the Soul-Eater",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1600,
+			"df": 900,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-064",
@@ -5592,6 +6860,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bean Soldier",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-018",
@@ -5608,6 +6882,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beast Fangs",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-041",
@@ -5624,6 +6901,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beast King Barbaros",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 8,
+			"ak": 3000,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-06-01",
 			"fs": [
 				"JUMP-EN032",
@@ -5641,6 +6924,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beast Machine King Barbaros Ür",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 8,
+			"ak": 3800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN097",
@@ -5659,6 +6948,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beast of Talwar",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2400,
+			"df": 2150,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-103",
@@ -5676,6 +6971,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beast of the Pharaoh",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 400,
+			"df": 600,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN032",
@@ -5695,6 +6996,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beast Soul Swap",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN055",
@@ -5714,6 +7018,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beast Striker",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1850,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN085",
@@ -5730,6 +7040,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beastking of the Swamps",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-014",
@@ -5749,6 +7065,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beautiful Headhuntress",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-011",
@@ -5765,6 +7087,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beaver Warrior",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-064",
@@ -5781,6 +7109,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beckoning Light",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-053",
@@ -5801,6 +7131,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bee List Soldier",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 500,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN036",
@@ -5817,6 +7153,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beelze Frog",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 1200,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN026",
@@ -5833,6 +7175,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Begone, Knave!",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-107",
@@ -5852,6 +7196,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Behegon",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1350,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN014",
@@ -5868,6 +7218,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Behemoth the King of All Animals",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 7,
+			"ak": 2700,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN014",
@@ -5887,6 +7244,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beiige, Vanguard of Dark World",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1300,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN020",
@@ -5938,6 +7301,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Belial - Marquis of Darkness",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2400,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN099",
@@ -5957,6 +7326,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bending Destiny",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN066",
@@ -5976,6 +7347,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Berfomet",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 1400,
+			"df": 1800,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN091",
@@ -5995,6 +7372,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Berserk Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 8,
+			"ak": 3500,
+			"df": 0,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-019",
@@ -6014,6 +7397,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Berserk Gorilla",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 2000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-013",
@@ -6033,6 +7422,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Berserker Crush",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN029",
@@ -6064,6 +7456,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Berserking",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN089",
@@ -6080,6 +7475,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "B.E.S. Big Core MK-2",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1100,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN030",
@@ -6096,6 +7497,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "B.E.S. Big Core",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1100,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN030",
@@ -6112,6 +7519,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "B.E.S. Covered Core",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2500,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN013",
@@ -6138,6 +7551,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "B.E.S. Crystal Core",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 2100,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN021",
@@ -6157,6 +7577,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "B.E.S. Tetran",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 1800,
+			"df": 2300,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN017",
@@ -6173,6 +7600,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Beta The Magnet Warrior",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-02-16",
 			"fs": [
 				"DOR-002",
@@ -6189,6 +7622,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bickuribox",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": 2300,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-093",
@@ -6205,6 +7644,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bicular",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 200,
+			"df": 200,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN002",
@@ -6224,6 +7669,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Big Bang Shot",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-086",
@@ -6243,6 +7691,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Big Burn",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-047",
@@ -6262,6 +7712,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Big Evolution Pill",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-10-20",
 			"fs": [
 				"SD09-EN017",
@@ -6278,6 +7730,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Big Eye",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-017",
@@ -6297,6 +7755,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Big Koala",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 7,
+			"ak": 2700,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-004",
@@ -6313,6 +7777,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Big Piece Golem",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 5,
+			"ak": 2100,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN008",
@@ -6329,6 +7799,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Big Shield Gardna",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 100,
+			"df": 2600,
+			"tg": 0,
 			"d": "2004-10-12",
 			"fs": [
 				"DB1-EN097",
@@ -6348,6 +7824,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Big-Tusked Mammoth",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN015",
@@ -6367,6 +7849,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Big Wave Small Wave",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN046",
@@ -6386,6 +7870,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bio-Mage",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 1150,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-043",
@@ -6402,6 +7892,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Birdface",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-005",
@@ -6421,6 +7917,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Birthright",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN057",
@@ -6437,6 +7935,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bite Shoes",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 500,
+			"df": 300,
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-080",
@@ -6456,6 +7960,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bitelon",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN023",
@@ -6472,6 +7982,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Brutdrago",
 			"t": "Synchro Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2600,
+			"tg": 1,
+			"tgn": "the first effect and the first part of the second effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN043",
@@ -6490,6 +8007,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Dragon's Chick",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 1,
+			"ak": 800,
+			"df": 500,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN017",
@@ -6508,6 +8031,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Garden",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 1,
+			"tgn": "the second part of the second effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN048",
@@ -6575,6 +8101,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Horn of Heaven",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN060",
@@ -6594,6 +8122,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Illusion Ritual",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-051",
@@ -6610,6 +8140,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Luster Ritual",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"SYE-025",
@@ -6625,7 +8157,17 @@ window.EDCARDS=[
 		"passcode": "72989439",
 		"page": {
 			"en": "Black Luster Soldier - Envoy of the Beginning",
+			"ab": [
+				"BLS"
+			],
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-025",
@@ -6677,6 +8219,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Luster Soldier",
 			"t": "Ritual Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"SYE-024",
@@ -6693,6 +8241,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Magic Ritual",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN002",
@@ -6709,6 +8259,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Pendant",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-003",
@@ -6728,6 +8281,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Potan",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 200,
+			"df": 100,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN029",
@@ -6747,6 +8306,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Ptera",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dinosaur",
+			"lv": 3,
+			"ak": 1000,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN018",
@@ -6762,7 +8327,17 @@ window.EDCARDS=[
 		"passcode": "73580471",
 		"page": {
 			"en": "Black Rose Dragon",
+			"ab": [
+				"BRD"
+			],
 			"t": "Synchro Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2400,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CT05-EN003",
@@ -6791,6 +8366,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Salvo",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 100,
+			"df": 1100,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN015",
@@ -6810,6 +8392,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Skull Dragon",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 9,
+			"ak": 3200,
+			"df": 2500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-018",
@@ -6827,6 +8415,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Stego",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN019",
@@ -6843,6 +8437,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Tyranno",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-075",
@@ -6862,6 +8462,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Veloci",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1800,
+			"df": 300,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN033",
@@ -6878,6 +8484,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Black Whirlwind",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN051",
@@ -6905,6 +8513,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackland Fire Dragon",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-062",
@@ -6921,6 +8535,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing Armed Wing",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN041",
@@ -6939,6 +8559,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing Armor Master",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 7,
+			"ak": 2500,
+			"df": 1500,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN041",
@@ -6968,6 +8594,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Blizzard the Far North",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 2,
+			"ak": 1300,
+			"df": 0,
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN010",
@@ -6988,6 +8620,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Bora the Spear",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1700,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN009",
@@ -7006,6 +8644,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Elphin the Raven",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1200,
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN013",
@@ -7025,6 +8669,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Fane the Steel Chain",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 2,
+			"ak": 500,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN006",
@@ -7044,6 +8695,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Gale the Whirlwind",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 1300,
+			"df": 400,
+			"tg": 1,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN008",
@@ -7083,6 +8740,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Kalut the Moon Shadow",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN012",
@@ -7102,6 +8765,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Mistral the Silver Shield",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 2,
+			"ak": 100,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN004",
@@ -7121,6 +8790,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Shura the Blue Flame",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-03-10",
 			"fs": [
 				"RGBT-ENPP2",
@@ -7178,6 +8853,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Silverwind the Ascendant",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN041",
@@ -7196,6 +8878,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Sirocco the Dawn",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 5,
+			"ak": 2000,
+			"df": 900,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN010",
@@ -7226,6 +8915,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blackwing - Vayu the Emblem of Honor",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 1,
+			"ak": 800,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the first part of the second effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN005",
@@ -7268,6 +8964,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blade Knight",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-09-01",
 			"fs": [
 				"CT1-EN002",
@@ -7287,6 +8989,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blade Rabbit",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 400,
+			"df": 300,
+			"tg": 1,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN018",
@@ -7303,6 +9011,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blade Skater",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN003",
@@ -7319,6 +9033,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bladefly",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 600,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-118",
@@ -7335,6 +9055,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blast Asmodian",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1000,
+			"df": 300,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN016",
@@ -7354,6 +9080,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blast Held by a Tribute",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-104",
@@ -7373,6 +9101,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blast Juggler",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 800,
+			"df": 900,
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-034",
@@ -7392,6 +9126,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blast Magician",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1700,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN020",
@@ -7411,6 +9152,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blast Sphere",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1400,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2008-01-16",
 			"fs": [
 				"JUMP-EN019",
@@ -7430,6 +9178,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blast with Chain",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both when it becomes an Equip Card and the last effect",
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-088",
@@ -7449,6 +9200,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blasting Fuse",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN049",
@@ -7468,6 +9221,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blasting the Ruins",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-048",
@@ -7487,6 +9242,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blaze Accelerator",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the second part of the effect",
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN040",
@@ -7513,6 +9271,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blazewing Butterfly",
 			"t": "Gemini Monster",
+			"at": "FIRE",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the second to last effect",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN089",
@@ -7532,6 +9297,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blazing Hiita",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 800,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "continuously only after the monster is Summoned",
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN028",
@@ -7551,6 +9323,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blazing Inpachi",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1850,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-061",
@@ -7567,6 +9345,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blessings of the Nile",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-090",
@@ -7583,6 +9363,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blind Destruction",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-086",
@@ -7602,6 +9384,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blindly Loyal Goblin",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-022",
@@ -7621,6 +9409,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blizzard Dragon",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 1,
 			"d": "2007-11-30",
 			"fs": [
 				"YDB1-EN001",
@@ -7637,6 +9431,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blizzard Warrior",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1400,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN002",
@@ -7663,6 +9463,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blizzed, Defender of the Ice Barrier",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 1,
+			"ak": 300,
+			"df": 500,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN001",
@@ -7689,6 +9495,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Block Attack",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-133",
@@ -7705,6 +9513,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blocker",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 850,
+			"df": 1800,
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN017",
@@ -7721,6 +9535,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blockman",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2006-03-09",
 			"fs": [
 				"DPK-ENSE1",
@@ -7740,6 +9560,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blowback Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1200,
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-022",
@@ -7759,6 +9585,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blue-Eyes Shining Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 10,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2004-08-13",
 			"fs": [
 				"MOV-EN001",
@@ -7775,6 +9607,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blue-Eyes Toon Dragon",
 			"t": "Toon Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-000",
@@ -7798,6 +9636,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blue-Eyes Ultimate Dragon",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 12,
+			"ak": 4500,
+			"df": 3800,
+			"tg": 0,
 			"d": "2006-01-01",
 			"fs": [
 				"JMP-EN005",
@@ -7814,6 +9658,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blue-Eyes White Dragon",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-001",
@@ -7830,6 +9680,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blue Medicine",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-008",
@@ -7846,6 +9698,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blue Thunder T-45",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN038",
@@ -7868,6 +9726,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Blue-Winged Crown",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-122",
@@ -7884,6 +9748,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Boar Soldier",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 2000,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-089",
@@ -7900,6 +9770,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bokoichi the Freightening Car",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN003",
@@ -7916,6 +9792,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bombardment Beetle",
 			"t": "Flip Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 400,
+			"df": 900,
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-087",
@@ -7935,6 +9817,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bonding - H2O",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN043",
@@ -7954,6 +9838,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bone Crusher",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1600,
+			"df": 200,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN083",
@@ -7970,6 +9861,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bone Temple Block",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN077",
@@ -7989,6 +9883,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Boneheimer",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 850,
+			"df": 400,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-057",
@@ -8005,6 +9905,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Book of Eclipse",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN062",
@@ -8031,6 +9933,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Book of Life",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-033",
@@ -8060,7 +9965,12 @@ window.EDCARDS=[
 		"passcode": "14087893",
 		"page": {
 			"en": "Book of Moon",
+			"ab": [
+				"BoM"
+			],
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-035",
@@ -8115,6 +10025,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Book of Secret Arts",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-043",
@@ -8131,6 +10044,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Book of Taiyou",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-034",
@@ -8157,6 +10072,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Boot-Up Soldier - Dread Dynamo",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 0,
+			"df": 2000,
+			"tg": 0,
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN004",
@@ -8173,6 +10094,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Boss Rush",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN047",
@@ -8192,6 +10115,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Botanical Girl",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1100,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN027",
@@ -8208,6 +10137,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Botanical Lion",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1600,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN099",
@@ -8227,6 +10162,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bottom Dweller",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 5,
+			"ak": 1650,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-039",
@@ -8243,6 +10184,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bottomless Shifting Sand",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-043",
@@ -8261,7 +10204,12 @@ window.EDCARDS=[
 		"passcode": "29401950",
 		"page": {
 			"en": "Bottomless Trap Hole",
+			"ab": [
+				"BtH"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-092",
@@ -8322,6 +10270,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bountiful Artemis",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1700,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN020",
@@ -8341,6 +10295,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bowganian",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-029",
@@ -8360,6 +10320,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Brain Control",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN038",
@@ -8381,6 +10343,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Brain Crusher",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 7,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-01-02",
 			"fs": [
 				"GX03-EN001",
@@ -8397,6 +10365,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Brain Golem",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN027",
@@ -8419,6 +10393,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Brain Jacker",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 200,
+			"df": 900,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN034",
@@ -8441,6 +10422,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Brain Research Lab",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN057",
@@ -8460,6 +10443,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Brainwashing Beam",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN060",
@@ -8476,6 +10462,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Branch!",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN046",
@@ -8495,6 +10483,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Break! Draw!",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN052",
@@ -8514,6 +10505,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Breaker the Magical Warrior",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-071",
@@ -8534,6 +10532,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Breakthrough!",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN051",
@@ -8553,6 +10553,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Breath of Light",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"DL10-EN001",
@@ -8569,6 +10571,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Brionac, Dragon of the Ice Barrier",
 			"t": "Synchro Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1400,
+			"tg": 1,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN022",
@@ -8601,6 +10609,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Broken Bamboo Sword",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN062",
@@ -8617,6 +10628,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Broken Blocker",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN069",
@@ -8636,6 +10649,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Broww, Huntsman of Dark World",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1400,
+			"df": 800,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN021",
@@ -8694,6 +10713,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Brron, Mad King of Dark World",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1800,
+			"df": 400,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN022",
@@ -8713,6 +10738,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Brutal Potion",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2007-12-07",
 			"fs": [
 				"GX05-EN003",
@@ -8729,6 +10757,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bubble Blaster",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2006-02-08",
 			"fs": [
 				"DP1-EN023",
@@ -8745,6 +10776,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bubble Crash",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-090",
@@ -8764,6 +10797,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bubble Illusion",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2006-02-08",
 			"fs": [
 				"DP1-EN024",
@@ -8780,6 +10815,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bubble Shuffle",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "both parts of the first effect",
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN046",
@@ -8799,6 +10837,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Bubonic Vermin",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 900,
+			"df": 600,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-057",
@@ -8818,6 +10862,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Burden of the Mighty",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-12-04",
 			"fs": [
 				"WC08-EN002",
@@ -8845,6 +10891,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Burglar",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 850,
+			"df": 800,
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TP6-EN019",
@@ -8860,7 +10912,12 @@ window.EDCARDS=[
 		"passcode": "48976825",
 		"page": {
 			"en": "Burial from a Different Dimension",
+			"ab": [
+				"BfaDD"
+			],
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2007-02-07",
 			"fs": [
 				"DP03-EN026",
@@ -8880,6 +10937,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Burning Algae",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 3,
+			"ak": 500,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-062",
@@ -8899,6 +10962,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Burning Beast",
 			"t": "Union Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "both when it becomes an Equip Card and the second effect",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-016",
@@ -8918,6 +10988,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Burning Land",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-061",
@@ -8934,6 +11006,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Burning Skull Head",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1000,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2009-05-19",
 			"fs": [
 				"WB01-EN003",
@@ -8950,6 +11029,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Burning Spear",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-010",
@@ -8966,6 +11048,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Burst Breath",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-049",
@@ -8982,6 +11066,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Burst Return",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-08",
 			"fs": [
 				"DP1-EN022",
@@ -8998,6 +11084,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Burst Stream of Destruction",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-038",
@@ -9017,6 +11105,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Buster Blader",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2600,
+			"df": 2300,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-050",
@@ -9033,6 +11127,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Buster Rancher",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-085",
@@ -9052,6 +11149,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Butterfly Dagger - Elma",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-032",
@@ -9072,6 +11172,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "By Order of the Emperor",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-04-02",
 			"fs": [
 				"SDDE-EN029",
@@ -9091,6 +11193,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Byroad Sacrifice",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN055",
@@ -9107,6 +11211,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Byser Shock",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 800,
+			"df": 600,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-103",
@@ -9126,6 +11236,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cactus Bouncer",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1800,
+			"df": 300,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN084",
@@ -9142,6 +11258,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cactus Fighter",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1900,
+			"df": 400,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN082",
@@ -9162,6 +11284,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Caius the Shadow Monarch",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-04-02",
 			"fs": [
 				"SDDE-EN001",
@@ -9181,6 +11310,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Call of Darkness",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-05-12",
 			"fs": [
 				"CP06-EN006",
@@ -9197,6 +11328,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Call of the Earthbound",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN096",
@@ -9215,6 +11348,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Call of the Grave",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-005",
@@ -9230,7 +11365,12 @@ window.EDCARDS=[
 		"passcode": "97077563",
 		"page": {
 			"en": "Call of the Haunted",
+			"ab": [
+				"CotH"
+			],
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2004-10-12",
 			"fs": [
 				"PSV-012",
@@ -9265,6 +11405,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Call of the Mummy",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-038",
@@ -9284,6 +11426,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Call of the Reaper",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN070",
@@ -9303,6 +11447,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Calming Magic",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN062",
@@ -9322,6 +11468,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cannon Soldier MK-2",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN035",
@@ -9338,6 +11490,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cannon Soldier",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-106",
@@ -9354,6 +11512,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cannonball Spear Shellfish",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-085",
@@ -9370,6 +11534,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Canyon",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2006-05-15",
 			"fs": [
 				"SD7-EN016",
@@ -9386,6 +11552,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Card Blocker",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 400,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN093",
@@ -9405,6 +11577,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Card Destruction",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-042",
@@ -9425,6 +11599,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Card Ejector",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 400,
+			"df": 400,
+			"tg": 1,
 			"d": "2008-03-11",
 			"fs": [
 				"DPCT-EN001",
@@ -9441,6 +11621,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Card Guard",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1600,
+			"df": 500,
+			"tg": 1,
+			"tgn": "the third effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN085",
@@ -9460,6 +11647,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Card of Safe Return",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-029",
@@ -9480,6 +11669,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Card of Sanctity",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-05-15",
 			"fs": [
 				"EP1-EN000",
@@ -9499,6 +11690,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Card Rotator",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN045",
@@ -9518,6 +11711,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Card Shuffle",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-080",
@@ -9534,6 +11729,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Card Trader",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN046",
@@ -9552,6 +11749,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Card Trooper",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 400,
+			"df": 400,
+			"tg": 0,
 			"d": "2007-02-07",
 			"fs": [
 				"DP03-EN009",
@@ -9580,6 +11783,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cards of Consonance",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN045",
@@ -9599,6 +11804,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Carrierroid",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1000,
+			"df": 800,
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN015",
@@ -9615,6 +11826,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Castle Gate",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 6,
+			"ak": 0,
+			"df": 2400,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN091",
@@ -9634,6 +11851,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Castle of Dark Illusions",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 920,
+			"df": 1930,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-073",
@@ -9653,6 +11876,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Castle Walls",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-049",
@@ -9672,6 +11897,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Catapult Turtle",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 5,
+			"ak": 1000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-075",
@@ -9692,6 +11923,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Catnipped Kitty",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 0,
+			"df": 500,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN013",
@@ -9711,6 +11949,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Catoblepas and the Witch of Fate",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1800,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN014",
@@ -9730,6 +11974,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cat's Ear Tribe",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 1,
+			"ak": 200,
+			"df": 100,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-081",
@@ -9746,6 +11996,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cave Dragon",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 2000,
+			"df": 100,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-040",
@@ -9765,6 +12021,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ceasefire",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-030",
@@ -9784,6 +12042,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Celestia, Lightsworn Angel",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 5,
+			"ak": 2300,
+			"df": 200,
+			"tg": 1,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN024",
@@ -9803,6 +12067,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Celestial Transformation",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN044",
@@ -9822,6 +12088,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cell Explosion Virus",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN076",
@@ -9838,6 +12106,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Celtic Guardian",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-007",
@@ -9854,6 +12128,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cemetary Bomb",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN059",
@@ -9872,6 +12148,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Centrifugal Field",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 1,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN045",
@@ -9891,6 +12169,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ceremonial Bell",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 0,
+			"df": 1850,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-092",
@@ -9907,6 +12191,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cestus of Dagla",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-090",
@@ -9926,6 +12213,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chain Burst",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN056",
@@ -9942,6 +12231,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chain Destruction",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-006",
@@ -9961,6 +12253,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chain Detonation",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN054",
@@ -9977,6 +12271,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chain Disappearance",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-052",
@@ -10011,6 +12307,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chain Energy",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-046",
@@ -10030,6 +12328,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chain Healing",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN053",
@@ -10046,6 +12346,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chain Material",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN067",
@@ -10065,6 +12367,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chain Strike",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN043",
@@ -10092,6 +12396,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chain Summoning",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN057",
@@ -10111,6 +12417,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chain Thrasher",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 600,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN015",
@@ -10130,6 +12442,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chainsaw Insect",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 2400,
+			"df": 0,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN021",
@@ -10149,6 +12467,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chamberlain of the Six Samurai",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN001",
@@ -10165,6 +12489,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Change of Heart",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-032",
@@ -10185,6 +12511,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Change of Hero - Reflector Ray",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN049",
@@ -10201,6 +12529,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Changing Destiny",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN063",
@@ -10220,6 +12551,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chaos Burst",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-09-18",
 			"fs": [
 				"GX04-EN003",
@@ -10236,6 +12570,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chaos Command Magician",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1900,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-068",
@@ -10254,7 +12594,16 @@ window.EDCARDS=[
 		"passcode": "82301904",
 		"page": {
 			"en": "Chaos Emperor Dragon - Envoy of the End",
+			"ab": [
+				"CED"
+			],
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-000",
@@ -10275,6 +12624,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chaos-End Master",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN092",
@@ -10295,6 +12650,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chaos End",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-036",
@@ -10311,6 +12668,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chaos Greed",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-038",
@@ -10327,6 +12686,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chaos Necromancer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-017",
@@ -10346,6 +12711,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chaos Sorcerer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 2300,
+			"df": 2000,
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-023",
@@ -10374,6 +12745,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chaosrider Gustaph",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-018",
@@ -10393,6 +12770,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Charcoal Inpachi",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 1,
+			"ak": 100,
+			"df": 2100,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN001",
@@ -10408,7 +12791,12 @@ window.EDCARDS=[
 		"passcode": "94886282",
 		"page": {
 			"en": "Charge of the Light Brigade",
+			"ab": [
+				"CoLB"
+			],
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN089",
@@ -10429,6 +12817,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Charm of Shabti",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-074",
@@ -10448,6 +12842,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Charubin the Fire Knight",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 3,
+			"ak": 1100,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-015",
@@ -10464,6 +12864,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Checkmate",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-089",
@@ -10482,8 +12884,14 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chimaera, the Master of Beasts",
 			"t": "Im Format nicht erlaubt",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 9,
+			"ak": 3000,
+			"df": 3000,
 			"b": 3,
 			"ct": "This card Cannot be Special Summoned. To Tribute Summon this card, you must Tribute 3 Beast monsters. If this card attacks your opponent directly and reduces their LP to 0, you win the Match.",
+			"tg": 0,
 			"d": "2007-07-28",
 			"fs": [
 				"WCPS-EN701",
@@ -10498,6 +12906,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chimera the Flying Mythical Beast",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Beast",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1800,
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN092",
@@ -10517,6 +12931,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chimeratech Fortress Dragon",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-03-01",
 			"fs": [
 				"JUMP-EN031",
@@ -10536,6 +12956,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chimeratech Overdragon",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 9,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN034",
@@ -10555,6 +12981,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chiron the Mage",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 1,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN021",
@@ -10574,6 +13006,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chopman the Desperate Outlaw",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1100,
+			"df": 500,
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-010",
@@ -10593,6 +13031,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chorus of Sanctuary",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-037",
@@ -10609,6 +13049,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chosen One",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-014",
@@ -10628,6 +13070,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chrysalis Chicky",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 2,
+			"ak": 600,
+			"df": 400,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN008",
@@ -10644,6 +13092,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chrysalis Dolphin",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 2,
+			"ak": 400,
+			"df": 600,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN006",
@@ -10663,6 +13117,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chrysalis Larva",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 300,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN010",
@@ -10679,6 +13139,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chrysalis Mole",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 2,
+			"ak": 700,
+			"df": 100,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN011",
@@ -10695,6 +13161,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chrysalis Pantail",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 800,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN007",
@@ -10711,6 +13183,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chrysalis Pinny",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 100,
+			"df": 700,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN009",
@@ -10727,6 +13205,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chthonian Alliance",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN044",
@@ -10746,6 +13227,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chthonian Blast",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN050",
@@ -10765,6 +13248,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chthonian Emperor Dragon",
 			"t": "Gemini Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN019",
@@ -10782,6 +13271,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chthonian Polymer",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN057",
@@ -10801,6 +13292,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chthonian Soldier",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN010",
@@ -10823,6 +13320,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Chu-Ske the Mouse Fighter",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1200,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN003",
@@ -10839,6 +13342,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cipher Soldier",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1350,
+			"df": 1800,
+			"tg": 0,
 			"d": "2004-02-10",
 			"fs": [
 				"TFK-EN002",
@@ -10856,6 +13365,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Claw Reacher",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1000,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-018",
@@ -10872,6 +13387,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Clay Charge",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-08",
 			"fs": [
 				"DP1-EN030",
@@ -10888,6 +13405,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Clear Vice Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": -1,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN098",
@@ -10907,6 +13430,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Clear World",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 1,
+			"tgn": "the EARTH effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN099",
@@ -10926,6 +13452,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloak and Dagger",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN059",
@@ -10945,6 +13473,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Clock Tower Prison",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN048",
@@ -10964,6 +13494,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloning",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-01-16",
 			"fs": [
 				"JUMP-EN022",
@@ -10980,6 +13512,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Acid Cloud",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 500,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN010",
@@ -11006,6 +13545,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Altus",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1300,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN012",
@@ -11025,6 +13570,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Cirrostratus",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 900,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN011",
@@ -11044,6 +13596,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Eye of the Typhoon",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Aqua",
+			"lv": 8,
+			"ak": 3000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN005",
@@ -11063,6 +13621,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Ghost Fog",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN006",
@@ -11082,6 +13646,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Nimbusman",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fairy",
+			"lv": 5,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN007",
@@ -11101,6 +13671,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Poison Cloud",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 0,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN009",
@@ -11120,6 +13696,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Sheep Cloud",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN008",
@@ -11136,6 +13718,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Smoke Ball",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 200,
+			"df": 600,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN002",
@@ -11152,6 +13740,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian Squall",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN052",
@@ -11171,6 +13761,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Storm Dragon",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1000,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN040",
@@ -11188,6 +13784,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cloudian - Turbulence",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 800,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN013",
@@ -11207,6 +13809,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Clown Zombie",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 2,
+			"ak": 1350,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TP6-EN020",
@@ -11223,6 +13831,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Coach Goblin",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-015",
@@ -11242,6 +13856,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cobra Jar",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 2,
+			"ak": 600,
+			"df": 300,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-075",
@@ -11264,6 +13884,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cobraman Sakuzy",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 800,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-032",
@@ -11280,6 +13906,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cockroach Knight",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 800,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-029",
@@ -11296,6 +13928,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cocoon of Evolution",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 0,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-011",
@@ -11315,6 +13954,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cocoon Party",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN048",
@@ -11334,6 +13975,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cocoon Rebirth",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN050",
@@ -11353,6 +13996,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cocoon Veil",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN065",
@@ -11372,6 +14017,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Codarus",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN032",
@@ -11391,6 +14042,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Code A Ancient Ruins",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN088",
@@ -11410,6 +14064,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Coffin Seller",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-093",
@@ -11429,6 +14085,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cold Enchanter",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN096",
@@ -11446,6 +14109,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cold Wave",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-062",
@@ -11478,6 +14143,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Collected Power",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-078",
@@ -11497,6 +14165,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Colossal Fighter",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2800,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN043",
@@ -11520,6 +14195,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Colossal Fighter/Assault Mode",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 10,
+			"ak": 3300,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN000",
@@ -11537,6 +14219,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Colosseum - Cage of the Gladiator Beasts",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN054",
@@ -11556,6 +14240,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Combination Attack",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-030",
@@ -11575,6 +14261,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Combo Fighter",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN028",
@@ -11594,6 +14286,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Combo Master",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 2200,
+			"df": 1500,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN029",
@@ -11613,6 +14311,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Command Knight",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1900,
+			"tg": 0,
 			"d": "2004-09-01",
 			"fs": [
 				"CT1-EN003",
@@ -11632,6 +14336,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Commander Covington",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1000,
+			"df": 600,
+			"tg": 0,
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN005",
@@ -11649,6 +14359,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Commander Gottoms, Swordmaster",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1600,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN013",
@@ -11672,6 +14388,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Commencement Dance",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-062",
@@ -11688,6 +14406,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Common Charity",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN072",
@@ -11704,6 +14424,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Common Soul",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN045",
@@ -11719,7 +14442,12 @@ window.EDCARDS=[
 		"passcode": "94192409",
 		"page": {
 			"en": "Compulsory Evacuation Device",
+			"ab": [
+				"CED"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-103",
@@ -11745,6 +14473,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Comrade Swordsman of Landstar",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN033",
@@ -11776,6 +14510,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Confusion Chaff",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN064",
@@ -11795,6 +14531,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Conscription",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN058",
@@ -11814,6 +14552,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Consecrated Light",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN033",
@@ -11833,6 +14577,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Contact Out",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN045",
@@ -11852,6 +14599,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Contact",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN037",
@@ -11868,6 +14617,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Continuous Destruction Punch",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-085",
@@ -11887,6 +14638,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Contract with Exodia",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-031",
@@ -11906,6 +14659,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Contract with the Abyss",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-086",
@@ -11925,6 +14680,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Contract with the Dark Master",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-087",
@@ -11941,6 +14698,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Convert Contact",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN047",
@@ -11960,6 +14719,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Convulsion of Nature",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-084",
@@ -11979,6 +14740,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Copy Plant",
 			"t": "Tuner Monster",
+			"at": "WIND",
+			"ra": "Plant",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN005",
@@ -11998,6 +14765,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Copycat",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
 			"d": "2008-01-16",
 			"fs": [
 				"JUMP-EN020",
@@ -12014,6 +14787,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Core Blast",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN072",
@@ -12033,6 +14808,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Core Blaster",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN053",
@@ -12052,6 +14830,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Core Compression",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN052",
@@ -12071,6 +14851,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Core Reinforcement",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN073",
@@ -12090,6 +14872,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Core Transport Unit",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN089",
@@ -12106,6 +14890,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Corroding Shark",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1100,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-020",
@@ -12122,6 +14912,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Corruption Cell \"A\"",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN037",
@@ -12141,6 +14933,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cosmic Fortress Gol'gar",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 5,
+			"ak": 2600,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "both the first part of the first effect and the last effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN044",
@@ -12160,6 +14959,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cosmic Horror Gangi'el",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 7,
+			"ak": 2600,
+			"df": 2000,
+			"tg": 1,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN029",
@@ -12179,6 +14984,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cosmo Queen",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 8,
+			"ak": 2900,
+			"df": 2450,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-002",
@@ -12195,6 +15006,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cost Down",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-053",
@@ -12214,6 +15027,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Counselor Lily",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN081",
@@ -12230,6 +15049,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Counter Cleaner",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN041",
@@ -12246,6 +15067,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Counter Counter",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN080",
@@ -12269,6 +15092,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Counter Gem",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP07-EN024",
@@ -12287,6 +15112,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Covering Fire",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN060",
@@ -12303,6 +15130,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crab Turtle",
 			"t": "Ritual Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 8,
+			"ak": 2550,
+			"df": 2500,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-069",
@@ -12319,6 +15152,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cranium Fish",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN083",
@@ -12335,6 +15174,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crass Clown",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1350,
+			"df": 1400,
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-078",
@@ -12351,6 +15196,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crawling Dragon #2",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-027",
@@ -12368,6 +15219,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crawling Dragon",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-012",
@@ -12384,6 +15241,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Creature Seizure",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN058",
@@ -12403,6 +15262,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Creature Swap",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-081",
@@ -12422,6 +15283,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Creeping Doom Manta",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN025",
@@ -12441,6 +15308,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crimson Fire",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN064",
@@ -12460,6 +15329,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crimson Ninja",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 1,
+			"ak": 300,
+			"df": 300,
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-006",
@@ -12479,6 +15354,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crimson Sentry",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-033",
@@ -12498,6 +15379,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Criosphinx",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 6,
+			"ak": 1200,
+			"df": 2400,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN013",
@@ -12517,6 +15404,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crop Circles",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN051",
@@ -12533,6 +15422,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cross Counter",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN049",
@@ -12552,6 +15443,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cross Porter",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 400,
+			"df": 400,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN002",
@@ -12571,6 +15468,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cross-Sword Beetle",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN035",
@@ -12587,6 +15490,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crusader of Endymion",
 			"t": "Gemini Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the first part of the last effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN030",
@@ -12606,6 +15516,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cry Havoc!",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN078",
@@ -12625,6 +15537,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cryomancer of the Ice Barrier",
 			"t": "Tuner Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 1300,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN003",
@@ -12641,6 +15559,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Abundance",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN035",
@@ -12660,6 +15580,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Beacon",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"HL05-EN003",
@@ -12679,6 +15601,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Beast Amber Mammoth",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1600,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN005",
@@ -12698,6 +15626,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Beast Amethyst Cat",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1200,
+			"df": 400,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN002",
@@ -12717,6 +15651,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Beast Cobalt Eagle",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1400,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN006",
@@ -12736,6 +15677,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Beast Emerald Tortoise",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 600,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN003",
@@ -12755,6 +15703,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Beast Ruby Carbuncle",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 300,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"HL05-EN001",
@@ -12774,6 +15728,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Beast Sapphire Pegasus",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN007",
@@ -12793,6 +15753,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Beast Topaz Tiger",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN004",
@@ -12812,6 +15778,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Blessing",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN034",
@@ -12831,6 +15799,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Pair",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP07-EN025",
@@ -12850,6 +15820,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Promise",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN036",
@@ -12866,6 +15838,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Raigeki",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN048",
@@ -12882,6 +15856,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Release",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-01-26",
 			"fs": [
 				"DP07-EN019",
@@ -12898,6 +15875,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Seer",
 			"t": "Flip Effect Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN031",
@@ -12920,6 +15903,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Crystal Tree",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP07-EN020",
@@ -12939,6 +15924,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cu Chulainn the Awakened",
 			"t": "Ritual Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN033",
@@ -12957,6 +15948,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cunning of the Six Samurai",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN061",
@@ -12976,6 +15969,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cup of Ace",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN050",
@@ -12995,6 +15990,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cure Mermaid",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-041",
@@ -13011,6 +16012,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Curse of Aging",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-094",
@@ -13030,6 +16033,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Curse of Anubis",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-105",
@@ -13049,6 +16054,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Curse of Darkness",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-106",
@@ -13075,6 +16082,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Curse of Dragon",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-066",
@@ -13091,6 +16104,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Curse of Fiend",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-032",
@@ -13110,6 +16125,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Curse of Royal",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-044",
@@ -13129,6 +16146,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Curse of the Masked Beast",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-016",
@@ -13145,6 +16164,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cursed Fig",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Plant",
+			"lv": 1,
+			"ak": 200,
+			"df": 200,
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN028",
@@ -13183,6 +16208,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cursed Seal of the Forbidden Spell",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-049",
@@ -13202,6 +16229,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Archfiend",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN019",
@@ -13221,6 +16254,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Barrier Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 800,
+			"df": 2800,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN006",
@@ -13240,6 +16279,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Blader",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2100,
+			"df": 800,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN032",
@@ -13259,6 +16304,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Dinosaur",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2500,
+			"df": 1900,
+			"tg": 0,
 			"d": "2008-05-01",
 			"fs": [
 				"JUMP-EN024",
@@ -13278,6 +16329,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Dragon Zwei",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN035",
@@ -13304,6 +16361,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 2100,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN015",
@@ -13325,6 +16388,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Eltanin",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 10,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2010-03-01",
 			"fs": [
 				"JUMP-EN038",
@@ -13344,6 +16413,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber End Dragon",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 10,
+			"ak": 4000,
+			"df": 2800,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN036",
@@ -13363,6 +16438,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Esper",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN005",
@@ -13382,6 +16463,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Falcon",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-047",
@@ -13398,6 +16485,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Gymnast",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 800,
+			"df": 1800,
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN006",
@@ -13417,6 +16510,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Harpie Lady",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1300,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"SP1-EN001",
@@ -13433,6 +16532,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Jar",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 900,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-077",
@@ -13456,6 +16561,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Kirin",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 300,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN008",
@@ -13475,6 +16586,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Laser Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2400,
+			"df": 1800,
+			"tg": 1,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN007",
@@ -13494,6 +16611,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Ogre 2",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1900,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN036",
@@ -13510,6 +16633,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Ogre",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 1,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN004",
@@ -13526,6 +16655,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Ouroboros",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 100,
+			"df": 600,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN011",
@@ -13545,6 +16680,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Phoenix",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1600,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN009",
@@ -13587,6 +16728,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Prima",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1600,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN007",
@@ -13603,6 +16750,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Raider",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-011",
@@ -13622,6 +16776,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Saurus",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-105",
@@ -13638,6 +16798,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Shadow Gardna",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN058",
@@ -13657,6 +16819,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Shark",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 5,
+			"ak": 2100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN086",
@@ -13673,6 +16841,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Soldier of Darkworld",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-028",
@@ -13689,6 +16863,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Summon Blaster",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN057",
@@ -13705,6 +16881,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber-Tech Alligator",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 2500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2007-07-25",
 			"fs": [
 				"YSDJ-EN001",
@@ -13721,6 +16903,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Tutu",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN005",
@@ -13739,6 +16927,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Twin Dragon",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2100,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN035",
@@ -13757,6 +16951,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber Valley",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the second and third effects",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN010",
@@ -13791,6 +16992,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyberdark Dragon",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN035",
@@ -13807,6 +17015,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyberdark Edge",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 800,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN002",
@@ -13826,6 +17041,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyberdark Horn",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 800,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN001",
@@ -13845,6 +17067,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyberdark Impact!",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN054",
@@ -13864,6 +17088,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyberdark Keel",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 800,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN003",
@@ -13886,6 +17117,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cybernetic Cyclopean",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 200,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN017",
@@ -13902,6 +17139,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cybernetic Hidden Technology",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN069",
@@ -13921,6 +17160,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cybernetic Magician",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN016",
@@ -13940,6 +17185,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cybernetic Zone",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN052",
@@ -13959,6 +17207,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyborg Doctor",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1700,
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN032",
@@ -13978,6 +17232,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyclon Laser",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-095",
@@ -13997,6 +17254,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyclone Blade",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN043",
@@ -14013,6 +17273,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyclone Boomerang",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN042",
@@ -14032,6 +17295,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cycroid",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN001",
@@ -14048,6 +17317,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "D - Chain",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN050",
@@ -14064,6 +17336,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D - Counter",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-02-07",
 			"fs": [
 				"DP05-EN029",
@@ -14080,6 +17354,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D - Formation",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN048",
@@ -14099,6 +17375,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D - Fortune",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN066",
@@ -14115,6 +17393,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "D. Human",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-030",
@@ -14131,6 +17415,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D - Shield",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN054",
@@ -14147,6 +17433,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D - Spirit",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN041",
@@ -14163,6 +17451,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D - Time",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN053",
@@ -14182,6 +17472,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D. Tribe",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-102",
@@ -14205,6 +17497,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.3.S. Frog",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 8,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN036",
@@ -14222,6 +17520,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Damage Condenser",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN052",
@@ -14257,6 +17557,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Damage Polarizer",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2007-03-07",
 			"fs": [
 				"DP04-EN029",
@@ -14273,6 +17575,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Damage = Reptile",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN067",
@@ -14296,6 +17600,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Damage Translation",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN071",
@@ -14335,6 +17641,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dancing Elf",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 300,
+			"df": 200,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-016",
@@ -14351,6 +17663,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dancing Fairy",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-038",
@@ -14367,6 +17685,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dandylion",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 300,
+			"df": 300,
+			"tg": 0,
 			"d": "2009-02-01",
 			"fs": [
 				"JUMP-EN029",
@@ -14387,6 +17711,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dangerous Machine Type-6",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN096",
@@ -14402,7 +17728,16 @@ window.EDCARDS=[
 		"passcode": "65192027",
 		"page": {
 			"en": "Dark Armed Dragon",
+			"ab": [
+				"DAD"
+			],
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2800,
+			"df": 1000,
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN019",
@@ -14423,6 +17758,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Assailant",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-015",
@@ -14439,6 +17780,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Balter the Terrible",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-002",
@@ -14474,6 +17821,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Bat",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-058",
@@ -14490,6 +17843,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Blade the Dragon Knight",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1500,
+			"tg": 1,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN035",
@@ -14516,6 +17875,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Blade",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-007",
@@ -14532,6 +17897,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Bribe",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2007-09-18",
 			"fs": [
 				"GX04-EN002",
@@ -14558,6 +17925,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Bug",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN010",
@@ -14574,6 +17948,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Calling",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP06-EN019",
@@ -14593,6 +17969,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Cat with White Tail",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 800,
+			"df": 500,
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-083",
@@ -14631,6 +18013,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Catapulter",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1500,
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN013",
@@ -14678,6 +18066,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark City",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN048",
@@ -14694,6 +18084,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Coffin",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-047",
@@ -14734,6 +18126,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Core",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-035",
@@ -14765,6 +18159,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Crusader",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 200,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN020",
@@ -14792,6 +18192,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Cure",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-12-07",
 			"fs": [
 				"GX05-EN002",
@@ -14808,6 +18210,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Deal",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN052",
@@ -14843,6 +18247,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Designator",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-079",
@@ -14874,6 +18280,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Driceratops",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-073",
@@ -14890,6 +18302,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Dust Spirit",
 			"t": "Spirit Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-017",
@@ -14932,6 +18350,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Effigy",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN038",
@@ -14948,6 +18372,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Elf",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 2000,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-113",
@@ -14964,6 +18394,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark End Dragon",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2600,
+			"df": 2100,
+			"tg": 1,
+			"tgn": "the second part of the effect",
 			"d": "2009-04-26",
 			"fs": [
 				"SJCS-EN007",
@@ -14984,6 +18421,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Energy",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-088",
@@ -15000,6 +18440,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Eradicator Warlock",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2100,
+			"tg": 0,
 			"d": "2006-01-18",
 			"fs": [
 				"SD6-EN001",
@@ -15019,6 +18465,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Eruption",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN054",
@@ -15035,6 +18483,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark-Eyes Illusionist",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 0,
+			"df": 1400,
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN092",
@@ -15057,6 +18511,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Factory of Mass Production",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN037",
@@ -15076,6 +18532,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Flare Knight",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2200,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-017",
@@ -15098,6 +18560,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Fusion",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN047",
@@ -15117,6 +18581,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark General Freed",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 2300,
+			"df": 1700,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN083",
@@ -15133,6 +18603,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Gray",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 800,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-011",
@@ -15149,6 +18625,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Grepher",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1600,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN000",
@@ -15168,6 +18650,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Horus",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 1800,
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN016",
@@ -15187,6 +18675,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Hunter",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1600,
+			"df": 400,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN033",
@@ -15206,6 +18700,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Illusion",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN071",
@@ -15225,6 +18721,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Jeroid",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1500,
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-056",
@@ -15244,6 +18746,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark King of the Abyss",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1200,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-020",
@@ -15260,6 +18768,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Lucius LV4",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1000,
+			"df": 300,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN009",
@@ -15276,6 +18790,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Lucius LV6",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 1700,
+			"df": 600,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN010",
@@ -15295,6 +18815,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Lucius LV8",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2800,
+			"df": 900,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN011",
@@ -15314,6 +18840,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Magic Attack",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-095",
@@ -15333,6 +18861,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Magic Curtain",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN008",
@@ -15352,6 +18882,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Magician Girl",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 2000,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-000",
@@ -15368,6 +18904,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Magician Knight",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2100,
+			"tg": 1,
 			"d": "2004-06-29",
 			"fs": [
 				"ROD-EN001",
@@ -15383,7 +18925,17 @@ window.EDCARDS=[
 		"passcode": "40737112",
 		"page": {
 			"en": "Dark Magician of Chaos",
+			"ab": [
+				"DMoC"
+			],
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2600,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2005-10-20",
 			"fs": [
 				"IOC-065",
@@ -15404,6 +18956,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Magician",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2100,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-005",
@@ -15420,6 +18978,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Master - Zorc",
 			"t": "Ritual Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2700,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-082",
@@ -15439,6 +19003,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Mimic LV1",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 100,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN009",
@@ -15458,6 +19028,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Mimic LV3",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN010",
@@ -15480,6 +19056,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Mirror Force",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-054",
@@ -15499,6 +19077,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Necrofear",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2200,
+			"df": 2800,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-065",
@@ -15518,6 +19103,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Nephthys",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 8,
+			"ak": 2400,
+			"df": 1600,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN018",
@@ -15537,6 +19128,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Paladin",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 8,
+			"ak": 2900,
+			"df": 2400,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-105",
@@ -15556,6 +19153,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark-Piercing Light",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-015",
@@ -15572,6 +19171,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Rabbit",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1500,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN090",
@@ -15588,6 +19193,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Red Enchanter",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 1700,
+			"df": 2200,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN097",
@@ -15604,6 +19215,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Resonator",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1300,
+			"df": 300,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN010",
@@ -15620,6 +19237,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Room of Nightmare",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-082",
@@ -15639,6 +19258,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Ruler Ha Des",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2450,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-001",
@@ -15697,6 +19322,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Sage",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 9,
+			"ak": 2800,
+			"df": 3200,
+			"tg": 0,
 			"d": "2004-03-23",
 			"fs": [
 				"DOD-002",
@@ -15713,6 +19344,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Scorpion Burglars",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-028",
@@ -15732,6 +19369,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Scorpion - Chick the Yellow",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-026",
@@ -15751,6 +19395,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Scorpion - Cliff the Trap Remover",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-078",
@@ -15779,6 +19429,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Scorpion Combination",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-098",
@@ -15798,6 +19450,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Scorpion - Gorg the Strong",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-060",
@@ -15817,6 +19476,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Scorpion - Meanae the Thorn",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-061",
@@ -15839,6 +19505,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Simorgh",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 7,
+			"ak": 2700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN092",
@@ -15869,6 +19541,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Snake Syndrome",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-087",
@@ -15888,6 +19562,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Spider",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN015",
@@ -15907,6 +19587,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Spirit Art - Greed",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN070",
@@ -15926,6 +19608,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Spirit of the Silent",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-079",
@@ -15945,6 +19629,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Strike Fighter",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN040",
@@ -15966,6 +19656,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Tinker",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 1000,
+			"df": 1300,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN007",
@@ -15985,6 +19681,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Titan of Terror",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-014",
@@ -16001,6 +19703,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Valkyria",
 			"t": "Gemini Monster",
+			"at": "DARK",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1050,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN027",
@@ -16020,6 +19729,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Verger",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 0,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN004",
@@ -16039,6 +19754,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Voltanis",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2800,
+			"df": 1400,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN081",
@@ -16055,6 +19777,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Witch",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-019",
@@ -16071,6 +19799,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark World Dealings",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN038",
@@ -16087,6 +19817,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark World Grimoire",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN062",
@@ -16106,6 +19838,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark World Lightning",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN038",
@@ -16125,6 +19860,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Zebra",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1800,
+			"df": 400,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-084",
@@ -16141,6 +19882,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darkbishop Archfiend",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-069",
@@ -16195,6 +19942,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darkblaze Dragon",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-10-24",
 			"fs": [
 				"SDRL-EN002",
@@ -16217,6 +19970,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darkfire Dragon",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1250,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-019",
@@ -16233,6 +19992,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darkfire Soldier #1",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1150,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-043",
@@ -16250,6 +20015,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darkfire Soldier #2",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-045",
@@ -16267,6 +20038,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darklord Marie",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-046",
@@ -16283,6 +20060,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darklord Nurse Reficule",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1400,
+			"df": 600,
+			"tg": 0,
 			"d": "2007-12-07",
 			"fs": [
 				"GX05-EN001",
@@ -16304,6 +20087,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darklord Zerato",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2300,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN081",
@@ -16320,6 +20109,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darkness Approaches",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-040",
@@ -16340,6 +20131,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darknight Parshath",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fairy",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1400,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN082",
@@ -16360,6 +20157,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darksea Float",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": 0,
+			"df": 300,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN014",
@@ -16379,6 +20182,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darksea Rescue",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN013",
@@ -16397,6 +20206,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darkworld Thorns",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 1200,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-114",
@@ -16413,6 +20228,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dawnbreak Gardna",
 			"t": "Gemini Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1500,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN024",
@@ -16432,6 +20253,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Assailant",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1600,
+			"tg": 0,
 			"d": "2004-10-26",
 			"fs": [
 				"DBT-EN002",
@@ -16451,6 +20278,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Borderline",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-040",
@@ -16467,6 +20296,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Crazy Beast",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-019",
@@ -16488,6 +20323,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Crow",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN024",
@@ -16517,6 +20358,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Designator",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-039",
@@ -16536,6 +20379,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Dynamite",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN057",
@@ -16554,6 +20399,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Guide",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN014",
@@ -16597,6 +20449,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Scout Plane",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-012",
@@ -16616,6 +20474,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Survivor",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 200,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN023",
@@ -16667,6 +20531,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Trainer",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-055",
@@ -16683,6 +20553,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Trap Hole",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN057",
@@ -16733,7 +20605,16 @@ window.EDCARDS=[
 		"passcode": "07572887",
 		"page": {
 			"en": "D.D. Warrior Lady",
+			"ab": [
+				"DDWL"
+			],
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-027",
@@ -16771,6 +20652,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D. Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-11-01",
 			"fs": [
 				"TP7-EN001",
@@ -16790,6 +20677,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D.M. - Different Dimension Master",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": 1700,
+			"df": 1500,
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN032",
@@ -16825,6 +20718,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "D.D.R. - Different Dimension Reincarnation",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-04-02",
 			"fs": [
 				"SDDE-EN018",
@@ -16848,6 +20744,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "De-Fusion",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-097",
@@ -16867,6 +20766,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "De-Spell",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-035",
@@ -16883,6 +20784,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "De-Synchro",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN049",
@@ -16902,6 +20806,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Deal of Phantom",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-084",
@@ -16918,6 +20824,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Debris Dragon",
 			"t": "Tuner Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1000,
+			"df": 2000,
+			"tg": 1,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN002",
@@ -16948,6 +20860,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Decayed Commander",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-010",
@@ -16966,7 +20884,12 @@ window.EDCARDS=[
 		"passcode": "35027493",
 		"page": {
 			"en": "Deck Devastation Virus",
+			"ab": [
+				"DDV"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN058",
@@ -17005,6 +20928,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Deck Lockdown",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN060",
@@ -17024,6 +20949,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Decoy Dragon",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 2,
+			"ak": 300,
+			"df": 200,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-10-24",
 			"fs": [
 				"SDRL-EN004",
@@ -17043,6 +20975,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Decoyroid",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 300,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN010",
@@ -17059,6 +20997,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dedication through Light and Darkness",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-095",
@@ -17078,6 +21018,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Deep Diver",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1100,
+			"tg": 0,
 			"d": "2007-12-04",
 			"fs": [
 				"WC08-EN001",
@@ -17094,6 +21040,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Deep Sea Diva",
 			"t": "Tuner Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 2,
+			"ak": 200,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-05-12",
 			"fs": [
 				"RGBT-EN035",
@@ -17110,6 +21062,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Deepsea Macrotrema",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 1,
+			"ak": 600,
+			"df": 100,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN083",
@@ -17126,6 +21084,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Deepsea Shark",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-038",
@@ -17142,6 +21106,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Deepsea Warrior",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-079",
@@ -17161,6 +21131,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Defender, the Magical Knight",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1600,
+			"df": 2000,
+			"tg": 0,
 			"d": "2009-03-31",
 			"fs": [
 				"SDSC-EN003",
@@ -17177,6 +21153,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Defense Draw",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN065",
@@ -17196,6 +21174,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Defensive Tactics",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN083",
@@ -17212,6 +21192,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Degenerate Circuit",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN047",
@@ -17228,6 +21210,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dekoichi the Battlechanted Locomotive",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN032",
@@ -17250,6 +21238,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Delinquent Duo",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-039",
@@ -17270,6 +21260,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Delta Attacker",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-096",
@@ -17289,6 +21281,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Delta Crow - Anti Reverse",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN068",
@@ -17308,6 +21302,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Demise, King of Armageddon",
 			"t": "Ritual Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN035",
@@ -17335,6 +21335,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Demise of the Land",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN047",
@@ -17354,6 +21356,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Demotion",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-029",
@@ -17373,6 +21378,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Depth Amulet",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN070",
@@ -17392,6 +21399,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Counterblow",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-107",
@@ -17411,6 +21420,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Croaking",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN042",
@@ -17430,6 +21441,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Dendle",
 			"t": "Union Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 300,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-015",
@@ -17448,6 +21466,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Feral Imp",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-014",
@@ -17469,6 +21493,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Frog",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 5,
+			"ak": 1900,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN026",
@@ -17487,6 +21517,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Kangaroo",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1700,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-005",
@@ -17506,6 +21542,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Koala",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1100,
+			"df": 1800,
+			"tg": 0,
 			"d": "2005-03-19",
 			"fs": [
 				"MFC-077",
@@ -17528,6 +21570,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Lacooda",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 500,
+			"df": 600,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-030",
@@ -17544,6 +21592,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Mosquito",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-11-30",
 			"fs": [
 				"YDB1-EN003",
@@ -17560,6 +21614,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Volstgalph",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1700,
+			"tg": 0,
 			"d": "2005-08-20",
 			"fs": [
 				"SJC-EN002",
@@ -17579,6 +21639,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Des Wombat",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1600,
+			"df": 300,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN031",
@@ -17598,6 +21664,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Descending Lost Star",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN065",
@@ -17617,6 +21686,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Desert Protector",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN034",
@@ -17636,6 +21711,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Desert Sunlight",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-106",
@@ -17662,6 +21739,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Desert Twister",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2300,
+			"df": 2000,
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN034",
@@ -17681,6 +21764,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Desertapir",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 900,
+			"df": 300,
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-068",
@@ -17703,6 +21792,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Despair from the Dark",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 8,
+			"ak": 2800,
+			"df": 3000,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-023",
@@ -17722,6 +21817,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Desrook Archfiend",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1100,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-070",
@@ -17776,6 +21878,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny Board",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-088",
@@ -17795,6 +21899,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny Draw",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-02-07",
 			"fs": [
 				"DP05-EN020",
@@ -17812,13 +21918,20 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny End Dragoon",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 10,
+			"ak": 3000,
+			"df": 3000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN042",
 				"Light of Destruction",
 				"2008-05-13"
 			],
-			"r": "<ul><li>The (C) Condition cannot be negated.<ul><li>If this card is Fusion Summoned, the Fusion Material Monsters must be correct.</li><li>Once Fusion Summoned, Dragoon can be Summoned from the Graveyard / removed from play.</li><li>This card can be Special Summoned by \"Summoner of Illusions\" / \"Metamorphosis\", but it cannot be Special Summoned from the Graveyard / removed from play if it leaves the field.</li></ul></li><li>The (1) Ignition Effect activates &amp; resolves on the field.<ul><li>This effect targets the opponent's (face-up / face-down) monster.</li><li>Destroying the target and inflicting effect damage occurs simultaneously.</li><li>Damage dealt when a face-up target is destroyed is equal to that monster's ATK while on the field.</li><li>Damage dealt when a face-down target is destroyed is \"0\".</li><li>If the target leaves the field, no damage is inflicted.</li></ul></li><li>The (2) Trigger Effect activates &amp; resolves in the Graveyard.<ul><li>Removing 1 \"Destiny Hero\" card from play is a cost.</li><li>This effect does not target a card in the Graveyard. It is not negated by \"Necrovalley\".</li><li>If this effect (or its activation) is negated by \"Royal Oppression\" (or \"Divine Wrath\"), this effect can be activated again during the same Standby Phase [<a href=\"https://web.archive.org/web/20091001204158/http://www.yu-judges.com/cat359_p5.htm\" rel=\"noopener\" target=\"_blank\">REF</a>].</li></ul></li><li>(*) Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas </a>(section IX. subsection G. of the <a href=\"https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.</li></ul>",
+			"r": "<ul><li>The (C) Condition cannot be negated.<ul><li>If this card is Fusion Summoned, the Fusion Material Monsters must be correct.</li><li>Once Fusion Summoned, Dragoon can be Summoned from the Graveyard / removed from play.</li><li>This card can be Special Summoned by \"Summoner of Illusions\" / \"Metamorphosis\", but it cannot be Special Summoned from the Graveyard / removed from play if it leaves the field.</li></ul></li><li>The (1) Ignition Effect activates &amp; resolves on the field.<ul><li>This effect targets the opponent's (face-up / face-down) monster.</li><li>Destroying the target and inflicting effect damage occurs simultaneously.</li><li>Damage dealt when a face-up target is destroyed is equal to that monster's ATK while on the field.</li><li>Damage dealt when a face-down target is destroyed is \"0\".</li><li>If the target leaves the field, no damage is inflicted.</li></ul></li><li>The (2) Trigger Effect activates &amp; resolves in the Graveyard.<ul><li>Removing 1 \"Destiny Hero\" card from play is a cost.</li><li>This effect does not target a card in the Graveyard. It is not negated by \"Necrovalley\".</li><li>If this effect (or its activation) is negated by \"Royal Oppression\" (or \"Divine Wrath\"), this effect can be activated again during the same Standby Phase [<a href=\"https://web.archive.org/web/20091001204158/http://www.yu-judges.com/cat359_p5.htm\" rel=\"noopener\" target=\"_blank\">REF</a>].</li></ul></li><li>(*) Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas </a>(section IX. subsection G. of the <a href=\"https://web.archive.org/web/20210821060801/https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.</li></ul>",
 			"ct": "(C) A Fusion Summon of this monster can only be conducted with the above Fusion Material Monsters. (1) Once per turn, you can destroy 1 monster your opponent controls and inflict damage to your opponent equal to its ATK. If you activate this effect you cannot conduct your Battle Phase this turn. (2) During your Standby Phase, if this card is in your Graveyard you can remove from play 1 \"Destiny Hero\" card from your Graveyard to Special Summon this card.",
 			"pg": "individual-rulings-d-e",
 			"er": "<strong>[Condition]</strong><em> A Fusion Summon of this monster can only be conducted with the above Fusion Material Monsters. </em><strong>[Ignition]</strong><em> Once per turn, you can destroy 1 monster your opponent controls and inflict damage to your opponent equal to its ATK. If you activate this effect you cannot conduct your Battle Phase this turn. </em><strong>[Trigger]</strong><em> During your Standby Phase, if this card is in your Graveyard you can remove from play 1 \"Destiny Hero\" card from your Graveyard to Special Summon this card.</em><br/><ul><li>[Trigger] can be activated more than once per turn.<br/></li></ul>",
@@ -17838,6 +21951,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Blade Master",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 300,
+			"df": 600,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN015",
@@ -17854,6 +21973,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Captain Tenacious",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN002",
@@ -17873,6 +21998,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Dasher",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN017",
@@ -17903,6 +22034,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Defender",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 100,
+			"df": 2700,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN013",
@@ -17922,6 +22059,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Departed",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 1000,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN015",
@@ -17944,6 +22087,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Diamond Dude",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1600,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN003",
@@ -17994,6 +22143,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Dogma",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 3400,
+			"df": 2400,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN014",
@@ -18013,6 +22168,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Doom Lord",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 600,
+			"df": 800,
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN001",
@@ -18039,6 +22200,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Double Dude",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN012",
@@ -18058,6 +22225,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Dread Servant",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 400,
+			"df": 700,
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN004",
@@ -18080,6 +22254,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Dreadmaster",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN004",
@@ -18099,6 +22279,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Dunker",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1700,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN014",
@@ -18115,6 +22301,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Fear Monger",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN016",
@@ -18134,6 +22326,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Malicious",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2007-02-07",
 			"fs": [
 				"DP05-EN011",
@@ -18155,6 +22353,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Plasma",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 1900,
+			"df": 600,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-08-29",
 			"fs": [
 				"CT04-EN003",
@@ -18174,6 +22379,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny Mirage",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN049",
@@ -18190,6 +22397,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny Signal",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN052",
@@ -18206,6 +22415,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destroyer Golem",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-028",
@@ -18222,6 +22437,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destroyersaurus",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1100,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN017",
@@ -18238,6 +22459,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destruct Potion",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN069",
@@ -18256,6 +22480,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destruction Cyclone",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Reptile",
+			"lv": 7,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN028",
@@ -18278,6 +22508,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destruction Jammer",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN072",
@@ -18297,6 +22529,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destruction of Destiny",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN051",
@@ -18316,6 +22550,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destruction Punch",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-085",
@@ -18335,6 +22571,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destruction Ring",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-101",
@@ -18354,6 +22592,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destructive Draw",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN073",
@@ -18373,6 +22613,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destructotron",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 4,
+			"ak": 1600,
+			"df": 400,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN023",
@@ -18392,6 +22639,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Detonate",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN028",
@@ -18419,6 +22668,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Detonator Circle \"A\"",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN077",
@@ -18436,6 +22687,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dharc the Dark Charmer",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 500,
+			"df": 1500,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN026",
@@ -18455,6 +22712,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dharma Cannon",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 900,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-018",
@@ -18471,6 +22734,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Diabolos, King of the Abyss",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN061",
@@ -18490,6 +22759,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Diamond-Dust Cyclone",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN048",
@@ -18509,6 +22781,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dian Keto the Cure Master",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-023",
@@ -18525,6 +22799,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dice Jar",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 200,
+			"df": 300,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-027",
@@ -18544,6 +22824,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dice Re-Roll",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-100",
@@ -18563,6 +22845,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dice Try!",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN080",
@@ -18582,6 +22866,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Different Dimension Capsule",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-083",
@@ -18601,6 +22887,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Different Dimension Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 1200,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-015",
@@ -18620,6 +22912,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Different Dimension Gate",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-044",
@@ -18639,6 +22933,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Diffusion Wave-Motion",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-107",
@@ -18658,6 +22954,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dig Beak",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 500,
+			"df": 800,
+			"tg": 0,
 			"d": "2005-11-01",
 			"fs": [
 				"TP7-EN019",
@@ -18674,6 +22976,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimension Distortion",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-044",
@@ -18693,6 +22997,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimension Explosion",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN051",
@@ -18727,6 +23034,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimension Fortress Weapon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1700,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN033",
@@ -18746,6 +23059,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimension Fusion",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-094",
@@ -18766,6 +23081,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimension Jar",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 200,
+			"df": 200,
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-023",
@@ -18788,6 +23109,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimension Wall",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN059",
@@ -18807,6 +23130,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimensional Alchemist",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1300,
+			"df": 200,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-04-02",
 			"fs": [
 				"SDDE-EN002",
@@ -18826,6 +23156,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimensional Fissure",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN047",
@@ -18860,6 +23192,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimensional Inversion",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN052",
@@ -18879,6 +23213,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimensional Prison",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-12-04",
 			"fs": [
 				"WC08-EN003",
@@ -18898,6 +23234,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dimensionhole",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-069",
@@ -18917,6 +23255,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Disappear",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-089",
@@ -18936,6 +23276,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Disarm",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN071",
@@ -18955,6 +23297,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Disarmament",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-102",
@@ -18974,6 +23318,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Disc Fighter",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-028",
@@ -18993,6 +23343,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Disciple of the Forbidden Spell",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN016",
@@ -19012,6 +23368,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Discord",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN068",
@@ -19031,6 +23389,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Disenchanter",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": 2000,
+			"df": 2300,
+			"tg": 1,
 			"d": "2009-03-31",
 			"fs": [
 				"SDSC-EN002",
@@ -19047,6 +23411,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Disk Magician",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1350,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-053",
@@ -19063,6 +23433,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Diskblade Rider",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN035",
@@ -19082,6 +23459,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dissolverock",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 900,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-031",
@@ -19098,6 +23481,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Disturbance Strategy",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-098",
@@ -19117,6 +23502,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Divine Dragon Aquabizarre",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 5,
+			"ak": 2100,
+			"df": 1500,
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN026",
@@ -19136,6 +23527,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Divine Dragon - Excelion",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 1500,
+			"df": 900,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN033",
@@ -19158,6 +23555,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Divine Dragon Ragnarok",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN002",
@@ -19174,6 +23577,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Divine Grace - Northwemko",
 			"t": "Ritual Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 7,
+			"ak": 2700,
+			"df": 1200,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN039",
@@ -19193,6 +23602,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Divine Knight Ishzark",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1800,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN091",
@@ -19212,6 +23627,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Divine Sword - Phoenix Blade",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2005-10-28",
 			"fs": [
 				"SD5-EN018",
@@ -19228,6 +23646,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Divine Wrath",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN050",
@@ -19326,6 +23746,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Djinn Cursenchanter of Rituals",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN037",
@@ -19342,6 +23768,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Djinn Disserere of Rituals",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 200,
+			"df": 200,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN087",
@@ -19358,6 +23790,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Djinn Presider of Rituals",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1400,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN038",
@@ -19380,6 +23818,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Djinn Prognosticator of Rituals",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 400,
+			"df": 300,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN038",
@@ -19399,6 +23843,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Djinn Releaser of Rituals",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN037",
@@ -19425,6 +23875,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "DNA Checkup",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN078",
@@ -19444,6 +23897,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "DNA Surgery",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-026",
@@ -19460,6 +23915,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "DNA Transplant",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-108",
@@ -19476,6 +23933,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doctor Cranium",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN017",
@@ -19498,6 +23961,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doitsu",
 			"t": "Union Effect Monster",
+			"at": "EARTH",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 100,
+			"df": 200,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN025",
@@ -19517,6 +23987,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dokurorider",
 			"t": "Ritual Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 1900,
+			"df": 1850,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-009",
@@ -19533,6 +24009,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dokuroyaiba",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1000,
+			"df": 400,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-099",
@@ -19549,6 +24031,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doma The Angel of Silence",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fairy",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-015",
@@ -19565,6 +24053,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Domino Effect",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN046",
@@ -19584,6 +24074,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Don Turtle",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 1100,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-071",
@@ -19603,6 +24099,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Don Zaloog",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-029",
@@ -19622,6 +24124,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doom Dozer",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2600,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN024",
@@ -19641,6 +24149,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doom Shaman",
 			"t": "Gemini Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "continuously only after the monster is Summoned",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN025",
@@ -19660,6 +24175,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doomcaliber Knight",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1800,
+			"tg": 0,
 			"d": "2008-03-08",
 			"fs": [
 				"SJCS-EN006",
@@ -19718,6 +24239,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doomkaiser Dragon",
 			"t": "Synchro Monster",
+			"at": "FIRE",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN043",
@@ -19743,6 +24270,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doomkaiser Dragon/Assault Mode",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Zombie",
+			"lv": 8,
+			"ak": 2900,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the first part of the first effect and the last effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN019",
@@ -19762,6 +24296,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doomsday Horror",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN022",
@@ -19781,6 +24321,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doppelganger",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN070",
@@ -19800,6 +24342,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dora of Fate",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-102",
@@ -19819,6 +24363,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Doriado's Blessing",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN043",
@@ -19835,6 +24381,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Double Attack",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN040",
@@ -19854,6 +24402,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Double Coston",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1650,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-078",
@@ -19870,6 +24424,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Double-Edged Sword Technique",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN074",
@@ -19889,6 +24446,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Double Snare",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-015",
@@ -19908,6 +24467,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Double Spell",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-106",
@@ -19927,6 +24488,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Double Summon",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN056",
@@ -19953,6 +24516,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Double Tag Team",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN076",
@@ -19969,6 +24534,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Double Tool C&D",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN053",
@@ -19988,6 +24556,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragged Down into the Grave",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-084",
@@ -20007,6 +24577,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon Capture Jar",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-045",
@@ -20026,6 +24598,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon Ice",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 1800,
+			"df": 2200,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN084",
@@ -20045,6 +24623,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon Manipulator",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 700,
+			"df": 800,
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-026",
@@ -20064,6 +24648,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon Master Knight",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 12,
+			"ak": 5000,
+			"df": 5000,
+			"tg": 0,
 			"d": "2006-11-11",
 			"fs": [
 				"UE02-EN001",
@@ -20080,6 +24670,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon Piper",
 			"t": "Flip Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 3,
+			"ak": 200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-067",
@@ -20099,6 +24695,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon Queen of Tragic Endings",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 1900,
+			"df": 2600,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN014",
@@ -20129,6 +24731,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon Seeker",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2000,
+			"df": 2100,
+			"tg": 1,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-002",
@@ -20145,6 +24753,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon Treasure",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-092",
@@ -20161,6 +24772,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon Zombie",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1600,
+			"df": 0,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-014",
@@ -20177,6 +24794,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragoness the Wicked Knight",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-086",
@@ -20193,6 +24816,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragonic Attack",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-101",
@@ -20209,6 +24835,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragonic Guard",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN085",
@@ -20225,6 +24857,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragonic Knight",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2800,
+			"df": 2300,
+			"tg": 0,
 			"d": "2008-09-01",
 			"fs": [
 				"JUMP-EN026",
@@ -20244,6 +24882,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon's Gunfire",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-045",
@@ -20263,6 +24904,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon's Mirror",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN040",
@@ -20282,6 +24925,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dragon's Rage",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-048",
@@ -20301,6 +24946,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Draining Shield",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-054",
@@ -20320,6 +24967,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dramatic Rescue",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-097",
@@ -20339,6 +24988,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Drastic Drop Off",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN074",
@@ -20358,6 +25009,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dreadscythe Harvester",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 8,
+			"ak": 2300,
+			"df": 1600,
+			"tg": 0,
 			"d": "2007-07-15",
 			"fs": [
 				"JUMP-EN015",
@@ -20377,6 +25034,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dream Clown",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 900,
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-080",
@@ -20393,6 +25056,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dreamsprite",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 300,
+			"df": 200,
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-073",
@@ -20412,6 +25081,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Drill Bug",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 1100,
+			"df": 200,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-078",
@@ -20431,6 +25106,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Drill Synchron",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 800,
+			"df": 300,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN004",
@@ -20450,6 +25131,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Drill Warrior",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN041",
@@ -20484,6 +25171,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Drillago",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1100,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-026",
@@ -20503,6 +25196,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Drillroid",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN009",
@@ -20525,6 +25224,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Driving Snow",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-018",
@@ -20541,6 +25242,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Drooling Lizard",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 900,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-115",
@@ -20557,6 +25264,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Drop Off",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-097",
@@ -20576,6 +25285,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "DUCKER Mobile Cannon",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 500,
+			"df": 500,
+			"tg": 1,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN037",
@@ -20598,6 +25313,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dummy Golem",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 2,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN016",
@@ -20620,6 +25341,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dunames Dark Witch",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1050,
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN004",
@@ -20636,6 +25363,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dungeon Worm",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN018",
@@ -20652,6 +25385,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dupe Frog",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN028",
@@ -20674,6 +25413,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dust Barrier",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-087",
@@ -20693,6 +25434,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dust Tornado",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-011",
@@ -20711,6 +25455,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dweller in the Depths",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 1500,
+			"df": 700,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN028",
@@ -20727,6 +25477,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "E - Emergency Call",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN039",
@@ -20743,6 +25495,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Eagle Eye",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN022",
@@ -20762,6 +25520,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earth Chant",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-099",
@@ -20778,6 +25538,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earth Effigy",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN040",
@@ -20794,6 +25560,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Immortal Aslla piscu",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 10,
+			"ak": 2500,
+			"df": 2500,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN019",
@@ -20813,6 +25585,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Immortal Ccapac Apu",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 10,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN020",
@@ -20835,6 +25613,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Immortal Ccarayhua",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 10,
+			"ak": 2800,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN024",
@@ -20854,6 +25638,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Immortal Chacu Challhua",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fish",
+			"lv": 10,
+			"ak": 2900,
+			"df": 2400,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN017",
@@ -20873,6 +25663,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Immortal Cusillu",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 10,
+			"ak": 2800,
+			"df": 2400,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN016",
@@ -20892,6 +25688,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Immortal Revival",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN087",
@@ -20908,6 +25706,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Immortal Uru",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 10,
+			"ak": 3000,
+			"df": 3000,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN025",
@@ -20927,6 +25732,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Immortal Wiraqocha Rasca",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 10,
+			"ak": 100,
+			"df": 100,
+			"tg": 1,
+			"tgn": "the first part of the last effect",
 			"d": "2009-11-03",
 			"fs": [
 				"CT06-EN004",
@@ -20946,6 +25758,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Linewalker",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1900,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN088",
@@ -20962,6 +25780,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Spirit",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-055",
@@ -20978,6 +25802,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Wave",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN070",
@@ -20997,6 +25823,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthbound Whirlwind",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN046",
@@ -21016,6 +25844,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthquake",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-043",
@@ -21032,6 +25862,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Earthshaker",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-014",
@@ -21048,6 +25880,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Eatgaboon",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-065",
@@ -21064,6 +25898,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ebon Arrow",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN069",
@@ -21083,6 +25919,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ebon Magician Curran",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 1200,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN031",
@@ -21102,6 +25944,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Eccentric Boy",
 			"t": "Tuner Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 800,
+			"df": 200,
+			"tg": 0,
 			"d": "2010-01-15",
 			"fs": [
 				"DP09-EN014",
@@ -21121,6 +25969,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ectoplasmer",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN043",
@@ -21140,6 +25990,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Edge Hammer",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-02-07",
 			"fs": [
 				"DP03-EN029",
@@ -21159,6 +26011,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ehren, Lightsworn Monk",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN082",
@@ -21220,6 +26078,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ekibyo Drakmord",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-099",
@@ -21239,6 +26100,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Electric Lizard",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Thunder",
+			"lv": 3,
+			"ak": 850,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-048",
@@ -21258,6 +26125,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Electric Snake",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 3,
+			"ak": 800,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-008",
@@ -21277,6 +26150,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Electric Virus",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN021",
@@ -21296,6 +26175,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Electro-Whip",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-093",
@@ -21312,6 +26194,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elegant Egotist",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-024",
@@ -21328,6 +26212,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Element Doom",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN011",
@@ -21344,6 +26234,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Element Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN023",
@@ -21363,6 +26259,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Element Magician",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN013",
@@ -21379,6 +26281,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Element Saurus",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN014",
@@ -21395,6 +26303,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Element Soldier",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN024",
@@ -21414,6 +26328,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Element Valkyrie",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN010",
@@ -21430,6 +26350,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental Absorber",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN056",
@@ -21449,6 +26371,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental Burst",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN059",
@@ -21468,6 +26392,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Absolute Zero",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2010-01-05",
 			"fs": [
 				"YG04-EN001",
@@ -21490,6 +26420,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Air Neos",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN034",
@@ -21509,6 +26445,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Aqua Neos",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN031",
@@ -21528,6 +26470,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Avian",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN001",
@@ -21544,6 +26492,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Bladedge",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN007",
@@ -21560,6 +26514,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Bubbleman",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN014",
@@ -21579,6 +26539,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Burstinatrix",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 800,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN002",
@@ -21595,6 +26561,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Captain Gold",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 2100,
+			"df": 800,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN014",
@@ -21621,6 +26593,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Chaos Neos",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 9,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN036",
@@ -21640,6 +26618,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Clayman",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN003",
@@ -21656,6 +26640,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Dark Neos",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN033",
@@ -21675,6 +26666,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Darkbright",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2000,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN042",
@@ -21694,6 +26692,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Divine Neos",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 12,
+			"ak": 2500,
+			"df": 2500,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN098",
@@ -21713,6 +26718,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Electrum",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 10,
+			"ak": 2900,
+			"df": 2600,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN001",
@@ -21729,6 +26740,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Flame Wingman",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN035",
@@ -21751,6 +26768,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Flare Neos",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN032",
@@ -21770,6 +26793,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Gaia",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2200,
+			"df": 2600,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN099",
@@ -21789,6 +26819,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Glow Neos",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN036",
@@ -21808,6 +26845,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Grand Neos",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN035",
@@ -21827,6 +26871,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Heat",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN007",
@@ -21843,6 +26893,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Inferno",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 8,
+			"ak": 2300,
+			"df": 1600,
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN010",
@@ -21859,6 +26915,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Knospe",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN005",
@@ -21878,6 +26940,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Lady Heat",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN008",
@@ -21894,6 +26962,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Magma Neos",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 9,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN043",
@@ -21910,6 +26984,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Marine Neos",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2300,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN041",
@@ -21929,6 +27009,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Mariner",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN034",
@@ -21948,6 +27034,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Mudballman",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 1900,
+			"df": 3000,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN002",
@@ -21964,6 +27056,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Necroid Shaman",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 1900,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN036",
@@ -21983,6 +27082,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Necroshade",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2006-01-10",
 			"fs": [
 				"GX1-EN001",
@@ -22002,6 +27107,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Neo Bubbleman",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN004",
@@ -22021,6 +27132,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Neos Alius",
 			"t": "Gemini Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1300,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN018",
@@ -22038,6 +27155,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Neos",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN001",
@@ -22054,6 +27177,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Ocean",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 1,
 			"d": "2007-06-01",
 			"fs": [
 				"JUMP-EN013",
@@ -22070,6 +27199,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Phoenix Enforcer",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1200,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN032",
@@ -22086,6 +27221,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Plasma Vice",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2600,
+			"df": 2300,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN037",
@@ -22102,6 +27244,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Poison Rose",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 6,
+			"ak": 1900,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN006",
@@ -22121,6 +27269,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Prisma",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1100,
+			"tg": 0,
 			"d": "2008-03-23",
 			"fs": [
 				"DPCT-EN002",
@@ -22156,6 +27310,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Rampart Blaster",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN033",
@@ -22174,6 +27334,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Shining Flare Wingman",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2500,
+			"df": 2100,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN036",
@@ -22193,6 +27359,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Shining Phoenix Enforcer",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2500,
+			"df": 2100,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN033",
@@ -22209,6 +27381,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Sparkman",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1400,
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TLM-EN004",
@@ -22225,6 +27403,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Steam Healer",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-02-08",
 			"fs": [
 				"DP1-EN013",
@@ -22244,6 +27428,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Storm Neos",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 9,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN043",
@@ -22263,6 +27453,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Stratos",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-04-21",
 			"fs": [
 				"JUMP-EN012",
@@ -22291,6 +27487,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Tempest",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2800,
+			"tg": 1,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN034",
@@ -22310,6 +27512,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Terra Firma",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN009",
@@ -22327,6 +27535,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Thunder Giant",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN036",
@@ -22346,6 +27560,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Voltic",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1500,
+			"tg": 1,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN014",
@@ -22368,6 +27588,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Wild Wingman",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 1900,
+			"df": 2300,
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN035",
@@ -22384,6 +27610,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Wildedge",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2600,
+			"df": 2300,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN035",
@@ -22403,6 +27635,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Wildheart",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN008",
@@ -22449,6 +27687,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental HERO Woodsman",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN004",
@@ -22466,6 +27710,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental Mistress Doriado",
 			"t": "Ritual Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN034",
@@ -22485,6 +27735,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elemental Recharge",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN050",
@@ -22501,6 +27753,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elephant Statue of Blessing",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1500,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-073",
@@ -22520,6 +27778,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elephant Statue of Disaster",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1500,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-074",
@@ -22539,6 +27803,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Elf's Light",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-006",
@@ -22555,6 +27822,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Eliminating the League",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN052",
@@ -22574,6 +27844,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emblem of Dragon Destroyer",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-090",
@@ -22590,6 +27862,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emblem of the Awakening",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN044",
@@ -22606,6 +27880,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Embodiment of Apophis",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"SP1-EN003",
@@ -22625,6 +27901,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emergency Assistance",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN049",
@@ -22644,6 +27922,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emergency Provisions",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-033",
@@ -22663,6 +27943,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emergency Teleport",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN053",
@@ -22683,6 +27965,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emes the Infinity",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-10-26",
 			"fs": [
 				"DBT-EN001",
@@ -22702,6 +27990,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emissary from Pandemonium",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN031",
@@ -22721,6 +28015,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emissary of the Afterlife",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1600,
+			"df": 600,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-076",
@@ -22740,6 +28040,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emissary of the Oasis",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 600,
+			"df": 400,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-083",
@@ -22758,8 +28064,14 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emperor of Lightning",
 			"t": "Im Format nicht erlaubt",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 8,
+			"ak": 2600,
+			"df": 2600,
 			"b": 3,
 			"ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Thunder monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+			"tg": 0,
 			"d": "2007-07-28",
 			"fs": [
 				"WCPS-EN702",
@@ -22774,6 +28086,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Emperor Sem",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1300,
+			"df": 2200,
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN099",
@@ -22793,6 +28112,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Empress Judge",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-046",
@@ -22809,6 +28134,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Empress Mantis",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-040",
@@ -22825,6 +28156,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Enchanted Javelin",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-015",
@@ -22841,6 +28174,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Enchanting Fitting Room",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-093",
@@ -22860,6 +28195,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Enchanting Mermaid",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 3,
+			"ak": 1200,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-084",
@@ -22876,6 +28217,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "End of the World",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN046",
@@ -22892,6 +28235,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Endymion, the Master Magician",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 7,
+			"ak": 2700,
+			"df": 1700,
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2009-03-31",
 			"fs": [
 				"SDSC-EN001",
@@ -22907,7 +28257,13 @@ window.EDCARDS=[
 		"passcode": "98045062",
 		"page": {
 			"en": "Enemy Controller",
+			"ab": [
+				"E-Con"
+			],
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2004-06-01",
 			"fs": [
 				"AST-037",
@@ -22954,6 +28310,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Energy-Absorbing Monolith",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN075",
@@ -22973,6 +28331,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Energy Bravery",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN033",
@@ -22992,6 +28356,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Energy Drain",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-055",
@@ -23011,6 +28377,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Enervating Mist",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN053",
@@ -23030,6 +28398,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Enishi, Shien's Chancellor",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1200,
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN032",
@@ -23046,6 +28420,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Enlightenment",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN065",
@@ -23065,6 +28441,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Enraged Battle Ox",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-070",
@@ -23084,6 +28466,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Enraged Muka Muka",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 5,
+			"ak": 1200,
+			"df": 600,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN031",
@@ -23100,6 +28488,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Equip Shot",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first two parts of the effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN063",
@@ -23118,7 +28509,12 @@ window.EDCARDS=[
 		"passcode": "54974237",
 		"page": {
 			"en": "Eradicator Epidemic Virus",
+			"ab": [
+				"EEV"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN068",
@@ -23138,6 +28534,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Eria the Water Charmer",
 			"t": "Flip Effect Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 500,
+			"df": 1500,
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN027",
@@ -23160,6 +28562,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Escape from the Dark Dimension",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN072",
@@ -23179,6 +28583,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Eternal Dread",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-02-07",
 			"fs": [
 				"DP05-EN030",
@@ -23195,6 +28601,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Eternal Rest",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-060",
@@ -23211,6 +28619,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Etoile Cyber",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN016",
@@ -23230,6 +28644,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Everliving Underworld Cannon",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN060",
@@ -23249,6 +28665,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil Blast",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN094",
@@ -23268,6 +28687,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil Dragon Ananta",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 8,
+			"ak": -1,
+			"df": -1,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN017",
@@ -23284,6 +28710,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil HERO Dark Gaia",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": -1,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN040",
@@ -23310,6 +28742,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil HERO Infernal Gainer",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1600,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN004",
@@ -23329,6 +28768,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil HERO Infernal Prodigy",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 300,
+			"df": 600,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP06-EN008",
@@ -23355,6 +28800,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil HERO Infernal Sniper",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP06-EN012",
@@ -23371,6 +28822,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil HERO Inferno Wing",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN038",
@@ -23392,6 +28849,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil HERO Lightning Golem",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN039",
@@ -23408,6 +28871,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil HERO Malicious Edge",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN003",
@@ -23427,6 +28896,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil HERO Malicious Fiend",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 3500,
+			"df": 2100,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP06-EN013",
@@ -23453,6 +28928,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil HERO Wild Cyclone",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 1900,
+			"df": 2300,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP06-EN011",
@@ -23472,6 +28953,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evil Thorn",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Plant",
+			"lv": 1,
+			"ak": 100,
+			"df": 300,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN009",
@@ -23491,6 +28978,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evocator Chevalier",
 			"t": "Gemini Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1900,
+			"df": 900,
+			"tg": 1,
 			"d": "2009-10-23",
 			"fs": [
 				"SDWS-EN002",
@@ -23523,6 +29016,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Evolution Burst",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN030",
@@ -23539,6 +29034,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exarion Universe",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1900,
+			"tg": 0,
 			"d": "2005-09-01",
 			"fs": [
 				"CT2-EN002",
@@ -23555,6 +29056,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exchange of the Spirit",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"SP1-EN004",
@@ -23575,6 +29078,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exchange",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-15",
 			"fs": [
 				"EDS-001",
@@ -23594,6 +29099,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exhausting Spell",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-098",
@@ -23610,6 +29117,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exile of the Wicked",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-004",
@@ -23626,6 +29135,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exiled Force",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-023",
@@ -23645,6 +29160,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exodia Necross",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1800,
+			"df": 0,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-020",
@@ -23664,6 +29185,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exodia the Forbidden One",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-124",
@@ -23684,6 +29211,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exodius the Ultimate Forbidden Lord",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 10,
+			"ak": -1,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-05-01",
 			"fs": [
 				"JUMP-EN025",
@@ -23703,6 +29236,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exploder Dragon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 1000,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-03-20",
 			"fs": [
 				"WC07-EN002",
@@ -23724,6 +29263,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exploder Dragonwing",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2400,
+			"df": 1600,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN040",
@@ -23745,6 +29290,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Explosive Magician",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 2500,
+			"df": 1800,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN044",
@@ -23772,6 +29323,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Expressroid",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 400,
+			"df": 1600,
+			"tg": 1,
 			"d": "2007-07-25",
 			"fs": [
 				"YSDS-EN000",
@@ -23791,6 +29348,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Exxod, Master of The Guard",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 8,
+			"ak": 0,
+			"df": 4000,
+			"tg": 0,
 			"d": "2006-05-15",
 			"fs": [
 				"SD7-EN001",
@@ -23808,6 +29371,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Factory of 100 Machines",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the second part of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN049",
@@ -23827,6 +29393,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fairy Box",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-024",
@@ -23846,6 +29414,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fairy Dragon",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-05-15",
 			"fs": [
 				"CP03-EN012",
@@ -23862,6 +29436,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fairy Guardian",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-039",
@@ -23881,6 +29461,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fairy King Truesdale",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Plant",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-02-10",
 			"fs": [
 				"TFK-EN001",
@@ -23897,6 +29483,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fairy Meteor Crush",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-063",
@@ -23916,6 +29505,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fairy of the Spring",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-040",
@@ -23935,6 +29526,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fairy Wind",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN066",
@@ -23954,6 +29547,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fairy's Gift",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-012",
@@ -23970,6 +29569,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fairy's Hand Mirror",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-041",
@@ -23986,6 +29587,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Faith Bird",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-021",
@@ -24002,6 +29609,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fake Explosion",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN071",
@@ -24020,6 +29629,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fake Feather",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN070",
@@ -24039,6 +29650,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fake Hero",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN038",
@@ -24055,6 +29668,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fake Trap",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-056",
@@ -24074,6 +29689,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Falchion Beta",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN039",
@@ -24095,6 +29716,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Falling Down",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-088",
@@ -24114,6 +29738,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Familiar Knight",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"EP1-EN006",
@@ -24133,6 +29763,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Familiar-Possessed - Aussa",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1850,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN026",
@@ -24149,6 +29785,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Familiar-Possessed - Eria",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1850,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN027",
@@ -24165,6 +29807,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Familiar-Possessed - Hiita",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1850,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN028",
@@ -24181,6 +29829,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Familiar-Possessed - Wynn",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1850,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN029",
@@ -24197,6 +29851,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fatal Abacus",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-011",
@@ -24216,6 +29872,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Faustian Bargain",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN062",
@@ -24235,6 +29894,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fear from the Dark",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-025",
@@ -24254,6 +29919,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Feather Shot",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN042",
@@ -24273,6 +29940,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Feather Wind",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN058",
@@ -24289,6 +29958,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Featherizer",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 700,
+			"df": 1100,
+			"tg": 0,
 			"d": "2009-10-23",
 			"fs": [
 				"SDWS-EN003",
@@ -24323,6 +29998,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Felgrand Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2800,
+			"tg": 1,
 			"d": "2007-10-24",
 			"fs": [
 				"SDRL-EN001",
@@ -24342,6 +30023,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fengsheng Mirror",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-075",
@@ -24358,6 +30041,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fenrir",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-020",
@@ -24378,6 +30067,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Feral Imp",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-002",
@@ -24394,6 +30089,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fiber Jar",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-056",
@@ -24417,6 +30118,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Field Barrier",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN042",
@@ -24436,6 +30139,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Field-Commander Rahz",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN030",
@@ -24452,6 +30161,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fiend Comedian",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-098",
@@ -24469,6 +30180,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fiend Reflection #2",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-021",
@@ -24486,6 +30203,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fiend Scorpion",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 900,
+			"df": 200,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-059",
@@ -24502,6 +30225,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fiend Skull Dragon",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-039",
@@ -24521,6 +30250,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fiendish Chain",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN064",
@@ -24540,6 +30271,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fiendish Engine Omega",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN095",
@@ -24556,6 +30293,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fiend's Hand Mirror",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-102",
@@ -24575,6 +30314,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fiend's Sanctuary",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-08",
 			"fs": [
 				"CP05-EN001",
@@ -24591,6 +30332,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fifth Hope",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN045",
@@ -24610,6 +30354,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fighting Spirit",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN045",
@@ -24629,6 +30376,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Final Attack Orders",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-045",
@@ -24648,6 +30397,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Final Countdown",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-091",
@@ -24674,6 +30425,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Final Destiny",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-035",
@@ -24693,6 +30446,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Final Flame",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-100",
@@ -24709,6 +30464,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Final Ritual of the Ancients",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN044",
@@ -24725,6 +30482,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fine",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN080",
@@ -24741,6 +30500,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fire Ant Ascator",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 700,
+			"df": 1300,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN020",
@@ -24763,6 +30529,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fire Darts",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN049",
@@ -24779,6 +30547,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fire Kraken",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-014",
@@ -24795,6 +30569,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fire Princess",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-034",
@@ -24814,6 +30594,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fire Sorcerer",
 			"t": "Flip Effect Monster",
+			"at": "FIRE",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-036",
@@ -24836,6 +30622,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fire Trooper",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN013",
@@ -24855,6 +30647,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Firebird",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1000,
+			"df": 800,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN032",
@@ -24874,6 +30672,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Firegrass",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 700,
+			"df": 600,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-018",
@@ -24890,6 +30694,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fires of Doomsday",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN055",
@@ -24906,6 +30712,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Firestorm Prominence",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Reptile",
+			"lv": 7,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN026",
@@ -24928,6 +30740,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Firewall",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN060",
@@ -24947,6 +30761,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fireyarou",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-085",
@@ -24963,6 +30783,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fish Depth Charge",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN078",
@@ -24982,6 +30805,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fishborg Blaster",
 			"t": "Tuner Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 1,
+			"ak": 100,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN027",
@@ -25001,6 +30830,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fissure",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-057",
@@ -25027,6 +30858,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Five-Headed Dragon",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 12,
+			"ak": 5000,
+			"df": 5000,
+			"tg": 0,
 			"d": "2006-10-25",
 			"fs": [
 				"SD09-ENSS1",
@@ -25044,6 +30881,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flame Cerebrus",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-111",
@@ -25060,6 +30903,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flame Champion",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-041",
@@ -25076,6 +30925,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flame Dancer",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 2,
+			"ak": 550,
+			"df": 450,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-058",
@@ -25092,6 +30947,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flame Ghost",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1000,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-029",
@@ -25108,6 +30969,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flame Manipulator",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 900,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-016",
@@ -25124,6 +30991,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flame Ogre",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": 2400,
+			"df": 1700,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN014",
@@ -25140,6 +31013,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flame Ruler",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN031",
@@ -25156,6 +31035,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flame Spirit Ignis",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN087",
@@ -25172,6 +31057,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flame Swordsman",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-003",
@@ -25188,6 +31079,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flame Viper",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Pyro",
+			"lv": 2,
+			"ak": 400,
+			"df": 450,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN016",
@@ -25204,6 +31101,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flamvell Commando",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 6,
+			"ak": 2200,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN086",
@@ -25220,6 +31123,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flamvell Counter",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN078",
@@ -25236,6 +31141,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flamvell Dragnov",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 2,
+			"ak": 1100,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN007",
@@ -25255,6 +31166,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flamvell Firedog",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1900,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN037",
@@ -25292,6 +31209,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flamvell Guard",
 			"t": "Normal Tuner Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 1,
+			"ak": 100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN009",
@@ -25308,6 +31231,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flamvell Magician",
 			"t": "Tuner Monster",
+			"at": "FIRE",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1400,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN008",
@@ -25324,6 +31253,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flamvell Uruquizas",
 			"t": "Synchro Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 6,
+			"ak": 2100,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN024",
@@ -25351,6 +31286,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flash Assailant",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 2000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-082",
@@ -25367,6 +31308,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flash of the Forbidden Spell",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN038",
@@ -25383,6 +31326,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flashbang",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN053",
@@ -25402,6 +31347,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flint Lock",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the first effect and the second effect",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN028",
@@ -25421,6 +31373,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flint Missile",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN055",
@@ -25439,6 +31394,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flint",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN042",
@@ -25458,6 +31416,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flip Flop Frog",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 500,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN029",
@@ -25477,6 +31441,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flower Wolf",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-107",
@@ -25493,6 +31463,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flying Fish",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 800,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-007",
@@ -25509,6 +31485,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flying Fortress SKY FIRE",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN016",
@@ -25528,6 +31511,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flying Kamakiri #1",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1400,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-091",
@@ -25557,6 +31546,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flying Kamakiri #2",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-048",
@@ -25574,6 +31569,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flying Penguin",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-011",
@@ -25590,6 +31591,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Flying Saucer Muusik'i",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN030",
@@ -25606,6 +31613,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fog Control",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN051",
@@ -25622,6 +31631,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fog King",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 7,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN098",
@@ -25641,6 +31656,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Follow Wind",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-098",
@@ -25657,6 +31675,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Foolish Burial",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-10-24",
 			"fs": [
 				"SDRL-EN020",
@@ -25676,6 +31696,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Foolish Revival",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN079",
@@ -25692,6 +31714,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Forbidden Chalice",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2009-05-12",
 			"fs": [
 				"RGBT-EN061",
@@ -25722,6 +31746,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Forced Back",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN060",
@@ -25748,6 +31774,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Forced Ceasefire",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN060",
@@ -25767,6 +31795,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Forced Requisition",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-025",
@@ -25783,6 +31813,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Forest",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-046",
@@ -25799,6 +31831,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Forgotten Temple of the Deep",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN076",
@@ -25818,6 +31853,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Formation Union",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-049",
@@ -25837,6 +31875,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fortress Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-02-24",
 			"fs": [
 				"DP08-EN010",
@@ -25853,6 +31897,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fortress Whale",
 			"t": "Ritual Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 7,
+			"ak": 2350,
+			"df": 2150,
+			"tg": 0,
 			"d": "2005-11-01",
 			"fs": [
 				"TP7-EN003",
@@ -25869,6 +31919,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fortress Whale's Oath",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2005-11-01",
 			"fs": [
 				"TP7-EN011",
@@ -25885,6 +31937,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fortune Lady Dark",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": -1,
+			"df": -1,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN011",
@@ -25907,6 +31966,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fortune Lady Earth",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN012",
@@ -25926,6 +31991,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fortune Lady Fire",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": -1,
+			"df": -1,
+			"tg": 1,
+			"tgn": "the first part of the last effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN011",
@@ -25944,6 +32016,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fortune Lady Light",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN010",
@@ -25964,6 +32042,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fortune Lady Water",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN010",
@@ -25983,6 +32067,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fortune Lady Wind",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN009",
@@ -26002,6 +32092,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fortune's Future",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN051",
@@ -26021,6 +32114,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fossil Dig",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN062",
@@ -26037,6 +32132,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fossil Dyna Pachycephalo",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1300,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN099",
@@ -26070,6 +32171,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fossil Excavation",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN058",
@@ -26089,6 +32193,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fossil Tusker",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1800,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN086",
@@ -26109,6 +32219,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fox Fire",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 2,
+			"ak": 300,
+			"df": 200,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN029",
@@ -26128,6 +32244,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fragrance Storm",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN058",
@@ -26147,6 +32266,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Freed the Brave Wanderer",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-014",
@@ -26185,6 +32310,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Freed the Matchless General",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 2300,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-016",
@@ -26231,6 +32362,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Freezing Beast",
 			"t": "Union Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "both when it becomes an Equip Card and the second effect",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-017",
@@ -26250,6 +32388,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Frenzied Panda",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-081",
@@ -26266,6 +32410,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Frequency Magician",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 800,
+			"df": 400,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN014",
@@ -26282,6 +32433,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Freya, Spirit of Victory",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN064",
@@ -26298,6 +32455,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Froggy Forcefield",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN073",
@@ -26314,6 +32473,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Frontier Wiseman",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1600,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-022",
@@ -26330,6 +32495,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Frontline Base",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-028",
@@ -26349,6 +32516,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Frost and Flame Dragon",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2300,
+			"df": 2000,
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN033",
@@ -26368,6 +32541,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Frostosaurus",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Dinosaur",
+			"lv": 6,
+			"ak": 2600,
+			"df": 1700,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN002",
@@ -26384,6 +32563,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Frozen Soul",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-096",
@@ -26403,6 +32584,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fruits of Kozaky's Studies",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN053",
@@ -26419,6 +32602,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fuh-Rin-Ka-Zan",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN055",
@@ -26435,6 +32620,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fuhma Shuriken",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-031",
@@ -26451,6 +32639,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fulfillment of the Contract",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2005-03-01",
 			"fs": [
 				"FET-EN046",
@@ -26470,6 +32661,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Full Salvo",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN056",
@@ -26489,6 +32682,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fushi No Tori",
 			"t": "Spirit Monster",
+			"at": "FIRE",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1200,
+			"df": 0,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-072",
@@ -26531,6 +32730,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fushioh Richie",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 7,
+			"ak": 2600,
+			"df": 2900,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-031",
@@ -26550,6 +32756,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fusilier Dragon, the Dual-Mode Beast",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN031",
@@ -26569,6 +32781,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fusion Devourer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN020",
@@ -26588,6 +32806,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fusion Gate",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-098",
@@ -26618,6 +32838,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fusion Guard",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2007-03-07",
 			"fs": [
 				"DP04-EN030",
@@ -26634,6 +32856,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fusion Recovery",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN038",
@@ -26653,6 +32877,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fusion Sage",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TP6-EN003",
@@ -26672,6 +32898,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fusion Sword Murasame Blade",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-079",
@@ -26691,6 +32920,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fusion Weapon",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN047",
@@ -26707,6 +32939,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Fusionist",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 900,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-022",
@@ -26723,6 +32961,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Future Fusion",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "continuously only after the monster is Summoned",
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN044",
@@ -26772,6 +33013,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Future Samurai",
 			"t": "Gemini Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN027",
@@ -26791,6 +33039,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Future Visions",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN051",
@@ -26833,6 +33084,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gaap the Divine Soldier",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN096",
@@ -26852,6 +33109,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gadget Arms",
 			"t": "Flip Effect Monster",
+			"at": "WATER",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 200,
+			"df": 400,
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN017",
@@ -26874,6 +33137,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gadget Driver",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": 200,
+			"df": 200,
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN014",
@@ -26893,6 +33162,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gadget Hauler",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 1300,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN013",
@@ -26912,6 +33187,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gadget Soldier",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 1800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-010",
@@ -26928,6 +33209,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gagagigo",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1850,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-054",
@@ -26944,6 +33231,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gaia Knight, the Force of Earth",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2600,
+			"df": 800,
+			"tg": 0,
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN042",
@@ -26961,6 +33254,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gaia Plate the Earth Giant",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 8,
+			"ak": 2800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN094",
@@ -26980,6 +33279,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gaia Power",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-096",
@@ -26996,6 +33297,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gaia Soul the Combustible Collective",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 2000,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN028",
@@ -27015,6 +33322,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gaia the Dragon Champion",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2600,
+			"df": 2100,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-125",
@@ -27031,6 +33344,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gaia The Fierce Knight",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2300,
+			"df": 2100,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"LOB-006",
@@ -27047,6 +33366,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gale Dogra",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 650,
+			"df": 600,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN090",
@@ -27066,6 +33391,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gale Lizard",
 			"t": "Flip Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1400,
+			"df": 700,
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-008",
@@ -27085,6 +33416,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gallis the Star Beast",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2008-11-28",
 			"fs": [
 				"GX06-EN001",
@@ -27103,6 +33440,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gamble",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-053",
@@ -27119,6 +33458,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gambler of Legend",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 500,
+			"df": 1400,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN031",
@@ -27135,6 +33480,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gamma the Magnet Warrior",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-02-16",
 			"fs": [
 				"DOR-003",
@@ -27151,6 +33502,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gandora the Dragon of Destruction",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-01-01",
 			"fs": [
 				"JUMP-EN028",
@@ -27170,6 +33527,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Garlandolf, King of Destruction",
 			"t": "Ritual Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": 2500,
+			"df": 1400,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN039",
@@ -27189,6 +33552,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Garma Sword Oath",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN010",
@@ -27205,6 +33570,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Garma Sword",
 			"t": "Ritual Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2550,
+			"df": 2150,
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN005",
@@ -27221,6 +33592,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Garnecia Elefantis",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 7,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-125",
@@ -27237,6 +33614,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Garoozis",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Beast-Warrior",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-026",
@@ -27253,6 +33636,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Garoth, Lightsworn Warrior",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1850,
+			"df": 1300,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN020",
@@ -27283,6 +33672,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Garuda the Wind Spirit",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-070",
@@ -27300,6 +33695,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gate Guardian",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 11,
+			"ak": 3750,
+			"df": 3400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-000",
@@ -27316,6 +33717,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gatekeeper",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN013",
@@ -27332,6 +33739,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gateway of the Six",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the second effect and the last effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN089",
@@ -27358,6 +33768,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gateway to Dark World",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN048",
@@ -27377,6 +33789,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gather Your Mind",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-087",
@@ -27393,6 +33807,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gatling Dragon",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 2600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN035",
@@ -27412,6 +33832,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gauntlet Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 400,
+			"df": 1600,
+			"tg": 0,
 			"d": "2010-01-15",
 			"fs": [
 				"DP09-EN013",
@@ -27428,6 +33854,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gazelle the King of Mythical Beasts",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-124",
@@ -27444,6 +33876,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "G.B. Hunter",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN039",
@@ -27463,6 +33901,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gear Golem the Moving Fortress",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 800,
+			"df": 2200,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-018",
@@ -27482,6 +33926,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gearfried the Iron Knight",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-101",
@@ -27501,6 +33951,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gearfried the Swordmaster",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2600,
+			"df": 2200,
+			"tg": 1,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN022",
@@ -27520,6 +33976,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Geartown",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN057",
@@ -27566,6 +34024,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gellenduo",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1700,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN067",
@@ -27582,6 +34046,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gem Flash Energy",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN059",
@@ -27601,6 +34067,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gemini Booster",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN076",
@@ -27620,6 +34088,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gemini Counter",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN075",
@@ -27639,6 +34110,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gemini Elf",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1900,
+			"df": 900,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-000",
@@ -27655,6 +34132,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gemini Imps",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN005",
@@ -27674,6 +34157,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gemini Lancer",
 			"t": "Gemini Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1400,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN025",
@@ -27691,6 +34180,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gemini Scorpion",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN085",
@@ -27707,6 +34202,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gemini Soldier",
 			"t": "Gemini Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 500,
+			"df": 300,
+			"tg": 0,
 			"d": "2009-10-23",
 			"fs": [
 				"SDWS-EN004",
@@ -27742,6 +34243,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gemini Spark",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN055",
@@ -27768,6 +34272,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gemini Summoner",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1500,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-08-04",
 			"fs": [
 				"TAEV-EN000",
@@ -27784,6 +34294,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gemini Trap Hole",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN073",
@@ -27803,6 +34315,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gene-Warped Warwolf",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 2000,
+			"df": 100,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN001",
@@ -27819,6 +34337,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Generation Shift",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN055",
@@ -27838,6 +34359,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Genesis Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2010-03-01",
 			"fs": [
 				"JUMP-EN034",
@@ -27857,6 +34385,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Genetic Woman",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Psychic",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN030",
@@ -27876,6 +34410,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Germ Infection",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-136",
@@ -27892,6 +34429,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gernia",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-09-06",
 			"fs": [
 				"CP04-EN001",
@@ -27907,8 +34450,10 @@ window.EDCARDS=[
 		"page": {
 			"en": "Get Your Game On!",
 			"t": "Im Format nicht erlaubt",
+			"ra": "Continuous",
 			"b": 3,
 			"ct": "You can only play this card if you were present at the 2007 Yu-Gi-Oh! TRADING CARD GAME World Championship. The ATK of all your \"Elemental Hero\" and \"Neo-Spacian\" monsters on the field is doubled.",
+			"tg": 0,
 			"d": "2007-07-28",
 			"fs": [
 				"WCPS-EN700",
@@ -27923,6 +34468,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Getsu Fuhma",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-089",
@@ -27942,6 +34493,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ghost Gardna",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 0,
+			"df": 1900,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN004",
@@ -27961,6 +34519,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ghost Knight of Jackal",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 5,
+			"ak": 1700,
+			"df": 1600,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-071",
@@ -27980,6 +34544,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Axe Mummy",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 5,
+			"ak": 1700,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-023",
@@ -27999,6 +34569,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Flea",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-017",
@@ -28015,6 +34591,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Germ",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 1000,
+			"df": 100,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-085",
@@ -28034,6 +34616,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Kozaky",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 2500,
+			"df": 2400,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN022",
@@ -28053,6 +34641,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Orc",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 2200,
+			"df": 0,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-012",
@@ -28069,6 +34663,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Rat",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1450,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-079",
@@ -28091,6 +34691,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Red Seasnake",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1800,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-003",
@@ -28107,6 +34713,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Soldier of Stone",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1300,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-068",
@@ -28123,6 +34735,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Trap Hole",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN080",
@@ -28142,6 +34756,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Trunade",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-048",
@@ -28161,6 +34777,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giant Turtle Who Feeds on Flames",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 5,
+			"ak": 1400,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-022",
@@ -28177,6 +34799,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gift Card",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN078",
@@ -28193,6 +34817,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gift of the Martyr",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN039",
@@ -28212,6 +34838,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gift of The Mystical Elf",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-009",
@@ -28228,6 +34856,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giga Gagagigo",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 5,
+			"ak": 2450,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-056",
@@ -28244,6 +34878,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giga-Tech Wolf",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-096",
@@ -28260,6 +34900,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gigantes",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1300,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-021",
@@ -28280,6 +34926,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gigantic Cephalotus",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1850,
+			"df": 700,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN025",
@@ -28299,6 +34951,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gigaplant",
 			"t": "Gemini Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN026",
@@ -28318,6 +34976,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gigastone Omega",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 5,
+			"ak": 1000,
+			"df": 2300,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN032",
@@ -28337,6 +35001,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gigobyte",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 1,
+			"ak": 350,
+			"df": 300,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-056",
@@ -28353,6 +35023,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gil Garth",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN091",
@@ -28369,6 +35045,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gilasaurus",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 3,
+			"ak": 1400,
+			"df": 400,
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-071",
@@ -28388,6 +35070,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gilford the Legend",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2600,
+			"df": 2000,
+			"tg": 0,
 			"d": "2005-10-28",
 			"fs": [
 				"SD5-EN001",
@@ -28404,6 +35092,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gilford the Lightning",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2800,
+			"df": 1400,
+			"tg": 0,
 			"d": "2005-09-01",
 			"fs": [
 				"CT2-EN001",
@@ -28420,6 +35114,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Giltia the D. Knight",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1850,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-094",
@@ -28436,6 +35136,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Girochin Kuwagata",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-085",
@@ -28452,6 +35158,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Give and Take",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2009-02-24",
 			"fs": [
 				"DP08-EN029",
@@ -28468,6 +35177,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Alexander",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 6,
+			"ak": 2400,
+			"df": 600,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN017",
@@ -28502,6 +35217,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Andal",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1500,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN001",
@@ -28518,6 +35239,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Bestiari",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN020",
@@ -28545,6 +35273,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Darius",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 300,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN031",
@@ -28583,6 +35318,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Dimacari",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN023",
@@ -28609,6 +35350,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Equeste",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN024",
@@ -28635,6 +35383,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Gaiodiaz",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Dinosaur",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN043",
@@ -28664,6 +35418,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Gyzarus",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN044",
@@ -28690,6 +35451,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Heraklinos",
 			"t": "Fusion Monster",
+			"at": "FIRE",
+			"ra": "Beast-Warrior",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2800,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN044",
@@ -28716,6 +35483,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Hoplomus",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 700,
+			"df": 2100,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN022",
@@ -28742,6 +35515,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Laquari",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 400,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN021",
@@ -28768,6 +35547,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Murmillo",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 3,
+			"ak": 800,
+			"df": 400,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN019",
@@ -28794,6 +35580,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Octavius",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Winged Beast",
+			"lv": 7,
+			"ak": 2500,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN000",
@@ -28811,6 +35604,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Retiari",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 1200,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN086",
@@ -28828,6 +35628,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Samnite",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN027",
@@ -28848,6 +35654,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Secutor",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 400,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN024",
@@ -28874,6 +35686,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Spartacus",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 5,
+			"ak": 2200,
+			"df": 1600,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN018",
@@ -28891,6 +35709,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast Torax",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 3,
+			"ak": 1400,
+			"df": 400,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN081",
@@ -28908,6 +35732,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast War Chariot",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN074",
@@ -28934,6 +35760,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast's Battle Archfiend Shield",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN060",
@@ -28953,6 +35782,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast's Battle Gladius",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN056",
@@ -28969,6 +35801,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast's Battle Halberd",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN055",
@@ -28988,6 +35823,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast's Battle Manica",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN057",
@@ -29004,6 +35842,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Beast's Respite",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN058",
@@ -29023,6 +35863,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Lash",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN075",
@@ -29039,6 +35881,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator Proving Ground",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN061",
@@ -29055,6 +35899,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gladiator's Return",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN059",
@@ -29074,6 +35921,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Glorious Illusion",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN071",
@@ -29092,6 +35941,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin Attack Force",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 2300,
+			"df": 0,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-094",
@@ -29118,6 +35973,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin Black Ops",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1300,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN030",
@@ -29134,6 +35995,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin Calligrapher",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 400,
+			"df": 400,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN004",
@@ -29150,6 +36017,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin Decoy Squad",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN032",
@@ -29169,6 +36042,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin Elite Attack Force",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 2200,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN020",
@@ -29185,6 +36064,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin Fan",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-11-04",
 			"fs": [
 				"TFK-003",
@@ -29201,6 +36082,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin King",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-031",
@@ -29220,6 +36107,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin of Greed",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-065",
@@ -29239,6 +36132,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin Out of the Frying Pan",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN059",
@@ -29255,6 +36150,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin Recon Squad",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN033",
@@ -29271,6 +36172,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin Thief",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-045",
@@ -29290,6 +36193,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin Zombie",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1050,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN098",
@@ -29313,6 +36222,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goblin's Secret Remedy",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-099",
@@ -29329,6 +36240,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goddess of Whim",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 950,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-003",
@@ -29348,6 +36265,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goddess with the Third Eye",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-013",
@@ -29367,6 +36290,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goe Goe the Gallant Ninja",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN024",
@@ -29389,6 +36318,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goggle Golem",
 			"t": "Gemini Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1500,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN023",
@@ -29408,6 +36343,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gogiga Gagagigo",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 8,
+			"ak": 2950,
+			"df": 2800,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-001",
@@ -29424,6 +36365,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goka, the Pyre of Malice",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1900,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN095",
@@ -29443,6 +36391,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gokibore",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN009",
@@ -29459,6 +36413,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gokipon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN019",
@@ -29478,6 +36438,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gold Sarcophagus",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-18",
 			"fs": [
 				"SJCS-EN005",
@@ -29497,6 +36459,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goldd, Wu-Lord of Dark World",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 2300,
+			"df": 1400,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN024",
@@ -29551,6 +36520,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Golden Bamboo Sword",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN062",
@@ -29570,6 +36541,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Golden Flying Fish",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN086",
@@ -29586,6 +36563,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Golden Homunculus",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 1500,
+			"df": 1500,
+			"tg": 0,
 			"d": "2006-03-14",
 			"fs": [
 				"WC6-EN001",
@@ -29602,6 +36585,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Golden Ladybug",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN036",
@@ -29621,6 +36610,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Golem Sentry",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 800,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN025",
@@ -29637,6 +36633,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gonogo",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1350,
+			"df": 1600,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN015",
@@ -29653,6 +36655,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Good Goblin Housekeeping",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN054",
@@ -29672,6 +36676,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gora Turtle of Illusion",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-066",
@@ -29691,6 +36701,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gora Turtle",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 1100,
+			"df": 1100,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-014",
@@ -29710,6 +36726,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gorgon's Eye",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN058",
@@ -29729,6 +36747,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gorz the Emissary of Darkness",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": 2700,
+			"df": 2500,
+			"tg": 0,
 			"d": "2008-11-21",
 			"fs": [
 				"DLG1-EN000",
@@ -29776,6 +36800,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gottoms' Emergency Call",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-06-09",
 			"fs": [
 				"5DS2-EN033",
@@ -29795,6 +36821,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Goyo Guardian",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN042",
@@ -29819,6 +36851,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gozen Match",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN079",
@@ -29861,6 +36895,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Graceful Charity",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-03-30",
 			"fs": [
 				"SDP-040",
@@ -29881,6 +36917,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Graceful Dice",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2002-10-15",
 			"fs": [
 				"EDS-002",
@@ -29897,6 +36935,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Graceful Revival",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN064",
@@ -29913,6 +36953,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gradius' Option",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": -1,
+			"df": -1,
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-060",
@@ -29932,6 +36978,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gradius",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-089",
@@ -29948,6 +37000,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gragonith, Lightsworn Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN025",
@@ -29967,6 +37025,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Granadora",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1900,
+			"df": 700,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-030",
@@ -29986,6 +37050,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grand Convergence",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN046",
@@ -30005,6 +37071,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grand Tiki Elder",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-011",
@@ -30021,6 +37093,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grandmaster of the Six Samurai",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 2100,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2007-02-24",
 			"fs": [
 				"STON-EN000",
@@ -30051,6 +37130,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Granmarg the Rock Monarch",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 1,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN009",
@@ -30070,6 +37155,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grapple Blocker",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 4,
+			"ak": 1200,
+			"df": 2000,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN087",
@@ -30086,6 +37177,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grass Phantom",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN031",
@@ -30102,6 +37199,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grasschopper",
 			"t": "Gemini Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 5,
+			"ak": 2350,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN022",
@@ -30121,6 +37224,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grave Lure",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN056",
@@ -30140,6 +37245,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grave of the Super Ancient Organism",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN078",
@@ -30166,6 +37273,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grave Ohja",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN017",
@@ -30185,6 +37298,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grave Protector",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 0,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-077",
@@ -30204,6 +37323,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grave Squirmer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"DP07-EN008",
@@ -30220,6 +37345,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravedigger Ghoul",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-065",
@@ -30236,6 +37363,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Assailant",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1500,
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-067",
@@ -30278,6 +37411,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Cannonholder",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-066",
@@ -30294,6 +37433,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Chief",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-065",
@@ -30313,6 +37459,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Commandant",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN015",
@@ -30329,6 +37481,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Curse",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-060",
@@ -30345,6 +37503,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Descendant",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN028",
@@ -30363,6 +37527,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Guard",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1900,
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-061",
@@ -30382,6 +37552,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Priestess",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2010-02-06",
 			"fs": [
 				"ABPF-EN000",
@@ -30398,6 +37574,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Servant",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-031",
@@ -30417,6 +37595,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Spear Soldier",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-062",
@@ -30433,6 +37617,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Spy",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-059",
@@ -30465,6 +37655,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Stele",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN056",
@@ -30483,6 +37675,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Vassal",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 700,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-063",
@@ -30502,6 +37700,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Visionary",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 8,
+			"ak": 2000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN027",
@@ -30520,6 +37724,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravekeeper's Watcher",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-064",
@@ -30539,6 +37749,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Graverobber",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-008",
@@ -30558,6 +37771,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Graverobber's Retribution",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-083",
@@ -30574,6 +37789,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravi-Crush Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1200,
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN030",
@@ -30590,6 +37811,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravitic Orb",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1100,
+			"df": 700,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN029",
@@ -30609,6 +37836,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravity Axe - Grarl",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-034",
@@ -30625,6 +37855,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravity Behemoth",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 6,
+			"ak": 2300,
+			"df": 2000,
+			"tg": 0,
 			"d": "2009-01-05",
 			"fs": [
 				"CP08-EN001",
@@ -30641,6 +37877,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gravity Bind",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-10-12",
 			"fs": [
 				"PSV-073",
@@ -30661,6 +37899,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gray Wing",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 1300,
+			"df": 700,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-041",
@@ -30680,6 +37924,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Great Angus",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1800,
+			"df": 600,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-055",
@@ -30696,6 +37946,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Great Dezard",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 1900,
+			"df": 2300,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-020",
@@ -30715,6 +37971,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Great Long Nose",
 			"t": "Spirit Monster",
+			"at": "DARK",
+			"ra": "Beast-Warrior",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-068",
@@ -30757,6 +38019,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Great Maju Garzett",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-063",
@@ -30776,6 +38044,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Great Moth",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 8,
+			"ak": 2600,
+			"df": 2500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-070",
@@ -30793,6 +38067,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Great Phantom Thief",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-024",
@@ -30812,6 +38092,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Great Shogun Shien",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2400,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN013",
@@ -30838,6 +38124,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Great Spirit",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 500,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2006-05-15",
 			"fs": [
 				"SD7-EN002",
@@ -30854,6 +38147,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Great White",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1600,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-011",
@@ -30870,6 +38169,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Greed Grado",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN088",
@@ -30886,6 +38187,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Greed Quasar",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN098",
@@ -30905,6 +38212,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Greed",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN055",
@@ -30924,6 +38233,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Green Baboon, Defender of the Forest",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2007-07-15",
 			"fs": [
 				"JUMP-EN014",
@@ -30943,6 +38258,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Green Gadget",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1400,
+			"df": 600,
+			"tg": 0,
 			"d": "2007-01-17",
 			"fs": [
 				"HL05-EN002",
@@ -30962,6 +38283,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Green Phantom King",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-034",
@@ -30978,6 +38305,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Greenkappa",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 650,
+			"df": 900,
+			"tg": 1,
 			"d": "2004-10-01",
 			"fs": [
 				"HL1-EN002",
@@ -31000,6 +38333,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gren Maju Da Eiza",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-024",
@@ -31019,6 +38358,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gren, Tactician of Dark World",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 300,
+			"df": 500,
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN019",
@@ -31038,6 +38383,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Griggle",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 1,
+			"ak": 350,
+			"df": 300,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-016",
@@ -31057,6 +38408,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Grinder Golem",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 3000,
+			"df": 300,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP07-EN009",
@@ -31076,6 +38433,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ground Attacker Bugroth",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-022",
@@ -31092,6 +38455,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ground Collapse",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-070",
@@ -31111,6 +38476,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ground Spider",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 0,
+			"df": 1500,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN016",
@@ -31130,6 +38501,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gryphon Wing",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-03-30",
 			"fs": [
 				"SDP-050",
@@ -31149,6 +38522,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gryphon's Feather Duster",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-091",
@@ -31168,6 +38543,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guard Dog",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1500,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN024",
@@ -31190,6 +38571,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guard Penalty",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN045",
@@ -31209,6 +38592,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian Angel Joan",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 7,
+			"ak": 2800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-087",
@@ -31231,6 +38620,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian Baou",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 800,
+			"df": 400,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-008",
@@ -31290,6 +38685,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian Ceal",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1400,
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-006",
@@ -31348,6 +38749,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian Eatos",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN097",
@@ -31367,6 +38775,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian Elma",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1200,
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-005",
@@ -31425,6 +38839,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian Grarl",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 5,
+			"ak": 2500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-007",
@@ -31483,6 +38903,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian Kay'est",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-009",
@@ -31541,6 +38967,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian of Order",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN000",
@@ -31557,6 +38989,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian of the Labyrinth",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-083",
@@ -31573,6 +39011,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian of the Throne Room",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1650,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-013",
@@ -31589,6 +39033,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian Sphinx",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 5,
+			"ak": 1700,
+			"df": 2400,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-025",
@@ -31605,6 +39055,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian Statue",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 800,
+			"df": 1400,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN021",
@@ -31621,6 +39078,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Guardian Tryce",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-010",
@@ -31679,6 +39142,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gundari",
 			"t": "Spirit Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1000,
+			"df": 200,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN034",
@@ -31701,6 +39170,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gust Fan",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-011",
@@ -31717,6 +39189,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gust",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-017",
@@ -31733,6 +39207,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gyaku-Gire Panda",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-021",
@@ -31752,6 +39232,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gyakutenno Megami",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 6,
+			"ak": 1800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-011",
@@ -31768,6 +39254,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Gyroid",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN007",
@@ -31787,6 +39279,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "H - Heated Heart",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN038",
@@ -31803,6 +39297,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hade-Hane",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 5,
+			"ak": 900,
+			"df": 1000,
+			"tg": 1,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN032",
@@ -31822,6 +39322,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Half or Nothing",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN067",
@@ -31841,6 +39343,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hallowed Life Barrier",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN060",
@@ -31860,6 +39364,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hamburger Recipe",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-063",
@@ -31876,6 +39382,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hammer Shot",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN038",
@@ -31895,6 +39403,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hamon, Lord of Striking Thunder",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 10,
+			"ak": 4000,
+			"df": 4000,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN002",
@@ -31914,6 +39428,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hand Destruction",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP07-EN018",
@@ -31933,6 +39449,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hand of Nephthys",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 600,
+			"df": 600,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN006",
@@ -31952,6 +39474,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hand of the Six Samurai",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN085",
@@ -31978,6 +39506,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Handcuffs Dragon",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "continuously only after it becomes an Equip Card",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN013",
@@ -32000,6 +39535,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hane-Hane",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 450,
+			"df": 500,
+			"tg": 1,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-110",
@@ -32019,6 +39560,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hanewata",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 200,
+			"df": 300,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN034",
@@ -32046,6 +39593,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Haniwa",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2005-11-01",
 			"fs": [
 				"TP7-EN016",
@@ -32062,6 +39615,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hannibal Necromancer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-03-12",
 			"fs": [
 				"PTDN-ENSE2",
@@ -32078,6 +39638,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Happy Lover",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 2,
+			"ak": 800,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-02-06",
 			"fs": [
 				"CP02-EN012",
@@ -32094,6 +39660,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hard Armor",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-074",
@@ -32110,6 +39682,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hard-sellin' Goblin",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN056",
@@ -32126,6 +39700,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hard-sellin' Zombie",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN057",
@@ -32142,6 +39718,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hardened Armed Dragon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN083",
@@ -32161,6 +39743,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harpie Girl",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN004",
@@ -32177,6 +39765,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harpie Lady 1",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN017",
@@ -32196,6 +39790,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harpie Lady 2",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN018",
@@ -32212,6 +39812,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harpie Lady 3",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN019",
@@ -32231,6 +39837,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harpie Lady Sisters",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 6,
+			"ak": 1950,
+			"df": 2100,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-009",
@@ -32247,6 +39859,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harpie Lady",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-008",
@@ -32263,6 +39881,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harpie Queen",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN020",
@@ -32282,6 +39906,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harpies' Hunting Ground",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN038",
@@ -32301,6 +39928,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harpie's Pet Baby Dragon",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1200,
+			"df": 600,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN013",
@@ -32320,6 +39954,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harpie's Pet Dragon",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2002-11-25",
 			"fs": [
 				"FMR-002",
@@ -32339,6 +39979,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Harvest Angel of Wisdom",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN063",
@@ -32358,6 +40004,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hate Buster",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN066",
@@ -32377,6 +40026,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hayabusa Knight",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-086",
@@ -32396,6 +40051,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Headless Knight",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1450,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-054",
@@ -32412,6 +40073,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Healing Wave Generator",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 800,
+			"df": 1600,
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN001",
@@ -32431,6 +40098,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Heart of Clear Water",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-077",
@@ -32450,6 +40120,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Heart of the Underdog",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-032",
@@ -32469,6 +40141,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Heavy Mech Support Platform",
 			"t": "Union Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 500,
+			"df": 500,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN011",
@@ -32488,6 +40167,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Heavy Slump",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN054",
@@ -32504,6 +40185,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Heavy Storm",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-142",
@@ -32523,6 +40206,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hecatrice",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1100,
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN019",
@@ -32539,6 +40228,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hedge Guard",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 0,
+			"df": 2100,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN008",
@@ -32558,6 +40253,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Helios Duo Megistus",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Pyro",
+			"lv": 6,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2006-03-14",
 			"fs": [
 				"WC6-EN003",
@@ -32574,6 +40275,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Helios - The Primordial Sun",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2006-03-14",
 			"fs": [
 				"WC6-EN002",
@@ -32590,6 +40297,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Helios Trice Megistus",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Pyro",
+			"lv": 8,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN095",
@@ -32606,6 +40319,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Helping Robo for Combat",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 0,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-022",
@@ -32625,6 +40344,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Helpoemer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-058",
@@ -32644,6 +40369,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Herald of Creation",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1800,
+			"df": 600,
+			"tg": 1,
 			"d": "2007-10-24",
 			"fs": [
 				"SDRL-EN003",
@@ -32670,6 +40401,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Herald of Green Light",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 2,
+			"ak": 300,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN018",
@@ -32704,6 +40441,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Herald of Orange Light",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 2,
+			"ak": 300,
+			"df": 500,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN082",
@@ -32738,6 +40481,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Herald of Purple Light",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 2,
+			"ak": 300,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN019",
@@ -32772,6 +40521,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Herculean Power",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN054",
@@ -32791,6 +40542,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hercules Beetle",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 5,
+			"ak": 1500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-025",
@@ -32807,6 +40564,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Barrier",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN049",
@@ -32826,6 +40585,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Blast",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN064",
@@ -32845,6 +40607,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Counterattack",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN064",
@@ -32864,6 +40628,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Flash!!",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN042",
@@ -32883,6 +40649,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Heart",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN037",
@@ -32902,6 +40670,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Kid",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 300,
+			"df": 600,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN005",
@@ -32921,6 +40695,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Mask",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN045",
@@ -32940,6 +40716,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Medal",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN050",
@@ -32959,6 +40737,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Ring",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2006-01-10",
 			"fs": [
 				"GX1-EN003",
@@ -32975,6 +40756,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Signal",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN049",
@@ -32991,6 +40774,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero Spirit",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-03-09",
 			"fs": [
 				"DPK-ENSE3",
@@ -33007,6 +40792,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "HERO's Bond",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN012",
@@ -33023,6 +40810,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hero's Rule 2",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP06-EN025",
@@ -33042,6 +40831,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hibikime",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1450,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-055",
@@ -33058,6 +40853,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hidden Armory",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-10-23",
 			"fs": [
 				"SDWS-EN021",
@@ -33089,6 +40886,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hidden Soldiers",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-05",
 			"fs": [
 				"SP02-EN003",
@@ -33105,6 +40904,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hidden Spellbook",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-099",
@@ -33123,6 +40924,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hieracosphinx",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN012",
@@ -33139,6 +40946,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hieroglyph Lithograph",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-086",
@@ -33158,6 +40967,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "High Tide Gyojin",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1650,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-025",
@@ -33174,6 +40989,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hiita the Fire Charmer",
 			"t": "Flip Effect Monster",
+			"at": "FIRE",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 500,
+			"df": 1500,
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN028",
@@ -33196,6 +41017,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hino-Kagu-Tsuchi",
 			"t": "Spirit Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2900,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-070",
@@ -33241,6 +41068,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hinotama Soul",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 2,
+			"ak": 600,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-026",
@@ -33257,6 +41090,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hinotama",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-056",
@@ -33273,6 +41108,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hiro's Shadow Scout",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 650,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-024",
@@ -33292,6 +41133,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hitotsu-Me Giant",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-002",
@@ -33308,6 +41155,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Homunculus the Alchemic Being",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN034",
@@ -33327,6 +41180,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Honest",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1900,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN001",
@@ -33358,6 +41217,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Horn of Heaven",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-130",
@@ -33377,6 +41238,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Horn of Light",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-004",
@@ -33396,6 +41260,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Horn of the Unicorn",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-054",
@@ -33412,6 +41279,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Horseytail",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 400,
+			"df": 500,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN026",
@@ -33434,6 +41307,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Horus' Servant",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Beast-Warrior",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN016",
@@ -33453,6 +41332,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Horus the Black Flame Dragon LV4",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN006",
@@ -33472,6 +41357,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Horus the Black Flame Dragon LV6",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1600,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN007",
@@ -33491,6 +41382,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Horus the Black Flame Dragon LV8",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN008",
@@ -33510,6 +41407,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hoshiningen",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 2,
+			"ak": 500,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-102",
@@ -33526,6 +41429,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "House of Adhesive Tape",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-064",
@@ -33542,6 +41447,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Howling Insect",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 1200,
+			"df": 1300,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN025",
@@ -33561,6 +41472,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Huge Revolution",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-041",
@@ -33580,6 +41493,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Human-Wave Tactics",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-104",
@@ -33599,6 +41514,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Humanoid Slime",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-003",
@@ -33615,6 +41536,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Humanoid Worm Drake",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 7,
+			"ak": 2200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-005",
@@ -33631,6 +41558,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hungry Burger",
 			"t": "Ritual Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2000,
+			"df": 1850,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-068",
@@ -33647,6 +41580,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hunter Dragon",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 1700,
+			"df": 100,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN004",
@@ -33663,6 +41602,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hunter Owl",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1000,
+			"df": 900,
+			"tg": 0,
 			"d": "2007-01-02",
 			"fs": [
 				"GX03-EN002",
@@ -33679,6 +41624,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hunter Spider",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-049",
@@ -33695,6 +41646,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hunting Instinct",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-10-20",
 			"fs": [
 				"SD09-EN028",
@@ -33711,6 +41664,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hydra Viper",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1800,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN037",
@@ -33730,6 +41689,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hydro Pressure Cannon",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN055",
@@ -33749,6 +41711,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hydrogeddon",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN013",
@@ -33771,6 +41739,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hyena",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1000,
+			"df": 300,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN017",
@@ -33793,6 +41767,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hyosube",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1500,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-054",
@@ -33809,6 +41789,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hyozanryu",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2100,
+			"df": 2800,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-075",
@@ -33825,6 +41811,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hyper Hammerhead",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-074",
@@ -33844,6 +41836,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hyper Psychic Blaster",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 9,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN042",
@@ -33870,6 +41868,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hyper Psychic Blaster/Assault Mode",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 11,
+			"ak": 3500,
+			"df": 3000,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN020",
@@ -33887,6 +41892,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hyper Synchron",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN003",
@@ -33906,6 +41917,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hysteric Fairy",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1800,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-042",
@@ -33925,6 +41942,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Hysteric Party",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "continuously only after the monsters are Summoned",
 			"d": "2006-07-12",
 			"fs": [
 				"SD8-EN027",
@@ -33941,6 +41961,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Icarus Attack",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN055",
@@ -33968,6 +41990,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ice Master",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 8,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN097",
@@ -33984,6 +42013,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ice Queen",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 8,
+			"ak": 2900,
+			"df": 2100,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN094",
@@ -34003,6 +42038,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ido the Supreme Magical Force",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2200,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN096",
@@ -34022,6 +42063,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Il Blud",
 			"t": "Gemini Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2100,
+			"df": 800,
+			"tg": 1,
+			"tgn": "continuously only after the monster is Summoned",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN088",
@@ -34041,6 +42089,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Illusionist Faceless Mage",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": 1200,
+			"df": 2200,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-068",
@@ -34057,6 +42111,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Immortal Ruler",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1800,
+			"df": 200,
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN082",
@@ -34073,6 +42133,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Impenetrable Formation",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN048",
@@ -34089,6 +42151,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Imperial Custom",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN067",
@@ -34139,6 +42203,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Imperial Iron Wall",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-10-21",
 			"fs": [
 				"SDZW-EN032",
@@ -34197,6 +42263,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Imperial Order",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-104",
@@ -34217,6 +42285,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Imprisoned Queen Archfiend",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2600,
+			"df": 1700,
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN032",
@@ -34236,6 +42310,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inaba White Rabbit",
 			"t": "Spirit Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 700,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-065",
@@ -34278,6 +42358,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Incandescent Ordeal",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-085",
@@ -34294,6 +42376,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Indomitable Fighter Lei Lei",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 2300,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN023",
@@ -34310,6 +42398,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Indomitable Gladiator Beast",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN056",
@@ -34327,6 +42418,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infernal Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 2000,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-03-07",
 			"fs": [
 				"DP04-EN010",
@@ -34346,6 +42443,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infernal Flame Emperor",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 9,
+			"ak": 2700,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-05-09",
 			"fs": [
 				"SD3-EN001",
@@ -34362,6 +42465,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infernal Incinerator",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2800,
+			"df": 1800,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN012",
@@ -34381,6 +42490,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infernalqueen Archfiend",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 900,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-071",
@@ -34432,6 +42548,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infernity Archfiend",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-05-19",
 			"fs": [
 				"WC09-EN001",
@@ -34449,6 +42571,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infernity Beast",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN012",
@@ -34468,6 +42596,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infernity Dwarf",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 800,
+			"df": 500,
+			"tg": 0,
 			"d": "2009-05-19",
 			"fs": [
 				"WC09-EN002",
@@ -34484,6 +42618,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infernity Force",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN073",
@@ -34503,6 +42640,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infernity Guardian",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1700,
+			"tg": 0,
 			"d": "2009-05-19",
 			"fs": [
 				"WC09-EN003",
@@ -34519,6 +42662,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infernity Necromancer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 0,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN008",
@@ -34538,6 +42688,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inferno Fire Blast",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN042",
@@ -34557,6 +42709,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inferno Hammer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2400,
+			"df": 0,
+			"tg": 1,
 			"d": "2004-11-26",
 			"fs": [
 				"CMC-EN002",
@@ -34576,6 +42734,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inferno Reckless Summon",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2006-02-08",
 			"fs": [
 				"DP2-EN025",
@@ -34595,6 +42755,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inferno Tempest",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"EP1-EN007",
@@ -34614,6 +42776,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inferno",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1900,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-019",
@@ -34636,6 +42804,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infinite Cards",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-027",
@@ -34652,6 +42822,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infinite Dismissal",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-072",
@@ -34671,6 +42843,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Infinity Dark",
 			"t": "Gemini Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN027",
@@ -34688,6 +42867,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Informer Spider",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 500,
+			"df": 1800,
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN024",
@@ -34707,6 +42892,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inherited Fortune",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN067",
@@ -34726,6 +42913,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Injection Fairy Lily",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-100",
@@ -34745,6 +42938,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inmato",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 1400,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN031",
@@ -34764,6 +42963,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inpachi",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1900,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-055",
@@ -34780,6 +42985,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Insect Barrier",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-102",
@@ -34796,6 +43003,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Insect Imitation",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-068",
@@ -34812,6 +43021,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Insect Knight",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN004",
@@ -34828,6 +43043,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Insect Neglect",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN061",
@@ -34847,6 +43064,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Insect Princess",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 6,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-080",
@@ -34869,6 +43092,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Insect Queen",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 7,
+			"ak": 2200,
+			"df": 2400,
+			"tg": 0,
 			"d": "2004-09-01",
 			"fs": [
 				"CT1-EN005",
@@ -34888,6 +43117,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Insect Soldiers of the Sky",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 1000,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-101",
@@ -34904,6 +43139,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inspection",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-038",
@@ -34923,6 +43160,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Instant Fusion",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN040",
@@ -34949,6 +43188,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Instant Neo Space",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN048",
@@ -34968,6 +43210,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Intercept",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN076",
@@ -34986,7 +43230,13 @@ window.EDCARDS=[
 		"passcode": "36261276",
 		"page": {
 			"en": "Interdimensional Matter Transporter",
+			"ab": [
+				"IMT",
+				"IMDT"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-052",
@@ -35025,6 +43275,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Interdimensional Warp",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN078",
@@ -35044,6 +43296,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Interplanetary Invader \"A\"",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 1,
+			"ak": 0,
+			"df": 500,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN034",
@@ -35070,6 +43328,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Introduction to Gallantry",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN053",
@@ -35089,6 +43349,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Invader of Darkness",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2900,
+			"df": 2500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-111",
@@ -35115,6 +43381,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Invader of the Throne",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1350,
+			"df": 1700,
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-026",
@@ -35134,6 +43406,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Invasion of Flames",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN024",
@@ -35153,6 +43431,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Inverse Universe",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN080",
@@ -35172,6 +43452,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Invigoration",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-021",
@@ -35188,6 +43471,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Invitation to a Dark Sleep",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": 1500,
+			"df": 1800,
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-082",
@@ -35204,6 +43493,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iris, the Earth Mother",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN025",
@@ -35223,6 +43518,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Blacksmith Kotetsu",
 			"t": "Flip Effect Monster",
+			"at": "FIRE",
+			"ra": "Beast-Warrior",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-064",
@@ -35242,6 +43543,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Chain Blaster",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 1100,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN019",
@@ -35261,6 +43568,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Chain Coil",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1100,
+			"df": 1600,
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN020",
@@ -35280,6 +43593,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Chain Dragon",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2500,
+			"df": 1300,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN040",
@@ -35302,6 +43621,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Chain Repairman",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN017",
@@ -35324,6 +43650,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Chain Snake",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 800,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN018",
@@ -35346,6 +43679,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Core Armor",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN053",
@@ -35365,6 +43701,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Core Immediate Disposal",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN056",
@@ -35384,6 +43722,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Core Luster",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN074",
@@ -35403,6 +43743,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Core of Koa'ki Meiru",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-03-10",
 			"fs": [
 				"RGBT-ENPP1",
@@ -35421,6 +43763,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Iron Core Specimen Lab",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN055",
@@ -35440,6 +43784,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Island Turtle",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-095",
@@ -35456,6 +43806,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ivy Shackles",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN070",
@@ -35474,6 +43826,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Izanagi",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN030",
@@ -35493,6 +43851,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Izanami",
 			"t": "Spirit Monster",
+			"at": "WATER",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1800,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN083",
@@ -35532,6 +43896,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jack's Knight",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN005",
@@ -35548,6 +43918,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jade Insect Whistle",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-100",
@@ -35567,6 +43939,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jade Knight",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN037",
@@ -35590,6 +43968,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jain, Lightsworn Paladin",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN018",
@@ -35616,6 +44000,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jam Breeding Machine",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-026",
@@ -35635,6 +44021,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jam Defender",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-028",
@@ -35654,6 +44042,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jar of Greed",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-047",
@@ -35670,6 +44060,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jar Robber",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-091",
@@ -35689,6 +44081,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Javelin Beetle Pact",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN012",
@@ -35705,6 +44099,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Javelin Beetle",
 			"t": "Ritual Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 8,
+			"ak": 2450,
+			"df": 2550,
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN013",
@@ -35721,6 +44121,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jellyfish",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-072",
@@ -35737,6 +44143,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jenis, Lightsworn Mender",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 300,
+			"df": 2100,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN025",
@@ -35756,6 +44168,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jerry Beans Man",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 1750,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN004",
@@ -35772,6 +44190,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jester Confit",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN009",
@@ -35791,6 +44216,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jester Lord",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN008",
@@ -35810,6 +44241,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jetroid",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN011",
@@ -35829,6 +44266,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jigen Bakudan",
 			"t": "Flip Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 2,
+			"ak": 200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-074",
@@ -35848,6 +44291,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jinzo #7",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 500,
+			"df": 400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-035",
@@ -35865,6 +44314,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jinzo - Lord",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 2600,
+			"df": 1600,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN007",
@@ -35881,6 +44336,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jinzo - Returner",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 600,
+			"df": 1400,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN006",
@@ -35900,6 +44362,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jinzo",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-000",
@@ -35926,6 +44394,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jirai Gumo",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 2200,
+			"df": 100,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-089",
@@ -35945,6 +44419,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jowgen the Spiritualist",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 200,
+			"df": 1300,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-061",
@@ -35964,6 +44444,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jowls of Dark Demise",
 			"t": "Flip Effect Monster",
+			"at": "WATER",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 200,
+			"df": 100,
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-009",
@@ -35986,6 +44472,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Judge Man",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-007",
@@ -36001,7 +44493,16 @@ window.EDCARDS=[
 		"passcode": "57774843",
 		"page": {
 			"en": "Judgment Dragon",
+			"ab": [
+				"JD"
+			],
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2600,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN026",
@@ -36022,6 +44523,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Judgment of Anubis",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-105",
@@ -36041,6 +44544,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Judgment of the Desert",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-103",
@@ -36060,6 +44565,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Judgment of the Pharaoh",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-01",
 			"fs": [
 				"JUMP-EN008",
@@ -36076,6 +44583,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Judgment of Thunder",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN077",
@@ -36095,6 +44604,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Junk Archer",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2300,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2010-01-15",
 			"fs": [
 				"DP09-EN016",
@@ -36114,6 +44630,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Junk Barrage",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN047",
@@ -36130,6 +44649,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Junk Box",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN052",
@@ -36149,6 +44671,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Junk Synchron",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1300,
+			"df": 500,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN011",
@@ -36183,6 +44712,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Junk Warrior",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 2300,
+			"df": 1300,
+			"tg": 0,
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN041",
@@ -36206,6 +44741,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jurassic World",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2006-10-20",
 			"fs": [
 				"SD09-EN019",
@@ -36222,6 +44759,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Just Desserts",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-040",
@@ -36238,6 +44777,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Justi-Break",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-04",
 			"fs": [
 				"CDIP-EN051",
@@ -36254,6 +44795,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Jutte Fighter",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 700,
+			"df": 900,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN012",
@@ -36273,6 +44820,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "KA-2 Des Scissors",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-019",
@@ -36295,6 +44848,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kabazauls",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-054",
@@ -36311,6 +44870,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kagemusha of the Blue Flame",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 800,
+			"df": 400,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-028",
@@ -36327,6 +44892,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kahkki, Guerilla of Dark World",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 300,
+			"df": 500,
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN018",
@@ -36346,6 +44917,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kaibaman",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 200,
+			"df": 700,
+			"tg": 0,
 			"d": "2005-02-15",
 			"fs": [
 				"WC5-EN002",
@@ -36365,6 +44942,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kaiser Colosseum",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-031",
@@ -36399,6 +44978,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kaiser Dragon",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2300,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN011",
@@ -36415,6 +45000,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kaiser Glider",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2400,
+			"df": 2200,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-051",
@@ -36434,6 +45026,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kaiser Sea Horse",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Sea Serpent",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1650,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"SKE-015",
@@ -36450,6 +45048,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kaminari Attack",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Thunder",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-041",
@@ -36466,6 +45070,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kaminote Blow",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN042",
@@ -36485,6 +45091,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kangaroo Champ",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 800,
+			"df": 700,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN016",
@@ -36507,6 +45119,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Karate Man",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-083",
@@ -36526,6 +45144,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Karbonala Warrior",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-067",
@@ -36542,6 +45166,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Karma Cut",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN053",
@@ -36561,6 +45188,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kasha",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 8,
+			"ak": -1,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN098",
@@ -36580,6 +45213,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kazejin",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 7,
+			"ak": 2400,
+			"df": 2200,
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-026",
@@ -36599,6 +45238,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kelbek",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-078",
@@ -36615,6 +45260,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Keldo",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1600,
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-077",
@@ -36634,6 +45285,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kid Guard",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-02-07",
 			"fs": [
 				"DP03-EN030",
@@ -36653,6 +45307,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Killer Needle",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-006",
@@ -36669,6 +45329,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "King Dragun",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2400,
+			"df": 1100,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN036",
@@ -36688,6 +45354,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "King Fog",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1000,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-036",
@@ -36703,8 +45375,14 @@ window.EDCARDS=[
 		"page": {
 			"en": "King of Destruction - Xexex",
 			"t": "Im Format nicht erlaubt",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 10,
+			"ak": 3000,
+			"df": 2500,
 			"b": 3,
 			"ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Fiend monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+			"tg": 0,
 			"d": "2005-08-07",
 			"fs": [
 				"WCS-EN501",
@@ -36719,6 +45397,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "King of the Beasts",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 7,
+			"ak": 2500,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN086",
@@ -36735,6 +45419,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "King of the Skull Servants",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 1,
+			"ak": -1,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN032",
@@ -36754,6 +45444,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "King of the Swamp",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 500,
+			"df": 1100,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-082",
@@ -36780,6 +45476,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "King of Yamimakai",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1530,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-074",
@@ -36796,6 +45498,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "King Pyron",
 			"t": "Gemini Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 5,
+			"ak": 1500,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN026",
@@ -36813,6 +45521,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "King Tiger Wanghu",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-004",
@@ -36875,6 +45589,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "King's Knight",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1400,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN006",
@@ -36894,6 +45614,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kinka-byo",
 			"t": "Spirit Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 1,
+			"ak": 400,
+			"df": 200,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN034",
@@ -36939,6 +45666,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kiryu",
 			"t": "Union Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-009",
@@ -36958,6 +45692,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kiseitai",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 300,
+			"df": 800,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-046",
@@ -36974,6 +45715,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kishido Spirit",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-038",
@@ -36993,6 +45736,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Knight of the Red Lotus",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1800,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN032",
@@ -37012,6 +45761,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Knight's Title",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-29",
 			"fs": [
 				"ROD-EN002",
@@ -37028,6 +45779,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Beetle",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1500,
+			"tg": 0,
 			"d": "2009-11-01",
 			"fs": [
 				"SOVR-EN000",
@@ -37044,6 +45801,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Boulder",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN018",
@@ -37063,6 +45826,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Crusader",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1300,
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN019",
@@ -37085,6 +45854,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Doom",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1700,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN026",
@@ -37103,6 +45878,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Drago",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1600,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN024",
@@ -37122,6 +45903,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Ghoulungulate",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 5,
+			"ak": 2500,
+			"df": 1700,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN082",
@@ -37138,6 +45925,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Gravirose",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1300,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN083",
@@ -37154,6 +45947,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Guardian",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-03-10",
 			"fs": [
 				"RGBT-ENPP3",
@@ -37172,6 +45971,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Hydro Barrier",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1900,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN022",
@@ -37190,6 +45995,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Ice",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN025",
@@ -37208,6 +46019,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Maximus",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN081",
@@ -37225,6 +46042,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Powerhand",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 2100,
+			"df": 1600,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN022",
@@ -37244,6 +46067,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Rooklord",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2800,
+			"df": 2200,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN028",
@@ -37262,6 +46091,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Sea Panther",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN027",
@@ -37280,6 +46115,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Speeder",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1200,
+			"df": 2200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN020",
@@ -37298,6 +46139,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Tornado",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN021",
@@ -37316,6 +46163,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Urnight",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN025",
@@ -37334,6 +46187,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru Valafar",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2100,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN021",
@@ -37352,6 +46211,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koa'ki Meiru War Arms",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN081",
@@ -37368,6 +46234,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koitsu",
 			"t": "Union Effect Monster",
+			"at": "WATER",
+			"ra": "Fairy",
+			"lv": 10,
+			"ak": 200,
+			"df": 100,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-080",
@@ -37387,6 +46260,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kojikocy",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-009",
@@ -37403,6 +46282,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kotodama",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 0,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-095",
@@ -37422,6 +46307,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Koumori Dragon",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-006",
@@ -37438,6 +46329,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kozaky",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 400,
+			"df": 400,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-058",
@@ -37455,6 +46352,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kozaky's Self-Destruct Button",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN052",
@@ -37474,6 +46373,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Krebons",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Psychic",
+			"lv": 2,
+			"ak": 1200,
+			"df": 400,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN018",
@@ -37493,6 +46398,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kryuel",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-006",
@@ -37512,6 +46423,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kumootoko",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 700,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-082",
@@ -37528,6 +46445,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kunai with Chain",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN098",
@@ -37544,6 +46464,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kunoichi",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN031",
@@ -37563,6 +46489,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kurama",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-039",
@@ -37579,6 +46511,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kuraz the Light Monarch",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-01-01",
 			"fs": [
 				"LODT-ENSE1",
@@ -37598,6 +46537,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kuriboh",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 300,
+			"df": 200,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-071",
@@ -37617,6 +46562,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kuribon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 300,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN001",
@@ -37636,6 +46587,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kuwagata α",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1250,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-030",
@@ -37652,6 +46609,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kwagar Hercules",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 6,
+			"ak": 1900,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-003",
@@ -37668,6 +46631,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Kycoo the Ghost Destroyer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1800,
+			"df": 700,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-062",
@@ -37689,6 +46659,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "La Jinn the Mystical Genie of the Lamp",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-026",
@@ -37705,6 +46681,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Labyrinth of Nightmare",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-108",
@@ -37724,6 +46702,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Labyrinth Tank",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2400,
+			"df": 2400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-091",
@@ -37740,6 +46724,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Labyrinth Wall",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 5,
+			"ak": 0,
+			"df": 3000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-055",
@@ -37756,6 +46746,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lady Assailant of Flames",
 			"t": "Flip Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-035",
@@ -37778,6 +46774,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lady Ninja Yae",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1100,
+			"df": 200,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-030",
@@ -37797,6 +46799,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lady of Faith",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1100,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-119",
@@ -37813,6 +46821,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lady Panther",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1300,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-030",
@@ -37832,6 +46846,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lair Wire",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN071",
@@ -37851,6 +46867,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Larvae Moth",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 500,
+			"df": 400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-007",
@@ -37868,6 +46890,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Larvas",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-073",
@@ -37884,6 +46912,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Laser Cannon Armor",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-089",
@@ -37900,6 +46931,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Last Day of Witch",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-01-03",
 			"fs": [
 				"DL9-EN001",
@@ -37916,6 +46949,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Last Resort",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN047",
@@ -37935,6 +46970,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Last Turn",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-099",
@@ -37954,6 +46991,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Last Will",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-039",
@@ -37973,6 +47012,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Launcher Spider",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2200,
+			"df": 2500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-095",
@@ -37989,6 +47034,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lava Battleguard",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1550,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-115",
@@ -38005,6 +47056,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lava Dragon",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN037",
@@ -38040,6 +47097,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lava Golem",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-107",
@@ -38078,6 +47141,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Layard the Liberator",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN021",
@@ -38097,6 +47166,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Left Arm of the Forbidden One",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 200,
+			"df": 300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-123",
@@ -38114,6 +47189,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Left Leg of the Forbidden One",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 200,
+			"df": 300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-121",
@@ -38131,6 +47212,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Legacy Hunter",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-067",
@@ -38153,6 +47240,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Legacy of Yata-Garasu",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN009",
@@ -38172,6 +47261,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Legendary Black Belt",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN045",
@@ -38191,6 +47283,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Legendary Ebon Steed",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN040",
@@ -38210,6 +47305,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Legendary Fiend",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 1500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN093",
@@ -38229,6 +47330,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Legendary Flame Lord",
 			"t": "Ritual Effect Monster",
+			"at": "FIRE",
+			"ra": "Spellcaster",
+			"lv": 7,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-081",
@@ -38248,6 +47355,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Legendary Jujitsu Master",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1800,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-017",
@@ -38282,6 +47395,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Legendary Sword",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-040",
@@ -38298,6 +47414,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Leghul",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 300,
+			"df": 350,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-031",
@@ -38314,6 +47436,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lekunga",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1700,
+			"df": 500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-027",
@@ -38333,6 +47461,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Leogun",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 5,
+			"ak": 1750,
+			"df": 1550,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-033",
@@ -38349,6 +47483,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lesser Dragon",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-113",
@@ -38365,6 +47505,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lesser Fiend",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 2100,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-003",
@@ -38384,6 +47530,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Level Conversion Lab",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN054",
@@ -38403,6 +47551,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Level Down!?",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN046",
@@ -38422,6 +47573,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Level Eater",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 600,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN005",
@@ -38441,6 +47599,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Level Limit - Area A",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN060",
@@ -38460,6 +47620,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Level Limit - Area B",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-092",
@@ -38480,6 +47642,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Level Modulation",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the second part of the effect",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN039",
@@ -38499,6 +47664,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Level Retuner",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-03-10",
 			"fs": [
 				"RGBT-ENPP6",
@@ -38517,6 +47684,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Level Tuning",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN059",
@@ -38536,6 +47705,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Level Up!",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN041",
@@ -38555,6 +47726,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Level Warrior",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 300,
+			"df": 600,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN002",
@@ -38574,6 +47751,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Levia-Dragon - Daedalus",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"HL1-EN004",
@@ -38593,6 +47776,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lich Lord, King of the Underworld",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN062",
@@ -38612,6 +47801,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Life Absorbing Machine",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-012",
@@ -38631,6 +47822,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Life Equalizer",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN049",
@@ -38647,6 +47840,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lifeforce Harmonizer",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Psychic",
+			"lv": 2,
+			"ak": 800,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN026",
@@ -38665,14 +47864,24 @@ window.EDCARDS=[
 		"passcode": "47297616",
 		"page": {
 			"en": "Light and Darkness Dragon",
+			"ab": [
+				"LADD"
+			],
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2400,
+			"tg": 1,
+			"tgn": "the first part of the last effect",
 			"d": "2007-11-06",
 			"fs": [
 				"YG01-EN001",
 				"Yu-Gi-Oh! GX Volume 1 promotional card",
 				"2007-11-06"
 			],
-			"r": "<ul><li>The (C) Condition cannot be negated.</li><li>The (1) Continuous Effect only applies on the field.<ul><li>Effects which affect LIGHT or DARK monsters affect this card.</li><li>This card is sent to the Graveyard while \"Gozen Match\" is active.</li></ul></li><li>The (2) mandatory Quick Effect ALWAYS activates (even if this card has &lt;500 ATK or DEF).<ul><li>ATK / DEF changes apply so long as this card is face-up on the field.</li><li>This effect only activates once per chain, at the earliest opportunity.</li><li>This effect can chain to a monster effect activated from any location.</li><li>This effect can chain to the activation of a Spell / Trap Card (when it is played face-up).<ul><li>A Continuous Spell / Trap Card whose activation was negated is sent to the Graveyard.</li></ul></li><li>This effect cannot chain to the activated effect of a Spell / Trap card that is already face-up / in the Graveyard (such as \"Blaze Accelerator\" or \"Skill Successor\", or a Normal Spell Card sent to the Graveyard by \"Destiny Hero Diamond Dude\").</li><li>If this card cannot lose 500 ATK and 500 DEF, this effect does not negate anything.</li><li>If you control 2 \"Light and Darkness Dragon\" and a Spell / Trap Card / monster effect is activated, you choose the order in which their effects go on Chain. When the Chain resolves, the \"Light and Darkness Dragon\" whose effect was Chain Link 3 resolves without effect, since it was not directly Chained to the effect activated as Chain Link 1, and it won't lose ATK or DEF.</li><li>VS. \"Shrink\": This card's original ATK is halved, then apply all previous ATK losses.</li><li>VS. \"Reverse Trap\": this effect can only activate once after \"Reverse Trap\" resolves. When it does, it will gain 500 ATK and DEF instead of losing 500 ATK and DEF.</li></ul></li><li>The (3) mandatory Trigger Effect activates &amp; resolves in the Graveyard.<ul><li>This effect activates so long as it is sent to the Graveyard when destroyed, whether it was destroyed in the hand, Deck, on the field, or while equipped to \"Relinquished\".</li><li>This effect activates even if you don't control any cards when this card is destroyed.</li><li>This effect targets a monster (if any) in your Graveyard. It is negated by \"Necrovalley\".</li><li>This effect resolves sequentially: destroy all cards you control, then Summon the target [<a href=\"https://www.pojo.biz/board/showthread.php?t=492019\" rel=\"noopener\" target=\"_blank\">REF</a>].<ul><li>Destroy all cards you control, even if the target cannot be Special Summoned.</li><li>If \"Peten the Dark Clown\" you control is destroyed, and then you Special Summon the target, Peten cannot activate its effect [<a href=\"https://www.pojo.biz/board/showthread.php?t=492019\" rel=\"noopener\" target=\"_blank\">REF</a>].</li></ul></li></ul></li><li>NOTE: This card received an erratum with <a href=\"https://yugiohblog.konami.com/articles/?p=4514\" rel=\"noopener\" target=\"_blank\">Problem-Solving Card Text</a> in Astral Pack 2 (2013). The TCG rulings were updated, changing the (3) Trigger Effect so that both parts resolved simultaneously. In Edison Format, play with the same rules the OCG used and resolve this effect sequentially.</li><li>(*) Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas </a>(section IX. subsection G. of the <a href=\"https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.</li></ul>",
+			"r": "<ul><li>The (C) Condition cannot be negated.</li><li>The (1) Continuous Effect only applies on the field.<ul><li>Effects which affect LIGHT or DARK monsters affect this card.</li><li>This card is sent to the Graveyard while \"Gozen Match\" is active.</li></ul></li><li>The (2) mandatory Quick Effect ALWAYS activates (even if this card has &lt;500 ATK or DEF).<ul><li>ATK / DEF changes apply so long as this card is face-up on the field.</li><li>This effect only activates once per chain, at the earliest opportunity.</li><li>This effect can chain to a monster effect activated from any location.</li><li>This effect can chain to the activation of a Spell / Trap Card (when it is played face-up).<ul><li>A Continuous Spell / Trap Card whose activation was negated is sent to the Graveyard.</li></ul></li><li>This effect cannot chain to the activated effect of a Spell / Trap card that is already face-up / in the Graveyard (such as \"Blaze Accelerator\" or \"Skill Successor\", or a Normal Spell Card sent to the Graveyard by \"Destiny Hero Diamond Dude\").</li><li>If this card cannot lose 500 ATK and 500 DEF, this effect does not negate anything.</li><li>If you control 2 \"Light and Darkness Dragon\" and a Spell / Trap Card / monster effect is activated, you choose the order in which their effects go on Chain. When the Chain resolves, the \"Light and Darkness Dragon\" whose effect was Chain Link 3 resolves without effect, since it was not directly Chained to the effect activated as Chain Link 1, and it won't lose ATK or DEF.</li><li>VS. \"Shrink\": This card's original ATK is halved, then apply all previous ATK losses.</li><li>VS. \"Reverse Trap\": this effect can only activate once after \"Reverse Trap\" resolves. When it does, it will gain 500 ATK and DEF instead of losing 500 ATK and DEF.</li></ul></li><li>The (3) mandatory Trigger Effect activates &amp; resolves in the Graveyard.<ul><li>This effect activates so long as it is sent to the Graveyard when destroyed, whether it was destroyed in the hand, Deck, on the field, or while equipped to \"Relinquished\".</li><li>This effect activates even if you don't control any cards when this card is destroyed.</li><li>This effect targets a monster (if any) in your Graveyard. It is negated by \"Necrovalley\".</li><li>This effect resolves sequentially: destroy all cards you control, then Summon the target [<a href=\"https://www.pojo.biz/board/showthread.php?t=492019\" rel=\"noopener\" target=\"_blank\">REF</a>].<ul><li>Destroy all cards you control, even if the target cannot be Special Summoned.</li><li>If \"Peten the Dark Clown\" you control is destroyed, and then you Special Summon the target, Peten cannot activate its effect [<a href=\"https://www.pojo.biz/board/showthread.php?t=492019\" rel=\"noopener\" target=\"_blank\">REF</a>].</li></ul></li></ul></li><li>NOTE: This card received an erratum with <a href=\"https://yugiohblog.konami.com/articles/?p=4514\" rel=\"noopener\" target=\"_blank\">Problem-Solving Card Text</a> in Astral Pack 2 (2013). The TCG rulings were updated, changing the (3) Trigger Effect so that both parts resolved simultaneously. In Edison Format, play with the same rules the OCG used and resolve this effect sequentially.</li><li>(*) Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas </a>(section IX. subsection G. of the <a href=\"https://web.archive.org/web/20210821060801/https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.</li></ul>",
 			"ct": "(C) This card cannot be Special Summoned. (1) While this card is face-up on the field its Attribute is also treated as DARK. (2) When a Spell or Trap Card is activated, or the effect of an Effect Monster is activated, that activation is negated and this card loses 500 ATK and DEF. (3) When this card is destroyed and sent to the Graveyard, select 1 monster in your Graveyard. Then destroy all cards you control, and Special Summon that monster.",
 			"pg": "individual-rulings-l-o",
 			"er": "<strong>[Condition]</strong><em> This card cannot be Special Summoned. </em><strong>[Continuous]</strong><em> While this card is face-up on the field its Attribute is also treated as DARK. </em><strong>[Quick]</strong><em> When a Spell or Trap Card is activated, or the effect of an Effect Monster is activated, that activation is negated and this card loses 500 ATK and DEF. </em><strong>[Trigger]</strong><em> When this card is destroyed and sent to the Graveyard, select 1 monster in your Graveyard. Then destroy all cards you control, and Special Summon that monster.</em><br/><ul><li>[Trigger] resolves sequentially: destroy all cards you control (if any), also, after that, Special Summon the target.<br/></li></ul>",
@@ -38804,6 +48013,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Light Barrier",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN051",
@@ -38823,6 +48034,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Light Effigy",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1500,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN037",
@@ -38839,6 +48056,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Light End Dragon",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2600,
+			"df": 2100,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN091",
@@ -38870,6 +48093,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Light-Imprisoning Mirror",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN069",
@@ -38889,6 +48114,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Light Laser",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-02-07",
 			"fs": [
 				"DP03-EN025",
@@ -38905,6 +48133,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Light of Intervention",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-031",
@@ -38924,6 +48154,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Light of Judgment",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-048",
@@ -38943,6 +48175,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Light of Redemption",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN057",
@@ -38962,6 +48196,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Light Spiral",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN070",
@@ -38980,6 +48216,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lighten the Load",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN047",
@@ -38999,6 +48237,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lightforce Sword",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-005",
@@ -39018,6 +48258,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lightning Blade",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-022",
@@ -39037,6 +48280,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lightning Conger",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Thunder",
+			"lv": 3,
+			"ak": 350,
+			"df": 750,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-060",
@@ -39053,6 +48302,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lightning Punisher",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Thunder",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1600,
+			"tg": 1,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN026",
@@ -39072,6 +48327,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lightning Vortex",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN040",
@@ -39088,6 +48345,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lightsworn Barrier",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN075",
@@ -39106,6 +48365,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lightsworn Sabre",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN059",
@@ -39124,6 +48386,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lightwave Tuning",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN050",
@@ -39143,6 +48407,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Limit Impulse",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN072",
@@ -39162,6 +48428,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Limit Reverse",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN063",
@@ -39181,6 +48450,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Limiter Overload",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-24",
 			"fs": [
 				"DP08-EN030",
@@ -39197,6 +48468,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Limiter Removal",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-064",
@@ -39232,6 +48505,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lineage of Destruction",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN069",
@@ -39251,6 +48526,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Linear Accelerator Cannon",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN042",
@@ -39270,6 +48547,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Liquid Beast",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 950,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-023",
@@ -39286,6 +48569,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Little Chimera",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 600,
+			"df": 550,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-117",
@@ -39302,6 +48591,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Little-Winguard",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-013",
@@ -39321,6 +48616,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lizard Soldier",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 1100,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-038",
@@ -39337,6 +48638,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lone Wolf",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN060",
@@ -39356,6 +48659,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lonefire Blossom",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 500,
+			"df": 1400,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN088",
@@ -39383,6 +48692,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lord British Space Fighter",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN035",
@@ -39405,6 +48721,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lord of D.",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-041",
@@ -39424,6 +48746,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lord of the Lamp",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"HL1-EN001",
@@ -39440,6 +48768,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lord Poison",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-028",
@@ -39462,6 +48796,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lost Guardian",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 100,
+			"df": -1,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN011",
@@ -39481,6 +48821,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lucky Chance",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN078",
@@ -39500,6 +48842,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lucky Cloud",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN050",
@@ -39519,6 +48863,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lucky Iron Axe",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN037",
@@ -39538,6 +48885,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lucky Pied Piper",
 			"t": "Gemini Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1500,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN021",
@@ -39558,6 +48911,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lumina, Lightsworn Summoner",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN021",
@@ -39595,6 +48955,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Luminous Soldier",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 2100,
+			"df": 1400,
+			"tg": 0,
 			"d": "2004-11-01",
 			"fs": [
 				"TP5-EN001",
@@ -39614,6 +48980,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Luminous Spark",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-100",
@@ -39630,6 +48998,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Luster Dragon #2",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-050",
@@ -39647,6 +49021,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Luster Dragon",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-058",
@@ -39663,6 +49043,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lycanthrope",
 			"t": "Ritual Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1800,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN032",
@@ -39685,6 +49071,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Lyla, Lightsworn Sorceress",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1700,
+			"df": 200,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN019",
@@ -39719,6 +49112,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "M-Warrior #1",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-076",
@@ -39736,6 +49135,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "M-Warrior #2",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-077",
@@ -39753,6 +49158,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machina Armored Unit",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN021",
@@ -39772,6 +49179,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machina Defender",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN008",
@@ -39798,6 +49211,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machina Force",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 10,
+			"ak": 4600,
+			"df": 4100,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN009",
@@ -39814,6 +49234,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machina Fortress",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2500,
+			"df": 1600,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN001",
@@ -39855,6 +49282,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machina Gearframe",
 			"t": "Union Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1800,
+			"df": 0,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN002",
@@ -39882,6 +49316,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machina Peacekeeper",
 			"t": "Union Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 500,
+			"df": 400,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN003",
@@ -39912,6 +49353,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machina Sniper",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1800,
+			"df": 800,
+			"tg": 0,
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN007",
@@ -39929,6 +49376,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machina Soldier",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN006",
@@ -39946,6 +49399,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machine Assembly Line",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN057",
@@ -39965,6 +49421,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machine Conversion Factory",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-096",
@@ -39981,6 +49440,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machine Duplication",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN041",
@@ -40011,6 +49472,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machine King - 3000 B.C.",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN074",
@@ -40030,6 +49493,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machine King Prototype",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN012",
@@ -40046,6 +49515,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machine King",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-06-19",
 			"fs": [
 				"EM1-EN001",
@@ -40062,6 +49537,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Machine Lord Ur",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN093",
@@ -40078,6 +49559,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Macro Cosmos",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN057",
@@ -40120,6 +49603,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mad Archfiend",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1800,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN003",
@@ -40136,6 +49625,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mad Dog of Darkness",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1400,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-057",
@@ -40152,6 +49647,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mad Lobster",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN003",
@@ -40168,6 +49669,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mad Reloader",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-09-18",
 			"fs": [
 				"GX04-EN001",
@@ -40187,6 +49694,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mad Sword Beast",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-091",
@@ -40203,6 +49716,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mage Power",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-050",
@@ -40222,6 +49738,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magic Cylinder",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-104",
@@ -40242,6 +49760,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magic Drain",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-071",
@@ -40258,6 +49778,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magic Formula",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN093",
@@ -40274,6 +49797,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magic Hole Golem",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 0,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN008",
@@ -40300,6 +49830,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magic Jammer",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-128",
@@ -40316,6 +49848,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magic Planter",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-12",
 			"fs": [
 				"RGBT-EN048",
@@ -40335,6 +49869,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magic Reflector",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-087",
@@ -40354,6 +49890,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Android",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Psychic",
+			"lv": 5,
+			"ak": 2400,
+			"df": 1700,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN043",
@@ -40373,6 +49915,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Arm Shield",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN001",
@@ -40389,6 +49933,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Blast",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-01-18",
 			"fs": [
 				"SD6-EN017",
@@ -40408,6 +49954,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Citadel of Endymion",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2009-03-31",
 			"fs": [
 				"SDSC-EN019",
@@ -40425,6 +49973,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Dimension",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2006-01-18",
 			"fs": [
 				"SD6-EN029",
@@ -40444,6 +49995,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Exemplar",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1400,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN084",
@@ -40460,6 +50017,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Explosion",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN055",
@@ -40480,6 +50039,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Ghost",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-025",
@@ -40496,6 +50061,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Hats",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-033",
@@ -40526,6 +50093,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Labyrinth",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-059",
@@ -40543,6 +50113,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Mallet",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-08",
 			"fs": [
 				"DP2-EN024",
@@ -40560,6 +50132,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Marionette",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-069",
@@ -40579,6 +50158,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Merchant",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 200,
+			"df": 700,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-079",
@@ -40601,6 +50186,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Plant Mandragola",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 500,
+			"df": 200,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-072",
@@ -40623,6 +50214,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Reflect Slime",
 			"t": "Gemini Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN028",
@@ -40640,6 +50237,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Scientist",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 300,
+			"df": 300,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-073",
@@ -40660,6 +50263,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Stone Excavation",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-02-06",
 			"fs": [
 				"CP02-EN001",
@@ -40677,6 +50282,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magical Thorn",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-11-01",
 			"fs": [
 				"TP5-EN003",
@@ -40696,6 +50303,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magicat",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 600,
+			"df": 500,
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN031",
@@ -40715,6 +50328,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magician of Black Chaos",
 			"t": "Ritual Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2600,
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN001",
@@ -40731,6 +50350,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magician's Circle",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-30",
 			"fs": [
 				"NTR-EN003",
@@ -40747,6 +50368,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magicians Unite",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-05-15",
 			"fs": [
 				"CP03-EN001",
@@ -40763,6 +50387,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magician's Valkyria",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2006-11-01",
 			"fs": [
 				"JUMP-EN009",
@@ -40779,6 +50409,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magna Drago",
 			"t": "Tuner Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 2,
+			"ak": 1400,
+			"df": 600,
+			"tg": 0,
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN013",
@@ -40798,6 +50434,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magna-Slash Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1200,
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN029",
@@ -40814,6 +50456,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magnet Circle LV2",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN038",
@@ -40830,6 +50474,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Magnetic Mosquito",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 300,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN039",
@@ -40849,6 +50499,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Maha Vailo",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1550,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-012",
@@ -40865,6 +50521,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Maharaghi",
 			"t": "Spirit Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-064",
@@ -40907,6 +50569,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Maiden of Macabre",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1700,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN084",
@@ -40926,6 +50594,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Maiden of the Aqua",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 700,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-008",
@@ -40945,6 +50619,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Maiden of the Moonlight",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-023",
@@ -40961,6 +50641,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Majestic Dragon",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN001",
@@ -40980,6 +50666,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Majestic Mech - Goryu",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2900,
+			"df": 1800,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN016",
@@ -40999,6 +50691,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Majestic Mech - Ohka",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN015",
@@ -41018,6 +50716,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Majestic Mech - Senku",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1000,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN014",
@@ -41037,6 +50741,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Majestic Red Dragon",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 10,
+			"ak": 4000,
+			"df": 3000,
+			"tg": 1,
+			"tgn": "the first part of the third effect and the second part of the last effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN040",
@@ -41056,6 +50767,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Majestic Star Dragon",
 			"t": "Synchro Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 10,
+			"ak": 3800,
+			"df": 3000,
+			"tg": 1,
+			"tgn": "the second effect and the second part of the last effect",
 			"d": "2009-11-03",
 			"fs": [
 				"CT06-EN003",
@@ -41075,6 +50793,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Maji-Gire Panda",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1000,
+			"df": 800,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN012",
@@ -41094,6 +50818,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Major Riot",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-029",
@@ -41113,6 +50839,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Maju Garzett",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": -1,
+			"df": 0,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-024",
@@ -41132,6 +50864,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Makiu, the Magical Mist",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN091",
@@ -41151,6 +50886,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Makyura the Destructor",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-10-12",
 			"fs": [
 				"DB1-EN169",
@@ -41171,6 +50912,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Malevolent Catastrophe",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-10-24",
 			"fs": [
 				"SDRL-EN032",
@@ -41187,6 +50930,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Malevolent Mech - Goku En",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2008-10-21",
 			"fs": [
 				"SDZW-EN002",
@@ -41206,6 +50955,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Malevolent Nuzzler",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-005",
@@ -41225,6 +50977,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Malfunction",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN060",
@@ -41241,6 +50995,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Malice Ascendant",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN030",
@@ -41260,6 +51020,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Malice Dispersion",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN048",
@@ -41276,6 +51038,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Malice Doll of Demise",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1700,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN018",
@@ -41295,6 +51063,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mammoth Graveyard",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 3,
+			"ak": 1200,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-009",
@@ -41311,6 +51085,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Man Beast of Ares",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 3,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN030",
@@ -41330,6 +51110,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Man-Eater Bug",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 450,
+			"df": 600,
+			"tg": 1,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-108",
@@ -41352,6 +51138,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Man Eater",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 800,
+			"df": 600,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-075",
@@ -41368,6 +51160,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Man-Eating Treasure Chest",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-037",
@@ -41384,6 +51182,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Man-Thro' Tro'",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-081",
@@ -41400,6 +51204,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Manga Ryu-Ran",
 			"t": "Toon Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2200,
+			"df": 2600,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-071",
@@ -41423,6 +51233,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Maniacal Servant",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN085",
@@ -41439,6 +51255,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Manju of the Ten Thousand Hands",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-088",
@@ -41455,6 +51277,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Manticore of Darkness",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Beast-Warrior",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-067",
@@ -41474,6 +51302,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Marauding Captain",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 400,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-018",
@@ -41493,6 +51327,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Marionette Mite",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN023",
@@ -41512,13 +51352,16 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mark of the Rose",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN047",
 				"Crossroads of Chaos",
 				"2008-11-18"
 			],
-			"r": "<ul><li>Removing 1 Plant-Type monster in your Graveyard from play is a cost.</li><li>This card targets 1 monster your opponent controls.</li><li>The (1) Continuous-like Effect applies as soon as this card is equipped.<ul><li>If \"Tailor of the Fickle\" equips this card to another monster your opponent controls during their turn, take control of that monster after \"Tailor of the Fickle\" resolves.</li><li>If the equipped monster is flipped face-down, it remains on its current controller's side of the field.</li><li>If the equipped monster is briefly banished by \"Interdimensional Matter Transporter\", \"Mark of the Rose\" is destroyed by game mechanic, the monster returns to the field and won't change control.</li></ul></li><li>The (2) mandatory Trigger-like Effect activates &amp; resolves on the field.<ul><li>This effect differs with contemporary errata of \"Mark of the Rose\".</li></ul></li><li>The (3) mandatory Trigger-like Effect* activates &amp; resolves on the field.<ul><li>This effect is not present on contemporary errata of \"Mark of the Rose\".</li></ul></li><li>(<strong>*</strong>) Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas </a>(section IX. subsection G. of the <a href=\"https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.</li></ul>",
+			"r": "<ul><li>Removing 1 Plant-Type monster in your Graveyard from play is a cost.</li><li>This card targets 1 monster your opponent controls.</li><li>The (1) Continuous-like Effect applies as soon as this card is equipped.<ul><li>If \"Tailor of the Fickle\" equips this card to another monster your opponent controls during their turn, take control of that monster after \"Tailor of the Fickle\" resolves.</li><li>If the equipped monster is flipped face-down, it remains on its current controller's side of the field.</li><li>If the equipped monster is briefly banished by \"Interdimensional Matter Transporter\", \"Mark of the Rose\" is destroyed by game mechanic, the monster returns to the field and won't change control.</li></ul></li><li>The (2) mandatory Trigger-like Effect activates &amp; resolves on the field.<ul><li>This effect differs with contemporary errata of \"Mark of the Rose\".</li></ul></li><li>The (3) mandatory Trigger-like Effect* activates &amp; resolves on the field.<ul><li>This effect is not present on contemporary errata of \"Mark of the Rose\".</li></ul></li><li>(<strong>*</strong>) Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas </a>(section IX. subsection G. of the <a href=\"https://web.archive.org/web/20210821060801/https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.</li></ul>",
 			"ct": "Remove from play 1 Plant-Type monster from your Graveyard and equip this card to a monster your opponent controls. (1) Gain control of the equipped monster. (2) During your End Phase, give control of the equipped monster to your opponent. (3) During your Standby Phase, gain control of the equipped monster.",
 			"pg": "individual-rulings-l-o",
 			"er": "<em>Remove from play 1 Plant-Type monster from your Graveyard and equip this card to a monster your opponent controls. </em><strong>[Continuous]</strong><em> Gain control of the equipped monster. </em><strong>[Trigger]</strong> <em>During your End Phase, give control of the equipped monster to your opponent. </em><strong>[Trigger] </strong><em>During your Standby Phase, gain control of the equipped monster.</em><br/><ul><li>There are 2 [Trigger] effects, both start a Chain.</li><li>If your opponent plays \"Cold Wave\" on their turn, during your Standby Phase the 2nd [Trigger] won't activate.<br/></li></ul>",
@@ -41539,6 +51382,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Marshmallon Glasses",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN004",
@@ -41558,6 +51403,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Marshmallon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 300,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN003",
@@ -41607,6 +51458,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Maryokutai",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 900,
+			"df": 900,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-076",
@@ -41626,6 +51483,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Masaki the Legendary Swordsman",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-038",
@@ -41642,6 +51505,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mask of Brutality",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-020",
@@ -41661,6 +51527,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mask of Darkness",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 900,
+			"df": 400,
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-014",
@@ -41680,6 +51552,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mask of Dispel",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-017",
@@ -41696,6 +51570,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mask of Restrict",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-018",
@@ -41734,6 +51610,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mask of the Accursed",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-019",
@@ -41750,6 +51629,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mask of Weakness",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-015",
@@ -41766,6 +51647,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Masked Beast Des Gardius",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 3300,
+			"df": 2500,
+			"tg": 1,
 			"d": "2007-09-12",
 			"fs": [
 				"TAEV-ENSE1",
@@ -41782,6 +51669,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Masked Chopper",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2007-01-02",
 			"fs": [
 				"GX03-EN003",
@@ -41802,6 +51695,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Masked Dragon",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 1400,
+			"df": 1100,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN026",
@@ -41822,6 +51721,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Masked Sorcerer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 900,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-019",
@@ -41844,6 +51749,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mass Driver",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-088",
@@ -41863,6 +51770,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mass Hypnosis",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN058",
@@ -41882,6 +51792,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Master & Expert",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-016",
@@ -41898,6 +51814,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Master Gig",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 8,
+			"ak": 2600,
+			"df": 1400,
+			"tg": 0,
 			"d": "2009-03-10",
 			"fs": [
 				"RGBT-ENPP5",
@@ -41917,6 +51839,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Master Kyonshee",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1750,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-053",
@@ -41933,6 +51861,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Master Monk",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN020",
@@ -41950,6 +51884,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Master of Oz",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 9,
+			"ak": 4200,
+			"df": 3700,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN035",
@@ -41966,6 +51906,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mataza the Zapper",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1300,
+			"df": 800,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-086",
@@ -41985,6 +51931,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mausoleum of the Emperor",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN047",
@@ -42024,6 +51972,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Max Warrior",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN003",
@@ -42046,6 +52000,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Maximum Six",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 1900,
+			"df": 1600,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN097",
@@ -42062,6 +52022,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mazera DeVille",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2300,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-111",
@@ -42081,6 +52047,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mecha Bunny",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 800,
+			"df": 100,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN027",
@@ -42103,6 +52076,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mecha-Dog Marron",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN019",
@@ -42125,6 +52104,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mechanical Hound",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN018",
@@ -42144,6 +52129,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mechanical Snail",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-021",
@@ -42160,6 +52151,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mechanicalchaser",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1850,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-001",
@@ -42176,6 +52173,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Meda Bat",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 800,
+			"df": 400,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-083",
@@ -42192,6 +52195,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Medium Piece Golem",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1600,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN007",
@@ -42211,6 +52220,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Medusa Worm",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 2,
+			"ak": 500,
+			"df": 600,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN022",
@@ -42227,6 +52243,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mefist the Infernal General",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-066",
@@ -42246,6 +52268,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mega Thunderball",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Thunder",
+			"lv": 2,
+			"ak": 750,
+			"df": 600,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-044",
@@ -42262,6 +52290,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mega Ton Magical Cannon",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-094",
@@ -42281,6 +52311,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Megamorph",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-061",
@@ -42300,6 +52333,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Megarock Dragon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 7,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN015",
@@ -42319,6 +52358,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Megasonic Eye",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-008",
@@ -42335,6 +52380,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mei-Kou, Master of Barriers",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1700,
+			"df": 600,
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN025",
@@ -42351,6 +52402,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Melchid the Four-Face Beast",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-012",
@@ -42367,6 +52424,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Meltiel, Sage of the Sky",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN062",
@@ -42383,6 +52446,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Memory Crusher",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1000,
+			"df": 600,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN029",
@@ -42402,6 +52471,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mermaid Archer",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 3,
+			"ak": 1200,
+			"df": 200,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN036",
@@ -42421,6 +52497,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mermaid Knight",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1500,
+			"df": 700,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-025",
@@ -42440,6 +52522,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mesmeric Control",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-23",
 			"fs": [
 				"DOD-EN001",
@@ -42456,6 +52540,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Messenger of Peace",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-102",
@@ -42475,6 +52561,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metabo Globster",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 800,
+			"df": 300,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN085",
@@ -42492,6 +52584,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metabo-Shark",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1800,
+			"df": 500,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN086",
@@ -42508,6 +52606,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metal Armored Bug",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 8,
+			"ak": 2800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-005",
@@ -42524,6 +52628,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metal Detector",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-022",
@@ -42540,6 +52646,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metal Dragon",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 1850,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-102",
@@ -42556,6 +52668,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metal Fish",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1900,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-007",
@@ -42572,6 +52690,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metal Guardian",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 1150,
+			"df": 2150,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN010",
@@ -42588,6 +52712,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metal Reflect Slime",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN094",
@@ -42607,6 +52733,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metal Shooter",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2007-11-30",
 			"fs": [
 				"YDB1-EN002",
@@ -42623,6 +52755,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metallizing Parasite - Lunatite",
 			"t": "Union Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 7,
+			"ak": 1000,
+			"df": 500,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-074",
@@ -42642,6 +52781,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metalmorph",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2002-11-25",
 			"fs": [
 				"FMR-003",
@@ -42661,6 +52803,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metalsilver Armor",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-037",
@@ -42680,6 +52825,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metalzoa",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2300,
+			"tg": 0,
 			"d": "2003-11-04",
 			"fs": [
 				"TFK-002",
@@ -42696,6 +52847,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Metamorphosis",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-090",
@@ -42715,8 +52868,14 @@ window.EDCARDS=[
 		"page": {
 			"en": "Meteo the Matchless",
 			"t": "Im Format nicht erlaubt",
+			"at": "DARK",
+			"ra": "Beast-Warrior",
+			"lv": 8,
+			"ak": 2400,
+			"df": 2000,
 			"b": 3,
 			"ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by offering 3 Beast-Warrior monsters on your side of the field as Tributes. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"WCS-EN402",
@@ -42731,6 +52890,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Meteor Dragon",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 1800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN008",
@@ -42747,6 +52912,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Meteor Flare",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN067",
@@ -42766,6 +52933,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Meteor of Destruction",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN041",
@@ -42785,6 +52954,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Meteorain",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-044",
@@ -42804,6 +52975,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mezuki",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1700,
+			"df": 800,
+			"tg": 1,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN016",
@@ -42824,6 +53001,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Michizure",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-051",
@@ -42840,6 +53019,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Micro Ray",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-047",
@@ -42859,6 +53040,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mid Shield Gardna",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 100,
+			"df": 1800,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN024",
@@ -42878,6 +53065,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mighty Guard",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN002",
@@ -42894,6 +53087,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mikazukinoyaiba",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2200,
+			"df": 2350,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-006",
@@ -42910,6 +53109,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Millennium Golem",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 6,
+			"ak": 2000,
+			"df": 2200,
+			"tg": 0,
 			"d": "2005-11-01",
 			"fs": [
 				"TP7-EN018",
@@ -42926,6 +53131,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Millennium Scorpion",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN009",
@@ -42948,6 +53159,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Millennium Shield",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 0,
+			"df": 3000,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-001",
@@ -42964,6 +53181,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Milus Radiant",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 1,
+			"ak": 300,
+			"df": 250,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-110",
@@ -42980,6 +53203,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Minar",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 850,
+			"df": 750,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-015",
@@ -42999,6 +53228,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mind Control",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-02-15",
 			"fs": [
 				"WC5-EN003",
@@ -43027,6 +53258,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mind Crush",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN056",
@@ -43059,6 +53292,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mind Haxorz",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN054",
@@ -43075,6 +53310,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mind Master",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Psychic",
+			"lv": 1,
+			"ak": 100,
+			"df": 200,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN016",
@@ -43094,6 +53335,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mind on Air",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 1000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN027",
@@ -43113,6 +53360,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mind Over Matter",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN073",
@@ -43132,6 +53381,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mind Protector",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Psychic",
+			"lv": 3,
+			"ak": 0,
+			"df": 2200,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN019",
@@ -43151,6 +53406,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mind Trust",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN046",
@@ -43170,6 +53427,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mind Wipe",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN039",
@@ -43186,6 +53445,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mine Golem",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1900,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN018",
@@ -43208,6 +53473,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Minefield Eruption",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN051",
@@ -43227,6 +53494,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Minefieldriller",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1500,
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN034",
@@ -43244,6 +53517,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miniaturize",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN033",
@@ -43260,6 +53535,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Minoan Centaur",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 6,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN028",
@@ -43276,6 +53557,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Minor Goblin Official",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-052",
@@ -43292,6 +53575,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miracle Dig",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-100",
@@ -43308,6 +53593,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miracle Fertilizer",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN057",
@@ -43327,6 +53614,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miracle Flipper",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 300,
+			"df": 500,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN003",
@@ -43349,6 +53643,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miracle Fusion",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN039",
@@ -43375,6 +53671,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miracle Jurassic Egg",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 0,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN021",
@@ -43394,6 +53696,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miracle Kids",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN050",
@@ -43413,6 +53717,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miracle Locus",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN063",
@@ -43432,6 +53739,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miracle Restoring",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-100",
@@ -43451,6 +53760,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miraculous Descent",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN058",
@@ -43467,6 +53778,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Miraculous Rebirth",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN044",
@@ -43484,6 +53797,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mirage Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1600,
+			"df": 600,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN027",
@@ -43503,6 +53822,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mirage Knight",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-018",
@@ -43522,6 +53847,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mirage of Nightmare",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-036",
@@ -43541,6 +53868,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mirage Tube",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN049",
@@ -43556,7 +53885,12 @@ window.EDCARDS=[
 		"passcode": "44095762",
 		"page": {
 			"en": "Mirror Force",
+			"ab": [
+				"MF"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-138",
@@ -43590,6 +53924,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mirror Gate",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN063",
@@ -43620,6 +53956,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mirror of Oaths",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN080",
@@ -43639,6 +53977,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mirror of Yata",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN056",
@@ -43655,6 +53996,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mirror Wall",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-016",
@@ -43674,6 +54017,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Misairuzame",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 5,
+			"ak": 1400,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-111",
@@ -43690,6 +54039,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Misfortune",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN037",
@@ -43709,6 +54060,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mispolymerization",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN053",
@@ -43725,6 +54078,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mist Archfiend",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 2400,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN064",
@@ -43744,6 +54103,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mist Body",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN005",
@@ -43760,6 +54122,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mist Valley Shaman",
 			"t": "Tuner Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 1200,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN005",
@@ -43791,6 +54159,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mist Valley Soldier",
 			"t": "Tuner Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1700,
+			"df": 300,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN006",
@@ -43818,6 +54192,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mist Valley Thunderbird",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Thunder",
+			"lv": 3,
+			"ak": 1100,
+			"df": 700,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN004",
@@ -43853,6 +54233,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mist Wurm",
 			"t": "Synchro Monster",
+			"at": "WIND",
+			"ra": "Thunder",
+			"lv": 9,
+			"ak": 2500,
+			"df": 1500,
+			"tg": 1,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN023",
@@ -43872,6 +54258,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Moai Interceptor Cannons",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN014",
@@ -43888,6 +54280,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mobius the Frost Monarch",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 1,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN022",
@@ -43923,6 +54321,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Moisture Creature",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 9,
+			"ak": 2800,
+			"df": 2900,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-013",
@@ -43942,6 +54346,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Moja",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2009-03-10",
 			"fs": [
 				"RGBT-ENPP4",
@@ -43961,6 +54371,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mokey Mokey King",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 6,
+			"ak": 300,
+			"df": 100,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN036",
@@ -43980,6 +54396,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mokey Mokey Smackdown",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN043",
@@ -43999,6 +54417,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mokey Mokey",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 300,
+			"df": 100,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-057",
@@ -44015,6 +54439,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Molten Behemoth",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 5,
+			"ak": 1000,
+			"df": 2200,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-001",
@@ -44031,6 +54461,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Molten Destruction",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-098",
@@ -44047,6 +54479,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Molten Zombie",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1600,
+			"df": 400,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-064",
@@ -44066,6 +54504,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Molting Escape",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN049",
@@ -44085,6 +54526,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Monk Fighter",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN019",
@@ -44101,6 +54548,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Monster Egg",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 600,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-017",
@@ -44117,6 +54570,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Monster Gate",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-039",
@@ -44137,6 +54592,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Monster Recovery",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-066",
@@ -44156,6 +54614,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Monster Reincarnation",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN045",
@@ -44182,6 +54642,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Montage Dragon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": -1,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN014",
@@ -44201,6 +54667,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Moon Dragon Quilla",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN043",
@@ -44235,6 +54708,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Moon Envoy",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN019",
@@ -44251,6 +54730,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morale Boost",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-042",
@@ -44270,6 +54751,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Moray of Greed",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN058",
@@ -44289,6 +54772,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morinphen",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 1550,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-043",
@@ -44305,6 +54794,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mormolith",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1000,
+			"df": 900,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN085",
@@ -44321,6 +54816,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphing Jar #2",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 800,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-040",
@@ -44351,6 +54852,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphing Jar",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 2,
+			"ak": 700,
+			"df": 600,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-001",
@@ -44375,6 +54882,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtransition",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN071",
@@ -44394,6 +54904,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Accelerator",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the second part of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN050",
@@ -44413,6 +54926,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Bind",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN072",
@@ -44432,6 +54947,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Boarden",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN017",
@@ -44448,6 +54969,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Boomboxen",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 400,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN009",
@@ -44467,6 +54994,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Cameran",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 800,
+			"df": 600,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN010",
@@ -44489,6 +55022,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Celfon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN006",
@@ -44508,6 +55047,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Clocken",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 600,
+			"df": 1100,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN012",
@@ -44527,6 +55072,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Cord",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN051",
@@ -44546,6 +55094,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Datatron",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 3,
+			"ak": 1200,
+			"df": 600,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN008",
@@ -44565,6 +55119,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Engine",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN052",
@@ -44584,6 +55141,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Forcefield",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN072",
@@ -44603,6 +55162,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Magnen Bar",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Thunder",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN007",
@@ -44622,6 +55187,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Magnen",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Thunder",
+			"lv": 3,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN007",
@@ -44641,6 +55212,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Map",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN050",
@@ -44660,6 +55234,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Mix-up",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN073",
@@ -44679,6 +55256,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Monitron",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN072",
@@ -44698,6 +55277,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Radion",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 4,
+			"ak": 1000,
+			"df": 900,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN011",
@@ -44717,6 +55302,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Remoten",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 300,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the first part of the Attack Position effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN014",
@@ -44736,6 +55328,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Repair Unit",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN054",
@@ -44755,6 +55350,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Rusty Engine",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN049",
@@ -44774,6 +55372,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Scopen",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 800,
+			"df": 1400,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN016",
@@ -44790,6 +55394,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Slingen",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the Attack Position effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN018",
@@ -44806,6 +55417,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Morphtronic Videon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN015",
@@ -44822,6 +55439,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mosaic Manticore",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2500,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN094",
@@ -44841,6 +55464,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mother Grizzly",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-090",
@@ -44863,6 +55492,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mother Spider",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN019",
@@ -44882,6 +55517,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mountain",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-048",
@@ -44898,6 +55535,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mr. Volcano",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 5,
+			"ak": 2100,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-044",
@@ -44914,6 +55557,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mucus Yolk",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 0,
+			"df": 100,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-011",
@@ -44933,6 +55582,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mudora",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-076",
@@ -44949,6 +55604,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Muka Muka",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 2,
+			"ak": 600,
+			"df": 300,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-107",
@@ -44965,6 +55626,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Muko",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN057",
@@ -44983,6 +55646,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Multiple Piece Golem",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1300,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN038",
@@ -45002,6 +55671,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Multiplication of Ants",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-098",
@@ -45021,6 +55692,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Multiply",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN090",
@@ -45040,6 +55713,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mushroom Man #2",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1250,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-114",
@@ -45057,6 +55736,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mushroom Man",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 800,
+			"df": 600,
+			"tg": 0,
 			"d": "2009-01-05",
 			"fs": [
 				"CP08-EN012",
@@ -45073,6 +55758,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Musician King",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": 1750,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-103",
@@ -45089,6 +55780,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mustering of the Dark Scorpions",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-093",
@@ -45108,6 +55801,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mutant Mindmaster",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 0,
+			"df": 2500,
+			"tg": 1,
 			"d": "2008-03-12",
 			"fs": [
 				"PTDN-ENSE1",
@@ -45126,14 +55825,19 @@ window.EDCARDS=[
 		"passcode": "69279219",
 		"page": {
 			"en": "My Body as a Shield",
+			"ab": [
+				"MBAAS"
+			],
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-092",
 				"Magician's Force",
 				"2003-10-10"
 			],
-			"r": "<ul><li>Paying 1500 Life Points is a cost.</li><li>CAN be chained to the activation of a Card OR Effect that destroys a monster(s) on the field.<ul><li>This includes face-up Spell / Trap Cards (ex: \"Blaze Accelerator\", \"Royal Oppression\") and Spell / Trap Cards in the Graveyard (ex: \"Blast With Chain\") [<a href=\"https://www.pojo.biz/board/showthread.php?t=814506\" rel=\"noopener\" target=\"_blank\">REF1</a>, <a href=\"https://www.pojo.biz/board/showthread.php?t=829354\" rel=\"noopener\" target=\"_blank\">REF2</a>, <a href=\"https://www.pojo.biz/board/showpost.php?p=17106978&amp;postcount=23\" rel=\"noopener\" target=\"_blank\">REF3</a>, <a href=\"https://www.pojo.biz/board/showthread.php?t=894173\" rel=\"noopener\" target=\"_blank\">REF4</a>].</li></ul></li><li>CANNOT be activated during the Damage Step.</li><li>CANNOT negate \"Heavy Storm\" that would destroy a monster(s) treated as an Equip Spell Card.</li><li>CANNOT be chained to a Card OR Effect that might not destroy a monster(s).<ul><li>Examples include: \"Magical Dimension\", \"Barrel Dragon\", and \"Time Wizard\" [<a href=\"http://duelistgroundz.com/index.php?/topic/113775-time-wizard-vs-my-body-as-a-shield/\" rel=\"noopener\" target=\"_blank\">REF</a>].</li></ul></li><li>(<strong>*</strong>) Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas </a>(section IX. subsection G. of the <a href=\"https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.<ul><li>SJC Edison was played with the TU2 erratum, but the GLD3 erratum better communicates this card's ability to respond to the activation of a Card OR Effect.</li></ul></li></ul>",
+			"r": "<ul><li>Paying 1500 Life Points is a cost.</li><li>CAN be chained to the activation of a Card OR Effect that destroys a monster(s) on the field.<ul><li>This includes face-up Spell / Trap Cards (ex: \"Blaze Accelerator\", \"Royal Oppression\") and Spell / Trap Cards in the Graveyard (ex: \"Blast With Chain\") [<a href=\"https://www.pojo.biz/board/showthread.php?t=814506\" rel=\"noopener\" target=\"_blank\">REF1</a>, <a href=\"https://www.pojo.biz/board/showthread.php?t=829354\" rel=\"noopener\" target=\"_blank\">REF2</a>, <a href=\"https://www.pojo.biz/board/showpost.php?p=17106978&amp;postcount=23\" rel=\"noopener\" target=\"_blank\">REF3</a>, <a href=\"https://www.pojo.biz/board/showthread.php?t=894173\" rel=\"noopener\" target=\"_blank\">REF4</a>].</li></ul></li><li>CANNOT be activated during the Damage Step.</li><li>CANNOT negate \"Heavy Storm\" that would destroy a monster(s) treated as an Equip Spell Card.</li><li>CANNOT be chained to a Card OR Effect that might not destroy a monster(s).<ul><li>Examples include: \"Magical Dimension\", \"Barrel Dragon\", and \"Time Wizard\" [<a href=\"http://duelistgroundz.com/index.php?/topic/113775-time-wizard-vs-my-body-as-a-shield/\" rel=\"noopener\" target=\"_blank\">REF</a>].</li></ul></li><li>(<strong>*</strong>) Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas </a>(section IX. subsection G. of the <a href=\"https://web.archive.org/web/20210821060801/https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.<ul><li>SJC Edison was played with the TU2 erratum, but the GLD3 erratum better communicates this card's ability to respond to the activation of a Card OR Effect.</li></ul></li></ul>",
 			"ct": "(1) Activate only by paying 1500 Life Poitns when your opponent activates a card with an effect that would destroy 1 or more monster(s) on the field. Negate the activation of that card and destroy it.",
 			"pg": "individual-rulings-l-o",
 			"er": "<em>Activate only by paying 1500 Life Points when your opponent activates a card with an effect that would destroy 1 or more monster(s) on the field. Negate the activation of that card and destroy it.</em><br/><ul><li>Can chain to a card / effect (ex: face-up \"Royal Oppression\").<br/></li><li>Cannot be activated in the Damage Step.<br/></li></ul>",
@@ -45174,6 +55878,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mysterious Guard",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 800,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-021",
@@ -45193,6 +55904,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mysterious Puppeteer",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-043",
@@ -45212,6 +55929,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mysterious Triangle",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN062",
@@ -45231,6 +55951,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystic Box",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2006-01-18",
 			"fs": [
 				"SD6-EN030",
@@ -45247,6 +55970,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystic Clown",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-018",
@@ -45263,6 +55992,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystic Horseman",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1550,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-012",
@@ -45279,6 +56014,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystic Lamp",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 400,
+			"df": 300,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-028",
@@ -45295,6 +56036,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystic Plasma Zone",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-101",
@@ -45311,6 +56054,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystic Probe",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-021",
@@ -45327,6 +56072,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystic Swordsman LV2",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 900,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN011",
@@ -45349,6 +56100,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystic Swordsman LV4",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1600,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN012",
@@ -45371,6 +56128,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystic Swordsman LV6",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1700,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN008",
@@ -45393,6 +56156,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystic Tomato",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-094",
@@ -45415,6 +56184,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystical Cards of Light",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN058",
@@ -45434,6 +56205,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystical Elf",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-062",
@@ -45450,6 +56227,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystical Knight of Jackal",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast-Warrior",
+			"lv": 7,
+			"ak": 2700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-069",
@@ -45472,6 +56255,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystical Moon",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-094",
@@ -45488,6 +56274,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystical Sheep #1",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1150,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-013",
@@ -45507,6 +56299,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystical Sheep #2",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-037",
@@ -45524,6 +56322,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystical Shine Ball",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-004",
@@ -45539,7 +56343,12 @@ window.EDCARDS=[
 		"passcode": "05318639",
 		"page": {
 			"en": "Mystical Space Typhoon",
+			"ab": [
+				"MST"
+			],
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-047",
@@ -45566,6 +56375,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystical Wind Typhoon",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN045",
@@ -45583,6 +56394,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mystik Wok",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-036",
@@ -45602,6 +56415,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Mythical Beast Cerberus",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2006-01-18",
 			"fs": [
 				"SD6-EN002",
@@ -45703,6 +56522,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nanobreaker",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN018",
@@ -45722,6 +56547,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Narrow Pass",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-097",
@@ -45741,6 +56568,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Natural Disaster",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN065",
@@ -45760,6 +56589,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Natural Tune",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN059",
@@ -45779,6 +56610,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nature's Reflection",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN065",
@@ -45797,6 +56630,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Necklace of Command",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN040",
@@ -45813,6 +56649,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Necro Gardna",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 600,
+			"df": 1300,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN012",
@@ -45844,6 +56686,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Necroface",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN090",
@@ -45864,6 +56712,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Necrolancer the Time-lord",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 800,
+			"df": 900,
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN020",
@@ -45880,13 +56734,15 @@ window.EDCARDS=[
 		"page": {
 			"en": "Necrovalley",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-084",
 				"Pharaonic Guardian",
 				"2003-07-18"
 			],
-			"r": "<ul><li>The (1) Continuous-like Effect NEGATES:<ul><li>cards / effects that targets a card(s) in the Graveyard (ex: \"Debris Dragon\", \"Salvage\").</li></ul></li><li>The (1) Continuous-like Effect DOES NOT NEGATE:<ul><li>cards / effects that don't target cards in the Graveyard (ex: \"Rekindling\", \"Drill Warrior\") [<a href=\"https://www.pojo.biz/board/showthread.php?t=862234\" rel=\"noopener\" target=\"_blank\">REF</a>].</li><li>cards whose effects move themselves from the Graveyard [<a href=\"https://www.pojo.biz/board/showthread.php?t=805523\" rel=\"noopener\" target=\"_blank\">REF</a>] (ex: \"Treeborn Frog\", \"Magical Blast\").</li></ul></li><li>The (2) Continuous-like Effect does not activate.<ul><li>Cards / Effects that remove from play cards in the Graveyard for cost / effect cannot activate.</li></ul></li><li>The (3) Continuous-llike Effect does not activate.<ul><li>This effect only applies to \"Gravekeeper's\" monsters that are face-up on the field.</li><li>If \"Magical Hats\" Special Summons \"Gravekeeper's Servant\", it gains 500 ATK &amp; DEF.</li></ul></li><li>Cards in the Graveyard can have their Type / Attribute changed by card effects that do not target.</li><li><strong>(*)</strong> Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas</a> (section IX. subsection G. of the <a href=\"https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.</li></ul>",
+			"r": "<ul><li>The (1) Continuous-like Effect NEGATES:<ul><li>cards / effects that targets a card(s) in the Graveyard (ex: \"Debris Dragon\", \"Salvage\").</li></ul></li><li>The (1) Continuous-like Effect DOES NOT NEGATE:<ul><li>cards / effects that don't target cards in the Graveyard (ex: \"Rekindling\", \"Drill Warrior\") [<a href=\"https://www.pojo.biz/board/showthread.php?t=862234\" rel=\"noopener\" target=\"_blank\">REF</a>].</li><li>cards whose effects move themselves from the Graveyard [<a href=\"https://www.pojo.biz/board/showthread.php?t=805523\" rel=\"noopener\" target=\"_blank\">REF</a>] (ex: \"Treeborn Frog\", \"Magical Blast\").</li></ul></li><li>The (2) Continuous-like Effect does not activate.<ul><li>Cards / Effects that remove from play cards in the Graveyard for cost / effect cannot activate.</li></ul></li><li>The (3) Continuous-llike Effect does not activate.<ul><li>This effect only applies to \"Gravekeeper's\" monsters that are face-up on the field.</li><li>If \"Magical Hats\" Special Summons \"Gravekeeper's Servant\", it gains 500 ATK &amp; DEF.</li></ul></li><li>Cards in the Graveyard can have their Type / Attribute changed by card effects that do not target.</li><li><strong>(*)</strong> Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas</a> (section IX. subsection G. of the <a href=\"https://web.archive.org/web/20210821060801/https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.</li></ul>",
 			"ct": "(1) Negate the effects of Spells, Traps, and Effect Monsters that target a card(s) in either player’s Graveyard. (2) Cards in either player’s Graveyard cannot be removed from play. (3) All “Gravekeeper’s” monsters gain 500 ATK and DEF.",
 			"pe": "All \"Gravekeeper's\" monsters gain 500 ATK and DEF. Cards in either player's Graveyard cannot be removed from play. Negate the effects of Spells, Traps, and Effect Monsters that affect a card(s) in the Graveyard, except this card.",
 			"pg": "individual-rulings-l-o",
@@ -45959,6 +56815,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Needle Burrower",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1700,
+			"df": 1700,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-020",
@@ -45981,6 +56843,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Needle Ceiling",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-045",
@@ -46000,6 +56864,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Needle Wall",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-048",
@@ -46019,6 +56885,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Needle Worm",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 750,
+			"df": 600,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"TP3-001",
@@ -46041,6 +56913,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Needlebug Nest",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN079",
@@ -46060,6 +56934,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nega-Ton Corepanel",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN074",
@@ -46079,6 +56955,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Negate Attack",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 1,
 			"d": "2003-11-04",
 			"fs": [
 				"TSC-003",
@@ -46095,6 +56973,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neko Mane King",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-021",
@@ -46129,6 +57013,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nekogal #1",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1100,
+			"df": 900,
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TP6-EN018",
@@ -46146,6 +57036,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nekogal #2",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 6,
+			"ak": 1900,
+			"df": 2000,
+			"tg": 0,
 			"d": "2005-11-01",
 			"fs": [
 				"TP7-EN020",
@@ -46163,6 +57059,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nemuriko",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 800,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-013",
@@ -46179,6 +57081,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo Aqua Madoor",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 1200,
+			"df": 3000,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN002",
@@ -46195,6 +57103,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo Bug",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1700,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-058",
@@ -46211,6 +57125,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo-Parshath, the Sky Paladin",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 7,
+			"ak": 2300,
+			"df": 2000,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN061",
@@ -46230,6 +57150,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo Space Pathfinder",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 800,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN032",
@@ -46246,6 +57172,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo Space",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN046",
@@ -46265,6 +57193,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo-Spacian Air Hummingbird",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 800,
+			"df": 600,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN004",
@@ -46284,6 +57218,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo-Spacian Aqua Dolphin",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 600,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN003",
@@ -46303,6 +57243,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo-Spacian Dark Panther",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1000,
+			"df": 500,
+			"tg": 1,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN005",
@@ -46322,6 +57268,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo-Spacian Flare Scarab",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN004",
@@ -46341,6 +57293,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo-Spacian Glow Moss",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 300,
+			"df": 900,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN006",
@@ -46360,6 +57318,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo-Spacian Grand Mole",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 900,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN005",
@@ -46383,6 +57347,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo-Spacian Marine Dolphin",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 900,
+			"df": 1100,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN040",
@@ -46399,6 +57369,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo-Spacian Twinkle Moss",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 500,
+			"df": 1100,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN042",
@@ -46418,6 +57394,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neo the Magic Swordsman",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-035",
@@ -46434,6 +57416,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neos Force",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN039",
@@ -46453,6 +57438,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Neos Wiseman",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 10,
+			"ak": 3000,
+			"df": 3000,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN097",
@@ -46472,6 +57463,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nettles",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 1200,
+			"df": 400,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN024",
@@ -46491,6 +57488,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Newdoria",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1200,
+			"df": 800,
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-057",
@@ -46513,6 +57516,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "NEX",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN049",
@@ -46532,6 +57537,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Next to be Lost",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN054",
@@ -46551,6 +57558,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Night Assailant",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 200,
+			"df": 500,
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2004-06-01",
 			"fs": [
 				"AST-080",
@@ -46600,6 +57614,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Night Wing Sorceress",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN025",
@@ -46618,6 +57638,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nightmare Archfiends",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN068",
@@ -46637,6 +57659,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nightmare Horse",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 2,
+			"ak": 500,
+			"df": 400,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-077",
@@ -46653,6 +57681,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nightmare Penguin",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 900,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN010",
@@ -46672,6 +57707,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nightmare Wheel",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-106",
@@ -46691,6 +57728,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nightmare's Steelcage",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-01-18",
 			"fs": [
 				"SD6-EN031",
@@ -46710,6 +57749,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Night's End Sorcerer",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 1300,
+			"df": 400,
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN087",
@@ -46729,6 +57774,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nimble Momonga",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 1000,
+			"df": 100,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-086",
@@ -46750,6 +57801,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nimble Musasabi",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 800,
+			"df": 100,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN086",
@@ -46769,6 +57826,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nin-Ken Dog",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-002",
@@ -46785,6 +57848,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ninja Grandmaster Sasuke",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN019",
@@ -46807,6 +57876,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ninjitsu Art of Decoy",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN052",
@@ -46826,6 +57897,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ninjitsu Art of Transformation",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "continuously only after the monster is Summoned",
 			"d": "2004-06-01",
 			"fs": [
 				"AST-052",
@@ -46845,6 +57919,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nitro Synchron",
 			"t": "Tuner Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 300,
+			"df": 100,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN002",
@@ -46861,6 +57941,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nitro Unit",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN046",
@@ -46880,6 +57963,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nitro Warrior",
 			"t": "Synchro Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2800,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN039",
@@ -46913,6 +58003,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Niwatori",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 900,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-112",
@@ -46929,6 +58025,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "No Entry!!",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN064",
@@ -46948,6 +58046,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nobleman-Eater Bug",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 5,
+			"ak": 900,
+			"df": 1200,
+			"tg": 1,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN030",
@@ -46970,6 +58074,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nobleman of Crossout",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-034",
@@ -47004,6 +58111,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nobleman of Extermination",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-035",
@@ -47023,6 +58133,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Noisy Gnat",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 700,
+			"df": 300,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN037",
@@ -47042,6 +58158,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Non Aggression Area",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-101",
@@ -47061,6 +58179,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Non-Fusion Area",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN059",
@@ -47080,6 +58200,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Non-Spellcasting Area",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-043",
@@ -47099,6 +58221,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nova Summoner",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1400,
+			"df": 800,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN065",
@@ -47119,6 +58247,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Novox's Prayer",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-008",
@@ -47135,6 +58265,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nubian Guard",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-066",
@@ -47157,6 +58293,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Numinous Healer",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-023",
@@ -47176,6 +58314,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nutrient Z",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-096",
@@ -47195,6 +58335,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Nuvia the Wicked",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 2000,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-013",
@@ -47214,6 +58360,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "O - Oversoul",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN041",
@@ -47230,6 +58378,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Obelisk the Tormentor",
 			"t": "Effect Monster",
+			"at": "DIVINE",
+			"ra": "Divine-Beast",
+			"lv": 10,
+			"ak": 4000,
+			"df": 4000,
+			"tg": 0,
 			"d": "2010-01-01",
 			"fs": [
 				"JUMP-EN037",
@@ -47249,6 +58403,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Obnoxious Celtic Guard",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-09-01",
 			"fs": [
 				"CT1-EN006",
@@ -47268,6 +58428,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Obsidian Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 800,
+			"df": 2100,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN023",
@@ -47287,6 +58453,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ocean Dragon Lord - Neo-Daedalus",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 8,
+			"ak": 2900,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-05-09",
 			"fs": [
 				"SD4-EN001",
@@ -47304,6 +58476,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ocean's Keeper",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 3,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN081",
@@ -47323,6 +58501,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Octoberser",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-052",
@@ -47339,6 +58523,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ocubeam",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 5,
+			"ak": 1550,
+			"df": 1650,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-030",
@@ -47355,6 +58545,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Offering to the Immortals",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN068",
@@ -47374,6 +58566,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Offering to the Snake Deity",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN077",
@@ -47393,6 +58587,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Offerings to the Doomed",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-051",
@@ -47412,6 +58608,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ogre of the Black Shadow",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-019",
@@ -47428,6 +58630,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ogre of the Scarlet Sorrow",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN005",
@@ -47446,6 +58654,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Oilman",
 			"t": "Union Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 400,
+			"df": 400,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN036",
@@ -47465,6 +58680,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojama Black",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 0,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-002",
@@ -47481,6 +58702,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojama Blue",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 0,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN097",
@@ -47500,6 +58727,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojama Country",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN098",
@@ -47519,6 +58749,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojama Delta Hurricane!!",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-034",
@@ -47538,6 +58770,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojama Green",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 0,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-056",
@@ -47554,6 +58792,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojama King",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 6,
+			"ak": 0,
+			"df": 3000,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN034",
@@ -47573,6 +58817,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojama Knight",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 5,
+			"ak": 0,
+			"df": 2500,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN044",
@@ -47592,6 +58842,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojama Red",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 0,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN096",
@@ -47608,6 +58864,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojama Trio",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-047",
@@ -47627,6 +58885,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojama Yellow",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 0,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-001",
@@ -47643,6 +58907,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojamagic",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN040",
@@ -47662,6 +58928,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ojamuscle",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN041",
@@ -47681,6 +58950,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Old Vindictive Magician",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 450,
+			"df": 600,
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-067",
@@ -47700,6 +58975,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Omega Goggles",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN062",
@@ -47719,6 +58997,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ominous Fortunetelling",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-094",
@@ -47738,6 +59018,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "One-Eyed Shield Dragon",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 700,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-087",
@@ -47754,6 +59040,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "One for One",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN045",
@@ -47786,6 +59074,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Oni Tank T-34",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-059",
@@ -47802,6 +59096,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ooguchi",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 1,
+			"ak": 300,
+			"df": 250,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-032",
@@ -47818,6 +59118,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ookazi",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-023",
@@ -47834,6 +59136,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Oppressed People",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 1,
+			"ak": 400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-002",
@@ -47850,6 +59158,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Opti-Camouflage Armor",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2004-06-01",
 			"fs": [
 				"AST-035",
@@ -47869,6 +59180,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Opticlops",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-009",
@@ -47885,6 +59202,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Option Hunter",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN058",
@@ -47904,6 +59223,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Oracle of the Sun",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": 1000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN019",
@@ -47923,6 +59248,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Orb of Yasaka",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN055",
@@ -47939,6 +59267,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Orbital Bombardment",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN053",
@@ -47955,6 +59285,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Orca Mega-Fortress of Darkness",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 5,
+			"ak": 2100,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-084",
@@ -47974,6 +59311,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ordeal of a Traveler",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-042",
@@ -47993,6 +59332,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Order to Charge",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2004-06-01",
 			"fs": [
 				"AST-085",
@@ -48009,6 +59351,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Order to Smash",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2004-06-01",
 			"fs": [
 				"AST-110",
@@ -48028,6 +59373,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Oscillo Hero",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1250,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-023",
@@ -48044,6 +59395,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Oshaleon",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 1400,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN036",
@@ -48063,6 +59420,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Otherworld - The \"A\" Zone",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN044",
@@ -48080,6 +59439,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Otohime",
 			"t": "Spirit Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 0,
+			"df": 100,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-069",
@@ -48122,6 +59488,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Outstanding Dog Marron",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-062",
@@ -48141,6 +59513,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Over Destiny",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-02-07",
 			"fs": [
 				"DP05-EN021",
@@ -48160,6 +59535,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Over Limit",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN063",
@@ -48179,6 +59556,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Overdoom Line",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN066",
@@ -48198,6 +59577,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Overdrive Teleporter",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Psychic",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN083",
@@ -48217,6 +59602,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Overdrive",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-060",
@@ -48233,6 +59624,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Overload Fusion",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN042",
@@ -48253,6 +59646,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Overwhelm",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN088",
@@ -48272,6 +59667,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Overworked",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN080",
@@ -48288,6 +59685,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Owner's Seal",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN094",
@@ -48304,6 +59703,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Oxygeddon",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1800,
+			"df": 800,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN014",
@@ -48326,6 +59731,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Oyster Meister",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 3,
+			"ak": 1600,
+			"df": 200,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN028",
@@ -48344,6 +59755,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Paladin of the Cursed Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 1,
 			"d": "2008-10-21",
 			"fs": [
 				"SDZW-EN003",
@@ -48362,6 +59779,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Paladin of White Dragon",
 			"t": "Ritual Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-026",
@@ -48381,6 +59804,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pale Beast",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-031",
@@ -48397,6 +59826,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pandaborg",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Psychic",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1400,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN031",
@@ -48419,6 +59854,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pandemonium Watchbear",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-058",
@@ -48438,6 +59879,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pandemonium",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-094",
@@ -48457,6 +59900,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Panther Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 2000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-09-01",
 			"fs": [
 				"CT2-EN006",
@@ -48473,6 +59922,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Paralyzing Chain",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN054",
@@ -48492,6 +59943,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Paralyzing Potion",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-137",
@@ -48508,6 +59962,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Parasite Paracide",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 500,
+			"df": 300,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-003",
@@ -48527,6 +59987,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Parasitic Ticky",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN018",
@@ -48543,6 +60009,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Parrot Dragon",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-028",
@@ -48559,6 +60031,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Parry",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN072",
@@ -48578,6 +60052,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Patrician of Darkness",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-058",
@@ -48597,6 +60077,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Patroid",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1200,
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN006",
@@ -48616,6 +60102,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Patrol Robo",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1100,
+			"df": 900,
+			"tg": 1,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-004",
@@ -48632,6 +60124,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Peacock",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 5,
+			"ak": 1700,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-011",
@@ -48648,6 +60146,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Penalty Game!",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN051",
@@ -48667,6 +60167,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Penguin Knight",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 900,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-001",
@@ -48683,6 +60189,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Penguin Soldier",
 			"t": "Flip Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 750,
+			"df": 500,
+			"tg": 1,
 			"d": "2003-03-30",
 			"fs": [
 				"SDJ-022",
@@ -48705,6 +60217,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Penumbral Soldier Lady",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1400,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN033",
@@ -48724,6 +60242,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "People Running About",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 2,
+			"ak": 600,
+			"df": 600,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-001",
@@ -48740,6 +60264,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Perfect Machine King",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 2700,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN012",
@@ -48756,6 +60286,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Perfectly Ultimate Great Moth",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 8,
+			"ak": 3500,
+			"df": 3000,
+			"tg": 0,
 			"d": "2003-11-04",
 			"fs": [
 				"TSC-001",
@@ -48772,6 +60308,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Performance of Sword",
 			"t": "Ritual Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 1950,
+			"df": 1850,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-067",
@@ -48788,6 +60330,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Peten the Dark Clown",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"EP1-EN005",
@@ -48807,6 +60355,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Petit Angel",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 600,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-025",
@@ -48823,6 +60377,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Petit Dragon",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 2,
+			"ak": 600,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-024",
@@ -48839,6 +60399,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Petit Moth",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 300,
+			"df": 200,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-023",
@@ -48855,6 +60421,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phalanx Pike",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN059",
@@ -48871,6 +60440,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phantasmal Martyrs",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN041",
@@ -48887,6 +60458,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phantom Beast Cross-Wing",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1300,
+			"tg": 0,
 			"d": "2006-11-16",
 			"fs": [
 				"GX02-EN001",
@@ -48903,6 +60480,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phantom Beast Rock-Lizard",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast-Warrior",
+			"lv": 7,
+			"ak": 2200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2007-06-25",
 			"fs": [
 				"FOTB-ENSE1",
@@ -48922,6 +60505,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phantom Beast Thunder-Pegasus",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 700,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-11-16",
 			"fs": [
 				"GX02-EN003",
@@ -48938,6 +60527,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phantom Beast Wild-Horn",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 0,
+			"tg": 0,
 			"d": "2006-11-16",
 			"fs": [
 				"GX02-EN002",
@@ -48954,6 +60549,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phantom Cricket",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 300,
+			"df": 1000,
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN030",
@@ -48976,6 +60577,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phantom Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2300,
+			"df": 2200,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN041",
@@ -48995,6 +60602,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phantom Dragonray Bronto",
 			"t": "Gemini Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN087",
@@ -49012,6 +60625,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phantom of Chaos",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2007-12-12",
 			"fs": [
 				"GLAS-ENSE1",
@@ -49031,6 +60651,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phantom Skyblaster",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1100,
+			"df": 800,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP07-EN007",
@@ -49057,6 +60683,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pharaoh's Servant",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 2,
+			"ak": 900,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-060",
@@ -49073,6 +60705,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pharaoh's Treasure",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-052",
@@ -49092,6 +60727,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pharaonic Protector",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 2,
+			"ak": 900,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-061",
@@ -49108,6 +60749,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phoenix Gearfried",
 			"t": "Gemini Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2200,
+			"tg": 1,
+			"tgn": "the second-to-last effect",
 			"d": "2009-10-23",
 			"fs": [
 				"SDWS-EN001",
@@ -49147,7 +60795,12 @@ window.EDCARDS=[
 		"passcode": "63356631",
 		"page": {
 			"en": "Phoenix Wing Wind Blast",
+			"ab": [
+				"PWWB"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN053",
@@ -49167,6 +60820,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phoenixian Cluster Amaryllis",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Plant",
+			"lv": 8,
+			"ak": 2200,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN006",
@@ -49200,6 +60859,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Phoenixian Seed",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 800,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN005",
@@ -49216,6 +60881,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Photon Generator Unit",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN045",
@@ -49235,6 +60902,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Physical Double",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-047",
@@ -49254,6 +60924,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pikeru's Circle of Enchantment",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN057",
@@ -49273,6 +60945,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pikeru's Second Sight",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN050",
@@ -49292,6 +60966,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pinch Hopper",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-078",
@@ -49311,6 +60991,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pineapple Blast",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-045",
@@ -49330,6 +61012,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Piranha Army",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 2,
+			"ak": 800,
+			"df": 200,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-026",
@@ -49349,6 +61037,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pitch-Black Power Stone",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-095",
@@ -49368,6 +61059,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pitch-Black Warwolf",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 600,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN026",
@@ -49387,6 +61084,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pitch-Dark Dragon",
 			"t": "Union Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 900,
+			"df": 600,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-008",
@@ -49405,6 +61109,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pixie Knight",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 1300,
+			"df": 200,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-070",
@@ -49421,6 +61131,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pixie Ring",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN065",
@@ -49439,6 +61151,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Plague Wolf",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN065",
@@ -49456,7 +61174,16 @@ window.EDCARDS=[
 		"passcode": "33420078",
 		"page": {
 			"en": "Plaguespreader Zombie",
+			"ab": [
+				"PSZ"
+			],
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 2,
+			"ak": 400,
+			"df": 200,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN031",
@@ -49484,6 +61211,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Planet Pollutant Virus",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN080",
@@ -49503,6 +61232,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Plant Food Chain",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both when it becomes an Equip Card and the last effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN076",
@@ -49522,6 +61254,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Poison Chain",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN053",
@@ -49541,6 +61275,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Poison Draw Frog",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN028",
@@ -49567,6 +61307,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Poison Fangs",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN038",
@@ -49586,6 +61328,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Poison Mummy",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-016",
@@ -49605,6 +61353,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Poison of the Old Man",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-033",
@@ -49621,6 +61371,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pole Position",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN050",
@@ -49687,6 +61439,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pollinosis",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN074",
@@ -49706,6 +61460,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Polymerization",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-059",
@@ -49722,6 +61478,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Portable Battery Pack",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN074",
@@ -49741,6 +61499,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Possessed Dark Soul",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1200,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-004",
@@ -49759,7 +61523,13 @@ window.EDCARDS=[
 		"passcode": "67169062",
 		"page": {
 			"en": "Pot of Avarice",
+			"ab": [
+				"PoA"
+			],
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN037",
@@ -49790,6 +61560,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pot of Benevolence",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN061",
@@ -49809,6 +61582,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pot of Generosity",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN043",
@@ -49828,6 +61603,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Power Bond",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN037",
@@ -49847,6 +61624,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Power Capsule",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN043",
@@ -49866,6 +61645,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Power Filter",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN058",
@@ -49885,6 +61666,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Power Injector",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN021",
@@ -49904,6 +61691,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Power Invader",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 2200,
+			"df": 0,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN009",
@@ -49920,6 +61713,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Power of Kaishin",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-044",
@@ -49936,6 +61732,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Power Pickaxe",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN053",
@@ -49962,6 +61761,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Power Supplier",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 400,
+			"df": 400,
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN007",
@@ -49981,6 +61786,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Power Tool Dragon",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2300,
+			"df": 2500,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN042",
@@ -49999,6 +61810,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Powered Tuner",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-06-09",
 			"fs": [
 				"5DS2-EN007",
@@ -50015,6 +61832,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pragtical",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 5,
+			"ak": 1900,
+			"df": 1500,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN014",
@@ -50031,6 +61854,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Precious Cards from Beyond",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-038",
@@ -50050,6 +61875,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Premature Burial",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-037",
@@ -50070,6 +61898,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Preparation of Rites",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN057",
@@ -50100,6 +61930,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Prepare to Strike Back",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN060",
@@ -50119,6 +61951,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Prevent Rat",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-084",
@@ -50135,6 +61973,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Prevention Star",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN045",
@@ -50154,6 +61995,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Prickle Fairy",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 300,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-077",
@@ -50173,6 +62020,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pride of the Weak",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-06-09",
 			"fs": [
 				"5DS2-EN021",
@@ -50200,6 +62049,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Prideful Roar",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN067",
@@ -50219,6 +62070,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Primal Seed",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-042",
@@ -50237,7 +62090,16 @@ window.EDCARDS=[
 		"passcode": "12298909",
 		"page": {
 			"en": "Prime Material Dragon",
+			"ab": [
+				"PMD"
+			],
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN087",
@@ -50312,6 +62174,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Prime Material Falcon",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 5,
+			"ak": 2200,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN082",
@@ -50328,6 +62196,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Princess Curran",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 2000,
+			"df": 0,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN028",
@@ -50344,6 +62218,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Princess of Tsurugi",
 			"t": "Flip Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 900,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-086",
@@ -50363,6 +62243,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Princess Pikeru",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 2000,
+			"df": 0,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN027",
@@ -50379,6 +62265,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Prisman",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-11-01",
 			"fs": [
 				"TP7-EN017",
@@ -50395,6 +62287,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Prohibition",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-039",
@@ -50485,6 +62379,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Prometheus, King of the Shadows",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1200,
+			"df": 800,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN063",
@@ -50512,6 +62412,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Proof of Powerlessness",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN076",
@@ -50531,6 +62433,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Protective Soul Ailin",
 			"t": "Union Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN024",
@@ -50549,6 +62458,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Protector of the Sanctuary",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1900,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-065",
@@ -50567,6 +62482,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Protector of the Throne",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-087",
@@ -50583,6 +62504,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Proto-Cyber Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1100,
+			"df": 600,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN010",
@@ -50602,6 +62529,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pseudo Space",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN087",
@@ -50618,6 +62547,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psi-Curse",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN078",
@@ -50637,6 +62569,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psi-Impulse",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN052",
@@ -50656,6 +62590,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psi-Station",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN051",
@@ -50675,6 +62611,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Commander",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 3,
+			"ak": 1400,
+			"df": 800,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN020",
@@ -50694,6 +62636,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Emperor",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Psychic",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN084",
@@ -50710,6 +62658,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Jumper",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 2,
+			"ak": 100,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN023",
@@ -50726,6 +62681,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Kappa",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-053",
@@ -50742,6 +62703,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Lifetrancer",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 7,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN041",
@@ -50760,6 +62727,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Overload",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN070",
@@ -50779,6 +62749,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Path",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN058",
@@ -50798,6 +62770,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Rejuvenation",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN071",
@@ -50817,6 +62791,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Snail",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN021",
@@ -50836,6 +62817,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Soul",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN077",
@@ -50855,6 +62838,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Sword",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN054",
@@ -50871,6 +62857,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Trigger",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN073",
@@ -50890,6 +62879,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychic Tuning",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN076",
@@ -50909,6 +62900,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Psychokinesis",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN056",
@@ -50928,6 +62922,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pulling the Rug",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN060",
@@ -50955,6 +62951,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pumpking the King of Ghosts",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 1800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-12-01",
 			"fs": [
 				"MRD-079",
@@ -50971,6 +62973,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Punished Eagle",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-100",
@@ -50987,6 +62995,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Puppet King",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2800,
+			"df": 2600,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN093",
@@ -51006,6 +63020,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Puppet Master",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN090",
@@ -51025,6 +63045,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Puppet Plant",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN022",
@@ -51044,6 +63070,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pursuit Chaser",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1400,
+			"df": 600,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN016",
@@ -51066,6 +63098,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pyramid Energy",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-040",
@@ -51085,6 +63119,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pyramid of Light",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-08-13",
 			"fs": [
 				"MOV-EN004",
@@ -51101,6 +63137,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pyramid Turtle",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-026",
@@ -51123,6 +63165,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pyro Clock of Destiny",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-050",
@@ -51142,6 +63186,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Queen Bird",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 5,
+			"ak": 1200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-009",
@@ -51158,6 +63208,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Queen of Autumn Leaves",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-024",
@@ -51173,8 +63229,14 @@ window.EDCARDS=[
 		"page": {
 			"en": "Queen of Fate - Eternia",
 			"t": "Im Format nicht erlaubt",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2400,
+			"df": 2000,
 			"b": 3,
 			"ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Fairy monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+			"tg": 0,
 			"d": "2005-08-07",
 			"fs": [
 				"WCS-EN502",
@@ -51189,6 +63251,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Queen of Thorns",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Plant",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN042",
@@ -51223,6 +63291,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Queen's Bodyguard",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN027",
@@ -51239,6 +63313,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Queen's Double",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 1,
+			"ak": 350,
+			"df": 300,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-051",
@@ -51255,6 +63335,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Queen's Knight",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN004",
@@ -51271,6 +63357,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Question",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-104",
@@ -51290,6 +63378,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Quick Charger",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN055",
@@ -51309,6 +63399,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Quickdraw Synchron",
 			"t": "Tuner Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 700,
+			"df": 1400,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN004",
@@ -51329,6 +63425,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Quillbolt Hedgehog",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN003",
@@ -51348,6 +63450,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "R - Righteous Justice",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN040",
@@ -51367,6 +63471,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rabid Horseman",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 6,
+			"ak": 2000,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-077",
@@ -51383,6 +63493,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Radiant Jeral",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN066",
@@ -51399,6 +63515,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Radiant Mirror Force",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN055",
@@ -51418,6 +63536,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Radiant Spirit",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 7,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN029",
@@ -51440,6 +63564,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rafflesia Seduction",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 300,
+			"df": 900,
+			"tg": 1,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN020",
@@ -51459,6 +63589,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raging Cloudian",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN076",
@@ -51478,6 +63611,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raging Earth",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 7,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN027",
@@ -51500,6 +63639,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raging Eria",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 800,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "continuously only after the monster is Summoned",
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN027",
@@ -51519,6 +63665,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raging Flame Sprite",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 3,
+			"ak": 100,
+			"df": 200,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN020",
@@ -51541,6 +63693,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raging Mad Plants",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN060",
@@ -51560,6 +63714,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rai-Jin",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 4,
+			"ak": -1,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN084",
@@ -51579,6 +63740,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rai-Mei",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 3,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN085",
@@ -51598,6 +63765,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raigeki Break",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-096",
@@ -51621,6 +63790,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raigeki",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-053",
@@ -51641,6 +63812,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rain of Mercy",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-065",
@@ -51657,6 +63830,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rain Storm",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN066",
@@ -51676,6 +63852,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rainbow Dark Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 10,
+			"ak": 4000,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN003",
@@ -51695,6 +63877,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rainbow Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 10,
+			"ak": 4000,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN006",
@@ -51714,6 +63902,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rainbow Flower",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 400,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-042",
@@ -51730,6 +63924,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rainbow Gravity",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN065",
@@ -51749,6 +63945,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rainbow Life",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN064",
@@ -51768,6 +63966,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rainbow Neos",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 10,
+			"ak": 4500,
+			"df": 3000,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN044",
@@ -51787,6 +63991,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rainbow Path",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN063",
@@ -51806,6 +64013,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rainbow Veil",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN045",
@@ -51825,6 +64035,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raise Body Heat",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-097",
@@ -51841,6 +64054,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raiza the Storm Monarch",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN026",
@@ -51860,6 +64079,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rallis the Star Bird",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN007",
@@ -51879,6 +64104,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rampaging Rhynos",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 3,
+			"ak": 1500,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN031",
@@ -51898,6 +64130,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rapid-Fire Magician",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN019",
@@ -51917,6 +64155,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raptor Wing Strike",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN048",
@@ -51936,6 +64176,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rare Metal Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 2400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"EP1-EN004",
@@ -51952,6 +64198,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rare Metalmorph",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN052",
@@ -51971,6 +64219,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rare Value",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN033",
@@ -51990,6 +64240,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raregold Armor",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-036",
@@ -52009,6 +64262,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raviel, Lord of Phantasms",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 10,
+			"ak": 4000,
+			"df": 4000,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN003",
@@ -52028,6 +64287,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ray of Hope",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-103",
@@ -52047,6 +64308,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ray & Temperature",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-035",
@@ -52063,6 +64330,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Razor Lizard",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 1500,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN036",
@@ -52079,6 +64352,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Re-Fusion",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN047",
@@ -52098,6 +64374,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ready for Intercepting",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-031",
@@ -52117,6 +64395,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Really Eternal Rest",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-050",
@@ -52133,6 +64413,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Realm of Light",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN053",
@@ -52152,6 +64434,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reaper of the Cards",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 1380,
+			"df": 1930,
+			"tg": 1,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-071",
@@ -52174,6 +64462,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reaper on the Nightmare",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 5,
+			"ak": 800,
+			"df": 600,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-078",
@@ -52194,6 +64488,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reasoning",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-081",
@@ -52214,6 +64510,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reborn Zombie",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN009",
@@ -52233,6 +64535,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reckless Greed",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-051",
@@ -52252,6 +64556,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reckoned Power",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN073",
@@ -52271,6 +64577,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Recurring Nightmare",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN066",
@@ -52290,6 +64598,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Recycle",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-041",
@@ -52309,6 +64619,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Recycling Batteries",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN061",
@@ -52328,6 +64640,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Red Archery Girl",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-030",
@@ -52343,7 +64661,16 @@ window.EDCARDS=[
 		"passcode": "70902743",
 		"page": {
 			"en": "Red Dragon Archfiend",
+			"ab": [
+				"RDA"
+			],
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-08-18",
 			"fs": [
 				"CT05-EN002",
@@ -52381,6 +64708,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Red Dragon Archfiend/Assault Mode",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 10,
+			"ak": 3500,
+			"df": 2500,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN004",
@@ -52400,6 +64734,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Red-Eyes Black Dragon",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-070",
@@ -52416,6 +64756,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Red-Eyes Black Metal Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2400,
+			"tg": 0,
 			"d": "2002-11-25",
 			"fs": [
 				"FMR-001",
@@ -52435,6 +64781,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Red-Eyes Darkness Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 9,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2005-01-01",
 			"fs": [
 				"SD1-EN001",
@@ -52450,7 +64802,16 @@ window.EDCARDS=[
 		"passcode": "88264978",
 		"page": {
 			"en": "Red-Eyes Darkness Metal Dragon",
+			"ab": [
+				"REDMD"
+			],
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 10,
+			"ak": 2800,
+			"df": 2400,
+			"tg": 0,
 			"d": "2009-02-01",
 			"fs": [
 				"JUMP-EN030",
@@ -52471,6 +64832,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Red-Eyes Wyvern",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1600,
+			"tg": 1,
 			"d": "2008-11-28",
 			"fs": [
 				"GX06-EN002",
@@ -52490,6 +64857,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Red-Eyes Zombie Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 7,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-10-21",
 			"fs": [
 				"SDZW-EN001",
@@ -52512,6 +64885,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Red Gadget",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN007",
@@ -52529,6 +64908,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Red Medicine",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-054",
@@ -52545,6 +64926,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Red Ogre",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 7,
+			"ak": 2800,
+			"df": 2100,
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN096",
@@ -52564,6 +64951,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reflect Bounder",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-012",
@@ -52583,6 +64976,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Regenerating Mummy",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-079",
@@ -52602,6 +65001,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Regenerating Rose",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Plant",
+			"lv": 7,
+			"ak": 0,
+			"df": 1500,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN005",
@@ -52621,6 +65026,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Regretful Rebirth",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"TF04-EN003",
@@ -52637,6 +65044,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Regulus",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN007",
@@ -52656,6 +65069,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reign-Beaux, Overlord of Dark World",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": 2500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN017",
@@ -52675,6 +65094,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reinforce Truth",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN064",
@@ -52694,6 +65115,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reinforced Human Psychic Borg",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN029",
@@ -52712,7 +65139,12 @@ window.EDCARDS=[
 		"passcode": "32807846",
 		"page": {
 			"en": "Reinforcement of the Army",
+			"ab": [
+				"ROTA"
+			],
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-028",
@@ -52739,6 +65171,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reinforcements",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-038",
@@ -52758,6 +65192,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rekindling",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN060",
@@ -52777,6 +65213,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Release from Stone",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN068",
@@ -52796,6 +65234,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Release Restraint Wave",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN045",
@@ -52815,6 +65256,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Release Restraint",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN044",
@@ -52834,6 +65277,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Relieve Monster",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the second part of the effect",
 			"d": "2008-01-16",
 			"fs": [
 				"JUMP-EN021",
@@ -52850,6 +65296,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Relinquished Spider",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 300,
+			"df": 500,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN017",
@@ -52869,6 +65321,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Relinquished",
 			"t": "Ritual Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-029",
@@ -52888,6 +65347,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reload",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-045",
@@ -52907,6 +65368,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Remote Revenge",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN066",
@@ -52926,6 +65389,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Remove Brainwashing",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-101",
@@ -52972,6 +65437,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Remove Trap",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-060",
@@ -52988,6 +65455,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Renge, Gatekeeper of Dark World",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 100,
+			"df": 2100,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN003",
@@ -53004,6 +65477,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Gardna",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 0,
+			"df": 2000,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN016",
@@ -53023,6 +65502,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Gorgon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 1400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN020",
@@ -53044,6 +65529,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Hydra",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1500,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN042",
@@ -53062,6 +65553,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Medusa",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 6,
+			"ak": 2200,
+			"df": 800,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN021",
@@ -53081,6 +65578,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Naga",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN017",
@@ -53107,6 +65610,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Poison",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN088",
@@ -53123,6 +65628,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Rage",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN047",
@@ -53142,6 +65650,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Scylla",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN022",
@@ -53163,6 +65677,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Servant",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN015",
@@ -53181,6 +65701,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Spawn",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN050",
@@ -53200,6 +65722,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Vaskii",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 8,
+			"ak": 2600,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN018",
@@ -53219,6 +65748,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reptilianne Viper",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 2,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN023",
@@ -53237,6 +65772,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rescue Cat",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 300,
+			"df": 100,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN033",
@@ -53265,6 +65806,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rescueroid",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN011",
@@ -53284,6 +65831,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reshef the Dark Being",
 			"t": "Ritual Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2500,
+			"df": 1500,
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN033",
@@ -53303,6 +65856,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Respect Play",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-032",
@@ -53318,7 +65873,12 @@ window.EDCARDS=[
 		"passcode": "27174286",
 		"page": {
 			"en": "Return from the Different Dimension",
+			"ab": [
+				"RFTDD"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"EP1-EN008",
@@ -53366,6 +65926,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Return of the Doomed",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-021",
@@ -53385,6 +65947,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Return of the Six Samurai",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN051",
@@ -53404,6 +65968,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Return Soul",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-03-07",
 			"fs": [
 				"DP04-EN028",
@@ -53423,6 +65989,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Return Zombie",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN006",
@@ -53442,6 +66014,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reversal of Fate",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN067",
@@ -53461,6 +66035,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reversal Quiz",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-092",
@@ -53480,6 +66056,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reverse of Neos",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN046",
@@ -53496,6 +66074,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Reverse Trap",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-047",
@@ -53515,6 +66095,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Revival Gift",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN068",
@@ -53534,6 +66117,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Revival Jam",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1500,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-006",
@@ -53556,6 +66145,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Revival of Dokurorider",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-010",
@@ -53572,6 +66163,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Revival of the Immortals",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN089",
@@ -53588,6 +66181,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Revived King Ha Des",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2450,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN044",
@@ -53618,6 +66217,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Revoke Fusion",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"DP06-EN020",
@@ -53637,6 +66238,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ribbon of Rebirth",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN061",
@@ -53656,6 +66260,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Right Arm of the Forbidden One",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 200,
+			"df": 300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-122",
@@ -53673,6 +66283,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Right Leg of the Forbidden One",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 200,
+			"df": 300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-120",
@@ -53690,6 +66306,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rigorous Reaver",
 			"t": "Flip Effect Monster",
+			"at": "FIRE",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 1600,
+			"df": 100,
+			"tg": 0,
 			"d": "2008-05-12",
 			"fs": [
 				"CP06-EN001",
@@ -53710,6 +66332,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ring of Defense",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2006-02-08",
 			"fs": [
 				"DP2-EN026",
@@ -53725,7 +66349,13 @@ window.EDCARDS=[
 		"passcode": "83555666",
 		"page": {
 			"en": "Ring of Destruction",
+			"ab": [
+				"RoD"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-000",
@@ -53746,6 +66376,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ring of Magnetism",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-139",
@@ -53765,6 +66398,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rinyan, Lightsworn Rogue",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 100,
+			"df": 100,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN083",
@@ -53784,6 +66424,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Riryoku Field",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-081",
@@ -53803,6 +66445,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Riryoku",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2003-11-04",
 			"fs": [
 				"TSC-002",
@@ -53822,6 +66467,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rise of the Snake Deity",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN069",
@@ -53841,6 +66488,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rising Air Current",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-099",
@@ -53857,6 +66506,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rising Energy",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN056",
@@ -53876,6 +66527,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rite of Spirit",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-100",
@@ -53892,6 +66545,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ritual Buster",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN077",
@@ -53911,6 +66566,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ritual Cage",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN060",
@@ -53927,6 +66584,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ritual Foregone",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN039",
@@ -53946,6 +66605,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ritual of Destruction",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN058",
@@ -53965,6 +66626,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ritual of Grace",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN056",
@@ -53984,6 +66648,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ritual Raven",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 300,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN035",
@@ -54003,6 +66673,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ritual Sealing",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN056",
@@ -54019,6 +66691,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ritual Weapon",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN048",
@@ -54038,6 +66713,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rivalry of Warlords",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-048",
@@ -54112,6 +66789,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Road Synchron",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 800,
+			"tg": 0,
 			"d": "2009-06-09",
 			"fs": [
 				"5DS2-EN006",
@@ -54139,6 +66822,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Road Warrior",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 3000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2009-06-09",
 			"fs": [
 				"5DS2-EN041",
@@ -54162,6 +66851,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Roar of the Earthbound Immortal",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN071",
@@ -54180,6 +66871,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Roaring Ocean Snake",
 			"t": "Fusion Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-020",
@@ -54196,6 +66893,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Robbin' Goblin",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-135",
@@ -54226,6 +66925,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Robbin' Zombie",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-109",
@@ -54242,6 +66943,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Robolady",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 450,
+			"df": 900,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-054",
@@ -54258,6 +66965,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Robotic Knight",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-051",
@@ -54274,6 +66987,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Roboyarou",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 900,
+			"df": 450,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-055",
@@ -54290,6 +67009,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Roc from the Valley of Haze",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN015",
@@ -54309,6 +67034,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rock Bombardment",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN055",
@@ -54325,6 +67052,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rock Ogre Grotto #1",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-004",
@@ -54342,6 +67075,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rocket Jumper",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1000,
+			"df": 800,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-015",
@@ -54361,6 +67100,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rocket Pilder",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN051",
@@ -54387,6 +67129,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rocket Warrior",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1300,
+			"tg": 0,
 			"d": "2005-09-01",
 			"fs": [
 				"CT2-EN005",
@@ -54406,6 +67154,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rockstone Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN001",
@@ -54428,6 +67182,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rod of Silence - Kay'est",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-036",
@@ -54447,6 +67204,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rod of the Mind's Eye",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-039",
@@ -54466,6 +67226,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rogue Doll",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-008",
@@ -54482,6 +67248,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Roll Out!",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN056",
@@ -54498,6 +67267,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Root Water",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 3,
+			"ak": 900,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-032",
@@ -54514,6 +67289,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rope of Life",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-105",
@@ -54533,6 +67310,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rose Bud",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN011",
@@ -54549,6 +67328,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rose Fairy",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN013",
@@ -54575,6 +67360,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rose Tentacles",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN007",
@@ -54597,6 +67388,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rose, Warrior of Revenge",
 			"t": "Tuner Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 600,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN000",
@@ -54616,6 +67413,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Roulette Barrel",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-025",
@@ -54635,6 +67438,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Command",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-080",
@@ -54654,6 +67459,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Decree",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-10-01",
 			"fs": [
 				"TP4-001",
@@ -54681,6 +67488,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Firestorm Guards",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN087",
@@ -54700,6 +67514,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Keeper",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-018",
@@ -54722,6 +67542,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Knight",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 1300,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN017",
@@ -54744,6 +67570,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Magical Library",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 0,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-074",
@@ -54763,6 +67595,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Oppression",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-091",
@@ -54835,6 +67669,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Surrender",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN059",
@@ -54851,6 +67687,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Swamp Eel",
 			"t": "Tuner Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN086",
@@ -54868,6 +67710,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Tribute",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-091",
@@ -54887,6 +67731,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Royal Writ of Taxation",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN054",
@@ -54906,6 +67752,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rude Kaiser",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-027",
@@ -54922,6 +67774,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ruin, Queen of Oblivion",
 			"t": "Ritual Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2300,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN034",
@@ -54938,6 +67796,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Rush Recklessly",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-043",
@@ -54955,6 +67815,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ruthless Denial",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-03-07",
 			"fs": [
 				"DP04-EN024",
@@ -54974,13 +67837,20 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ryko, Lightsworn Hunter",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 200,
+			"df": 100,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN022",
 				"Light of Destruction",
 				"2008-05-13"
 			],
-			"r": "<ul><li>The Flip Effect activates &amp; resolves on the field.<ul><li>If flipped in the Damage Step, this effect activates in Substep 6 - Resolve Effects.</li><li>This effect resolves sequentially: (A) destroy the target (if once was selected), then (B) mill the top 3 cards of your Deck.</li><li>If you want to destroy 1 card, target 1 card (face-up / face-down) on the field at activation.</li><li>Milling 3 cards from the top of your Deck is always the last thing to happen. This can cause some effects to miss their activation timing (such as \"Geartown\" and \"Dimensional Alchemist\").</li></ul></li><li>Example: Player A Flip Summons \"Ryko, Lightsworn Hunter\" and targets Player B's \"Dimensional Alchemist\". First, \"Dimensional Alchemist\" is destroyed, and afterwards Player A sends the top three cards of their deck to the Graveyard, among which was \"Peten the Dark Clown\". The last thing to happen was Player A sending the top three cards of their Deck to the Graveyard. Alchemist's trigger effect has missed its activation timing, but Peten may activate its effect.</li><li>(*) Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas </a>(section IX. subsection G. of the <a href=\"https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.</li></ul>",
+			"r": "<ul><li>The Flip Effect activates &amp; resolves on the field.<ul><li>If flipped in the Damage Step, this effect activates in Substep 6 - Resolve Effects.</li><li>This effect resolves sequentially: (A) destroy the target (if once was selected), then (B) mill the top 3 cards of your Deck.</li><li>If you want to destroy 1 card, target 1 card (face-up / face-down) on the field at activation.</li><li>Milling 3 cards from the top of your Deck is always the last thing to happen. This can cause some effects to miss their activation timing (such as \"Geartown\" and \"Dimensional Alchemist\").</li></ul></li><li>Example: Player A Flip Summons \"Ryko, Lightsworn Hunter\" and targets Player B's \"Dimensional Alchemist\". First, \"Dimensional Alchemist\" is destroyed, and afterwards Player A sends the top three cards of their deck to the Graveyard, among which was \"Peten the Dark Clown\". The last thing to happen was Player A sending the top three cards of their Deck to the Graveyard. Alchemist's trigger effect has missed its activation timing, but Peten may activate its effect.</li><li>(*) Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas </a>(section IX. subsection G. of the <a href=\"https://web.archive.org/web/20210821060801/https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of this erratum are essential to authentic Edison Format play.</li></ul>",
 			"ct": "FLIP: (A) You can destroy 1 card on the field. (B) Send the top 3 cards of your Deck to the Graveyard.",
 			"pg": "individual-card-rulings-p-r",
 			"er": "<em>FLIP: You can destroy 1 card on the field. Send the top 3 cards of your Deck to the Graveyard.</em><br/><ul><li>[Flip] targets 1 card on the field (OPTIONAL).<ul><li>If no target is chosen, [Flip] will only mills 3 cards.<br/></li></ul></li><li>[Flip] resolves sequentially:<ul><li>first, destroy the target (optional);</li><li>then, you mill the top 3 cards of your Deck (mandatory).</li></ul></li></ul>",
@@ -55012,6 +67882,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ryu-Kishin Clown",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 800,
+			"df": 500,
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-007",
@@ -55031,6 +67907,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ryu-Kishin Powered",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-024",
@@ -55047,6 +67929,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ryu-Kishin",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1000,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-003",
@@ -55063,6 +67951,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ryu Kokki",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-090",
@@ -55082,6 +67976,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ryu-Ran",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2200,
+			"df": 2600,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-070",
@@ -55098,6 +67998,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ryu Senshi",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2000,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-019",
@@ -55117,6 +68023,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Saber Beetle",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 6,
+			"ak": 2400,
+			"df": 600,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN023",
@@ -55133,6 +68045,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Saber Hole",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN073",
@@ -55152,6 +68066,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Saber Slash",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN058",
@@ -55171,6 +68087,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sabersaurus",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1900,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN002",
@@ -55187,6 +68109,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sacred Crane",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1600,
+			"df": 400,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-069",
@@ -55203,6 +68131,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sacred Phoenix of Nephthys",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Winged Beast",
+			"lv": 8,
+			"ak": 2400,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN005",
@@ -55222,6 +68156,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sage of Silence",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN015",
@@ -55244,6 +68184,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sage of Stillness",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN016",
@@ -55266,6 +68212,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sage's Stone",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-29",
 			"fs": [
 				"ROD-EN003",
@@ -55282,6 +68230,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Saggi the Dark Clown",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-066",
@@ -55298,6 +68252,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sakuretsu Armor",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-102",
@@ -55317,6 +68273,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Salamandra",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-19",
 			"fs": [
 				"DDS-006",
@@ -55333,6 +68292,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Salvage",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-096",
@@ -55352,6 +68313,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Samsara Kaiser",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 200,
+			"df": 100,
+			"tg": 0,
 			"d": "2008-04-02",
 			"fs": [
 				"SDDE-EN003",
@@ -55368,6 +68335,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Samsara Lotus",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Plant",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN004",
@@ -55387,6 +68360,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Samsara",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN048",
@@ -55406,6 +68381,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Samurai Sword Baron",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 1,
 			"d": "2010-02-23",
 			"fs": [
 				"WC10-EN001",
@@ -55423,6 +68404,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sand Gambler",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 300,
+			"df": 1600,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-069",
@@ -55439,6 +68426,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sand Moth",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN032",
@@ -55458,6 +68451,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sand Stone",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 5,
+			"ak": 1300,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-109",
@@ -55474,6 +68473,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sanga of the Thunder",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 7,
+			"ak": 2600,
+			"df": 2200,
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-025",
@@ -55493,6 +68498,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sangan",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1000,
+			"df": 600,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-069",
@@ -55533,6 +68544,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sanguine Swamp",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN077",
@@ -55559,6 +68572,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sanwitch",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 2100,
+			"df": 1800,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN036",
@@ -55575,6 +68594,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sasuke Samurai #2",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 1,
+			"ak": 200,
+			"df": 300,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-059",
@@ -55594,6 +68619,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sasuke Samurai #3",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-011",
@@ -55614,6 +68645,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sasuke Samurai #4",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN016",
@@ -55636,6 +68673,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sasuke Samurai",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 500,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-015",
@@ -55658,6 +68701,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Satellite Cannon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2006-11-11",
 			"fs": [
 				"CP01-EN001",
@@ -55677,6 +68726,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sauropod Brachion",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 8,
+			"ak": 1500,
+			"df": 3000,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN095",
@@ -55696,6 +68751,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Savage Colosseum",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN047",
@@ -55715,6 +68772,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Scanner",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": -1,
+			"df": -1,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN032",
@@ -55734,6 +68798,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Scapegoat",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2003-03-30",
 			"fs": [
 				"SDJ-041",
@@ -55761,6 +68827,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Scarr, Scout of Dark World",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN025",
@@ -55780,6 +68852,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Scary Moth",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 6,
+			"ak": 1800,
+			"df": 2300,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN023",
@@ -55799,6 +68877,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Science Soldier",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 800,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-097",
@@ -55815,6 +68899,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Scrap-Iron Scarecrow",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN032",
@@ -55831,6 +68918,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Scrap Recycler",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN004",
@@ -55848,6 +68941,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Scroll of Bewitchment",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-048",
@@ -55867,6 +68963,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Scrubbed Raid",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2010-01-15",
 			"fs": [
 				"DP09-EN029",
@@ -55885,6 +68983,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sea Dragon Lord Gishilnodon",
 			"t": "Synchro Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 5,
+			"ak": 2300,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN044",
@@ -55903,6 +69007,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sea Koala",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 100,
+			"df": 1600,
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN037",
@@ -55922,6 +69032,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sea Serpent Warrior of Darkness",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-059",
@@ -55938,6 +69054,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Seal of the Ancients",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-04-06",
 			"fs": [
 				"PCK-003",
@@ -55954,6 +69072,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Seal of Wickedness",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN079",
@@ -55973,6 +69093,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sealmaster Meisei",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1100,
+			"df": 900,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-003",
@@ -55989,6 +69115,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Search Striker",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN015",
@@ -56005,6 +69137,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Searchlightman",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN010",
@@ -56027,6 +69165,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sebek's Blessing",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2004-06-29",
 			"fs": [
 				"PCJ-EN002",
@@ -56043,6 +69183,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Second Coin Toss",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-083",
@@ -56062,6 +69204,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Second Goblin",
 			"t": "Union Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-013",
@@ -56081,6 +69230,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Secret Barrel",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-046",
@@ -56100,6 +69251,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Secret Pass to the Treasures",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-037",
@@ -56119,6 +69272,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Secret Village of the Spellcasters",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN061",
@@ -56145,6 +69300,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Secrets of the Gallant",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN054",
@@ -56164,6 +69321,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sectarian of Secrets",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 700,
+			"df": 500,
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN019",
@@ -56180,6 +69343,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Security Orb",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN089",
@@ -56196,6 +69362,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Seed Cannon",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN057",
@@ -56214,6 +69382,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Seed of Deception",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN046",
@@ -56230,6 +69400,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Seed of Flame",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN081",
@@ -56246,6 +69423,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Seismic Crasher",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1400,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN027",
@@ -56262,6 +69445,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Seismic Shockwave",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-10-20",
 			"fs": [
 				"SD09-EN031",
@@ -56278,6 +69464,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Seiyaryu",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2300,
+			"tg": 0,
 			"d": "2002-03-19",
 			"fs": [
 				"DDS-004",
@@ -56294,6 +69486,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Self-Destruct Button",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-105",
@@ -56312,6 +69506,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Senet Switch",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN048",
@@ -56331,6 +69527,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sengenjin",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 8,
+			"ak": 2750,
+			"df": 2500,
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"WCS-EN403",
@@ -56347,6 +69549,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Senju of the Thousand Hands",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-080",
@@ -56363,6 +69571,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Senri Eye",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-089",
@@ -56382,6 +69592,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sentinel of the Seas",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-05-12",
 			"fs": [
 				"CP06-EN012",
@@ -56398,6 +69614,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Serial Spell",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN037",
@@ -56417,6 +69635,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Serpent Night Dragon",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2350,
+			"df": 2400,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-103",
@@ -56433,6 +69657,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Serpent Suppression",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN066",
@@ -56449,6 +69675,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Serpentine Princess",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-057",
@@ -56468,6 +69700,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Servant of Catabolism",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 700,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-012",
@@ -56484,6 +69722,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Seven Tools of the Bandit",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-129",
@@ -56501,6 +69741,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shadow Delver",
 			"t": "Gemini Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 500,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN027",
@@ -56520,6 +69767,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shadow Ghoul",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-090",
@@ -56536,6 +69789,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shadow-Imprisoning Mirror",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN070",
@@ -56555,6 +69810,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shadow of Eyes",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-075",
@@ -56574,6 +69831,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shadow Spell",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"SKE-041",
@@ -56590,6 +69849,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shadow Tamer",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 800,
+			"df": 700,
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-025",
@@ -56610,6 +69875,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shadowknight Archfiend",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 2000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-068",
@@ -56661,6 +69932,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shadowpriestess of Ohm",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1600,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN024",
@@ -56680,6 +69957,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shadowslayer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1400,
+			"df": 200,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN024",
@@ -56699,6 +69982,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shapesnatch",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1200,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-002",
@@ -56715,6 +70004,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Share the Pain",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-140",
@@ -56734,6 +70025,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shark Cruiser",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 5,
+			"ak": 1800,
+			"df": 2200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN028",
@@ -56753,6 +70050,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shattered Axe",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN059",
@@ -56769,6 +70068,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shiba-Warrior Taro",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 2,
+			"ak": 800,
+			"df": 600,
+			"tg": 0,
 			"d": "2008-12-08",
 			"fs": [
 				"YAP1-EN008",
@@ -56785,6 +70090,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shield Crush",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN007",
@@ -56804,6 +70111,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shield Spear",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN074",
@@ -56820,6 +70129,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shield & Sword",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-131",
@@ -56839,6 +70150,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shield Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN005",
@@ -56858,6 +70175,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shield Wing",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 2,
+			"ak": 0,
+			"df": 900,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN095",
@@ -56874,6 +70197,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shield Worm",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN099",
@@ -56893,6 +70222,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shien's Castle of Mist",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN047",
@@ -56909,6 +70240,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shien's Footsoldier",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 700,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN014",
@@ -56928,6 +70265,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shien's Spy",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN044",
@@ -56947,6 +70286,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shift",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-067",
@@ -56963,6 +70304,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shifting Shadows",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN047",
@@ -56982,6 +70325,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shinato, King of a Higher Plane",
 			"t": "Ritual Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 3300,
+			"df": 3000,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-016",
@@ -57004,6 +70353,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shinato's Ark",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-029",
@@ -57020,6 +70371,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shine Palace",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN091",
@@ -57036,6 +70390,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shining Abyss",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-009",
@@ -57052,6 +70412,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shining Angel",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1400,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-088",
@@ -57074,6 +70440,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shining Friendship",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-024",
@@ -57090,6 +70462,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shining Silver Force",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN066",
@@ -57109,6 +70483,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shiny Black \"C\"",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 200,
+			"df": 500,
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN024",
@@ -57129,6 +70509,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shire, Lightsworn Spirit",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN082",
@@ -57148,6 +70534,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shooting Star Bow - Ceal",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-033",
@@ -57167,6 +70556,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Short Circuit",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN056",
@@ -57186,6 +70577,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shovel Crusher",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-09-01",
 			"fs": [
 				"CP07-EN012",
@@ -57202,6 +70599,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shreddder",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN030",
@@ -57220,6 +70623,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shrink",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2006-05-06",
 			"fs": [
 				"SJC-EN003",
@@ -57270,6 +70675,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Shutendoji",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN095",
@@ -57289,6 +70701,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silent Abyss",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 7,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN025",
@@ -57311,6 +70729,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silent Doom",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN094",
@@ -57327,6 +70747,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silent Insect",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 200,
+			"df": 300,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN020",
@@ -57346,6 +70772,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silent Magician LV4",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-08-30",
 			"fs": [
 				"NTR-EN001",
@@ -57362,6 +70794,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silent Magician LV8",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 8,
+			"ak": 3500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-08-30",
 			"fs": [
 				"NTR-EN002",
@@ -57378,6 +70816,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silent Strider",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 2,
+			"ak": 300,
+			"df": 700,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN036",
@@ -57397,6 +70841,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silent Swordsman LV3",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN009",
@@ -57416,6 +70866,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silent Swordsman LV5",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 2300,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN008",
@@ -57435,6 +70891,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silent Swordsman LV7",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-02-15",
 			"fs": [
 				"WC5-EN001",
@@ -57451,6 +70913,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sillva, Warlord of Dark World",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 2300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN023",
@@ -57505,6 +70973,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silpheed",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1700,
+			"df": 700,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-022",
@@ -57522,6 +70996,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silver Bow and Arrow",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-091",
@@ -57538,6 +71015,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silver Fang",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1200,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-010",
@@ -57554,6 +71037,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Silver Wing",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN046",
@@ -57573,6 +71059,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Simorgh, Bird of Ancestry",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 8,
+			"ak": 2900,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN039",
@@ -57592,6 +71085,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Simorgh, Bird of Divinity",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 7,
+			"ak": 2700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-07-12",
 			"fs": [
 				"SD8-EN001",
@@ -57608,6 +71107,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Simultaneous Loss",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN053",
@@ -57624,6 +71125,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sinister Seeds",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN065",
@@ -57643,6 +71146,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sinister Serpent",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 1,
+			"ak": 300,
+			"df": 250,
+			"tg": 0,
 			"d": "2003-04-15",
 			"fs": [
 				"SDD-002",
@@ -57663,6 +71172,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sinister Sprocket",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 400,
+			"df": 0,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN009",
@@ -57682,6 +71197,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Six Samurai United",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN059",
@@ -57701,6 +71218,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Six Scrolls of the Samurai",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN059",
@@ -57717,6 +71236,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skelengel",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 2,
+			"ak": 900,
+			"df": 400,
+			"tg": 0,
 			"d": "2006-03-23",
 			"fs": [
 				"YSD-EN011",
@@ -57736,6 +71261,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skill Drain",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-049",
@@ -57872,6 +71399,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skill Successor",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN063",
@@ -57898,6 +71428,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skilled Dark Magician",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-065",
@@ -57917,6 +71453,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skilled White Magician",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1900,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-064",
@@ -57936,6 +71478,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skreech",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1500,
+			"df": 400,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN086",
@@ -57958,6 +71506,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Archfiend of Lightning",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-073",
@@ -58009,6 +71563,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Conductor",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 2000,
+			"df": 0,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN098",
@@ -58028,6 +71588,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Dice",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-15",
 			"fs": [
 				"EDS-003",
@@ -58044,6 +71606,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Dog Marron",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1350,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN003",
@@ -58060,6 +71628,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Flame",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Zombie",
+			"lv": 8,
+			"ak": 2600,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2009-05-19",
 			"fs": [
 				"WB01-EN002",
@@ -58076,6 +71651,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Guardian",
 			"t": "Ritual Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2050,
+			"df": 2500,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-007",
@@ -58092,6 +71673,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Invitation",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-056",
@@ -58111,6 +71694,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Knight #2",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-006",
@@ -58130,6 +71719,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Knight",
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 7,
+			"ak": 2650,
+			"df": 2250,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-123",
@@ -58146,6 +71741,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Lair",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-082",
@@ -58165,6 +71762,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Mariner",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-092",
@@ -58181,6 +71784,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull-Mark Ladybug",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 500,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-079",
@@ -58197,6 +71806,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Red Bird",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1550,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-105",
@@ -58213,6 +71828,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skull Servant",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 1,
+			"ak": 300,
+			"df": 200,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-004",
@@ -58229,6 +71850,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sky Dragon",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 1900,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-029",
@@ -58245,6 +71872,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sky Scourge Enrise",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN021",
@@ -58262,6 +71895,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sky Scourge Invicil",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fairy",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1600,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN023",
@@ -58281,6 +71920,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sky Scourge Norleras",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN022",
@@ -58300,6 +71945,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sky Scout",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1800,
+			"df": 600,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-049",
@@ -58323,6 +71974,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skyscraper 2 - Hero City",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN048",
@@ -58342,6 +71995,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Skyscraper",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN048",
@@ -58361,6 +72016,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Slate Warrior",
 			"t": "Flip Effect Monster",
+			"at": "WIND",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1900,
+			"df": 400,
+			"tg": 0,
 			"d": "2004-02-10",
 			"fs": [
 				"TFK-EN003",
@@ -58381,6 +72042,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sleeping Lion",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 700,
+			"df": 1700,
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TP6-EN017",
@@ -58397,6 +72064,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Slime Toad",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 700,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-004",
@@ -58443,6 +72116,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Slip of Fortune",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN069",
@@ -58462,6 +72138,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Slip Summon",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN063",
@@ -58481,6 +72159,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Slot Machine",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 7,
+			"ak": 2000,
+			"df": 2300,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-028",
@@ -58497,6 +72181,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Small Piece Golem",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1100,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN006",
@@ -58516,6 +72206,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Smashing Ground",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-093",
@@ -58535,6 +72227,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Smoke Grenade of the Thief",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-080",
@@ -58554,6 +72249,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Snake Deity's Command",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN068",
@@ -58573,6 +72270,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Snake Fang",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-050",
@@ -58589,6 +72288,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Snake Rain",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN052",
@@ -58608,6 +72309,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Snake Whistle",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN066",
@@ -58627,6 +72330,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Snatch Steal",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-036",
@@ -58647,6 +72353,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Snipe Hunter",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 600,
+			"tg": 1,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN015",
@@ -58667,6 +72379,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Snowman Eater",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 0,
+			"df": 1900,
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN094",
@@ -58696,6 +72414,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sogen",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-049",
@@ -58712,6 +72432,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soitsu",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN002",
@@ -58728,6 +72454,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Solar Flare Dragon",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-032",
@@ -58747,6 +72479,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Solar Ray",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-051",
@@ -58763,6 +72497,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Solar Recharge",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN052",
@@ -58782,6 +72518,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Solemn Judgment",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-127",
@@ -58822,6 +72560,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Solemn Wishes",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-055",
@@ -58838,6 +72578,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Solidarity",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN054",
@@ -58857,6 +72599,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Solitaire Magician",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1300,
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN013",
@@ -58876,6 +72625,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Solomon's Lawbook",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-013",
@@ -58892,6 +72643,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sonic Bird",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-093",
@@ -58908,6 +72665,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sonic Chick",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Winged Beast",
+			"lv": 1,
+			"ak": 300,
+			"df": 300,
+			"tg": 0,
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN010",
@@ -58924,6 +72687,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sonic Duck",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 1700,
+			"df": 700,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-057",
@@ -58940,6 +72709,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sonic Jammer",
 			"t": "Flip Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 350,
+			"df": 650,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-021",
@@ -58962,6 +72737,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sonic Maid",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-012",
@@ -58978,6 +72759,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sonic Shooter",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1300,
+			"df": 600,
+			"tg": 0,
 			"d": "2006-07-12",
 			"fs": [
 				"SD8-EN002",
@@ -58994,6 +72781,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sorcerer of Dark Magic",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 9,
+			"ak": 3200,
+			"df": 2800,
+			"tg": 0,
 			"d": "2004-08-13",
 			"fs": [
 				"MOV-EN002",
@@ -59010,6 +72803,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sorcerer of the Doomed",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1450,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-038",
@@ -59026,6 +72825,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul-Absorbing Bone Tower",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-011",
@@ -59045,6 +72850,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul Absorption",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-046",
@@ -59064,6 +72871,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul Demolition",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-014",
@@ -59083,6 +72892,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul Devouring Bamboo Sword",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN060",
@@ -59102,13 +72914,15 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul Exchange",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-041",
 				"Starter Deck: Yugi",
 				"2002-03-29"
 			],
-			"r": "<ul><li>The (1) effect of this card targets an opponent's (face-up / face-down) monster.<ul><li>If the target is flipped face-down, it can still be Tributed [<a href=\"https://www.pojo.biz/board/showthread.php?t=925157\" rel=\"noopener\" target=\"_blank\">REF</a>].</li><li>Face-down monsters cannot be Tributed for a Ritual Summon or “Metamorphosis” because you do not know their Level, nor for \"Deck Devastation Virus\" or \"Icarus Attack\".</li><li>You do not gain control of the target, so you can use “Soul Exchange” combined with your “Cannon Soldier’s” effect even if you already have 5 monsters in your Monster Card Zone.</li><li>Tributing the opponent's monster is optional (<em>\"This turn you <u>can</u> Tribute that monster\"</em>).</li><li>You can Tribute the target for a Tribute Summon, for a Ritual Summon, or as a cost / effect.</li><li>You can play 2 “Soul Exchanges” and then Tribute both targets to Summon a Level 7+ monster.</li><li>You cannot Tribute the monster targeted by \"Soul Exchange\" to pay the cost to activate the effect of your \"Exiled Force\", because \"Exiled Force\" must Tribute itself.</li><li>You can Tribute the opponent's face-up Plant-Type monster for \"Lonefire Blossom's\" effect.</li><li>If the ACTIVATION of \"Soul Exchange\" is negated (by \"Dark Bribe\"), the (C) Condition is not applied. You can conduct your Battle Phase this turn.</li><li>If the EFFECT of \"Soul Exchange\" is negated (by \"Imperial Order\"), the (C) Condition still applies. You cannot conduct your Battle Phase this turn.</li></ul></li><li>You cannot activate “Soul Exchange” during your Main Phase 2 because you must skip your Battle Phase.</li><li>You cannot use “Soul Exchange” for “Polymerization” because “Polymerization” does not use Tribute.</li><li><strong>(*)</strong> Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas</a> (section IX. subsection G. of the <a href=\"https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of the DTP1 (2008) <a href=\"https://yugipedia.com/wiki/Card_Errata:Soul_Exchange\" rel=\"noopener\" target=\"_blank\">erratum of Soul Exchange</a> are essential to authentic Edison Format play, as the text was not corrected to the initial effect until BP01 (2012).</li></ul>",
+			"r": "<ul><li>The (1) effect of this card targets an opponent's (face-up / face-down) monster.<ul><li>If the target is flipped face-down, it can still be Tributed [<a href=\"https://www.pojo.biz/board/showthread.php?t=925157\" rel=\"noopener\" target=\"_blank\">REF</a>].</li><li>Face-down monsters cannot be Tributed for a Ritual Summon or “Metamorphosis” because you do not know their Level, nor for \"Deck Devastation Virus\" or \"Icarus Attack\".</li><li>You do not gain control of the target, so you can use “Soul Exchange” combined with your “Cannon Soldier’s” effect even if you already have 5 monsters in your Monster Card Zone.</li><li>Tributing the opponent's monster is optional (<em>\"This turn you <u>can</u> Tribute that monster\"</em>).</li><li>You can Tribute the target for a Tribute Summon, for a Ritual Summon, or as a cost / effect.</li><li>You can play 2 “Soul Exchanges” and then Tribute both targets to Summon a Level 7+ monster.</li><li>You cannot Tribute the monster targeted by \"Soul Exchange\" to pay the cost to activate the effect of your \"Exiled Force\", because \"Exiled Force\" must Tribute itself.</li><li>You can Tribute the opponent's face-up Plant-Type monster for \"Lonefire Blossom's\" effect.</li><li>If the ACTIVATION of \"Soul Exchange\" is negated (by \"Dark Bribe\"), the (C) Condition is not applied. You can conduct your Battle Phase this turn.</li><li>If the EFFECT of \"Soul Exchange\" is negated (by \"Imperial Order\"), the (C) Condition still applies. You cannot conduct your Battle Phase this turn.</li></ul></li><li>You cannot activate “Soul Exchange” during your Main Phase 2 because you must skip your Battle Phase.</li><li>You cannot use “Soul Exchange” for “Polymerization” because “Polymerization” does not use Tribute.</li><li><strong>(*)</strong> Konami policy regarding card legality and cards with <a href=\"https://yugipedia.com/wiki/Errata\" rel=\"noopener\" target=\"_blank\">erratas</a> (section IX. subsection G. of the <a href=\"https://web.archive.org/web/20210821060801/https://img.yugioh-card.com/en/gameplay/penalty_guide/YGOTCG_Policy_v_2_1.pdf\" rel=\"noopener\" target=\"_blank\">policy document</a>) state that \"you are required to play all copies of your cards according to the most recent text\". Therefore, the language used and the consequences of the DTP1 (2008) <a href=\"https://yugipedia.com/wiki/Card_Errata:Soul_Exchange\" rel=\"noopener\" target=\"_blank\">erratum of Soul Exchange</a> are essential to authentic Edison Format play, as the text was not corrected to the initial effect until BP01 (2012).</li></ul>",
 			"ct": "(1) Select 1 monster your opponent controls. This turn you can Tribute that monster as if you controlled it. (C) You cannot conduct your Battle Phase the turn you activate this card.",
 			"pg": "individual-card-rulings-s-t",
 			"er": "<em>Select 1 monster your opponent controls. This turn you can Tribute that monster as if you controlled it. You cannot conduct your Battle Phase the turn you activate this card.</em><br/><ul><li>Tributing the opponent's monster is optional.</li><li>You are not forced (by this effect) to tribute that opponent's monster at the earliest possible opportunity.<br/></li></ul>",
@@ -59133,6 +72947,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul of Fire",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN031",
@@ -59152,6 +72968,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul of Purity and Light",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 6,
+			"ak": 2000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-066",
@@ -59171,6 +72993,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul of the Pure",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-015",
@@ -59187,6 +73011,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul Release",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-058",
@@ -59206,6 +73032,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul Resurrection",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-109",
@@ -59222,6 +73050,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul Reversal",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-088",
@@ -59241,6 +73071,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul Rope",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-01",
 			"fs": [
 				"LODT-ENSE2",
@@ -59258,6 +73090,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul Taker",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN092",
@@ -59274,6 +73109,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Soul Tiger",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 0,
+			"df": 2100,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-003",
@@ -59290,6 +73131,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Souleater",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1200,
+			"df": 0,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-003",
@@ -59306,6 +73153,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Souls of the Forgotten",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 900,
+			"df": 200,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-098",
@@ -59322,6 +73175,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Space Gift",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN046",
@@ -59341,6 +73196,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Space Mambo",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN001",
@@ -59357,6 +73218,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spacegate",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN067",
@@ -59376,6 +73239,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spark Blaster",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN047",
@@ -59395,6 +73261,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sparks",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-055",
@@ -59411,6 +73279,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spatial Collapse",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-051",
@@ -59430,6 +73300,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spear Cretin",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-087",
@@ -59452,6 +73328,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spear Dragon",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1900,
+			"df": 0,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-035",
@@ -59471,6 +73353,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Special Hurricane",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-084",
@@ -59490,6 +73374,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Speed Warrior",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 900,
+			"df": 400,
+			"tg": 0,
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN012",
@@ -59506,6 +73396,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Absorption",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN039",
@@ -59525,6 +73417,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Calling",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN039",
@@ -59541,6 +73435,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Canceller",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-020",
@@ -59579,6 +73479,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Chronicle",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN050",
@@ -59598,6 +73500,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Economics",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-089",
@@ -59617,6 +73521,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Gear",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN049",
@@ -59636,6 +73542,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell of Pain",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN090",
@@ -59655,6 +73563,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Power Grasp",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-03-31",
 			"fs": [
 				"SDSC-EN020",
@@ -59671,6 +73582,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Purification",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN058",
@@ -59687,6 +73600,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Reactor RE",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 1200,
+			"df": 900,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN014",
@@ -59706,6 +73625,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Reclamation",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN076",
@@ -59725,6 +73646,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Reproduction",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-083",
@@ -59741,6 +73664,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Shattering Arrow",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-10-21",
 			"fs": [
 				"SDZW-EN018",
@@ -59757,6 +73682,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Shield Type-8",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-043",
@@ -59776,6 +73703,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell-Stopping Statute",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN058",
@@ -59792,6 +73721,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Striker",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 600,
+			"df": 200,
+			"tg": 0,
 			"d": "2007-03-20",
 			"fs": [
 				"WC07-EN001",
@@ -59808,6 +73743,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spell Vanishing",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-101",
@@ -59827,6 +73764,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spellbinding Circle",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-006",
@@ -59846,6 +73785,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spellbook Organization",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-093",
@@ -59862,6 +73803,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sphere of Chaos",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1600,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN093",
@@ -59878,6 +73825,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spherous Lady",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 400,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-059",
@@ -59894,6 +73847,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sphinx Teleia",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 10,
+			"ak": 2500,
+			"df": 3000,
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"EP1-EN003",
@@ -59916,6 +73875,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spider Egg",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN068",
@@ -59935,6 +73896,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spider Web",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN045",
@@ -59954,6 +73917,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spiders' Lair",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN054",
@@ -59972,6 +73937,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spike Seadra",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-103",
@@ -59988,6 +73959,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spikebot",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-081",
@@ -60004,6 +73981,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spined Gillman",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 3,
+			"ak": 1300,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN034",
@@ -60020,6 +74003,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spiral Serpent",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 8,
+			"ak": 2900,
+			"df": 2900,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN003",
@@ -60036,6 +74025,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spiral Spear Strike",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN043",
@@ -60055,6 +74046,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Barrier",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN051",
@@ -60074,6 +74067,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Burner",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN050",
@@ -60093,6 +74089,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Caller",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-075",
@@ -60112,6 +74114,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Elimination",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-102",
@@ -60131,6 +74135,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Force",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN064",
@@ -60150,6 +74156,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Message \"A\"",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-091",
@@ -60167,6 +74175,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Message \"I\"",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-089",
@@ -60184,6 +74194,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Message \"L\"",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-092",
@@ -60201,6 +74213,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Message \"N\"",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-090",
@@ -60218,6 +74232,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit of Flames",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-067",
@@ -60234,6 +74254,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit of the Books",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-020",
@@ -60250,6 +74276,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit of the Breeze",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 0,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-037",
@@ -60266,6 +74298,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit of the Harp",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-078",
@@ -60282,6 +74320,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit of the Pharaoh",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-062",
@@ -60301,6 +74345,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit of the Pot of Greed",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-009",
@@ -60320,6 +74370,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit of the Six Samurai",
 			"t": "Union Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 500,
+			"df": 500,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN033",
@@ -60339,6 +74396,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Reaper",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 300,
+			"df": 200,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-076",
@@ -60446,6 +74509,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit Ryu",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-036",
@@ -60462,6 +74531,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spirit's Invitation",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-095",
@@ -60481,6 +74552,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spiritual Earth Art - Kurogane",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN050",
@@ -60500,6 +74573,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spiritual Energy Settle Machine",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-082",
@@ -60519,6 +74594,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spiritual Fire Art - Kurenai",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN052",
@@ -60535,6 +74612,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spiritual Forest",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN059",
@@ -60554,6 +74633,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spiritual Water Art - Aoi",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN051",
@@ -60571,6 +74652,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spiritual Wind Art - Miyabi",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN053",
@@ -60590,6 +74673,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spiritualism",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "1 Spell/Trap your opponent controls, incl. a monster treated as an Equip Spell",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-094",
@@ -60616,6 +74702,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Splendid Venus",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2400,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN094",
@@ -60635,6 +74727,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spring of Rebirth",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-076",
@@ -60654,6 +74748,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Spyder Spider",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN018",
@@ -60675,6 +74775,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "St. Joan",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 7,
+			"ak": 2800,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-045",
@@ -60691,6 +74797,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stamping Destruction",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-046",
@@ -60709,6 +74818,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Star Blast",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN047",
@@ -60728,6 +74839,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Star Boy",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 550,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-109",
@@ -60744,6 +74861,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stardust Dragon",
 			"t": "Synchro Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2500,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-08-18",
 			"fs": [
 				"CT05-EN001",
@@ -60818,6 +74941,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stardust Dragon/Assault Mode",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 10,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2009-03-10",
 			"fs": [
 				"DPCT-EN003",
@@ -60852,6 +74981,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stardust Xiaolong",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN002",
@@ -60871,6 +75006,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Starlight Road",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2010-03-05",
 			"fs": [
 				"DPCT-EN004",
@@ -60917,6 +75054,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Statue of the Wicked",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-046",
@@ -60936,6 +75075,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Staunch Defender",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-046",
@@ -60955,6 +75096,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stealth Bird",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Winged Beast",
+			"lv": 3,
+			"ak": 700,
+			"df": 1700,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-068",
@@ -60971,6 +75118,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stealthroid",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 0,
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN015",
@@ -60990,6 +75143,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Steam Gyroid",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN033",
@@ -61006,6 +75165,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Steamroid",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1800,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN008",
@@ -61025,6 +75190,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Steel Ogre Grotto #1",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 1400,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-112",
@@ -61042,6 +75213,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Steel Ogre Grotto #2",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 1900,
+			"df": 2200,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-001",
@@ -61059,6 +75236,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Steel Scorpion",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": 250,
+			"df": 300,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-029",
@@ -61078,6 +75261,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Steel Shell",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-007",
@@ -61094,6 +75280,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stim-Pack",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-141",
@@ -61110,6 +75299,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stone Dragon",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 7,
+			"ak": 2000,
+			"df": 2300,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN020",
@@ -61126,6 +75321,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stone Ogre Grotto",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-058",
@@ -61142,6 +75343,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stone Statue of the Aztecs",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 300,
+			"df": 2000,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-014",
@@ -61161,6 +75368,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stop Defense",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-095",
@@ -61180,6 +75389,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Storm Caller",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Psychic",
+			"lv": 6,
+			"ak": 2300,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN022",
@@ -61199,6 +75414,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Storm Shooter",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 7,
+			"ak": 2300,
+			"df": 500,
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN032",
@@ -61215,6 +75437,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Storming Wynn",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 800,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "continuously only after the monster is Summoned",
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN029",
@@ -61234,6 +75463,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Straight Flush",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN050",
@@ -61253,6 +75484,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stray Asmodian",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1700,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN012",
@@ -61269,6 +75506,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stray Lambs",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-10-20",
 			"fs": [
 				"IOC-092",
@@ -61288,6 +75527,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Strike Ninja",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-007",
@@ -61319,6 +75564,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Strike Slash",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN075",
@@ -61335,6 +75582,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Strong Wind Dragon",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN003",
@@ -61353,6 +75606,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stronghold the Moving Fortress",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN031",
@@ -61370,6 +75625,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stuffed Animal",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-019",
@@ -61386,6 +75647,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stumbling",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-035",
@@ -61428,6 +75691,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stygian Dirge",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN078",
@@ -61447,6 +75712,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stygian Security",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 100,
+			"df": 600,
+			"tg": 0,
 			"d": "2010-02-23",
 			"fs": [
 				"WC10-EN002",
@@ -61466,6 +75737,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Stygian Sergeants",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 2200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2010-02-23",
 			"fs": [
 				"WC10-EN003",
@@ -61486,6 +75763,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Submarine Frog",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 1200,
+			"df": 600,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN087",
@@ -61502,6 +75785,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Submarineroid",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 800,
+			"df": 1800,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN008",
@@ -61518,6 +75807,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Substitoad",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 1,
+			"ak": 100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN028",
@@ -61537,6 +75832,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Success Probability 0%",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN057",
@@ -61556,6 +75853,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Succubus Knight",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1650,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-117",
@@ -61572,6 +75875,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Suijin",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 7,
+			"ak": 2500,
+			"df": 2400,
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-027",
@@ -61591,6 +75900,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Summon Cloud",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN049",
@@ -61610,6 +75921,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Summon Limit",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN079",
@@ -61636,6 +75949,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Summon Reactor SK",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1400,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN012",
@@ -61655,6 +75974,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Summoned Skull",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2001-01-01",
 			"fs": [
 				"SDY-004",
@@ -61672,6 +75997,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Summoner Monk",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2009-03-31",
 			"fs": [
 				"SDSC-EN005",
@@ -61690,6 +76021,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Summoner of Illusions",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 800,
+			"df": 900,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-063",
@@ -61712,6 +76049,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Summoner's Art",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN057",
@@ -61731,6 +76070,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sun Dragon Inti",
 			"t": "Synchro Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2800,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN042",
@@ -61750,6 +76096,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sunlight Unicorn",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN003",
@@ -61766,6 +76118,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sunny Pixie",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 300,
+			"df": 400,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN002",
@@ -61801,6 +76159,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Supay",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 1,
+			"ak": 300,
+			"df": 100,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN023",
@@ -61820,6 +76184,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super-Ancient Dinobeast",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 8,
+			"ak": 2700,
+			"df": 1400,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN088",
@@ -61836,6 +76206,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super Conductor Tyranno",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Dinosaur",
+			"lv": 8,
+			"ak": 3300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2006-10-20",
 			"fs": [
 				"SD09-EN001",
@@ -61852,6 +76228,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super Double Summon",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN053",
@@ -61871,6 +76249,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super-Electromagnetic Voltech Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 5,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN031",
@@ -61890,6 +76274,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super Junior Confrontation",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN049",
@@ -61909,6 +76295,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super-Nimble Mega Hamster",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1800,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN083",
@@ -61929,6 +76321,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super Polymerization",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN046",
@@ -61948,6 +76342,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super Rejuvenation",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-047",
@@ -61974,6 +76370,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super Robolady",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 1200,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-073",
@@ -61993,6 +76395,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super Roboyarou",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 1200,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-074",
@@ -62012,6 +76420,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super Solar Nutrient",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "continuously only after the monster is Summoned",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN058",
@@ -62031,6 +76442,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super Vehicroid Jumbo Drill",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN036",
@@ -62047,6 +76464,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super Vehicroid - Stealth Union",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 9,
+			"ak": 3600,
+			"df": 3000,
+			"tg": 1,
+			"tgn": "the second-to-last effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN041",
@@ -62066,6 +76490,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Super War-Lion",
 			"t": "Ritual Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 7,
+			"ak": 2300,
+			"df": 2100,
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN001",
@@ -62082,6 +76512,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Superalloy Beast Raptinus",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2200,
+			"df": 2200,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN042",
@@ -62101,6 +76537,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Superancient Deepsea King Coelacanth",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 7,
+			"ak": 2800,
+			"df": 2200,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN034",
@@ -62126,6 +76568,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Supercharge",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN056",
@@ -62142,6 +76586,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Supernatural Regeneration",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN077",
@@ -62168,6 +76614,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Supersonic Skull Flame",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Zombie",
+			"lv": 10,
+			"ak": 2600,
+			"df": 2000,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-05-19",
 			"fs": [
 				"WB01-EN001",
@@ -62185,6 +76638,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Supervise",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2009-10-23",
 			"fs": [
 				"SDWS-EN017",
@@ -62231,6 +76687,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Supply",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1300,
+			"df": 800,
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-075",
@@ -62253,6 +76715,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Supremacy Berry",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN060",
@@ -62272,6 +76736,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Survival Instinct",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-10-20",
 			"fs": [
 				"SD09-EN029",
@@ -62288,6 +76754,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Susa Soldier",
 			"t": "Spirit Monster",
+			"at": "EARTH",
+			"ra": "Thunder",
+			"lv": 4,
+			"ak": 2000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-066",
@@ -62332,6 +76804,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swallow Flip",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN079",
@@ -62351,6 +76825,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swallow's Nest",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN087",
@@ -62367,6 +76843,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swamp Battleguard",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-063",
@@ -62383,6 +76865,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swap Frog",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 1000,
+			"df": 500,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN034",
@@ -62414,6 +76902,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swarm of Locusts",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 1000,
+			"df": 500,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-022",
@@ -62430,6 +76925,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swarm of Scarabs",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 500,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-021",
@@ -62446,6 +76948,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swift Birdman Joe",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1400,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN012",
@@ -62465,6 +76973,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swift Gaia the Fierce Knight",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2300,
+			"df": 2100,
+			"tg": 0,
 			"d": "2004-09-01",
 			"fs": [
 				"CT1-EN004",
@@ -62484,6 +76998,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swift Samurai Storm!",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN058",
@@ -62503,6 +77019,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swiftstrike Armor",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN073",
@@ -62519,6 +77037,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swing of Memories",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN046",
@@ -62538,6 +77058,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sword Hunter",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2450,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-077",
@@ -62557,6 +77083,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sword Master",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 0,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN011",
@@ -62583,6 +77115,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sword of Dark Destruction",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-020",
@@ -62599,6 +77134,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sword of Dark Rites",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN067",
@@ -62618,6 +77156,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sword of Deep-Seated",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-132",
@@ -62637,6 +77178,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sword of Dragon's Soul",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2004-06-29",
 			"fs": [
 				"PCJ-EN003",
@@ -62653,6 +77197,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sword of Kusanagi",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN054",
@@ -62672,6 +77219,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sword of Sparkles",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN059",
@@ -62691,6 +77241,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Sword of the Soul-Eater",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2004-06-01",
 			"fs": [
 				"AST-086",
@@ -62710,6 +77263,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swords of Concealing Light",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN042",
@@ -62728,7 +77283,12 @@ window.EDCARDS=[
 		"passcode": "72302403",
 		"page": {
 			"en": "Swords of Revealing Light",
+			"ab": [
+				"SoRL"
+			],
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-101",
@@ -62748,6 +77308,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swordsman of Landstar",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-002",
@@ -62764,6 +77330,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Swordstalker",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-025",
@@ -62780,6 +77352,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Symbol of Heritage",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN043",
@@ -62799,6 +77374,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Symbols of Duty",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN060",
@@ -62818,6 +77396,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Synchro Barrier",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN064",
@@ -62837,6 +77417,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Synchro Blast Wave",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN021",
@@ -62853,6 +77435,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Synchro Boost",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN020",
@@ -62869,6 +77454,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Synchro Change",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN089",
@@ -62885,6 +77472,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Synchro Control",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN062",
@@ -62904,6 +77493,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Synchro Deflector",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the second part of the effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN068",
@@ -62923,6 +77515,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Synchro Strike",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN066",
@@ -62942,6 +77536,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Synchronized Realm",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN022",
@@ -62958,6 +77554,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Synthesis Spell",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN043",
@@ -62974,6 +77572,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Synthetic Seraphim",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN059",
@@ -62993,6 +77593,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "System Down",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN041",
@@ -63023,6 +77625,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tactical Espionage Expert",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN023",
@@ -63042,6 +77650,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "T.A.D.P.O.L.E.",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN027",
@@ -63061,6 +77675,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tail Swipe",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2006-10-20",
 			"fs": [
 				"SD09-EN018",
@@ -63077,6 +77694,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tailor of the Fickle",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-042",
@@ -63093,6 +77713,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tainted Wisdom",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1250,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-081",
@@ -63109,6 +77735,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Takriminos",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-006",
@@ -63125,6 +77757,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Takuhee",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1450,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-022",
@@ -63141,6 +77779,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Talisman of Spell Sealing",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-049",
@@ -63160,6 +77800,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Talisman of Trap Sealing",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-044",
@@ -63179,6 +77821,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Taunt",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN049",
@@ -63198,6 +77842,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Telekinetic Charging Cell",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN088",
@@ -63214,6 +77861,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Telekinetic Power Well",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN055",
@@ -63233,6 +77883,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Telekinetic Shocker",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Psychic",
+			"lv": 4,
+			"ak": 1700,
+			"df": 700,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN022",
@@ -63252,6 +77908,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Telepathic Power",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN072",
@@ -63271,6 +77930,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Teleport",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN055",
@@ -63290,6 +77951,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tempest Magician",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN088",
@@ -63307,6 +77974,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Temple of Skulls",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 900,
+			"df": 1300,
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN016",
@@ -63323,6 +77996,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Temple of the Sun",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN050",
@@ -63342,6 +78017,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tenkabito Shien",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN017",
@@ -63358,6 +78039,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Terra Firma Gravity",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN013",
@@ -63374,6 +78057,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Terra the Terrible",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-080",
@@ -63390,6 +78079,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Terraforming",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-03-19",
 			"fs": [
 				"PGD-088",
@@ -63406,6 +78097,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Terrible Deal",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN050",
@@ -63425,6 +78118,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Terrorking Archfiend",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-072",
@@ -63479,6 +78178,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Terrorking Salmon",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 5,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-060",
@@ -63495,6 +78200,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Test Ape",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 700,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN025",
@@ -63514,6 +78225,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Test Tiger",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 600,
+			"df": 300,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN082",
@@ -63539,8 +78257,14 @@ window.EDCARDS=[
 		"page": {
 			"en": "Testament of the Arcane Lords",
 			"t": "Im Format nicht erlaubt",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 10,
+			"ak": 3000,
+			"df": 3000,
 			"b": 3,
 			"ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Spellcaster monsters on your side of the field. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+			"tg": 0,
 			"d": "2006-07-02",
 			"fs": [
 				"WCPS-EN601",
@@ -63555,6 +78279,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tethys, Goddess of Light",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 5,
+			"ak": 2400,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN095",
@@ -63581,6 +78311,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Teva",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-11-26",
 			"fs": [
 				"CMC-EN003",
@@ -63598,6 +78334,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The 13th Grave",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1200,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-014",
@@ -63614,6 +78356,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The A. Forces",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-027",
@@ -63633,6 +78377,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Agent of Creation - Venus",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 1600,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-008",
@@ -63652,6 +78402,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Agent of Force - Mars",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 3,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-009",
@@ -63671,6 +78427,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Agent of Judgment - Saturn",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 6,
+			"ak": 2400,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-006",
@@ -63690,6 +78452,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Agent of Wisdom - Mercury",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 0,
+			"df": 1700,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-007",
@@ -63709,6 +78477,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The All-Seeing White Tiger",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1300,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-093",
@@ -63725,6 +78499,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Beginning of the End",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN053",
@@ -63744,6 +78520,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Big March of Animals",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN048",
@@ -63763,6 +78541,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Big Saturn",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2200,
+			"tg": 0,
 			"d": "2010-02-19",
 			"fs": [
 				"SDMM-EN020",
@@ -63780,6 +78564,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Bistro Butcher",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-108",
@@ -63799,6 +78589,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Calculator",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 2,
+			"ak": -1,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN036",
@@ -63818,6 +78614,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Cheerful Coffin",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-059",
@@ -63834,6 +78632,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Creator Incarnate",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN006",
@@ -63853,6 +78657,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Creator",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 8,
+			"ak": 2300,
+			"df": 3000,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN005",
@@ -63872,6 +78683,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Dark Creator",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Thunder",
+			"lv": 8,
+			"ak": 2300,
+			"df": 3000,
+			"tg": 1,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN017",
@@ -63898,6 +78715,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Dark Door",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-093",
@@ -63917,6 +78736,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Dark - Hex-Sealed Fusion",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN028",
@@ -63955,6 +78780,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Dragon Dwelling in the Cave",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1300,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-037",
@@ -63971,6 +78802,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Dragon Dwelling in the Deep",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1400,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN086",
@@ -63987,6 +78824,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Dragon's Bead",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-043",
@@ -64006,6 +78845,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Earl of Demise",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 5,
+			"ak": 2000,
+			"df": 700,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-056",
@@ -64022,6 +78867,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Earth - Hex-Sealed Fusion",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN029",
@@ -64060,6 +78911,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Emperor's Holiday",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-087",
@@ -64079,6 +78932,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The End of Anubis",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2500,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-000",
@@ -64098,6 +78957,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Eye of Truth",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-010",
@@ -64117,6 +78978,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Fiend Megacyber",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-100",
@@ -64133,6 +79000,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The First Sarcophagus",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-101",
@@ -64152,6 +79021,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Flute of Summoning Dragon",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-042",
@@ -64171,6 +79042,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Flute of Summoning Kuriboh",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN004",
@@ -64187,6 +79060,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Forces of Darkness",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN051",
@@ -64206,6 +79081,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Forgiving Maiden",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 850,
+			"df": 2000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-044",
@@ -64225,6 +79106,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Furious Sea King",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 800,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-033",
@@ -64241,6 +79128,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Gift of Greed",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN079",
@@ -64257,6 +79146,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Grave of Enkindling",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2006-02-08",
 			"fs": [
 				"DP2-EN030",
@@ -64273,6 +79164,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Graveyard in the Fourth Dimension",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN044",
@@ -64291,6 +79184,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Gross Ghost of Fled Dreams",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-053",
@@ -64307,6 +79206,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Hunter with 7 Weapons",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 600,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-024",
@@ -64326,6 +79231,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Illusory Gentleman",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-053",
@@ -64342,6 +79253,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Immortal Bushi",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1200,
+			"df": 600,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN029",
@@ -64361,6 +79278,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Immortal of Thunder",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-099",
@@ -64383,6 +79306,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Inexperienced Spy",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-037",
@@ -64399,6 +79324,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Judgement Hand",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1400,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-026",
@@ -64415,6 +79346,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Kick Man",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1300,
+			"df": 300,
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-012",
@@ -64434,6 +79371,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Lady in Wight",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 0,
+			"df": 2200,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN038",
@@ -64453,6 +79396,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Last Warrior from Another Planet",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2350,
+			"df": 2300,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-077",
@@ -64472,6 +79421,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Law of the Normal",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-094",
@@ -64491,6 +79442,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The League of Uniform Nomenclature",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN055",
@@ -64510,6 +79463,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Legendary Fisherman",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1850,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-076",
@@ -64529,6 +79488,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Light - Hex-Sealed Fusion",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Rock",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN027",
@@ -64567,6 +79532,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Little Swordsman of Aile",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 800,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-085",
@@ -64583,6 +79554,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Mask of Remnants",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2007-09-12",
 			"fs": [
 				"TAEV-ENSE2",
@@ -64599,6 +79573,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Masked Beast",
 			"t": "Ritual Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 3200,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-001",
@@ -64615,6 +79595,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Paths of Destiny",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN052",
@@ -64631,6 +79613,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Portrait's Secret",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-052",
@@ -64647,6 +79635,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Puppet Magic of Dark Ruler",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-013",
@@ -64666,6 +79657,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Regulation of Tribe",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-027",
@@ -64682,6 +79675,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Reliable Guardian",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-044",
@@ -64698,6 +79693,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Rock Spirit",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-069",
@@ -64714,6 +79715,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Sanctuary in the Sky",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-042",
@@ -64730,6 +79733,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Second Sarcophagus",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-100",
@@ -64746,6 +79751,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Secret of the Bandit",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-085",
@@ -64765,6 +79772,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Selection",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN093",
@@ -64781,6 +79790,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Shallow Grave",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-036",
@@ -64800,6 +79812,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Six Samurai - Irou",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN012",
@@ -64841,6 +79859,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Six Samurai - Kamon",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN008",
@@ -64871,6 +79896,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Six Samurai - Nisashi",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1400,
+			"df": 700,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN010",
@@ -64897,6 +79928,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Six Samurai - Yaichi",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1300,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN007",
@@ -64931,6 +79969,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Six Samurai - Yariza",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN009",
@@ -64957,6 +80001,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Six Samurai - Zanji",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1300,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"HL05-EN005",
@@ -64999,6 +80049,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Spell Absorbing Life",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-104",
@@ -65018,6 +80070,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Statue of Easter Island",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-019",
@@ -65034,6 +80092,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Stern Mystic",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-033",
@@ -65053,6 +80117,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Thing in the Crater",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-063",
@@ -65072,6 +80142,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Third Sarcophagus",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-099",
@@ -65088,6 +80160,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Transmigration Prophecy",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN054",
@@ -65107,6 +80181,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Tricky",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN090",
@@ -65123,6 +80203,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Trojan Horse",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN029",
@@ -65139,6 +80225,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Unfriendly Amazon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 2000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-031",
@@ -65158,6 +80250,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Unhappy Girl",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 400,
+			"df": 300,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-010",
@@ -65177,6 +80275,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Unhappy Maiden",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 0,
+			"df": 100,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-134",
@@ -65193,6 +80297,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Warrior Returning Alive",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-030",
@@ -65212,6 +80318,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The White Stone of Legend",
 			"t": "Tuner Monster",
+			"at": "LIGHT",
+			"ra": "Dragon",
+			"lv": 1,
+			"ak": 300,
+			"df": 250,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN035",
@@ -65231,6 +80343,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Wicked Avatar",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 10,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2007-11-01",
 			"fs": [
 				"JUMP-EN017",
@@ -65250,6 +80368,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Wicked Worm Beast",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1400,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-004",
@@ -65269,6 +80393,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "The World Tree",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "all three effects",
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN059",
@@ -65288,6 +80415,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Theban Nightmare",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 500,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-063",
@@ -65307,6 +80440,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Theinen the Great Sphinx",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 10,
+			"ak": 3500,
+			"df": 3000,
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"EP1-EN001",
@@ -65326,6 +80465,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thestalos the Firestorm Monarch",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN021",
@@ -65346,6 +80491,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thorn of Malice",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN047",
@@ -65365,6 +80513,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thought Ruler Archfiend",
 			"t": "Synchro Monster",
+			"at": "DARK",
+			"ra": "Psychic",
+			"lv": 8,
+			"ak": 2700,
+			"df": 2300,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN044",
@@ -65398,6 +80552,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thousand Dragon",
 			"t": "Fusion Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-143",
@@ -65414,6 +80574,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thousand Energy",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-097",
@@ -65433,6 +80595,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thousand-Eyes Idol",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-083",
@@ -65449,6 +80617,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thousand-Eyes Jellyfish",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 5,
+			"ak": 300,
+			"df": 2100,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN082",
@@ -65465,7 +80639,17 @@ window.EDCARDS=[
 		"passcode": "63519819",
 		"page": {
 			"en": "Thousand-Eyes Restrict",
+			"ab": [
+				"TER"
+			],
 			"t": "Fusion Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-084",
@@ -65486,6 +80670,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thousand Knives",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2003-11-18",
 			"fs": [
 				"PCY-003",
@@ -65505,6 +80691,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thousand Needles",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-028",
@@ -65524,6 +80716,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Threatening Roar",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN052",
@@ -65543,6 +80737,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Three-Headed Geedo",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-002",
@@ -65559,6 +80759,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Three-Legged Zombies",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1100,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-010",
@@ -65575,6 +80781,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Throwstone Unit",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 900,
+			"df": 2000,
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-017",
@@ -65594,6 +80806,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thunder Crash",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-043",
@@ -65613,6 +80827,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thunder Dragon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2004-12-01",
 			"fs": [
 				"MRD-097",
@@ -65632,6 +80852,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thunder Kid",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Thunder",
+			"lv": 2,
+			"ak": 700,
+			"df": 600,
+			"tg": 0,
 			"d": "2006-11-11",
 			"fs": [
 				"CP01-EN012",
@@ -65647,7 +80873,16 @@ window.EDCARDS=[
 		"passcode": "71564252",
 		"page": {
 			"en": "Thunder King Rai-Oh",
+			"ab": [
+				"TKRO"
+			],
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 4,
+			"ak": 1900,
+			"df": 800,
+			"tg": 0,
 			"d": "2008-11-04",
 			"fs": [
 				"YG02-EN001",
@@ -65686,6 +80921,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thunder Nyan Nyan",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 4,
+			"ak": 1900,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-059",
@@ -65705,6 +80946,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Thunder of Ruler",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-042",
@@ -65724,6 +80967,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tiger Axe",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1100,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-012",
@@ -65740,6 +80989,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tiger Dragon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1800,
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN036",
@@ -65759,6 +81014,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Time Machine",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN091",
@@ -65778,6 +81035,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Time Passage",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN052",
@@ -65797,6 +81056,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Time Wizard",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 500,
+			"df": 400,
+			"tg": 0,
 			"d": "2004-12-01",
 			"fs": [
 				"MRD-065",
@@ -65823,6 +81088,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Timeater",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 1900,
+			"df": 1700,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-010",
@@ -65845,6 +81116,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Timidity",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-039",
@@ -65864,6 +81137,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Token Feastevil",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN057",
@@ -65880,6 +81155,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Token Thanksgiving",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-041",
@@ -65899,6 +81176,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toll",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-034",
@@ -65918,6 +81197,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tongue Twister",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 400,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN085",
@@ -65936,6 +81221,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tongyo",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1350,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-045",
@@ -65952,6 +81243,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon Alligator",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-03-30",
 			"fs": [
 				"SDP-009",
@@ -65968,6 +81265,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon Cannon Soldier",
 			"t": "Toon Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1300,
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TP6-EN001",
@@ -65984,6 +81287,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon Dark Magician Girl",
 			"t": "Toon Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 6,
+			"ak": 2000,
+			"df": 1700,
+			"tg": 0,
 			"d": "2006-05-13",
 			"fs": [
 				"SP2-EN002",
@@ -66000,6 +81309,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon Defense",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2005-07-27",
 			"fs": [
 				"DB2-EN122",
@@ -66016,6 +81327,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon Gemini Elf",
 			"t": "Toon Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1900,
+			"df": 900,
+			"tg": 0,
 			"d": "2004-12-01",
 			"fs": [
 				"DL6-EN001",
@@ -66037,6 +81354,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon Goblin Attack Force",
 			"t": "Toon Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 2300,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-04-01",
 			"fs": [
 				"DL7-EN001",
@@ -66053,6 +81376,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon Masked Sorcerer",
 			"t": "Toon Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 900,
+			"df": 1400,
+			"tg": 0,
 			"d": "2005-07-27",
 			"fs": [
 				"DB2-EN120",
@@ -66072,6 +81401,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon Mermaid",
 			"t": "Toon Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-072",
@@ -66091,6 +81426,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon Summoned Skull",
 			"t": "Toon Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-073",
@@ -66115,6 +81456,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon Table of Contents",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TP6-EN002",
@@ -66134,6 +81477,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toon World",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-076",
@@ -66153,6 +81498,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Torapart",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 600,
+			"df": 600,
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN018",
@@ -66172,6 +81523,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tornado Bird",
 			"t": "Flip Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1000,
+			"tg": 1,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-072",
@@ -66191,6 +81548,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tornado Wall",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-023",
@@ -66210,6 +81569,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tornado",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN038",
@@ -66226,6 +81587,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Torpedo Fish",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-082",
@@ -66241,7 +81608,12 @@ window.EDCARDS=[
 		"passcode": "53582587",
 		"page": {
 			"en": "Torrential Tribute",
+			"ab": [
+				"TT"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-10-12",
 			"fs": [
 				"LON-025",
@@ -66263,6 +81635,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Total Defense Shogun",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 1550,
+			"df": 2500,
+			"tg": 0,
 			"d": "2004-09-01",
 			"fs": [
 				"CT1-EN001",
@@ -66282,6 +81660,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Totem Dragon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 2,
+			"ak": 400,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN085",
@@ -66301,6 +81685,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tour of Doom",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN068",
@@ -66317,6 +81703,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tower of Babel",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-050",
@@ -66335,6 +81723,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Toy Magician",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1500,
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN099",
@@ -66354,6 +81748,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trade-In",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-10-24",
 			"fs": [
 				"SDRL-EN019",
@@ -66373,6 +81769,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tragedy",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN049",
@@ -66392,6 +81790,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tragoedia",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 10,
+			"ak": -1,
+			"df": -1,
+			"tg": 1,
+			"tgn": "both the second-to-last and the last effect",
 			"d": "2009-09-01",
 			"fs": [
 				"JUMP-EN033",
@@ -66423,6 +81828,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trakodon",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 3,
+			"ak": 1300,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN017",
@@ -66439,6 +81850,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Transcendent Wings",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN045",
@@ -66458,6 +81871,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Transmigration Break",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN079",
@@ -66477,6 +81892,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap Dustshoot",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-049",
@@ -66505,6 +81922,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap Eater",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1600,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN005",
@@ -66531,6 +81954,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap Hole",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-058",
@@ -66550,6 +81975,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap Jammer",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-110",
@@ -66569,6 +81996,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap Master",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 500,
+			"df": 1100,
+			"tg": 1,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-044",
@@ -66591,6 +82024,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap of Board Eraser",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-099",
@@ -66610,6 +82045,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap of Darkness",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN092",
@@ -66627,6 +82064,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap of the Imperial Tomb",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN077",
@@ -66646,6 +82085,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap Reactor Y FI",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 800,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN013",
@@ -66665,6 +82110,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap Reclamation",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN077",
@@ -66684,6 +82131,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trap Stun",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN071",
@@ -66710,6 +82159,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Treacherous Trap Hole",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN089",
@@ -66726,6 +82177,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Treasure Map",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-03-09",
 			"fs": [
 				"DPK-ENSE2",
@@ -66742,6 +82195,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tree Otter",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Beast",
+			"lv": 2,
+			"ak": 1200,
+			"df": 100,
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN095",
@@ -66760,7 +82219,16 @@ window.EDCARDS=[
 		"passcode": "12538374",
 		"page": {
 			"en": "Treeborn Frog",
+			"ab": [
+				"TBF"
+			],
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN025",
@@ -66806,6 +82274,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tremendous Fire",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-088",
@@ -66822,6 +82292,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trent",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 5,
+			"ak": 1500,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-052",
@@ -66838,6 +82314,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tri-Blaze Accelerator",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
+			"tgn": "the second part of the effect",
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN041",
@@ -66857,6 +82336,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tri-Horned Dragon",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2850,
+			"df": 2350,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-000",
@@ -66873,6 +82358,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trial of Nightmare",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1300,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-012",
@@ -66889,6 +82380,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trial of the Princesses",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2006-02-18",
 			"fs": [
 				"SOI-EN044",
@@ -66908,6 +82402,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Triangle Ecstasy Spark",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN039",
@@ -66927,6 +82423,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Triangle Power",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-098",
@@ -66942,7 +82440,16 @@ window.EDCARDS=[
 		"passcode": "33184167",
 		"page": {
 			"en": "Tribe-Infecting Virus",
+			"ab": [
+				"TIV"
+			],
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-076",
@@ -66963,6 +82470,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tribute Doll",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-039",
@@ -66982,6 +82491,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tribute to the Doomed",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-057",
@@ -66998,6 +82509,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tricky Spell 4",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN091",
@@ -67014,6 +82527,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tricular",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 300,
+			"df": 300,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN003",
@@ -67033,6 +82552,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trident Dragion",
 			"t": "Synchro Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 10,
+			"ak": 3000,
+			"df": 2800,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN043",
@@ -67052,6 +82578,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Triggered Summon",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN046",
@@ -67071,6 +82599,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tripwire Beast",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Thunder",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-104",
@@ -67087,6 +82621,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trojan Blast",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN056",
@@ -67106,6 +82642,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Trojan Gladiator Beast",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN078",
@@ -67125,6 +82663,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Troop Dragon",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 2,
+			"ak": 700,
+			"df": 800,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-042",
@@ -67144,6 +82688,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Truckroid",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1000,
+			"df": 2000,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN014",
@@ -67166,6 +82716,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tsukuyomi",
 			"t": "Spirit Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1400,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-075",
@@ -67212,6 +82769,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tualatin",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2500,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN090",
@@ -67229,6 +82792,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tune Warrior",
 			"t": "Normal Tuner Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1600,
+			"df": 200,
+			"tg": 0,
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN001",
@@ -67245,6 +82814,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tuned Magician",
 			"t": "Gemini Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1600,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN029",
@@ -67262,6 +82837,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tuner Capture",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN065",
@@ -67281,6 +82858,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tuner's Barrier",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2010-01-15",
 			"fs": [
 				"DP09-EN030",
@@ -67297,6 +82876,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tuner's Scheme",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN077",
@@ -67316,6 +82897,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tuningware",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": 100,
+			"df": 300,
+			"tg": 0,
 			"d": "2009-02-24",
 			"fs": [
 				"DP08-EN011",
@@ -67335,6 +82922,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Turbo Booster",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN001",
@@ -67354,6 +82947,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Turbo Cannon",
 			"t": "Synchro Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN041",
@@ -67372,6 +82972,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Turbo Rocket",
 			"t": "Tuner Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN015",
@@ -67394,6 +83000,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Turbo Synchron",
 			"t": "Tuner Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": 100,
+			"df": 500,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN002",
@@ -67420,6 +83032,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Turbo Warrior",
 			"t": "Synchro Monster",
+			"at": "WIND",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2500,
+			"df": 1500,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CT05-EN004",
@@ -67438,6 +83056,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Turret Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 5,
+			"ak": 1200,
+			"df": 2000,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN001",
@@ -67457,6 +83081,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Turtle Bird",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 6,
+			"ak": 1900,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-014",
@@ -67473,6 +83103,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Turtle Oath",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-066",
@@ -67489,6 +83121,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Turtle Tiger",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-023",
@@ -67505,6 +83143,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Turu-Purun",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 450,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-017",
@@ -67521,6 +83165,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tutan Mask",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-041",
@@ -67540,6 +83186,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twilight Rose Knight",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN011",
@@ -67559,6 +83211,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twin-Barrel Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1700,
+			"df": 200,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN029",
@@ -67578,6 +83236,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twin-Headed Behemoth",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 3,
+			"ak": 1500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-063",
@@ -67597,6 +83261,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twin-Headed Fire Dragon",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-042",
@@ -67613,6 +83283,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twin-Headed Thunder Dragon",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 7,
+			"ak": 2800,
+			"df": 2100,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-120",
@@ -67629,6 +83305,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twin-Headed Wolf",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-008",
@@ -67645,6 +83327,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twin Long Rods #2",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 850,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-057",
@@ -67662,6 +83350,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twin-Shield Defender",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 700,
+			"df": 1600,
+			"tg": 1,
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN011",
@@ -67684,6 +83378,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twin-Sword Marauder",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN006",
@@ -67703,6 +83403,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twin Swords of Flashing Light - Tryce",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-037",
@@ -67722,6 +83425,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twinheaded Beast",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Beast",
+			"lv": 6,
+			"ak": 1700,
+			"df": 1900,
+			"tg": 0,
 			"d": "2004-10-26",
 			"fs": [
 				"DBT-EN003",
@@ -67738,6 +83447,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Twister",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN042",
@@ -67754,6 +83465,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Two-Headed King Rex",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-025",
@@ -67770,6 +83487,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Two-Man Cell Battle",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN045",
@@ -67789,6 +83508,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Two-Mouth Darkruler",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 3,
+			"ak": 900,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-030",
@@ -67805,6 +83530,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Two-Pronged Attack",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "both parts of the effect",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-061",
@@ -67824,6 +83552,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Two Thousand Needles",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-027",
@@ -67843,6 +83577,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tyhone #2",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 1700,
+			"df": 1900,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-017",
@@ -67860,6 +83600,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tyhone",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1400,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-063",
@@ -67876,6 +83622,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tyler the Great Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 8,
+			"ak": 3000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-08-05",
 			"fs": [
 				"TYL-EN001",
@@ -67895,6 +83647,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Type Zero Magic Crusher",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-074",
@@ -67914,6 +83668,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tyranno Infinity",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": -1,
+			"df": 0,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN029",
@@ -67933,6 +83693,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tyrant Dragon",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2900,
+			"df": 2500,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-034",
@@ -67952,6 +83718,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Tytannial, Princess of Camellias",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Plant",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2600,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN029",
@@ -67982,6 +83754,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "UFO Turtle",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-081",
@@ -68004,6 +83782,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "UFOroid Fighter",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 10,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN034",
@@ -68023,6 +83807,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "UFOroid",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 1200,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN010",
@@ -68044,8 +83834,14 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ulevo",
 			"t": "Im Format nicht erlaubt",
+			"at": "EARTH",
+			"ra": "Winged Beast",
+			"lv": 10,
+			"ak": 3000,
+			"df": 2500,
 			"b": 3,
 			"ct": "This card Cannot be Special Summoned. This card must be Tribute Summoned by offering 3 Winged Beast monsters on your side of the field as Tributes. If this card attacks your opponent's LP directly and makes them 0, the controller of this card wins the Match.",
+			"tg": 0,
 			"d": "2004-07-25",
 			"fs": [
 				"WCS-EN401",
@@ -68060,6 +83856,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ultimate Ancient Gear Golem",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 10,
+			"ak": 4400,
+			"df": 3400,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN043",
@@ -68079,6 +83881,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ultimate Baseball Kid",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 500,
+			"df": 1000,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN021",
@@ -68098,6 +83906,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ultimate Insect LV1",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 1,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN005",
@@ -68117,6 +83931,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ultimate Insect LV3",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 1400,
+			"df": 900,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN007",
@@ -68136,6 +83956,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ultimate Insect LV5",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 5,
+			"ak": 2300,
+			"df": 900,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN007",
@@ -68155,6 +83981,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ultimate Insect LV7",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Insect",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN010",
@@ -68174,6 +84006,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ultimate Obedient Fiend",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Fiend",
+			"lv": 10,
+			"ak": 3500,
+			"df": 3000,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-082",
@@ -68195,6 +84033,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ultimate Offering",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-050",
@@ -68239,6 +84079,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ultimate Tyranno",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2200,
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN020",
@@ -68258,6 +84104,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ultra Evolution Pill",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-097",
@@ -68277,6 +84125,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Umbral Soul",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 7,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-02-28",
 			"fs": [
 				"STON-EN030",
@@ -68299,6 +84153,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Umi",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-050",
@@ -68315,6 +84171,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Umiiruka",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-097",
@@ -68331,6 +84189,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Underground Arachnid",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN096",
@@ -68349,6 +84214,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Unicycular",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 1,
+			"ak": 100,
+			"df": 100,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN001",
@@ -68365,6 +84236,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Unifrog",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 2,
+			"ak": 400,
+			"df": 400,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN029",
@@ -68383,6 +84261,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Union Attack",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN093",
@@ -68399,6 +84280,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Union Rider",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 1000,
+			"df": 1000,
+			"tg": 1,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-018",
@@ -68418,6 +84305,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "United Resistance",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Thunder",
+			"lv": 3,
+			"ak": 1000,
+			"df": 400,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-003",
@@ -68434,6 +84327,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "United We Stand",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-03-01",
 			"fs": [
 				"LON-049",
@@ -68451,6 +84347,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Unity",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
 			"d": "2006-05-01",
 			"fs": [
 				"JUMP-EN006",
@@ -68467,6 +84365,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Unknown Warrior of Fiend",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1000,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDK-017",
@@ -68483,6 +84387,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Unleash Your Power!",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN056",
@@ -68502,6 +84408,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Unshaven Angler",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2004-10-01",
 			"fs": [
 				"SOD-EN028",
@@ -68518,6 +84430,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Unstable Evolution",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN060",
@@ -68537,6 +84452,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Updraft",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN067",
@@ -68553,6 +84470,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Upstart Goblin",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-033",
@@ -68570,6 +84489,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Uraby",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Dinosaur",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-069",
@@ -68586,6 +84511,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Urgent Synthesis",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN057",
@@ -68605,6 +84532,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Urgent Tuning",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN065",
@@ -68625,6 +84554,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Uria, Lord of Searing Flames",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 10,
+			"ak": 0,
+			"df": 0,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2006-03-01",
 			"fs": [
 				"SOI-EN001",
@@ -68659,6 +84595,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Ushi Oni",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2150,
+			"df": 1950,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-013",
@@ -68675,6 +84617,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "V-Tiger Jet",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN002",
@@ -68691,6 +84639,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Valhalla, Hall of the Fallen",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN020",
@@ -68710,6 +84660,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Valkyrion the Magna Warrior",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Rock",
+			"lv": 8,
+			"ak": 3500,
+			"df": 3850,
+			"tg": 1,
 			"d": "2003-04-15",
 			"fs": [
 				"SDD-001",
@@ -68729,6 +84685,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vampire Baby",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-090",
@@ -68745,6 +84707,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vampire Genesis",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2100,
+			"tg": 1,
 			"d": "2005-01-01",
 			"fs": [
 				"SD2-EN001",
@@ -68761,6 +84729,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vampire Lady",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1550,
+			"df": 1550,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-013",
@@ -68780,6 +84754,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vampire Lord",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 5,
+			"ak": 2000,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-000",
@@ -68801,6 +84781,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vampire's Curse",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 6,
+			"ak": 2000,
+			"df": 800,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN090",
@@ -68823,6 +84809,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vampiric Orchis",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-014",
@@ -68839,6 +84831,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Van'Dalgyon the Dark Dragon Lord",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2500,
+			"tg": 1,
+			"tgn": "the second-to-last and last effects",
 			"d": "2008-02-01",
 			"fs": [
 				"JUMP-EN023",
@@ -68858,6 +84857,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vanguard of the Dragon",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1300,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN038",
@@ -68877,6 +84883,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vanity's Call",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN059",
@@ -68896,6 +84904,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vanity's Fiend",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN017",
@@ -68922,6 +84936,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vanity's Ruler",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2006-11-15",
 			"fs": [
 				"CDIP-EN024",
@@ -68941,6 +84961,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vanquishing Light",
 			"t": "Trap Card",
+			"ra": "Counter",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN089",
@@ -68958,6 +84980,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Variety Comes Out",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN046",
@@ -68977,6 +85002,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vehicroid Connection Zone",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN040",
@@ -68996,6 +85023,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Veil of Darkness",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN088",
@@ -69015,6 +85044,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vengeful Bog Spirit",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-103",
@@ -69031,6 +85062,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vengeful Servant",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN046",
@@ -69050,6 +85084,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vengeful Shinobi",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 2,
+			"ak": 400,
+			"df": 800,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN028",
@@ -69069,6 +85109,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vennominaga the Deity of Poisonous Snakes",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 10,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN013",
@@ -69088,6 +85134,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vennominon the King of Poisonous Snakes",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 8,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN014",
@@ -69107,6 +85159,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Venom Boa",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1200,
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN016",
@@ -69123,6 +85181,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Venom Burn",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN071",
@@ -69139,6 +85200,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Venom Cobra",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 100,
+			"df": 2000,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN005",
@@ -69155,6 +85222,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Venom Serpent",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1000,
+			"df": 800,
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN017",
@@ -69171,6 +85244,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Venom Shot",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN053",
@@ -69190,6 +85265,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Venom Snake",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 1200,
+			"df": 600,
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN015",
@@ -69206,6 +85287,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Venom Swamp",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN051",
@@ -69225,6 +85308,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Verdant Sanctuary",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN060",
@@ -69251,6 +85336,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Versago the Destroyer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 3,
+			"ak": 1100,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-015",
@@ -69270,6 +85361,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vicious Claw",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN047",
@@ -69289,6 +85383,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Victoria",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN093",
@@ -69308,6 +85409,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Victory Viper XX03",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN011",
@@ -69330,6 +85438,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vile Germs",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-090",
@@ -69346,6 +85457,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vilepawn Archfiend",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 1200,
+			"df": 200,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-067",
@@ -69397,6 +85514,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Violent Rain",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1550,
+			"df": 800,
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN015",
@@ -69413,6 +85536,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Violet Crystal",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-042",
@@ -69429,6 +85555,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Violet Witch",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1200,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN097",
@@ -69448,6 +85580,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Viper's Rebirth",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN049",
@@ -69466,6 +85601,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Virus Cannon",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN092",
@@ -69485,6 +85622,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Viser Des",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 500,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN093",
@@ -69504,6 +85648,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Blaster",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 3,
+			"ak": 1200,
+			"df": 600,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN011",
@@ -69520,6 +85670,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Counter",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 3,
+			"ak": 300,
+			"df": 1300,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN012",
@@ -69546,6 +85702,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Doomfire",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 8,
+			"ak": 3000,
+			"df": 1800,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN008",
@@ -69568,6 +85730,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Eruption",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-10-20",
 			"fs": [
 				"SD09-EN030",
@@ -69584,6 +85748,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Hammerer",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 5,
+			"ak": 2400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN013",
@@ -69603,6 +85773,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Queen",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 6,
+			"ak": 2500,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN005",
@@ -69622,6 +85798,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Rat",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 1,
+			"ak": 500,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN002",
@@ -69638,6 +85820,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Recharge",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN049",
@@ -69657,6 +85841,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Rocket",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1400,
+			"tg": 0,
 			"d": "2007-05-05",
 			"fs": [
 				"FOTB-EN000",
@@ -69675,6 +85865,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Scattershot",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 2,
+			"ak": 500,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN010",
@@ -69694,6 +85890,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Shell",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 1,
+			"ak": 100,
+			"df": 0,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN009",
@@ -69720,6 +85922,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Volcanic Slicer",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Pyro",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN012",
@@ -69739,6 +85947,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Voltanis the Adjudicator",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 8,
+			"ak": 2800,
+			"df": 1400,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN023",
@@ -69758,6 +85972,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Voltic Kong",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1000,
+			"tg": 0,
 			"d": "2008-09-01",
 			"fs": [
 				"CP07-EN001",
@@ -69777,6 +85997,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vorse Raider",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-09-01",
 			"fs": [
 				"CT2-EN003",
@@ -69794,6 +86020,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Vortex Trooper",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 0,
+			"df": 600,
+			"tg": 0,
 			"d": "2007-12-12",
 			"fs": [
 				"GLAS-ENSE2",
@@ -69810,6 +86042,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "VW-Tiger Catapult",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2000,
+			"df": 2100,
+			"tg": 1,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN030",
@@ -69826,6 +86064,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "VWXYZ-Dragon Catapult Cannon",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2800,
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN031",
@@ -69845,6 +86090,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "W-Wing Catapult",
 			"t": "Union Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1500,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN011",
@@ -69863,6 +86115,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Waboku",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-040",
@@ -69881,6 +86135,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wall of Illusion",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1000,
+			"df": 1850,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-034",
@@ -69903,6 +86163,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wall of Ivy",
 			"t": "Flip Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 2,
+			"ak": 300,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN004",
@@ -69925,6 +86191,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wall of Revealing Light",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-050",
@@ -69944,6 +86212,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wall of Thorns",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN079",
@@ -69960,6 +86230,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wall Shadow",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 1600,
+			"df": 3000,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-056",
@@ -69976,6 +86252,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wandering Mummy",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-019",
@@ -69992,6 +86274,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "War-Lion Ritual",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2008-07-31",
 			"fs": [
 				"PP02-EN002",
@@ -70008,6 +86292,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Warm Worm",
 			"t": "Effect Monster",
+			"at": "FIRE",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 600,
+			"df": 1400,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"TF04-EN001",
@@ -70024,6 +86314,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Warrior Dai Grepher",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1600,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-020",
@@ -70040,6 +86336,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Warrior Elimination",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-11-01",
 			"fs": [
 				"TP7-EN002",
@@ -70056,6 +86354,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Warrior Lady of the Wasteland",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1200,
+			"tg": 0,
 			"d": "2005-10-28",
 			"fs": [
 				"SD5-EN002",
@@ -70075,6 +86379,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Warrior of Atlantis",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN016",
@@ -70091,6 +86401,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Warrior of Tradition",
 			"t": "Fusion Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 1900,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-014",
@@ -70107,6 +86423,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Warrior of Zera",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1600,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-002",
@@ -70123,6 +86445,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wasteland",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-047",
@@ -70139,6 +86463,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Watapon",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 200,
+			"df": 300,
+			"tg": 0,
 			"d": "2004-08-13",
 			"fs": [
 				"MOV-EN003",
@@ -70158,6 +86488,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Water Dragon",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Sea Serpent",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2600,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN015",
@@ -70177,6 +86514,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Water Hazard",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN056",
@@ -70196,6 +86535,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Water Magician",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-10-01",
 			"fs": [
 				"TP2-030",
@@ -70212,6 +86557,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Water Omotics",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-021",
@@ -70228,6 +86579,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Water Spirit",
 			"t": "Normal Tuner Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 1,
+			"ak": 400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2008-08-05",
 			"fs": [
 				"5DS1-EN002",
@@ -70244,6 +86601,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wattkid",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 3,
+			"ak": 1000,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-016",
@@ -70267,6 +86630,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wave-Motion Cannon",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-040",
@@ -70286,6 +86651,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Weapon Change",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-041",
@@ -70305,6 +86672,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Weather Report",
 			"t": "Flip Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 950,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-020",
@@ -70324,6 +86697,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Weed Out",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN054",
@@ -70340,6 +86715,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Weeping Idol",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Rock",
+			"lv": 2,
+			"ak": 0,
+			"df": 500,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN021",
@@ -70359,6 +86740,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wetlands",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN054",
@@ -70375,6 +86758,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Whiptail Crow",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1650,
+			"df": 1600,
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-027",
@@ -70391,6 +86780,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Whirlwind Prodigy",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1600,
+			"tg": 0,
 			"d": "2005-02-26",
 			"fs": [
 				"FET-EN030",
@@ -70407,6 +86802,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Whirlwind Weasel",
 			"t": "Flip Effect Monster",
+			"at": "WIND",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 500,
+			"df": 1500,
+			"tg": 0,
 			"d": "2006-05-17",
 			"fs": [
 				"EOJ-EN025",
@@ -70429,6 +86830,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "White Dragon Ritual",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-027",
@@ -70445,6 +86848,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "White Hole",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-005",
@@ -70461,6 +86866,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "White-Horned Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1400,
+			"tg": 1,
+			"tgn": "the first effect",
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN006",
@@ -70477,6 +86889,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "White Magical Hat",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 1000,
+			"df": 700,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-016",
@@ -70496,6 +86914,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "White Magician Pikeru",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 1200,
+			"df": 0,
+			"tg": 0,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-033",
@@ -70515,6 +86939,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "White Night Dragon",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN092",
@@ -70545,6 +86975,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "White Ninja",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1500,
+			"df": 800,
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN025",
@@ -70564,6 +87000,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "White Potan",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 100,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN033",
@@ -70586,6 +87028,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wicked-Breaking Flamberge - Baou",
 			"t": "Spell Card",
+			"ra": "Equip",
+			"tg": 1,
+			"tgn": "the monster it equips to (on activation)",
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-035",
@@ -70605,6 +87050,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wicked Rebirth",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN067",
@@ -70624,6 +87071,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Widespread Dud",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN079",
@@ -70643,6 +87092,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Widespread Ruin",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-23",
 			"fs": [
 				"DOD-003",
@@ -70659,6 +87110,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wild Fire",
 			"t": "Spell Card",
+			"ra": "Quick-Play",
+			"tg": 1,
+			"tgn": "the first part of the first effect",
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN039",
@@ -70678,6 +87132,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wild Nature's Release",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-033",
@@ -70697,6 +87153,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wind Effigy",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1800,
+			"df": 200,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN041",
@@ -70713,6 +87175,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Windstorm of Etaqua",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-11-18",
 			"fs": [
 				"PCY-001",
@@ -70729,6 +87193,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Winged Dragon, Guardian of the Fortress #1",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Dragon",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-03-29",
 			"fs": [
 				"SDY-003",
@@ -70746,6 +87216,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Winged Dragon, Guardian of the Fortress #2",
 			"t": "Normal Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1000,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-022",
@@ -70763,6 +87239,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Winged Kuriboh LV10",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 10,
+			"ak": 300,
+			"df": 200,
+			"tg": 0,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN005",
@@ -70782,6 +87264,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Winged Kuriboh LV9",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 9,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2009-06-02",
 			"fs": [
 				"YG03-EN001",
@@ -70798,6 +87286,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Winged Kuriboh",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 1,
+			"ak": 300,
+			"df": 200,
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TLM-EN005",
@@ -70817,6 +87311,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Winged Minion",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 700,
+			"df": 700,
+			"tg": 1,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-005",
@@ -70836,6 +87336,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Winged Rhynos",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 500,
+			"tg": 0,
 			"d": "2007-06-25",
 			"fs": [
 				"FOTB-ENSE2",
@@ -70855,6 +87361,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Winged Sage Falcos",
 			"t": "Effect Monster",
+			"at": "WIND",
+			"ra": "Winged Beast",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-072",
@@ -70874,6 +87386,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wingweaver",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 7,
+			"ak": 2750,
+			"df": 2400,
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-096",
@@ -70890,6 +87408,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Witch Doctor of Chaos",
 			"t": "Flip Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 500,
+			"df": 500,
+			"tg": 1,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-016",
@@ -70909,6 +87433,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Witch Doctor of Sparta",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 400,
+			"df": 2000,
+			"tg": 0,
 			"d": "2007-11-14",
 			"fs": [
 				"GLAS-EN026",
@@ -70928,6 +87458,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Witch of the Black Forest",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1100,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-116",
@@ -70948,6 +87484,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Witch of the Black Rose",
 			"t": "Tuner Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN012",
@@ -70974,6 +87516,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Witch's Apprentice",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Spellcaster",
+			"lv": 2,
+			"ak": 550,
+			"df": 500,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-121",
@@ -70990,6 +87538,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Witty Phantom",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1300,
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-072",
@@ -71006,6 +87560,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wodan the Resident of the Forest",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 900,
+			"df": 1200,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-027",
@@ -71022,6 +87582,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wolf Axwielder",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1650,
+			"df": 1000,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-052",
@@ -71038,6 +87604,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wolf in Sheep's Clothing",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN069",
@@ -71056,6 +87624,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wonder Clover",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-05-02",
 			"fs": [
 				"RGBT-EN049",
@@ -71075,6 +87646,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wonder Garage",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-08-16",
 			"fs": [
 				"POTD-EN055",
@@ -71091,6 +87664,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Woodborg Inpachi",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Machine",
+			"lv": 5,
+			"ak": 500,
+			"df": 2500,
+			"tg": 0,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN001",
@@ -71107,6 +87686,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Woodland Archer",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 3,
+			"ak": 1400,
+			"df": 1300,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN031",
@@ -71126,6 +87711,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Woodland Sprite",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Plant",
+			"lv": 3,
+			"ak": 900,
+			"df": 400,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-061",
@@ -71145,6 +87736,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "World Suppression",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-020",
@@ -71161,6 +87754,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Worm Apocalypse",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 1,
+			"ak": 300,
+			"df": 200,
+			"tg": 1,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN017",
@@ -71187,6 +87786,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Worm Bait",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"TF04-EN002",
@@ -71203,6 +87804,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Worm Barses",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 3,
+			"ak": 1400,
+			"df": 1500,
+			"tg": 1,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN018",
@@ -71219,6 +87826,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Worm Cartaros",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1200,
+			"df": 500,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN019",
@@ -71238,6 +87851,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Worm Dimikles",
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1400,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN020",
@@ -71264,6 +87883,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Worm Drake",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Reptile",
+			"lv": 4,
+			"ak": 1400,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-004",
@@ -71280,6 +87905,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Worm Erokin",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Reptile",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1200,
+			"tg": 1,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN021",
@@ -71307,6 +87938,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wow Warrior",
 			"t": "Normal Monster",
+			"at": "WATER",
+			"ra": "Fish",
+			"lv": 4,
+			"ak": 1250,
+			"df": 900,
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-021",
@@ -71323,6 +87960,9 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wrath of Neos",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
+			"tgn": "the first part of the effect",
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN027",
@@ -71342,6 +87982,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wretched Ghost of the Attic",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 550,
+			"df": 400,
+			"tg": 0,
 			"d": "2006-04-28",
 			"fs": [
 				"TP8-EN018",
@@ -71358,6 +88004,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wroughtweiler",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 3,
+			"ak": 800,
+			"df": 1200,
+			"tg": 1,
 			"d": "2005-08-06",
 			"fs": [
 				"CRV-EN012",
@@ -71380,6 +88032,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wulf, Lightsworn Beast",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 2100,
+			"df": 300,
+			"tg": 0,
 			"d": "2008-05-03",
 			"fs": [
 				"LODT-EN023",
@@ -71397,6 +88055,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Wynn the Wind Charmer",
 			"t": "Flip Effect Monster",
+			"at": "WIND",
+			"ra": "Spellcaster",
+			"lv": 3,
+			"ak": 500,
+			"df": 1500,
+			"tg": 1,
 			"d": "2005-05-28",
 			"fs": [
 				"TLM-EN029",
@@ -71419,6 +88083,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "X-Head Cannon",
 			"t": "Normal Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-004",
@@ -71435,6 +88105,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "X-Saber Airbellum",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 3,
+			"ak": 1600,
+			"df": 200,
+			"tg": 0,
 			"d": "2009-06-09",
 			"fs": [
 				"5DS2-EN019",
@@ -71467,6 +88143,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "X-Saber Anu Piranha",
 			"t": "Normal Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1100,
+			"tg": 0,
 			"d": "2009-06-09",
 			"fs": [
 				"5DS2-EN004",
@@ -71483,6 +88165,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "X-Saber Axel",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 1,
+			"ak": 400,
+			"df": 100,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN010",
@@ -71503,6 +88191,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "X-Saber Galahad",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 1800,
+			"df": 800,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2009-06-09",
 			"fs": [
 				"5DS2-EN020",
@@ -71527,6 +88222,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "X-Saber Urbellum",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 7,
+			"ak": 2200,
+			"df": 1300,
+			"tg": 0,
 			"d": "2009-06-09",
 			"fs": [
 				"5DS2-EN043",
@@ -71549,6 +88250,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "X-Saber Uruz",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 4,
+			"ak": 1600,
+			"df": 1000,
+			"tg": 0,
 			"d": "2009-11-05",
 			"fs": [
 				"HA01-EN012",
@@ -71580,6 +88287,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Xing Zhen Hu",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 1,
 			"d": "2004-11-20",
 			"fs": [
 				"RDS-EN051",
@@ -71599,6 +88308,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "XX-Saber Emmersblade",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Insect",
+			"lv": 3,
+			"ak": 1300,
+			"df": 800,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN081",
@@ -71625,6 +88340,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "XX-Saber Faultroll",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2400,
+			"df": 1800,
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN035",
@@ -71644,6 +88365,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "XX-Saber Fulhelmknight",
 			"t": "Tuner Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 3,
+			"ak": 1300,
+			"df": 1000,
+			"tg": 1,
+			"tgn": "both effects",
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN081",
@@ -71666,6 +88394,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "XX-Saber Gardestrike",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 5,
+			"ak": 2100,
+			"df": 1400,
+			"tg": 0,
 			"d": "2009-08-15",
 			"fs": [
 				"ANPR-EN000",
@@ -71682,6 +88416,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "XX-Saber Garsem",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 4,
+			"ak": 1400,
+			"df": 400,
+			"tg": 0,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN026",
@@ -71701,6 +88441,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "XX-Saber Gottoms",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 9,
+			"ak": 3100,
+			"df": 2600,
+			"tg": 0,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN044",
@@ -71720,6 +88466,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "XX-Saber Hyunlei",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2300,
+			"df": 1300,
+			"tg": 1,
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN044",
@@ -71739,6 +88491,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "XX-Saber Ragigura",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast-Warrior",
+			"lv": 1,
+			"ak": 200,
+			"df": 1000,
+			"tg": 1,
 			"d": "2009-09-01",
 			"fs": [
 				"ANPR-EN036",
@@ -71757,6 +88515,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "XY-Dragon Cannon",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1900,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-051",
@@ -71796,6 +88561,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "XYZ-Dragon Cannon",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2600,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-09-01",
 			"fs": [
 				"BPT-010",
@@ -71835,6 +88607,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "XZ-Tank Cannon",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2400,
+			"df": 2100,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-053",
@@ -71874,6 +88653,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Y-Dragon Head",
 			"t": "Union Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1600,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-005",
@@ -71893,6 +88679,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yado Karu",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 4,
+			"ak": 900,
+			"df": 1700,
+			"tg": 0,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-104",
@@ -71909,6 +88701,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yamadron",
 			"t": "Normal Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 5,
+			"ak": 1600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-009",
@@ -71925,6 +88723,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yamata Dragon",
 			"t": "Spirit Monster",
+			"at": "FIRE",
+			"ra": "Dragon",
+			"lv": 7,
+			"ak": 2600,
+			"df": 3100,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-067",
@@ -71963,6 +88767,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yamato-no-Kami",
 			"t": "Spirit Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 6,
+			"ak": 2200,
+			"df": 1200,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2008-08-09",
 			"fs": [
 				"TDGS-EN035",
@@ -72008,6 +88819,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yami",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-051",
@@ -72024,6 +88837,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yaranzo",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1300,
+			"df": 1500,
+			"tg": 0,
 			"d": "2002-12-20",
 			"fs": [
 				"MP1-005",
@@ -72040,6 +88859,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yata-Garasu",
 			"t": "Spirit Monster",
+			"at": "WIND",
+			"ra": "Fiend",
+			"lv": 2,
+			"ak": 200,
+			"df": 100,
+			"tg": 0,
 			"d": "2003-06-06",
 			"fs": [
 				"LOD-000",
@@ -72083,6 +88908,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yellow Baboon, Archer of the Forest",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1800,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN084",
@@ -72105,6 +88936,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yellow Gadget",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1200,
+			"df": 1200,
+			"tg": 0,
 			"d": "2007-01-17",
 			"fs": [
 				"SD10-EN008",
@@ -72122,6 +88959,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yellow Luster Shield",
 			"t": "Spell Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-037",
@@ -72138,6 +88977,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yomi Ship",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 3,
+			"ak": 800,
+			"df": 1400,
+			"tg": 0,
 			"d": "2003-07-18",
 			"fs": [
 				"PGD-071",
@@ -72160,6 +89005,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yubel - Terror Incarnate",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 11,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN007",
@@ -72182,6 +89033,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yubel - The Ultimate Nightmare",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 12,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN008",
@@ -72201,6 +89058,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yubel",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 10,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN006",
@@ -72223,6 +89086,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "YZ-Tank Dragon",
 			"t": "Fusion Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 6,
+			"ak": 2100,
+			"df": 2200,
+			"tg": 1,
+			"tgn": "the last effect",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-054",
@@ -72262,6 +89132,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Z-Metal Tank",
 			"t": "Union Effect Monster",
+			"at": "LIGHT",
+			"ra": "Machine",
+			"lv": 4,
+			"ak": 1500,
+			"df": 1300,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-006",
@@ -72281,6 +89158,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zaborg the Thunder Monarch",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Thunder",
+			"lv": 5,
+			"ak": 2400,
+			"df": 1000,
+			"tg": 1,
 			"d": "2004-06-01",
 			"fs": [
 				"AST-023",
@@ -72300,6 +89183,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zeman the Ape King",
 			"t": "Synchro Monster",
+			"at": "EARTH",
+			"ra": "Beast",
+			"lv": 7,
+			"ak": 2500,
+			"df": 1800,
+			"tg": 1,
+			"tgn": "the second effect",
 			"d": "2010-02-12",
 			"fs": [
 				"ABPF-EN097",
@@ -72318,6 +89208,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zera Ritual",
 			"t": "Spell Card",
+			"ra": "Ritual",
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN010",
@@ -72334,6 +89226,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zera the Mant",
 			"t": "Ritual Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 8,
+			"ak": 2800,
+			"df": 2300,
+			"tg": 0,
 			"d": "2007-07-26",
 			"fs": [
 				"PP01-EN011",
@@ -72350,6 +89248,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zeradias, Herald of Heaven",
 			"t": "Effect Monster",
+			"at": "LIGHT",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 2100,
+			"df": 800,
+			"tg": 0,
 			"d": "2007-05-16",
 			"fs": [
 				"FOTB-EN018",
@@ -72369,6 +89273,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zero Gardna",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 0,
+			"df": 0,
+			"tg": 0,
 			"d": "2009-11-17",
 			"fs": [
 				"SOVR-EN006",
@@ -72388,6 +89298,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zero Gravity",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2004-03-01",
 			"fs": [
 				"IOC-053",
@@ -72407,6 +89319,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zeta Reticulant",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fairy",
+			"lv": 7,
+			"ak": 2400,
+			"df": 2100,
+			"tg": 0,
 			"d": "2009-02-28",
 			"fs": [
 				"CRMS-EN094",
@@ -72426,6 +89344,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zoa",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": 2600,
+			"df": 1900,
+			"tg": 0,
 			"d": "2003-11-04",
 			"fs": [
 				"TFK-001",
@@ -72442,6 +89366,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zolga",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Fairy",
+			"lv": 4,
+			"ak": 1700,
+			"df": 1200,
+			"tg": 0,
 			"d": "2003-12-01",
 			"fs": [
 				"DCR-079",
@@ -72461,6 +89391,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zoma the Spirit",
 			"t": "Trap Card",
+			"ra": "Continuous",
+			"tg": 0,
 			"d": "2008-01-26",
 			"fs": [
 				"PTDN-EN095",
@@ -72480,6 +89412,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zombie Mammoth",
 			"t": "Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1900,
+			"df": 0,
+			"tg": 0,
 			"d": "2008-11-01",
 			"fs": [
 				"CSOC-EN030",
@@ -72499,6 +89437,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zombie Master",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Zombie",
+			"lv": 4,
+			"ak": 1800,
+			"df": 0,
+			"tg": 1,
 			"d": "2007-08-15",
 			"fs": [
 				"TAEV-EN039",
@@ -72525,6 +89469,13 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zombie Tiger",
 			"t": "Union Effect Monster",
+			"at": "EARTH",
+			"ra": "Zombie",
+			"lv": 3,
+			"ak": 1400,
+			"df": 1600,
+			"tg": 1,
+			"tgn": "when it becomes an Equip Card",
 			"d": "2003-10-10",
 			"fs": [
 				"MFC-011",
@@ -72544,6 +89495,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zombie World",
 			"t": "Spell Card",
+			"ra": "Field",
+			"tg": 0,
 			"d": "2008-10-21",
 			"fs": [
 				"SDZW-EN017",
@@ -72563,6 +89516,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zombyra the Dark",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 4,
+			"ak": 2100,
+			"df": 500,
+			"tg": 0,
 			"d": "2003-03-01",
 			"fs": [
 				"LON-074",
@@ -72585,6 +89544,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zone Eater",
 			"t": "Effect Monster",
+			"at": "WATER",
+			"ra": "Aqua",
+			"lv": 1,
+			"ak": 250,
+			"df": 200,
+			"tg": 0,
 			"d": "2006-12-22",
 			"fs": [
 				"MDP2-EN015",
@@ -72601,6 +89566,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Zure, Knight of Dark World",
 			"t": "Normal Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 4,
+			"ak": 1800,
+			"df": 1500,
+			"tg": 0,
 			"d": "2005-11-05",
 			"fs": [
 				"EEN-EN001",
@@ -72617,6 +89588,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Confiscation",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-038",
@@ -72633,7 +89606,12 @@ window.EDCARDS=[
 		"passcode": "57728570",
 		"page": {
 			"en": "Crush Card Virus",
+			"ab": [
+				"CCV"
+			],
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2007-01-27",
 			"fs": [
 				"SJCS-EN004",
@@ -72652,6 +89630,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Cyber-Stein",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 2,
+			"ak": 700,
+			"df": 500,
+			"tg": 0,
 			"d": "2004-12-04",
 			"fs": [
 				"SJC-EN001",
@@ -72669,6 +89653,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Dark Hole",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-052",
@@ -72686,6 +89672,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darkness Destroyer",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 7,
+			"ak": 2300,
+			"df": 1800,
+			"tg": 0,
 			"d": "2008-11-28",
 			"fs": [
 				"GX06-EN003",
@@ -72702,6 +89694,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Destiny HERO - Disk Commander",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Warrior",
+			"lv": 1,
+			"ak": 300,
+			"df": 300,
+			"tg": 0,
 			"d": "2007-03-20",
 			"fs": [
 				"WC07-EN003",
@@ -72718,7 +89716,12 @@ window.EDCARDS=[
 		"passcode": "18144506",
 		"page": {
 			"en": "Harpie's Feather Duster",
+			"ab": [
+				"HFD"
+			],
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2003-04-15",
 			"fs": [
 				"SDD-003",
@@ -72735,7 +89738,16 @@ window.EDCARDS=[
 		"passcode": "31560081",
 		"page": {
 			"en": "Magician of Faith",
+			"ab": [
+				"MoF"
+			],
 			"t": "Flip Effect Monster",
+			"at": "LIGHT",
+			"ra": "Spellcaster",
+			"lv": 1,
+			"ak": 300,
+			"df": 400,
+			"tg": 1,
 			"d": "2002-06-26",
 			"fs": [
 				"MRD-036",
@@ -72756,6 +89768,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Monster Reborn",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 1,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-118",
@@ -72780,6 +89794,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Painful Choice",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-049",
@@ -72797,6 +89813,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Pot of Greed",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-03-08",
 			"fs": [
 				"LOB-119",
@@ -72814,6 +89832,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Raimei",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-01",
 			"fs": [
 				"TP1-009",
@@ -72830,6 +89850,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Restructer Revolution",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2005-06-01",
 			"fs": [
 				"TP6-EN005",
@@ -72846,6 +89868,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Forceful Sentry",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-09-16",
 			"fs": [
 				"MRL-045",
@@ -72863,6 +89887,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Wicked Dreadroot",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 10,
+			"ak": 4000,
+			"df": 4000,
+			"tg": 0,
 			"d": "2008-01-01",
 			"fs": [
 				"JUMP-EN018",
@@ -72879,6 +89909,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "The Wicked Eraser",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 10,
+			"ak": -1,
+			"df": -1,
+			"tg": 0,
 			"d": "2007-09-01",
 			"fs": [
 				"JUMP-EN016",
@@ -72895,6 +89931,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Time Seal",
 			"t": "Trap Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2002-10-20",
 			"fs": [
 				"PSV-007",
@@ -72912,6 +89950,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Victory Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 2400,
+			"df": 3000,
+			"tg": 0,
 			"d": "2007-01-01",
 			"fs": [
 				"JUMP-EN011",
@@ -72929,6 +89973,8 @@ window.EDCARDS=[
 		"page": {
 			"en": "Yu-Jo Friendship",
 			"t": "Spell Card",
+			"ra": "Normal",
+			"tg": 0,
 			"d": "2006-05-01",
 			"fs": [
 				"JUMP-EN007",
@@ -72945,6 +89991,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Malefic Blue-Eyes White Dragon",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Dragon",
+			"lv": 8,
+			"ak": 3000,
+			"df": 2500,
+			"tg": 0,
 			"d": "2010-04-16",
 			"fs": [
 				"DPKB-EN023",
@@ -72961,6 +90013,12 @@ window.EDCARDS=[
 		"page": {
 			"en": "Darkness Neosphere",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Fiend",
+			"lv": 10,
+			"ak": 4000,
+			"df": 4000,
+			"tg": 0,
 			"d": "2009-11-01",
 			"fs": [
 				"JUMP-EN036",
@@ -72977,6 +90035,11 @@ window.EDCARDS=[
 		"page": {
 			"en": "Orichalcos Shunoros",
 			"t": "Effect Monster",
+			"at": "DARK",
+			"ra": "Machine",
+			"lv": 10,
+			"ak": -1,
+			"df": 0,
 			"d": "2010-03-01",
 			"fs": [
 				"JUMP-EN035",
