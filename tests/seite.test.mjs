@@ -242,8 +242,9 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 			ueber: document.documentElement.scrollWidth - document.documentElement.clientWidth,
 			menue: [...document.querySelectorAll("#rnav a")].slice(0, 4).map((a) => [a.dataset.r, a.textContent]),
 		}));
-	const nurDe = /Eine Runde dauert 45 Minuten.*Side Deck.*Unentschieden ist nicht möglich.*5\. Beispiele.*Quellen/s,
-		nurEn = /Rounds last 45 minutes.*Side Deck.*Draws are not possible.*5\. Examples.*Sources/s;
+	// Side Deck im Entscheidungsduell nie erlaubt (Konami 2010), auch in Beispiel 4
+	const nurDe = /Eine Runde dauert 45.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen/s,
+		nurEn = /Rounds last 45.*no matter when time was called.*play the tiebreaker Duel without Side Decking.*Sources/s;
 	// Menü: Übersicht, Originaldokumente und Time Rule fest oben, danach A bis Z
 	const oben = {
 		de: ["Übersicht", "Originaldokumente (April 2010)", "Time Rule"],
@@ -256,8 +257,8 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		["both", /Eine Runde dauert.*Rounds last/s, null, 2],
 	]) {
 		await pg.click(`#glang button[data-g="${g}"]`);
-		// je Sprache zwei Tabellen: Zugfolge und Side Deck
-		await pg.waitForFunction((n) => document.querySelectorAll("#rbody table").length === 2 * n, n);
+		// je Sprache eine Tabelle (Zugfolge)
+		await pg.waitForFunction((n) => document.querySelectorAll("#rbody table").length === n, n);
 		const s = await stand();
 		assert.equal(s.h2, "Time Rule");
 		// Gleicher Titel auf Deutsch und Englisch: keine doppelte Unterzeile
@@ -268,7 +269,7 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		);
 		assert.match(s.text, ja);
 		if (nein) assert.doesNotMatch(s.text, nein);
-		assert.equal(s.tabellen, 2 * n);
+		assert.equal(s.tabellen, n);
 		assert.deepEqual(s.karten, Array(n).fill(["Poison of the Old Man", "Secret Barrel"]).flat());
 		assert.equal(s.quellen.length, 4 * n, "Quellen-Links je Sprache");
 		for (const q of s.quellen) assert.match(q, /^https:\/\//);
