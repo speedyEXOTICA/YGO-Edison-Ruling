@@ -321,7 +321,38 @@
 			</div>
 		</main>
 		<main id="rulesView">
-			<aside id="rnav"></aside>
+			<aside id="rnav">
+				<button type="button" class="rnt" aria-expanded="false"></button>
+				<div class="rns">
+					<div class="rqw">
+						<input
+							id="rq"
+							type="search"
+							aria-label="Regelthemen durchsuchen"
+							data-en-al="Search the rule topics"
+							placeholder="Thema suchen, z. B. „Damage Step“"
+							data-en-ph="Search topics, e.g. “Damage Step”"
+							data-ph-s="Thema suchen …"
+							data-en-ph-s="Search topics …"
+							autocomplete="off"
+							enterkeyhint="go"
+						/><button
+							type="button"
+							id="rqClear"
+							class="qclr"
+							title="Suche leeren"
+							data-en-t="Clear search"
+							aria-label="Suche leeren"
+							data-en-al="Clear search"
+							hidden
+						>
+							✕
+						</button>
+					</div>
+					<div class="rqn" id="rqn" role="status"></div>
+				</div>
+				<div id="rnl"></div>
+			</aside>
 			<article id="rbody"></article>
 		</main>
 		<footer>
@@ -2628,15 +2659,16 @@
 				}
 				list.addEventListener("toggle", docT, true);
 
-				// ---- Tastatur: "/" springt ins Suchfeld, Esc leert es ----
+				// ---- Tastatur: "/" springt ins Suchfeld der Ansicht (bei den Regeln ins Suchfeld des Menüs), Esc leert es ----
 				document.addEventListener("keydown", (e) => {
 					if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
 					const t = e.target;
 					if (t && t.closest && t.closest("input,textarea,select,[contenteditable]:not([contenteditable='false'])"))
 						return;
 					e.preventDefault();
-					if (curV() === "rules") $("tabs").querySelector('button[data-v="cards"]').click();
-					const f = curV() === "faq" ? $("fqq") : q;
+					if (curV() === "rules" && !$("rnav").classList.contains("open") && !$("rq").offsetWidth)
+						$("rnav").querySelector(".rnt").click();
+					const f = curV() === "faq" ? $("fqq") : curV() === "rules" ? $("rq") : q;
 					f.focus();
 					f.select();
 				});
@@ -3534,37 +3566,132 @@
 							.sort((a, b) => ti(a).localeCompare(ti(b), en ? "en" : "de", { numeric: true, sensitivity: "base" })),
 					);
 				}
+				// ---- Suchfeld im Regelmenü: Titel (Deutsch und Englisch) und Text der Themen in den angezeigten Sprachen ----
+				// Umlaute: "ue", "oe", "ae" gelten wie ü, ö, ä (beide Seiten gleich gefaltet); alle Wörter müssen vorkommen
+				const rq = $("rq");
+				const rFold = (s) => norm(s).replace(/([aou])e/g, "$1");
+				const rTxt = (h) => (h ? new DOMParser().parseFromString(h, "text/html").body.textContent : "");
+				function rHay(t) {
+					if (!t._rs || t._rs.hd !== t.hd)
+						t._rs = { hd: t.hd, ti: rFold((t.td || "") + " " + t.t), de: rFold(rTxt(t.hd)), en: rFold(rTxt(t.h)) };
+					return t._rs;
+				}
+				const rWords = () => rFold(rq.value).split(" ").filter(Boolean);
+				// Trefferliste: zuerst Themen mit dem Begriff im Titel (Menü-Reihenfolge), dann nach Treffern im Text
+				function rFind(en) {
+					const w = rWords(),
+						L = ED.g;
+					if (!w.length) return null;
+					const out = [];
+					rSort(en).forEach((t, i) => {
+						const s = rHay(t),
+							tx = (L === "en" ? "" : s.de) + " " + (L === "de" && t.hd ? "" : s.en);
+						if (w.every((x) => s.ti.includes(x))) out.push({ t, i, ti: 1, n: 0 });
+						else if (w.every((x) => s.ti.includes(x) || tx.includes(x))) {
+							// Treffer: wie oft die Wörter zusammen vorkommen, sonst wie oft das seltenste Wort im Text steht
+							const c = (x) => tx.split(x).length - 1;
+							out.push({ t, i, ti: 0, n: c(w.join(" ")) || Math.min(...w.filter((x) => tx.includes(x)).map(c)) });
+						}
+					});
+					return out.sort((a, b) => b.ti - a.ti || b.n - a.n || a.i - b.i);
+				}
 				function ruleNav() {
 					const nav = $("rnav");
 					const en = EN(),
-						bo = ED.g === "both";
-					let h =
-						'<button type="button" class="rnt" aria-expanded="' +
-						nav.classList.contains("open") +
-						'"></button><a href="#rules" data-r="">' +
-						(en ? "Overview" : "Übersicht" + (bo ? "<small>Overview</small>" : "")) +
-						"</a>";
-					rSort(en).forEach((t) => {
+						bo = ED.g === "both",
+						hits = rFind(en),
+						wq = hits ? [rq.value] : [],
+						mk = (s) => (wq.length ? hl(s, wq) : esc(s));
+					let h = hits
+						? ""
+						: '<a href="#rules" data-r="">' +
+							(en ? "Overview" : "Übersicht" + (bo ? "<small>Overview</small>" : "")) +
+							"</a>";
+					(hits || rSort(en).map((t) => ({ t }))).forEach(({ t, ti: inTi, n }) => {
 						const ti = en ? t.t : t.td || t.t,
-							sub = bo && t.td && t.td !== t.t ? esc(t.t) : "",
-							old = t.old ? T("älterer Eintrag", "older entry") : "";
+							sub = bo && t.td && t.td !== t.t ? mk(t.t) : "",
+							old = t.old ? T("älterer Eintrag", "older entry") : "",
+							fx = hits && !inTi ? n + T(" Treffer im Text", n === 1 ? " hit in the text" : " hits in the text") : "",
+							sm = [sub, old, fx].filter(Boolean).join(" · ");
 						h +=
 							'<a href="#rules/' +
 							t.id +
 							'" data-r="' +
 							t.id +
 							'">' +
-							esc(ti) +
-							(sub || old ? "<small>" + sub + (sub && old ? " · " : "") + old + "</small>" : "") +
+							mk(ti) +
+							(sm ? "<small>" + sm + "</small>" : "") +
 							"</a>";
 					});
-					nav.innerHTML = h;
+					$("rnl").innerHTML = h;
+					$("rqClear").hidden = !rq.value;
+					$("rqn").textContent = !hits
+						? ""
+						: !faqOk
+							? T("Regeln werden geladen …", "Loading rules …")
+							: hits.length
+								? hits.length +
+									(hits.length === 1 ? T(" Thema", " topic") : T(" Themen", " topics")) +
+									T(" gefunden", " found")
+								: T("Kein Thema gefunden", "No topic found");
 					nav
-						.querySelectorAll("a")
+						.querySelectorAll("#rnl a")
 						.forEach((a) =>
 							a.classList.toggle("on", a.dataset.r === curRule && document.body.classList.contains("rules")),
 						);
 				}
+				// Suchbegriff im geöffneten Thema markieren (nur Text, nicht in Attributen)
+				function rMark() {
+					const ws = rq.value
+							.toLowerCase()
+							.split(/[^\p{L}\p{N}]+/u)
+							.filter((x) => x.length >= 2),
+						w = [...new Set(ws)].sort((a, b) => b.length - a.length).map(hlP);
+					if (!w.length) return null;
+					// mehrere Wörter: steht die ganze Wendung („Damage Step“) im Text, nur sie markieren, sonst jedes Wort
+					if (ws.length > 1) {
+						const ph = ws.map(hlP).join("[^\\p{L}\\p{N}]+");
+						if (new RegExp(ph, "iu").test($("rbody").textContent)) w.splice(0, w.length, ph);
+					}
+					const re = new RegExp("(" + w.join("|") + ")", "iu"),
+						tw = document.createTreeWalker($("rbody"), NodeFilter.SHOW_TEXT),
+						ns = [];
+					while (tw.nextNode()) if (re.test(tw.currentNode.data)) ns.push(tw.currentNode);
+					ns.forEach((n) => {
+						const f = document.createDocumentFragment();
+						n.data.split(re).forEach((p, i) => {
+							if (!p) return;
+							if (i % 2) {
+								const m = document.createElement("mark");
+								m.textContent = p;
+								f.appendChild(m);
+							} else f.appendChild(document.createTextNode(p));
+						});
+						n.replaceWith(f);
+					});
+					return $("rbody").querySelector(".rcols mark");
+				}
+				rq.addEventListener("input", () => {
+					ruleNav();
+					if (document.body.classList.contains("rules") && rShown !== null) showRule(curRule, "keep");
+				});
+				rq.addEventListener("keydown", (e) => {
+					if (e.key === "Enter") {
+						const a = $("rnl").querySelector("a");
+						e.preventDefault();
+						if (a && rq.value.trim()) a.click();
+					} else if (e.key === "Escape" && rq.value) {
+						e.preventDefault();
+						e.stopPropagation();
+						rq.value = "";
+						rq.dispatchEvent(new Event("input"));
+					}
+				});
+				$("rqClear").addEventListener("click", () => {
+					rq.value = "";
+					rq.dispatchEvent(new Event("input"));
+					rq.focus();
+				});
 
 				// Regeltext fuer sich parsen: ueberzaehlige </div> (englische Battle Phase hat vier) schliessen sonst die
 				// Spalte, und der Rest des Textes rutscht unter beide Spalten
@@ -3678,7 +3805,11 @@
 					if (location.hash !== want) history.replaceState(null, "", want);
 					const rb = document.querySelector("#rnav .rnt");
 					if (rb) rb.textContent = rntLabel();
-					if (how === "keep") {
+					// Suchbegriff aus dem Regelmenü markieren; steht er nur im Text, zur ersten Stelle springen
+					const m1 = t ? rMark() : null;
+					if (m1 && how === "jump" && !rWords().every((x) => rHay(t).ti.includes(x))) {
+						m1.scrollIntoView({ block: "center" });
+					} else if (how === "keep") {
 					} else if (
 						how === "jump" &&
 						matchMedia("(max-width:900px)").matches &&

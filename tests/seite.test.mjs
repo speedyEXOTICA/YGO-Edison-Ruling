@@ -1045,3 +1045,60 @@ test("Englische Kartenlinks in FAQ und Regeln wie im Deutschen, Regeltext bleibt
 	assert.ok(await pg.$('#rbody .rcol[lang=en] a.rc[data-n="Enemy Controller"]'));
 	assert.deepEqual(fehler, []);
 });
+
+test("Suchfeld im Regelmenü: Titel und Text, Markierung, Enter, Esc, Taste /, Handy", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	await pg.goto(BASE + "#rules");
+	await bereit(pg);
+	const menue = () => pg.$$eval("#rnl a", (a) => a.map((x) => x.dataset.r));
+	const alle = (await menue()).length;
+	// Titel zuerst (Deutsch oder Englisch), dann Themen mit dem Begriff im Text; "Übersicht" fällt beim Suchen weg
+	await pg.fill("#rq", "Damage Step");
+	assert.equal((await menue())[0], "the-7-timing-damage-step");
+	assert.ok((await menue()).includes("battle-phase") && !(await menue()).includes(""));
+	assert.match(await pg.textContent("#rqn"), /^\d+ Themen gefunden$/);
+	assert.match(await pg.textContent('#rnav a[data-r="battle-phase"] small'), /\d+ Treffer im Text/);
+	// Treffer nur im Text: die Wendung wird markiert und angesprungen
+	await pg.click('#rnav a[data-r="battle-phase"]');
+	assert.equal(await pg.evaluate(() => location.hash), "#rules/battle-phase");
+	assert.ok((await pg.$$eval("#rbody mark", (m) => m.map((x) => x.textContent))).every((x) => /damage.step/i.test(x)));
+	// ue = ü, englischer Titel im deutschen Menü; Enter öffnet den ersten Treffer
+	await pg.fill("#rq", "Beschwoerungen");
+	assert.equal((await menue())[0], "summon-negate");
+	await pg.fill("#rq", "Priority");
+	await pg.press("#rq", "Enter");
+	assert.match(await pg.evaluate(() => location.hash), /^#rules\/(ignition-effect-priority|priority)$/);
+	await pg.fill("#rq", "xyzzy");
+	assert.equal(await pg.textContent("#rqn"), "Kein Thema gefunden");
+	await pg.press("#rq", "Escape");
+	assert.equal(await pg.inputValue("#rq"), "");
+	assert.equal((await menue()).length, alle);
+	assert.equal(await pg.textContent("#rqn"), "");
+	// Das Feld bleibt beim Blättern in der Themenliste sichtbar
+	await pg.setViewportSize({ width: 1280, height: 500 });
+	await pg.$eval("#rnav", (n) => (n.scrollTop = n.scrollHeight));
+	const [f, nv] = await pg.evaluate(() => [
+		document.getElementById("rq").getBoundingClientRect().top,
+		document.getElementById("rnav").getBoundingClientRect().top,
+	]);
+	assert.ok(f >= nv && f < nv + 20, `Suchfeld oben ${f}, Menü oben ${nv}`);
+	// Taste / springt bei den Regeln ins Suchfeld des Menüs
+	await pg.click("#rbody h2");
+	await pg.keyboard.press("/");
+	assert.equal(await pg.evaluate(() => document.activeElement.id), "rq");
+	// Handy, Englisch: Feld nur im geöffneten Menü, / öffnet es; ✕ leert
+	await pg.click('#glang button[data-g="en"]');
+	await pg.setViewportSize({ width: 390, height: 800 });
+	await pg.click("#rbody h2");
+	assert.equal(await pg.isVisible("#rq"), false);
+	await pg.keyboard.press("/");
+	assert.equal(await pg.getAttribute("#rnav .rnt", "aria-expanded"), "true");
+	assert.equal(await pg.evaluate(() => document.activeElement.id), "rq");
+	await pg.keyboard.type("chain");
+	assert.equal((await menue())[0], "simultaneous-effects-go-on-chain");
+	assert.match(await pg.textContent("#rqn"), /^\d+ topics found$/);
+	await pg.click("#rqClear");
+	assert.equal(await pg.inputValue("#rq"), "");
+	assert.equal((await menue()).length, alle);
+	assert.deepEqual(fehler, []);
+});
