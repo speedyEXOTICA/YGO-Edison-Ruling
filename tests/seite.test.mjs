@@ -9,7 +9,7 @@
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
-import { readFile, access } from "node:fs/promises";
+import { readFile, access, readdir } from "node:fs/promises";
 import { join, normalize, extname, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
@@ -221,41 +221,56 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	assert.deepEqual(fehler, []);
 });
 
-test("Quellenverweise [REF], Quell-Links, Anführungszeichen, PSCT-Leerzeichen, Direktlink Allgemeine FAQ", async (t) => {
+test("Quellenverweise [REF], Quell-Links, Anführungszeichen, Leerzeichen, Direktlink Allgemeine FAQ", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 1280 });
 	await pg.goto(BASE + "#General%20FAQ%20(no%20specific%20card)");
 	await bereit(pg);
 	// Die Gruppe "Allgemeine FAQ" entsteht erst mit der FAQ, der Direktlink klappt sie trotzdem auf
 	await pg.waitForSelector("#list details[open] .sec.faq");
-	// Jedes [REF] aus edisonformat.com ist ein Link (auch http- und /home/-Ziele der Quelle)
-	const nackt = await pg.evaluate(() =>
-		window.EDCARDS.filter((e) => /\[REF\]/.test(e.page.r || "") || /\[REF\]/.test(e.page.rDe || "")).map((e) => e.name),
-	);
-	assert.deepEqual(nackt, [], "[REF] ohne Link");
-	// Quelle der Karte = ihre Buchstabenseite auf edisonformat.com
+	// Jeder Quellenverweis aus edisonformat.com ([REF], [REF1, REF2], HERE/HIER) ist ein Link (auch http- und /home/-Ziele
+	// der Quelle); "[REF needed …]" steht so in der Quelle
+	const nackt = await pg.evaluate(() => {
+		const ohne = (s) => String(s || "").replace(/<a\b[^>]*>[\s\S]*?<\/a>/g, "");
+		const re = /\bREF\d*(?=[\],])|\bHERE\b|\bHIER\b/;
+		return window.EDCARDS.filter((e) => e.page && (re.test(ohne(e.page.r)) || re.test(ohne(e.page.rDe)))).map(
+			(e) => e.name,
+		);
+	});
+	assert.deepEqual(nackt, [], "Quellenverweis ohne Link");
 	const karte = async (n) => {
 		await pg.fill("#q", n);
-		await pg.waitForFunction(
-			(n) =>
-				document.querySelectorAll("#list details").length === 1 &&
-				document.querySelector("#list summary .en").textContent === n,
-			n,
-		);
+		await pg.waitForFunction((n) => document.querySelector("#list summary .en")?.textContent === n, n);
 		await pg.click("#list details summary");
+		await pg.waitForSelector("#list details[open] .sec.com");
 	};
+	// Quelle der Karte = ihre Ruling-Seite(n) auf edisonformat.com, bei Errata auch deren Seite
+	const R = "https://www.edisonformat.com/rulings/";
+	for (const [n, ziel] of [
+		["Tragoedia", [R + "individual-card-rulings-s-t"]],
+		["Muko", [R + "individual-rulings-l-o"]], // steht dort unter dem alten Namen "Null and Void"
+		["Darklord Nurse Reficule", [R + "individual-rulings-d-e", R + "individual-rulings-l-o"]],
+		["Des Dendle", [R + "individual-rulings-d-e"]], // nur Kartentext
+		["Sangan", [R + "individual-card-rulings-s-t", R + "relevant-errata"]],
+		["Ancient Fairy Dragon", [R + "individual-rulings-a-c", "https://www.edisonformat.com/functional-errata.html"]],
+	]) {
+		await karte(n);
+		assert.deepEqual(await pg.$$eval("#list details[open] .sec.com > .src a", (l) => l.map((a) => a.href)), ziel, n);
+		await pg.click("#list details[open] summary");
+	}
 	await karte("Tragoedia");
-	assert.equal(
-		await pg.getAttribute("#list details[open] .sec.com .src a", "href"),
-		"https://www.edisonformat.com/rulings/individual-card-rulings-s-t",
-	);
 	assert.ok(
 		(await pg.$$("#list details[open] .sec.com .bx a[href*='duelistgroundz.com']")).length > 0,
 		"REF-Link fehlt",
 	);
-	// PSCT: keine mehrfachen Leerzeichen mitten in der Zeile
-	await karte("Blackwing - Shura the Blue Flame");
-	const ps = await pg.textContent("#list details[open] .sec.net pre.ps");
-	assert.doesNotMatch(ps, /\S {2,}\S/);
+	// PSCT und .net-Rulings: keine mehrfachen Leerzeichen mitten in der Zeile (beide mit white-space: pre-wrap)
+	for (const n of ["Blackwing - Shura the Blue Flame", "Evil HERO Dark Gaia"]) {
+		await pg.click("#list details[open] summary");
+		await karte(n);
+		const txt = await pg.$$eval("#list details[open] .sec.net :is(pre.ps, .nr)", (l) =>
+			l.map((e) => e.textContent).join("\n"),
+		);
+		assert.doesNotMatch(txt, /\S {2,}\S/, n);
+	}
 	// Englisch: schließendes Anführungszeichen ”
 	await pg.click('#glang button[data-g="en"]');
 	await pg.click('#tabs button[data-v="rules"]');
@@ -269,9 +284,54 @@ test("Quellenverweise [REF], Quell-Links, Anführungszeichen, PSCT-Leerzeichen, 
 	assert.deepEqual(fehler, []);
 });
 
+test("Direktlink, solange die FAQ noch lädt: mit Ruling-Text-Suche und nach einem neuen Kartenlink", async (t) => {
+	// FAQ kommt verzögert: die Gruppe "Allgemeine FAQ" gibt es erst danach
+	const langsam = async (pg) =>
+		pg.route("**/data/js/faq-en.js", async (r) => {
+			await new Promise((ok) => setTimeout(ok, 1500));
+			await r.continue();
+		});
+	// 1. Haken "Auch im Ruling-Text suchen" vor dem Laden: die Gruppe klappt trotzdem auf
+	{
+		const { pg, fehler } = await seite(t, { breite: 1280 });
+		await langsam(pg);
+		await pg.goto(BASE + "#General%20FAQ%20(no%20specific%20card)", { waitUntil: "commit" });
+		await pg.waitForFunction(() => window.edStarted);
+		assert.equal(await pg.evaluate(() => window.edFaqOk), undefined, "FAQ war schon da");
+		await pg.evaluate(() => {
+			const f = document.getElementById("full");
+			f.checked = true;
+			f.dispatchEvent(new Event("change"));
+		});
+		await bereit(pg);
+		await pg.waitForSelector("#list details[open] .sec.faq");
+		assert.deepEqual(fehler, []);
+	}
+	// 2. vor dem Laden zu einer Karte gesprungen und sie zugeklappt: bleibt nach dem Laden zu
+	{
+		const { pg, fehler } = await seite(t, { breite: 1280 });
+		await langsam(pg);
+		await pg.goto(BASE + "#General%20FAQ%20(no%20specific%20card)", { waitUntil: "commit" });
+		await pg.waitForFunction(() => window.edStarted);
+		await pg.evaluate(() => (location.hash = "Sangan"));
+		await pg.waitForSelector("#list details[open]");
+		await pg.click("#list details[open] summary");
+		await bereit(pg);
+		await pg.waitForTimeout(300);
+		assert.equal(await pg.$$eval("#list details[open]", (l) => l.length), 0, "Karte ging wieder auf");
+		assert.deepEqual(fehler, []);
+	}
+});
+
 test("Ohne Internet: Regelbuch nach dem ersten Öffnen offline, sonst ein Hinweis statt der Startseite", async (t) => {
 	const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, acceptDownloads: true });
 	t.after(() => ctx.close());
+	// Skriptfehler aller Tabs (einziger Test mit Service Worker); fehlgeschlagene Ladevorgänge ohne Internet sind erwartet
+	const fehler = [];
+	ctx.on("weberror", (e) => fehler.push(e.error().message));
+	ctx.on("console", (m) => {
+		if (m.type() === "error" && !/Failed to load resource|net::ERR_/.test(m.text())) fehler.push(m.text());
+	});
 	const pg = await ctx.newPage();
 	await pg.goto(BASE);
 	await bereit(pg);
@@ -308,11 +368,15 @@ test("Ohne Internet: Regelbuch nach dem ersten Öffnen offline, sonst ein Hinwei
 		await pdf("RULEBOOK7-0_DE.pdf"),
 		/^Seite: Nur mit Internet verfügbar .*\/data\/pdf\/RULEBOOK7-0_DE\.pdf$/,
 	);
-	const p2 = await ctx.newPage();
-	// eine falsche Adresse führt ohne Internet weiter zur Startseite
-	await p2.goto(BASE + "gibt/es/nicht");
-	await p2.waitForSelector("#tabs");
-	assert.equal(new URL(p2.url()).pathname, "/");
+	// eine falsche Adresse führt ohne Internet weiter zur Startseite, auch ein Tippfehler in data/pdf
+	for (const falsch of ["gibt/es/nicht", "data/pdf/RULEBOOK7-9_DE.pdf"]) {
+		const p2 = await ctx.newPage();
+		await p2.goto(BASE + falsch);
+		await p2.waitForSelector("#tabs");
+		assert.equal(new URL(p2.url()).pathname, "/", falsch);
+		await p2.close();
+	}
+	assert.deepEqual(fehler, []);
 });
 
 test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tabellen am Handy", async (t) => {
@@ -449,6 +513,18 @@ test("Jeder Link auf eine eigene PDF (data/pdf/) zeigt auf eine vorhandene Datei
 		const datei = g.split(": ")[1];
 		await assert.doesNotReject(access(join(ROOT, datei)), "fehlt: " + g);
 	}
+	// sw.js: jede PDF aus data/pdf steht in genau einer Liste (FILES = immer offline, REGELBUECHER = nach dem ersten Öffnen)
+	const sw = await readFile(join(ROOT, "sw.js"), "utf8");
+	const liste = (n) =>
+		[...(sw.match(new RegExp("const " + n + " = \\[([^\\]]*)\\]")) || ["", ""])[1].matchAll(/"([^"]+)"/g)].map(
+			(m) => m[1],
+		);
+	const pdfs = [...liste("FILES"), ...liste("REGELBUECHER")].filter((f) => f.endsWith(".pdf")).sort();
+	const ordner = (await readdir(join(ROOT, "data/pdf")))
+		.filter((f) => f.endsWith(".pdf"))
+		.map((f) => "data/pdf/" + f)
+		.sort();
+	assert.deepEqual(pdfs, ordner, "sw.js: FILES + REGELBUECHER passen nicht zu data/pdf");
 });
 
 test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) => {
