@@ -9,8 +9,10 @@
 #   - nach jedem Lauf von "Rulings prüfen" (Commit der Wochenprüfung in data/update/),
 #   - von Hand über "Run workflow".
 # Jeder Lauf nimmt den neuesten Stand des Hauptzweigs, prüft ihn (tools/daten.py) und prüft, dass VERSION in sw.js zum
-# Inhalt passt (tools/seite_aktualisieren.py --pruefen). Passt VERSION noch nicht, setzt "Seite aktualisieren" sie gerade:
-# Dann wartet dieser Lauf, und veröffentlicht wird gleich danach.
+# Inhalt passt (tools/seite_aktualisieren.py --pruefen). Passt VERSION noch nicht und "Seite aktualisieren" läuft gerade
+# (oder der Hauptzweig ist schon weiter), wartet dieser Lauf grün, und veröffentlicht wird gleich danach. Läuft "Seite
+# aktualisieren" nicht (z. B. weil ihr letzter Lauf rot war), wird dieser Lauf rot, damit eine alte Fassung nicht
+# unbemerkt online bleibt. Fehlt eine Datei aus der Liste FILES in sw.js, wird er ebenfalls rot.
 # Voraussetzung: Settings → Pages → Source "GitHub Actions". Steht dort noch "Deploy from a branch", prüft der Lauf nur
 # und veröffentlicht nichts (GitHub stellt den Hauptzweig dann wie früher ungeprüft selbst online).
 name: Seite veröffentlichen
@@ -30,15 +32,21 @@ permissions:
 
 # Immer nur eine Veröffentlichung gleichzeitig; ein wartender Lauf wird durch einen neueren ersetzt (beide nehmen ohnehin
 # den neuesten Stand). Eine laufende Veröffentlichung wird nie abgebrochen.
+# Läufe, die gleich übersprungen werden (Bedingung wie beim Job unten, bitte beide gleich halten), kommen in eine eigene
+# Gruppe: Sonst würde ein Lauf, der nichts tut, einen wartenden Lauf ersetzen, der veröffentlicht hätte.
 concurrency:
-  group: pages
+  group: >-
+    ${{ (github.event_name != 'workflow_run' ||
+    github.event.workflow_run.conclusion == 'success' ||
+    github.event.workflow_run.path == '.github/workflows/rulings-pruefung.yml')
+    && 'pages' || format('pages-uebersprungen-{0}', github.run_id) }}
   cancel-in-progress: false
 
 jobs:
   pruefen:
     name: Prüfen und packen
     # Nach einem roten "Seite aktualisieren" nicht noch einmal rot werden (der Fehler steht dort schon). Die Wochenprüfung
-    # speichert auch bei einem Fehler ihr Protokoll, deshalb danach immer.
+    # speichert auch bei einem Fehler ihr Protokoll, deshalb danach immer. Dieselbe Bedingung steht oben bei concurrency.
     if: >-
       github.event_name != 'workflow_run' ||
       github.event.workflow_run.conclusion == 'success' ||
@@ -46,6 +54,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
+      actions: read
       contents: read
       pages: read
     outputs:
@@ -68,15 +77,38 @@ jobs:
             echo "::error::Seite NICHT veröffentlicht: Die Datendateien sind fehlerhaft (Datei und Zeile siehe oben). Online bleibt die letzte geprüfte Fassung."
             exit 1
           fi
-          if ! python3 -I -B tools/seite_aktualisieren.py --pruefen; then
-            if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
-              echo "::error::VERSION in sw.js passt nicht zum Inhalt. Bitte zuerst Actions → Seite aktualisieren → Run workflow, danach wird von selbst veröffentlicht."
+          # Exit 2: VERSION passt nicht zum Inhalt. Exit 1: Fehler (z. B. eine Datei aus FILES in sw.js fehlt).
+          ERG=0
+          python3 -I -B tools/seite_aktualisieren.py --pruefen || ERG=$?
+          case "$ERG" in
+            0) ;;
+            2)
+              if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+                echo "::error::VERSION in sw.js passt nicht zum Inhalt. Bitte zuerst Actions → Seite aktualisieren → Run workflow, danach wird von selbst veröffentlicht."
+                exit 1
+              fi
+              # Grün warten nur, wenn VERSION gleich gesetzt wird: Ein Lauf von "Seite aktualisieren" läuft oder wartet
+              # noch, oder der Hauptzweig ist inzwischen weiter (dann prüft ein neuerer Lauf dieser Action den neuen Stand).
+              OFFEN="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/seite-aktualisieren.yml/runs?branch=main&per_page=20" \
+                --jq '[.workflow_runs[] | select(.status != "completed")] | length' 2>/dev/null || echo unbekannt)"
+              MAIN="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha 2>/dev/null || echo unbekannt)"
+              echo "Offene Läufe von Seite aktualisieren: $OFFEN, Hauptzweig jetzt: $MAIN"
+              if [ "$OFFEN" = unbekannt ] || [ "$MAIN" = unbekannt ]; then
+                echo "::warning::Konnte nicht nachsehen, ob Seite aktualisieren gerade läuft. Wird die Seite nicht bald veröffentlicht: Actions → Seite aktualisieren → Run workflow."
+              fi
+              if [ "$OFFEN" != 0 ] || [ "$MAIN" != "$(git rev-parse HEAD)" ]; then
+                echo "::notice::Noch nicht veröffentlicht: Seite aktualisieren setzt gerade VERSION in sw.js. Danach startet diese Action von selbst noch einmal und veröffentlicht."
+                echo "bereit=nein" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+              echo "::error::Seite NICHT veröffentlicht: VERSION in sw.js passt nicht zum Inhalt, und Seite aktualisieren läuft gerade nicht (ihr letzter Lauf war vermutlich rot). Bitte Actions → Seite aktualisieren → Run workflow, danach wird von selbst veröffentlicht. Online bleibt die letzte geprüfte Fassung."
               exit 1
-            fi
-            echo "::notice::Noch nicht veröffentlicht: Seite aktualisieren setzt gerade VERSION in sw.js. Danach startet diese Action von selbst noch einmal und veröffentlicht."
-            echo "bereit=nein" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
+              ;;
+            *)
+              echo "::error::Seite NICHT veröffentlicht: sw.js oder eine Datei aus ihrer Liste FILES ist fehlerhaft oder fehlt (siehe oben). Online bleibt die letzte geprüfte Fassung."
+              exit 1
+              ;;
+          esac
           QUELLE="$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type 2>/dev/null || echo unbekannt)"
           if [ "$QUELLE" = legacy ]; then
             echo "::warning::Settings → Pages → Source steht noch auf \"Deploy from a branch\": GitHub veröffentlicht den Hauptzweig selbst, ohne diese Prüfung. Bitte auf \"GitHub Actions\" umstellen."
