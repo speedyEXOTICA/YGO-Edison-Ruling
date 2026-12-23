@@ -221,6 +221,72 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	assert.deepEqual(fehler, []);
 });
 
+test("Quellenverweise [REF], Quell-Links, Anführungszeichen, PSCT-Leerzeichen, Direktlink Allgemeine FAQ", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	await pg.goto(BASE + "#General%20FAQ%20(no%20specific%20card)");
+	await bereit(pg);
+	// Die Gruppe "Allgemeine FAQ" entsteht erst mit der FAQ, der Direktlink klappt sie trotzdem auf
+	await pg.waitForSelector("#list details[open] .sec.faq");
+	// Jedes [REF] aus edisonformat.com ist ein Link (auch http- und /home/-Ziele der Quelle)
+	const nackt = await pg.evaluate(() =>
+		window.EDCARDS.filter((e) => /\[REF\]/.test(e.page.r || "") || /\[REF\]/.test(e.page.rDe || "")).map((e) => e.name),
+	);
+	assert.deepEqual(nackt, [], "[REF] ohne Link");
+	// Quelle der Karte = ihre Buchstabenseite auf edisonformat.com
+	const karte = async (n) => {
+		await pg.fill("#q", n);
+		await pg.waitForFunction(
+			(n) =>
+				document.querySelectorAll("#list details").length === 1 &&
+				document.querySelector("#list summary .en").textContent === n,
+			n,
+		);
+		await pg.click("#list details summary");
+	};
+	await karte("Tragoedia");
+	assert.equal(
+		await pg.getAttribute("#list details[open] .sec.com .src a", "href"),
+		"https://www.edisonformat.com/rulings/individual-card-rulings-s-t",
+	);
+	assert.ok(
+		(await pg.$$("#list details[open] .sec.com .bx a[href*='duelistgroundz.com']")).length > 0,
+		"REF-Link fehlt",
+	);
+	// PSCT: keine mehrfachen Leerzeichen mitten in der Zeile
+	await karte("Blackwing - Shura the Blue Flame");
+	const ps = await pg.textContent("#list details[open] .sec.net pre.ps");
+	assert.doesNotMatch(ps, /\S {2,}\S/);
+	// Englisch: schließendes Anführungszeichen ”
+	await pg.click('#glang button[data-g="en"]');
+	await pg.click('#tabs button[data-v="rules"]');
+	await pg.click('#rnav a[data-r="gemini-monsters"]');
+	assert.match(await pg.textContent("#rbody .rmeta .rt"), /^FAQs on “Gemini” \(\d+\)$/);
+	// Regelthemen aus edisonrulings.org: "Source" führt auf das Rule Compendium, nicht auf eine Rohdatei
+	for (const id of ["atk-def-modifiers", "retaining-information", "summon-negate", "does-this-card-target"]) {
+		await pg.click(`#rnav a[data-r="${id}"]`);
+		assert.equal(await pg.getAttribute("#rbody .rmeta > a", "href"), "https://edisonrulings.org/rules/compendium", id);
+	}
+	assert.deepEqual(fehler, []);
+});
+
+test("Ohne Internet: Regelbuch-PDF zeigt einen Hinweis statt der Startseite", async (t) => {
+	const ctx = await browser.newContext({ viewport: { width: 390, height: 800 } });
+	t.after(() => ctx.close());
+	const pg = await ctx.newPage();
+	await pg.goto(BASE);
+	await bereit(pg);
+	await pg.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 30000 });
+	await ctx.setOffline(true);
+	const p2 = await ctx.newPage();
+	await p2.goto(BASE + "data/pdf/RULEBOOK7-0_DE.pdf");
+	assert.match(await p2.textContent("h1"), /Nur mit Internet/);
+	assert.equal(new URL(p2.url()).pathname, "/data/pdf/RULEBOOK7-0_DE.pdf");
+	// eine falsche Adresse führt ohne Internet weiter zur Startseite
+	await p2.goto(BASE + "gibt/es/nicht");
+	await p2.waitForSelector("#tabs");
+	assert.equal(new URL(p2.url()).pathname, "/");
+});
+
 test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tabellen am Handy", async (t) => {
 	const { pg, fehler } = await seite(t);
 	await pg.goto(BASE + "#rules/time-rules");
