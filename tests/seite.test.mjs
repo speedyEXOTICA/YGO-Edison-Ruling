@@ -993,3 +993,55 @@ test("Kartenlink und „Meinten Sie“ trotz Kartenfilter oder Deckliste, Filter
 	assert.equal(await pg.textContent("#list .dym button"), "Urteilsdrache");
 	assert.deepEqual(fehler, []);
 });
+
+test("Englische Kartenlinks in FAQ und Regeln wie im Deutschen, Regeltext bleibt in seiner Spalte", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	const links = (sel) => pg.$$eval(sel, (as) => as.map((a) => a.dataset.n + "=" + a.textContent));
+	// FAQ-Reiter, nur Englisch: Namen ohne Anführungszeichen, Mehrzahl, Bindestrich, Kürzel
+	await pg.goto(BASE + "#faq?i=i4f");
+	await bereit(pg);
+	await pg.click('#glang button[data-g="en"]');
+	await pg.waitForSelector("#flist .fitem .fsc a.x");
+	const f = await links("#flist .fitem .fsc a.x");
+	assert.ok(f.includes("Dupe Frog=Dupe Frogs"), f.join(", "));
+	await pg.goto(BASE + "#faq?i=i4rm");
+	await pg.waitForSelector("#flist .fitem .fsc a.x");
+	assert.ok((await links("#flist .fsc a.x")).includes("Jinzo - Returner=Jinzo Returner"));
+	await pg.goto(BASE + "#faq?i=i2r0");
+	await pg.waitForSelector("#flist .fitem .fsc a.x");
+	const k = await links("#flist .fsc a.x");
+	assert.ok(k.includes("Torrential Tribute=TT") && k.includes("Bottomless Trap Hole=BTH"), k.join(", "));
+	// Klick auf einen englischen Link öffnet die Karte
+	await pg.click("#flist .fsc a.x");
+	await pg.waitForSelector("#list details[open]");
+	// DE+EN: beide Spalten verlinkt; Wörter wie "Contact" oder die Zahl 7 werden keine Links
+	await pg.click('#glang button[data-g="both"]');
+	await pg.goto(BASE + "#faq?i=i1");
+	await pg.waitForSelector("#flist .fitem .fsc .col[lang=en] a.x");
+	assert.deepEqual(await links("#flist .fsc .col[lang=en] a.x"), ["Sangan=Sangan", "Sangan=Sangan"]);
+	// FAQ in der aufgeklappten Karte: englische Spalte so viele Links wie die deutsche, keiner auf die Karte selbst
+	await pg.goto(BASE + "#Sangan");
+	await pg.waitForSelector("#list details[open] .sec.faq .qa");
+	const de = await links("#list details[open] .sec.faq .qa .col[lang=de] a.x");
+	const en = await links("#list details[open] .sec.faq .qa .col[lang=en] a.x");
+	assert.ok(en.length > 0 && en.length === de.length, "DE " + de.length + ", EN " + en.length);
+	assert.ok(!en.some((x) => x.startsWith("Sangan=")), "Link auf die Karte selbst");
+	// Regeln: englische Namen in "geraden" Anführungszeichen und ohne werden Kartenlinks (a.rc wie im Deutschen)
+	for (const [id, n] of [
+		["prohibition", "Machina Fortress"],
+		["simultaneous-effects-go-on-chain", "Dupe Frog"],
+		["changing-control", "Brain Control"],
+	]) {
+		await pg.goto(BASE + "#rules/" + id);
+		await pg.waitForSelector("#rbody .rcol[lang=en]");
+		assert.ok((await links("#rbody .rcol[lang=en] a.rc")).includes(n + "=" + n), id + ": " + n);
+	}
+	await pg.click("#rbody .rcol[lang=en] a.rc");
+	await pg.waitForSelector("#list details[open]");
+	// Battle Phase (EN) hat überzählige </div>: der Text bleibt trotzdem in der englischen Spalte
+	await pg.goto(BASE + "#rules/battle-phase");
+	await pg.waitForSelector("#rbody .rcol[lang=en]");
+	assert.equal(await pg.$$eval("#rbody > *", (e) => e.map((x) => x.className).join(" ")), " rmeta rcols");
+	assert.ok(await pg.$('#rbody .rcol[lang=en] a.rc[data-n="Enemy Controller"]'));
+	assert.deepEqual(fehler, []);
+});

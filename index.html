@@ -1000,22 +1000,8 @@
 						.map((s, i) => (i % 2 ? "<mark>" + esc(s) + "</mark>" : esc(s)))
 						.join("");
 				}
-				function linkify(html) {
-					// Kartennamen in Anfuehrungszeichen anklickbar machen (auch innere ‚Namen‘)
-					const one = (a, n, b) => {
-						const c = byName.get(tight(n));
-						return c ? a + '<a class="x" href="#" data-n="' + esc(c.en) + '">' + n + "</a>" + b : null;
-					};
-					const txt = (t) =>
-						t.replace(
-							/([„“"])([^„“”"<]{2,80})([“”"])/g,
-							(m, a, n, b) =>
-								one(a, n, b) ||
-								(n.includes("‚")
-									? a + n.replace(/(‚)([^‚‘<]{2,80})(‘)/g, (m2, a2, n2, b2) => one(a2, n2, b2) || m2) + b
-									: m),
-						);
-					// nur Text zwischen den Tags, nicht in Attributen (data-r="prohibition") und nicht in vorhandenen Links
+				// Nur Text zwischen den Tags bearbeiten, nicht in Attributen (data-r="prohibition") und nicht in vorhandenen Links
+				function outsideA(html, f) {
 					let inA = 0;
 					return String(html)
 						.split(/(<[^>]*>)/)
@@ -1025,9 +1011,105 @@
 								else if (/^<\/a\s*>/i.test(p)) inA = Math.max(0, inA - 1);
 								return p;
 							}
-							return inA ? p : txt(p);
+							return inA ? p : f(p);
 						})
 						.join("");
+				}
+				const QRE = /([„“"])([^„“”"<]{2,80})([“”"])/g,
+					QRE2 = /(‚)([^‚‘<]{2,80})(‘)/g;
+				// Link auf eine Karte; cls "rc" in den Regeln (eigener Klick-Handler), sonst "x"
+				const cLink = (c, txt, cls) =>
+					'<a class="' + (cls || "x") + '" href="#" data-n="' + esc(c.en) + '">' + txt + "</a>";
+				function linkify(html, cls) {
+					// Kartennamen in Anfuehrungszeichen anklickbar machen (auch innere ‚Namen‘)
+					const one = (a, n, b) => {
+						const c = byName.get(tight(n));
+						return c ? a + cLink(c, n, cls) + b : null;
+					};
+					return outsideA(html, (t) =>
+						t.replace(
+							QRE,
+							(m, a, n, b) =>
+								one(a, n, b) ||
+								(n.includes("‚") ? a + n.replace(QRE2, (m2, a2, n2, b2) => one(a2, n2, b2) || m2) + b : m),
+						),
+					);
+				}
+				// Karten, die linkify in einem Text verlinkt (Namen in Anfuehrungszeichen)
+				function qCards(t) {
+					const s = new Set();
+					const add = (n) => {
+						const c = byName.get(tight(n));
+						if (c) s.add(c);
+						return c;
+					};
+					String(t || "").replace(QRE, (m, a, n) => {
+						if (!add(n) && n.includes("‚")) n.replace(QRE2, (m2, a2, n2) => add(n2));
+						return m;
+					});
+					return s;
+				}
+				// Muster fuer die Namen der Karten cs als ganzes Wort: "-" und Leerzeichen gelten gleich ("Light Imprisoning
+				// Mirror"), Mehrzahl-s zaehlt mit ("Dupe Frogs"); mit ab auch die Kuerzel (MST, DDV …); fl "i" = Gross/klein egal
+				function nameRe(cs, ab, fl) {
+					// Sonderzeichen: im Text als Zeichen oder als HTML-Entity (Harpie&#39;s, Harpie&#x27;s, Harpie’s)
+					const rx = (t) =>
+						t
+							.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+							.replace(/&#39;/g, "(?:&#39;|&#x27;|'|’)")
+							.replace(/&quot;/g, '(?:&quot;|")')
+							.replace(/&amp;/g, "(?:&amp;|&)");
+					const ps = [];
+					cs.forEach((c) => {
+						[c.en, c.nn].forEach((n) => {
+							if (n && n.length > 2)
+								ps.push([
+									esc(n)
+										.split(/[\s-]+/)
+										.map(rx)
+										.join("[\\s-]+") + (/[a-rt-z]$/i.test(n) ? "s?" : ""),
+									c,
+									n.length,
+								]);
+						});
+						if (ab) (c.ab || []).forEach((a) => ps.push([rx(esc(a)), c, a.length]));
+					});
+					ps.sort((a, b) => b[2] - a[2]);
+					ps.forEach((p) => (p[3] = new RegExp("^(?:" + p[0] + ")$", fl)));
+					return {
+						ps,
+						re: ps.length ? new RegExp("(^|[^\\w-])(" + ps.map((p) => p[0]).join("|") + ")(?![\\w-])", "g" + fl) : null,
+					};
+				}
+				// Treffer von nameRe in html verlinken (nicht in Tags und vorhandenen Links); ok(c) entscheidet je Treffer
+				function nameLink(html, o, ok, cls) {
+					if (!o.re) return html;
+					return outsideA(html, (t) =>
+						t.replace(o.re, (m, a, n) => {
+							const p = o.ps.find((x) => x[3].test(n));
+							return p && ok(p[1]) ? a + cLink(p[1], n, cls) : m;
+						}),
+					);
+				}
+				// Englischer Regeltext: Kartennamen stehen dort in "geraden" Anfuehrungszeichen (im HTML &quot;) oder gar
+				// nicht. Darum: Namen in Anfuehrungszeichen verlinken wie im Deutschen, dann jede Karte, die der deutsche Text
+				// (de) verlinkt, im Englischen aber noch fehlt, beim ersten Vorkommen.
+				function renLink(en, de) {
+					if (!en) return en;
+					const ue = (t) =>
+						t
+							.replace(/&quot;/g, '"')
+							.replace(/&#x27;|&#39;/gi, "'")
+							.replace(/&amp;/g, "&");
+					const ns = (h) =>
+						new Set([...String(h || "").matchAll(/data-n="([^"]+)"/g)].map((m) => byName.get(tight(ue(m[1])))));
+					const h = linkify(
+						outsideA(en, (t) => t.replace(/&quot;/g, '"')),
+						"rc",
+					);
+					const has = ns(h);
+					const cs = [...ns(de)].filter((c) => c && !has.has(c));
+					return cs.length ? nameLink(h, nameRe(cs, false, ""), (c) => !has.has(c) && has.add(c), "rc") : h;
 				}
 				function dotCls(t) {
 					t = t || "";
@@ -1438,14 +1520,16 @@
 						"</div>"
 					);
 				}
-				function qa(q, s, a) {
+				// it nur beim englischen Text: dort verlinkt fenLink die Kartennamen (siehe dort), ausser der Karte selbst (self)
+				function qa(q, s, a, it, self) {
+					const x = (t) => fenLink(esc(circ(t)), it, self);
 					return (
 						'<p class="fq">' +
-						esc(circ(q)) +
+						x(q) +
 						"</p>" +
-						(s ? '<p class="fs">' + esc(circ(s)) + "</p>" : "") +
+						(s ? '<p class="fs">' + x(s) + "</p>" : "") +
 						'<p class="fa">' +
-						esc(circ(a)) +
+						x(a) +
 						"</p>"
 					);
 				}
@@ -1513,7 +1597,7 @@
 							'<div class="qa"><div class="chips">' +
 							chips +
 							"</div>" +
-							fboth(qa(it.q, it.s, it.a), it.qd ? qa(it.qd, it.sd, it.ad) : "") +
+							fboth(qa(it.q, it.s, it.a, it, c), it.qd ? qa(it.qd, it.sd, it.ad) : "") +
 							"</div>";
 					});
 					return [h, ids.length];
@@ -2853,6 +2937,30 @@
 				// "CED" steht in zwei FAQ-Antworten von edisonrulings.org für Compulsory Evacuation Device, gemeint ist hier
 				// aber nur Chaos Emperor Dragon (Nutzer, 23.12.2026): dort nur über die Karte suchen, nicht im Text
 				const FWAUS = new Set(["ced"]);
+				// Die englischen FAQ-Texte setzen Kartennamen nicht in Anfuehrungszeichen, linkify findet dort also nichts.
+				// Darum dort die Karten der Frage (it.c) und die Karten, die der deutsche Text verlinkt, als ganzes Wort
+				// verlinken, dazu ihre Kuerzel (MST, DDV …). Nur diese Karten: sonst wuerden Woerter wie "Contact" oder
+				// die Zahl 7 zu Kartenlinks.
+				const FENL = new WeakMap();
+				function fenRe(it) {
+					const de = !!(it.qd || it.sd || it.ad);
+					const o0 = FENL.get(it);
+					if (o0 && o0.de === de) return o0;
+					const cs = new Set();
+					(it.c || []).forEach((n) => {
+						const c = fcard(n);
+						if (c) cs.add(c);
+					});
+					if (de) [it.qd, it.sd, it.ad].forEach((t) => qCards(t).forEach((c) => c.gf || cs.add(c)));
+					const o = nameRe(cs, true, "i");
+					o.de = de;
+					FENL.set(it, o);
+					return o;
+				}
+				// self: die gerade aufgeklappte Karte, ein Link auf sie selbst bringt nichts
+				function fenLink(h, it, self) {
+					return it ? nameLink(h, fenRe(it), (c) => c !== self) : h;
+				}
 				const fname = (n) => {
 					const c = fcard(n);
 					return !EN() && c && c.de && c.de !== c.en ? c.de + " · " + n : n;
@@ -2933,8 +3041,12 @@
 									"</span>",
 						)
 						.join("");
-					const sc = (s, a) =>
-						'<div class="sct">' + linkify(esc(circ(s))) + "</div><p>" + linkify(esc(circ(a))) + "</p>";
+					const sc = (s, a, en) =>
+						'<div class="sct">' +
+						linkify(fenLink(esc(circ(s)), en)) +
+						"</div><p>" +
+						linkify(fenLink(esc(circ(a)), en)) +
+						"</p>";
 					const tags = it.t
 						.map(
 							(tg) =>
@@ -2957,7 +3069,7 @@
 						"</div>" +
 						(chips ? '<div class="fchips">' + chips + "</div>" : "") +
 						'<div class="fsc">' +
-						fcol(it.qd ? sc(it.sd, it.ad) : "", sc(it.s, it.a)) +
+						fcol(it.qd ? sc(it.sd, it.ad) : "", sc(it.s, it.a, it)) +
 						"</div>" +
 						'<div class="rtags">' +
 						tags +
@@ -3454,10 +3566,19 @@
 						);
 				}
 
+				// Regeltext fuer sich parsen: ueberzaehlige </div> (englische Battle Phase hat vier) schliessen sonst die
+				// Spalte, und der Rest des Textes rutscht unter beide Spalten
+				const tidy = (h) => {
+					const tp = document.createElement("template");
+					tp.innerHTML = h || "";
+					return tp.innerHTML;
+				};
 				function rcols(de, en) {
 					const L = $("lang").value;
-					const pd =
-						de || '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>";
+					en = tidy(en);
+					const pd = de
+						? tidy(de)
+						: '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>";
 					if (L === "de") return '<div class="rcols one"><div class="rcol">' + circ(pd) + "</div></div>";
 					if (L === "en") return '<div class="rcols one"><div class="rcol">' + circ(en) + "</div></div>";
 					return (
@@ -3500,7 +3621,7 @@
 								"Rules in which the Edison Format differs from modern Yu-Gi-Oh!. Choose a topic from the menu.",
 							) +
 							"</div>" +
-							rcols(fixLinks(R.introd), fixLinks(R.intro)) +
+							rcols(fixLinks(R.introd), renLink(fixLinks(R.intro), fixLinks(R.introd))) +
 							'<p style="margin-top:14px;font-size:13px;color:var(--mut)">' +
 							T("Quelle:", "Source:") +
 							' <a href="https://edisonrulings.org/rules/compendium" target="_blank" rel="noopener">edisonrulings.org – Rule Compendium</a>' +
@@ -3551,7 +3672,7 @@
 							'<div class="rmeta">' +
 							meta +
 							"</div>" +
-							rcols(fixLinks(t.hd, t.id), fixLinks(t.h, t.id));
+							rcols(fixLinks(t.hd, t.id), renLink(fixLinks(t.h, t.id), fixLinks(t.hd, t.id)));
 					}
 					const want = t ? "#rules/" + id : "#rules";
 					if (location.hash !== want) history.replaceState(null, "", want);
