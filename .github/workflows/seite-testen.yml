@@ -1,5 +1,5 @@
-# Kurztest der Seite: läuft bei jedem Pull Request, nach jedem Hochladen von Seite, Daten, Werkzeugen oder Tests in den
-# Hauptzweig und von Hand über "Run workflow". Ändert nichts im Repository.
+# Kurztest der Seite: läuft bei jedem Pull Request, nach jedem Hochladen von Seite, Daten, Werkzeugen, Tests oder README
+# in den Hauptzweig und von Hand über "Run workflow". Ändert nichts im Repository.
 # 1. Datendateien in data/js prüfen (tools/daten.py: lesbar, Deutsch und Englisch passen zusammen).
 # 2. Die sichtbare Vorlage data/update/rulings-pruefung.yml muss gleich .github/workflows/rulings-pruefung.yml sein.
 # 3. Die Seite in Chrome öffnen (tests/seite.test.mjs): Liste, Suche, Karte, FAQ, Regeln, Sprachwahl, GitHub-Knöpfe, Notfall-Ladefenster.
@@ -12,6 +12,7 @@ on:
     paths:
       - index.html
       - sw.js
+      - README.md
       - data/**
       - tools/**
       - tests/**
