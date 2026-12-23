@@ -245,9 +245,9 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		}));
 	// Side Deck im Entscheidungsduell nie erlaubt (Konami 2010), auch in Beispiel 4; Ergänzungen aus der Kurzfassung
 	const nurDe =
-			/Eine Runde dauert 45.*in Swiss- und K\.-o\.-Runden\.Bei Zeitablauf: Merkt euch.*ruft einen Judge\..*sofern niemand vorher gewinnt.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen.*Konami Europe, 02\/2010 \(PDF, deutsche Übersetzung\) · englisches Original \(PDF\).*nur Zeitablauf zwischen Duellen/s,
+			/Eine Runde dauert 45.*in Swiss- und K\.-o\.-Runden\.Bei Zeitablauf: Merkt euch.*ruft einen Judge\..*sofern niemand vorher gewinnt.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen.*Konami Europe, 02\/2010 \(PDF, deutsche Übersetzung\) · englisches Original \(PDF\)Official Rulebook 7\.0/s,
 		nurEn =
-			/Rounds last 45.*in both Swiss and single-elimination rounds\.When time is called: Note whose turn.*call a judge\..*unless someone wins sooner.*no matter when time was called.*play the tiebreaker Duel without Side Decking.*Sources.*time called between Duels only/s;
+			/Rounds last 45.*in both Swiss and single-elimination rounds\.When time is called: Note whose turn.*call a judge\..*unless someone wins sooner.*no matter when time was called.*play the tiebreaker Duel without Side Decking.*Sources.*Konami Europe, 02\/2010 \(PDF\)Official Rulebook 7\.0/s;
 	// Menü: Übersicht, Originaldokumente und Time Rule fest oben, danach A bis Z
 	const oben = {
 		de: ["Übersicht", "Originaldokumente (April 2010)", "Time Rule"],
@@ -276,9 +276,11 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		]);
 		assert.match(s.text, ja);
 		if (nein) assert.doesNotMatch(s.text, nein);
+		// Upper Deck (2006) ist keine Quelle mehr
+		assert.doesNotMatch(s.text, /Upper Deck/);
 		assert.equal(s.tabellen, n);
 		assert.deepEqual(s.karten, Array(n).fill(["Poison of the Old Man", "Secret Barrel"]).flat());
-		assert.equal(s.quellen.length, 4 * n + pdfs.length - n, "Quellen-Links je Sprache");
+		assert.equal(s.quellen.length, 3 * n + pdfs.length - n, "Quellen-Links je Sprache");
 		for (const q of s.quellen) assert.match(q, /^https:\/\/|^http:\/\/127\.0\.0\.1:\d+\/data\/policy\//);
 		assert.deepEqual(
 			s.quellen.filter((q) => q.includes("/data/policy/")),
