@@ -42,9 +42,9 @@ LISTE = {
     'MF': ['Mirror Force'],
     'MoF': ['Magician of Faith'],
     'MST': ['Mystical Space Typhoon'],
+    'Plague': ['Plaguespreader Zombie'],  # statt PSZ (Nutzer, 23.12.2026)
     'PMD': ['Prime Material Dragon'],
     'PoA': ['Pot of Avarice'],
-    'PSZ': ['Plaguespreader Zombie'],
     'PWWB': ['Phoenix Wing Wind Blast'],
     'RDA': ['Red Dragon Archfiend'],
     'REDMD': ['Red-Eyes Darkness Metal Dragon'],

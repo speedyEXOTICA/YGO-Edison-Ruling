@@ -61172,7 +61172,7 @@ window.EDCARDS=[
 		"page": {
 			"en": "Plaguespreader Zombie",
 			"ab": [
-				"PSZ"
+				"Plague"
 			],
 			"t": "Tuner Monster",
 			"at": "DARK",
