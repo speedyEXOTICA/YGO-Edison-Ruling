@@ -1465,7 +1465,7 @@ def woche(issue_datei=None):
         text = (f'Die wöchentliche Prüfung vom {datum} hat Änderungen in den Quellen gefunden:\n\n' + '\n'.join(zeilen) +
                 '\n\nIn jeder Datei steht pro Änderung die genaue Stelle in `data/js/`, zuerst Englisch (ALT und NEU), dann Deutsch '
                 f'(jetziger Text und `{PH}` für deine Übersetzung). Die Links zeigen genau den Stand dieser Prüfung. '
-                'Anleitung: README, Abschnitt „Wöchentliche Aktualisierung“.\n')
+                'Anleitung: README, Abschnitt „Wöchentliche Prüfung“.\n')
     else:
         text = f'Prüfung vom {datum}: keine Änderungen in den Quellen.\n'
     if hin:
