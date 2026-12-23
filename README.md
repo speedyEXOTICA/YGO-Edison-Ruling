@@ -84,7 +84,7 @@ sw.js                       Offline-Speicher der App
 CNAME                       Eigene Domain rulings.speedy-tools.info
 .nojekyll                   Leer: GitHub Pages ohne Jekyll
 .gitignore                  Systemdateien und versteckte Dateien nicht hochladen
-.gitattributes              Sprachstatistik auf GitHub ohne sw.js, CNAME, Punkt-Dateien
+.gitattributes              Sprachstatistik ohne sw.js, CNAME, Punkt-Dateien; PDFs binär
 .prettierrc.json            Einstellungen für Prettier (Code-Format)
 data/
   css/
@@ -312,7 +312,7 @@ sw.js                       Offline storage for the app
 CNAME                       Custom domain rulings.speedy-tools.info
 .nojekyll                   Empty: GitHub Pages without Jekyll
 .gitignore                  Keep system and hidden files out
-.gitattributes              GitHub language stats without sw.js, CNAME, dotfiles
+.gitattributes              Language stats without sw.js, CNAME, dotfiles; PDFs binary
 .prettierrc.json            Prettier settings (code format)
 data/
   css/
