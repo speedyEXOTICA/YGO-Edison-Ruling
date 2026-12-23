@@ -3411,8 +3411,8 @@
 					}
 					docT();
 				}
-				// Regelmenü: diese Themen fest oben direkt unter "Übersicht", danach alle anderen von A bis Z
-				const R_OBEN = ["original-documents", "time-rules"];
+				// Regelmenü: diese Themen fest oben direkt unter "Übersicht", danach alle anderen von A bis Z (auch "Time Rule")
+				const R_OBEN = ["original-documents"];
 				function rSort(en) {
 					const ti = (x) => (en ? x.t : x.td || x.t),
 						oben = R_OBEN.map((id) => R.topics.find((x) => x.id === id)).filter(Boolean);

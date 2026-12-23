@@ -381,7 +381,7 @@ test("Ohne Internet: Regelbuch nach dem ersten Öffnen offline, sonst ein Hinwei
 	assert.deepEqual(fehler, []);
 });
 
-test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tabellen am Handy", async (t) => {
+test("Regelthema Time Rule: DE, EN, DE+EN, Menü A bis Z, Quellen, Kartenlinks, Tabellen am Handy", async (t) => {
 	const { pg, fehler } = await seite(t);
 	await pg.goto(BASE + "#rules/time-rules");
 	await bereit(pg);
@@ -401,18 +401,22 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 				return r.getClientRects().length === 1;
 			}),
 			ueber: document.documentElement.scrollWidth - document.documentElement.clientWidth,
-			menue: [...document.querySelectorAll("#rnav a")].slice(0, 4).map((a) => [a.dataset.r, a.textContent]),
+			menue: [...document.querySelectorAll("#rnav a")].map((a) => [
+				a.dataset.r,
+				a.firstChild.textContent,
+				a.textContent,
+			]),
 		}));
 	// Side Deck im Entscheidungsduell nie erlaubt (Konami 2010), auch in Beispiel 4; Ergänzungen aus der Kurzfassung
 	const nurDe =
 			/Eine Runde dauert 45.*in Swiss- und K\.-o\.-Runden\.Bei Zeitablauf: Merkt euch.*ruft einen Judge\..*sofern niemand vorher gewinnt.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen.*Konami Europe, 02\/2010 \(PDF, deutsche Übersetzung\) · englisches Original \(PDF\)Official Rulebook 7\.0 \(PDF, inoffizielle deutsche Übersetzung\) · englisches Original \(PDF\)Edison Rule/s,
 		nurEn =
 			/Rounds last 45.*in both Swiss and single-elimination rounds\.When time is called: Note whose turn.*call a judge\..*unless someone wins sooner.*no matter when time was called.*play the tiebreaker Duel without Side Decking.*Sources.*Konami Europe, 02\/2010 \(PDF\)Official Rulebook 7\.0 \(PDF\)Edison Rule/s;
-	// Menü: Übersicht, Originaldokumente und Time Rule fest oben, danach A bis Z
+	// Menü: Übersicht und Originaldokumente fest oben, danach alle anderen A bis Z, auch Time Rule
 	const oben = {
-		de: ["Übersicht", "Originaldokumente (April 2010)", "Time Rule"],
-		en: ["Overview", "Original Documents (April 2010)", "Time Rule"],
-		both: ["ÜbersichtOverview", "Originaldokumente (April 2010)Original Documents (April 2010)", "Time Rule"],
+		de: ["Übersicht", "Originaldokumente (April 2010)"],
+		en: ["Overview", "Original Documents (April 2010)"],
+		both: ["ÜbersichtOverview", "Originaldokumente (April 2010)Original Documents (April 2010)"],
 	};
 	// Konami-Policy und Regelbuch 7.0 als eigene PDFs: Deutsch = Übersetzung + englisches Original, Englisch = Original
 	const PDF_DE = BASE + "data/pdf/KDE_YuGiOh_Policy1-0_DE.pdf",
@@ -431,11 +435,19 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		assert.equal(s.h2, "Time Rule");
 		// Gleicher Titel auf Deutsch und Englisch: keine doppelte Unterzeile
 		assert.equal(s.sub, "");
-		assert.deepEqual(s.menue.slice(0, 3), [
-			["", oben[g][0]],
-			["original-documents", oben[g][1]],
-			["time-rules", oben[g][2]],
-		]);
+		assert.deepEqual(
+			s.menue.slice(0, 2).map(([r, , ganz]) => [r, ganz]),
+			[
+				["", oben[g][0]],
+				["original-documents", oben[g][1]],
+			],
+		);
+		const rest = s.menue.slice(2).map(([, titel]) => titel),
+			abc = [...rest].sort((a, b) =>
+				a.localeCompare(b, g === "en" ? "en" : "de", { numeric: true, sensitivity: "base" }),
+			);
+		assert.deepEqual(rest, abc, "Regelmenü nicht von A bis Z");
+		assert.ok(rest.indexOf("Time Rule") > 0, "Time Rule nicht einsortiert");
 		assert.match(s.text, ja);
 		if (nein) assert.doesNotMatch(s.text, nein);
 		// Upper Deck (2006) ist keine Quelle mehr
