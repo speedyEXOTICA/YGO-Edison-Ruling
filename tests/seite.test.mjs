@@ -836,7 +836,10 @@ test("Vorschauseiten je Karte: gleiche Ordnernamen wie der Knopf Link teilen", a
 	assert.match(h, /<meta property="og:url" content="https:\/\/rulings\.speedy-tools\.info\/k\/judgment-dragon\/">/);
 	assert.match(h, /url=\.\.\/\.\.\/#Judgment%20Dragon"/);
 	// Weiterleitung im Browser (über den Testserver, der den Ordner nicht kennt: Seite direkt laden)
-	await pg.setContent(h.replace(/<script>.*<\/script>/, ""));
+	const s0 = h.indexOf("<script>"),
+		s1 = h.indexOf("</script>", s0);
+	assert.ok(s0 > 0 && s1 > s0, "Weiterleitungs-Skript fehlt");
+	await pg.setContent(h.slice(0, s0) + h.slice(s1 + "</script>".length));
 	assert.equal(await pg.getAttribute("a", "href"), "../../#Judgment%20Dragon");
 	assert.deepEqual(fehler, []);
 });
