@@ -154,6 +154,9 @@ data/
     icon-512.png            App-Symbol                                     / App icon
     icon-maskable-512.png   App-Symbol Android (randlos)                   / App icon Android (full bleed)
     preview.png             Vorschaubild beim Teilen (1200×630)            / Share preview image (1200×630)
+  policy/                   Konami-Turnierregeln 02/2010, verlinkt bei „Time Rule“ / Konami tournament policy 02/2010, linked from “Time Rule”
+    KDE_YuGiOh_Policy1-0_EN.pdf  Original (Englisch)                        / Original (English)
+    KDE_YuGiOh_Policy_DE.pdf     Deutsche Übersetzung                       / German translation
   update/                   Wöchentliche Prüfung (nicht für die Seite)     / Weekly check (not used by the page)
     pruefung.py             Prüfskript, läuft auf GitHub                   / Check script, runs on GitHub
     rulings-pruefung.yml    Sichtbare Kopie des Zeitplans (muss gleich bleiben) / Visible copy of the schedule (must stay identical)
@@ -185,8 +188,8 @@ tests/
 `rulings.txt`, `text.txt` und `faq.txt` gibt es nur, wenn sich etwas geändert hat. Der gespeicherte Stand der Quellen liegt nicht in diesem Ordner, sondern im eigenen Branch `rulings-stand` (bitte nicht löschen).
 `rulings.txt`, `text.txt` and `faq.txt` only exist when something changed. The saved state of the sources lives in its own branch `rulings-stand` (please do not delete it).
 
-Die Seite braucht nur `index.html`, `sw.js`, `404.html` und den Ordner `data/` mit `css/`, `js/` und `img/`, alles genau so wie oben. `sw.js` muss neben `index.html` liegen, sonst funktioniert der Offline-Speicher nicht. `data/update/`, `data/github/`, `tools/`, `tests/` und `.github/` sind für die wöchentliche Prüfung, die Meldevorlage und die Pflege (siehe **Entwicklung**).
-The page only needs `index.html`, `sw.js`, `404.html` and the `data/` folder with `css/`, `js/` and `img/`, exactly as above. `sw.js` must sit next to `index.html`, otherwise offline storage does not work. `data/update/`, `data/github/`, `tools/`, `tests/` and `.github/` are for the weekly check, the report form and maintenance (see **Development**).
+Die Seite braucht nur `index.html`, `sw.js`, `404.html` und den Ordner `data/` mit `css/`, `js/` und `img/` (dazu `policy/` für die PDFs, auf die „Time Rule“ verlinkt), alles genau so wie oben. `sw.js` muss neben `index.html` liegen, sonst funktioniert der Offline-Speicher nicht. `data/update/`, `data/github/`, `tools/`, `tests/` und `.github/` sind für die wöchentliche Prüfung, die Meldevorlage und die Pflege (siehe **Entwicklung**).
+The page only needs `index.html`, `sw.js`, `404.html` and the `data/` folder with `css/`, `js/` and `img/` (plus `policy/` for the PDFs linked from “Time Rule”), exactly as above. `sw.js` must sit next to `index.html`, otherwise offline storage does not work. `data/update/`, `data/github/`, `tools/`, `tests/` and `.github/` are for the weekly check, the report form and maintenance (see **Development**).
 
 ### Wöchentliche Prüfung / Weekly check
 **Deutsch:** Jeden Montag um 00:01 Uhr (deutsche Zeit) vergleicht die GitHub Action **Rulings prüfen** (`.github/workflows/rulings-pruefung.yml`, Skript `data/update/pruefung.py`) die Quellen mit dem zuletzt gespeicherten Stand: edisonformat.com (Rulings-Seiten und Errata), edisonformat.net (Karten, PSCT, Rulings, Damage Step, Bannliste), edisonrulings.org (FAQs, Regelthemen, Themen) und ygoretroformat.com. Sie übersetzt nichts und ändert nichts an `data/js/`. Hat sich etwas geändert, legt sie in `data/update/` bis zu drei Textdateien ab und eröffnet auf GitHub ein Issue „Ruling-Änderungen vom …“, über das du benachrichtigt wirst:

@@ -23,6 +23,7 @@ const TYP = {
 	".webmanifest": "application/manifest+json",
 	".svg": "image/svg+xml",
 	".png": "image/png",
+	".pdf": "application/pdf",
 };
 let server, browser, BASE;
 
@@ -231,7 +232,7 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 			sub: document.querySelector("#rbody .sub")?.textContent || "",
 			text: document.querySelector("#rbody").textContent,
 			tabellen: document.querySelectorAll("#rbody table").length,
-			quellen: [...document.querySelectorAll('#rbody .rcol li a[target="_blank"]')].map((a) => a.getAttribute("href")),
+			quellen: [...document.querySelectorAll('#rbody .rcol li a[target="_blank"]')].map((a) => a.href),
 			karten: [...document.querySelectorAll("#rbody a.rc")].map((a) => a.dataset.n),
 			// Kopfzeile der Tabelle einzeilig: kein Umbruch mitten im Wort („Spiele-r“)
 			kopf: [...document.querySelectorAll("#rbody th")].every((th) => {
@@ -244,7 +245,7 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		}));
 	// Side Deck im Entscheidungsduell nie erlaubt (Konami 2010), auch in Beispiel 4; Ergänzungen aus der Kurzfassung
 	const nurDe =
-			/Eine Runde dauert 45.*in Swiss- und K\.-o\.-Runden\.Bei Zeitablauf: Merkt euch.*ruft einen Judge\..*sofern niemand vorher gewinnt.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen.*nur Zeitablauf zwischen Duellen/s,
+			/Eine Runde dauert 45.*in Swiss- und K\.-o\.-Runden\.Bei Zeitablauf: Merkt euch.*ruft einen Judge\..*sofern niemand vorher gewinnt.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen.*Konami Europe, 02\/2010 \(PDF, deutsche Übersetzung\) · englisches Original \(PDF\).*nur Zeitablauf zwischen Duellen/s,
 		nurEn =
 			/Rounds last 45.*in both Swiss and single-elimination rounds\.When time is called: Note whose turn.*call a judge\..*unless someone wins sooner.*no matter when time was called.*play the tiebreaker Duel without Side Decking.*Sources.*time called between Duels only/s;
 	// Menü: Übersicht, Originaldokumente und Time Rule fest oben, danach A bis Z
@@ -253,10 +254,13 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		en: ["Overview", "Original Documents (April 2010)", "Time Rule"],
 		both: ["ÜbersichtOverview", "Originaldokumente (April 2010)Original Documents (April 2010)", "Time Rule"],
 	};
-	for (const [g, ja, nein, n] of [
-		["de", nurDe, /Rounds last/, 1],
-		["en", nurEn, /Eine Runde/, 1],
-		["both", /Eine Runde dauert.*Rounds last/s, null, 2],
+	// Konami-Policy als eigene PDF: Deutsch = Übersetzung + englisches Original, Englisch = Original
+	const PDF_DE = BASE + "data/policy/KDE_YuGiOh_Policy_DE.pdf",
+		PDF_EN = BASE + "data/policy/KDE_YuGiOh_Policy1-0_EN.pdf";
+	for (const [g, ja, nein, n, pdfs] of [
+		["de", nurDe, /Rounds last/, 1, [PDF_DE, PDF_EN]],
+		["en", nurEn, /Eine Runde/, 1, [PDF_EN]],
+		["both", /Eine Runde dauert.*Rounds last/s, null, 2, [PDF_DE, PDF_EN, PDF_EN]],
 	]) {
 		await pg.click(`#glang button[data-g="${g}"]`);
 		// je Sprache eine Tabelle (Zugfolge)
@@ -274,15 +278,21 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		if (nein) assert.doesNotMatch(s.text, nein);
 		assert.equal(s.tabellen, n);
 		assert.deepEqual(s.karten, Array(n).fill(["Poison of the Old Man", "Secret Barrel"]).flat());
-		assert.equal(s.quellen.length, 4 * n, "Quellen-Links je Sprache");
-		for (const q of s.quellen) assert.match(q, /^https:\/\//);
-		assert.equal(
-			s.quellen.filter((q) => q.startsWith("https://web.archive.org/")).length,
-			n,
-			"Konami-Link aufs Webarchiv",
+		assert.equal(s.quellen.length, 4 * n + pdfs.length - n, "Quellen-Links je Sprache");
+		for (const q of s.quellen) assert.match(q, /^https:\/\/|^http:\/\/127\.0\.0\.1:\d+\/data\/policy\//);
+		assert.deepEqual(
+			s.quellen.filter((q) => q.includes("/data/policy/")),
+			pdfs,
+			"Konami-Links auf die eigenen PDFs",
 		);
 		assert.equal(s.ueber, 0, "Seite breiter als das Handy");
 		assert.ok(s.kopf, "Tabellenkopf bricht um");
+	}
+	// Beide PDFs liegen im Repo und sind echte PDFs
+	for (const u of [PDF_DE, PDF_EN]) {
+		const r = await pg.request.get(u);
+		assert.equal(r.status(), 200, u);
+		assert.equal((await r.body()).subarray(0, 5).toString(), "%PDF-", u);
 	}
 	// Auch bei Battle Phase (gleicher Titel) keine doppelte Unterzeile
 	await pg.click("#rnav .rnt");
