@@ -1,5 +1,7 @@
 # YGO Edison Rulings
 
+[Deutsch](#-deutsch) · [English](#-english)
+
 **Alle Individual Card Rulings des Yu-Gi-Oh! Edison-Formats auf einer Seite, auf Deutsch und Englisch.**
 **All individual card rulings of the Yu-Gi-Oh! Edison format in one place, in German and English.**
 
