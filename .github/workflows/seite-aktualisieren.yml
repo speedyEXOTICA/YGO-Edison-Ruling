@@ -4,7 +4,8 @@
 # Nur wenn sich etwas geändert hat, legt es einen kleinen Commit "Neue Fassung für Besucher" an. Dadurch holen Browser und
 # installierte App die neuen Dateien beim nächsten Öffnen von selbst (Hinweis "Neue Version geladen").
 # Sind die Daten kaputt (z. B. ein fehlendes Komma), schlägt der Lauf mit einer Meldung samt Zeilennummer fehl und ändert
-# nichts; die Seite zeigt dann bis zur Korrektur die alte Fassung aus dem Offline-Speicher.
+# nichts. Online gestellt wird die Seite von der Action "Seite veröffentlichen" (seite-veroeffentlichen.yml), die nach
+# diesem Lauf startet und nur geprüfte Daten veröffentlicht: Bis zur Korrektur sehen alle Besucher die letzte gute Fassung.
 name: Seite aktualisieren
 
 on:
