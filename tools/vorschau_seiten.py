@@ -37,14 +37,13 @@ BANN = ['Verboten', 'Limitiert', 'Semi-limitiert', 'Im Format nicht erlaubt']
 BANN_EN = ['Forbidden', 'Limited', 'Semi-Limited', 'Not allowed']
 
 
+# Adresse der veröffentlichten Seite: die eigene Domain aus Settings → Pages → Custom domain (wie SITE in index.html)
+SITE = 'https://rulings.speedy-tools.info/'
+
+
 def site():
-    """https-Adresse der Seite aus der Datei CNAME (eigene Domain), sonst die bekannte Adresse."""
-    try:
-        with open(os.path.join(ROOT, 'CNAME'), encoding='utf-8') as f:
-            d = f.read().strip()
-    except OSError:
-        d = ''
-    return 'https://' + (d or 'rulings.speedy-tools.info') + '/'
+    """https-Adresse der Seite, mit "/" am Ende."""
+    return SITE
 
 
 def slug(name):

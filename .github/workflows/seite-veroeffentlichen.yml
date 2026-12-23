@@ -3,14 +3,17 @@
 # veröffentlicht nichts: Alle Besucher sehen weiter die letzte geprüfte Fassung.
 #
 # Läuft
-#   - nach jedem Hochladen in den Hauptzweig (auch README, 404.html, CNAME),
+#   - nach jedem Hochladen in den Hauptzweig (auch README und 404.html),
 #   - nach jedem erfolgreichen Lauf von "Seite aktualisieren" (dessen Commit "Neue Fassung für Besucher" startet sonst
 #     keine Action, weil Commits der Actions keine weiteren Läufe auslösen),
 #   - nach jedem Lauf von "Rulings prüfen" (Commit der Wochenprüfung in data/update/),
 #   - von Hand über "Run workflow".
 # Jeder Lauf nimmt den neuesten Stand des Hauptzweigs, prüft ihn (tools/daten.py) und prüft, dass VERSION in sw.js zum
-# Inhalt passt (tools/seite_aktualisieren.py --pruefen). Danach erzeugt er die Vorschauseiten je Karte (k/<name>/,
-# tools/vorschau_seiten.py; nur im Paket, nicht im Repository) und packt alles für GitHub Pages. Passt VERSION noch nicht und "Seite aktualisieren" läuft gerade
+# Inhalt passt (tools/seite_aktualisieren.py --pruefen). Danach stellt er nur die Dateien zusammen, die die Seite
+# braucht (index.html, sw.js, 404.html, data/css, data/js, data/img, data/pdf), erzeugt dazu die Vorschauseiten je Karte
+# (k/<name>/, tools/vorschau_seiten.py; nur im Paket, nicht im Repository) und packt das für GitHub Pages. README, LICENSE,
+# tools/, tests/, data/update/ und die Punkt-Dateien bleiben nur auf GitHub.
+# Passt VERSION noch nicht und "Seite aktualisieren" läuft gerade
 # (oder der Hauptzweig ist schon weiter), wartet dieser Lauf grün, und veröffentlicht wird gleich danach. Läuft "Seite
 # aktualisieren" nicht (z. B. weil ihr letzter Lauf rot war), wird dieser Lauf rot, damit eine alte Fassung nicht
 # unbemerkt online bleibt. Fehlt eine Datei aus der Liste FILES in sw.js, wird er ebenfalls rot.
@@ -118,23 +121,51 @@ jobs:
           fi
           echo "bereit=ja" >> "$GITHUB_OUTPUT"
 
+      - name: Dateien der Seite zusammenstellen
+        if: steps.pruefen.outputs.bereit == 'ja'
+        # Online kommt nur, was die Seite braucht (Ordner _site, nur im Lauf). Braucht die Seite einmal einen neuen Ordner
+        # oder eine neue Datei im Hauptordner, gehört sie hier in die Liste. Fehlt eine Datei, die sw.js offline speichert
+        # (Listen FILES und REGELBUECHER), wird der Lauf rot und nichts veröffentlicht.
+        run: |
+          rm -rf _site
+          mkdir -p _site/data
+          cp index.html sw.js 404.html _site/
+          cp -R data/css data/js data/img data/pdf _site/data/
+          python3 -I -B - <<'PY'
+          import os, re, sys
+          sw = open('sw.js', encoding='utf-8').read()
+          fehlt = []
+          for liste in ('FILES', 'REGELBUECHER'):
+              m = re.search(r'const ' + liste + r'\s*=\s*\[(.*?)\];', sw, re.S)
+              if not m:
+                  print(f'::error::Seite NICHT veröffentlicht: Liste {liste} in sw.js nicht gefunden.')
+                  sys.exit(1)
+              for f in re.findall(r'"([^"]+)"', m.group(1)):
+                  if not os.path.isfile(os.path.join('_site', 'index.html' if f == './' else f)):
+                      fehlt.append(f)
+          if fehlt:
+              print('::error::Seite NICHT veröffentlicht: Diese Dateien aus sw.js fehlen im Paket: ' + ', '.join(fehlt)
+                    + '. Bitte in "Dateien der Seite zusammenstellen" ergänzen. Online bleibt die letzte geprüfte Fassung.')
+              sys.exit(1)
+          PY
+          echo "Im Paket: $(find _site -type f | wc -l) Dateien"
+
       - name: Vorschauseiten je Karte erzeugen
         if: steps.pruefen.outputs.bereit == 'ja'
-        # k/<kartenname>/index.html (tools/vorschau_seiten.py): Vorschau beim Teilen eines Kartenlinks. Nicht im Repository,
-        # nur im Paket. Geht das schief, wird trotzdem veröffentlicht, nur ohne diese Seiten (Warnung im Lauf).
+        # _site/k/<kartenname>/index.html (tools/vorschau_seiten.py): Vorschau beim Teilen eines Kartenlinks. Nicht im
+        # Repository, nur im Paket. Geht das schief, wird trotzdem veröffentlicht, nur ohne diese Seiten (Warnung im Lauf).
         run: |
-          if ! python3 -I -B tools/vorschau_seiten.py; then
-            rm -rf k
+          if ! python3 -I -B tools/vorschau_seiten.py --ziel _site; then
+            rm -rf _site/k
             echo "::warning::Vorschauseiten je Karte nicht erzeugt (Grund siehe oben). Die Seite wird trotzdem veröffentlicht; geteilte Kartenlinks zeigen bis zur Korrektur die Startseite."
           fi
+          echo "Im Paket: $(find _site -type f | wc -l) Dateien"
 
       - name: Seite packen
         if: steps.pruefen.outputs.bereit == 'ja'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
-          # Alle Dateien des Hauptzweigs wie bisher, auch .nojekyll und andere Punkt-Dateien (.git und .github nie)
-          path: .
-          include-hidden-files: true
+          path: _site
 
   veroeffentlichen:
     name: Veröffentlichen
