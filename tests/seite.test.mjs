@@ -296,6 +296,30 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		assert.equal(r.status(), 200, u);
 		assert.equal((await r.body()).subarray(0, 5).toString(), "%PDF-", u);
 	}
+	// Originaldokumente: Regelbuch 7.0 und 7.1 als eigene PDFs, Deutsch = Übersetzung + Original, Englisch = Original
+	const RB = (v, l) => `${BASE}data/pdf/RULEBOOK7-${v}_${l}.pdf`;
+	const RB_DE = [RB(0, "DE"), RB(0, "EN"), RB(1, "DE"), RB(1, "EN")],
+		RB_EN = [RB(0, "EN"), RB(1, "EN")];
+	await pg.click("#rnav .rnt");
+	await pg.click('#rnav a[data-r="original-documents"]');
+	for (const [g, soll] of [
+		["de", RB_DE],
+		["en", RB_EN],
+		["both", [...RB_DE, ...RB_EN]],
+	]) {
+		await pg.click(`#glang button[data-g="${g}"]`);
+		await pg.waitForFunction(
+			(n) => document.querySelectorAll('#rbody a[href*="data/pdf/RULEBOOK"]').length === n,
+			soll.length,
+		);
+		const ist = await pg.$$eval('#rbody a[href*="data/pdf/RULEBOOK"]', (l) => l.map((a) => a.href));
+		assert.deepEqual(ist, soll, "Regelbuch-Links " + g);
+	}
+	for (const u of RB_DE) {
+		const r = await pg.request.get(u);
+		assert.equal(r.status(), 200, u);
+		assert.equal((await r.body()).subarray(0, 5).toString(), "%PDF-", u);
+	}
 	// Auch bei Battle Phase (gleicher Titel) keine doppelte Unterzeile
 	await pg.click("#rnav .rnt");
 	await pg.click('#rnav a[data-r="battle-phase"]');

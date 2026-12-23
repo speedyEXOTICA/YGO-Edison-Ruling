@@ -31,7 +31,7 @@
 - **Link kopieren** und **Fehler melden** an jeder FAQ. FAQs, die zu keiner Edison-Karte gehören, findet die Kartensuche unter „Allgemeine FAQ (ohne bestimmte Karte)“.
 
 **Regeln-Reiter**
-- 29 Regelthemen: oben unter „Übersicht“ fest die **Originaldokumente** und **Time Rule** (Zeitregeln: 45 Minuten, 0-1-2-3-Regel, Entscheidungsduell, Sudden Death, mit Quellen), danach alphabetisch das Edison-Regelwerk (u. a. Priorität, Den Zeitpunkt verpassen, Damage Step, Konjunktionen, Zwillingsmonster), **Legale Sets** (Code, Name, Erscheinungsdatum) und „Ryko“. Die **Originaldokumente**: Regelbuch 7.0 (Dez. 2008) und 7.1 (Feb. 2010), Errata-Liste, Konamis Ruling-Dokumente zu den damaligen Sets, Konamis Gameplay-FAQ und Card-FAQ sowie die Turnierstrafen ab 1. April 2010
+- 29 Regelthemen: oben unter „Übersicht“ fest die **Originaldokumente** und **Time Rule** (Zeitregeln: 45 Minuten, 0-1-2-3-Regel, Entscheidungsduell, Sudden Death, mit Quellen), danach alphabetisch das Edison-Regelwerk (u. a. Priorität, Den Zeitpunkt verpassen, Damage Step, Konjunktionen, Zwillingsmonster), **Legale Sets** (Code, Name, Erscheinungsdatum) und „Ryko“. Die **Originaldokumente**: Regelbuch 7.0 (Dez. 2008) und 7.1 (Feb. 2010), jeweils auf Englisch und in inoffizieller deutscher Übersetzung, Errata-Liste, Konamis Ruling-Dokumente zu den damaligen Sets, Konamis Gameplay-FAQ und Card-FAQ sowie die Turnierstrafen ab 1. April 2010
 - Bei den meisten Themen ein Knopf zu den passenden FAQs
 
 **Seite und App**
@@ -62,6 +62,7 @@
 | [YGOPRODeck](https://ygoprodeck.com/) | Erstes TCG-Set je Karte |
 | [YGO_ProxyForge](https://github.com/GregorioCavulla/YGO_ProxyForge) | Gedruckter Text vor der Errata (MIT-Lizenz) |
 | [Konami Europe, Turnierregeln 02/2010](data/pdf/KDE_YuGiOh_Policy1-0_EN.pdf) | Grundlage von „Time Rule“; englisches Original und deutsche Übersetzung liegen in `data/pdf/` |
+| Konami, Regelbuch [7.0 (12/2008)](data/pdf/RULEBOOK7-0_EN.pdf) und [7.1 (02/2010)](data/pdf/RULEBOOK7-1_EN.pdf) | Verlinkt bei „Originaldokumente“; inoffizielle deutsche Übersetzungen: [7.0](data/pdf/RULEBOOK7-0_DE.pdf), [7.1](data/pdf/RULEBOOK7-1_DE.pdf) |
 
 Rulings, PSCT und FAQs sind im Original englisch; die deutsche Fassung ist von Übersetzern und KI übersetzt. Deutsche Kartennamen und Kartentexte stammen aus der deutschen Kartenliste.
 
@@ -91,7 +92,7 @@ Rulings, PSCT und FAQs sind im Original englisch; die deutsche Fassung ist von �
 - **Copy link** and **Report an error** on every FAQ. FAQs that belong to no Edison card are listed in the card search as “General FAQ (no specific card)”.
 
 **Rules tab**
-- 29 rule topics: pinned at the top below “Overview” the **Original Documents** and **Time Rule** (45 minutes, 0-1-2-3 procedure, tiebreaker Duel, Sudden Death, with sources), then in alphabetical order the Edison rule set (e.g. Priority, Missing the Timing, Damage Step, Conjunctions, Gemini Monsters), **Legal Sets** (code, name, release date) and “Ryko”. The **Original Documents**: rulebook 7.0 (Dec 2008) and 7.1 (Feb 2010), errata list, Konami's ruling documents for the sets of that time, Konami's gameplay FAQ and card FAQ and the tournament penalty guidelines valid as of April 1, 2010
+- 29 rule topics: pinned at the top below “Overview” the **Original Documents** and **Time Rule** (45 minutes, 0-1-2-3 procedure, tiebreaker Duel, Sudden Death, with sources), then in alphabetical order the Edison rule set (e.g. Priority, Missing the Timing, Damage Step, Conjunctions, Gemini Monsters), **Legal Sets** (code, name, release date) and “Ryko”. The **Original Documents**: rulebook 7.0 (Dec 2008) and 7.1 (Feb 2010), each in English and in an unofficial German translation, errata list, Konami's ruling documents for the sets of that time, Konami's gameplay FAQ and card FAQ and the tournament penalty guidelines valid as of April 1, 2010
 - Most topics have a button to the matching FAQs
 
 **Site and app**
@@ -122,6 +123,7 @@ Rulings, PSCT und FAQs sind im Original englisch; die deutsche Fassung ist von �
 | [YGOPRODeck](https://ygoprodeck.com/) | First TCG set per card |
 | [YGO_ProxyForge](https://github.com/GregorioCavulla/YGO_ProxyForge) | Printed text before errata (MIT license) |
 | [Konami Europe, tournament policy 02/2010](data/pdf/KDE_YuGiOh_Policy1-0_EN.pdf) | Basis of “Time Rule”; the English original and the German translation are in `data/pdf/` |
+| Konami, rulebook [7.0 (12/2008)](data/pdf/RULEBOOK7-0_EN.pdf) and [7.1 (02/2010)](data/pdf/RULEBOOK7-1_EN.pdf) | Linked from “Original Documents”; unofficial German translations: [7.0](data/pdf/RULEBOOK7-0_DE.pdf), [7.1](data/pdf/RULEBOOK7-1_DE.pdf) |
 
 Rulings, PSCT and FAQs are originally in English; the German version is translated by translators and AI. German card names and card texts come from the German card list.
 
@@ -156,9 +158,13 @@ data/
     icon-512.png            App-Symbol                                     / App icon
     icon-maskable-512.png   App-Symbol Android (randlos)                   / App icon Android (full bleed)
     preview.png             Vorschaubild beim Teilen (1200×630)            / Share preview image (1200×630)
-  pdf/                      Konami-Turnierregeln 02/2010, verlinkt bei „Time Rule“ / Konami tournament policy 02/2010, linked from “Time Rule”
-    KDE_YuGiOh_Policy1-0_EN.pdf  Original (Englisch)                        / Original (English)
+  pdf/                      Konami-Dokumente, verlinkt bei „Time Rule“ und „Originaldokumente“ / Konami documents, linked from “Time Rule” and “Original Documents”
+    KDE_YuGiOh_Policy1-0_EN.pdf  Turnierregeln 02/2010, Original (Englisch) / Tournament policy 02/2010, original (English)
     KDE_YuGiOh_Policy1-0_DE.pdf  Deutsche Übersetzung                       / German translation
+    RULEBOOK7-0_EN.pdf      Regelbuch 7.0 (12/2008), Original (Englisch)   / Rulebook 7.0 (12/2008), original (English)
+    RULEBOOK7-0_DE.pdf      Inoffizielle deutsche Übersetzung              / Unofficial German translation
+    RULEBOOK7-1_EN.pdf      Regelbuch 7.1 (02/2010), Original (Englisch)   / Rulebook 7.1 (02/2010), original (English)
+    RULEBOOK7-1_DE.pdf      Inoffizielle deutsche Übersetzung              / Unofficial German translation
   update/                   Wöchentliche Prüfung (nicht für die Seite)     / Weekly check (not used by the page)
     pruefung.py             Prüfskript, läuft auf GitHub                   / Check script, runs on GitHub
     rulings-pruefung.yml    Sichtbare Kopie des Zeitplans (muss gleich bleiben) / Visible copy of the schedule (must stay identical)

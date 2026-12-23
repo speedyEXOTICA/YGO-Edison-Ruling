@@ -2,6 +2,7 @@
 	Muss neben index.html liegen: Ein Service Worker wirkt nur auf seinen eigenen Ordner und alles darunter.
 	Beim ersten Besuch (nur ueber https) legt er index.html, data/css/style.css, data/css/manifest.webmanifest,
 	die vier Dateien aus data/js, die Symbole und die zwei PDFs aus data/pdf (bei "Time Rule" verlinkt) im Browser ab.
+	Die Regelbuecher (data/pdf/RULEBOOK…, zusammen fast 8 MB) fehlen hier absichtlich: Sie werden erst beim Antippen geladen.
 	Danach startet die Seite aus diesem Speicher, auch ohne Internet.
 	Updates: VERSION berechnet die GitHub Action "Seite aktualisieren" (tools/seite_aktualisieren.py) nach jedem
 	Hochladen aus dem Inhalt aller Dateien in FILES. Aendert sich eine Datei, aendert sich diese Datei, der Browser
