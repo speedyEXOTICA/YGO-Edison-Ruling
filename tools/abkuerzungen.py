@@ -25,6 +25,7 @@ LISTE = {
     'BtH': ['Bottomless Trap Hole'],
     'CCV': ['Crush Card Virus'],
     'CED': ['Chaos Emperor Dragon - Envoy of the End'],  # nicht Compulsory Evacuation Device (Nutzer, 23.12.2026)
+    'CD': ['Cyber Dragon'],  # Nutzer, 23.12.2026 (kein CyDra)
     'CoLB': ['Charge of the Light Brigade'],
     'CotH': ['Call of the Haunted'],
     'DAD': ['Dark Armed Dragon'],
