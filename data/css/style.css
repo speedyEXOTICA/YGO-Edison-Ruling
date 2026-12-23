@@ -872,9 +872,13 @@ body:not(.faqv) #faqView {
 #faqView .fmeta {
 	display: flex;
 	justify-content: space-between;
+	gap: 10px;
 	font-size: 12px;
 	color: var(--mut);
 	margin-top: 6px;
+}
+#ftotal {
+	white-space: nowrap;
 }
 #faqView .clr {
 	font: inherit;
@@ -911,6 +915,9 @@ body:not(.faqv) #faqView {
 	background: none;
 	color: var(--fg);
 	cursor: pointer;
+}
+#faqView .sugg .abk {
+	color: var(--mut);
 }
 @media (hover: hover) {
 	#faqView .sugg button:hover {
@@ -1155,7 +1162,8 @@ body:not(.faqv) #faqView {
 	gap: 0 28px;
 }
 #rbody .rcols.one {
-	grid-template-columns: 1fr;
+	/* minmax(0, …): breite Tabellen scrollen in .tw, statt die Seite zu verbreitern */
+	grid-template-columns: minmax(0, 1fr);
 }
 #rbody .rcol + .rcol {
 	border-left: 1px solid var(--line);
@@ -1203,7 +1211,7 @@ body:not(.faqv) #faqView {
 		max-height: none;
 	}
 	#rbody .rcols {
-		grid-template-columns: 1fr;
+		grid-template-columns: minmax(0, 1fr);
 	}
 	#rbody .rcol + .rcol {
 		border-left: 0;
@@ -2264,6 +2272,34 @@ details.pe > .src {
 	white-space: nowrap;
 	font-family: ui-monospace, Menlo, Consolas, monospace;
 }
+/* Kartenkürzel am Handy: Kürzel links, englischer und deutscher Name untereinander (passt ohne Scrollen) */
+@media (max-width: 600px) {
+	#rbody table.kk thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+		white-space: nowrap;
+	}
+	#rbody table.kk,
+	#rbody table.kk tbody {
+		display: block;
+	}
+	#rbody table.kk tr {
+		display: grid;
+		grid-template-columns: 5.5em minmax(0, 1fr);
+		border-bottom: 1px solid var(--line);
+		padding: 3px 0;
+	}
+	#rbody table.kk td {
+		border: 0;
+		padding: 1px 8px 1px 0;
+	}
+	#rbody table.kk td:first-child {
+		grid-row: span 2;
+	}
+}
 /* Pruef-Symbol in der FAQ: Erklaerung zum Antippen */
 #faqView .vb {
 	cursor: pointer;
@@ -2422,6 +2458,14 @@ details.pe > .src {
 	outline: 2px solid var(--acc);
 	border-color: transparent;
 }
+/* Handy und Tablet: Eingabefelder mindestens 16 px, sonst zoomt Safari auf dem iPhone/iPad beim Antippen hinein */
+@media (max-width: 700px), (pointer: coarse) {
+	.kf select,
+	#deckIn,
+	#topic {
+		font-size: 16px;
+	}
+}
 .dkBtns {
 	display: flex;
 	flex-wrap: wrap;
@@ -2534,10 +2578,12 @@ details.pe > .src {
 }
 .meta .tgt {
 	display: inline-block;
+	max-width: 100%;
 	margin-left: 8px;
 	padding: 0 8px;
 	border: 1px solid var(--line);
-	border-radius: 999px;
+	/* nicht 999px: bricht ein langer Text (am Handy) um, bleibt es ein Rechteck mit runden Ecken statt eines Ovals */
+	border-radius: 10px;
 	text-transform: none;
 	letter-spacing: normal;
 	font-size: 12px;

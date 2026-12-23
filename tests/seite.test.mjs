@@ -843,3 +843,141 @@ test("Vorschauseiten je Karte: gleiche Ordnernamen wie der Knopf Link teilen", a
 	assert.equal(await pg.getAttribute("a", "href"), "../../#Judgment%20Dragon");
 	assert.deepEqual(fehler, []);
 });
+
+test("Kürzel in der FAQ-Suche und im FAQ-Kartenfilter, Regelthema Kartenkürzel", async (t) => {
+	const { pg, fehler } = await seite(t);
+	await pg.goto(BASE + "#faq");
+	await bereit(pg);
+	await pg.waitForSelector("#fqq", { state: "visible" });
+	const zahl = () => Number(document.getElementById("fcount").textContent.replace(/\D/g, "").slice(0, 6));
+	const suche = async (q) => {
+		await pg.fill("#fqq", q);
+		await pg.waitForFunction((h) => location.hash === h, "#faq?" + new URLSearchParams({ q }));
+		await pg.waitForTimeout(250);
+		return { n: await pg.evaluate(zahl), info: await pg.textContent("#fcount") };
+	};
+	// Kartenfilter "Mystical Space Typhoon": Zahl der FAQs mit dieser Karte
+	await pg.click("#fxT");
+	await pg.fill("#fcq", "MST");
+	await pg.waitForSelector("#fsug:not([hidden]) button");
+	assert.match(await pg.textContent("#fsug button"), /Mystical Space Typhoon \(MST\)$/);
+	await pg.click("#fsug button");
+	await pg.waitForFunction(() => location.hash === "#faq?card=Mystical+Space+Typhoon");
+	const karte = await pg.evaluate(zahl);
+	assert.ok(karte > 100, "MST-FAQs " + karte);
+	await pg.click("#fsel button");
+	// Suche "MST": alle FAQs der Karte, dazu Fragen, in denen MST steht; in jeder Sprache gleich
+	const zahlen = [];
+	for (const [g, name] of [
+		["de", "Mystischer Raum-Taifun"],
+		["en", "Mystical Space Typhoon"],
+		["both", "Mystical Space Typhoon"],
+	]) {
+		await pg.click(`#glang button[data-g="${g}"]`);
+		const r = await suche(g === "en" ? "mst" : "MST");
+		assert.ok(r.n >= karte, g + ": " + r.n + " < " + karte);
+		assert.ok(r.info.endsWith("MST = " + name), r.info);
+		zahlen.push(r.n);
+	}
+	assert.equal(new Set(zahlen).size, 1, "Zahl je Sprache anders: " + zahlen);
+	// Kürzel mit Bindestrich, mehrere Wörter, Kürzel nicht als Wortteil ("TT" nicht in "Battle")
+	assert.match((await suche("E-Con")).info, /E-Con = Enemy Controller$/);
+	const tt = await suche("TT");
+	const battle = await suche("battle");
+	assert.ok(tt.n > 50 && tt.n < battle.n / 2, "TT " + tt.n + ", battle " + battle.n);
+	const zwei = await suche("TT battle");
+	assert.ok(zwei.n > 0 && zwei.n < tt.n, "TT battle " + zwei.n);
+	// CED = nur Chaos Emperor Dragon (in der FAQ steht CED zweimal für Compulsory Evacuation Device): keine FAQ
+	const ced = await suche("CED");
+	assert.equal(ced.n, 0);
+	assert.match(await pg.textContent("#flist .empty"), /Chaos Emperor Dragon - Envoy of the End/);
+	// Regelthema Kartenkürzel: Tabelle mit Kürzel, englischem und deutschem Namen; Klick öffnet die Karte
+	await pg.click('#glang button[data-g="de"]');
+	await pg.goto(BASE + "#rules/card-abbreviations");
+	await pg.waitForSelector("#rbody table");
+	assert.equal(await pg.textContent("#rbody h2"), "Kartenkürzel");
+	const zeilen = await pg.$$eval("#rbody tbody tr", (l) => l.map((r) => [...r.cells].map((c) => c.textContent)));
+	assert.ok(zeilen.length >= 40, "nur " + zeilen.length + " Kürzel");
+	assert.deepEqual(
+		zeilen.find((z) => z[0] === "MST"),
+		["MST", "Mystical Space Typhoon", "Mystischer Raum-Taifun"],
+	);
+	assert.deepEqual(
+		zeilen.find((z) => z[0] === "CED"),
+		["CED", "Chaos Emperor Dragon - Envoy of the End", "Chaos-Imperatordrache - Gesandter des Endes"],
+	);
+	await pg.click('#rbody a.rc[data-n="Mystical Space Typhoon"]');
+	await pg.waitForSelector("#list details[open] .meta");
+	assert.match(await pg.textContent("#list details[open] summary"), /Mystical Space Typhoon/);
+	await pg.click('#glang button[data-g="en"]');
+	await pg.goto(BASE + "#rules/card-abbreviations");
+	await pg.waitForFunction(() => document.querySelector("#rbody h2")?.textContent === "Card Abbreviations");
+	assert.deepEqual(fehler, []);
+});
+
+test("Kartenlink und „Meinten Sie“ trotz Kartenfilter oder Deckliste, Filterzahlen", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	await pg.goto(BASE);
+	await bereit(pg);
+	await pg.click("#optT");
+	// DE+EN: Filter englisch wie die Infozeile; Zahlen nur für Karten mit Rulings, solange der Haken gesetzt ist
+	await pg.click('#glang button[data-g="both"]');
+	const dark = () => pg.$eval('#fAt option[value="DARK"]', (o) => o.textContent);
+	assert.match(await dark(), /^DARK \(\d+\)$/);
+	const mit = Number((await dark()).replace(/\D/g, ""));
+	await pg.click('#glang button[data-g="de"]');
+	assert.match(await dark(), /^FINSTERNIS \(\d+\)$/);
+	if (await pg.isChecked("#onlyR")) {
+		await pg.uncheck("#onlyR");
+		assert.ok(Number((await dark()).replace(/\D/g, "")) >= mit);
+		await pg.check("#onlyR");
+	}
+	// Filter FINSTERNIS + Tippfehler: der Vorschlag öffnet die (LICHT-)Karte und setzt den Filter zurück
+	await pg.selectOption("#fAt", "DARK");
+	await pg.fill("#q", "Judgement Dragon");
+	await pg.waitForSelector("#list .dym button");
+	await pg.click("#list .dym button");
+	await pg.waitForSelector("#list details[open] .meta");
+	assert.match(await pg.textContent("#list details[open] summary"), /Judgment Dragon/);
+	assert.equal(await pg.inputValue("#fAt"), "");
+	// Deckliste: Kartenlink auf eine Karte außerhalb der Liste zeigt sie trotzdem
+	await pg.fill("#q", "");
+	await pg.click("#deckT");
+	await pg.fill(
+		"#deckIn",
+		[
+			"Monster Cards",
+			"1 Sangan",
+			"Effect Monsters",
+			"Raimei",
+			"Spell Cards",
+			"1 Mystical Space Typhoon",
+			"Fusion",
+			"Synchro",
+		].join("\n"),
+	);
+	await pg.click("#deckGo");
+	await pg.waitForSelector("#deckOut .dkSum");
+	const aus = await pg.textContent("#deckOut");
+	assert.match(aus, /Main 3 · Extra 0 · Side 0/);
+	assert.match(aus, /Main Deck: 3 Karten/);
+	assert.doesNotMatch(aus, /Nicht erkannt/);
+	await pg.waitForFunction(() =>
+		/^3 von 3 Karten aus der Deckliste/.test(document.getElementById("count").textContent),
+	);
+	// Raimei ist nicht Rai-Mei
+	const namen = await pg.$$eval("#list summary", (l) => l.map((e) => e.textContent).join(" | "));
+	assert.match(namen, /Raimei/);
+	assert.doesNotMatch(namen, /Rai-Mei/);
+	await pg.fill("#q", "Call of the Haunted");
+	await pg.waitForFunction(() => /Nicht in der Deckliste: \S/.test(document.getElementById("count").textContent));
+	assert.match(await pg.textContent("#list summary"), /Call of the Haunted/);
+	await pg.fill("#q", "Judgement Dragon");
+	await pg.waitForSelector('#list .empty button[data-x="deck"]');
+	await pg.click('#list .empty button[data-x="deck"]');
+	// Deckliste zu, Suche bleibt: jetzt mit Vorschlag aus allen Karten
+	assert.equal(await pg.isHidden("#deckBox"), true);
+	await pg.waitForSelector("#list .dym button");
+	assert.equal(await pg.textContent("#list .dym button"), "Urteilsdrache");
+	assert.deepEqual(fehler, []);
+});
