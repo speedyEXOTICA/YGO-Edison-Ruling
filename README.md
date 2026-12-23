@@ -37,6 +37,7 @@
 
 **Regeln-Reiter**
 - 30 Regelthemen: oben unter „Übersicht“ fest die **Originaldokumente**, danach alphabetisch das Edison-Regelwerk (u. a. Priorität, Den Zeitpunkt verpassen, Damage Step, Konjunktionen, Zwillingsmonster), **Time Rule** (Zeitregeln: 45 Minuten, 0-1-2-3-Regel, Entscheidungsduell, Sudden Death, mit Quellen), **Legale Sets** (Code, Name, Erscheinungsdatum), **Kartenkürzel** (alle Abkürzungen mit englischem und deutschem Kartennamen) und „Ryko“. Die **Originaldokumente**: Regelbuch 7.0 (Dez. 2008) und 7.1 (Feb. 2010), jeweils auf Englisch und in inoffizieller deutscher Übersetzung, Errata-Liste, Konamis Ruling-Dokumente zu den damaligen Sets, Konamis Gameplay-FAQ und Card-FAQ sowie die Turnierstrafen ab 1. April 2010
+- **Suchfeld oben im Regelmenü:** findet Themen über den deutschen oder englischen Titel und über ihren Text (z. B. „Damage Step“ oder „Sangan“). Treffer im Titel stehen oben, danach Themen mit dem Begriff im Text samt Anzahl. Im geöffneten Thema ist der Begriff markiert; `Enter` öffnet den ersten Treffer, `Esc` oder ✕ leert das Feld, die Taste `/` springt bei den Regeln hinein.
 - Bei den meisten Themen ein Knopf zu den passenden FAQs
 
 **Seite und App**
@@ -287,6 +288,7 @@ Fan-Projekt ohne Verbindung zu Konami. Yu-Gi-Oh! ist eine Marke von Konami. Die 
 
 **Rules tab**
 - 30 rule topics: pinned at the top below “Overview” the **Original Documents**, then in alphabetical order the Edison rule set (e.g. Priority, Missing the Timing, Damage Step, Conjunctions, Gemini Monsters), **Time Rule** (45 minutes, 0-1-2-3 procedure, tiebreaker Duel, Sudden Death, with sources), **Legal Sets** (code, name, release date), **Card Abbreviations** (every abbreviation with the English and German card name) and “Ryko”. The **Original Documents**: rulebook 7.0 (Dec 2008) and 7.1 (Feb 2010), each in English and in an unofficial German translation, errata list, Konami's ruling documents for the sets of that time, Konami's gameplay FAQ and card FAQ and the tournament penalty guidelines valid as of April 1, 2010
+- **Search box at the top of the rules menu:** finds topics by their German or English title and by their text (e.g. “Damage Step” or “Sangan”). Title matches come first, then topics with the term in the text, with the number of hits. The opened topic highlights the term; `Enter` opens the first match, `Esc` or ✕ clears the box, and the `/` key jumps into it on the rules page.
 - Most topics have a button to the matching FAQs
 
 **Site and app**
