@@ -1,5 +1,5 @@
 # Neue Fassung für alle Besucher: läuft nach jedem Hochladen von index.html, sw.js oder Dateien in data/css, data/js,
-# data/img in den Hauptzweig (und von Hand über "Run workflow").
+# data/img, data/policy in den Hauptzweig (und von Hand über "Run workflow").
 # Prüft die Datendateien und setzt VERSION in sw.js und den Stand in index.html (Skript tools/seite_aktualisieren.py).
 # Nur wenn sich etwas geändert hat, legt es einen kleinen Commit "Neue Fassung für Besucher" an. Dadurch holen Browser und
 # installierte App die neuen Dateien beim nächsten Öffnen von selbst (Hinweis "Neue Version geladen").
@@ -16,6 +16,7 @@ on:
       - data/css/**
       - data/js/**
       - data/img/**
+      - data/policy/**
       - tools/**
   workflow_dispatch:
 

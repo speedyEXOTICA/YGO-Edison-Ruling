@@ -2541,8 +2541,8 @@
 									(ED.g === "both" ? ' <span style="font-weight:400;color:var(--mut)">· Edison Rules</span>' : "")) +
 							'</h2><div class="sub">' +
 							T(
-								"Regeln, in denen sich das Edison-Format vom heutigen Yu-Gi-Oh! unterscheidet. Links ein Thema wählen.",
-								"Rules in which the Edison Format differs from modern Yu-Gi-Oh!. Choose a topic on the left.",
+								"Regeln, in denen sich das Edison-Format vom heutigen Yu-Gi-Oh! unterscheidet. Ein Thema im Menü wählen.",
+								"Rules in which the Edison Format differs from modern Yu-Gi-Oh!. Choose a topic from the menu.",
 							) +
 							"</div>" +
 							rcols(fixLinks(R.introd), fixLinks(R.intro)) +
@@ -2552,7 +2552,12 @@
 							T("; „Ryko“ und „Originaldokumente“: ", "; “Ryko” and “Original Documents”: ") +
 							'<a href="https://edisonformat.net/rules/rulebook" target="_blank" rel="noopener">edisonformat.net</a>' +
 							T("; „Legale Sets“: ", "; “Legal Sets”: ") +
-							'<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a></p>';
+							'<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>' +
+							T(
+								"; „Time Rule“: Konami-Turnierregeln 02/2010 (Quellen im Thema)",
+								"; “Time Rule”: Konami tournament policy 02/2010 (sources in the topic)",
+							) +
+							"</p>";
 					} else {
 						const cnt = (tg) => F.items.reduce((n, it) => n + (it.t.includes(tg) ? 1 : 0), 0);
 						let meta = t.tags
