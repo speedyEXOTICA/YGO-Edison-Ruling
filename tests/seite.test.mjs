@@ -9,7 +9,7 @@
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
-import { readFile } from "node:fs/promises";
+import { readFile, access } from "node:fs/promises";
 import { join, normalize, extname, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
@@ -245,22 +245,24 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		}));
 	// Side Deck im Entscheidungsduell nie erlaubt (Konami 2010), auch in Beispiel 4; Ergänzungen aus der Kurzfassung
 	const nurDe =
-			/Eine Runde dauert 45.*in Swiss- und K\.-o\.-Runden\.Bei Zeitablauf: Merkt euch.*ruft einen Judge\..*sofern niemand vorher gewinnt.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen.*Konami Europe, 02\/2010 \(PDF, deutsche Übersetzung\) · englisches Original \(PDF\)Official Rulebook 7\.0/s,
+			/Eine Runde dauert 45.*in Swiss- und K\.-o\.-Runden\.Bei Zeitablauf: Merkt euch.*ruft einen Judge\..*sofern niemand vorher gewinnt.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen.*Konami Europe, 02\/2010 \(PDF, deutsche Übersetzung\) · englisches Original \(PDF\)Official Rulebook 7\.0 \(PDF, inoffizielle deutsche Übersetzung\) · englisches Original \(PDF\)Edison Rule/s,
 		nurEn =
-			/Rounds last 45.*in both Swiss and single-elimination rounds\.When time is called: Note whose turn.*call a judge\..*unless someone wins sooner.*no matter when time was called.*play the tiebreaker Duel without Side Decking.*Sources.*Konami Europe, 02\/2010 \(PDF\)Official Rulebook 7\.0/s;
+			/Rounds last 45.*in both Swiss and single-elimination rounds\.When time is called: Note whose turn.*call a judge\..*unless someone wins sooner.*no matter when time was called.*play the tiebreaker Duel without Side Decking.*Sources.*Konami Europe, 02\/2010 \(PDF\)Official Rulebook 7\.0 \(PDF\)Edison Rule/s;
 	// Menü: Übersicht, Originaldokumente und Time Rule fest oben, danach A bis Z
 	const oben = {
 		de: ["Übersicht", "Originaldokumente (April 2010)", "Time Rule"],
 		en: ["Overview", "Original Documents (April 2010)", "Time Rule"],
 		both: ["ÜbersichtOverview", "Originaldokumente (April 2010)Original Documents (April 2010)", "Time Rule"],
 	};
-	// Konami-Policy als eigene PDF: Deutsch = Übersetzung + englisches Original, Englisch = Original
+	// Konami-Policy und Regelbuch 7.0 als eigene PDFs: Deutsch = Übersetzung + englisches Original, Englisch = Original
 	const PDF_DE = BASE + "data/pdf/KDE_YuGiOh_Policy1-0_DE.pdf",
-		PDF_EN = BASE + "data/pdf/KDE_YuGiOh_Policy1-0_EN.pdf";
+		PDF_EN = BASE + "data/pdf/KDE_YuGiOh_Policy1-0_EN.pdf",
+		RB70_DE = BASE + "data/pdf/RULEBOOK7-0_DE.pdf",
+		RB70_EN = BASE + "data/pdf/RULEBOOK7-0_EN.pdf";
 	for (const [g, ja, nein, n, pdfs] of [
-		["de", nurDe, /Rounds last/, 1, [PDF_DE, PDF_EN]],
-		["en", nurEn, /Eine Runde/, 1, [PDF_EN]],
-		["both", /Eine Runde dauert.*Rounds last/s, null, 2, [PDF_DE, PDF_EN, PDF_EN]],
+		["de", nurDe, /Rounds last/, 1, [PDF_DE, PDF_EN, RB70_DE, RB70_EN]],
+		["en", nurEn, /Eine Runde/, 1, [PDF_EN, RB70_EN]],
+		["both", /Eine Runde dauert.*Rounds last/s, null, 2, [PDF_DE, PDF_EN, RB70_DE, RB70_EN, PDF_EN, RB70_EN]],
 	]) {
 		await pg.click(`#glang button[data-g="${g}"]`);
 		// je Sprache eine Tabelle (Zugfolge)
@@ -280,12 +282,13 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		assert.doesNotMatch(s.text, /Upper Deck/);
 		assert.equal(s.tabellen, n);
 		assert.deepEqual(s.karten, Array(n).fill(["Poison of the Old Man", "Secret Barrel"]).flat());
-		assert.equal(s.quellen.length, 3 * n + pdfs.length - n, "Quellen-Links je Sprache");
+		// je Sprache ein Link nach draußen (Edison Rule Differences), der Rest sind die eigenen PDFs
+		assert.equal(s.quellen.length, n + pdfs.length, "Quellen-Links je Sprache");
 		for (const q of s.quellen) assert.match(q, /^https:\/\/|^http:\/\/127\.0\.0\.1:\d+\/data\/pdf\//);
 		assert.deepEqual(
 			s.quellen.filter((q) => q.startsWith(BASE + "data/pdf/")),
 			pdfs,
-			"Konami-Links auf die eigenen PDFs",
+			"Konami-Links (Policy, Regelbuch 7.0) auf die eigenen PDFs",
 		);
 		assert.equal(s.ueber, 0, "Seite breiter als das Handy");
 		assert.ok(s.kopf, "Tabellenkopf bricht um");
@@ -314,6 +317,12 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		);
 		const ist = await pg.$$eval('#rbody a[href*="data/pdf/RULEBOOK"]', (l) => l.map((a) => a.href));
 		assert.deepEqual(ist, soll, "Regelbuch-Links " + g);
+		// die eigenen PDFs ersetzen die alten Links (edisonformat.net/RULE.pdf, Webarchiv 7.1)
+		assert.equal(
+			await pg.locator('#rbody a[href$="/RULE.pdf"], #rbody a[href*="BegGuide"]').count(),
+			0,
+			"alte Regelbuch-Links " + g,
+		);
 	}
 	for (const u of RB_DE) {
 		const r = await pg.request.get(u);
@@ -332,6 +341,20 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 	await pg.waitForSelector("#list details[open]");
 	assert.match(await pg.textContent("#list details[open] summary"), /Secret Barrel/);
 	assert.deepEqual(fehler, []);
+});
+
+test("Jeder Link auf eine eigene PDF (data/pdf/) zeigt auf eine vorhandene Datei", async () => {
+	// Daten, Seite, Offline-Speicher und README: ein Tippfehler im Dateinamen würde sonst erst beim Antippen auffallen
+	const gefunden = new Set();
+	for (const f of ["data/js/faq-en.js", "data/js/faq-de.js", "index.html", "sw.js", "README.md"]) {
+		const text = await readFile(join(ROOT, f), "utf8");
+		for (const m of text.matchAll(/(?<![\w.\/-])data\/pdf\/[\w.-]+\.pdf/g)) gefunden.add(f + ": " + m[0]);
+	}
+	assert.ok(gefunden.size >= 10, "zu wenige PDF-Links gefunden");
+	for (const g of gefunden) {
+		const datei = g.split(": ")[1];
+		await assert.doesNotReject(access(join(ROOT, datei)), "fehlt: " + g);
+	}
 });
 
 test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) => {
