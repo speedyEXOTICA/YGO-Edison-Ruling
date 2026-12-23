@@ -16357,6 +16357,9 @@ window.EDCARDS=[
 		"passcode": "70095154",
 		"page": {
 			"en": "Cyber Dragon",
+			"ab": [
+				"CD"
+			],
 			"t": "Effect Monster",
 			"at": "LIGHT",
 			"ra": "Machine",
