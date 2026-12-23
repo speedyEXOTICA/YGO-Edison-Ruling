@@ -220,6 +220,84 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	assert.deepEqual(fehler, []);
 });
 
+test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tabellen am Handy", async (t) => {
+	const { pg, fehler } = await seite(t);
+	await pg.goto(BASE + "#rules/time-rules");
+	await bereit(pg);
+	await pg.waitForSelector("#rbody .kasten");
+	const stand = () =>
+		pg.evaluate(() => ({
+			h2: document.querySelector("#rbody h2").textContent,
+			sub: document.querySelector("#rbody .sub")?.textContent || "",
+			text: document.querySelector("#rbody").textContent,
+			tabellen: document.querySelectorAll("#rbody table").length,
+			quellen: [...document.querySelectorAll('#rbody .rcol li a[target="_blank"]')].map((a) => a.getAttribute("href")),
+			karten: [...document.querySelectorAll("#rbody a.rc")].map((a) => a.dataset.n),
+			// Kopfzeile der Tabelle einzeilig: kein Umbruch mitten im Wort („Spiele-r“)
+			kopf: [...document.querySelectorAll("#rbody th")].every((th) => {
+				const r = document.createRange();
+				r.selectNodeContents(th);
+				return r.getClientRects().length === 1;
+			}),
+			ueber: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+			menue: [...document.querySelectorAll("#rnav a")].slice(0, 4).map((a) => [a.dataset.r, a.textContent]),
+		}));
+	// Side Deck im Entscheidungsduell nie erlaubt (Konami 2010), auch in Beispiel 4; Ergänzungen aus der Kurzfassung
+	const nurDe =
+			/Eine Runde dauert 45.*in Swiss- und K\.-o\.-Runden\.Bei Zeitablauf: Merkt euch.*ruft einen Judge\..*sofern niemand vorher gewinnt.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen.*nur Zeitablauf zwischen Duellen/s,
+		nurEn =
+			/Rounds last 45.*in both Swiss and single-elimination rounds\.When time is called: Note whose turn.*call a judge\..*unless someone wins sooner.*no matter when time was called.*play the tiebreaker Duel without Side Decking.*Sources.*time called between Duels only/s;
+	// Menü: Übersicht, Originaldokumente und Time Rule fest oben, danach A bis Z
+	const oben = {
+		de: ["Übersicht", "Originaldokumente (April 2010)", "Time Rule"],
+		en: ["Overview", "Original Documents (April 2010)", "Time Rule"],
+		both: ["ÜbersichtOverview", "Originaldokumente (April 2010)Original Documents (April 2010)", "Time Rule"],
+	};
+	for (const [g, ja, nein, n] of [
+		["de", nurDe, /Rounds last/, 1],
+		["en", nurEn, /Eine Runde/, 1],
+		["both", /Eine Runde dauert.*Rounds last/s, null, 2],
+	]) {
+		await pg.click(`#glang button[data-g="${g}"]`);
+		// je Sprache eine Tabelle (Zugfolge)
+		await pg.waitForFunction((n) => document.querySelectorAll("#rbody table").length === n, n);
+		const s = await stand();
+		assert.equal(s.h2, "Time Rule");
+		// Gleicher Titel auf Deutsch und Englisch: keine doppelte Unterzeile
+		assert.equal(s.sub, "");
+		assert.deepEqual(s.menue.slice(0, 3), [
+			["", oben[g][0]],
+			["original-documents", oben[g][1]],
+			["time-rules", oben[g][2]],
+		]);
+		assert.match(s.text, ja);
+		if (nein) assert.doesNotMatch(s.text, nein);
+		assert.equal(s.tabellen, n);
+		assert.deepEqual(s.karten, Array(n).fill(["Poison of the Old Man", "Secret Barrel"]).flat());
+		assert.equal(s.quellen.length, 4 * n, "Quellen-Links je Sprache");
+		for (const q of s.quellen) assert.match(q, /^https:\/\//);
+		assert.equal(
+			s.quellen.filter((q) => q.startsWith("https://web.archive.org/")).length,
+			n,
+			"Konami-Link aufs Webarchiv",
+		);
+		assert.equal(s.ueber, 0, "Seite breiter als das Handy");
+		assert.ok(s.kopf, "Tabellenkopf bricht um");
+	}
+	// Auch bei Battle Phase (gleicher Titel) keine doppelte Unterzeile
+	await pg.click("#rnav .rnt");
+	await pg.click('#rnav a[data-r="battle-phase"]');
+	assert.equal(await pg.locator("#rbody .sub").count(), 0);
+	assert.equal(await pg.locator('#rnav a[data-r="battle-phase"] small').count(), 0);
+	// Kartenlink im Beispiel öffnet die Karte in der Suche
+	await pg.click("#rnav .rnt");
+	await pg.click('#rnav a[data-r="time-rules"]');
+	await pg.click('#rbody a.rc[data-n="Secret Barrel"]');
+	await pg.waitForSelector("#list details[open]");
+	assert.match(await pg.textContent("#list details[open] summary"), /Secret Barrel/);
+	assert.deepEqual(fehler, []);
+});
+
 test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 320 });
 	await pg.goto(BASE);
