@@ -242,9 +242,11 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 			ueber: document.documentElement.scrollWidth - document.documentElement.clientWidth,
 			menue: [...document.querySelectorAll("#rnav a")].slice(0, 4).map((a) => [a.dataset.r, a.textContent]),
 		}));
-	// Side Deck im Entscheidungsduell nie erlaubt (Konami 2010), auch in Beispiel 4
-	const nurDe = /Eine Runde dauert 45.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen/s,
-		nurEn = /Rounds last 45.*no matter when time was called.*play the tiebreaker Duel without Side Decking.*Sources/s;
+	// Side Deck im Entscheidungsduell nie erlaubt (Konami 2010), auch in Beispiel 4; Ergänzungen aus der Kurzfassung
+	const nurDe =
+			/Eine Runde dauert 45.*in Swiss- und K\.-o\.-Runden\.Bei Zeitablauf: Merkt euch.*ruft einen Judge\..*sofern niemand vorher gewinnt.*egal wann die Zeit abgelaufen.*Beide spielen das Entscheidungsduell ohne Side Deck.*Quellen.*nur Zeitablauf zwischen Duellen/s,
+		nurEn =
+			/Rounds last 45.*in both Swiss and single-elimination rounds\.When time is called: Note whose turn.*call a judge\..*unless someone wins sooner.*no matter when time was called.*play the tiebreaker Duel without Side Decking.*Sources.*time called between Duels only/s;
 	// Menü: Übersicht, Originaldokumente und Time Rule fest oben, danach A bis Z
 	const oben = {
 		de: ["Übersicht", "Originaldokumente (April 2010)", "Time Rule"],
@@ -263,16 +265,22 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tab
 		assert.equal(s.h2, "Time Rule");
 		// Gleicher Titel auf Deutsch und Englisch: keine doppelte Unterzeile
 		assert.equal(s.sub, "");
-		assert.deepEqual(
-			s.menue.slice(0, 3),
-			[["", oben[g][0]], ["original-documents", oben[g][1]], ["time-rules", oben[g][2]]],
-		);
+		assert.deepEqual(s.menue.slice(0, 3), [
+			["", oben[g][0]],
+			["original-documents", oben[g][1]],
+			["time-rules", oben[g][2]],
+		]);
 		assert.match(s.text, ja);
 		if (nein) assert.doesNotMatch(s.text, nein);
 		assert.equal(s.tabellen, n);
 		assert.deepEqual(s.karten, Array(n).fill(["Poison of the Old Man", "Secret Barrel"]).flat());
 		assert.equal(s.quellen.length, 4 * n, "Quellen-Links je Sprache");
 		for (const q of s.quellen) assert.match(q, /^https:\/\//);
+		assert.equal(
+			s.quellen.filter((q) => q.startsWith("https://web.archive.org/")).length,
+			n,
+			"Konami-Link aufs Webarchiv",
+		);
 		assert.equal(s.ueber, 0, "Seite breiter als das Handy");
 		assert.ok(s.kopf, "Tabellenkopf bricht um");
 	}
