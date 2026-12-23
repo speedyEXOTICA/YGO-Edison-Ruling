@@ -14442,9 +14442,6 @@ window.EDCARDS=[
 		"passcode": "94192409",
 		"page": {
 			"en": "Compulsory Evacuation Device",
-			"ab": [
-				"CED"
-			],
 			"t": "Trap Card",
 			"ra": "Normal",
 			"tg": 1,
@@ -61175,7 +61172,7 @@ window.EDCARDS=[
 		"page": {
 			"en": "Plaguespreader Zombie",
 			"ab": [
-				"PSZ"
+				"Plague"
 			],
 			"t": "Tuner Monster",
 			"at": "DARK",
