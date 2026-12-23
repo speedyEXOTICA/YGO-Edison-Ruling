@@ -14,5 +14,4 @@ node_modules/
 !.gitignore
 !.gitattributes
 !.github/
-!.nojekyll
 !.prettierrc.json

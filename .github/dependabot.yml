@@ -2,8 +2,6 @@
 # actions/setup-node, actions/setup-python, actions/upload-pages-artifact, actions/deploy-pages). Gibt es welche, öffnet er einen
 # Pull Request, der die feste Kennung (SHA) und den Versionskommentar dahinter anpasst. Alle Bausteine kommen gebündelt
 # in EINEN Pull Request. Nichts wird von selbst übernommen: Erst nach dem Zusammenführen gilt die neue Fassung.
-# Die Vorlage data/update/rulings-pruefung.yml ändert Dependabot nicht: nach dem Zusammenführen bei Gelegenheit
-# .github/workflows/rulings-pruefung.yml dorthin kopieren (Seite testen meldet den Unterschied nur als Hinweis).
 version: 2
 updates:
   - package-ecosystem: github-actions
