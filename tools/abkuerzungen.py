@@ -3,9 +3,9 @@
 Aufruf (im Hauptordner):  python3 -I tools/abkuerzungen.py
 
 Die Liste unten ist von Hand gepflegt. Grundlage: Kürzel, die in den FAQs von edisonrulings.org vorkommen (dort jeweils
-zusammen mit der Karte genannt), dazu verbreitete Kürzel der Edison-Community. Ein Kürzel darf zu mehreren Karten gehören
-(z. B. CED). Kürzel, die schon am Anfang des Kartennamens stehen (DNA, DDR), braucht es nicht. Zum Ändern: Liste anpassen,
-Skript laufen lassen, Seite prüfen und hochladen. Das Skript bricht ab, wenn ein Kartenname nicht (mehr) passt.
+zusammen mit der Karte genannt), dazu verbreitete Kürzel der Edison-Community. Ein Kürzel darf zu mehreren Karten gehören.
+Kürzel, die schon am Anfang des Kartennamens stehen (DNA, DDR), braucht es nicht. Zum Ändern: Liste anpassen, Skript
+laufen lassen, Seite prüfen und hochladen. Das Skript bricht ab, wenn ein Kartenname nicht (mehr) passt.
 """
 
 import os
@@ -24,7 +24,7 @@ LISTE = {
     'BRD': ['Black Rose Dragon'],
     'BtH': ['Bottomless Trap Hole'],
     'CCV': ['Crush Card Virus'],
-    'CED': ['Chaos Emperor Dragon - Envoy of the End', 'Compulsory Evacuation Device'],
+    'CED': ['Chaos Emperor Dragon - Envoy of the End'],  # nicht Compulsory Evacuation Device (Nutzer, 23.12.2026)
     'CoLB': ['Charge of the Light Brigade'],
     'CotH': ['Call of the Haunted'],
     'DAD': ['Dark Armed Dragon'],
