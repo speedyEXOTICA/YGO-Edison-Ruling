@@ -1,7 +1,7 @@
 """Neue Fassung der Seite fuer alle Besucher: Daten pruefen, VERSION in sw.js und Stand in index.html setzen.
 
 Laeuft als GitHub Action "Seite aktualisieren" (.github/workflows/seite-aktualisieren.yml) nach jedem Hochladen von
-index.html, sw.js oder Dateien in data/css, data/js, data/img, data/policy. Lokal (im Hauptordner):
+index.html, sw.js oder Dateien in data/css, data/js, data/img, data/pdf. Lokal (im Hauptordner):
     python3 -I tools/seite_aktualisieren.py            pruefen und, wenn noetig, sw.js und index.html anpassen
     python3 -I tools/seite_aktualisieren.py --pruefen  nur pruefen; Exit 1, wenn VERSION nicht zum Inhalt passt
 
