@@ -1,0 +1,16 @@
+# Dependabot: schaut einmal im Monat, ob es neuere Fassungen der Bausteine in .github/workflows/ gibt (actions/checkout,
+# actions/setup-node, actions/upload-pages-artifact, actions/deploy-pages). Gibt es welche, öffnet er einen
+# Pull Request, der die feste Kennung (SHA) und den Versionskommentar dahinter anpasst. Alle Bausteine kommen gebündelt
+# in EINEN Pull Request. Nichts wird von selbst übernommen: Erst nach dem Zusammenführen gilt die neue Fassung.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns:
+          - '*'
+    commit-message:
+      prefix: Actions

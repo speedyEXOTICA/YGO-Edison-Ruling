@@ -1,0 +1,65 @@
+# Tote Links finden: am 1. jedes Monats um 04:00 Uhr deutscher Zeit (und von Hand über "Run workflow").
+# Prüft alle Links in index.html, 404.html, README.md und data/js/*.js (Skript tools/links_pruefen.py, höchstens ein
+# Abruf je Sekunde und Seite). Findet es tote Links (404, 410, Adresse unbekannt), legt es das Issue
+# "Tote Links gefunden" an oder schreibt den neuen Bericht hinein. Sind alle wieder in Ordnung, schließt es das Issue.
+# Seiten, die Skripte sperren (403, 429), gelten nur als "unklar" und lösen kein Issue aus. Ändert nichts an den Daten.
+name: Links prüfen
+
+on:
+  schedule:
+    - cron: '0 4 1 * *'
+      timezone: 'Europe/Berlin'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: links-pruefen
+  cancel-in-progress: false
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Seite holen
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Links prüfen
+        id: pruefen
+        run: |
+          ERG=0
+          python3 -I -B tools/links_pruefen.py --bericht "$RUNNER_TEMP/links.md" || ERG=$?
+          case "$ERG" in
+            0) echo "tot=nein" >> "$GITHUB_OUTPUT" ;;
+            3) echo "tot=ja" >> "$GITHUB_OUTPUT" ;;
+            *) echo "::error::Linkprüfung fehlgeschlagen (siehe oben)."; exit 1 ;;
+          esac
+
+      - name: Issue anlegen, aktualisieren oder schließen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TOT: ${{ steps.pruefen.outputs.tot }}
+        run: |
+          TITEL="Tote Links gefunden"
+          NR="$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" \
+            --jq "[.[] | select(.pull_request == null and .title == \"$TITEL\")][0].number // empty" || true)"
+          if [ "$TOT" = ja ]; then
+            if [ -n "$NR" ]; then
+              gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$NR" -F "body=@$RUNNER_TEMP/links.md" --silent
+              echo "Issue #$NR aktualisiert."
+            else
+              gh api "repos/$GITHUB_REPOSITORY/issues" -f "title=$TITEL" -F "body=@$RUNNER_TEMP/links.md" --jq '"Issue #\(.number) angelegt."' \
+                || echo "::warning::Issue konnte nicht angelegt werden (sind Issues in den Einstellungen eingeschaltet?)."
+            fi
+          elif [ -n "$NR" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/issues/$NR/comments" -f "body=Alle Links gehen wieder (Prüfung vom $(TZ=Europe/Berlin date +%d.%m.%Y)). Issue wird geschlossen." --silent
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$NR" -f state=closed -f state_reason=completed --silent
+            echo "Issue #$NR geschlossen."
+          else
+            echo "Keine toten Links, kein offenes Issue."
+          fi

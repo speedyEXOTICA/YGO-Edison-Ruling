@@ -7,6 +7,20 @@
 		<title>Edison-Format – Individual Card Rulings</title>
 		<meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)" />
 		<meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)" />
+		<script>
+			/* Hell/Dunkel: die gemerkte Wahl (Schalter ◐ im Kopf, localStorage "edTheme") vor dem ersten Zeichnen setzen,
+				sonst blitzt kurz die andere Farbe auf. Ohne Wahl gilt die Einstellung des Geräts. */
+			(function () {
+				let t = "";
+				try {
+					t = localStorage.getItem("edTheme") || "";
+				} catch (e) {}
+				if (t !== "light" && t !== "dark") return;
+				document.documentElement.dataset.theme = t;
+				const c = t === "dark" ? "#141416" : "#f6f5f2";
+				document.querySelectorAll('meta[name="theme-color"]').forEach((m) => (m.content = c));
+			})();
+		</script>
 		<!-- Vorschau beim Teilen (WhatsApp, Discord, Telegram ...). Bild und Adresse muessen vollstaendige https-Adressen sein. -->
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content="YGO Edison Rulings" />
@@ -56,7 +70,7 @@
 					><span class="glang" id="glang" role="group" aria-label="Sprache · Language" title="Sprache · Language"
 						><button type="button" data-g="de">DE</button><button type="button" data-g="en">EN</button
 						><button type="button" data-g="both">DE+EN</button></span
-					>
+					><button type="button" id="thm" class="thm" title="Hell / Dunkel" aria-label="Hell / Dunkel">◐</button>
 				</nav>
 				<div id="cardsBar">
 					<div class="qwrap">
@@ -107,6 +121,23 @@
 								<option value="" data-en="all topics">alle Themen</option>
 							</select></label
 						>
+						<span class="kf" id="kf"
+							><label
+								><span data-en="Card type:">Kartenart:</span>
+								<select id="fArt"></select></label
+							><label
+								><span data-en="Attribute:">Attribut:</span>
+								<select id="fAt"></select></label
+							><label
+								><span data-en="Type:">Typ:</span>
+								<select id="fRa"></select></label
+							><label
+								><span data-en="Level:">Stufe:</span>
+								<select id="fLv"></select></label
+						></span>
+						<button type="button" id="deckT" class="deckT" aria-expanded="false">
+							<span data-en="🃏 Check a deck list">🃏 Deckliste prüfen</span>
+						</button>
 						<select id="lang" hidden>
 							<option value="both">Deutsch + Englisch</option>
 							<option value="de">nur Deutsch</option>
@@ -169,6 +200,53 @@
 			<p id="lbP" style="font-size: 13px; color: var(--mut); margin: 12px 0 0"></p>
 		</div>
 		<main class="wrap" id="cardsView">
+			<!-- Deckliste prüfen (Knopf "Deckliste prüfen" unter "Filter & Ansicht"); solange eine geprüfte Liste offen ist,
+				zeigt die Kartenliste nur deren Karten -->
+			<section id="deckBox" class="deckBox" hidden aria-labelledby="deckH">
+				<div class="dkHead">
+					<h2 id="deckH" data-en="Check a deck list">Deckliste prüfen</h2>
+					<button
+						type="button"
+						id="deckX"
+						class="dkX"
+						title="Schließen und wieder alle Karten zeigen"
+						data-en-t="Close and show all cards again"
+						aria-label="Schließen"
+						data-en-al="Close"
+					>
+						✕
+					</button>
+				</div>
+				<div id="deckForm">
+					<p
+						class="dkInfo"
+						data-en="One card per line, e.g. “3 Judgment Dragon”, “Mystical Space Typhoon x2” or a passcode. A .ydk file or a ydke:// link works too. The page checks the Edison banlist, copies and deck size, then shows only the cards from your list with their rulings."
+					>
+						Je Zeile eine Karte, z. B. „3 Judgment Dragon“, „Mystical Space Typhoon x2“ oder ein Passcode. Eine
+						.ydk-Datei oder ein ydke://-Link geht auch. Die Seite prüft Edison-Bannliste, Anzahl und Deckgröße und zeigt
+						danach nur die Karten aus deiner Liste mit ihren Rulings.
+					</p>
+					<textarea
+						id="deckIn"
+						rows="7"
+						spellcheck="false"
+						autocomplete="off"
+						aria-label="Deckliste"
+						data-en-al="Deck list"
+						placeholder="3 Judgment Dragon&#10;2 Lightsworn Sabre&#10;Mystical Space Typhoon x2&#10;…"
+						data-en-ph="3 Judgment Dragon&#10;2 Lightsworn Sabre&#10;Mystical Space Typhoon x2&#10;…"
+					></textarea>
+					<div class="dkBtns">
+						<button type="button" id="deckGo" class="dkGo"><span data-en="Check">Prüfen</span></button
+						><label class="dkFile"
+							><span data-en="Open .ydk file">.ydk-Datei öffnen</span>
+							<input type="file" id="deckFile" accept=".ydk,.txt,text/plain"
+						/></label>
+					</div>
+				</div>
+				<div id="deckOut" role="status" tabindex="-1"></div>
+				<button type="button" id="deckEd" class="dkEd" hidden><span data-en="Edit list">Liste ändern</span></button>
+			</section>
 			<div id="list"></div>
 			<button id="more" hidden>Mehr anzeigen</button>
 		</main>
@@ -472,6 +550,39 @@
 					const b = e.target.closest("button");
 					if (b && b.dataset.g !== ED.g) ED.set(b.dataset.g);
 				});
+				// Hell/Dunkel-Schalter: wechselt zwischen hell und dunkel. Ist das Ergebnis gleich der Einstellung des Geräts,
+				// gilt wieder "wie das Gerät" (nichts gemerkt). Gemerkt in localStorage "edTheme", gesetzt schon im <head>.
+				{
+					const b = document.getElementById("thm"),
+						h = document.documentElement,
+						mq = matchMedia("(prefers-color-scheme: dark)");
+					const cur = () => h.dataset.theme || (mq.matches ? "dark" : "light");
+					const lab = () => {
+						const d = cur() === "dark";
+						b.textContent = d ? "☀\ufe0e" : "☾\ufe0e";
+						b.title = d
+							? ED.T("Helle Farben einschalten", "Switch to light colours")
+							: ED.T("Dunkle Farben einschalten", "Switch to dark colours");
+						b.setAttribute("aria-label", b.title);
+					};
+					b.addEventListener("click", () => {
+						const n = cur() === "dark" ? "light" : "dark",
+							dev = mq.matches ? "dark" : "light";
+						if (n === dev) delete h.dataset.theme;
+						else h.dataset.theme = n;
+						document.querySelectorAll('meta[name="theme-color"]').forEach((m, i) => {
+							m.content = n === dev ? (i ? "#141416" : "#f6f5f2") : n === "dark" ? "#141416" : "#f6f5f2";
+						});
+						try {
+							if (n === dev) localStorage.removeItem("edTheme");
+							else localStorage.setItem("edTheme", n);
+						} catch (e) {}
+						lab();
+					});
+					if (mq.addEventListener) mq.addEventListener("change", lab);
+					document.addEventListener("edgl", lab);
+					lab();
+				}
 				// Stand der Seite in der Fusszeile (aus <meta name="ed-stand">, setzt die GitHub Action)
 				{
 					const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(
@@ -597,6 +708,15 @@
 					REPO: REPO,
 					SITE: SITE,
 					url: url,
+					// Ordnername der Vorschauseite je Karte (SITE + "k/<slug>/", Knopf "Link teilen"); gleiche Regel wie slug() in
+					// tools/vorschau_seiten.py, der Kurztest vergleicht beide
+					slug: (n) =>
+						String(n)
+							.toLowerCase()
+							.normalize("NFKD")
+							.replace(/[\u0300-\u036f]/g, "")
+							.replace(/[^a-z0-9]+/g, "-")
+							.replace(/^-+|-+$/g, ""),
 					card(c) {
 						const n = c.en + (c.de && c.de !== c.en ? " / " + c.de : "");
 						const pc = []
@@ -759,6 +879,9 @@
 					const al = (c.al || []).concat(xAl(c));
 					c.k = [c.en, c.de, ...al].map(tight).join("|");
 					c.kw = [c.en, c.de, ...al].map(norm).join(" | ");
+					// Abkürzungen (page.ab, tools/abkuerzungen.py) nur als ganzes Wort: "MST" findet Mystical Space Typhoon,
+					// aber "ms" nicht jede Karte mit "MS" im Kürzel
+					c.abk = (c.ab || []).map(tight);
 				}
 				const hasR = (c) => !!(c.r || c.er || c.nr || c.np || c.fq || c.y || c.ar);
 				C.forEach((c, i) => {
@@ -1326,7 +1449,9 @@
 						"</p>"
 					);
 				}
-				const FSTEP = matchMedia("(max-width:700px)").matches ? 10 : 40;
+				// FAQs in der Karte: je FSTEP auf einmal (am Handy 10, am PC 40), danach "Weitere FAQs anzeigen"
+				const FSTEP = matchMedia("(max-width:700px)").matches ? 10 : 40,
+					FFIRST = FSTEP;
 				function fboth(en, de) {
 					const L = $("lang").value;
 					const P = '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>";
@@ -1340,12 +1465,12 @@
 						"</div></div>"
 					);
 				}
-				function faqItems(c, from) {
+				function faqItems(c, from, k) {
 					const tp = $("topic").value;
 					let ids = c.fq || [];
 					if (tp) ids = ids.filter((j) => F.items[j].t.includes(tp));
 					let h = "";
-					ids.slice(from, from + FSTEP).forEach((j) => {
+					ids.slice(from, from + (k || FSTEP)).forEach((j) => {
 						const it = F.items[j];
 						const oth = (it.c || []).filter((n) => tight(n) !== tight(c.en) && tight(n) !== tight(c.nn || ""));
 						const chips =
@@ -1396,7 +1521,7 @@
 				function faq(c) {
 					const tp = $("topic").value;
 					const all = (c.fq || []).length;
-					const [h0, n] = faqItems(c, 0);
+					const [h0, n] = faqItems(c, 0, FFIRST);
 					const u = c.gf
 						? "https://edisonrulings.org/"
 						: F.slug[c.en] || F.slug[c.nn]
@@ -1425,15 +1550,19 @@
 						'</div><div class="fl">' +
 						h0 +
 						"</div>";
-					if (n > FSTEP)
-						h +=
-							'<button type="button" class="fmore" data-k="' +
-							FSTEP +
-							'">' +
-							T("Weitere FAQs anzeigen (", "Show more FAQs (") +
-							(n - FSTEP) +
-							")</button>";
+					if (n > FFIRST) h += fmoreH(FFIRST, n);
 					return h + "</section>";
+				}
+				// Knopf unter den FAQs einer Karte: "Weitere FAQs anzeigen (n)" lädt FSTEP nach
+				function fmoreH(k, n) {
+					return (
+						'<div class="fmw"><button type="button" class="fmore" data-k="' +
+						k +
+						'">' +
+						T("Weitere FAQs anzeigen (", "Show more FAQs (") +
+						(n - k) +
+						")</button></div>"
+					);
 				}
 				function alignBan(d) {
 					const t = d.querySelector("summary .tags"),
@@ -1461,9 +1590,10 @@
 					let h = "";
 					const sc = new Set();
 					if (c.gf) {
-						b.innerHTML = faq(c) + (window.ED_GH ? ED_GH.card(c) : "");
+						b.innerHTML = ctools(c) + faq(c) + (window.ED_GH ? ED_GH.card(c) : "");
 						return b;
 					}
+					h += ctools(c);
 					const banH =
 						c.b != null
 							? '<span class="ban b' +
@@ -1490,7 +1620,8 @@
 					if (c.t && !c.g)
 						h +=
 							'<div class="meta">' +
-							esc(ty(c.t)) +
+							esc(tyX(c)) +
+							kwH(c) +
 							(c.d ? T(" · seit ", " · since ") + esc(EN() ? c.d : deD(c.d)) : "") +
 							(c.fs
 								? T(" · erstes TCG-Set: ", " · first TCG set: ") +
@@ -1503,6 +1634,8 @@
 								: "") +
 							(c.pc ? ' <span class="pcm">· Passcode ' + pcH(c, pcQ(tight(q.value))) + "</span>" : "") +
 							(c.al ? T(" · früher: ", " · formerly: ") + esc(c.al.join(" / ")) : "") +
+							(c.ab ? T(" · Abkürzung: ", " · abbreviation: ") + esc(c.ab.join(", ")) : "") +
+							tgH(c) +
 							(banH ? " " + banH : "") +
 							"</div>";
 					else if (banH) h += "<div>" + banH + "</div>";
@@ -1711,7 +1844,7 @@
 						return;
 					}
 					const c = res[0];
-					if (res.length === 1 || tight(c.en) === tq || tight(c.de || "") === tq) {
+					if (res.length === 1 || tight(c.en) === tq || tight(c.de || "") === tq || c.abk.includes(tq)) {
 						const d = list.querySelector("details");
 						if (d && !d.open) d.open = true;
 					}
@@ -1737,9 +1870,16 @@
 					const words = nq.split(" ").filter(Boolean);
 					const lq = raw.toLowerCase();
 					const pcq = pcQ(tq);
-					let pool = only ? C.filter((c) => c.hasR || (tq && (tight(c.en) === tq || tight(c.de) === tq))) : C;
+					// Deckliste aktiv: nur die Karten daraus (auch ohne Rulings); sonst wie gewohnt
+					let pool = deck
+						? C.filter((c) => deck.has(c.i))
+						: only
+							? C.filter((c) => c.hasR || (tq && (tight(c.en) === tq || tight(c.de) === tq || c.abk.includes(tq))))
+							: C;
 					const tp = $("topic").value;
 					if (tp) pool = pool.filter((c) => c.fq && c.fq.some((j) => F.items[j].t.includes(tp)));
+					const kfA = kfOn();
+					if (kfA) pool = pool.filter(kfOk);
 					if (!tq) {
 						res = pool;
 					} else {
@@ -1751,6 +1891,8 @@
 								de = tight(c.de);
 							if (en === tq || de === tq)
 								s = lq && (c.en.toLowerCase() === lq || (c.de || "").toLowerCase() === lq) ? 101 : 100; // exakte Schreibweise vor Variante
+							else if (c.abk.includes(tq))
+								s = 99; // Abkürzung (MST, LADD …) direkt nach dem genauen Namen
 							else if (en.startsWith(tq) || de.startsWith(tq)) s = 80;
 							else if (c.k.includes(tq)) s = 60;
 							else if (words.every((w) => c.kw.includes(w))) s = 50;
@@ -1779,16 +1921,33 @@
 						const b = [];
 						const k = (x, de, en) => '<button type="button" data-x="' + x + '">' + T(de, en) + "</button>";
 						if (tq && !full) b.push(k("full", "Auch im Ruling-Text suchen", "Also search ruling text"));
-						if (only) b.push(k("onlyR", "Auch Karten ohne Rulings zeigen", "Also show cards without rulings"));
+						if (only && !deck) b.push(k("onlyR", "Auch Karten ohne Rulings zeigen", "Also show cards without rulings"));
 						if (tp) b.push(k("topic", "FAQ-Thema zurücksetzen", "Clear FAQ topic"));
+						if (kfA) b.push(k("kf", "Kartenfilter zurücksetzen", "Clear card filters"));
+						const dm = pcq ? [] : dym(tq);
 						list.innerHTML =
 							'<div class="empty">' +
 							T("Keine Karte gefunden.", "No card found.") +
-							(b.length ? "<br>" + T("Tipp: ", "Tip: ") + b.join(" ") : "") +
+							(dm.length
+								? '<div class="dym">' +
+									T("Meinten Sie: ", "Did you mean: ") +
+									dm
+										.map(
+											(c) =>
+												'<button type="button" data-n="' +
+												esc(c.en) +
+												'">' +
+												esc(ED.g === "de" && c.de ? c.de : c.en) +
+												"</button>",
+										)
+										.join(" ") +
+									"</div>"
+								: "") +
+							(b.length ? (dm.length ? "" : "<br>") + T("Tipp: ", "Tip: ") + b.join(" ") : "") +
 							"</div>";
 					}
 					const nf = (x) => x.toLocaleString(EN() ? "en-US" : "de-DE"),
-						tot = tp || only ? pool.length : C.length;
+						tot = tp || only || deck || kfA ? pool.length : C.length;
 					cnt.textContent =
 						nf(res.length) +
 						T(" von ", " of ") +
@@ -1799,9 +1958,11 @@
 									: T(" Karten mit FAQ zu „", " cards with FAQ on “")) +
 								tl(tp) +
 								T("“ angezeigt.", "” shown.")
-							: tot === 1
-								? T(" Karte angezeigt.", " card shown.")
-								: T(" Karten angezeigt.", " cards shown."));
+							: deck
+								? T(" Karten aus der Deckliste angezeigt.", " cards from the deck list shown.")
+								: tot === 1
+									? T(" Karte angezeigt.", " card shown.")
+									: T(" Karten angezeigt.", " cards shown."));
 					if (!faqSt) cnt.textContent += T(" FAQs werden geladen …", " Loading FAQs …");
 					if (window.edOptAct) window.edOptAct();
 					if (wantOpen) {
@@ -1813,6 +1974,7 @@
 						openLater = false;
 						hashOpen();
 					}
+					docT();
 				}
 				function page() {
 					const terms = q.value.trim().split(/\s+/).filter(Boolean);
@@ -1833,6 +1995,11 @@
 					if (x) {
 						const k = x.dataset.x,
 							el = $(k);
+						if (k === "kf") {
+							kfReset();
+							search();
+							return;
+						}
 						if (k === "full") el.checked = true;
 						else if (k === "onlyR") el.checked = false;
 						else el.value = "";
@@ -1851,15 +2018,32 @@
 					if (fm) {
 						const d = fm.closest("details");
 						const c = C[+d.dataset.i];
-						const k = +fm.dataset.k;
-						const [h, n] = faqItems(c, k);
-						fm.previousElementSibling.insertAdjacentHTML("beforeend", h);
-						const k2 = k + FSTEP;
-						if (k2 >= n) fm.remove();
+						const k = +fm.dataset.k,
+							w = fm.closest(".fmw");
+						const [h, n] = faqItems(c, k, FSTEP);
+						w.previousElementSibling.insertAdjacentHTML("beforeend", h);
+						const k2 = d.querySelectorAll(".sec.faq .qa").length;
+						const fo = document.activeElement === fm;
+						if (k2 >= n) w.remove();
 						else {
-							fm.dataset.k = k2;
-							fm.textContent = T("Weitere FAQs anzeigen (", "Show more FAQs (") + (n - k2) + ")";
+							w.outerHTML = fmoreH(k2, n);
+							if (fo) d.querySelector(".fmore").focus();
 						}
+						return;
+					}
+					const dy = e.target.closest(".dym button[data-n]");
+					if (dy) {
+						openCard(dy.dataset.n);
+						return;
+					}
+					const sh = e.target.closest(".shr");
+					if (sh) {
+						share(C[+sh.closest("details").dataset.i], sh);
+						return;
+					}
+					const jb = e.target.closest(".jmp button[data-j]");
+					if (jb) {
+						jump(jb);
 						return;
 					}
 					const rl = e.target.closest("a.rl");
@@ -1974,6 +2158,632 @@
 					if (b) setLay(b.dataset.l);
 				});
 				more.addEventListener("click", page);
+
+				// ---- Kartenwerte (tools/kartenwerte.py): Art, Attribut, Typ, Stufe, ATK/DEF in der Karte und als Filter ----
+				// Spielbegriffe wie ty(): Deutsch nur bei "DE", sonst Englisch
+				const gt = (de, en) => (ED.g === "de" ? de : en);
+				const ATDE = {
+					DARK: "FINSTERNIS",
+					LIGHT: "LICHT",
+					EARTH: "ERDE",
+					WATER: "WASSER",
+					FIRE: "FEUER",
+					WIND: "WIND",
+					DIVINE: "GÖTTLICH",
+				};
+				const RADE = {
+					Aqua: "Aqua",
+					Beast: "Ungeheuer",
+					"Beast-Warrior": "Ungeheuer-Krieger",
+					Dinosaur: "Dinosaurier",
+					Dragon: "Drache",
+					Fairy: "Fee",
+					Fiend: "Unterweltler",
+					Fish: "Fisch",
+					Insect: "Insekt",
+					Machine: "Maschine",
+					Plant: "Pflanze",
+					Psychic: "Psi",
+					Pyro: "Pyro",
+					Reptile: "Reptil",
+					Rock: "Fels",
+					"Sea Serpent": "Seeschlange",
+					Spellcaster: "Hexer",
+					Thunder: "Donner",
+					Warrior: "Krieger",
+					"Winged Beast": "Geflügeltes Ungeheuer",
+					Zombie: "Zombie",
+					"Divine-Beast": "Göttliches Ungeheuer",
+				};
+				const STDE = {
+					s: {
+						Normal: ["Normale Zauberkarte", "Normal Spell Card"],
+						"Quick-Play": ["Schnellzauberkarte", "Quick-Play Spell Card"],
+						Continuous: ["Permanente Zauberkarte", "Continuous Spell Card"],
+						Equip: ["Ausrüstungszauberkarte", "Equip Spell Card"],
+						Field: ["Feldzauberkarte", "Field Spell Card"],
+						Ritual: ["Ritualzauberkarte", "Ritual Spell Card"],
+					},
+					t: {
+						Normal: ["Normale Fallenkarte", "Normal Trap Card"],
+						Continuous: ["Permanente Fallenkarte", "Continuous Trap Card"],
+						Counter: ["Konterfallenkarte", "Counter Trap Card"],
+					},
+				};
+				// m Monster, s Zauber, t Falle, "" Gruppe
+				const kind = (c) => (c.g ? "" : /Spell/.test(c.t) ? "s" : /Trap/.test(c.t) ? "t" : c.at ? "m" : "");
+				function tyX(c) {
+					const k = kind(c),
+						st = (k === "s" || k === "t") && c.ra && STDE[k][c.ra];
+					return st ? gt(st[0], st[1]) : ty(c.t);
+				}
+				function kwH(c) {
+					if (kind(c) !== "m") return "";
+					const v = (x) => (x < 0 ? "?" : String(x)),
+						o = [];
+					if (c.at) o.push(gt(ATDE[c.at] || c.at, c.at));
+					if (c.lv != null) o.push(gt("Stufe ", "Level ") + c.lv);
+					if (c.ra) o.push(gt(RADE[c.ra] || c.ra, c.ra));
+					if (c.ak != null) o.push("ATK " + v(c.ak) + " / DEF " + v(c.df));
+					return o.length ? ' · <span class="kw">' + esc(o.join(" · ")) + "</span>" : "";
+				}
+				// zielt / zielt nicht (tools/zielt.py, Quelle edisonrulings.org); bei Monstern ohne Effekt nicht
+				function tgH(c) {
+					if (c.tg == null || /^Normal/.test(c.t || "")) return "";
+					const n = EN() ? c.tgn : c.tgnDe || c.tgn;
+					return (
+						' <span class="tgt ' +
+						(c.tg ? "y" : "n") +
+						'" title="' +
+						esc(
+							T(
+								"Bestimmt die Karte ein Ziel? Quelle: edisonrulings.org",
+								"Does the card target? Source: edisonrulings.org",
+							),
+						) +
+						'">' +
+						(c.tg ? "🎯 " + T("Zielt", "Targets") + (n ? ": " + esc(n) : "") : T("Zielt nicht", "Does not target")) +
+						"</span>"
+					);
+				}
+				const KF = ["fArt", "fAt", "fRa", "fLv"];
+				const ART = [
+					[
+						["Monster", "Monsters"],
+						[
+							["m", "Monster (alle)", "Monsters (all)"],
+							["m:Normal", "Normale Monster", "Normal Monsters"],
+							["m:Fusion", "Fusionsmonster", "Fusion Monsters"],
+							["m:Synchro", "Synchromonster", "Synchro Monsters"],
+							["m:Ritual", "Ritualmonster", "Ritual Monsters"],
+							["m:Tuner", "Empfängermonster", "Tuner Monsters"],
+							["m:Flip", "Flippeffektmonster", "Flip Effect Monsters"],
+							["m:Gemini", "Zwillingsmonster", "Gemini Monsters"],
+							["m:Union", "Union-Monster", "Union Monsters"],
+							["m:Spirit", "Spiritmonster", "Spirit Monsters"],
+							["m:Toon", "Toonmonster", "Toon Monsters"],
+						],
+					],
+					[
+						["Zauberkarten", "Spell Cards"],
+						[
+							["s", "Zauberkarten (alle)", "Spell Cards (all)"],
+							["s:Normal", "Normale Zauber", "Normal Spells"],
+							["s:Quick-Play", "Schnellzauber", "Quick-Play Spells"],
+							["s:Continuous", "Permanente Zauber", "Continuous Spells"],
+							["s:Equip", "Ausrüstungszauber", "Equip Spells"],
+							["s:Field", "Feldzauber", "Field Spells"],
+							["s:Ritual", "Ritualzauber", "Ritual Spells"],
+						],
+					],
+					[
+						["Fallenkarten", "Trap Cards"],
+						[
+							["t", "Fallenkarten (alle)", "Trap Cards (all)"],
+							["t:Normal", "Normale Fallen", "Normal Traps"],
+							["t:Continuous", "Permanente Fallen", "Continuous Traps"],
+							["t:Counter", "Konterfallen", "Counter Traps"],
+						],
+					],
+				];
+				function kfArt(c, v) {
+					const [k, s] = v.split(":");
+					if (kind(c) !== k) return false;
+					return !s || (k === "m" ? (c.t || "").includes(s) : c.ra === s);
+				}
+				const kfOn = () => KF.some((id) => $(id).value);
+				function kfOk(c) {
+					const a = $("fArt").value,
+						at = $("fAt").value,
+						ra = $("fRa").value,
+						lv = $("fLv").value;
+					if (a && !kfArt(c, a)) return false;
+					if ((at || ra || lv) && kind(c) !== "m") return false;
+					return !(at && c.at !== at) && !(ra && c.ra !== ra) && !(lv && String(c.lv) !== lv);
+				}
+				function kfReset() {
+					KF.forEach((id) => ($(id).value = ""));
+				}
+				function kfOpts() {
+					const o = (v, t) => '<option value="' + esc(v) + '">' + esc(t) + "</option>",
+						all = o("", T("alle", "all")),
+						loc = EN() ? "en" : "de";
+					const fill = (id, h) => {
+						const s = $(id),
+							v = s.value;
+						s.innerHTML = h;
+						s.value = v;
+						if (s.value !== v) s.value = "";
+					};
+					const zahl = (f) => {
+						const m = {};
+						C.forEach((c) => {
+							const k = kind(c) === "m" ? f(c) : null;
+							if (k != null && k !== "") m[k] = (m[k] || 0) + 1;
+						});
+						return m;
+					};
+					fill(
+						"fArt",
+						all +
+							ART.map(
+								([g, a]) =>
+									'<optgroup label="' +
+									esc(T(g[0], g[1])) +
+									'">' +
+									a
+										.map(([v, de, en]) => {
+											const n = C.reduce((s, c) => s + (kfArt(c, v) ? 1 : 0), 0);
+											return n ? o(v, T(de, en) + " (" + n + ")") : "";
+										})
+										.join("") +
+									"</optgroup>",
+							).join(""),
+					);
+					const at = zahl((c) => c.at),
+						ra = zahl((c) => c.ra),
+						lv = zahl((c) => c.lv);
+					const srt = (m, L) =>
+						Object.keys(m)
+							.map((k) => [k, L(k)])
+							.sort((a, b) => a[1].localeCompare(b[1], loc))
+							.map(([k, l]) => o(k, l + " (" + m[k] + ")"))
+							.join("");
+					fill("fAt", all + srt(at, (k) => T(ATDE[k] || k, k)));
+					fill("fRa", all + srt(ra, (k) => T(RADE[k] || k, k)));
+					fill(
+						"fLv",
+						all +
+							Object.keys(lv)
+								.sort((a, b) => a - b)
+								.map((k) => o(k, k + " (" + lv[k] + ")"))
+								.join(""),
+					);
+				}
+				kfOpts();
+				KF.forEach((id) => $(id).addEventListener("change", search));
+
+				// ---- "Meinten Sie …?" bei Tippfehlern (keine Karte gefunden) ----
+				// Abstand nach Damerau (Tauschen zweier Buchstaben zählt 1), bricht ab, sobald er über max liegt
+				function osa(a, b, max) {
+					const la = a.length,
+						lb = b.length;
+					if (Math.abs(la - lb) > max) return max + 1;
+					let p2 = null,
+						p = [];
+					for (let j = 0; j <= lb; j++) p[j] = j;
+					for (let i = 1; i <= la; i++) {
+						const cur = [i];
+						let mn = i;
+						for (let j = 1; j <= lb; j++) {
+							let v = Math.min(p[j] + 1, cur[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+							if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, p2[j - 2] + 1);
+							cur[j] = v;
+							if (v < mn) mn = v;
+						}
+						if (mn > max) return max + 1;
+						p2 = p;
+						p = cur;
+					}
+					return p[lb];
+				}
+				// bis zu 3 Karten, deren Name (DE, EN, früher) dem Suchtext ähnelt; Namensanfang zählt einen halben Fehler mehr
+				function dym(tq) {
+					if (tq.length < 4) return [];
+					const max = tq.length < 5 ? 1 : tq.length < 9 ? 2 : 3,
+						best = [];
+					for (const c of C) {
+						if (c.gf) continue;
+						let d = max + 1;
+						for (const k of c.k.split("|")) {
+							if (!k) continue;
+							d = Math.min(d, osa(tq, k, max));
+							for (let L = tq.length - 1; L <= tq.length + 1; L++)
+								if (L >= 4 && L < k.length) d = Math.min(d, osa(tq, k.slice(0, L), max) + 0.5);
+						}
+						if (d <= max) best.push([d, c]);
+					}
+					best.sort((a, b) => a[0] - b[0] || b[1].hasR - a[1].hasR || a[1].en.localeCompare(b[1].en));
+					return best.slice(0, 3).map((x) => x[1]);
+				}
+
+				// ---- Werkzeugzeile oben in jeder Karte: Link teilen, zu den Abschnitten springen ----
+				const cname = (c) => (ED.g === "de" && c.de ? c.de : c.en);
+				const shrL = () => "🔗 " + T("Link teilen", "Share link");
+				function ctools(c) {
+					const s = [];
+					// am Handy nur ".com" und ".net" (CSS blendet "edisonformat" aus)
+					if (!c.gf) s.push(["com", '<span class="lg">edisonformat</span>.com']);
+					if (!c.g) s.push(["net", '<span class="lg">edisonformat</span>.net']);
+					if (c.fq) s.push(["faq", "FAQ (" + c.fq.length + ")"]);
+					return (
+						'<div class="ctools"><button type="button" class="shr" title="' +
+						esc(
+							T(
+								"Link zu dieser Karte kopieren oder teilen (mit Vorschau in WhatsApp, Discord …)",
+								"Copy or share a link to this card (with preview in WhatsApp, Discord …)",
+							),
+						) +
+						'">' +
+						shrL() +
+						"</button>" +
+						(s.length > 1
+							? '<span class="jmp"><span>' +
+								T("Springen zu:", "Jump to:") +
+								"</span>" +
+								s.map(([k, l]) => '<button type="button" data-j="' + k + '">' + l + "</button>").join("") +
+								"</span>"
+							: "") +
+						"</div>"
+					);
+				}
+				function shareUrl(c) {
+					const site = window.ED_GH && ED_GH.SITE;
+					if (site && !c.gf && location.hostname === new URL(site).hostname)
+						return site + "k/" + ED_GH.slug(c.en) + "/";
+					return location.href.split("#")[0] + "#" + encodeURIComponent(c.en);
+				}
+				function share(c, b) {
+					const u = shareUrl(c),
+						t = cname(c) + " – Edison-Format Rulings";
+					const zeig = (m) => {
+						b.textContent = m;
+						clearTimeout(b._t);
+						b._t = setTimeout(() => (b.textContent = shrL()), 2500);
+					};
+					const manuell = () => {
+						// weder Teilen noch Zwischenablage: Link zum Markieren anzeigen
+						let i = b.parentNode.querySelector(".shrU");
+						if (!i) {
+							i = document.createElement("input");
+							i.className = "shrU";
+							i.readOnly = true;
+							i.setAttribute("aria-label", T("Link zu dieser Karte", "Link to this card"));
+							b.after(i);
+						}
+						i.value = u;
+						i.focus();
+						i.select();
+					};
+					if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+						navigator.share({ title: t, url: u }).catch((e) => {
+							if (!e || e.name !== "AbortError") manuell();
+						});
+						return;
+					}
+					const alt = () => {
+						const ta = document.createElement("textarea");
+						ta.value = u;
+						ta.setAttribute("readonly", "");
+						ta.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+						document.body.appendChild(ta);
+						ta.select();
+						let ok = false;
+						try {
+							ok = document.execCommand("copy");
+						} catch (e) {}
+						ta.remove();
+						b.focus();
+						if (ok) zeig("✓ " + T("Link kopiert", "Link copied"));
+						else manuell();
+					};
+					if (navigator.clipboard && window.isSecureContext)
+						navigator.clipboard.writeText(u).then(() => zeig("✓ " + T("Link kopiert", "Link copied")), alt);
+					else alt();
+				}
+				function jump(b) {
+					const s = b.closest(".body").querySelector(".sec." + b.dataset.j);
+					if (!s) return;
+					const nt = s.querySelector(".nt");
+					if (s.classList.contains("zu") && nt) nt.click();
+					s.scrollIntoView({
+						block: "start",
+						behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+					});
+					if (nt) nt.focus({ preventScroll: true });
+				}
+				// Titel im Browser-Tab: geöffnete Karte, Regelthema oder FAQ (beim Teilen und in Lesezeichen erkennbar)
+				const T0 = document.title;
+				function docT() {
+					let t = "";
+					const v = curV();
+					if (v === "cards") {
+						const d = list.querySelector("details.c[open]");
+						if (d && !($("open").checked && res.length > 1)) t = cname(C[+d.dataset.i]);
+					} else if (v === "faq") t = T("FAQ (Karten-Interaktionen)", "FAQ (Card Interactions)");
+					else {
+						const r = R.topics.find((x) => x.id === curRule);
+						t = r ? (EN() ? r.t : r.td || r.t) : T("Regeln", "Rules");
+					}
+					const n = t ? t + " – Edison-Format Rulings" : T0;
+					if (document.title !== n) document.title = n;
+				}
+				list.addEventListener("toggle", docT, true);
+
+				// ---- Tastatur: "/" springt ins Suchfeld, Esc leert es ----
+				document.addEventListener("keydown", (e) => {
+					if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+					const t = e.target;
+					if (t && t.closest && t.closest("input,textarea,select,[contenteditable]:not([contenteditable='false'])"))
+						return;
+					e.preventDefault();
+					if (curV() === "rules") $("tabs").querySelector('button[data-v="cards"]').click();
+					const f = curV() === "faq" ? $("fqq") : q;
+					f.focus();
+					f.select();
+				});
+				q.addEventListener("keydown", (e) => {
+					if (e.key !== "Escape" || !q.value) return;
+					e.preventDefault();
+					q.value = "";
+					search();
+					qHash();
+				});
+
+				// ---- Deckliste prüfen: Text ("3 Kartenname", "Name x3", Passcodes), .ydk-Datei oder ydke://-Link ----
+				let deck = null, // Kartennummern (c.i) der geprüften Liste; null = Liste nicht aktiv
+					deckR = null; // letztes Ergebnis (für den Sprachwechsel)
+				const PCX = new Map(),
+					NMX = new Map();
+				C.forEach((c) => {
+					if (c.g) return;
+					(c.pc || []).forEach((p) => PCX.set(pcN(p), c));
+					c.k.split("|").forEach((k) => k && !NMX.has(k) && NMX.set(k, c));
+				});
+				{
+					const ab = new Map();
+					C.forEach((c) => c.abk.forEach((a) => ab.set(a, ab.has(a) ? null : c)));
+					ab.forEach((c, a) => c && !NMX.has(a) && NMX.set(a, c)); // nur eindeutige Abkürzungen
+				}
+				const EXTRA = (c) => /Fusion|Synchro/.test(c.t || "");
+				function deckParse(txt) {
+					const z = { main: new Map(), extra: new Map(), side: new Map() },
+						bad = [];
+					const add = (w, c, n) => z[w].set(c, (z[w].get(c) || 0) + n);
+					txt = String(txt || "");
+					const y = /ydke:\/\/([A-Za-z0-9+/=]*)!([A-Za-z0-9+/=]*)!([A-Za-z0-9+/=]*)/.exec(txt);
+					if (y) {
+						["main", "extra", "side"].forEach((w, i) => {
+							let b = "";
+							try {
+								b = atob(y[i + 1]);
+							} catch (e) {}
+							for (let j = 0; j + 3 < b.length; j += 4) {
+								const p = String(
+									(b.charCodeAt(j) |
+										(b.charCodeAt(j + 1) << 8) |
+										(b.charCodeAt(j + 2) << 16) |
+										(b.charCodeAt(j + 3) << 24)) >>>
+										0,
+								);
+								const c = PCX.get(pcN(p));
+								if (c) add(w, c, 1);
+								else bad.push(p);
+							}
+						});
+						return { z, bad };
+					}
+					let w = "main";
+					for (let line of txt.split(/\r?\n/)) {
+						line = line.replace(/\s+/g, " ").trim();
+						if (!line) continue;
+						const lo = line.toLowerCase();
+						if (/^#\s*main/.test(lo)) w = "main";
+						else if (/^#\s*extra/.test(lo)) w = "extra";
+						else if (/^!\s*side/.test(lo)) w = "side";
+						if (/^(#|!|\/\/)/.test(line)) continue;
+						const l0 = line.replace(/^[-*•·]\s*/, "");
+						const wer = (x) => {
+							x = x.replace(/^["„“”']+|["„“”']+$/g, "").trim();
+							return /^\d{5,9}$/.test(x) ? PCX.get(pcN(x)) : NMX.get(tight(x));
+						};
+						// zuerst die ganze Zeile (Namen wie "7 Colored Fish"), dann "3 Name", "3x Name", "Name x3", "Name (x3)"
+						let n = 1,
+							nm = l0,
+							c = wer(l0),
+							m;
+						if (!c && (m = /^(\d{1,2})\s*[x×]?\s+(.+)$/i.exec(l0))) [n, nm, c] = [+m[1], m[2], wer(m[2])];
+						if (!c && (m = /^(.+?)\s*\(?\s*[x×]\s*(\d{1,2})\s*\)?$/i.exec(l0))) [n, nm, c] = [+m[2], m[1], wer(m[1])];
+						if (c) {
+							add(w, c, n);
+							continue;
+						}
+						// Überschriften wie "Main Deck:", "Extra Deck (6)", "Side", "Monsters (17)", "Zauber:"
+						const hd = lo
+							.replace(/[\d():\-–—[\]]+/g, " ")
+							.replace(/\s+/g, " ")
+							.trim();
+						const hm =
+							/^(?:(main|haupt|extra|side|neben) ?)?(?:deck)?$|^(?:monsters?|spells?|traps?|spell cards|trap cards|zauber(?:karten)?|fallen(?:karten)?|monsterkarten|effekt ?monster)$/.exec(
+								hd,
+							);
+						if (!hm || !hd) bad.push(l0);
+						else if (hm[1]) w = { main: "main", haupt: "main", extra: "extra", side: "side", neben: "side" }[hm[1]];
+					}
+					return { z, bad };
+				}
+				function deckCheck() {
+					const txt = $("deckIn").value;
+					try {
+						localStorage.setItem("edDeck", txt);
+					} catch (e) {}
+					deckR = deckParse(txt);
+					const all = deckOut();
+					deck = all.size ? new Set([...all.keys()].map((c) => c.i)) : null;
+					document.body.classList.toggle("deckOn", !!deck);
+					$("deckEd").hidden = !deck;
+					$("deckForm").hidden = !!deck;
+					q.value = "";
+					qHash();
+					search();
+					if (deck) $("deckOut").focus({ preventScroll: true });
+				}
+				// Ergebnis der Prüfung als Text (auch nach einem Sprachwechsel); gibt alle Karten mit Anzahl zurück
+				function deckOut() {
+					const { z, bad } = deckR;
+					const sum = (m) => [...m.values()].reduce((a, b) => a + b, 0);
+					const nM = sum(z.main),
+						nE = sum(z.extra),
+						nS = sum(z.side);
+					const all = new Map();
+					[z.main, z.extra, z.side].forEach((m) => m.forEach((n, c) => all.set(c, (all.get(c) || 0) + n)));
+					const nm = (c) => "„" + esc(cname(c)) + "“";
+					const P = []; // Probleme
+					if (all.size) {
+						if (nM < 40 || nM > 60)
+							P.push(
+								T("Main Deck: ", "Main Deck: ") +
+									nM +
+									T(" Karten – erlaubt sind 40 bis 60.", " cards – 40 to 60 allowed."),
+							);
+						if (nE > 15)
+							P.push(T("Extra Deck: ", "Extra Deck: ") + nE + T(" Karten – höchstens 15.", " cards – 15 at most."));
+						if (nS > 15)
+							P.push(T("Side Deck: ", "Side Deck: ") + nS + T(" Karten – höchstens 15.", " cards – 15 at most."));
+					}
+					all.forEach((n, c) => {
+						const lim = c.b == null ? 3 : [0, 1, 2, 0][c.b];
+						if (c.b === 0 || c.b === 3)
+							P.push(nm(c) + " – " + T("Edison-Bannliste: ", "Edison banlist: ") + BANL[c.b] + " (" + BANX[c.b] + ").");
+						else if (n > lim)
+							P.push(
+								nm(c) +
+									": " +
+									n +
+									T(" Exemplare – ", " copies – ") +
+									(c.b != null
+										? T("Edison-Bannliste: ", "Edison banlist: ") + BANL[c.b] + " (" + BANX[c.b] + ")."
+										: T("höchstens 3.", "3 at most.")),
+							);
+					});
+					z.main.forEach((n, c) => {
+						if (EXTRA(c))
+							P.push(
+								nm(c) +
+									T(" gehört ins Extra Deck, nicht ins Main Deck.", " belongs in the Extra Deck, not the Main Deck."),
+							);
+					});
+					z.extra.forEach((n, c) => {
+						if (!EXTRA(c))
+							P.push(
+								nm(c) +
+									T(" gehört ins Main Deck, nicht ins Extra Deck.", " belongs in the Main Deck, not the Extra Deck."),
+							);
+					});
+					let h = "";
+					if (!all.size && !bad.length) h = "<p>" + T("Keine Karten erkannt.", "No cards recognised.") + "</p>";
+					else {
+						h +=
+							'<p class="dkSum"><b>Main ' +
+							nM +
+							" · Extra " +
+							nE +
+							" · Side " +
+							nS +
+							"</b> – " +
+							all.size +
+							T(" verschiedene Karten", " different cards") +
+							"</p>";
+						if (bad.length) {
+							const sg = (x) => {
+								const d = /^\d+$/.test(x) ? [] : dym(tight(x));
+								return d.length ? T(" (meinten Sie „", " (did you mean “") + esc(cname(d[0])) + T("“?)", "”?)") : "";
+							};
+							P.push(
+								T(
+									"Nicht erkannt (nicht im Edison-Format oder Tippfehler): ",
+									"Not recognised (not in the Edison format or a typo): ",
+								) +
+									bad
+										.slice(0, 20)
+										.map((x) => "„" + esc(x) + "“" + sg(x))
+										.join(", ") +
+									(bad.length > 20 ? " …" : ""),
+							);
+						}
+						h += P.length
+							? '<ul class="dkP">' + P.map((x) => "<li>" + x + "</li>").join("") + "</ul>"
+							: '<p class="dkOk">✓ ' +
+								T("Bannliste, Anzahl und Deckgröße sind in Ordnung.", "Banlist, copies and deck size are fine.") +
+								"</p>";
+						if (all.size)
+							h +=
+								'<p class="dkN">' +
+								T(
+									"Unten stehen jetzt nur die Karten aus dieser Liste, mit allen Rulings und FAQs. Schließen (✕) zeigt wieder alle Karten.",
+									"Below are now only the cards from this list, with all rulings and FAQs. Close (✕) shows all cards again.",
+								) +
+								"</p>";
+					}
+					$("deckOut").innerHTML = h;
+					return all;
+				}
+				function deckShow(o) {
+					$("deckBox").hidden = !o;
+					$("deckT").setAttribute("aria-expanded", String(o));
+					if (o) {
+						$("deckForm").hidden = !!deck;
+						window.scrollTo(0, 0);
+						if (!deck) $("deckIn").focus({ preventScroll: true });
+					} else if (deck) {
+						deck = deckR = null;
+						document.body.classList.remove("deckOn");
+						$("deckOut").innerHTML = "";
+						$("deckEd").hidden = true;
+						search();
+					}
+				}
+				try {
+					$("deckIn").value = localStorage.getItem("edDeck") || "";
+				} catch (e) {}
+				$("deckT").addEventListener("click", () => {
+					if (curV() !== "cards") $("tabs").querySelector('button[data-v="cards"]').click();
+					deckShow($("deckBox").hidden);
+				});
+				$("deckX").addEventListener("click", () => {
+					deckShow(false);
+					$("deckT").focus();
+				});
+				$("deckGo").addEventListener("click", deckCheck);
+				$("deckEd").addEventListener("click", () => {
+					$("deckForm").hidden = false;
+					$("deckEd").hidden = true;
+					$("deckIn").focus();
+				});
+				$("deckFile").addEventListener("change", (e) => {
+					const f = e.target.files && e.target.files[0];
+					if (!f) return;
+					const r = new FileReader();
+					r.onload = () => {
+						$("deckIn").value = String(r.result || "");
+						e.target.value = "";
+						deckCheck();
+					};
+					r.readAsText(f);
+				});
+				document.addEventListener("edgl", () => {
+					if (deckR && !$("deckBox").hidden) deckOut();
+				});
 
 				// ---- Ansicht Karten-Interaktionen (FAQ), aufgebaut wie edisonrulings.org ----
 				const FBYEN = new Map();
@@ -2490,6 +3300,7 @@
 						if (location.hash.startsWith("#rules") || location.hash.startsWith("#faq"))
 							history.replaceState(null, "", location.pathname + location.search);
 					}
+					docT();
 				}
 				// Regelmenü: diese Themen fest oben direkt unter "Übersicht", danach alle anderen von A bis Z
 				const R_OBEN = ["original-documents", "time-rules"];
@@ -2550,6 +3361,7 @@
 				}
 				function showRule(id, how) {
 					curRule = id;
+					docT();
 					const b = $("rbody");
 					if (!faqOk) {
 						rShown = null;
@@ -2739,6 +3551,7 @@
 				document.addEventListener("edgl", () => {
 					const st = keepSt();
 					topicOpts();
+					kfOpts();
 					ruleNav();
 					if (document.body.classList.contains("rules")) showRule(curRule, "keep");
 					search();
@@ -3208,6 +4021,11 @@
 						document.getElementById("full").checked,
 						!document.getElementById("onlyR").checked,
 						document.getElementById("open").checked,
+						document.getElementById("fArt").value,
+						document.getElementById("fAt").value,
+						document.getElementById("fRa").value,
+						document.getElementById("fLv").value,
+						document.body.classList.contains("deckOn"),
 					].filter(Boolean).length;
 					a.textContent = n ? "· " + n + (window.ED_UI.g === "en" ? " active " : " aktiv ") : "";
 				}
