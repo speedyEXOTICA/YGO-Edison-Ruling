@@ -2,7 +2,7 @@
 
 [Deutsch](#-deutsch) · [English](#-english)
 
-**Alle Individual Card Rulings des Yu-Gi-Oh! Edison-Formats auf einer Seite, auf Deutsch und Englisch.**
+**Alle Individual Card Rulings des Yu-Gi-Oh! Edison-Formats auf einer Seite, auf Deutsch und Englisch.**<br>
 **All individual card rulings of the Yu-Gi-Oh! Edison format in one place, in German and English.**
 
 🌐 **Live:** https://rulings.speedy-tools.info/
