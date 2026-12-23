@@ -988,7 +988,8 @@
 						.filter((s) => s.trim());
 					return L.length === m.length ? L.map((s, i) => m[i] + " " + s).join("\n") : de;
 				}
-				// mehrere Leerzeichen mitten in einer Zeile (so in einigen PSCT der Quelle) als eines zeigen: .ps erhaelt Leerzeichen
+				// mehrere Leerzeichen mitten in einer Zeile (so in einigen PSCT und .net-Rulings der Quelle) als eines zeigen:
+				// .ps und .nr erhalten Leerzeichen (white-space: pre-wrap)
 				const ws1 = (s) => String(s || "").replace(/(\S)[ \t]{2,}(?=\S)/g, "$1 ");
 				function circN(s) {
 					return String(s || "").replace(/\((\d{1,2})\)/g, (m, n) =>
@@ -1187,8 +1188,11 @@
 						(ED.g === "de" ? "Karten-Rulings" : "Card Rulings") +
 						"</h2>" +
 						(c.nr
-							? both(bx(netList(netTxt(c.nr, true))), c.nrDe ? bx(netList(netTxt(c.nrDe, false))) : "", false) +
-								mkLeg(mkVis(c.nr, c.nrDe), sn)
+							? both(
+									bx(netList(netTxt(ws1(c.nr), true))),
+									c.nrDe ? bx(netList(netTxt(ws1(c.nrDe), false))) : "",
+									false,
+								) + mkLeg(mkVis(c.nr, c.nrDe), sn)
 							: '<p class="none">' +
 								T(
 									"Auf edisonformat.net keine Rulings für diese Karte.",
@@ -1471,9 +1475,18 @@
 								BANX[c.b] +
 								")</span>"
 							: "";
-					// Quelle .com: die Buchstabenseite der Karte (page.pg), sonst die Uebersicht aller Ruling-Seiten
-					const comU =
-						"https://www.edisonformat.com/rulings" + (c.r && /^[a-z0-9-]+$/.test(c.pg || "") ? "/" + c.pg : "");
+					// Quelle .com: die Ruling-Seite der Karte (page.pg; bei zwei Seiten eine Liste), sonst die Uebersicht aller
+					// Ruling-Seiten; bei Errata auch deren Seite (Ancient Fairy Dragon aus "Functional Errata", wie data/update/pruefung.py)
+					const COM = "https://www.edisonformat.com/";
+					const comL = []
+						.concat(c.pg || [])
+						.filter((p) => /^[a-z0-9-]+$/.test(p))
+						.map((p) => COM + "rulings/" + p);
+					if (!comL.length) comL.push(COM + "rulings");
+					if (c.er)
+						comL.push(
+							c.en === "Ancient Fairy Dragon" ? COM + "functional-errata.html" : COM + "rulings/relevant-errata",
+						);
 					if (c.t && !c.g)
 						h +=
 							'<div class="meta">' +
@@ -1501,11 +1514,9 @@
 						T("Abschnitt ein-/ausklappen", "Collapse/expand section") +
 						'">Edisonformat.com <span>(Historical, Pre-UTW Rulings)</span></div><div class="src">' +
 						T("Quelle:", "Source:") +
-						' <a href="' +
-						comU +
-						'" target="_blank" rel="noopener">' +
-						comU +
-						"</a></div>";
+						" " +
+						comL.map((u) => '<a href="' + u + '" target="_blank" rel="noopener">' + u + "</a>").join(" · ") +
+						"</div>";
 					if (!c.g && (c.x || c.ct || c.ctDe)) {
 						h += "<h2>" + (ED.g === "de" ? "Kartentext" : "Card Text") + "</h2>";
 						const tde = numDe(c.ct, numFix(c), c.dn);
@@ -1795,6 +1806,11 @@
 					if (window.edOptAct) window.edOptAct();
 					if (wantOpen) {
 						wantOpen = false;
+						hashOpen();
+					} else if (openLater && faqSt) {
+						// Kartenlink kam vor der FAQ (z. B. "Allgemeine FAQ"): erst jetzt, mit fertiger Trefferliste, aufklappen
+						// (nicht schon in faqDone: mit "Auch im Ruling-Text suchen" kommt die Liste erst nach dem Vorbereiten)
+						openLater = false;
 						hashOpen();
 					}
 				}
@@ -2427,6 +2443,7 @@
 					} catch (e) {}
 				}
 				function route(st) {
+					openLater = false; // neuer Link: ein noch wartender alter (vor dem Laden der FAQ) gilt nicht mehr
 					const hh = location.hash;
 					if (hh.startsWith("#rules")) {
 						const id = safeDec(hh.slice(7));
@@ -2795,10 +2812,6 @@
 					const st = keepSt();
 					search();
 					restSt(st);
-					if (openLater) {
-						openLater = false;
-						hashOpen();
-					}
 					if (curV() === "faq") {
 						fready = false;
 						fsearch();

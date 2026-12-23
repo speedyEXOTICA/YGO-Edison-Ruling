@@ -94,6 +94,21 @@ def getj(url, **kw):
 ALLOW = {'ul', 'ol', 'li', 'em', 'strong', 'b', 'i', 'u', 'br', 'p', 'a', 'sup', 'sub'}
 
 
+LINKS = 2  # Stand der Link-Regeln in clean(); steht je Quelle in meta.json (fehlt dort = 1, siehe vergleich())
+
+
+def link(href):
+    """Linkziel wie in den Kartendaten (seit 23.12.2026): https bleibt, web.archive.org wird https (dazu "http:/" in der
+    archivierten Adresse repariert), /home/… wird https://www.edisonformat.com/home/…, andere http-Ziele bleiben (z. B.
+    duelistgroundz.com, die Quellenverweise [REF] sollen nicht verloren gehen); alles andere (mailto:, #…) kein Link."""
+    href = (href or '').strip()
+    if href.startswith('/') and not href.startswith('//'):
+        return 'https://www.edisonformat.com' + href
+    href = re.sub(r'^http://web\.archive\.org/', 'https://web.archive.org/', href)
+    href = re.sub(r'^(https://web\.archive\.org/web/\d+[a-z_]*/https?:/)(?!/)', r'\1/', href)
+    return href if re.match(r'https?://', href) else None
+
+
 def clean(html):  # so stehen "r" und "er" in den Kartendaten (wie beim Bau der Seite)
     from bs4 import BeautifulSoup
     s = BeautifulSoup(html, 'lxml')
@@ -109,10 +124,11 @@ def clean(html):  # so stehen "r" und "er" in den Kartendaten (wie beim Bau der 
         href = t.get('href') if t.name == 'a' else None
         t.attrs = {}
         if t.name == 'a':
-            if href and href.startswith('https://'):
+            href = link(href)
+            if href:  # Reihenfolge der Attribute wie in data/js/cards-*.js
                 t['href'] = href
-                t['target'] = '_blank'
                 t['rel'] = 'noopener'
+                t['target'] = '_blank'
             else:
                 t.unwrap()
     b = s.body
@@ -283,6 +299,8 @@ def abruf(d, nur=None, log=print):
             data = fn()
             speichere(d, k, data)
             meta['anzahl'][k] = _count(k, data)
+            if k in ('com', 'errata'):  # nur diese beiden laufen durch clean()
+                meta.setdefault('links', {})[k] = LINKS
             log(f'{k}: ok ({meta["anzahl"][k]}) {time.time() - t0:.0f}s')
         except Exception as e:  # noqa: BLE001
             meta['fehler'][k] = str(e)[:500]
@@ -748,8 +766,13 @@ def feld_aenderung(B, i, feld, old_src, new_src, quelle, url, karte_src):
     B.add(kat, **ent)
 
 
-def vergleich_com(B, alt, neu):
+def ohne_links(html):
+    return re.sub(r'</?a\b[^>]*>', '', html or '')
+
+
+def vergleich_com(B, alt, neu, nur_text=False):
     S = B.S
+    gleich = (lambda a, b: ohne_links(a) == ohne_links(b)) if nur_text else (lambda a, b: a == b)
 
     def merged(lst):  # mehrere Abschnitte derselben Karte stehen auf der Seite mit <hr> verbunden
         m = {}
@@ -768,19 +791,20 @@ def vergleich_com(B, alt, neu):
         i = key[1] if key[0] == 'i' else None
         name = (x1 or x0)['name']
         url = COM + (x1 or x0)['pg']
-        if x0.get('html', '') != x1.get('html', ''):
+        if not gleich(x0.get('html', ''), x1.get('html', '')):
             feld_aenderung(B, i, 'r', x0.get('html', ''), x1.get('html', ''), 'edisonformat.com', url, name)
         if x0.get('text', '') != x1.get('text', ''):
             feld_aenderung(B, i, 'ct', x0.get('text', ''), x1.get('text', ''), 'edisonformat.com', url, name)
 
 
-def vergleich_errata(B, alt, neu):
+def vergleich_errata(B, alt, neu, nur_text=False):
     S = B.S
+    gleich = (lambda a, b: ohne_links(a) == ohne_links(b)) if nur_text else (lambda a, b: a == b)
     for key, url in (('relevant', COM + 'relevant-errata'), ('functional', FUNC_ERRATA)):
         a = {x['name']: x['html'] for x in alt.get(key, [])}
         n = {x['name']: x['html'] for x in neu.get(key, [])}
         for name in sorted(set(a) | set(n)):
-            if a.get(name, '') == n.get(name, ''):
+            if gleich(a.get(name, ''), n.get(name, '')):
                 continue
             nm = re.sub(r'\s*\(and all.*', '', name).strip()
             i = S.find_com(nm)
@@ -1076,10 +1100,13 @@ def vergleich(d_alt, d_neu, S):
                               'der alte Stand bleibt gespeichert. Das Prüfskript muss eventuell angepasst werden.')
             B.alt_behalten.add(k)
             continue
+        # alter Stand mit aelteren Link-Regeln (vor 23.12.2026 nur https-Links): einmal nur den Text vergleichen, sonst
+        # erschiene jede Karte mit http- oder /home/-Link als Aenderung; der neue Stand wird danach gespeichert
+        nur_text = ma.get('links', {}).get(k, 1) != mn.get('links', {}).get(k, 1)
         if k == 'com':
-            vergleich_com(B, A, N)
+            vergleich_com(B, A, N, nur_text)
         elif k == 'errata':
-            vergleich_errata(B, A, N)
+            vergleich_errata(B, A, N, nur_text)
         elif k == 'net':
             vergleich_net(B, A, N)
             neu_fehl = {x.split(':')[0] for x in N.get('fehlend', [])} - {x.split(':')[0] for x in A.get('fehlend', [])}

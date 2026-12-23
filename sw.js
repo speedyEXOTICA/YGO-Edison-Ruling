@@ -2,9 +2,11 @@
 	Muss neben index.html liegen: Ein Service Worker wirkt nur auf seinen eigenen Ordner und alles darunter.
 	Beim ersten Besuch (nur ueber https) legt er index.html, data/css/style.css, data/css/manifest.webmanifest,
 	die vier Dateien aus data/js, die Symbole und die zwei PDFs aus data/pdf (bei "Time Rule" verlinkt) im Browser ab.
-	Die Regelbuecher (data/pdf/RULEBOOK…, zusammen fast 8 MB) fehlen hier absichtlich: Sie werden erst beim Antippen geladen
+	Die Regelbuecher (REGELBUECHER, zusammen fast 8 MB) fehlen hier absichtlich: Sie werden erst beim Antippen geladen
 	und dabei in einem eigenen Speicher (PDFCACHE) abgelegt, der Updates ueberdauert. Ein Regelbuch, das einmal mit Internet
 	geoeffnet wurde, oeffnet sich danach auch offline; fuer ein noch nie geoeffnetes zeigt nurOnline() (unten) einen Hinweis.
+	Neue PDF in data/pdf: in FILES (immer offline) oder in REGELBUECHER (offline nach dem ersten Oeffnen) eintragen;
+	tests/seite.test.mjs prueft, dass jede PDF aus data/pdf in genau einer der beiden Listen steht.
 	Danach startet die Seite aus diesem Speicher, auch ohne Internet.
 	Updates: VERSION berechnet die GitHub Action "Seite aktualisieren" (tools/seite_aktualisieren.py) nach jedem
 	Hochladen aus dem Inhalt aller Dateien in FILES. Aendert sich eine Datei, aendert sich diese Datei, der Browser
@@ -13,8 +15,14 @@
 	Beim Oeffnen per Doppelklick (file://) wird er nicht benutzt. */
 const VERSION = "bfbf714550cd";
 const CACHE = "edison-" + VERSION;
-const PDFCACHE = "edison-pdf"; // beim Antippen gemerkte PDFs (Regelbuecher), bleibt bei neuen Fassungen erhalten
-const PDF = /\/data\/pdf\/[^/]+\.pdf$/i;
+const PDFCACHE = "edison-pdf"; // beim Antippen gemerkte Regelbuecher, bleibt bei neuen Fassungen erhalten
+const REGELBUECHER = [
+	"data/pdf/RULEBOOK7-0_DE.pdf",
+	"data/pdf/RULEBOOK7-0_EN.pdf",
+	"data/pdf/RULEBOOK7-1_DE.pdf",
+	"data/pdf/RULEBOOK7-1_EN.pdf",
+];
+const pfad = (f) => new URL(f, location.href).pathname;
 const FILES = [
 	"./",
 	"data/css/style.css",
@@ -42,14 +50,23 @@ self.addEventListener("install", (event) => {
 });
 
 self.addEventListener("activate", (event) => {
-	// alte Fassungen loeschen (die gemerkten Regelbuecher bleiben)
+	// alte Fassungen loeschen; von den gemerkten PDFs bleiben nur die, die noch in REGELBUECHER stehen
+	// (ein umbenanntes oder entferntes Regelbuch belegte sonst fuer immer Platz)
+	const rb = new Set(REGELBUECHER.map(pfad));
+	const pdfAufraeumen = () =>
+		caches
+			.open(PDFCACHE)
+			.then((c) =>
+				c.keys().then((rs) => Promise.all(rs.filter((r) => !rb.has(new URL(r.url).pathname)).map((r) => c.delete(r)))),
+			);
 	event.waitUntil(
 		caches
 			.keys()
 			.then((keys) =>
-				Promise.all(
-					keys.filter((k) => k.startsWith("edison-") && k !== CACHE && k !== PDFCACHE).map((k) => caches.delete(k)),
-				),
+				Promise.all([
+					...keys.filter((k) => k.startsWith("edison-") && k !== CACHE && k !== PDFCACHE).map((k) => caches.delete(k)),
+					keys.includes(PDFCACHE) ? pdfAufraeumen() : null,
+				]),
 			)
 			.then(() => self.clients.claim()),
 	);
@@ -64,13 +81,17 @@ self.addEventListener("fetch", (event) => {
 	if (req.mode === "navigate") {
 		// Startseite (auch index.html, ?… und #…) immer aus dem Speicher; andere Adressen online laden
 		// (dort antwortet 404.html), ohne Internet die gespeicherte Datei, sonst Weiterleitung zur Startseite
-		// (unter einer anderen Adresse fände sie ihre Dateien nicht); PDFs aus data/pdf eigener Zweig
+		// (unter einer anderen Adresse fände sie ihre Dateien nicht); die eigenen PDFs (FILES, REGELBUECHER) eigener Zweig
 		if (url.pathname === scope || url.pathname === scope + "index.html") {
 			event.respondWith(caches.match("./", { cacheName: CACHE }).then((r) => r || fetch(req)));
-		} else if (PDF.test(url.pathname)) {
-			// PDF aus data/pdf: frisch laden, ein Regelbuch dabei fuer spaeter merken (die Policy-PDFs liegen schon in
-			// CACHE); ohne Internet die gespeicherte Fassung, sonst der Hinweis
-			const vorab = FILES.some((f) => new URL(f, location.href).pathname === url.pathname);
+		} else if (
+			REGELBUECHER.some((f) => pfad(f) === url.pathname) ||
+			FILES.some((f) => f.endsWith(".pdf") && pfad(f) === url.pathname)
+		) {
+			// eigene PDF: frisch laden, ein Regelbuch dabei fuer spaeter merken (die PDFs aus FILES liegen schon in
+			// CACHE); ohne Internet die gespeicherte Fassung, sonst der Hinweis. Andere Adressen in data/pdf (Tippfehler)
+			// behandelt der naechste Zweig wie jede unbekannte Adresse.
+			const vorab = FILES.some((f) => pfad(f) === url.pathname);
 			event.respondWith(
 				fetch(req)
 					.then((r) => {
