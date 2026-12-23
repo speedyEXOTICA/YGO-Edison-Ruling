@@ -221,6 +221,100 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	assert.deepEqual(fehler, []);
 });
 
+test("Quellenverweise [REF], Quell-Links, Anführungszeichen, PSCT-Leerzeichen, Direktlink Allgemeine FAQ", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	await pg.goto(BASE + "#General%20FAQ%20(no%20specific%20card)");
+	await bereit(pg);
+	// Die Gruppe "Allgemeine FAQ" entsteht erst mit der FAQ, der Direktlink klappt sie trotzdem auf
+	await pg.waitForSelector("#list details[open] .sec.faq");
+	// Jedes [REF] aus edisonformat.com ist ein Link (auch http- und /home/-Ziele der Quelle)
+	const nackt = await pg.evaluate(() =>
+		window.EDCARDS.filter((e) => /\[REF\]/.test(e.page.r || "") || /\[REF\]/.test(e.page.rDe || "")).map((e) => e.name),
+	);
+	assert.deepEqual(nackt, [], "[REF] ohne Link");
+	// Quelle der Karte = ihre Buchstabenseite auf edisonformat.com
+	const karte = async (n) => {
+		await pg.fill("#q", n);
+		await pg.waitForFunction(
+			(n) =>
+				document.querySelectorAll("#list details").length === 1 &&
+				document.querySelector("#list summary .en").textContent === n,
+			n,
+		);
+		await pg.click("#list details summary");
+	};
+	await karte("Tragoedia");
+	assert.equal(
+		await pg.getAttribute("#list details[open] .sec.com .src a", "href"),
+		"https://www.edisonformat.com/rulings/individual-card-rulings-s-t",
+	);
+	assert.ok(
+		(await pg.$$("#list details[open] .sec.com .bx a[href*='duelistgroundz.com']")).length > 0,
+		"REF-Link fehlt",
+	);
+	// PSCT: keine mehrfachen Leerzeichen mitten in der Zeile
+	await karte("Blackwing - Shura the Blue Flame");
+	const ps = await pg.textContent("#list details[open] .sec.net pre.ps");
+	assert.doesNotMatch(ps, /\S {2,}\S/);
+	// Englisch: schließendes Anführungszeichen ”
+	await pg.click('#glang button[data-g="en"]');
+	await pg.click('#tabs button[data-v="rules"]');
+	await pg.click('#rnav a[data-r="gemini-monsters"]');
+	assert.match(await pg.textContent("#rbody .rmeta .rt"), /^FAQs on “Gemini” \(\d+\)$/);
+	// Regelthemen aus edisonrulings.org: "Source" führt auf das Rule Compendium, nicht auf eine Rohdatei
+	for (const id of ["atk-def-modifiers", "retaining-information", "summon-negate", "does-this-card-target"]) {
+		await pg.click(`#rnav a[data-r="${id}"]`);
+		assert.equal(await pg.getAttribute("#rbody .rmeta > a", "href"), "https://edisonrulings.org/rules/compendium", id);
+	}
+	assert.deepEqual(fehler, []);
+});
+
+test("Ohne Internet: Regelbuch nach dem ersten Öffnen offline, sonst ein Hinweis statt der Startseite", async (t) => {
+	const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, acceptDownloads: true });
+	t.after(() => ctx.close());
+	const pg = await ctx.newPage();
+	await pg.goto(BASE);
+	await bereit(pg);
+	await pg.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 30000 });
+	// Öffnet eine PDF in einem neuen Tab; ohne Bildschirm lädt Chrome sie herunter statt sie anzuzeigen
+	const pdf = async (datei) => {
+		const p = await ctx.newPage();
+		try {
+			const r = await p.goto(BASE + "data/pdf/" + datei);
+			if (/application\/pdf/.test(r.headers()["content-type"] || "")) return "PDF";
+			return "Seite: " + (await p.textContent("h1")) + " " + new URL(p.url()).pathname;
+		} catch (e) {
+			if (/Download is starting/.test(e.message)) return "PDF";
+			throw e;
+		} finally {
+			await p.close();
+		}
+	};
+	// einmal mit Internet öffnen: das Regelbuch wird für später gemerkt
+	assert.equal(await pdf("RULEBOOK7-1_EN.pdf"), "PDF");
+	let gemerkt = false;
+	for (let i = 0; i < 50 && !gemerkt; i++) {
+		gemerkt = await pg.evaluate(
+			async () => !!(await caches.match("/data/pdf/RULEBOOK7-1_EN.pdf", { cacheName: "edison-pdf" })),
+		);
+		if (!gemerkt) await pg.waitForTimeout(200);
+	}
+	assert.ok(gemerkt, "Regelbuch wurde beim Öffnen nicht für offline gemerkt");
+	await ctx.setOffline(true);
+	assert.equal(await pdf("RULEBOOK7-1_EN.pdf"), "PDF");
+	assert.equal(await pdf("KDE_YuGiOh_Policy1-0_DE.pdf"), "PDF");
+	// nie geöffnetes Regelbuch: Hinweis, die Adresse bleibt
+	assert.match(
+		await pdf("RULEBOOK7-0_DE.pdf"),
+		/^Seite: Nur mit Internet verfügbar .*\/data\/pdf\/RULEBOOK7-0_DE\.pdf$/,
+	);
+	const p2 = await ctx.newPage();
+	// eine falsche Adresse führt ohne Internet weiter zur Startseite
+	await p2.goto(BASE + "gibt/es/nicht");
+	await p2.waitForSelector("#tabs");
+	assert.equal(new URL(p2.url()).pathname, "/");
+});
+
 test("Regelthema Time Rule: DE, EN, DE+EN, Menü oben, Quellen, Kartenlinks, Tabellen am Handy", async (t) => {
 	const { pg, fehler } = await seite(t);
 	await pg.goto(BASE + "#rules/time-rules");

@@ -10958,7 +10958,7 @@ window.EDFAQ_DE={
 ]
 };
 window.EDRULES_DE={
-	"introd": "<strong>Yu-Gi-Oh!</strong> ist in den letzten 20 Jahren größtenteils gleich geblieben, aber einige Regeln haben sich geändert. Die SJC Edison wurde nach der TCG-Regeländerung von 2008 gespielt (entspricht den <a href=\"https://yugipedia.com/wiki/Master_Rules#Master_Rules\" target=\"_blank\" rel=\"noopener\">Master Rules</a> [1]), und genau diese Regeln gelten bis heute, wenn Edison-Format gespielt wird. Die Regeln, in denen sich das Edison-Format vom aktuellen Yu-Gi-Oh!-Format unterscheidet, sind in der folgenden Liste gesammelt.",
+	"introd": "<strong>Yu-Gi-Oh!</strong> ist in den letzten 20 Jahren größtenteils gleich geblieben, aber einige Regeln haben sich geändert. Die SJC Edison wurde nach der TCG-Regeländerung von 2008 gespielt (entspricht den <a href=\"https://yugipedia.com/wiki/Master_Rules#Master_Rules\" target=\"_blank\" rel=\"noopener\">Master Rules</a>), und genau diese Regeln gelten bis heute, wenn Edison-Format gespielt wird. Die Regeln, in denen sich das Edison-Format vom aktuellen Yu-Gi-Oh!-Format unterscheidet, sind im Menü gesammelt.",
 	"topics": [
 		{
 			"id": "the-starting-player-draws-a-card",

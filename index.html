@@ -988,6 +988,8 @@
 						.filter((s) => s.trim());
 					return L.length === m.length ? L.map((s, i) => m[i] + " " + s).join("\n") : de;
 				}
+				// mehrere Leerzeichen mitten in einer Zeile (so in einigen PSCT der Quelle) als eines zeigen: .ps erhaelt Leerzeichen
+				const ws1 = (s) => String(s || "").replace(/(\S)[ \t]{2,}(?=\S)/g, "$1 ");
 				function circN(s) {
 					return String(s || "").replace(/\((\d{1,2})\)/g, (m, n) =>
 						n >= 1 && n <= 20 ? String.fromCharCode(0x245f + +n) : m,
@@ -1174,8 +1176,8 @@
 						"<h2>Edison-Accurate PSCT</h2>" +
 						(c.np
 							? both(
-									'<pre class="ps">' + mkWrap(esc(circ(c.np))) + "</pre>",
-									c.npDe ? '<pre class="ps">' + mkWrap(esc(circ(c.npDe))) + "</pre>" : "",
+									'<pre class="ps">' + mkWrap(esc(circ(ws1(c.np)))) + "</pre>",
+									c.npDe ? '<pre class="ps">' + mkWrap(esc(circ(ws1(c.npDe)))) + "</pre>" : "",
 									false,
 								) + mkLeg(mkVis(c.np, c.npDe), sn)
 							: '<p class="none">' +
@@ -1414,7 +1416,7 @@
 								all +
 								(all === 1 ? T(" FAQ zum Thema „", " FAQ on “") : T(" FAQs zum Thema „", " FAQs on “")) +
 								esc(tl(tp)) +
-								"“"
+								T("“", "”")
 							: all + (all === 1 ? " FAQ" : " FAQs")) +
 						'</div><div class="fl">' +
 						h0 +
@@ -1469,6 +1471,9 @@
 								BANX[c.b] +
 								")</span>"
 							: "";
+					// Quelle .com: die Buchstabenseite der Karte (page.pg), sonst die Uebersicht aller Ruling-Seiten
+					const comU =
+						"https://www.edisonformat.com/rulings" + (c.r && /^[a-z0-9-]+$/.test(c.pg || "") ? "/" + c.pg : "");
 					if (c.t && !c.g)
 						h +=
 							'<div class="meta">' +
@@ -1496,7 +1501,11 @@
 						T("Abschnitt ein-/ausklappen", "Collapse/expand section") +
 						'">Edisonformat.com <span>(Historical, Pre-UTW Rulings)</span></div><div class="src">' +
 						T("Quelle:", "Source:") +
-						' <a href="https://www.edisonformat.com/rulings" target="_blank" rel="noopener">https://www.edisonformat.com/rulings</a></div>';
+						' <a href="' +
+						comU +
+						'" target="_blank" rel="noopener">' +
+						comU +
+						"</a></div>";
 					if (!c.g && (c.x || c.ct || c.ctDe)) {
 						h += "<h2>" + (ED.g === "de" ? "Kartentext" : "Card Text") + "</h2>";
 						const tde = numDe(c.ct, numFix(c), c.dn);
@@ -1681,10 +1690,15 @@
 					};
 					ric(step);
 				}
-				let wantOpen = false; // Karte nach Kartenlink (#Name) aufklappen
+				let wantOpen = false, // Karte nach Kartenlink (#Name) aufklappen
+					openLater = false; // ... sobald die FAQ da ist (die Gruppe "Allgemeine FAQ" entsteht erst dann)
 				function hashOpen() {
 					const tq = tight(q.value);
-					if (!tq || !res.length) return;
+					if (!tq) return;
+					if (!res.length) {
+						if (!faqSt) openLater = true;
+						return;
+					}
 					const c = res[0];
 					if (res.length === 1 || tight(c.en) === tq || tight(c.de || "") === tq) {
 						const d = list.querySelector("details");
@@ -1873,6 +1887,7 @@
 				}
 				let tm;
 				q.addEventListener("input", () => {
+					openLater = false;
 					$("qClear").hidden = !q.value;
 					clearTimeout(tm);
 					tm = setTimeout(() => {
@@ -2293,7 +2308,9 @@
 							.map((x) => '<button type="button" data-c="' + esc(x[0]) + '">' + esc(fname(x[0])) + "</button>")
 							.join("");
 						sg.hidden = !hit.length;
-						$("fsugN").textContent = hit.length ? hit.length + T(" Vorschläge", " suggestions") : "";
+						$("fsugN").textContent = hit.length
+							? hit.length + (hit.length === 1 ? T(" Vorschlag", " suggestion") : T(" Vorschläge", " suggestions"))
+							: "";
 					});
 					$("fsug").addEventListener("click", (e) => {
 						const b = e.target.closest("button");
@@ -2569,7 +2586,7 @@
 											'">' +
 											T("FAQs zum Thema „", "FAQs on “") +
 											esc(tl(tg)) +
-											"“ (" +
+											T("“ (", "” (") +
 											n +
 											")</button>"
 									: "";
@@ -2778,6 +2795,10 @@
 					const st = keepSt();
 					search();
 					restSt(st);
+					if (openLater) {
+						openLater = false;
+						hashOpen();
+					}
 					if (curV() === "faq") {
 						fready = false;
 						fsearch();
