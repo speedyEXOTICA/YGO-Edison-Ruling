@@ -99,7 +99,7 @@
 					</div>
 					<div class="opts optRow">
 						<button type="button" id="optT" aria-expanded="false">
-							<span data-en="⚙️ Filters &amp; View" data-bi>⚙️ Filter &amp; Ansicht</span> <span id="optA"></span
+							⚙️ <span data-en="Filters &amp; View">Filter &amp; Ansicht</span> <span id="optA"></span
 							><b>▾</b></button
 						><span id="count" role="status"></span>
 					</div>
@@ -548,7 +548,7 @@
 							? el.dataset.en
 							: ED.g === "de" && el.dataset.de1 !== undefined
 								? el.dataset.de1
-								: ED.g === "both" && el.dataset.bi !== undefined
+								: ED.g === "both"
 									? el.dataset.deo + ' <span class="bi" lang="en">' + el.dataset.en + "</span>"
 									: el.dataset.deo;
 					});
