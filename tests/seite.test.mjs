@@ -802,6 +802,9 @@ test("Link teilen, Kartenfilter, Tasten / und Esc, Hell/Dunkel-Schalter", async 
 	await pg.goto(BASE + "#Sangan");
 	await bereit(pg);
 	await pg.waitForSelector("#list details[open] .shr");
+	// Link teilen steht unten links in der Zeile von "Fehler melden", oben nur die Sprungknöpfe
+	assert.equal(await pg.locator("#list details[open] .ctools .shr").count(), 0);
+	assert.equal(await pg.locator("#list details[open] .repr > .shr + a.repb").count(), 1);
 	await pg.click("#list details[open] .shr");
 	await pg.waitForFunction(() => /Link kopiert/.test(document.querySelector("#list details[open] .shr").textContent));
 	assert.equal(await pg.evaluate(() => navigator.clipboard.readText()), BASE + "#Sangan");

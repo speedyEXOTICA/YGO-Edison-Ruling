@@ -748,7 +748,8 @@
 							.replace(/[\u0300-\u036f]/g, "")
 							.replace(/[^a-z0-9]+/g, "-")
 							.replace(/^-+|-+$/g, ""),
-					card(c) {
+					// vor: HTML, das links in derselben Zeile steht (Knopf "Link teilen")
+					card(c, vor) {
 						const n = c.en + (c.de && c.de !== c.en ? " / " + c.de : "");
 						const pc = []
 							.concat(c.pc || [])
@@ -756,6 +757,7 @@
 							.join(", ");
 						return (
 							'<div class="repr">' +
+							(vor || "") +
 							a(
 								{
 									title: T("Fehler: ", "Error: ") + n,
@@ -1763,7 +1765,7 @@
 					let h = "";
 					const sc = new Set();
 					if (c.gf) {
-						b.innerHTML = ctools(c) + faq(c) + (window.ED_GH ? ED_GH.card(c) : "");
+						b.innerHTML = ctools(c) + faq(c) + repRow(c);
 						return b;
 					}
 					h += ctools(c);
@@ -1869,7 +1871,7 @@
 					if (c.y && c.g) h += yrf(c);
 					if (c.ar && c.g) h += arB(c);
 					h += "</section>" + (c.g ? "" : net(c)) + (c.fq ? faq(c) : "") + (c.g ? "" : "</div>");
-					h += window.ED_GH ? ED_GH.card(c) : "";
+					h += repRow(c);
 					b.innerHTML = h;
 					return b;
 				}
@@ -2598,14 +2600,10 @@
 				// ---- Werkzeugzeile oben in jeder Karte: Link teilen, zu den Abschnitten springen ----
 				const cname = (c) => (ED.g === "de" && c.de ? c.de : c.en);
 				const shrL = () => "🔗 " + T("Link teilen", "Share link");
-				function ctools(c) {
-					const s = [];
-					// am Handy nur ".com" und ".net" (CSS blendet "edisonformat" aus)
-					if (!c.gf) s.push(["com", '<span class="lg">edisonformat</span>.com']);
-					if (!c.g) s.push(["net", '<span class="lg">edisonformat</span>.net']);
-					if (c.fq) s.push(["faq", "FAQ (" + c.fq.length + ")"]);
+				// Knopf "Link teilen": unten in der Karte links in der Zeile von "Fehler melden" (repRow)
+				function shrB() {
 					return (
-						'<div class="ctools"><button type="button" class="shr" title="' +
+						'<button type="button" class="repb shr" title="' +
 						esc(
 							T(
 								"Link zu dieser Karte kopieren oder teilen (mit Vorschau in WhatsApp, Discord …)",
@@ -2614,15 +2612,26 @@
 						) +
 						'">' +
 						shrL() +
-						"</button>" +
-						(s.length > 1
-							? '<span class="jmp"><span>' +
-								T("Springen zu:", "Jump to:") +
-								"</span>" +
-								s.map(([k, l]) => '<button type="button" data-j="' + k + '">' + l + "</button>").join("") +
-								"</span>"
-							: "") +
-						"</div>"
+						"</button>"
+					);
+				}
+				function repRow(c) {
+					return window.ED_GH ? ED_GH.card(c, shrB()) : '<div class="repr">' + shrB() + "</div>";
+				}
+				// Sprungknöpfe oben in der Karte (nur bei mindestens zwei Abschnitten)
+				function ctools(c) {
+					const s = [];
+					// am Handy nur ".com" und ".net" (CSS blendet "edisonformat" aus)
+					if (!c.gf) s.push(["com", '<span class="lg">edisonformat</span>.com']);
+					if (!c.g) s.push(["net", '<span class="lg">edisonformat</span>.net']);
+					if (c.fq) s.push(["faq", "FAQ (" + c.fq.length + ")"]);
+					if (s.length < 2) return "";
+					return (
+						'<div class="ctools"><span class="jmp"><span>' +
+						T("Springen zu:", "Jump to:") +
+						"</span>" +
+						s.map(([k, l]) => '<button type="button" data-j="' + k + '">' + l + "</button>").join("") +
+						"</span></div>"
 					);
 				}
 				function shareUrl(c) {
