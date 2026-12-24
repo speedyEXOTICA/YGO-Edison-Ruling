@@ -260,7 +260,7 @@
 							><span class="sep">· </span>Card Interactions (FAQ)</span
 						>
 					</h2>
-					<p class="subt" data-en="Search interaction scenarios by card name, ruling text or reference.">
+					<p class="subt" data-bi data-en="Search interaction scenarios by card name, ruling text or reference.">
 						Durchsuche Interaktions-Szenarien nach Kartenname, Ruling-Text oder Verweis.
 					</p>
 				</div>
@@ -268,10 +268,10 @@
 			<div class="flay">
 				<aside class="fpanel">
 					<div class="frow">
-						<h3 data-en="Search">Suche</h3>
-						<button type="button" class="clr" id="fclr" data-en="Reset filters">Filter zurücksetzen</button>
+						<h3 data-bi data-en="Search">Suche</h3>
+						<button type="button" class="clr" id="fclr" data-bi data-en="Reset filters">Filter zurücksetzen</button>
 					</div>
-					<p data-en="Cards, rulings or references.">Karten, Rulings oder Verweise.</p>
+					<p data-bi data-en="Cards, rulings or references.">Karten, Rulings oder Verweise.</p>
 					<input
 						id="fqq"
 						type="search"
@@ -287,7 +287,7 @@
 					<button type="button" class="fxt" id="fxT" aria-expanded="false"></button>
 					<div class="fx">
 						<hr />
-						<p data-en="Must include specific card(s)">Muss bestimmte Karte(n) enthalten</p>
+						<p data-bi data-en="Must include specific card(s)">Muss bestimmte Karte(n) enthalten</p>
 						<div class="selc" id="fsel"></div>
 						<div class="ac">
 							<input
@@ -303,7 +303,7 @@
 							<span class="vh" id="fsugN" aria-live="polite"></span>
 						</div>
 						<hr />
-						<p data-en="Filter by rule topic. Multiple selection possible.">
+						<p data-bi data-en="Filter by rule topic. Multiple selection possible.">
 							Nach Regelthema filtern. Mehrfachauswahl möglich.
 						</p>
 						<div class="tf" id="ftags"></div>
@@ -316,7 +316,7 @@
 				</aside>
 				<div class="fres">
 					<div id="flist"></div>
-					<button id="fmore2" hidden data-en="Load more">Mehr laden</button>
+					<button id="fmore2" hidden data-bi data-en="Load more">Mehr laden</button>
 				</div>
 			</div>
 		</main>
@@ -548,7 +548,9 @@
 							? el.dataset.en
 							: ED.g === "de" && el.dataset.de1 !== undefined
 								? el.dataset.de1
-								: el.dataset.deo;
+								: ED.g === "both" && el.dataset.bi !== undefined
+									? el.dataset.deo + ' <span class="bi" lang="en">' + el.dataset.en + "</span>"
+									: el.dataset.deo;
 					});
 					document.querySelectorAll("[data-en-ph]").forEach((el) => {
 						if (el.dataset.pho === undefined) el.dataset.pho = el.placeholder;
@@ -879,10 +881,13 @@
 					"battle-phase": "Battle Phase",
 					"battle-replay": "Battle Replay",
 				};
-				const tl = (id) =>
-					window.ED_UI.g === "en"
-						? FTLE[id] || id.charAt(0).toUpperCase() + id.slice(1).replace(/-/g, " ")
-						: FTL.get(id) || id;
+				const tlE = (id) => FTLE[id] || id.charAt(0).toUpperCase() + id.slice(1).replace(/-/g, " ");
+				const tl = (id) => (window.ED_UI.g === "en" ? tlE(id) : FTL.get(id) || id);
+				const tlH = (id) =>
+					esc(tl(id)) +
+					(window.ED_UI.g === "both" && tlE(id) !== tl(id)
+						? ' <span class="bi" lang="en">' + esc(tlE(id)) + "</span>"
+						: "");
 				const GEN = {
 					en: "General FAQ (no specific card)",
 					de: "Allgemeine FAQ (ohne bestimmte Karte)",
@@ -931,7 +936,9 @@
 				const $ = (id) => document.getElementById(id);
 				const ED = window.ED_UI,
 					T = (de, en) => ED.T(de, en),
-					EN = () => ED.g === "en";
+					EN = () => ED.g === "en",
+					// bei DE+EN beide Sprachen (Englisch grau dahinter, nur fuer innerHTML), sonst wie T
+					B = (de, en) => (ED.g === "both" ? de + ' <span class="bi" lang="en">' + en + "</span>" : T(de, en));
 				const BANLd = ["Verboten", "Limitiert", "Semi-limitiert", "Nicht erlaubt"],
 					BANXd = ["0 Exemplare erlaubt", "max. 1 Exemplar", "max. 2 Exemplare", "im Format nicht zugelassen"];
 				const BANLe = ["Forbidden", "Limited", "Semi-Limited", "Not allowed"],
@@ -3175,7 +3182,7 @@
 								'" title="' +
 								(ftopic(tg) ? T("Regelthema öffnen", "open rule topic") : T("nach Thema filtern", "filter by topic")) +
 								'">' +
-								esc(tl(tg)) +
+								tlH(tg) +
 								"</button>",
 						)
 						.join("");
@@ -3226,12 +3233,12 @@
 					if (!faqOk) {
 						$("flist").innerHTML = faqSt
 							? '<div class="empty">' +
-								T(
+								B(
 									"Die FAQ-Datei (faq-en.js) konnte nicht geladen werden.",
 									"The FAQ file (faq-en.js) could not be loaded.",
 								) +
 								"</div>"
-							: ldBox(T("FAQs werden geladen …", "Loading FAQs …"));
+							: ldBox(B("FAQs werden geladen …", "Loading FAQs …"));
 						$("fmore2").hidden = true;
 						$("fcount").textContent = $("ftotal").textContent = "";
 						return;
@@ -3295,19 +3302,20 @@
 						? ""
 						: '<div class="empty">' +
 							(kw.length === 1 && W.length === 1 && !fSelT.length && !fSelC.length
-								? T("Zu „", "There is no interaction with “") +
-									esc(kn(kw[0])) +
-									T("“ gibt es keine Interaktion in der FAQ.", "” in the FAQ.")
-								: T("Keine Interaktion passt zu dieser Suche.", "No interaction matches this search.")) +
+								? B(
+										"Zu „" + esc(kn(kw[0])) + "“ gibt es keine Interaktion in der FAQ.",
+										"There is no interaction with “" + esc(kn(kw[0])) + "” in the FAQ.",
+									)
+								: B("Keine Interaktion passt zu dieser Suche.", "No interaction matches this search.")) +
 							"</div>";
 					fshown = 0;
 					fpage();
 					const LC = EN() ? "en-US" : "de-DE";
 					$("fcount").innerHTML =
 						fres.length.toLocaleString(LC) +
-						(fres.length === 1 ? T(" Interaktion", " interaction") : T(" Interaktionen", " interactions")) +
+						(fres.length === 1 ? B(" Interaktion", " interaction") : B(" Interaktionen", " interactions")) +
 						(kz.length ? " · " + kz.join(", ") : "");
-					$("ftotal").textContent = F.items.length.toLocaleString(LC) + T(" gesamt", " total");
+					$("ftotal").innerHTML = F.items.length.toLocaleString(LC) + B(" gesamt", " total");
 					$("fsel").innerHTML = fSelC
 						.map((c) => '<button type="button" data-c="' + esc(c) + '">' + esc(fname(c)) + " ×</button>")
 						.join("");
@@ -3329,9 +3337,9 @@
 					if (!b) return;
 					const n = fSelT.length + fSelC.length;
 					const o = b.parentNode.classList.contains("fxo");
-					b.textContent =
-						T("Karten- und Themenfilter", "Card and topic filters") +
-						(n ? " · " + n + T(" aktiv", " active") : "") +
+					b.innerHTML =
+						B("Karten- und Themenfilter", "Card and topic filters") +
+						(n ? " · " + n + B(" aktiv", " active") : "") +
 						(o ? " ▴" : " ▾");
 					b.setAttribute("aria-expanded", o);
 				}
@@ -3365,7 +3373,7 @@
 								fcnt[t.id] +
 								(fcnt[t.id] === 1 ? T(" Interaktion", " interaction") : T(" Interaktionen", " interactions")) +
 								'">' +
-								esc(tl(t.id)) +
+								tlH(t.id) +
 								"</button>",
 						)
 						.join("");

@@ -938,6 +938,35 @@ body:not(.faqv) #faqView {
 	border-color: var(--acc);
 	color: #fff;
 }
+/* DE+EN: englischer Text der FAQ-Suche grau hinter dem deutschen (data-bi, B(), tlH() in index.html) */
+#faqView .bi {
+	color: var(--mut);
+	font-weight: 400;
+}
+#faqView .bi::before {
+	content: " · ";
+}
+#faqView p > .bi,
+#faqView .clr > .bi,
+#faqView .empty > .bi {
+	display: block;
+}
+#faqView p > .bi::before,
+#faqView .clr > .bi::before,
+#faqView .empty > .bi::before {
+	content: none;
+}
+#faqView .fmeta {
+	flex-wrap: wrap;
+	row-gap: 0;
+}
+#faqView .fmeta .bi {
+	white-space: nowrap;
+}
+#faqView button.on .bi {
+	color: inherit;
+	opacity: 0.85;
+}
 #faqView .fitem {
 	background: var(--card);
 	border: 1px solid var(--line);
