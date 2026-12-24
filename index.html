@@ -62,7 +62,7 @@
 					>
 				</h1>
 				<nav class="tabs" id="tabs">
-					<button type="button" data-v="cards" class="on" data-de1="🔎 Suche" data-en="🔎 Search">
+					<button type="button" data-v="cards" class="on" data-de1="🔎 Suche" data-en="🔎 Search" data-no-bi>
 						🔎 Suche - Search</button
 					><button type="button" data-v="faq" data-de1="💬 FAQ (DE)" data-en="💬 FAQ (EN)">
 						💬 FAQ (DE) - FAQ (EN)</button
@@ -548,7 +548,7 @@
 							? el.dataset.en
 							: ED.g === "de" && el.dataset.de1 !== undefined
 								? el.dataset.de1
-								: ED.g === "both" && el.dataset.noBi === undefined
+								: ED.g === "both" && el.dataset.noBi === undefined.includes(el.dataset.en.replace(/^\S+\s+/, "").length > 3 ? el.dataset.en.replace(/^[^A-Za-z0-9]+/, "") : el.dataset.en))
 									? el.dataset.deo + ' · <span class="bi" lang="en">' + el.dataset.en + "</span>"
 									: el.dataset.deo;
 					});
