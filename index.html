@@ -3653,18 +3653,34 @@
 							.sort((a, b) => ti(a).localeCompare(ti(b), en ? "en" : "de", { numeric: true, sensitivity: "base" })),
 					);
 				}
-				// ---- Suchfeld im Regelmenü: Titel (Deutsch und Englisch) und Text der Themen in den angezeigten Sprachen ----
+				// ---- Suchfeld im Regelmenü: Titel und Abschnittsüberschriften (Deutsch und Englisch) und Text der Themen in den
+				// angezeigten Sprachen. Über die Überschriften findet die Suche auch frühere Themen, die jetzt ein Abschnitt sind ----
 				// Umlaute: "ue", "oe", "ae" gelten wie ü, ö, ä (beide Seiten gleich gefaltet); alle Wörter müssen vorkommen
 				const rq = $("rq");
 				const rFold = (s) => norm(s).replace(/([aou])e/g, "$1");
 				const rTxt = (h) => (h ? new DOMParser().parseFromString(h, "text/html").body.textContent : "");
+				const rSec = (h) =>
+					h
+						? [...new DOMParser().parseFromString(h, "text/html").querySelectorAll("h3")].map((x) => {
+								const s = x.textContent.trim();
+								return { s, f: rFold(s) };
+							})
+						: [];
 				function rHay(t) {
 					if (!t._rs || t._rs.hd !== t.hd)
-						t._rs = { hd: t.hd, ti: rFold((t.td || "") + " " + t.t), de: rFold(rTxt(t.hd)), en: rFold(rTxt(t.h)) };
+						t._rs = {
+							hd: t.hd,
+							ti: rFold((t.td || "") + " " + t.t),
+							de: rFold(rTxt(t.hd)),
+							en: rFold(rTxt(t.h)),
+							sde: rSec(t.hd),
+							sen: rSec(t.h),
+						};
 					return t._rs;
 				}
 				const rWords = () => rFold(rq.value).split(" ").filter(Boolean);
-				// Trefferliste: zuerst Themen mit dem Begriff im Titel (Menü-Reihenfolge), dann nach Treffern im Text
+				// Trefferliste: zuerst Themen mit dem Begriff im Titel (Menü-Reihenfolge), dann in einer Abschnittsüberschrift
+				// (beide Sprachen, die angezeigte zuerst), dann nach Treffern im Text
 				function rFind(en) {
 					const w = rWords(),
 						L = ED.g;
@@ -3673,7 +3689,11 @@
 					rSort(en).forEach((t, i) => {
 						const s = rHay(t),
 							tx = (L === "en" ? "" : s.de) + " " + (L === "de" && t.hd ? "" : s.en);
-						if (w.every((x) => s.ti.includes(x))) out.push({ t, i, ti: 1, n: 0 });
+						const sec = (en ? s.sen.concat(s.sde) : s.sde.concat(s.sen)).find((h) =>
+							w.every((x) => s.ti.includes(x) || h.f.includes(x)),
+						);
+						if (w.every((x) => s.ti.includes(x))) out.push({ t, i, ti: 2, n: 0 });
+						else if (sec) out.push({ t, i, ti: 1, n: 0, sec: sec.s });
 						else if (w.every((x) => s.ti.includes(x) || tx.includes(x))) {
 							// Treffer: wie oft die Wörter zusammen vorkommen, sonst wie oft das seltenste Wort im Text steht
 							const c = (x) => tx.split(x).length - 1;
@@ -3694,11 +3714,16 @@
 						: '<a href="#rules" data-r="">' +
 							(en ? "Overview" : "Übersicht" + (bo ? "<small>Overview</small>" : "")) +
 							"</a>";
-					(hits || rSort(en).map((t) => ({ t }))).forEach(({ t, ti: inTi, n }) => {
+					(hits || rSort(en).map((t) => ({ t }))).forEach(({ t, ti: inTi, n, sec }) => {
 						const ti = en ? t.t : t.td || t.t,
 							sub = bo && t.td && t.td !== t.t ? mk(t.t) : "",
 							old = t.old ? T("älterer Eintrag", "older entry") : "",
-							fx = hits && !inTi ? n + T(" Treffer im Text", n === 1 ? " hit in the text" : " hits in the text") : "",
+							fx =
+								!hits || inTi === 2
+									? ""
+									: inTi === 1
+										? T("Abschnitt „", "Section “") + mk(sec) + T("“", "”")
+										: n + T(" Treffer im Text", n === 1 ? " hit in the text" : " hits in the text"),
 							sm = [sub, old, fx].filter(Boolean).join(" · ");
 						h +=
 							'<a href="#rules/' +

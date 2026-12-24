@@ -1313,6 +1313,22 @@ test("Zusammengelegte Regelthemen: alte Links, Abschnitte, FAQ-Knöpfe, Kartenli
 		"retaining-information",
 	];
 	assert.equal(await pg.$$eval("#rnav a[data-r]", (as, w) => as.filter((a) => w.includes(a.dataset.r)).length, weg), 0);
+	// Themensuche findet die früheren Themen über ihre Abschnittsüberschrift, auch in der anderen Sprache, ganz oben
+	await pg.click('#glang button[data-g="de"]');
+	for (const [q, id] of [
+		["Changing Control", "changing-control"],
+		["Monster mit 0 ATK", "battle-phase"],
+		["Beide / Diese / Sie", "conjunctions"],
+		["Starting Player", "end-of-turn-discard"],
+		["Phase-Dependent Mandatory Trigger Effects", "trigger-location-recognition"],
+		["Ignition Effect Priority", "priority"],
+	]) {
+		await pg.fill("#rq", q);
+		assert.equal(await pg.getAttribute("#rnl a", "data-r"), id, q);
+	}
+	await pg.fill("#rq", "Changing Control");
+	assert.equal(await pg.textContent("#rnl a small"), "Abschnitt „Changing Control“");
+	await pg.fill("#rq", "");
 	await pg.click('#glang button[data-g="en"]');
 	await pg.goto(BASE + "#rules/conjunctions");
 	await pg.waitForFunction(() => document.querySelector("#rbody h2")?.textContent === "Reading Card Text (PSCT)");
