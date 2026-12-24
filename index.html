@@ -1360,7 +1360,11 @@
 					if (ul) out.push("<ul>" + ul.join("") + "</ul>");
 					return out.join("");
 				}
-				const CMAP = { "union-monsters": "union-monster-conditions", "substep-triggers": "the-7-timing-damage-step" };
+				const CMAP = {
+					"union-monsters": "union-monster-conditions",
+					"substep-triggers": "the-7-timing-damage-step",
+					"segoc-and-early-trigger": "simultaneous-effects-go-on-chain",
+				};
 				function compLink(slug, en) {
 					let id = slug.toLowerCase();
 					id = CMAP[id] || id;
@@ -3769,7 +3773,7 @@
 							'<p style="margin-top:14px;font-size:13px;color:var(--mut)">' +
 							T("Quelle:", "Source:") +
 							' <a href="https://edisonrulings.org/rules/compendium" target="_blank" rel="noopener">edisonrulings.org – Rule Compendium</a>' +
-							T("; „Ryko“, „SEGOC und Early Trigger“ und „Originaldokumente“: ", "; “Ryko”, “SEGOC and Early Trigger” and “Original Documents”: ") +
+							T("; „Ryko“ und „Originaldokumente“: ", "; “Ryko” and “Original Documents”: ") +
 							'<a href="https://edisonformat.net/rules/rulebook" target="_blank" rel="noopener">edisonformat.net</a>' +
 							T("; „Legale Sets“: ", "; “Legal Sets”: ") +
 							'<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>' +
