@@ -69,8 +69,9 @@ def fundorte():
             for x in v:
                 walk(x, ort)
         elif isinstance(v, dict):
-            for x in v.values():
-                walk(x, ort)
+            for k, x in v.items():
+                # cpu = Quellseite der „Separaten Regeln“: bleibt ein echter Link nach außen
+                walk(x, ort + ' (Quelle)' if k == 'cpu' else ort)
 
     w, _ = daten.alle_pruefen()
     for name in ('EDCARDS', 'EDCARDS_DE'):
@@ -95,12 +96,17 @@ def fundorte():
 def intern_ziele():
     """Links, die index.html beim Anzeigen ersetzt (fixLinks, netTxt): {Link: Ersatz oder None für "intern"}.
 
-    Alte Kompendium-Adressen von edisonformat.net und format-rules.html werden zu eigenen Regelthemen (#rules/<id>),
+    Alte Kompendium-Adressen von edisonformat.net und format-rules.html werden zu eigenen Regelthemen (#rules/<id>)
+    oder, wenn das Thema jetzt bei einer Karte steht (RKARTE), zu dieser Karte,
     edisonrulings.org/home/ zu www.edisonformat.com/home/, db.ygorganization.com zu db.ygoresources.com.
     """
     with open(os.path.join(ROOT, 'index.html'), encoding='utf-8') as fh:
-        m = re.search(r'const CMAP = \{([^}]*)\}', fh.read())
+        html = fh.read()
+    m = re.search(r'const CMAP = \{([^}]*)\}', html)
     cmap = dict(re.findall(r'"([\w-]+)":\s*"([\w-]+)"', m.group(1))) if m else {}
+    # Frühere Regelthemen, die jetzt bei einer Karte stehen (index.html RKARTE): Link führt zur Karte
+    m = re.search(r'const RKARTE = \{([^}]*)\}', html)
+    karte = set(re.findall(r'([\w-]+):\s*"', m.group(1))) if m else set()
     w, _ = daten.alle_pruefen()
     ids = {t.get('id') for t in (w.get('EDRULES') or {}).get('topics') or []}
 
@@ -111,6 +117,8 @@ def intern_ziele():
             tid = cmap.get(tid, tid)
             # extern bleiben: Quelle des Regelthemas selbst (index.html: id !== self) und Links fest in index.html
             if tid in ids and f'Regel {tid}' not in orte and 'index.html' not in orte:
+                return None
+            if tid in karte and 'index.html' not in orte and not any(o.endswith(' (Quelle)') for o in orte):
                 return None
         if u.startswith('https://edisonrulings.org/home/'):
             return u.replace('https://edisonrulings.org/home/', 'https://www.edisonformat.com/home/')

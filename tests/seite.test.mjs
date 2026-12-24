@@ -1192,6 +1192,21 @@ test("Separate Regeln bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 	b = await block();
 	assert.equal(b.titel, "Separate Regeln · Separate Rules");
 	assert.equal(b.li, 12);
+	// Der alte Kompendium-Link bei Neos Alius (edisonformat.net …/prohibition, dort 404) führt jetzt zur Karte
+	await pg.goto(BASE + "#" + encodeURIComponent("Elemental HERO Neos Alius"));
+	await pg.waitForFunction(() =>
+		document.querySelector("#list details[open] summary")?.textContent.includes("Neos Alius"),
+	);
+	await pg.waitForSelector("#list details[open] .sec.net");
+	const alius = await pg.evaluate(() => {
+		const n = document.querySelector("#list details[open] .sec.net");
+		return {
+			karte: [...n.querySelectorAll('a.x[data-n="Prohibition"]')].map((a) => a.textContent),
+			extern: n.querySelectorAll('a[href*="compendium/prohibition"]').length,
+		};
+	});
+	assert.equal(alius.extern, 0);
+	for (const x of ["📖 Prohibition", "📖 Verbot"]) assert.ok(alius.karte.includes(x), x);
 	// Ryko: alter Link, ein Eintrag mit Link auf Stardust Dragon
 	await pg.goto(BASE + "#rules/ryko");
 	await pg.waitForFunction(() => location.hash === "#" + encodeURIComponent("Ryko, Lightsworn Hunter"));
