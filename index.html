@@ -1165,8 +1165,19 @@
 					d.dataset.i = c.i;
 					if ($("open").checked) d.open = true;
 					const tags = [];
-					if (c.b != null) tags.push('<span class="tag b' + c.b + '">' + BANL[c.b] + "</span>");
-					if (c.r) tags.push('<span class="tag r">Rulings</span>');
+					// Bannliste: das Schild steht nur oben (die Langfassung mit Anzahl als Tooltip)
+					if (c.b != null)
+						tags.push(
+							'<span class="tag b' +
+								c.b +
+								'" title="' +
+								esc(T("Edison-Bannliste: ", "Edison banlist: ") + BANL[c.b] + " (" + BANX[c.b] + ")") +
+								'">' +
+								BANL[c.b] +
+								"</span>",
+						);
+					// Quellen-Schilder in den Farben ihrer Abschnitte (grün .com, gold .net, lila ygoretroformat, grau Archiv, blau FAQ)
+					if (c.r) tags.push('<span class="tag r">edisonformat.com</span>');
 					if (c.er) tags.push('<span class="tag e">Errata</span>');
 					if (c.y) tags.push('<span class="tag y">ygoretroformat</span>');
 					if (c.ar) tags.push('<span class="tag a">' + T("Archiv", "Archive") + "</span>");
@@ -1174,6 +1185,8 @@
 					if (c.g && !c.gf) tags.push('<span class="tag">' + T("Allgemein", "General") + "</span>");
 					if (c.np || c.nr) tags.push('<span class="tag n">edisonformat.net</span>');
 					if (c.fq) tags.push('<span class="tag f">FAQ ' + c.fq.length + "</span>");
+					const tg = tgH(c);
+					if (tg) tags.push(tg);
 					const gde = ED.g === "de" && c.de;
 					d.innerHTML =
 						'<summary><span class="dot ' +
@@ -1195,12 +1208,8 @@
 						"</span></summary>";
 					d.addEventListener("toggle", () => {
 						if (d.open && !d.querySelector(".body")) d.appendChild(body(c));
-						if (d.open) alignBan(d);
 					});
-					if (d.open) {
-						d.appendChild(body(c));
-						requestAnimationFrame(() => alignBan(d));
-					}
+					if (d.open) d.appendChild(body(c));
 					return d;
 				}
 				function effN(t) {
@@ -1742,22 +1751,6 @@
 						")</button></div>"
 					);
 				}
-				function alignBan(d) {
-					const t = d.querySelector("summary .tags"),
-						bn = d.querySelector(".meta .ban");
-					if (!t || !bn || !d.open) return;
-					bn.style.marginLeft = "10px";
-					const tl = (t.firstElementChild || t).getBoundingClientRect().left,
-						bl = bn.getBoundingClientRect().left;
-					if (!tl || !bl) return;
-					const dx = Math.min(
-						tl - bl,
-						Math.min(t.getBoundingClientRect().right, bn.parentNode.getBoundingClientRect().right - 1) -
-							bn.getBoundingClientRect().right,
-					);
-					if (dx > 0) bn.style.marginLeft = 10 + dx + "px";
-				}
-				window.addEventListener("resize", () => document.querySelectorAll("details[open]").forEach(alignBan));
 				function deD(s) {
 					const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
 					return m ? m[3] + "." + m[2] + "." + m[1] : s;
@@ -1772,17 +1765,6 @@
 						return b;
 					}
 					h += ctools(c);
-					const banH =
-						c.b != null
-							? '<span class="ban b' +
-								c.b +
-								'">' +
-								T("Edison-Bannliste: ", "Edison banlist: ") +
-								BANL[c.b] +
-								" (" +
-								BANX[c.b] +
-								")</span>"
-							: "";
 					// Quelle .com: die Ruling-Seite der Karte (page.pg; bei zwei Seiten eine Liste), sonst die Uebersicht aller
 					// Ruling-Seiten; bei Errata auch deren Seite (Ancient Fairy Dragon aus "Functional Errata", wie data/update/pruefung.py)
 					const COM = "https://www.edisonformat.com/";
@@ -1813,10 +1795,7 @@
 							(c.pc ? ' <span class="pcm">· Passcode ' + pcH(c, pcQ(tight(q.value))) + "</span>" : "") +
 							(c.al ? T(" · früher: ", " · formerly: ") + esc(c.al.join(" / ")) : "") +
 							(c.ab ? T(" · Abkürzung: ", " · abbreviation: ") + esc(c.ab.join(", ")) : "") +
-							tgH(c) +
-							(banH ? " " + banH : "") +
 							"</div>";
-					else if (banH) h += "<div>" + banH + "</div>";
 					if (c.g) {
 						h += c.x ? '<p class="txt">' + esc(c.x) + "</p>" : "";
 					} else h += '<div class="secs">';
@@ -2422,13 +2401,14 @@
 					if (c.ak != null) o.push("ATK " + v(c.ak) + " / DEF " + v(c.df));
 					return o.length ? ' · <span class="kw">' + esc(o.join(" · ")) + "</span>" : "";
 				}
-				// zielt / zielt nicht (tools/zielt.py, Quelle edisonrulings.org); bei Monstern ohne Effekt nicht
+				// Schild zielt / zielt nicht (tools/zielt.py, Quelle edisonrulings.org); bei Monstern ohne Effekt nicht.
+				// Welcher Effekt zielt (.tgd), zeigt das Schild nur bei geöffneter Karte (CSS), zugeklappt bleibt es kurz.
 				function tgH(c) {
 					if (c.tg == null || /^Normal/.test(c.t || "")) return "";
 					const n = EN() ? c.tgn : c.tgnDe || c.tgn;
 					return (
-						' <span class="tgt ' +
-						(c.tg ? "y" : "n") +
+						'<span class="tag tg ' +
+						(c.tg ? (n ? "t1 tgl" : "t1") : "t0") +
 						'" title="' +
 						esc(
 							T(
@@ -2437,7 +2417,9 @@
 							),
 						) +
 						'">' +
-						(c.tg ? "🎯 " + T("Zielt", "Targets") + (n ? ": " + esc(n) : "") : T("Zielt nicht", "Does not target")) +
+						(c.tg
+							? "🎯 " + T("Zielt", "Targets") + (n ? '<span class="tgd">: ' + esc(n) + "</span>" : "")
+							: T("Zielt nicht", "Does not target")) +
 						"</span>"
 					);
 				}
@@ -4028,7 +4010,6 @@
 								if (nt) nt.setAttribute("aria-expanded", "false");
 							}
 						});
-						requestAnimationFrame(() => alignBan(d));
 					});
 					if (st.a && curV() === "cards") {
 						const d = list.querySelector('details[data-i="' + st.a[0] + '"]');

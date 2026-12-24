@@ -207,8 +207,8 @@ main {
 	white-space: nowrap;
 }
 .tag.r {
-	border-color: var(--acc);
-	color: var(--acc);
+	border-color: var(--spell);
+	color: var(--spell);
 }
 .tag.e {
 	border-color: var(--warn);
@@ -484,35 +484,6 @@ mark {
 	background: #2e86c1;
 }
 .tag.b3 {
-	background: #555;
-}
-.ban {
-	display: inline-block;
-	margin: 0 0 8px;
-	vertical-align: middle;
-	padding: 3px 10px;
-	border-radius: 6px;
-	font-weight: 700;
-	color: #fff;
-	font-size: 13px;
-}
-.meta .ban {
-	margin: 0 0 0 10px;
-	padding: 1px 8px;
-	text-transform: none;
-	letter-spacing: normal;
-	font-size: 12px;
-}
-.ban.b0 {
-	background: #c0392b;
-}
-.ban.b1 {
-	background: #d68910;
-}
-.ban.b2 {
-	background: #2e86c1;
-}
-.ban.b3 {
 	background: #555;
 }
 .yrf {
@@ -1658,12 +1629,10 @@ summary .pc {
 :root {
 	--spell: #17786a;
 }
-.tag.b1,
-.ban.b1 {
+.tag.b1 {
 	background: #a86400;
 }
-.tag.b2,
-.ban.b2 {
+.tag.b2 {
 	background: #2475ab;
 }
 .tag.ok {
@@ -2665,35 +2634,34 @@ details.pe > .src {
 .sec {
 	scroll-margin-top: calc(var(--hdrH, 0px) + 10px);
 }
-/* Kartenwerte und "zielt / zielt nicht" in der Kopfzeile einer Karte */
+/* Kartenwerte in der Infozeile einer Karte */
 .meta .kw {
 	color: var(--fg);
 	opacity: 0.8;
 }
-.meta .tgt {
-	display: inline-block;
-	max-width: 100%;
-	margin-left: 8px;
-	padding: 0 8px;
-	border: 1px solid var(--line);
-	/* nicht 999px: bricht ein langer Text (am Handy) um, bleibt es ein Rechteck mit runden Ecken statt eines Ovals */
-	border-radius: 10px;
-	text-transform: none;
-	letter-spacing: normal;
-	font-size: 12px;
-	font-weight: 600;
-	vertical-align: middle;
-}
-.meta .tgt.y {
+/* Schild "zielt / zielt nicht" bei den anderen Schildern oben; welcher Effekt zielt (.tgd) nur bei geöffneter Karte */
+.tag.tg.t1 {
 	border-color: var(--trap);
 	color: var(--trap);
 }
-:root[data-theme="dark"] .meta .tgt.y {
+.tag.tg .tgd {
+	display: none;
+}
+.c[open] > summary .tag.tg .tgd {
+	display: inline;
+}
+.c[open] > summary .tag.tgl {
+	/* langer Text bricht am Handy um: Rechteck mit runden Ecken statt eines Ovals */
+	white-space: normal;
+	max-width: 100%;
+	border-radius: 10px;
+}
+:root[data-theme="dark"] .tag.tg.t1 {
 	border-color: #e07ab0;
 	color: #e07ab0;
 }
 @media (prefers-color-scheme: dark) {
-	:root:not([data-theme="light"]) .meta .tgt.y {
+	:root:not([data-theme="light"]) .tag.tg.t1 {
 		border-color: #e07ab0;
 		color: #e07ab0;
 	}
