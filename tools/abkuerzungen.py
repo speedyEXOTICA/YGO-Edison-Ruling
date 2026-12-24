@@ -14,6 +14,7 @@ laufen lassen, Seite prüfen und hochladen. Das Skript bricht ab, wenn ein Karte
 """
 
 import html
+import json
 import os
 import re
 import sys
@@ -102,6 +103,12 @@ ALT_SETS = 'legal-sets'  # früheres eigenes Thema "Legale Sets", jetzt Abschnit
 TITEL = ('Card Abbreviations & Sets', 'Kartenkürzel & Sets')  # (Englisch, Deutsch); Nutzerwunsch 24.12.2026
 SETS_URL = 'https://www.edisonformat.com/legal-sets.html'
 ER_URL = 'https://edisonrulings.org/'
+# Eigenes FAQ-Thema "Legale Sets" (nicht von edisonrulings.org, Nutzerwunsch 24.12.2026): FAQs dazu, welche Karten und
+# Produkte im Edison-Format erlaubt sind (Stichtag, Reprints, Promos, einzelne Karten). Knopf im Thema "Kartenkürzel & Sets".
+FAQ_TAG = 'legal-sets'
+FAQ_TAG_NAME = ('Legal Sets', 'Legale Sets')  # (Englisch, Deutsch)
+FAQ_SETS = ['iae', 'itp', 'i26r', 'i2ef', 'i485', 'i1sr', 'i1tb', 'i209', 'i1h4', 'i1go', 'i1hh', 'i1p5', 'i21f', 'i225',
+            'i2ac', 'i2ln', 'i4i6', 'i4u3', 'i50j', 'i60m', 'ion']
 
 
 def _a(url, text):
@@ -226,10 +233,49 @@ def thema_schreiben(kuerzel=None, sets=None):
         if s is None:
             sys.exit('FEHLER: Abschnitt „Legale Sets“ fehlt im Thema ' + THEMA + '. Erst tools/legale_sets.py laufen lassen.')
         neu[lang] = zusammen(lang, k, s)
-    einsetzen(w_en['topics'], {'id': THEMA, 't': TITEL[0], 'h': neu['en'], 'src': '', 'old': 0, 'tags': []})
+    einsetzen(w_en['topics'], {'id': THEMA, 't': TITEL[0], 'h': neu['en'], 'src': '', 'old': 0, 'tags': [FAQ_TAG]})
     daten.schreiben('faq-en.js', {'EDRULES': w_en})
     einsetzen(w_de['topics'], {'id': THEMA, 'td': TITEL[1], 'hd': neu['de']})
     daten.schreiben('faq-de.js', {'EDRULES_DE': w_de})
+    faq_thema()
+
+
+def faq_thema():
+    """FAQ-Thema "Legale Sets": Eintrag in den Themenlisten (EDFAQ.tags, EDFAQ_DE.tags) und genau die FAQs aus FAQ_SETS
+    damit markieren. Die FAQ-Bereiche stehen eine FAQ je Zeile; geändert werden nur diese Zeilen (der Rest bleibt
+    Byte für Byte gleich, damit die Zeilenangaben der Wochenprüfung stimmen)."""
+    for datei, tags_kopf, neu in (('faq-en.js', '"tags":[', {'id': FAQ_TAG, 'label': FAQ_TAG_NAME[0]}),
+                                  ('faq-de.js', '"tags":{', FAQ_TAG_NAME[1])):
+        pfad = os.path.join(daten.JS, datei)
+        with open(pfad, encoding='utf-8', newline='') as f:
+            zeilen = f.read().split('\n')
+        k = next(i for i, z in enumerate(zeilen) if z.startswith(tags_kopf))
+        tags = json.loads(zeilen[k][len('"tags":'):].rstrip(','))
+        if isinstance(tags, list):
+            tags = [t for t in tags if t.get('id') != FAQ_TAG] + [neu]
+        else:
+            tags.pop(FAQ_TAG, None)
+            tags[FAQ_TAG] = neu
+        zeilen[k] = '"tags":' + json.dumps(tags, ensure_ascii=False) + ','
+        if datei == 'faq-en.js':
+            gefunden = set()
+            for i, z in enumerate(zeilen):
+                if not z.startswith('{"i": '):
+                    continue
+                komma = z.endswith(',')
+                x = json.loads(z[:-1] if komma else z)
+                soll = [t for t in x['t'] if t != FAQ_TAG] + ([FAQ_TAG] if x['i'] in FAQ_SETS else [])
+                if x['i'] in FAQ_SETS:
+                    gefunden.add(x['i'])
+                if soll != x['t']:
+                    x['t'] = soll
+                    zeilen[i] = json.dumps(x, ensure_ascii=False) + (',' if komma else '')
+            fehlt = [i for i in FAQ_SETS if i not in gefunden]
+            if fehlt:
+                sys.exit('FEHLER: FAQ ' + ', '.join(fehlt) + ' (FAQ_SETS) gibt es in faq-en.js nicht.')
+        with open(pfad, 'w', encoding='utf-8', newline='') as f:
+            f.write('\n'.join(zeilen))
+        daten.lesen(datei)  # gleich wieder prüfen
 
 
 def einsetzen(topics, thema):

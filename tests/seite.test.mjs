@@ -1064,10 +1064,11 @@ test("Kürzel in der FAQ-Suche und im FAQ-Kartenfilter, Regelthema Kartenkürzel
 	await pg.click('#rbody a.rc[data-n="Mystical Space Typhoon"]');
 	await pg.waitForSelector("#list details[open] .meta");
 	assert.match(await pg.textContent("#list details[open] summary"), /Mystical Space Typhoon/);
-	// Abkürzung und erstes TCG-Set in der Infozeile führen zurück zu „Kartenkürzel & Sets“
+	// Abkürzung in der Infozeile führt zurück zu „Kartenkürzel & Sets“ (das erste Set ist kein Link, Nutzerwunsch)
 	const ks = '#list details[open] .meta a.rl[data-r="card-abbreviations"]';
-	assert.deepEqual(await pg.$$eval(ks, (as) => as.length), 2);
-	await pg.click(ks + ":last-child");
+	assert.deepEqual(await pg.$$eval(ks, (as) => as.map((a) => a.textContent)), ["MST"]);
+	assert.match(await pg.textContent("#list details[open] .meta"), /1\. Set: Magic Ruler \(MRL-047\)/);
+	await pg.click(ks);
 	await pg.waitForFunction(() => location.hash === "#rules/card-abbreviations" && document.querySelector("#rbody table.kk"));
 	await pg.click('#rbody a.rc[data-n="Mystical Space Typhoon"]');
 	await pg.waitForSelector("#list details[open] .meta");
@@ -1449,13 +1450,15 @@ test("Zusammengelegte Regelthemen: alte Links, Abschnitte, FAQ-Knöpfe, Kartenli
 	r = await oeffne("0-atk-monsters", "battle-phase");
 	assert.equal(r.h3.at(-1), "Monster mit 0 ATK");
 	assert.equal(r.h3en.at(-1), "0 ATK Monsters");
-	// 6 Kartenkürzel & Sets = Kartenkürzel + Legale Sets (Set-Gruppen als h4), je mit Quellenzeile, kein FAQ-Knopf
+	// 6 Kartenkürzel & Sets = Kartenkürzel + Legale Sets (Set-Gruppen als h4), je mit Quellenzeile
 	r = await oeffne("legal-sets", "card-abbreviations");
 	assert.equal(r.h2, "Kartenkürzel & Sets");
 	assert.deepEqual(r.h3, ["Kartenkürzel", "Legale Sets"]);
 	assert.deepEqual(r.h3en, ["Card Abbreviations", "Legal Sets"]);
 	assert.equal(r.h4, 6);
-	assert.deepEqual(r.chips, []);
+	// eigenes FAQ-Thema „Legale Sets“ (21 FAQs zur Kartenlegalität)
+	assert.deepEqual(r.chips, ["legal-sets"]);
+	assert.match(await pg.textContent("#rbody .rmeta .chip.rt"), /„Legale Sets“ \(21\)/);
 	const quellen = await pg.$$eval("#rbody .rcol[lang=de] p", (ps) =>
 		ps.map((p) => p.textContent).filter((x) => x.startsWith("Quelle für den Abschnitt")),
 	);

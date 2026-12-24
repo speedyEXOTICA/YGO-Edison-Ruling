@@ -1375,7 +1375,7 @@
 					if (ul) out.push("<ul>" + ul.join("") + "</ul>");
 					return out.join("");
 				}
-				// Link zum Regelthema „Kartenkürzel & Sets“ (Kürzel und Sets in Infozeile und FAQ-Suche); title nennt den Abschnitt
+				// Link zum Regelthema „Kartenkürzel & Sets“ (Kürzel in Infozeile und FAQ-Suche); title nennt den Abschnitt
 				const ksL = (h, sec) =>
 					'<a class="rl" href="#rules/card-abbreviations" data-r="card-abbreviations" title="' +
 					esc(T("Regelthema „Kartenkürzel & Sets“, Abschnitt ", "Rule topic “Card Abbreviations & Sets”, section ") + sec) +
@@ -1795,9 +1795,11 @@
 							kwH(c) +
 							(c.d ? T(" · seit ", " · since ") + esc(EN() ? c.d : deD(c.d)) : "") +
 							(c.fs
-								? T(" · erstes TCG-Set: ", " · first TCG set: ") +
-									'<span class="fset">' +
-									ksL(esc(c.fs[1]), T("Legale Sets", "Legal Sets")) +
+								? T(" · 1. Set: ", " · 1st set: ") +
+									'<span class="fset" title="' +
+									T("erstes TCG-Set", "first TCG set") +
+									'">' +
+									esc(c.fs[1]) +
 									" (" +
 									esc(c.fs[0]) +
 									(c.fs[2] !== c.d ? ", " + esc(EN() ? c.fs[2] : deD(c.fs[2])) : "") +
