@@ -1944,11 +1944,25 @@ abbr.mk {
 	padding: 6px 8px;
 	font-weight: 400;
 }
-/* Fehler melden + GitHub-Leiste in der Fusszeile */
+/* Fehler melden + GitHub-Leiste in der Fusszeile; unten in der Karte: Link teilen links, Fehler melden rechts */
 .repr {
 	display: flex;
+	flex-wrap: wrap;
+	/* stretch: beide Knöpfe einer Zeile gleich hoch (Fehler melden hat ein Symbol) */
+	align-items: stretch;
 	justify-content: flex-end;
+	gap: 8px;
 	margin: 12px 0 0;
+}
+.repr .shr {
+	margin-right: auto;
+}
+.repr > .repb {
+	min-height: 30px;
+}
+button.repb {
+	font-family: inherit;
+	cursor: pointer;
 }
 .repb {
 	display: inline-flex;
@@ -1975,11 +1989,14 @@ abbr.mk {
 		border-color: var(--acc);
 	}
 }
-.repb svg,
-#faqView .rtags a.rep svg,
 footer .ft-de p,
 footer .ft-en p {
 	margin: 0 0 5px;
+}
+/* Symbol von "Fehler melden" mittig zum Text (vorher hob ein Abstand von unten es um 2-3 px an) */
+.repb svg,
+#faqView .rtags a.rep svg {
+	flex: none;
 }
 footer .ft-de b,
 footer .ft-en b {
