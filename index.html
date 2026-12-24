@@ -384,7 +384,7 @@
 					</li>
 				</ul>
 				<p>
-					<b>Außerdem:</b> legale Sets von
+					<b>Außerdem:</b> <a href="#rules/card-abbreviations">legale Sets</a> von
 					<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>,
 					erstes TCG-Set je Karte von <a href="https://ygoprodeck.com/" target="_blank" rel="noopener">YGOPRODeck</a>,
 					gedruckter Text vor der Errata von
@@ -433,7 +433,7 @@
 					</li>
 				</ul>
 				<p>
-					<b>Also:</b> legal sets from
+					<b>Also:</b> <a href="#rules/card-abbreviations">legal sets</a> from
 					<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>,
 					first TCG set per card from <a href="https://ygoprodeck.com/" target="_blank" rel="noopener">YGOPRODeck</a>,
 					printed text before errata from
@@ -1375,6 +1375,13 @@
 					if (ul) out.push("<ul>" + ul.join("") + "</ul>");
 					return out.join("");
 				}
+				// Link zum Regelthema „Kartenkürzel & Sets“ (Kürzel und Sets in Infozeile und FAQ-Suche); title nennt den Abschnitt
+				const ksL = (h, sec) =>
+					'<a class="rl" href="#rules/card-abbreviations" data-r="card-abbreviations" title="' +
+					esc(T("Regelthema „Kartenkürzel & Sets“, Abschnitt ", "Rule topic “Card Abbreviations & Sets”, section ") + sec) +
+					'">' +
+					h +
+					"</a>";
 				// Frühere Regelthemen, deren Inhalt jetzt bei einer Karte steht: alte Direktlinks und Kompendium-Links öffnen die Karte
 				const RKARTE = { ryko: "Ryko, Lightsworn Hunter", prohibition: "Prohibition" };
 				const CMAP = {
@@ -1790,7 +1797,7 @@
 							(c.fs
 								? T(" · erstes TCG-Set: ", " · first TCG set: ") +
 									'<span class="fset">' +
-									esc(c.fs[1]) +
+									ksL(esc(c.fs[1]), T("Legale Sets", "Legal Sets")) +
 									" (" +
 									esc(c.fs[0]) +
 									(c.fs[2] !== c.d ? ", " + esc(EN() ? c.fs[2] : deD(c.fs[2])) : "") +
@@ -1798,7 +1805,10 @@
 								: "") +
 							(c.pc ? ' <span class="pcm">· Passcode ' + pcH(c, pcQ(tight(q.value))) + "</span>" : "") +
 							(c.al ? T(" · früher: ", " · formerly: ") + esc(c.al.join(" / ")) : "") +
-							(c.ab ? T(" · Abkürzung: ", " · abbreviation: ") + esc(c.ab.join(", ")) : "") +
+							(c.ab
+								? T(" · Abkürzung: ", " · abbreviation: ") +
+									c.ab.map((a) => ksL(esc(a), T("Kartenkürzel", "Card Abbreviations"))).join(", ")
+								: "") +
 							"</div>";
 					if (c.g) {
 						h += c.x ? '<p class="txt">' + esc(c.x) + "</p>" : "";
@@ -3273,7 +3283,12 @@
 							FABK.get(w)
 								.map((c) => cname(c))
 								.join(" / "),
-						kz = kw.map((w) => FABK.get(w)[0].ab.find((a) => tight(a) === w) + " = " + kn(w));
+						kz = kw.map(
+							(w) =>
+								ksL(esc(FABK.get(w)[0].ab.find((a) => tight(a) === w)), T("Kartenkürzel", "Card Abbreviations")) +
+								" = " +
+								esc(kn(w)),
+						);
 					$("flist").innerHTML = out.length
 						? ""
 						: '<div class="empty">' +
@@ -3286,7 +3301,7 @@
 					fshown = 0;
 					fpage();
 					const LC = EN() ? "en-US" : "de-DE";
-					$("fcount").textContent =
+					$("fcount").innerHTML =
 						fres.length.toLocaleString(LC) +
 						(fres.length === 1 ? T(" Interaktion", " interaction") : T(" Interaktionen", " interactions")) +
 						(kz.length ? " · " + kz.join(", ") : "");
@@ -3588,6 +3603,7 @@
 					"phase-dependent-mandatory-trigger-effects": "trigger-location-recognition",
 					"0-atk-monsters": "battle-phase",
 					"retaining-information": "changing-control",
+					"legal-sets": "card-abbreviations",
 				};
 				function route(st) {
 					openLater = false; // neuer Link: ein noch wartender alter (vor dem Laden der FAQ) gilt nicht mehr
@@ -3881,15 +3897,15 @@
 							' <a href="https://edisonrulings.org/rules/compendium" target="_blank" rel="noopener">edisonrulings.org – Rule Compendium</a>' +
 							T("; „Originaldokumente“: ", "; “Original Documents”: ") +
 							'<a href="https://edisonformat.net/rules/rulebook" target="_blank" rel="noopener">edisonformat.net</a>' +
-							T("; „Legale Sets“: ", "; “Legal Sets”: ") +
-							'<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>' +
 							T(
 								"; „Time Rule“: Konami-Turnierregeln 02/2010 (Quellen im Thema)",
 								"; “Time Rule”: Konami tournament policy 02/2010 (sources in the topic)",
 							) +
+							T("; „Kartenkürzel & Sets“: Sets von ", "; “Card Abbreviations & Sets”: sets from ") +
+							'<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>' +
 							T(
-								"; „Kartenkürzel“: eigene Liste (Kürzel aus den FAQs von edisonrulings.org und der Edison-Community)",
-								"; “Card Abbreviations”: own list (abbreviations from the edisonrulings.org FAQs and the Edison community)",
+								", Kürzel aus eigener Liste (aus den FAQs von edisonrulings.org und der Edison-Community)",
+								", abbreviations from an own list (from the edisonrulings.org FAQs and the Edison community)",
 							) +
 							"</p>";
 					} else {
@@ -4129,7 +4145,8 @@
 					wantOpen = true;
 				}
 				search();
-				if (h.startsWith("rules")) setView("rules", h.slice(6));
+				// Regelthema über route(): frühere Themen (RALT, RKARTE) führen auch beim ersten Öffnen der Seite ans neue Ziel
+				if (h.startsWith("rules")) route();
 				else if (h.startsWith("faq")) {
 					fparse(h);
 					setView("faq");

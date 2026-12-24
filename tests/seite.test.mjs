@@ -92,9 +92,25 @@ test("FAQ, Regeln und Legale Sets", async (t) => {
 	await bereit(pg);
 	await pg.waitForSelector("#flist .fitem");
 	assert.ok((await pg.locator("#flist .fitem").count()) > 0);
+	// Legale Sets sind seit 24.12.2026 ein Abschnitt von „Kartenkürzel & Sets“: 1 Kürzel-Tabelle + 5 Set-Tabellen
 	await pg.goto(BASE + "#rules/legal-sets");
-	await pg.waitForFunction(() => document.querySelectorAll("#rbody table").length >= 5);
-	assert.match(await pg.textContent("#rbody h2"), /Legale Sets|Legal Sets/);
+	await pg.waitForFunction(() => document.querySelectorAll("#rbody table").length >= 6);
+	assert.equal(await pg.evaluate(() => location.hash), "#rules/card-abbreviations");
+	assert.match(await pg.textContent("#rbody h2"), /Kartenkürzel & Sets|Card Abbreviations & Sets/);
+	// alte Themen-Links auch beim ersten Öffnen der Seite (nicht nur innerhalb der Seite) ans neue Ziel
+	for (const [alt, neu] of [
+		["legal-sets", "#rules/card-abbreviations"],
+		["0-atk-monsters", "#rules/battle-phase"],
+		["ryko", "#" + encodeURIComponent("Ryko, Lightsworn Hunter")],
+	]) {
+		const { pg: p2, fehler: f2 } = await seite(t, { breite: 1280 });
+		await p2.goto(BASE + "#rules/" + alt);
+		await bereit(p2);
+		await p2.waitForFunction((n) => location.hash === n, neu);
+		if (alt === "ryko") await p2.waitForSelector("#list details[open] .meta");
+		else assert.doesNotMatch(await p2.textContent("#rbody h2"), /Edison-Regeln|Edison Rules/, alt);
+		assert.deepEqual(f2, [], alt);
+	}
 	assert.ok((await pg.locator("#rnav a").count()) > 20, "Regelmenü zu kurz");
 	assert.deepEqual(fehler, []);
 });
@@ -1031,9 +1047,11 @@ test("Kürzel in der FAQ-Suche und im FAQ-Kartenfilter, Regelthema Kartenkürzel
 	// Regelthema Kartenkürzel: Tabelle mit Kürzel, englischem und deutschem Namen; Klick öffnet die Karte
 	await pg.click('#glang button[data-g="de"]');
 	await pg.goto(BASE + "#rules/card-abbreviations");
-	await pg.waitForSelector("#rbody table");
-	assert.equal(await pg.textContent("#rbody h2"), "Kartenkürzel");
-	const zeilen = await pg.$$eval("#rbody tbody tr", (l) => l.map((r) => [...r.cells].map((c) => c.textContent)));
+	await pg.waitForSelector("#rbody table.kk");
+	assert.equal(await pg.textContent("#rbody h2"), "Kartenkürzel & Sets");
+	const zeilen = await pg.$$eval("#rbody table.kk tbody tr", (l) =>
+		l.map((r) => [...r.cells].map((c) => c.textContent)),
+	);
 	assert.ok(zeilen.length >= 40, "nur " + zeilen.length + " Kürzel");
 	assert.deepEqual(
 		zeilen.find((z) => z[0] === "MST"),
@@ -1046,9 +1064,16 @@ test("Kürzel in der FAQ-Suche und im FAQ-Kartenfilter, Regelthema Kartenkürzel
 	await pg.click('#rbody a.rc[data-n="Mystical Space Typhoon"]');
 	await pg.waitForSelector("#list details[open] .meta");
 	assert.match(await pg.textContent("#list details[open] summary"), /Mystical Space Typhoon/);
+	// Abkürzung und erstes TCG-Set in der Infozeile führen zurück zu „Kartenkürzel & Sets“
+	const ks = '#list details[open] .meta a.rl[data-r="card-abbreviations"]';
+	assert.deepEqual(await pg.$$eval(ks, (as) => as.length), 2);
+	await pg.click(ks + ":last-child");
+	await pg.waitForFunction(() => location.hash === "#rules/card-abbreviations" && document.querySelector("#rbody table.kk"));
+	await pg.click('#rbody a.rc[data-n="Mystical Space Typhoon"]');
+	await pg.waitForSelector("#list details[open] .meta");
 	await pg.click('#glang button[data-g="en"]');
 	await pg.goto(BASE + "#rules/card-abbreviations");
-	await pg.waitForFunction(() => document.querySelector("#rbody h2")?.textContent === "Card Abbreviations");
+	await pg.waitForFunction(() => document.querySelector("#rbody h2")?.textContent === "Card Abbreviations & Sets");
 	assert.deepEqual(fehler, []);
 });
 
@@ -1424,6 +1449,20 @@ test("Zusammengelegte Regelthemen: alte Links, Abschnitte, FAQ-Knöpfe, Kartenli
 	r = await oeffne("0-atk-monsters", "battle-phase");
 	assert.equal(r.h3.at(-1), "Monster mit 0 ATK");
 	assert.equal(r.h3en.at(-1), "0 ATK Monsters");
+	// 6 Kartenkürzel & Sets = Kartenkürzel + Legale Sets (Set-Gruppen als h4), je mit Quellenzeile, kein FAQ-Knopf
+	r = await oeffne("legal-sets", "card-abbreviations");
+	assert.equal(r.h2, "Kartenkürzel & Sets");
+	assert.deepEqual(r.h3, ["Kartenkürzel", "Legale Sets"]);
+	assert.deepEqual(r.h3en, ["Card Abbreviations", "Legal Sets"]);
+	assert.equal(r.h4, 6);
+	assert.deepEqual(r.chips, []);
+	const quellen = await pg.$$eval("#rbody .rcol[lang=de] p", (ps) =>
+		ps.map((p) => p.textContent).filter((x) => x.startsWith("Quelle für den Abschnitt")),
+	);
+	assert.deepEqual(
+		quellen.map((x) => x.split(":")[0]),
+		["Quelle für den Abschnitt Kartenkürzel", "Quelle für den Abschnitt Legale Sets"],
+	);
 	// Menü: die alten Themen gibt es nicht mehr, Englisch heißt das PSCT-Thema „Reading Card Text (PSCT)“
 	const weg = [
 		"ignition-effect-priority",
@@ -1431,6 +1470,7 @@ test("Zusammengelegte Regelthemen: alte Links, Abschnitte, FAQ-Knöpfe, Kartenli
 		"phase-dependent-mandatory-trigger-effects",
 		"0-atk-monsters",
 		"retaining-information",
+		"legal-sets",
 	];
 	assert.equal(await pg.$$eval("#rnav a[data-r]", (as, w) => as.filter((a) => w.includes(a.dataset.r)).length, weg), 0);
 	// Themensuche findet die früheren Themen über ihre Abschnittsüberschrift, auch in der anderen Sprache, ganz oben
@@ -1442,6 +1482,7 @@ test("Zusammengelegte Regelthemen: alte Links, Abschnitte, FAQ-Knöpfe, Kartenli
 		["Starting Player", "end-of-turn-discard"],
 		["Phase-Dependent Mandatory Trigger Effects", "trigger-location-recognition"],
 		["Ignition Effect Priority", "priority"],
+		["Legal Sets", "card-abbreviations"],
 	]) {
 		await pg.fill("#rq", q);
 		assert.equal(await pg.getAttribute("#rnl a", "data-r"), id, q);
