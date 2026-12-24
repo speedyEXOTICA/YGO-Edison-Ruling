@@ -501,7 +501,7 @@ test("Regelthema Time Rule: DE, EN, DE+EN, Menü A bis Z, Quellen, Kartenlinks, 
 		assert.equal(r.status(), 200, u);
 		assert.equal((await r.body()).subarray(0, 5).toString(), "%PDF-", u);
 	}
-	// Auch bei Battle Phase (gleicher Titel) keine doppelte Unterzeile
+	// Auch bei Battle Phase & Damage Step (gleicher Titel) keine doppelte Unterzeile
 	await pg.click("#rnav .rnt");
 	await pg.click('#rnav a[data-r="battle-phase"]');
 	assert.equal(await pg.locator("#rbody .sub").count(), 0);
@@ -1038,7 +1038,7 @@ test("Englische Kartenlinks in FAQ und Regeln wie im Deutschen, Regeltext bleibt
 	}
 	await pg.click("#rbody .rcol[lang=en] a.rc");
 	await pg.waitForSelector("#list details[open]");
-	// Battle Phase (EN) hat überzählige </div>: der Text bleibt trotzdem in der englischen Spalte
+	// Battle Phase & Damage Step (EN): der ganze Text bleibt in der englischen Spalte
 	await pg.goto(BASE + "#rules/battle-phase");
 	await pg.waitForSelector("#rbody .rcol[lang=en]");
 	assert.equal(await pg.$$eval("#rbody > *", (e) => e.map((x) => x.className).join(" ")), " rmeta rcols");
@@ -1054,13 +1054,13 @@ test("Suchfeld im Regelmenü: Titel und Text, Markierung, Enter, Esc, Taste /, H
 	const alle = (await menue()).length;
 	// Titel zuerst (Deutsch oder Englisch), dann Themen mit dem Begriff im Text; "Übersicht" fällt beim Suchen weg
 	await pg.fill("#rq", "Damage Step");
-	assert.equal((await menue())[0], "the-7-timing-damage-step");
-	assert.ok((await menue()).includes("battle-phase") && !(await menue()).includes(""));
+	assert.equal((await menue())[0], "battle-phase");
+	assert.ok((await menue()).includes("atk-def-modifiers") && !(await menue()).includes(""));
 	assert.match(await pg.textContent("#rqn"), /^\d+ Themen gefunden$/);
-	assert.match(await pg.textContent('#rnav a[data-r="battle-phase"] small'), /\d+ Treffer im Text/);
+	assert.match(await pg.textContent('#rnav a[data-r="atk-def-modifiers"] small'), /\d+ Treffer im Text/);
 	// Treffer nur im Text: die Wendung wird markiert und angesprungen
-	await pg.click('#rnav a[data-r="battle-phase"]');
-	assert.equal(await pg.evaluate(() => location.hash), "#rules/battle-phase");
+	await pg.click('#rnav a[data-r="atk-def-modifiers"]');
+	assert.equal(await pg.evaluate(() => location.hash), "#rules/atk-def-modifiers");
 	assert.ok((await pg.$$eval("#rbody mark", (m) => m.map((x) => x.textContent))).every((x) => /damage.step/i.test(x)));
 	// ue = ü, englischer Titel im deutschen Menü; Enter öffnet den ersten Treffer
 	await pg.fill("#rq", "Beschwoerungen");

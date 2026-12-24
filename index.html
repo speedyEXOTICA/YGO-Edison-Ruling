@@ -1362,7 +1362,9 @@
 				}
 				const CMAP = {
 					"union-monsters": "union-monster-conditions",
-					"substep-triggers": "the-7-timing-damage-step",
+					"substep-triggers": "battle-phase",
+					"damage-step": "battle-phase",
+					"damage-substeps": "battle-phase",
 					"segoc-and-early-trigger": "simultaneous-effects-go-on-chain",
 				};
 				function compLink(slug, en) {
@@ -3527,12 +3529,17 @@
 					} catch (e) {}
 				}
 				// Frühere Regelthemen, die in einem anderen aufgegangen sind: alte Direktlinks führen dorthin
-				const RALT = { "the-starting-player-draws-a-card": "end-of-turn-discard" };
+				const RALT = {
+					"the-starting-player-draws-a-card": "end-of-turn-discard",
+					"the-7-timing-damage-step": "battle-phase",
+				};
 				function route(st) {
 					openLater = false; // neuer Link: ein noch wartender alter (vor dem Laden der FAQ) gilt nicht mehr
 					const hh = location.hash;
 					if (hh.startsWith("#rules")) {
-						const id = RALT[safeDec(hh.slice(7))] || safeDec(hh.slice(7));
+						const alt = safeDec(hh.slice(7)),
+							id = RALT[alt] || alt;
+						if (id !== alt) history.replaceState(null, "", "#rules/" + id);
 						// schon angezeigt (die Zurueck-Taste meldet popstate und hashchange): nichts tun
 						if (curV() === "rules" && id === curRule && rShown === id) return;
 						curRule = id;
