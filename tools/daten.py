@@ -28,9 +28,25 @@ class DatenFehler(Exception):
     pass
 
 
-# Vor der ersten Zuweisung (Dateikopf) nur Leerraum und Kommentare: Die Seite laedt die Datei mit <script src>, Code
-# im Kopf wuerde also ausgefuehrt, ohne dass ihn die JSON-Pruefung sieht.
-KOPF_OK = re.compile(r'\A\ufeff?(?:\s+|/\*.*?\*/|//[^\n]*)*\Z', re.S)
+def kopf_ok(kopf):
+    """Vor der ersten Zuweisung (Dateikopf) nur Leerraum und Kommentare: Die Seite laedt die Datei mit <script src>,
+    Code im Kopf wuerde also ausgefuehrt, ohne dass ihn die JSON-Pruefung sieht. (Schleife statt regulaerem Ausdruck,
+    der bei vielen Leerzeichen sehr langsam wuerde.)"""
+    s = kopf.lstrip('\ufeff')
+    while True:
+        s = s.lstrip()
+        if not s:
+            return True
+        if s.startswith('/*'):
+            e = s.find('*/', 2)
+            if e < 0:
+                return False
+            s = s[e + 2:]
+        elif s.startswith('//'):
+            e = s.find('\n')
+            s = '' if e < 0 else s[e + 1:]
+        else:
+            return False
 
 # HTML in den Texten: Die Seite zeigt Rulings, Errata und Regeltexte als HTML an (innerHTML). Erlaubt sind nur die
 # Tags und Attribute, die die Daten heute brauchen; Ereignisse (onerror=, onclick= …), <script>, <img>, <iframe> usw.
@@ -38,7 +54,7 @@ KOPF_OK = re.compile(r'\A\ufeff?(?:\s+|/\*.*?\*/|//[^\n]*)*\Z', re.S)
 HTML_TAGS = {'a', 'b', 'br', 'code', 'div', 'em', 'h2', 'h3', 'h4', 'hr', 'li', 'ol', 'p', 'span', 'strong', 'table', 'tbody',
              'td', 'th', 'thead', 'tr', 'u', 'ul'}
 HTML_ATTR = {'class', 'data-n', 'href', 'rel', 'role', 'style', 'target'}
-TAG = re.compile(r'<\s*/?\s*([a-zA-Z][^\s/>]*)([^>]*)>?')
+TAG = re.compile(r'<[\s/]*([a-zA-Z][^\s/>]*)([^>]*)>?')
 ATTR = re.compile(r'([^\s"\'>/=]+)(?:\s*=\s*("[^"]*"|\'[^\']*\'|[^\s>]+))?')
 
 
@@ -101,7 +117,7 @@ def lesen(datei):
     with open(pfad, encoding='utf-8', newline='') as f:
         text = f.read()
     kopf, stuecke = teile(text, datei)
-    if not KOPF_OK.match(kopf):
+    if not kopf_ok(kopf):
         zeile = kopf.count('\n') + 1
         raise DatenFehler(f'data/js/{datei}: vor der ersten Zeile "window.ED…=" steht etwas anderes als Kommentare '
                           f'(bis Zeile {zeile}). Dort darf nur ein /* Kommentar */ stehen, kein Code.')
