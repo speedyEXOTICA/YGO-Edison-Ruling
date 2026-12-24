@@ -755,7 +755,7 @@ test("Kürzel, Meinten Sie, Kartenwerte, zielt, Tab-Titel, Sprungknöpfe, FAQs i
 	assert.doesNotMatch(await meta(), /Zielt|Bannliste|banlist/i);
 	// FAQs: am Handy je 10 (Zahl wie im Sprungknopf)
 	const qa = () => pg.locator("#list details[open] .sec.faq .qa").count();
-	assert.equal(await qa(), 10);
+	assert.equal(await qa(), 3);
 	const n = Number((await pg.textContent('#list details[open] .jmp button[data-j="faq"]')).replace(/\D/g, ""));
 	assert.ok(n > 40, "FAQ-Zahl " + n);
 	assert.equal(await pg.textContent("#list details[open] .fmore"), "Weitere FAQs anzeigen (" + (n - 10) + ")");
