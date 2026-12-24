@@ -1143,7 +1143,7 @@ test("Deutsche Kartenlinks in der FAQ: Namen ohne Anführungszeichen, Apostroph 
 	assert.deepEqual(fehler, []);
 });
 
-test("Rule Compendium bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte Regel-Links, Ruling-Text-Suche", async (t) => {
+test("Separate Regeln bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte Regel-Links, Ruling-Text-Suche", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 1280 });
 	const block = () =>
 		pg.evaluate(() => {
@@ -1167,7 +1167,7 @@ test("Rule Compendium bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 	await pg.waitForSelector("#list details[open] .sec.net");
 	assert.equal(await pg.evaluate(() => location.hash), "#Prohibition");
 	let b = await block();
-	assert.equal(b.titel, "Regelkompendium");
+	assert.equal(b.titel, "Separate Regeln");
 	assert.equal(b.src, "https://edisonformat.net/rules/compendium/Prohibition");
 	assert.equal(b.li, 6);
 	assert.match(b.text, /zweites Mal auf den Friedhof/);
@@ -1175,13 +1175,13 @@ test("Rule Compendium bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 		assert.ok(b.links.includes(n), n);
 	await pg.click('#glang button[data-g="en"]');
 	b = await block();
-	assert.equal(b.titel, "Rule Compendium");
+	assert.equal(b.titel, "Separate Rules");
 	assert.equal(b.li, 6);
 	assert.match(b.text, /sent to the GY a second time/);
 	assert.doesNotMatch(b.text, /Friedhof/);
 	await pg.click('#glang button[data-g="both"]');
 	b = await block();
-	assert.equal(b.titel, "Regelkompendium · Rule Compendium");
+	assert.equal(b.titel, "Separate Regeln · Separate Rules");
 	assert.equal(b.li, 12);
 	// Ryko: alter Link, ein Eintrag mit Link auf Stardust Dragon
 	await pg.goto(BASE + "#rules/ryko");

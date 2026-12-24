@@ -170,7 +170,7 @@ Eine Datei wird nur ersetzt, wenn es in ihrem Bereich neue Änderungen gibt; die
 
 Verglichen wird immer Quelle mit Quelle. Deine eigenen Korrekturen und von Hand eingetragene Texte tauchen deshalb nicht jede Woche wieder auf. Ist eine Quelle nicht erreichbar oder lässt sich eine Datei in `data/js/` nicht lesen (zum Beispiel ein vergessenes `\"`), zeigt der Lauf ein rotes X, GitHub schickt dir eine E-Mail, und im Issue steht, was los ist. Lädst du genau während der Prüfung etwas hoch, holt sie deinen Upload nach und speichert danach; klappt das nicht, gibt es ebenfalls ein rotes X und dieselben Änderungen kommen nächste Woche wieder. Ist eine Karte bei edisonformat.net einmal nicht abrufbar, merkt sich die Prüfung ihren alten Text und vergleicht beim nächsten Mal weiter.
 
-Nicht wöchentlich geprüft werden das Archiv, die Legalen Sets, das erste TCG-Set, der Text vor der Errata und die eigenen Regelthemen „Originaldokumente“, „Time Rule“ und „Kartenkürzel“ sowie die Ergänzungen aus dem Regelkompendium bei den Karten (Feld `cp`). Legale Sets, erstes Set und Text vor der Errata frischen bei Bedarf die Werkzeuge in `tools/` auf (siehe **Entwicklung**).
+Nicht wöchentlich geprüft werden das Archiv, die Legalen Sets, das erste TCG-Set, der Text vor der Errata und die eigenen Regelthemen „Originaldokumente“, „Time Rule“ und „Kartenkürzel“ sowie die „Separaten Regeln“ bei den Karten (Feld `cp`). Legale Sets, erstes Set und Text vor der Errata frischen bei Bedarf die Werkzeuge in `tools/` auf (siehe **Entwicklung**).
 
 Die Prüfung läuft seit dem 22.12.2026. Ihren Stand legt sie im Branch `rulings-stand` ab (oben links bei **main** ▾ zu sehen); er gehört nicht zur Seite, und ein Upload in den Hauptzweig kann ihn nicht löschen. Nach jedem Lauf schreibt sie eine Zeile in `data/update/protokoll.txt`; dadurch bleibt der Zeitplan aktiv (GitHub schaltet ihn sonst nach 60 Tagen ohne Änderung im Repository ab). Von Hand starten: **Actions** → **Rulings prüfen** → **Run workflow**. Den Zeitplan ändert man in `.github/workflows/rulings-pruefung.yml`; eine Kopie davon gibt es nicht mehr.
 
@@ -244,7 +244,7 @@ Jede Karte in `cards-en.js` hat `name` (englischer Name), `passcode` und `page`;
 | `ds` | Damage-Step-Teilschritte (Liste) | `dsDe` (gleiche Reihenfolge) |
 | `y`, `yu` | ygoretroformat-Rulings `[[EN, ""], …]`, Quellseite | `yDe` (gleiche Reihenfolge) |
 | `ar`, `au` | Archiv-Rulings `[[EN, ""], …]`, Quellseite | `arDe` (gleiche Reihenfolge) |
-| `cp`, `cpu` | Ergänzungen aus dem Regelkompendium (Rule Compendium) von edisonformat.net `[[EN, ""], …]`, die nicht in `nr` stehen, Quellseite (bei Ryko und Prohibition) | `cpDe` (gleiche Reihenfolge) |
+| `cp`, `cpu` | „Separate Regeln“: Ergänzungen aus dem Rule Compendium von edisonformat.net `[[EN, ""], …]`, die nicht in `nr` stehen, Quellseite (bei Ryko und Prohibition) | `cpDe` (gleiche Reihenfolge) |
 | `pe` | Gedruckter Text vor der Errata (nur Englisch) | |
 | `pg`, `nn`, `al` | Ruling-Seite auf edisonformat.com (Ziel des Quell-Links; Liste, wenn die Karte auf zwei Seiten steht), Name auf edisonformat.net (wenn anders), frühere Namen | |
 | `g` | Gruppen-Eintrag | |
@@ -410,7 +410,7 @@ Every Monday at 00:01 (German time) the GitHub action **Rulings prüfen** (`.git
 - Each entry names the file in `data/js/`, the card (`"name"`) or FAQ (`"i"`), the field and the line. **ENGLISCH** shows OLD (ALT) and NEW (NEU) from the source; **DEUTSCH** shows the current German text, and the new spot holds `»HIER DEUTSCH EINTRAGEN«` for your translation.
 - ALT and NEU are written exactly as in the file (`\"` = quotation mark, `\n` = line break). German „ “ quotes can be typed directly, straight quotes as `\"`. Work from the bottom up so the line numbers stay correct.
 - The check always compares source with source, so your own corrections and hand-entered texts do not come back every week. If a source cannot be reached or a file in `data/js/` cannot be read (e.g. a forgotten `\"`), the run shows a red X, GitHub sends you an e-mail and the issue explains what is wrong. If you upload something while the check is running, it fetches your upload and saves afterwards; if that fails, you also get a red X and the same changes come back next week. If a card on edisonformat.net cannot be fetched once, the check keeps its old text and compares again next time.
-- Not checked weekly: the archive, legal sets, first TCG set, printed text before errata and the own rule topics “Original Documents”, “Time Rule” and “Card Abbreviations” and the Rule Compendium additions on cards (field `cp`). Legal sets, first set and printed text before errata can be refreshed with the tools in `tools/` (see **Development**).
+- Not checked weekly: the archive, legal sets, first TCG set, printed text before errata and the own rule topics “Original Documents”, “Time Rule” and “Card Abbreviations” and the “Separate Rules” on cards (field `cp`). Legal sets, first set and printed text before errata can be refreshed with the tools in `tools/` (see **Development**).
 - Running since 2026-12-22. The saved state lives in its own branch `rulings-stand` (visible top left under **main** ▾). It is not part of the site, and an upload to the main branch cannot delete it; do not delete that branch. Each run adds a line to `data/update/protokoll.txt`, which keeps the schedule active (GitHub otherwise switches it off after 60 days without changes in the repository). Start by hand: **Actions → Rulings prüfen → Run workflow**. The schedule is changed in `.github/workflows/rulings-pruefung.yml`; there is no longer a copy of it.
 
 ### Error and vulnerability reports via GitHub
@@ -483,7 +483,7 @@ Every card in `cards-en.js` has `name` (English name), `passcode` and `page`; in
 | `ds` | Damage Step substeps (list) | `dsDe` (same order) |
 | `y`, `yu` | ygoretroformat rulings `[[EN, ""], …]`, source page | `yDe` (same order) |
 | `ar`, `au` | Archive rulings `[[EN, ""], …]`, source page | `arDe` (same order) |
-| `cp`, `cpu` | Additions from the edisonformat.net Rule Compendium `[[EN, ""], …]` that are not in `nr`, source page (Ryko and Prohibition) | `cpDe` (same order) |
+| `cp`, `cpu` | “Separate Rules”: additions from the edisonformat.net Rule Compendium `[[EN, ""], …]` that are not in `nr`, source page (Ryko and Prohibition) | `cpDe` (same order) |
 | `pe` | Printed text before errata (English only) | |
 | `pg`, `nn`, `al` | Ruling page on edisonformat.com (target of the source link; a list if the card is on two pages), name on edisonformat.net (if different), former names | |
 | `g` | Group entry | |
