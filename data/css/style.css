@@ -2787,3 +2787,18 @@ details.pe > .src {
 		right: 10px;
 	}
 }
+
+/* FAQ-Tag-Chips (#ftags): DE und EN zentriert untereinander */
+#ftags button:has(.bi) {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	gap: 2px;
+	line-height: 1.2;
+}
+#ftags button .bi {
+	display: block;
+	margin-left: 0;
+}
