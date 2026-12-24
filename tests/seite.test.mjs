@@ -9,7 +9,7 @@
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
-import { readFile, access, readdir, mkdtemp, rm } from "node:fs/promises";
+import { readFile, access, readdir, mkdtemp, rm, mkdir, copyFile, writeFile } from "node:fs/promises";
 import { spawnSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { join, normalize, extname, dirname } from "node:path";
@@ -649,6 +649,51 @@ test("Notfall-Ladefenster liest Dateien nur als Daten", async (t) => {
 	await pg.waitForFunction(() => window.edStarted && window.edFaqOk === false, null, { timeout: 30000 });
 	assert.ok(Number((await pg.textContent("#count")).replace(/\D/g, "")) > 3000);
 	assert.match(await pg.textContent("#mwarn"), /faq-en\.js/);
+	assert.deepEqual(fehler, []);
+});
+
+test("Datenprüfung lehnt Code im Dateikopf und HTML mit Ereignissen ab, Volltext-Vorbereitung führt nichts aus", async (t) => {
+	// tools/daten.py in einer Kopie mit präparierten Daten: jeder Fall muss mit Exit 1 und Fundort enden
+	const echt = await readFile(join(ROOT, "data/js/cards-en.js"), "utf-8");
+	const i = echt.indexOf('"r": "', echt.indexOf('"en": "Sangan"')) + 6;
+	const rein = (h) => echt.slice(0, i) + h + echt.slice(i);
+	const faelle = [
+		["Code im Kopf", echt.replace("window.EDCARDS=[", 'fetch("//x");\nwindow.EDCARDS=['), /vor der ersten Zeile/],
+		["onerror", rein('<b onclick=\\"x()\\">x</b>'), /Karte "Sangan": Attribut onclick=/],
+		["img", rein("<img src=x>"), /Karte "Sangan": Tag <img>/],
+		["javascript:", rein('<a href=\\"javascript:x()\\">x</a>'), /Karte "Sangan": Link href="javascript:/],
+	];
+	const tmp = await mkdtemp(join(tmpdir(), "daten-"));
+	t.after(() => rm(tmp, { recursive: true, force: true }));
+	await mkdir(join(tmp, "tools"));
+	await mkdir(join(tmp, "data", "js"), { recursive: true });
+	await copyFile(join(ROOT, "tools/daten.py"), join(tmp, "tools/daten.py"));
+	for (const f of ["cards-de.js", "faq-en.js", "faq-de.js"]) await copyFile(join(ROOT, "data/js", f), join(tmp, "data/js", f));
+	for (const [name, text, muster] of faelle) {
+		await writeFile(join(tmp, "data/js/cards-en.js"), text);
+		const py = spawnSync(process.platform === "win32" ? "py" : "python3", ["-I", "-B", "tools/daten.py"], {
+			cwd: tmp,
+			encoding: "utf-8",
+		});
+		assert.equal(py.status, 1, name + ": nicht abgelehnt\n" + py.stdout + py.stderr);
+		assert.match(py.stdout + py.stderr, muster, name);
+	}
+	// Seite: steht doch einmal ein Ereignis im Ruling-Text, löst die Vorbereitung der Volltextsuche (Klick auf
+	// "Filter & Ansicht") es nicht aus; nur das bewusste Anzeigen der Karte zeigt den Text als HTML
+	const { pg, fehler } = await seite(t);
+	await pg.route("**/data/js/cards-en.js", (r) =>
+		r.fulfill({
+			contentType: "text/javascript",
+			body: rein('<img src=\\"data:,x\\" onerror=\\"window.pwn=(window.pwn||0)+1\\">'),
+		}),
+	);
+	await pg.goto(BASE);
+	await bereit(pg);
+	await pg.click("#optT");
+	await pg.click("#full");
+	await pg.fill("#q", "Sangan");
+	await pg.waitForFunction(() => /^\d+ von /.test(document.getElementById("count").textContent), null, { timeout: 30000 });
+	assert.equal(await pg.evaluate(() => window.pwn), undefined, "Volltext-Vorbereitung hat HTML aus den Daten ausgeführt");
 	assert.deepEqual(fehler, []);
 });
 
