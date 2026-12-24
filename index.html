@@ -666,8 +666,9 @@
 					const C = document.createElement("canvas").getContext("2d");
 					const fit = (el) => {
 						const en = ED.g === "en",
-							full = en ? el.dataset.enPh : el.dataset.pho,
-							sh = en ? el.dataset.enPhS : el.dataset.phS;
+							both = ED.g === "both",
+							full = en ? el.dataset.enPh : both && el.dataset.enPh ? el.dataset.pho + " / " + el.dataset.enPh : el.dataset.pho,
+							sh = en ? el.dataset.enPhS : both && el.dataset.enPhS ? el.dataset.phS + " / " + el.dataset.enPhS : el.dataset.phS;
 						if (!full || !sh) return;
 						const s = getComputedStyle(el),
 							room = el.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight);
