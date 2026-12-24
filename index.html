@@ -1531,7 +1531,11 @@
 					const ul = (a) => "<ul>" + a.map((x) => "<li>" + esc(x).replace(/&quot;/g, '"') + "</li>").join("") + "</ul>";
 					const de = c.cp.every((x) => x[1]);
 					return (
-						"<h2>Rule Compendium</h2>" +
+						'<h2 class="cph">' +
+						(ED.g === "en"
+							? "Rule Compendium"
+							: "Regelkompendium" + (ED.g === "both" ? ' <span lang="en">· Rule Compendium</span>' : "")) +
+						"</h2>" +
 						'<div class="src cps">' +
 						T("Quelle:", "Source:") +
 						' <a href="' +
@@ -1540,8 +1544,8 @@
 						esc(c.cpu) +
 						"</a> · " +
 						T(
-							"Ergänzungen aus dem Rule Compendium, die nicht in den Karten-Rulings oben stehen.",
-							"Additions from the Rule Compendium that are not in the card rulings above.",
+							"Ergänzungen aus dem Regelkompendium von edisonformat.net, die nicht in den Karten-Rulings oben stehen.",
+							"Additions from the edisonformat.net Rule Compendium that are not in the card rulings above.",
 						) +
 						"</div>" +
 						both(

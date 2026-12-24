@@ -170,7 +170,7 @@ Eine Datei wird nur ersetzt, wenn es in ihrem Bereich neue Änderungen gibt; die
 
 Verglichen wird immer Quelle mit Quelle. Deine eigenen Korrekturen und von Hand eingetragene Texte tauchen deshalb nicht jede Woche wieder auf. Ist eine Quelle nicht erreichbar oder lässt sich eine Datei in `data/js/` nicht lesen (zum Beispiel ein vergessenes `\"`), zeigt der Lauf ein rotes X, GitHub schickt dir eine E-Mail, und im Issue steht, was los ist. Lädst du genau während der Prüfung etwas hoch, holt sie deinen Upload nach und speichert danach; klappt das nicht, gibt es ebenfalls ein rotes X und dieselben Änderungen kommen nächste Woche wieder. Ist eine Karte bei edisonformat.net einmal nicht abrufbar, merkt sich die Prüfung ihren alten Text und vergleicht beim nächsten Mal weiter.
 
-Nicht wöchentlich geprüft werden das Archiv, die Legalen Sets, das erste TCG-Set, der Text vor der Errata und die eigenen Regelthemen „Originaldokumente“, „Time Rule“ und „Kartenkürzel“ sowie die Ergänzungen aus dem Rule Compendium bei den Karten (Feld `cp`). Legale Sets, erstes Set und Text vor der Errata frischen bei Bedarf die Werkzeuge in `tools/` auf (siehe **Entwicklung**).
+Nicht wöchentlich geprüft werden das Archiv, die Legalen Sets, das erste TCG-Set, der Text vor der Errata und die eigenen Regelthemen „Originaldokumente“, „Time Rule“ und „Kartenkürzel“ sowie die Ergänzungen aus dem Regelkompendium bei den Karten (Feld `cp`). Legale Sets, erstes Set und Text vor der Errata frischen bei Bedarf die Werkzeuge in `tools/` auf (siehe **Entwicklung**).
 
 Die Prüfung läuft seit dem 22.12.2026. Ihren Stand legt sie im Branch `rulings-stand` ab (oben links bei **main** ▾ zu sehen); er gehört nicht zur Seite, und ein Upload in den Hauptzweig kann ihn nicht löschen. Nach jedem Lauf schreibt sie eine Zeile in `data/update/protokoll.txt`; dadurch bleibt der Zeitplan aktiv (GitHub schaltet ihn sonst nach 60 Tagen ohne Änderung im Repository ab). Von Hand starten: **Actions** → **Rulings prüfen** → **Run workflow**. Den Zeitplan ändert man in `.github/workflows/rulings-pruefung.yml`; eine Kopie davon gibt es nicht mehr.
 
@@ -244,7 +244,7 @@ Jede Karte in `cards-en.js` hat `name` (englischer Name), `passcode` und `page`;
 | `ds` | Damage-Step-Teilschritte (Liste) | `dsDe` (gleiche Reihenfolge) |
 | `y`, `yu` | ygoretroformat-Rulings `[[EN, ""], …]`, Quellseite | `yDe` (gleiche Reihenfolge) |
 | `ar`, `au` | Archiv-Rulings `[[EN, ""], …]`, Quellseite | `arDe` (gleiche Reihenfolge) |
-| `cp`, `cpu` | Ergänzungen aus dem Rule Compendium von edisonformat.net `[[EN, ""], …]`, die nicht in `nr` stehen, Quellseite (bei Ryko und Prohibition) | `cpDe` (gleiche Reihenfolge) |
+| `cp`, `cpu` | Ergänzungen aus dem Regelkompendium (Rule Compendium) von edisonformat.net `[[EN, ""], …]`, die nicht in `nr` stehen, Quellseite (bei Ryko und Prohibition) | `cpDe` (gleiche Reihenfolge) |
 | `pe` | Gedruckter Text vor der Errata (nur Englisch) | |
 | `pg`, `nn`, `al` | Ruling-Seite auf edisonformat.com (Ziel des Quell-Links; Liste, wenn die Karte auf zwei Seiten steht), Name auf edisonformat.net (wenn anders), frühere Namen | |
 | `g` | Gruppen-Eintrag | |

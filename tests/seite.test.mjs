@@ -1148,10 +1148,11 @@ test("Rule Compendium bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 	const block = () =>
 		pg.evaluate(() => {
 			const d = document.querySelector("#list details[open]");
-			const h = [...d.querySelectorAll(".sec.net h2")].find((x) => x.textContent === "Rule Compendium");
+			const h = d.querySelector(".sec.net h2.cph");
 			if (!h) return null;
 			const src = h.nextElementSibling;
 			return {
+				titel: h.textContent,
 				src: src.querySelector("a").getAttribute("href"),
 				li: [...src.nextElementSibling.querySelectorAll("li")].length,
 				links: [...src.nextElementSibling.querySelectorAll("a.x")].map((a) => a.dataset.n),
@@ -1166,6 +1167,7 @@ test("Rule Compendium bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 	await pg.waitForSelector("#list details[open] .sec.net");
 	assert.equal(await pg.evaluate(() => location.hash), "#Prohibition");
 	let b = await block();
+	assert.equal(b.titel, "Regelkompendium");
 	assert.equal(b.src, "https://edisonformat.net/rules/compendium/Prohibition");
 	assert.equal(b.li, 6);
 	assert.match(b.text, /zweites Mal auf den Friedhof/);
@@ -1173,11 +1175,13 @@ test("Rule Compendium bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 		assert.ok(b.links.includes(n), n);
 	await pg.click('#glang button[data-g="en"]');
 	b = await block();
+	assert.equal(b.titel, "Rule Compendium");
 	assert.equal(b.li, 6);
 	assert.match(b.text, /sent to the GY a second time/);
 	assert.doesNotMatch(b.text, /Friedhof/);
 	await pg.click('#glang button[data-g="both"]');
 	b = await block();
+	assert.equal(b.titel, "Regelkompendium · Rule Compendium");
 	assert.equal(b.li, 12);
 	// Ryko: alter Link, ein Eintrag mit Link auf Stardust Dragon
 	await pg.goto(BASE + "#rules/ryko");
