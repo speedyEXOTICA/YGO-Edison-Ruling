@@ -1205,3 +1205,40 @@ test("Separate Regeln bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 	);
 	assert.deepEqual(fehler, []);
 });
+
+test("Priorität und Priorität für Aktivierungseffekte verlinken sich gegenseitig: DE, EN, DE+EN", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	const ziele = (sp) =>
+		pg.$$eval("#rbody .rcol[lang=" + sp + "] a.rl", (as) =>
+			as.map((a) => a.getAttribute("href") + "=" + a.textContent),
+		);
+	await pg.goto(BASE);
+	await bereit(pg);
+	await pg.click('#glang button[data-g="both"]');
+	await pg.goto(BASE + "#rules/ignition-effect-priority");
+	await pg.waitForSelector("#rbody .rcol[lang=en]");
+	assert.deepEqual(await ziele("de"), ["#rules/priority=Priorität"]);
+	assert.deepEqual(await ziele("en"), ["#rules/priority=Priority"]);
+	// Klick führt zum Thema Priorität, von dort zurück zu Priorität für Aktivierungseffekte
+	await pg.click("#rbody .rcol[lang=de] a.rl");
+	await pg.waitForFunction(() => location.hash === "#rules/priority");
+	assert.match(await pg.textContent("#rbody h2"), /^Priorität$/);
+	assert.ok((await ziele("en")).includes("#rules/ignition-effect-priority=Ignition Effect Priority"));
+	await pg.click('#rbody .rcol[lang=en] a.rl[href="#rules/ignition-effect-priority"]');
+	await pg.waitForFunction(() => location.hash === "#rules/ignition-effect-priority");
+	// Nur Englisch und nur Deutsch: der Link ist auch da
+	for (const [g, wort] of [
+		["en", "Priority"],
+		["de", "Priorität"],
+	]) {
+		await pg.click('#glang button[data-g="' + g + '"]');
+		await pg.waitForFunction(
+			(w) =>
+				[...document.querySelectorAll('#rbody .rcols.one a.rl[href="#rules/priority"]')]
+					.map((a) => a.textContent)
+					.join() === w,
+			wort,
+		);
+	}
+	assert.deepEqual(fehler, []);
+});
