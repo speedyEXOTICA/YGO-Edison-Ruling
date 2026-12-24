@@ -3588,6 +3588,7 @@
 					"phase-dependent-mandatory-trigger-effects": "trigger-location-recognition",
 					"0-atk-monsters": "battle-phase",
 					"retaining-information": "changing-control",
+					"legal-sets": "card-abbreviations",
 				};
 				function route(st) {
 					openLater = false; // neuer Link: ein noch wartender alter (vor dem Laden der FAQ) gilt nicht mehr
@@ -3881,15 +3882,15 @@
 							' <a href="https://edisonrulings.org/rules/compendium" target="_blank" rel="noopener">edisonrulings.org – Rule Compendium</a>' +
 							T("; „Originaldokumente“: ", "; “Original Documents”: ") +
 							'<a href="https://edisonformat.net/rules/rulebook" target="_blank" rel="noopener">edisonformat.net</a>' +
-							T("; „Legale Sets“: ", "; “Legal Sets”: ") +
-							'<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>' +
 							T(
 								"; „Time Rule“: Konami-Turnierregeln 02/2010 (Quellen im Thema)",
 								"; “Time Rule”: Konami tournament policy 02/2010 (sources in the topic)",
 							) +
+							T("; „Kartenkürzel & Sets“: Sets von ", "; “Card Abbreviations & Sets”: sets from ") +
+							'<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>' +
 							T(
-								"; „Kartenkürzel“: eigene Liste (Kürzel aus den FAQs von edisonrulings.org und der Edison-Community)",
-								"; “Card Abbreviations”: own list (abbreviations from the edisonrulings.org FAQs and the Edison community)",
+								", Kürzel aus eigener Liste (aus den FAQs von edisonrulings.org und der Edison-Community)",
+								", abbreviations from an own list (from the edisonrulings.org FAQs and the Edison community)",
 							) +
 							"</p>";
 					} else {
@@ -4129,7 +4130,8 @@
 					wantOpen = true;
 				}
 				search();
-				if (h.startsWith("rules")) setView("rules", h.slice(6));
+				// Regelthema über route(): frühere Themen (RALT, RKARTE) führen auch beim ersten Öffnen der Seite ans neue Ziel
+				if (h.startsWith("rules")) route();
 				else if (h.startsWith("faq")) {
 					fparse(h);
 					setView("faq");

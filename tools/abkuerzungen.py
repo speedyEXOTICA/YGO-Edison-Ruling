@@ -1,6 +1,9 @@
 """Abkürzungen der Community je Karte (Feld page.ab in data/js/cards-en.js), damit die Suche z. B. "MST" oder "LADD" findet.
-Dazu das Regelthema "Kartenkürzel" / "Card Abbreviations" (id card-abbreviations) in data/js/faq-en.js und faq-de.js:
-eine Tabelle aller Kürzel mit englischem und deutschem Kartennamen (Kartenlinks), von A bis Z.
+Dazu das Regelthema "Kartenkürzel & Sets" / "Card Abbreviations & Sets" (id card-abbreviations) in data/js/faq-en.js und
+faq-de.js mit zwei Abschnitten: "Kartenkürzel" (Tabelle aller Kürzel mit englischem und deutschem Kartennamen, Kartenlinks,
+von A bis Z; baut dieses Skript) und "Legale Sets" (baut tools/legale_sets.py). Jedes der beiden Skripte erneuert nur
+seinen Abschnitt und übernimmt den anderen aus dem vorhandenen Thema. Bis 24.12.2026 waren es zwei Themen; das frühere
+Thema "legal-sets" wird beim Schreiben entfernt, alte Links darauf leitet index.html (RALT) hierher um.
 
 Aufruf (im Hauptordner):  python3 -I tools/abkuerzungen.py
 
@@ -12,6 +15,7 @@ laufen lassen, Seite prüfen und hochladen. Das Skript bricht ab, wenn ein Karte
 
 import html
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -88,12 +92,42 @@ def main():
             if key == 'en' and ab:
                 p['ab'] = ab
     daten.schreiben('cards-en.js', {'EDCARDS': karten})
-    thema_schreiben(karten)
+    thema_schreiben(kuerzel=kuerzel_bauen(karten, daten.lesen('cards-de.js')[1]['EDCARDS_DE']))
     print(f'Abkürzungen: {len(LISTE)} Kürzel für {len(soll)} Karten, {neu} Karten neu oder geändert. '
-          f'Regelthema „Kartenkürzel“ ({THEMA}) geschrieben.')
+          f'Regelthema „{TITEL[1]}“ ({THEMA}) geschrieben.')
 
 
 THEMA = 'card-abbreviations'
+ALT_SETS = 'legal-sets'  # früheres eigenes Thema "Legale Sets", jetzt Abschnitt dieses Themas
+TITEL = ('Card Abbreviations & Sets', 'Kartenkürzel & Sets')  # (Englisch, Deutsch); Nutzerwunsch 24.12.2026
+SETS_URL = 'https://www.edisonformat.com/legal-sets.html'
+ER_URL = 'https://edisonrulings.org/'
+
+
+def _a(url, text):
+    return f'<a href="{url}" target="_blank" rel="noopener">{text}</a>'
+
+
+# Einleitung, Abschnittsüberschriften (an ihnen trennt das Skript das Thema wieder in seine zwei Teile) und
+# Quellenzeile am Ende jedes Abschnitts, je Sprache
+TEXTE = {
+    'en': {
+        'einl': '<p>Two lists for quick reference: the <b>card abbreviations</b> common in Edison Format (e.g. MST) and '
+                'all <b>legal sets</b> with their set code (e.g. LOB).</p>',
+        'h3': ('<h3>Card Abbreviations</h3>', '<h3>Legal Sets</h3>'),
+        'quelle': ('<p>Source for the Card Abbreviations section: this site’s own list (abbreviations from the '
+                   + _a(ER_URL, 'edisonrulings.org') + ' FAQs and the Edison community)</p>',
+                   '<p>Source for the Legal Sets section: ' + _a(SETS_URL, 'edisonformat.com – Legal Sets') + '</p>'),
+    },
+    'de': {
+        'einl': '<p>Zwei Listen zum Nachschlagen: die im Edison-Format üblichen <b>Kartenkürzel</b> (z. B. MST) und alle '
+                '<b>legalen Sets</b> mit ihrem Set-Code (z. B. LOB).</p>',
+        'h3': ('<h3>Kartenkürzel</h3>', '<h3>Legale Sets</h3>'),
+        'quelle': ('<p>Quelle für den Abschnitt Kartenkürzel: eigene Liste dieser Seite (Kürzel aus den FAQs von '
+                   + _a(ER_URL, 'edisonrulings.org') + ' und der Edison-Community)</p>',
+                   '<p>Quelle für den Abschnitt Legale Sets: ' + _a(SETS_URL, 'edisonformat.com – Legal Sets') + '</p>'),
+    },
+}
 # Hinweise unter der Tabelle (Kürzel -> (Deutsch, Englisch)); nur, wo ein Kürzel mehr erklärt werden muss
 HINWEISE = {
     'CED': ('„CED“ meint hier immer Chaos Emperor Dragon - Envoy of the End (Chaos-Imperatordrache - Gesandter des '
@@ -116,8 +150,8 @@ def link(en, text):
     return f'<a href="#" class="rc" data-n="{esc(en, True)}">{esc(text)}</a>'
 
 
-def thema_bauen(karten_en, karten_de):
-    """HTML des Regelthemas auf Englisch und Deutsch: Tabelle Kürzel | englischer Name | deutscher Name (A bis Z)."""
+def kuerzel_bauen(karten_en, karten_de):
+    """HTML des Abschnitts "Kartenkürzel" auf Englisch und Deutsch: Tabelle Kürzel | englischer Name | deutscher Name."""
     de_name = {e['page']['en']: ((d.get('page') or {}).get('de') or e['page']['en']) for e, d in zip(karten_en, karten_de)}
     zeilen = sorted(((k, n) for k, namen in LISTE.items() for n in namen), key=lambda x: (x[0].lower(), x[1]))
 
@@ -152,22 +186,58 @@ def thema_bauen(karten_en, karten_de):
     return en, de
 
 
+def zusammen(lang, kuerzel, sets):
+    """Ganzes Thema in einer Sprache: Einleitung, Abschnitt Kartenkürzel, Abschnitt Legale Sets (je mit Quellenzeile)."""
+    x = TEXTE[lang]
+    return x['einl'] + x['h3'][0] + kuerzel + x['quelle'][0] + x['h3'][1] + sets + x['quelle'][1]
+
+
+def teile(lang, h):
+    """Umkehrung von zusammen(): (Kartenkürzel, Legale Sets) ohne Überschriften und Quellenzeilen, sonst None."""
+    x = TEXTE[lang]
+    if not h or h.count(x['h3'][0]) != 1 or h.count(x['h3'][1]) != 1:
+        return None
+    a, b = h.index(x['h3'][0]), h.index(x['h3'][1])
+    k, s = h[a + len(x['h3'][0]):b], h[b + len(x['h3'][1]):]
+    if not (a < b and k.endswith(x['quelle'][0]) and s.endswith(x['quelle'][1])):
+        return None
+    return k[:-len(x['quelle'][0])], s[:-len(x['quelle'][1])]
+
+
+def sets_alt(h):
+    """Text des früheren Themas "Legale Sets": dessen Unterüberschriften werden im Abschnitt zu h4."""
+    return re.sub(r'<(/?)h3>', r'<\1h4>', h)
+
+
+def thema_schreiben(kuerzel=None, sets=None):
+    """Thema "Kartenkürzel & Sets" schreiben. kuerzel bzw. sets = (Englisch, Deutsch) erneuert diesen Abschnitt;
+    fehlt einer, wird er aus dem vorhandenen Thema übernommen (Kartenkürzel notfalls neu aus LISTE gebaut, Legale Sets
+    notfalls aus dem früheren Thema "legal-sets"). Ohne Legale Sets bricht das Skript ab, statt sie zu verlieren."""
+    w_en = daten.lesen('faq-en.js')[1]['EDRULES']
+    w_de = daten.lesen('faq-de.js')[1]['EDRULES_DE']
+    neu = {}
+    for i, (lang, w, feld) in enumerate((('en', w_en, 'h'), ('de', w_de, 'hd'))):
+        alt = {t.get('id'): t.get(feld) for t in w['topics']}
+        vorh = teile(lang, alt.get(THEMA))
+        k = kuerzel[i] if kuerzel else vorh[0] if vorh else None
+        if k is None:
+            k = kuerzel_bauen(daten.lesen('cards-en.js')[1]['EDCARDS'], daten.lesen('cards-de.js')[1]['EDCARDS_DE'])[i]
+        s = sets[i] if sets else vorh[1] if vorh else sets_alt(alt[ALT_SETS]) if alt.get(ALT_SETS) else None
+        if s is None:
+            sys.exit('FEHLER: Abschnitt „Legale Sets“ fehlt im Thema ' + THEMA + '. Erst tools/legale_sets.py laufen lassen.')
+        neu[lang] = zusammen(lang, k, s)
+    einsetzen(w_en['topics'], {'id': THEMA, 't': TITEL[0], 'h': neu['en'], 'src': '', 'old': 0, 'tags': []})
+    daten.schreiben('faq-en.js', {'EDRULES': w_en})
+    einsetzen(w_de['topics'], {'id': THEMA, 'td': TITEL[1], 'hd': neu['de']})
+    daten.schreiben('faq-de.js', {'EDRULES_DE': w_de})
+
+
 def einsetzen(topics, thema):
-    """Thema ersetzen oder vor "original-documents" einfügen (Reihenfolge im Menü macht index.html: A bis Z)."""
-    topics[:] = [t for t in topics if t.get('id') != thema['id']]
+    """Thema ersetzen oder vor "original-documents" einfügen (Reihenfolge im Menü macht index.html: A bis Z). Das
+    frühere Thema "legal-sets" fällt dabei weg."""
+    topics[:] = [t for t in topics if t.get('id') not in (thema['id'], ALT_SETS)]
     i = next((k for k, t in enumerate(topics) if t.get('id') == 'original-documents'), len(topics))
     topics.insert(i, thema)
-
-
-def thema_schreiben(karten_en):
-    karten_de = daten.lesen('cards-de.js')[1]['EDCARDS_DE']
-    h_en, h_de = thema_bauen(karten_en, karten_de)
-    w_en = daten.lesen('faq-en.js')[1]['EDRULES']
-    einsetzen(w_en['topics'], {'id': THEMA, 't': 'Card Abbreviations', 'h': h_en, 'src': '', 'old': 0, 'tags': []})
-    daten.schreiben('faq-en.js', {'EDRULES': w_en})
-    w_de = daten.lesen('faq-de.js')[1]['EDRULES_DE']
-    einsetzen(w_de['topics'], {'id': THEMA, 'td': 'Kartenkürzel', 'hd': h_de})
-    daten.schreiben('faq-de.js', {'EDRULES_DE': w_de})
 
 
 if __name__ == '__main__':

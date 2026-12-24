@@ -1,11 +1,14 @@
-"""Regelthema "Legale Sets" (id legal-sets) in data/js/faq-en.js und faq-de.js aus edisonformat.com.
+"""Abschnitt "Legale Sets" im Regelthema "Kartenkürzel & Sets" (id card-abbreviations) in data/js/faq-en.js und
+faq-de.js aus edisonformat.com.
 
 Aufruf (im Hauptordner):  python3 -I tools/legale_sets.py               holt https://www.edisonformat.com/legal-sets.html
                           python3 -I tools/legale_sets.py --datei X.html  nimmt eine gespeicherte Seite
 
 Liest die Tabellen der Seite (Produkt, Erscheinungsdatum in Nordamerika, Set-Code) und die Liste der JUMP-, Manga- und
-Preiskarten und schreibt daraus das Regelthema auf Englisch (EDRULES) und Deutsch (EDRULES_DE). Produktnamen und Codes
-bleiben englisch, Datumsangaben werden auf Deutsch umgestellt. Ein vorhandenes Thema "legal-sets" wird ersetzt.
+Preiskarten und schreibt daraus den Abschnitt auf Englisch (EDRULES) und Deutsch (EDRULES_DE). Produktnamen und Codes
+bleiben englisch, Datumsangaben werden auf Deutsch umgestellt. Den Abschnitt "Kartenkürzel" übernimmt das Skript
+unverändert; Zusammensetzen und Schreiben des Themas macht tools/abkuerzungen.py (thema_schreiben). Bis 24.12.2026 war
+"Legale Sets" ein eigenes Thema (id legal-sets).
 """
 
 import argparse
@@ -17,6 +20,7 @@ import urllib.request
 from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import abkuerzungen  # noqa: E402
 import daten  # noqa: E402
 
 URL = 'https://www.edisonformat.com/legal-sets.html'
@@ -127,23 +131,18 @@ def bauen(sets, jump, per_name, de_namen):
     de = ['<p>Diese Sets sind im Edison-Format erlaubt. Das Datum ist der Erscheinungstag in Nordamerika, der Code steht '
           'so auf den Karten. Karten, die erst in späteren Sets gedruckt wurden, sind nicht erlaubt.</p>']
     for k, kde in KATEGORIEN:
-        en.append(f'<h3>{esc(k)}</h3>' + tabelle(k, ['Code', 'Product', 'Release (North America)'], lambda x: x))
-        de.append(f'<h3>{esc(kde)}</h3>' + tabelle(k, ['Code', 'Produkt', 'Erschienen (Nordamerika)'], datum_de))
+        # h4: die Gruppen stehen unter der Abschnittsüberschrift "Legale Sets" (h3)
+        en.append(f'<h4>{esc(k)}</h4>' + tabelle(k, ['Code', 'Product', 'Release (North America)'], lambda x: x))
+        de.append(f'<h4>{esc(kde)}</h4>' + tabelle(k, ['Code', 'Produkt', 'Erschienen (Nordamerika)'], datum_de))
     if any(s['eu'] for s in sets):
         en.append('<p>* Only released in Europe, but legal.</p>')
         de.append('<p>* Nur in Europa erschienen, aber erlaubt.</p>')
     if jump:
-        en.append('<h3>JUMP, Manga and Prize Cards</h3><p>Legal up to and including these cards:</p><ul>' + ''.join(
+        en.append('<h4>JUMP, Manga and Prize Cards</h4><p>Legal up to and including these cards:</p><ul>' + ''.join(
             f'<li>{esc(a)}: “{karte(n, per_name, None)}” ({esc(c)})</li>' for a, n, c in jump) + '</ul>')
-        de.append('<h3>JUMP-, Manga- und Preiskarten</h3><p>Erlaubt bis einschließlich dieser Karten:</p><ul>' + ''.join(
+        de.append('<h4>JUMP-, Manga- und Preiskarten</h4><p>Erlaubt bis einschließlich dieser Karten:</p><ul>' + ''.join(
             f'<li>{esc(JUMP_DE.get(a, a))}: „{karte(n, per_name, de_namen)}“ ({esc(c)})</li>' for a, n, c in jump) + '</ul>')
     return ''.join(en), ''.join(de)
-
-
-def einsetzen(topics, thema):
-    topics[:] = [t for t in topics if t.get('id') != thema['id']]
-    i = next((k for k, t in enumerate(topics) if t.get('id') == 'original-documents'), len(topics))
-    topics.insert(i, thema)
 
 
 def main():
@@ -162,16 +161,10 @@ def main():
     karten_de = daten.lesen('cards-de.js')[1]['EDCARDS_DE']
     per_name = {e['page']['en'].lower(): e for e in karten_en}
     de_namen = {e['page']['en']: (d.get('page') or {}).get('de') or e['page']['en'] for e, d in zip(karten_en, karten_de)}
-    h_en, h_de = bauen(sets, jump, per_name, de_namen)
-
-    w_en = daten.lesen('faq-en.js')[1]['EDRULES']
-    einsetzen(w_en['topics'], {'id': 'legal-sets', 't': 'Legal Sets', 'h': h_en, 'src': URL, 'old': 0, 'tags': []})
-    daten.schreiben('faq-en.js', {'EDRULES': w_en})
-    w_de = daten.lesen('faq-de.js')[1]['EDRULES_DE']
-    einsetzen(w_de['topics'], {'id': 'legal-sets', 'td': 'Legale Sets', 'hd': h_de})
-    daten.schreiben('faq-de.js', {'EDRULES_DE': w_de})
+    abkuerzungen.thema_schreiben(sets=bauen(sets, jump, per_name, de_namen))
     n = {k: sum(1 for s in sets if s['kat'] == k) for k, _ in KATEGORIEN}
-    print('Legale Sets:', ', '.join(f'{k} {v}' for k, v in n.items()), f'| JUMP/Manga/Preis {len(jump)}')
+    print('Legale Sets:', ', '.join(f'{k} {v}' for k, v in n.items()), f'| JUMP/Manga/Preis {len(jump)}',
+          f'| Regelthema „{abkuerzungen.TITEL[1]}“ ({abkuerzungen.THEMA}) geschrieben.')
 
 
 if __name__ == '__main__':
