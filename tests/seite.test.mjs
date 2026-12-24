@@ -1043,6 +1043,15 @@ test("Englische Kartenlinks in FAQ und Regeln wie im Deutschen, Regeltext bleibt
 	await pg.waitForSelector("#rbody .rcol[lang=en]");
 	assert.equal(await pg.$$eval("#rbody > *", (e) => e.map((x) => x.className).join(" ")), " rmeta rcols");
 	assert.ok(await pg.$('#rbody .rcol[lang=en] a.rc[data-n="Enemy Controller"]'));
+	// FAQ-Knöpfe für alle drei Themen der Battle Phase
+	assert.deepEqual(await pg.$$eval("#rbody .rmeta .chip.rt", (b) => b.map((x) => x.dataset.t)), [
+		"battle-phase",
+		"battle-replay",
+		"damage-step",
+	]);
+	await pg.click('#rbody .rmeta .chip.rt[data-t="battle-phase"]');
+	await pg.waitForSelector("#list details");
+	assert.equal(await pg.inputValue("#topic"), "battle-phase");
 	assert.deepEqual(fehler, []);
 });
 
@@ -1195,6 +1204,10 @@ test("Separate Regeln bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 	await pg.click('#tabs button[data-v="rules"]');
 	await pg.waitForSelector("#rnav a[data-r]", { state: "attached" });
 	assert.equal(await pg.$('#rnav a[data-r="ryko"], #rnav a[data-r="prohibition"]'), null);
+	// FAQ-Knopf heißt wie das Regelthema „Timing verpassen“
+	await pg.goto(BASE + "#rules/missing-the-timing");
+	await pg.waitForSelector("#rbody .rmeta .chip.rt");
+	assert.match(await pg.textContent("#rbody .rmeta .chip.rt"), /^FAQs zum Thema „Timing verpassen“ \(\d+\)$/);
 	// Ruling-Text-Suche findet die Ergänzungen (ohne sie fehlt Prohibition bei „Plaguespreader Prohibited“)
 	await pg.click('#tabs button[data-v="cards"]');
 	await pg.click("#optT");
