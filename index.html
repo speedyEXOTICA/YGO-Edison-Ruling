@@ -839,10 +839,12 @@
 						.replace(/\s+/g, " ")
 						.trim();
 				const tight = (s) => norm(s).replace(/ /g, "");
-				const tmp = document.createElement("div");
+				// <template> statt <div>: dessen Inhalt ist "tot" (Bilder laden nicht, nichts wird ausgefuehrt), auch wenn
+				// in den Daten einmal HTML mit Ereignissen steht (tools/daten.py lehnt das ab, das hier ist die zweite Sicherung)
+				const tmp = document.createElement("template");
 				const strip = (h) => {
 					tmp.innerHTML = h || "";
-					return tmp.textContent;
+					return tmp.content.textContent;
 				};
 				// FAQ und Regeln kommen erst nach der Kartenliste: faqInit() baut alles Abhaengige neu, sobald faq-en.js
 				// und faq-de.js geladen sind. Bis dahin zeigen FAQ- und Regel-Reiter eine Ladeanzeige.

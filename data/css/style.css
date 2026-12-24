@@ -2259,6 +2259,13 @@ a.rl {
 	color: var(--mut);
 	text-align: center;
 }
+/* Ladeanzeige beim ersten Aufruf so hoch wie das Fenster: Die Fusszeile steht so schon unter dem Rand und springt nicht
+	nach unten, wenn die Kartenliste erscheint (Layout-Verschiebung CLS) */
+#ldg {
+	min-height: 100vh;
+	justify-content: flex-start;
+	box-sizing: border-box;
+}
 .ldg b {
 	color: var(--fg);
 	font-weight: 600;

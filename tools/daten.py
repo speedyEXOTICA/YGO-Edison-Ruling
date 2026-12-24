@@ -6,6 +6,7 @@ jeweils am Zeilenanfang. index.html liest dieselben Zuweisungen; das Notfall-Lad
 ohne etwas auszufuehren. Nur Python-Standardbibliothek (laeuft auch in der GitHub Action ohne Installation).
 """
 
+import html
 import json
 import os
 import re
@@ -25,6 +26,55 @@ ZUWEISUNG = re.compile(r'^window\.(ED[A-Z_]+)=', re.M)
 
 class DatenFehler(Exception):
     pass
+
+
+# Vor der ersten Zuweisung (Dateikopf) nur Leerraum und Kommentare: Die Seite laedt die Datei mit <script src>, Code
+# im Kopf wuerde also ausgefuehrt, ohne dass ihn die JSON-Pruefung sieht.
+KOPF_OK = re.compile(r'\A\ufeff?(?:\s+|/\*.*?\*/|//[^\n]*)*\Z', re.S)
+
+# HTML in den Texten: Die Seite zeigt Rulings, Errata und Regeltexte als HTML an (innerHTML). Erlaubt sind nur die
+# Tags und Attribute, die die Daten heute brauchen; Ereignisse (onerror=, onclick= …), <script>, <img>, <iframe> usw.
+# und Links mit javascript:/data: werden abgelehnt. Neue Tags oder Attribute hier eintragen, wenn sie wirklich noetig sind.
+HTML_TAGS = {'a', 'b', 'br', 'code', 'div', 'em', 'h2', 'h3', 'h4', 'hr', 'li', 'ol', 'p', 'span', 'strong', 'table', 'tbody',
+             'td', 'th', 'thead', 'tr', 'u', 'ul'}
+HTML_ATTR = {'class', 'data-n', 'href', 'rel', 'role', 'style', 'target'}
+TAG = re.compile(r'<\s*/?\s*([a-zA-Z][^\s/>]*)([^>]*)>?')
+ATTR = re.compile(r'([^\s"\'>/=]+)(?:\s*=\s*("[^"]*"|\'[^\']*\'|[^\s>]+))?')
+
+
+def html_fehler(s):
+    """Erster unerlaubter Teil in einem Text als kurze Beschreibung, sonst None."""
+    if '<' not in s:
+        return None
+    for m in TAG.finditer(s):
+        tag = m.group(1).lower()
+        if tag not in HTML_TAGS:
+            return f'Tag <{tag}>'
+        for a in ATTR.finditer(m.group(2)):
+            name = a.group(1).lower()
+            if name not in HTML_ATTR:
+                return f'Attribut {name}= in <{tag}>'
+            if name == 'href':
+                wert = html.unescape((a.group(2) or '').strip('"\''))
+                wert = re.sub(r'[\x00-\x20]', '', wert).lower()
+                if re.match(r'[a-z][a-z0-9+.-]*:', wert) and not wert.startswith(('https:', 'http:')):
+                    return f'Link href="{wert[:40]}"'
+    return None
+
+
+def html_pruefen(wert, ort):
+    """Prueft alle Texte in wert (auch in Listen und Objekten) mit html_fehler; wirft DatenFehler mit Fundort."""
+    if isinstance(wert, str):
+        f = html_fehler(wert)
+        if f:
+            raise DatenFehler(f'{ort}: {f} ist in den Daten nicht erlaubt (die Seite zeigt den Text als HTML). '
+                              f'Erlaubt sind nur einfache Tags wie <ul>, <li>, <a href="https://…">, <strong>.')
+    elif isinstance(wert, list):
+        for x in wert:
+            html_pruefen(x, ort)
+    elif isinstance(wert, dict):
+        for x in wert.values():
+            html_pruefen(x, ort)
 
 
 def teile(text, datei='?'):
@@ -50,7 +100,11 @@ def lesen(datei):
         raise DatenFehler(f'data/js/{datei} fehlt.')
     with open(pfad, encoding='utf-8', newline='') as f:
         text = f.read()
-    _, stuecke = teile(text, datei)
+    kopf, stuecke = teile(text, datei)
+    if not KOPF_OK.match(kopf):
+        zeile = kopf.count('\n') + 1
+        raise DatenFehler(f'data/js/{datei}: vor der ersten Zeile "window.ED…=" steht etwas anderes als Kommentare '
+                          f'(bis Zeile {zeile}). Dort darf nur ein /* Kommentar */ stehen, kein Code.')
     werte = {}
     for name, a, b in stuecke:
         try:
@@ -122,6 +176,18 @@ def alle_pruefen():
     ids = [t.get('id') for t in w['EDRULES'].get('topics', [])]
     if len(ids) != len(set(ids)) or not all(ids):
         raise DatenFehler('window.EDRULES: jedes Regelthema braucht eine eigene "id".')
+    # HTML in allen Texten (Karten je Name, FAQ je ID, Regelthemen je id)
+    for name, datei in (('EDCARDS', 'cards-en.js'), ('EDCARDS_DE', 'cards-de.js')):
+        for c in w[name]:
+            html_pruefen(c, f'{datei}, Karte "{c.get("name")}"')
+    for name, datei in (('EDFAQ', 'faq-en.js'), ('EDFAQ_DE', 'faq-de.js')):
+        html_pruefen({k: v for k, v in w[name].items() if k != 'items'}, f'{datei}, window.{name}')
+        for it in w[name]['items']:
+            html_pruefen(it, f'{datei}, FAQ {it.get("i") if isinstance(it, dict) else "?"}')
+    for name, datei in (('EDRULES', 'faq-en.js'), ('EDRULES_DE', 'faq-de.js')):
+        for t in w[name].get('topics', []):
+            html_pruefen(t, f'{datei}, Regelthema "{t.get("id")}"')
+        html_pruefen({k: v for k, v in w[name].items() if k != 'topics'}, f'{datei}, window.{name}')
     fehlt = set(ids) - {t.get('id') for t in w['EDRULES_DE'].get('topics', [])}
     if fehlt:
         hinweise.append('Regelthemen ohne deutsche Fassung: ' + ', '.join(sorted(fehlt)))

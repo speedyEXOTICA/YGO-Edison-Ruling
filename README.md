@@ -209,7 +209,7 @@ Diese Einstellungen braucht die Seite; alle sind eingeschaltet (Stand 23.12.2026
 - **Dependabot** (`.github/dependabot.yml`): schaut einmal im Monat, ob es neuere Fassungen der Actions gibt (checkout, setup-node, upload-pages-artifact, deploy-pages), und öffnet dann einen gebündelten Pull Request mit neuer SHA und neuem Versionskommentar. Nichts wird von selbst übernommen.
 - **Datenformat:** Jede Datei in `data/js/` besteht aus einem Kommentar oben und Zeilen `window.NAME=<JSON>;` (`EDCARDS` in `cards-en.js`, `EDCARDS_DE` in `cards-de.js`, `EDFAQ` und `EDRULES` in `faq-en.js`, `EDFAQ_DE` und `EDRULES_DE` in `faq-de.js`). Nur JSON, kein JavaScript-Code: Das Notfall-Ladefenster liest die Dateien als JSON. `cards-en.js` und `cards-de.js` haben dieselben Karten in derselben Reihenfolge; deutsche FAQs und Regelthemen gehören über `i` bzw. `id` zu den englischen. Die Felder stehen unter **Datenfelder** und im Kommentar oben in jeder Datei.
 - **Werkzeuge** (Python 3.11 oder neuer, sonst nichts zu installieren), im Hauptordner aufrufen:
-  - `python3 -I tools/daten.py`: Datendateien nur prüfen
+  - `python3 -I tools/daten.py`: Datendateien nur prüfen (auch: im Dateikopf nur Kommentare, in den Texten nur einfaches HTML ohne Ereignisse wie `onclick=`, ohne `<script>`/`<img>` und ohne `javascript:`-Links; die erlaubten Tags stehen in `HTML_TAGS`)
   - `python3 -I tools/seite_aktualisieren.py`: dasselbe wie die Action (mit `--pruefen` nur prüfen, ob `VERSION` passt: Exit 2 = passt nicht, Exit 1 = Fehler)
   - `python3 -I tools/legale_sets.py`: Regelthema „Legale Sets“ neu von edisonformat.com holen (`--datei X.html` nimmt eine gespeicherte Seite)
   - `python3 -I tools/erstes_set.py`: erstes TCG-Set je Karte neu von YGOPRODeck holen (`--quelle ORDNER` nimmt gespeicherte Daten)
@@ -448,7 +448,7 @@ The site needs these settings; all of them are switched on (as of 2026-12-23). O
 - **Dependabot** (`.github/dependabot.yml`): checks once a month for newer versions of the actions (checkout, setup-node, upload-pages-artifact, deploy-pages) and then opens one bundled pull request with the new SHA and version comment. Nothing is applied on its own.
 - **Data format:** every file in `data/js/` is a comment followed by lines `window.NAME=<JSON>;` (`EDCARDS` in `cards-en.js`, `EDCARDS_DE` in `cards-de.js`, `EDFAQ` and `EDRULES` in `faq-en.js`, `EDFAQ_DE` and `EDRULES_DE` in `faq-de.js`). JSON only, no JavaScript code: the emergency loader reads the files as JSON. `cards-en.js` and `cards-de.js` hold the same cards in the same order; German FAQs and rule topics belong to the English ones via `i` and `id`. The fields are listed under **Data fields** and in the comment at the top of each file.
 - **Tools** (Python 3.11+, nothing else to install), run in the main folder as `python3 -I tools/<name>.py`:
-  - `tools/daten.py`: check the data files only
+  - `tools/daten.py`: check the data files only (also: only comments in the file header, only simple HTML in the texts, without events such as `onclick=`, without `<script>`/`<img>` and without `javascript:` links; allowed tags are listed in `HTML_TAGS`)
   - `tools/seite_aktualisieren.py`: same as the action (`--pruefen` only checks whether `VERSION` matches: exit 2 = no match, exit 1 = error)
   - `tools/legale_sets.py`: fetch the “Legal Sets” rule topic again from edisonformat.com (`--datei X.html` uses a saved page)
   - `tools/erstes_set.py`: fetch the first TCG set per card again from YGOPRODeck (`--quelle FOLDER` uses saved data)
