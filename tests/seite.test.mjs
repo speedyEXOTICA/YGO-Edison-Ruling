@@ -284,7 +284,7 @@ test("Quellenverweise [REF], Quell-Links, Anführungszeichen, Leerzeichen, Direk
 	await pg.click('#rnav a[data-r="gemini-monsters"]');
 	assert.match(await pg.textContent("#rbody .rmeta .rt"), /^FAQs on “Gemini” \(\d+\)$/);
 	// Regelthemen aus edisonrulings.org: "Source" führt auf das Rule Compendium, nicht auf eine Rohdatei
-	for (const id of ["atk-def-modifiers", "retaining-information", "summon-negate", "does-this-card-target"]) {
+	for (const id of ["atk-def-modifiers", "changing-control", "summon-negate", "does-this-card-target"]) {
 		await pg.click(`#rnav a[data-r="${id}"]`);
 		assert.equal(await pg.getAttribute("#rbody .rmeta > a", "href"), "https://edisonrulings.org/rules/compendium", id);
 	}
@@ -1294,6 +1294,12 @@ test("Zusammengelegte Regelthemen: alte Links, Abschnitte, FAQ-Knöpfe, Kartenli
 	assert.equal(r.h2, "Triggereffekte im Edison-Format");
 	assert.deepEqual(r.h3, ["Ort und Erkennung von Auslösern", "Phasenabhängige verpflichtende Triggereffekte"]);
 	assert.deepEqual(r.chips, ["trigger-location-recognition", "phase-dependent-mandatory-trigger-effects"]);
+	// 5 Infos & Kontrolle = Kontrollwechsel + Informationen behalten, beide FAQ-Knöpfe
+	r = await oeffne("retaining-information", "changing-control");
+	assert.equal(r.h2, "Infos & Kontrolle");
+	assert.deepEqual(r.h3, ["Kontrollwechsel", "Informationen behalten"]);
+	assert.deepEqual(r.h3en, ["Changing Control", "Retaining Information"]);
+	assert.deepEqual(r.chips, ["changing-control", "retaining-information"]);
 	// 4 Monster mit 0 ATK steht jetzt in Battle Phase & Damage Step
 	r = await oeffne("0-atk-monsters", "battle-phase");
 	assert.equal(r.h3.at(-1), "Monster mit 0 ATK");
@@ -1304,6 +1310,7 @@ test("Zusammengelegte Regelthemen: alte Links, Abschnitte, FAQ-Knöpfe, Kartenli
 		"both-those-them",
 		"phase-dependent-mandatory-trigger-effects",
 		"0-atk-monsters",
+		"retaining-information",
 	];
 	assert.equal(await pg.$$eval("#rnav a[data-r]", (as, w) => as.filter((a) => w.includes(a.dataset.r)).length, weg), 0);
 	await pg.click('#glang button[data-g="en"]');
@@ -1312,11 +1319,16 @@ test("Zusammengelegte Regelthemen: alte Links, Abschnitte, FAQ-Knöpfe, Kartenli
 	// FAQ-Knöpfe der früheren Themen führen zum neuen Thema
 	const faq = await pg.evaluate(() => {
 		const i = (tg) => window.EDFAQ.items.find((x) => x.t.includes(tg)).i;
-		return { b: i("both-those-them"), p: i("phase-dependent-mandatory-trigger-effects") };
+		return {
+			b: i("both-those-them"),
+			p: i("phase-dependent-mandatory-trigger-effects"),
+			r: i("retaining-information"),
+		};
 	});
 	for (const [i, tg, ziel] of [
 		[faq.b, "both-those-them", "conjunctions"],
 		[faq.p, "phase-dependent-mandatory-trigger-effects", "trigger-location-recognition"],
+		[faq.r, "retaining-information", "changing-control"],
 	]) {
 		await pg.goto(BASE + "#faq?i=" + i);
 		await pg.waitForSelector('#flist .rtg[data-t="' + tg + '"]');
