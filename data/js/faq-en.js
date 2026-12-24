@@ -10997,6 +10997,8 @@ window.EDRULES={
 			"src": "https://www.edisonformat.com/battle-phase.html",
 			"old": 0,
 			"tags": [
+				"battle-phase",
+				"battle-replay",
 				"damage-step"
 			]
 		},

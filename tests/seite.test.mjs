@@ -1043,6 +1043,15 @@ test("Englische Kartenlinks in FAQ und Regeln wie im Deutschen, Regeltext bleibt
 	await pg.waitForSelector("#rbody .rcol[lang=en]");
 	assert.equal(await pg.$$eval("#rbody > *", (e) => e.map((x) => x.className).join(" ")), " rmeta rcols");
 	assert.ok(await pg.$('#rbody .rcol[lang=en] a.rc[data-n="Enemy Controller"]'));
+	// FAQ-Knöpfe für alle drei Themen der Battle Phase
+	assert.deepEqual(await pg.$$eval("#rbody .rmeta .chip.rt", (b) => b.map((x) => x.dataset.t)), [
+		"battle-phase",
+		"battle-replay",
+		"damage-step",
+	]);
+	await pg.click('#rbody .rmeta .chip.rt[data-t="battle-phase"]');
+	await pg.waitForSelector("#list details");
+	assert.equal(await pg.inputValue("#topic"), "battle-phase");
 	assert.deepEqual(fehler, []);
 });
 
