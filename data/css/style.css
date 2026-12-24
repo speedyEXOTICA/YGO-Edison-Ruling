@@ -2822,3 +2822,27 @@ details.pe > .src {
 		line-height: 1.2;
 	}
 }
+
+@media (max-width: 640px) {
+	/* Karten-Aktionszeile (.repRow): Link teilen und Fehler melden bündig auf einer Höhe */
+	.repr .shr {
+		margin-right: 0;
+	}
+	.repRow,
+	.repr {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 6px;
+	}
+	.repRow .repb,
+	.repr > .repb {
+		margin: 0;
+		min-height: 32px;
+		padding: 5px 9px;
+		font-size: 12px;
+		line-height: 1.2;
+		white-space: nowrap;
+	}
+}
