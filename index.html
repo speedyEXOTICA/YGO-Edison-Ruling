@@ -4056,7 +4056,7 @@
 							FTL.set(x.id, x.de || x.label);
 							if (x.label && !FTLE[x.id]) FTLE[x.id] = x.label;
 						});
-						if (FTL.has("missing-timing")) FTL.set("missing-timing", "Zeitpunkt verpassen (Timing)");
+						if (FTL.has("missing-timing")) FTL.set("missing-timing", "Timing verpassen");
 						F.items.forEach((it) => (it.k1 = it.k2 = undefined));
 						fBuild();
 					}
