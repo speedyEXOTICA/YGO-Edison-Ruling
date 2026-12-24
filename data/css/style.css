@@ -2803,32 +2803,22 @@ details.pe > .src {
 	margin-left: 0;
 }
 
-@media (max-width: 767px) {
-	/* Aktionsleiste: „Link teilen“ und „Fehler melden“ auf gleicher Höhe */
-	.factions,
-	.faction-row,
-	.fmeta {
+@media (max-width: 640px) {
+	/* GitHub-Buttons (.ghB) auf Mobile auf gleicher Höhe und ohne Platzverlust */
+	.ghB {
 		display: flex;
 		align-items: center;
 		flex-wrap: wrap;
 		gap: 8px;
 	}
 
-	.factions > a,
-	.factions > button,
-	.faction-row > a,
-	.faction-row > button {
+	.ghB > a {
 		display: inline-flex;
 		align-items: center;
-		justify-content: center;
-		min-height: 32px;
+		gap: 6px;
 		margin: 0;
-		white-space: nowrap;
-	}
-
-	.factions .bi,
-	.faction-row .bi {
-		display: inline;
-		margin-left: 0.35em;
+		margin-left: 0;
+		min-height: 36px;
+		line-height: 1.2;
 	}
 }
