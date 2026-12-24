@@ -973,6 +973,12 @@
 						/[&<>"']/g,
 						(m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[m],
 					);
+				// Gegenstueck zu esc fuer Namen aus HTML (Koa&#39;ki Meiru, Doppelwerkzeug S&amp;B)
+				const ue = (t) =>
+					String(t)
+						.replace(/&quot;/g, '"')
+						.replace(/&#x27;|&#39;/gi, "'")
+						.replace(/&amp;/g, "&");
 				// Suchbegriff als Muster fuer die Markierung: Umlaute, ae/oe/ue und ss/ß gelten als gleich
 				function hlP(t) {
 					const Q = {
@@ -1051,11 +1057,11 @@
 				// Link auf eine Karte; cls "rc" in den Regeln (eigener Klick-Handler), sonst "x"
 				const cLink = (c, txt, cls) =>
 					'<a class="' + (cls || "x") + '" href="#" data-n="' + esc(c.en) + '">' + txt + "</a>";
-				function linkify(html, cls) {
-					// Kartennamen in Anfuehrungszeichen anklickbar machen (auch innere ‚Namen‘)
+				function linkify(html, cls, self) {
+					// Kartennamen in Anfuehrungszeichen anklickbar machen (auch innere ‚Namen‘), nicht die Karte self
 					const one = (a, n, b) => {
-						const c = byName.get(tight(n));
-						return c ? a + cLink(c, n, cls) + b : null;
+						const c = byName.get(tight(ue(n)));
+						return c && c !== self ? a + cLink(c, n, cls) + b : null;
 					};
 					return outsideA(html, (t) =>
 						t.replace(
@@ -1070,7 +1076,7 @@
 				function qCards(t) {
 					const s = new Set();
 					const add = (n) => {
-						const c = byName.get(tight(n));
+						const c = byName.get(tight(ue(n)));
 						if (c) s.add(c);
 						return c;
 					};
@@ -1081,8 +1087,10 @@
 					return s;
 				}
 				// Muster fuer die Namen der Karten cs als ganzes Wort: "-" und Leerzeichen gelten gleich ("Light Imprisoning
-				// Mirror"), Mehrzahl-s zaehlt mit ("Dupe Frogs"); mit ab auch die Kuerzel (MST, DDV …); fl "i" = Gross/klein egal
-				function nameRe(cs, ab, fl) {
+				// Mirror"), Mehrzahl-/Genitiv-s zaehlt mit ("Dupe Frogs", "Sangans"); mit ab auch die Kuerzel (MST, DDV …),
+				// mit de auch der deutsche Name; fl "i" = Gross/klein egal (nameLink nimmt aber kein klein geschriebenes Wort
+				// fuer einen gross geschriebenen Namen: "verschwinden" ist nicht die Karte „Verschwinden“)
+				function nameRe(cs, ab, fl, de) {
 					// Sonderzeichen: im Text als Zeichen oder als HTML-Entity (Harpie&#39;s, Harpie&#x27;s, Harpie’s)
 					const rx = (t) =>
 						t
@@ -1091,8 +1099,9 @@
 							.replace(/&quot;/g, '(?:&quot;|")')
 							.replace(/&amp;/g, "(?:&amp;|&)");
 					const ps = [];
+					const lc = (n) => /^[a-z\u00df-\u00ff]/.test(n);
 					cs.forEach((c) => {
-						[c.en, c.nn].forEach((n) => {
+						[c.en, c.nn, de && c.de].forEach((n) => {
 							if (n && n.length > 2)
 								ps.push([
 									esc(n)
@@ -1101,15 +1110,22 @@
 										.join("[\\s-]+") + (/[a-rt-z]$/i.test(n) ? "s?" : ""),
 									c,
 									n.length,
+									null,
+									lc(n),
 								]);
 						});
-						if (ab) (c.ab || []).forEach((a) => ps.push([rx(esc(a)), c, a.length]));
+						if (ab) (c.ab || []).forEach((a) => ps.push([rx(esc(a)), c, a.length, null, lc(a)]));
 					});
 					ps.sort((a, b) => b[2] - a[2]);
 					ps.forEach((p) => (p[3] = new RegExp("^(?:" + p[0] + ")$", fl)));
+					// Wortgrenze auch fuer Umlaute (sonst traefe "Umi" in "Fürumi")
+					const W = "\\w\\u00c0-\\u024f-";
 					return {
 						ps,
-						re: ps.length ? new RegExp("(^|[^\\w-])(" + ps.map((p) => p[0]).join("|") + ")(?![\\w-])", "g" + fl) : null,
+						lc,
+						re: ps.length
+							? new RegExp("(^|[^" + W + "])(" + ps.map((p) => p[0]).join("|") + ")(?![" + W + "])", "g" + fl)
+							: null,
 					};
 				}
 				// Treffer von nameRe in html verlinken (nicht in Tags und vorhandenen Links); ok(c) entscheidet je Treffer
@@ -1118,7 +1134,7 @@
 					return outsideA(html, (t) =>
 						t.replace(o.re, (m, a, n) => {
 							const p = o.ps.find((x) => x[3].test(n));
-							return p && ok(p[1]) ? a + cLink(p[1], n, cls) : m;
+							return p && ok(p[1]) && (p[4] || !o.lc(n)) ? a + cLink(p[1], n, cls) : m;
 						}),
 					);
 				}
@@ -1127,11 +1143,6 @@
 				// (de) verlinkt, im Englischen aber noch fehlt, beim ersten Vorkommen.
 				function renLink(en, de) {
 					if (!en) return en;
-					const ue = (t) =>
-						t
-							.replace(/&quot;/g, '"')
-							.replace(/&#x27;|&#39;/gi, "'")
-							.replace(/&amp;/g, "&");
 					const ns = (h) =>
 						new Set([...String(h || "").matchAll(/data-n="([^"]+)"/g)].map((m) => byName.get(tight(ue(m[1])))));
 					const h = linkify(
@@ -1551,9 +1562,9 @@
 						"</div>"
 					);
 				}
-				// it nur beim englischen Text: dort verlinkt fenLink die Kartennamen (siehe dort), ausser der Karte selbst (self)
-				function qa(q, s, a, it, self) {
-					const x = (t) => fenLink(esc(circ(t)), it, self);
+				// fenLink verlinkt die Kartennamen der FAQ it (siehe dort), ausser der Karte selbst (self); lang "de" fuer den deutschen Text
+				function qa(q, s, a, it, self, lang) {
+					const x = (t) => fenLink(esc(circ(t)), it, self, lang);
 					return (
 						'<p class="fq">' +
 						x(q) +
@@ -1567,16 +1578,18 @@
 				// FAQs in der Karte: je FSTEP auf einmal (am Handy 10, am PC 40), danach "Weitere FAQs anzeigen"
 				const FSTEP = matchMedia("(max-width:700px)").matches ? 10 : 40,
 					FFIRST = FSTEP;
-				function fboth(en, de) {
+				// self: die aufgeklappte Karte, sie verlinkt nicht auf sich selbst
+				function fboth(en, de, self) {
+					const lk = (h) => linkify(h, "", self);
 					const L = $("lang").value;
 					const P = '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>";
-					if (L === "en") return linkify(en);
-					if (L === "de") return de ? linkify(de) : P + '<div lang="en">' + linkify(en) + "</div>";
+					if (L === "en") return lk(en);
+					if (L === "de") return de ? lk(de) : P + '<div lang="en">' + lk(en) + "</div>";
 					return (
 						'<div class="cols"><div class="col" lang="de"><div class="lang">Deutsch</div>' +
-						(de ? linkify(de) : P) +
+						(de ? lk(de) : P) +
 						'</div><div class="col cen" lang="en"><div class="lang">English</div>' +
-						linkify(en) +
+						lk(en) +
 						"</div></div>"
 					);
 				}
@@ -1628,7 +1641,7 @@
 							'<div class="qa"><div class="chips">' +
 							chips +
 							"</div>" +
-							fboth(qa(it.q, it.s, it.a, it, c), it.qd ? qa(it.qd, it.sd, it.ad) : "") +
+							fboth(qa(it.q, it.s, it.a, it, c), it.qd ? qa(it.qd, it.sd, it.ad, it, c, "de") : "", c) +
 							"</div>";
 					});
 					return [h, ids.length];
@@ -2973,10 +2986,14 @@
 				// Darum dort die Karten der Frage (it.c) und die Karten, die der deutsche Text verlinkt, als ganzes Wort
 				// verlinken, dazu ihre Kuerzel (MST, DDV …). Nur diese Karten: sonst wuerden Woerter wie "Contact" oder
 				// die Zahl 7 zu Kartenlinks.
+				// Im deutschen Text genauso fuer Namen ohne Anfuehrungszeichen ("Sangan wird als Tribut angeboten"), dort auch
+				// mit dem deutschen Namen. lang "de" oder "en", je Sprache ein eigenes Muster.
 				const FENL = new WeakMap();
-				function fenRe(it) {
+				function fenRe(it, lang) {
 					const de = !!(it.qd || it.sd || it.ad);
-					const o0 = FENL.get(it);
+					const m0 = FENL.get(it) || {};
+					FENL.set(it, m0);
+					const o0 = m0[lang || "en"];
 					if (o0 && o0.de === de) return o0;
 					const cs = new Set();
 					(it.c || []).forEach((n) => {
@@ -2984,14 +3001,14 @@
 						if (c) cs.add(c);
 					});
 					if (de) [it.qd, it.sd, it.ad].forEach((t) => qCards(t).forEach((c) => c.gf || cs.add(c)));
-					const o = nameRe(cs, true, "i");
+					const o = nameRe(cs, true, "i", lang === "de");
 					o.de = de;
-					FENL.set(it, o);
+					m0[lang || "en"] = o;
 					return o;
 				}
 				// self: die gerade aufgeklappte Karte, ein Link auf sie selbst bringt nichts
-				function fenLink(h, it, self) {
-					return it ? nameLink(h, fenRe(it), (c) => c !== self) : h;
+				function fenLink(h, it, self, lang) {
+					return it ? nameLink(h, fenRe(it, lang), (c) => c !== self) : h;
 				}
 				const fname = (n) => {
 					const c = fcard(n);
@@ -3073,11 +3090,11 @@
 									"</span>",
 						)
 						.join("");
-					const sc = (s, a, en) =>
+					const sc = (s, a, lang) =>
 						'<div class="sct">' +
-						linkify(fenLink(esc(circ(s)), en)) +
+						linkify(fenLink(esc(circ(s)), it, null, lang)) +
 						"</div><p>" +
-						linkify(fenLink(esc(circ(a)), en)) +
+						linkify(fenLink(esc(circ(a)), it, null, lang)) +
 						"</p>";
 					const tags = it.t
 						.map(
@@ -3101,7 +3118,7 @@
 						"</div>" +
 						(chips ? '<div class="fchips">' + chips + "</div>" : "") +
 						'<div class="fsc">' +
-						fcol(it.qd ? sc(it.sd, it.ad) : "", sc(it.s, it.a, it)) +
+						fcol(it.qd ? sc(it.sd, it.ad, "de") : "", sc(it.s, it.a, "en")) +
 						"</div>" +
 						'<div class="rtags">' +
 						tags +

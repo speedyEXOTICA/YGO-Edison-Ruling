@@ -1102,3 +1102,43 @@ test("Suchfeld im Regelmenü: Titel und Text, Markierung, Enter, Esc, Taste /, H
 	assert.equal((await menue()).length, alle);
 	assert.deepEqual(fehler, []);
 });
+
+test("Deutsche Kartenlinks in der FAQ: Namen ohne Anführungszeichen, Apostroph und &, keine klein geschriebenen Wörter", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	const links = (sel) => pg.$$eval(sel, (as) => as.map((a) => a.dataset.n + "=" + a.textContent));
+	const de = "#flist .fitem .fsc .col[lang=de] a.x";
+	await pg.goto(BASE + "#faq?i=i1");
+	await bereit(pg);
+	await pg.click('#glang button[data-g="both"]');
+	await pg.waitForSelector(de);
+	// „Sangan wird als Tribut angeboten …“: wie im Englischen verlinkt
+	assert.deepEqual(await links(de), ["Sangan=Sangan", "Sangan=Sangan"]);
+	// Namen mit Apostroph oder & in Anführungszeichen
+	await pg.goto(BASE + "#faq?i=ise");
+	await pg.waitForSelector(de);
+	assert.ok((await links(de)).includes("Wrath of Neos=Neos' Zorn"));
+	await pg.goto(BASE + "#faq?i=ieb");
+	await pg.waitForSelector(de);
+	assert.ok((await links(de)).includes("Double Tool C&D=Doppelwerkzeug S&B"));
+	// Kürzel im deutschen Text
+	await pg.goto(BASE + "#faq?i=i4h");
+	await pg.waitForSelector(de);
+	assert.ok((await links(de)).includes("Light and Darkness Dragon=LaDD"));
+	// „sie verschwinden“ ist ein Verb, nicht die Karte
+	await pg.goto(BASE + "#faq?i=i332");
+	await pg.waitForSelector(de);
+	assert.ok(!(await links(de)).some((x) => /=verschwinden$/.test(x)));
+	// Klick auf einen deutschen Link öffnet die Karte
+	await pg.click(de);
+	await pg.waitForSelector("#list details[open]");
+	// In der Karte: deutsche und englische Spalte gleich viele Links, keiner auf die Karte selbst
+	await pg.goto(BASE + "#Caius%20the%20Shadow%20Monarch");
+	await pg.waitForSelector("#list details[open] .sec.faq .qa");
+	const d = await links("#list details[open] .sec.faq .qa .col[lang=de] a.x");
+	assert.ok(
+		d.some((x) => x.startsWith("Sangan=")),
+		"Sangan fehlt",
+	);
+	assert.ok(!d.some((x) => x.startsWith("Caius the Shadow Monarch=")), "Link auf die Karte selbst");
+	assert.deepEqual(fehler, []);
+});
