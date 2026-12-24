@@ -1360,7 +1360,11 @@
 					if (ul) out.push("<ul>" + ul.join("") + "</ul>");
 					return out.join("");
 				}
-				const CMAP = { "union-monsters": "union-monster-conditions", "substep-triggers": "the-7-timing-damage-step" };
+				const CMAP = {
+					"union-monsters": "union-monster-conditions",
+					"substep-triggers": "the-7-timing-damage-step",
+					"segoc-and-early-trigger": "simultaneous-effects-go-on-chain",
+				};
 				function compLink(slug, en) {
 					let id = slug.toLowerCase();
 					id = CMAP[id] || id;

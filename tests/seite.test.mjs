@@ -1094,7 +1094,7 @@ test("Suchfeld im Regelmenü: Titel und Text, Markierung, Enter, Esc, Taste /, H
 	await pg.keyboard.press("/");
 	assert.equal(await pg.getAttribute("#rnav .rnt", "aria-expanded"), "true");
 	assert.equal(await pg.evaluate(() => document.activeElement.id), "rq");
-	await pg.keyboard.type("chain");
+	await pg.keyboard.type("segoc");
 	assert.equal((await menue())[0], "simultaneous-effects-go-on-chain");
 	assert.match(await pg.textContent("#rqn"), /^\d+ topics found$/);
 	await pg.click("#rqClear");
