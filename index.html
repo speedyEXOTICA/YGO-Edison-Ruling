@@ -1176,17 +1176,19 @@
 								BANL[c.b] +
 								"</span>",
 						);
+					// zielt / zielt nicht gleich nach der Bannliste: erst die Eigenschaften der Karte, dann die Quellen
+					// (so passen am Handy auch Karten mit allen Schildern in zwei Zeilen)
+					const tg = tgH(c);
+					if (tg) tags.push(tg);
 					// Quellen-Schilder in den Farben ihrer Abschnitte (grün .com, gold .net, lila ygoretroformat, grau Archiv, blau FAQ)
 					if (c.r) tags.push('<span class="tag r">edisonformat.com</span>');
 					if (c.er) tags.push('<span class="tag e">Errata</span>');
-					if (c.y) tags.push('<span class="tag y">ygoretroformat</span>');
 					if (c.ar) tags.push('<span class="tag a">' + T("Archiv", "Archive") + "</span>");
+					if (c.y) tags.push('<span class="tag y">ygoretroformat</span>');
 					if (c.nm) tags.push('<span class="tag gap">' + T("DE-Name fehlt", "no German name") + "</span>");
 					if (c.g && !c.gf) tags.push('<span class="tag">' + T("Allgemein", "General") + "</span>");
 					if (c.np || c.nr) tags.push('<span class="tag n">edisonformat.net</span>');
 					if (c.fq) tags.push('<span class="tag f">FAQ ' + c.fq.length + "</span>");
-					const tg = tgH(c);
-					if (tg) tags.push(tg);
 					const gde = ED.g === "de" && c.de;
 					d.innerHTML =
 						'<summary><span class="dot ' +

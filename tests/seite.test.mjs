@@ -731,7 +731,10 @@ test("Kürzel, Meinten Sie, Kartenwerte, zielt, Tab-Titel, Sprungknöpfe, FAQs i
 	// Schilder oben: zielt nicht, Bannliste (Langfassung als Tooltip), Quelle .com; nicht mehr in der Infozeile
 	const sch = "#list details[open] > summary .tags";
 	assert.equal(await pg.textContent(sch + " .tag.tg.t0"), "Zielt nicht");
-	assert.match(await pg.getAttribute(sch + " .tag.b2", "title"), /^Edison-Bannliste: Semi-limitiert \(max\. 2 Exemplare\)$/);
+	assert.match(
+		await pg.getAttribute(sch + " .tag.b2", "title"),
+		/^Edison-Bannliste: Semi-limitiert \(max\. 2 Exemplare\)$/,
+	);
 	assert.equal(await pg.textContent(sch + " .tag.r"), "edisonformat.com");
 	assert.doesNotMatch(await meta(), /Zielt|Bannliste|banlist/i);
 	// FAQs: am Handy je 10 (Zahl wie im Sprungknopf)
@@ -773,6 +776,20 @@ test("Kürzel, Meinten Sie, Kartenwerte, zielt, Tab-Titel, Sprungknöpfe, FAQs i
 	await pg.click("#list details summary");
 	await tgd.waitFor({ state: "visible" });
 	assert.equal(await pg.textContent("#list details[open] > summary .tag.tg.t1"), "🎯 Zielt: der zweite Effekt");
+	// Handy: auch eine Karte mit sieben Schildern braucht zugeklappt nur zwei Zeilen, Bannliste so hoch wie die anderen
+	await pg.fill("#q", "Brionac");
+	await pg.waitForFunction(() => /Brionac/.test(document.querySelector("#list summary")?.textContent));
+	const zeilen = await pg.evaluate(() => {
+		const t = [...document.querySelector("#list details:not([open]) > summary .tags").children];
+		return {
+			n: t.length,
+			zeilen: new Set(t.map((x) => Math.round(x.getBoundingClientRect().top))).size,
+			hoehen: new Set(t.map((x) => Math.round(x.getBoundingClientRect().height))).size,
+		};
+	});
+	assert.deepEqual(zeilen, { n: 7, zeilen: 2, hoehen: 1 });
+	await pg.click("#list details summary");
+	await pg.waitForSelector("#list details[open]");
 	// Karte zu: wieder der Seitentitel
 	await pg.click("#list details[open] summary");
 	await pg.waitForFunction(() => document.title === "Edison-Format – Individual Card Rulings");

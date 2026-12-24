@@ -472,7 +472,8 @@ mark {
 .tag.b3 {
 	font-weight: 700;
 	color: #fff;
-	border: 0;
+	/* durchsichtiger Rand statt keinem: gleiche Höhe und Textlage wie die umrandeten Schilder */
+	border-color: transparent;
 }
 .tag.b0 {
 	background: #c0392b;
@@ -2638,6 +2639,15 @@ details.pe > .src {
 .meta .kw {
 	color: var(--fg);
 	opacity: 0.8;
+}
+/* Handy: Schilder etwas enger, damit auch Karten mit vielen Schildern in zwei Zeilen passen (Schrift bleibt 12px) */
+@media (max-width: 700px) {
+	.c > summary .tags {
+		gap: 6px 4px;
+	}
+	.c > summary .tag {
+		padding: 1px 5px;
+	}
 }
 /* Schild "zielt / zielt nicht" bei den anderen Schildern oben; welcher Effekt zielt (.tgd) nur bei geöffneter Karte */
 .tag.tg.t1 {
