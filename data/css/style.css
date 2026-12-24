@@ -1696,6 +1696,12 @@ summary .pc {
 		border-color: #4fbf7f;
 		color: #4fbf7f;
 	}
+	:root:not([data-theme="light"]) .ctools .jmp button[data-j="yrf"] {
+		--jc: #b48ddb;
+	}
+	:root:not([data-theme="light"]) .ctools .jmp button[data-j="faq"] {
+		--jc: #8a9cf5;
+	}
 }
 :root[data-theme="dark"] {
 	--spell: #2fb3a0;
@@ -1742,6 +1748,12 @@ summary .pc {
 :root[data-theme="dark"] .tag.ok {
 	border-color: #4fbf7f;
 	color: #4fbf7f;
+}
+:root[data-theme="dark"] .ctools .jmp button[data-j="yrf"] {
+	--jc: #b48ddb;
+}
+:root[data-theme="dark"] .ctools .jmp button[data-j="faq"] {
+	--jc: #8a9cf5;
 }
 /* 7 Tablet hochkant: Quellenzeile weg, Sprachknopf in die Reiterzeile; offenes Menue: Kopf scrollt mit */
 @media (min-width: 701px) and (max-width: 1024px) {
@@ -2637,6 +2649,30 @@ details.pe > .src {
 	padding: 3px 10px;
 	border-radius: 999px;
 }
+/* Sprungknöpfe in den Farben der Schilder und Abschnitte: .com grün, .net gold, ygoretroformat lila, FAQ blau */
+.ctools .jmp button[data-j="com"] {
+	--jc: var(--spell);
+}
+.ctools .jmp button[data-j="net"] {
+	--jc: var(--acc);
+}
+.ctools .jmp button[data-j="yrf"] {
+	--jc: #8653ad;
+}
+.ctools .jmp button[data-j="faq"] {
+	--jc: #4a5fc1;
+}
+.ctools .jmp button[data-j] {
+	color: var(--jc);
+	border-color: var(--jc);
+	background: color-mix(in srgb, var(--jc) 8%, var(--card));
+}
+@media (hover: hover) {
+	.ctools .jmp button[data-j]:hover {
+		border-color: var(--jc);
+		background: color-mix(in srgb, var(--jc) 18%, var(--card));
+	}
+}
 .shrU {
 	font: inherit;
 	font-size: 13px;
@@ -2648,8 +2684,9 @@ details.pe > .src {
 	background: var(--bg);
 	color: var(--fg);
 }
-/* Sprung zu einem Abschnitt: nicht unter dem festen Kopf verschwinden */
-.sec {
+/* Sprung zu einem Abschnitt oder zum ygoretroformat-Kasten: nicht unter dem festen Kopf verschwinden */
+.sec,
+.yrf {
 	scroll-margin-top: calc(var(--hdrH, 0px) + 10px);
 }
 /* Kartenwerte in der Infozeile einer Karte */
@@ -2704,6 +2741,10 @@ details.pe > .src {
 	}
 	.ctools .lg {
 		display: none;
+	}
+	/* etwas schmaler, damit die vier Sprungknöpfe ab 360 px in eine Zeile passen */
+	.ctools .jmp button {
+		padding: 3px 8px;
 	}
 }
 /* Sehr schmale Handys (320-359 px): Hell/Dunkel-Schalter oben rechts neben den Titel, sonst bekäme er eine eigene Zeile */
