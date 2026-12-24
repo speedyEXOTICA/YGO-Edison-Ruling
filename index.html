@@ -99,7 +99,7 @@
 					</div>
 					<div class="opts optRow">
 						<button type="button" id="optT" aria-expanded="false">
-							<span data-en="⚙️ Filters &amp; View">⚙️ Filter &amp; Ansicht</span> <span id="optA"></span
+							<span data-en="⚙️ Filters &amp; View" data-bi>⚙️ Filter &amp; Ansicht</span> <span id="optA"></span
 							><b>▾</b></button
 						><span id="count" role="status"></span>
 					</div>
@@ -554,7 +554,11 @@
 					});
 					document.querySelectorAll("[data-en-ph]").forEach((el) => {
 						if (el.dataset.pho === undefined) el.dataset.pho = el.placeholder;
-						el.placeholder = en ? el.dataset.enPh : el.dataset.pho;
+						el.placeholder = en
+							? el.dataset.enPh
+							: ED.g === "both" && el.dataset.enPh
+								? el.dataset.pho + " / " + el.dataset.enPh
+								: el.dataset.pho;
 					});
 					document.querySelectorAll("[data-en-t]").forEach((el) => {
 						if (el.dataset.to === undefined) el.dataset.to = el.title;
