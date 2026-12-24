@@ -3526,11 +3526,13 @@
 						history.pushState(null, "", url);
 					} catch (e) {}
 				}
+				// Frühere Regelthemen, die in einem anderen aufgegangen sind: alte Direktlinks führen dorthin
+				const RALT = { "the-starting-player-draws-a-card": "end-of-turn-discard" };
 				function route(st) {
 					openLater = false; // neuer Link: ein noch wartender alter (vor dem Laden der FAQ) gilt nicht mehr
 					const hh = location.hash;
 					if (hh.startsWith("#rules")) {
-						const id = safeDec(hh.slice(7));
+						const id = RALT[safeDec(hh.slice(7))] || safeDec(hh.slice(7));
 						// schon angezeigt (die Zurueck-Taste meldet popstate und hashchange): nichts tun
 						if (curV() === "rules" && id === curRule && rShown === id) return;
 						curRule = id;
