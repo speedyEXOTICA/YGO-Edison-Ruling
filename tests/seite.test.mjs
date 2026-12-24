@@ -776,6 +776,41 @@ test("Kürzel, Meinten Sie, Kartenwerte, zielt, Tab-Titel, Sprungknöpfe, FAQs i
 	await pg.click("#list details summary");
 	await tgd.waitFor({ state: "visible" });
 	assert.equal(await pg.textContent("#list details[open] > summary .tag.tg.t1"), "🎯 Zielt: der zweite Effekt");
+	// Sprungknopf ygoretroformat: zum lila Kasten, auch wenn der .net-Abschnitt mit dem Kasten zugeklappt ist
+	assert.equal(await pg.textContent('#list details[open] .jmp button[data-j="yrf"]'), "ygoretroformat");
+	// Sprungknöpfe in den Farben der Schilder (.com grün, .net gold, ygoretroformat lila, FAQ blau), am Handy in einer Zeile
+	const jf = await pg.evaluate(() => {
+		const d = document.querySelector("#list details[open]");
+		const f = (q) => getComputedStyle(d.querySelector(q)).color;
+		const bs = [...d.querySelectorAll(".jmp button")];
+		return {
+			paare: [
+				["com", "r"],
+				["net", "n"],
+				["yrf", "y"],
+				["faq", "f"],
+			].map(([j, t]) => [f('.jmp button[data-j="' + j + '"]'), f("summary .tag." + t)]),
+			zeilen: new Set(bs.map((x) => Math.round(x.getBoundingClientRect().top))).size,
+		};
+	});
+	for (const [k, t] of jf.paare) assert.equal(k, t, "Sprungknopf hat nicht die Farbe des Schilds");
+	assert.equal(new Set(jf.paare.map((x) => x[0])).size, 4, "Sprungknöpfe haben nicht vier verschiedene Farben");
+	assert.equal(jf.zeilen, 1, "Sprungknöpfe am Handy nicht in einer Zeile");
+	await pg.click("#list details[open] .sec.net > .nt");
+	await pg.click('#list details[open] .jmp button[data-j="yrf"]');
+	assert.equal(await pg.locator("#list details[open] .sec.net.zu").count(), 0);
+	// steht oben, aber unter der klebenden Überschrift des .net-Abschnitts, nicht dahinter
+	const yp = await pg.evaluate(() => {
+		const d = document.querySelector("#list details[open]");
+		return {
+			y: d.querySelector(".yrf:not(.arc)").getBoundingClientRect().top,
+			nt: d.querySelector(".sec.net > .nt").getBoundingClientRect().bottom,
+		};
+	});
+	assert.ok(
+		yp.y >= yp.nt && yp.y < 150,
+		"ygoretroformat-Kasten nicht oben unter der Überschrift: " + JSON.stringify(yp),
+	);
 	// Handy: auch eine Karte mit sieben Schildern braucht zugeklappt nur zwei Zeilen, Bannliste so hoch wie die anderen
 	await pg.fill("#q", "Brionac");
 	await pg.waitForFunction(() => /Brionac/.test(document.querySelector("#list summary")?.textContent));

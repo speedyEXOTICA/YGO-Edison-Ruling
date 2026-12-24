@@ -1513,7 +1513,7 @@
 					const ul = (a) => "<ul>" + a.map((x) => "<li>" + esc(x).replace(/&quot;/g, '"') + "</li>").join("") + "</ul>";
 					const de = c.y.every((x) => x[1]);
 					return (
-						'<div class="yrf"><div class="yt">Ygoretroformat.com <span>' +
+						'<div class="yrf"><div class="yt" tabindex="-1">Ygoretroformat.com <span>' +
 						T("(zusätzliche Pre-UTW-Rulings, ohne Quellenangabe)", "(additional Pre-UTW rulings, no source cited)") +
 						'</span></div><div class="src">' +
 						T("Quelle:", "Source:") +
@@ -2621,9 +2621,11 @@
 				// Sprungknöpfe oben in der Karte (nur bei mindestens zwei Abschnitten)
 				function ctools(c) {
 					const s = [];
-					// am Handy nur ".com" und ".net" (CSS blendet "edisonformat" aus)
+					// am Handy nur ".com", ".net" und "ygoretro" (CSS blendet "edisonformat" und "format" aus)
 					if (!c.gf) s.push(["com", '<span class="lg">edisonformat</span>.com']);
 					if (!c.g) s.push(["net", '<span class="lg">edisonformat</span>.net']);
+					// lila Kasten von ygoretroformat (steht im .net-Abschnitt, bei Gruppen im .com-Abschnitt)
+					if (c.y) s.push(["yrf", 'ygoretro<span class="lg">format</span>']);
 					if (c.fq) s.push(["faq", "FAQ (" + c.fq.length + ")"]);
 					if (s.length < 2) return "";
 					return (
@@ -2689,15 +2691,25 @@
 					else alt();
 				}
 				function jump(b) {
-					const s = b.closest(".body").querySelector(".sec." + b.dataset.j);
+					const k = b.dataset.j,
+						bd = b.closest(".body");
+					// Ziel: ein Abschnitt (.sec.com/.net/.faq) oder der lila ygoretroformat-Kasten in einem Abschnitt
+					const s = k === "yrf" ? bd.querySelector(".yrf:not(.arc)") : bd.querySelector(".sec." + k);
 					if (!s) return;
-					const nt = s.querySelector(".nt");
-					if (s.classList.contains("zu") && nt) nt.click();
+					const sec = s.closest(".sec"),
+						nt = sec && sec.querySelector(".nt");
+					if (sec && sec.classList.contains("zu") && nt) nt.click();
+					// am Handy bleibt die Abschnitts-Überschrift oben kleben: der Kasten muss darunter stehen, nicht dahinter
+					if (k === "yrf") {
+						const st = nt && getComputedStyle(nt).position === "sticky" ? nt.getBoundingClientRect().height : 0;
+						s.style.scrollMarginTop = "calc(var(--hdrH, 0px) + " + Math.ceil(10 + st) + "px)";
+					}
 					s.scrollIntoView({
 						block: "start",
 						behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
 					});
-					if (nt) nt.focus({ preventScroll: true });
+					const f = k === "yrf" ? s.querySelector(".yt") : nt;
+					if (f) f.focus({ preventScroll: true });
 				}
 				// Titel im Browser-Tab: geöffnete Karte, Regelthema oder FAQ (beim Teilen und in Lesezeichen erkennbar)
 				const T0 = document.title;
