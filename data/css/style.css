@@ -1236,7 +1236,8 @@ body:not(.faqv) #faqView {
 }
 #rbody .rcols {
 	display: grid;
-	grid-template-columns: 1fr 1fr;
+	/* minmax(0, …) wie bei .one: breite Tabellen scrollen in .tw, statt die Spalte und die Seite zu verbreitern */
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
 	gap: 0 28px;
 }
 #rbody .rcols.one {
@@ -1493,6 +1494,8 @@ body:not(.faqv) #faqView {
 	#rnav {
 		top: 8px;
 		max-height: calc(100vh - 16px);
+		/* iOS Safari: 100vh zaehlt die eingeklappten Leisten mit, 100dvh ist die sichtbare Hoehe (aeltere Browser nehmen die Zeile davor) */
+		max-height: calc(100dvh - 16px);
 	}
 }
 /* 2+3 FAQ am Handy: Filter einklappbar, englischer Titel in eigener Zeile */
@@ -1647,6 +1650,8 @@ summary .pc {
 	#rnav {
 		top: 8px;
 		max-height: calc(100vh - 16px);
+		/* iOS Safari: 100vh zaehlt die eingeklappten Leisten mit, 100dvh ist die sichtbare Hoehe (aeltere Browser nehmen die Zeile davor) */
+		max-height: calc(100dvh - 16px);
 	}
 }
 /* 6 Kontrast (WCAG AA 4,5:1) */

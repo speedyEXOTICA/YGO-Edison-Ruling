@@ -668,7 +668,8 @@ test("Datenprüfung lehnt Code im Dateikopf und HTML mit Ereignissen ab, Volltex
 	await mkdir(join(tmp, "tools"));
 	await mkdir(join(tmp, "data", "js"), { recursive: true });
 	await copyFile(join(ROOT, "tools/daten.py"), join(tmp, "tools/daten.py"));
-	for (const f of ["cards-de.js", "faq-en.js", "faq-de.js"]) await copyFile(join(ROOT, "data/js", f), join(tmp, "data/js", f));
+	for (const f of ["cards-de.js", "faq-en.js", "faq-de.js"])
+		await copyFile(join(ROOT, "data/js", f), join(tmp, "data/js", f));
 	for (const [name, text, muster] of faelle) {
 		await writeFile(join(tmp, "data/js/cards-en.js"), text);
 		const py = spawnSync(process.platform === "win32" ? "py" : "python3", ["-I", "-B", "tools/daten.py"], {
@@ -692,8 +693,14 @@ test("Datenprüfung lehnt Code im Dateikopf und HTML mit Ereignissen ab, Volltex
 	await pg.click("#optT");
 	await pg.click("#full");
 	await pg.fill("#q", "Sangan");
-	await pg.waitForFunction(() => /^\d+ von /.test(document.getElementById("count").textContent), null, { timeout: 30000 });
-	assert.equal(await pg.evaluate(() => window.pwn), undefined, "Volltext-Vorbereitung hat HTML aus den Daten ausgeführt");
+	await pg.waitForFunction(() => /^\d+ von /.test(document.getElementById("count").textContent), null, {
+		timeout: 30000,
+	});
+	assert.equal(
+		await pg.evaluate(() => window.pwn),
+		undefined,
+		"Volltext-Vorbereitung hat HTML aus den Daten ausgeführt",
+	);
 	assert.deepEqual(fehler, []);
 });
 
@@ -1404,4 +1411,38 @@ test("Zusammengelegte Regelthemen: alte Links, Abschnitte, FAQ-Knöpfe, Kartenli
 		["📖 Kartentext lesen (PSCT)", "📖 Reading Card Text (PSCT)"],
 	);
 	assert.deepEqual(fehler, []);
+});
+
+test("Regelthemen bei 901 bis 1180 px in DE+EN: Tabellen scrollen für sich, die Seite wird nicht breiter", async (t) => {
+	for (const breite of [901, 1024, 1180]) {
+		const { pg, fehler } = await seite(t, { breite });
+		await pg.goto(BASE + "#rules");
+		await bereit(pg);
+		await pg.evaluate(() => window.ED_UI.set("both"));
+		const ids = await pg.$$eval("#rnl a[data-r]", (a) => a.map((x) => x.dataset.r).filter(Boolean));
+		assert.ok(ids.includes("conjunctions") && ids.includes("card-abbreviations"));
+		const zuBreit = [];
+		for (const id of ids) {
+			await pg.evaluate(
+				(id) =>
+					new Promise((ok) => {
+						addEventListener("hashchange", () => requestAnimationFrame(() => requestAnimationFrame(ok)), {
+							once: true,
+						});
+						location.hash = "#rules/" + id;
+					}),
+				id,
+			);
+			const r = await pg.evaluate(() => ({
+				ueber: document.documentElement.scrollWidth - innerWidth,
+				ohneHuelle: [...document.querySelectorAll("#rbody table")].filter(
+					(tb) => !tb.parentElement.classList.contains("tw"),
+				).length,
+			}));
+			if (r.ueber > 0 || r.ohneHuelle)
+				zuBreit.push(id + " (" + r.ueber + " px, " + r.ohneHuelle + " Tabellen ohne .tw)");
+		}
+		assert.deepEqual(zuBreit, [], breite + " px");
+		assert.deepEqual(fehler, []);
+	}
 });

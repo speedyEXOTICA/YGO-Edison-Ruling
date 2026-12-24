@@ -3812,6 +3812,14 @@
 				const tidy = (h) => {
 					const tp = document.createElement("template");
 					tp.innerHTML = h || "";
+					// Tabellen ohne Huelle .tw einpacken: zu breite Tabellen scrollen dann fuer sich, statt die Seite zu verbreitern
+					tp.content.querySelectorAll("table").forEach((tb) => {
+						if (tb.parentElement && tb.parentElement.classList.contains("tw")) return;
+						const w = document.createElement("div");
+						w.className = "tw";
+						tb.replaceWith(w);
+						w.appendChild(tb);
+					});
 					return tp.innerHTML;
 				};
 				function rcols(de, en) {
