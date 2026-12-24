@@ -13,7 +13,7 @@
 	laedt beim naechsten Oeffnen die neue Fassung im Hintergrund und zeigt sie ab dem naechsten Start (index.html
 	blendet dann "Neue Version geladen" mit einem Knopf zum Neuladen ein). Von Hand: VERSION nicht aendern.
 	Beim Oeffnen per Doppelklick (file://) wird er nicht benutzt. */
-const VERSION = "84aebba006d5";
+const VERSION = "f7642fa3caa0";
 const CACHE = "edison-" + VERSION;
 const PDFCACHE = "edison-pdf"; // beim Antippen gemerkte Regelbuecher, bleibt bei neuen Fassungen erhalten
 const REGELBUECHER = [
