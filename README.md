@@ -14,10 +14,10 @@
 ### Funktionen
 
 **Suche**
-- **Live-Suche** nach deutschem oder englischem Kartennamen, nach früheren Kartennamen, nach **Abkürzungen** aus der Community (z. B. MST, LADD, DAD, JD, REDMD, BTH; Liste in `tools/abkuerzungen.py` und als Regelthema „Kartenkürzel“) und nach **Passcode** (ab der ersten Ziffer, mit oder ohne führende Null). Ohne Treffer schlägt die Seite bei Tippfehlern ähnliche Namen vor („Meinten Sie: Judgment Dragon“) und zeigt Tipps, etwa „Auch im Ruling-Text suchen“. Ein Klick auf einen Vorschlag oder einen Kartenlink zeigt die Karte auch dann, wenn ein Kartenfilter oder eine Deckliste sie sonst ausblenden würde (der Filter wird dabei zurückgesetzt). Die Taste `/` springt ins Suchfeld, `Esc` leert es.
+- **Live-Suche** nach deutschem oder englischem Kartennamen, nach früheren Kartennamen, nach **Abkürzungen** aus der Community (z. B. MST, LADD, DAD, JD, REDMD, BTH; Liste in `tools/abkuerzungen.py` und im Regelthema „Kartenkürzel & Sets“) und nach **Passcode** (ab der ersten Ziffer, mit oder ohne führende Null). Ohne Treffer schlägt die Seite bei Tippfehlern ähnliche Namen vor („Meinten Sie: Judgment Dragon“) und zeigt Tipps, etwa „Auch im Ruling-Text suchen“. Ein Klick auf einen Vorschlag oder einen Kartenlink zeigt die Karte auch dann, wenn ein Kartenfilter oder eine Deckliste sie sonst ausblenden würde (der Filter wird dabei zurückgesetzt). Die Taste `/` springt ins Suchfeld, `Esc` leert es.
 - **Filter & Ansicht** (Knopf unter dem Suchfeld): nur Karten mit Rulings oder PSCT (voreingestellt), auch im Ruling-Text suchen (Rulings, Kartentexte, Errata, Damage Step, Archiv und die FAQs der Karte, auf Deutsch und Englisch), alle aufklappen, nach FAQ-Thema filtern, nach **Kartenart** (Monster, Zauber, Fallen und ihre Arten wie Synchro oder Schnellzauber), **Attribut**, **Typ** und **Stufe** filtern (die Zahlen in der Auswahl zählen, solange der erste Haken gesetzt ist, nur Karten mit Rulings), Abschnitte untereinander oder nebeneinander (die Seite merkt sich die Anordnung und ob das Feld offen ist).
 - **Deckliste prüfen** (Knopf unter „Filter & Ansicht“): Liste einfügen („3 Judgment Dragon“, „Mystical Space Typhoon x2“, Passcodes, Überschriften wie „Side Deck“, „Monster Cards“, „Effect Monsters“ oder „Fusion“ erlaubt), eine `.ydk`-Datei öffnen oder einen `ydke://`-Link einfügen. Die Seite prüft Edison-Bannliste, Anzahl (höchstens 3), Deckgröße (Main 40–60, Extra und Side höchstens 15) und ob Fusions- und Synchromonster im Extra Deck stehen, nennt nicht erkannte Zeilen (mit Vorschlag bei Tippfehlern) und zeigt danach nur die Karten der Liste mit allen Rulings und FAQs. Die Liste bleibt im Browser gespeichert; ✕ zeigt wieder alle Karten.
-- **Direktlinks:** `https://rulings.speedy-tools.info/#Sangan` öffnet eine Karte, `#faq?i=<FAQ-Nummer>` eine FAQ und `#rules/<Thema>` ein Regelthema (z. B. `#rules/legal-sets`). Die Zurück-Taste des Browsers funktioniert dabei wie gewohnt.
+- **Direktlinks:** `https://rulings.speedy-tools.info/#Sangan` öffnet eine Karte, `#faq?i=<FAQ-Nummer>` eine FAQ und `#rules/<Thema>` ein Regelthema (z. B. `#rules/card-abbreviations`). Die Zurück-Taste des Browsers funktioniert dabei wie gewohnt.
 
 **Karten**
 - **Über 3.600 Karten** und 8 Gruppen-Einträge (z. B. Spirit-Monster, Fallenmonster)
@@ -37,7 +37,7 @@
 - **Link kopieren** und **Fehler melden** an jeder FAQ. FAQs, die zu keiner Edison-Karte gehören, findet die Kartensuche unter „Allgemeine FAQ (ohne bestimmte Karte)“.
 
 **Regeln-Reiter**
-- 21 Regelthemen: oben unter „Übersicht“ fest die **Originaldokumente**, danach alphabetisch das Edison-Regelwerk (u. a. Priorität, Timing verpassen, Battle Phase & Damage Step, Kartentext lesen (PSCT), Triggereffekte im Edison-Format, Zwillingsmonster), **Time Rule** (Zeitregeln: 45 Minuten, 0-1-2-3-Regel, Entscheidungsduell, Sudden Death, mit Quellen), **Legale Sets** (Code, Name, Erscheinungsdatum), und **Kartenkürzel** (alle Abkürzungen mit englischem und deutschem Kartennamen). Die **Originaldokumente**: Regelbuch 7.0 (Dez. 2008) und 7.1 (Feb. 2010), jeweils auf Englisch und in inoffizieller deutscher Übersetzung, Errata-Liste, Konamis Ruling-Dokumente zu den damaligen Sets, Konamis Gameplay-FAQ und Card-FAQ sowie die Turnierstrafen ab 1. April 2010
+- 20 Regelthemen: oben unter „Übersicht“ fest die **Originaldokumente**, danach alphabetisch das Edison-Regelwerk (u. a. Priorität, Timing verpassen, Battle Phase & Damage Step, Kartentext lesen (PSCT), Triggereffekte im Edison-Format, Zwillingsmonster), **Time Rule** (Zeitregeln: 45 Minuten, 0-1-2-3-Regel, Entscheidungsduell, Sudden Death, mit Quellen) und **Kartenkürzel & Sets** (alle Abkürzungen mit englischem und deutschem Kartennamen, dazu die legalen Sets mit Code, Name und Erscheinungsdatum). Die **Originaldokumente**: Regelbuch 7.0 (Dez. 2008) und 7.1 (Feb. 2010), jeweils auf Englisch und in inoffizieller deutscher Übersetzung, Errata-Liste, Konamis Ruling-Dokumente zu den damaligen Sets, Konamis Gameplay-FAQ und Card-FAQ sowie die Turnierstrafen ab 1. April 2010
 - **Suchfeld oben im Regelmenü:** findet Themen über den deutschen oder englischen Titel und über ihren Text (z. B. „Damage Step“ oder „Sangan“). Treffer im Titel stehen oben, danach Themen mit dem Begriff im Text samt Anzahl. Im geöffneten Thema ist der Begriff markiert; `Enter` öffnet den ersten Treffer, `Esc` oder ✕ leert das Feld, die Taste `/` springt bei den Regeln hinein.
 - Bei den meisten Themen ein Knopf zu den passenden FAQs
 
@@ -66,7 +66,7 @@
 | [edisonrulings.org](https://edisonrulings.org) | FAQ / Karten-Interaktionen, Regelthemen und „zielt / zielt nicht“ je Karte |
 | [ygoretroformat](https://ygoretroformat.com) | Zusätzliche Rulings (ohne Quellenangabe; bei Widerspruch gilt edisonformat.net) |
 | [web.archive.org](https://web.archive.org) | Archiv: einzelne Rulings aus Konamis alter Card-FAQ (2008/09) und frühere Rulings von edisonformat.net, Gameplay-FAQ und Turnierstrafen von Konami |
-| [edisonformat.com/legal-sets](https://www.edisonformat.com/legal-sets.html) | Legale Sets |
+| [edisonformat.com/legal-sets](https://www.edisonformat.com/legal-sets.html) | Legale Sets (im Regelthema „Kartenkürzel & Sets“) |
 | [YGOPRODeck](https://ygoprodeck.com/) | Erstes TCG-Set, Attribut, Stufe, Typ, ATK/DEF je Karte |
 | [YGO_ProxyForge](https://github.com/GregorioCavulla/YGO_ProxyForge) | Gedruckter Text vor der Errata (MIT-Lizenz) |
 | [Konami Europe, Turnierregeln 02/2010](data/pdf/KDE_YuGiOh_Policy1-0_EN.pdf) | Grundlage von „Time Rule“; englisches Original und deutsche Übersetzung liegen in `data/pdf/` |
@@ -124,10 +124,10 @@ data/
 tools/                      Werkzeuge für die Daten (nicht für die Seite)
   daten.py                  Datendateien lesen, prüfen, schreiben
   seite_aktualisieren.py    VERSION in sw.js und Stand setzen
-  legale_sets.py            Regelthema „Legale Sets“ erzeugen
+  legale_sets.py            Legale Sets (Abschnitt in „Kartenkürzel & Sets“) erzeugen
   erstes_set.py             Erstes TCG-Set je Karte eintragen
   text_vor_errata.py        Gedruckten Text vor der Errata eintragen
-  abkuerzungen.py           Abkürzungen (MST, LADD …) und Regelthema Kartenkürzel
+  abkuerzungen.py           Abkürzungen (MST, LADD …) und Regelthema „Kartenkürzel & Sets“
   kartenwerte.py            Attribut, Typ, Stufe, ATK/DEF eintragen
   zielt.py                  „zielt / zielt nicht“ eintragen
   vorschau_seiten.py        Vorschauseiten je Karte (k/) erzeugen, nur beim Veröffentlichen
@@ -171,7 +171,7 @@ Eine Datei wird nur ersetzt, wenn es in ihrem Bereich neue Änderungen gibt; die
 
 Verglichen wird immer Quelle mit Quelle. Deine eigenen Korrekturen und von Hand eingetragene Texte tauchen deshalb nicht jede Woche wieder auf. Ist eine Quelle nicht erreichbar oder lässt sich eine Datei in `data/js/` nicht lesen (zum Beispiel ein vergessenes `\"`), zeigt der Lauf ein rotes X, GitHub schickt dir eine E-Mail, und im Issue steht, was los ist. Lädst du genau während der Prüfung etwas hoch, holt sie deinen Upload nach und speichert danach; klappt das nicht, gibt es ebenfalls ein rotes X und dieselben Änderungen kommen nächste Woche wieder. Ist eine Karte bei edisonformat.net einmal nicht abrufbar, merkt sich die Prüfung ihren alten Text und vergleicht beim nächsten Mal weiter.
 
-Nicht wöchentlich geprüft werden das Archiv, die Legalen Sets, das erste TCG-Set, der Text vor der Errata und die eigenen Regelthemen „Originaldokumente“, „Time Rule“ und „Kartenkürzel“ sowie die „Separaten Regeln“ bei den Karten (Feld `cp`). Legale Sets, erstes Set und Text vor der Errata frischen bei Bedarf die Werkzeuge in `tools/` auf (siehe **Entwicklung**).
+Nicht wöchentlich geprüft werden das Archiv, die Legalen Sets, das erste TCG-Set, der Text vor der Errata und die eigenen Regelthemen „Originaldokumente“, „Time Rule“ und „Kartenkürzel & Sets“ sowie die „Separaten Regeln“ bei den Karten (Feld `cp`). Legale Sets, erstes Set und Text vor der Errata frischen bei Bedarf die Werkzeuge in `tools/` auf (siehe **Entwicklung**).
 
 Die Prüfung läuft seit dem 22.12.2026. Ihren Stand legt sie im Branch `rulings-stand` ab (oben links bei **main** ▾ zu sehen); er gehört nicht zur Seite, und ein Upload in den Hauptzweig kann ihn nicht löschen. Nach jedem Lauf schreibt sie eine Zeile in `data/update/protokoll.txt`; dadurch bleibt der Zeitplan aktiv (GitHub schaltet ihn sonst nach 60 Tagen ohne Änderung im Repository ab). Von Hand starten: **Actions** → **Rulings prüfen** → **Run workflow**. Den Zeitplan ändert man in `.github/workflows/rulings-pruefung.yml`; eine Kopie davon gibt es nicht mehr.
 
@@ -212,10 +212,10 @@ Diese Einstellungen braucht die Seite; alle sind eingeschaltet (Stand 23.12.2026
 - **Werkzeuge** (Python 3.11 oder neuer, sonst nichts zu installieren), im Hauptordner aufrufen:
   - `python3 -I tools/daten.py`: Datendateien nur prüfen (auch: im Dateikopf nur Kommentare, in den Texten nur einfaches HTML ohne Ereignisse wie `onclick=`, ohne `<script>`/`<img>` und ohne `javascript:`-Links; die erlaubten Tags stehen in `HTML_TAGS`)
   - `python3 -I tools/seite_aktualisieren.py`: dasselbe wie die Action (mit `--pruefen` nur prüfen, ob `VERSION` passt: Exit 2 = passt nicht, Exit 1 = Fehler)
-  - `python3 -I tools/legale_sets.py`: Regelthema „Legale Sets“ neu von edisonformat.com holen (`--datei X.html` nimmt eine gespeicherte Seite)
+  - `python3 -I tools/legale_sets.py`: Abschnitt „Legale Sets“ im Regelthema „Kartenkürzel & Sets“ neu von edisonformat.com holen (`--datei X.html` nimmt eine gespeicherte Seite; den Abschnitt „Kartenkürzel“ übernimmt es unverändert)
   - `python3 -I tools/erstes_set.py`: erstes TCG-Set je Karte neu von YGOPRODeck holen (`--quelle ORDNER` nimmt gespeicherte Daten)
   - `python3 -I tools/text_vor_errata.py`: gedruckten Text vor der Errata neu von YGO_ProxyForge holen (`--datei X.json` nimmt eine gespeicherte Datei)
-  - `python3 -I tools/abkuerzungen.py`: Abkürzungen aus der Liste im Skript in die Kartendaten schreiben und das Regelthema „Kartenkürzel“ (Tabelle DE + EN) neu bauen (neue Abkürzung: dort eintragen und das Skript laufen lassen)
+  - `python3 -I tools/abkuerzungen.py`: Abkürzungen aus der Liste im Skript in die Kartendaten schreiben und den Abschnitt „Kartenkürzel“ im Regelthema „Kartenkürzel & Sets“ (Tabelle DE + EN) neu bauen (neue Abkürzung: dort eintragen und das Skript laufen lassen)
   - `python3 -I tools/kartenwerte.py`: Attribut, Typ, Stufe, ATK/DEF neu von YGOPRODeck holen (`--quelle ORDNER` nimmt eine gespeicherte `cardinfo.json`)
   - `python3 -I tools/zielt.py`: „zielt / zielt nicht“ neu von edisonrulings.org holen (`--quelle DATEI` nimmt eine gespeicherte `cards.json`; meldet Hinweise ohne deutsche Fassung)
   - `python3 -I tools/vorschau_seiten.py`: Vorschauseiten je Karte nach `k/` schreiben (`--pruefen` nur probeweise; macht sonst die Action)
@@ -267,10 +267,10 @@ Fan-Projekt ohne Verbindung zu Konami. Yu-Gi-Oh! ist eine Marke von Konami. Die 
 ### Features
 
 **Search**
-- **Live search** by German or English card name, by former card names, by community **abbreviations** (e.g. MST, LADD, DAD, JD, REDMD, BTH; list in `tools/abkuerzungen.py` and as the rule topic “Card Abbreviations”) and by **passcode** (from the first digit, with or without leading zero). With no results the page suggests similar names for typos (“Did you mean: Judgment Dragon”) and shows tips such as “Also search ruling text”. Clicking a suggestion or a card link shows the card even when a card filter or a deck list would hide it (the filter is reset). The `/` key jumps to the search box, `Esc` clears it.
+- **Live search** by German or English card name, by former card names, by community **abbreviations** (e.g. MST, LADD, DAD, JD, REDMD, BTH; list in `tools/abkuerzungen.py` and in the rule topic “Card Abbreviations & Sets”) and by **passcode** (from the first digit, with or without leading zero). With no results the page suggests similar names for typos (“Did you mean: Judgment Dragon”) and shows tips such as “Also search ruling text”. Clicking a suggestion or a card link shows the card even when a card filter or a deck list would hide it (the filter is reset). The `/` key jumps to the search box, `Esc` clears it.
 - **Filters & View** (button below the search box): only cards with rulings or PSCT (default), also search ruling text (rulings, card texts, errata, Damage Step, archive and the card's FAQs, in German and English), expand all, filter by FAQ topic, filter by **card type** (monsters, spells, traps and their kinds such as Synchro or Quick-Play), **attribute**, **type** and **level** (while the first box is ticked, the numbers in the lists count only cards with rulings), sections stacked or side by side (the page remembers the layout and whether the panel is open).
 - **Check a deck list** (button under “Filters & View”): paste a list (“3 Judgment Dragon”, “Mystical Space Typhoon x2”, passcodes, headings such as “Side Deck”, “Monster Cards”, “Effect Monsters” or “Fusion” are fine), open a `.ydk` file or paste a `ydke://` link. The page checks the Edison banlist, copies (3 at most), deck size (Main 40–60, Extra and Side 15 at most) and whether Fusion and Synchro Monsters are in the Extra Deck, lists lines it did not recognise (with a suggestion for typos) and then shows only the cards from the list with all rulings and FAQs. The list stays saved in the browser; ✕ shows all cards again.
-- **Direct links:** `https://rulings.speedy-tools.info/#Sangan` opens a card, `#faq?i=<FAQ number>` an FAQ and `#rules/<topic>` a rule topic (e.g. `#rules/legal-sets`). The browser's back button works as usual.
+- **Direct links:** `https://rulings.speedy-tools.info/#Sangan` opens a card, `#faq?i=<FAQ number>` an FAQ and `#rules/<topic>` a rule topic (e.g. `#rules/card-abbreviations`). The browser's back button works as usual.
 
 **Cards**
 - **More than 3,600 cards** and 8 group entries (e.g. Spirit Monsters, Trap Monsters)
@@ -290,7 +290,7 @@ Fan-Projekt ohne Verbindung zu Konami. Yu-Gi-Oh! ist eine Marke von Konami. Die 
 - **Copy link** and **Report an error** on every FAQ. FAQs that belong to no Edison card are listed in the card search as “General FAQ (no specific card)”.
 
 **Rules tab**
-- 21 rule topics: pinned at the top below “Overview” the **Original Documents**, then in alphabetical order the Edison rule set (e.g. Priority, Missing the Timing, Battle Phase & Damage Step, Reading Card Text (PSCT), Trigger Effects in Edison Format, Gemini Monsters), **Time Rule** (45 minutes, 0-1-2-3 procedure, tiebreaker Duel, Sudden Death, with sources), **Legal Sets** (code, name, release date), and **Card Abbreviations** (every abbreviation with the English and German card name). The **Original Documents**: rulebook 7.0 (Dec 2008) and 7.1 (Feb 2010), each in English and in an unofficial German translation, errata list, Konami's ruling documents for the sets of that time, Konami's gameplay FAQ and card FAQ and the tournament penalty guidelines valid as of April 1, 2010
+- 20 rule topics: pinned at the top below “Overview” the **Original Documents**, then in alphabetical order the Edison rule set (e.g. Priority, Missing the Timing, Battle Phase & Damage Step, Reading Card Text (PSCT), Trigger Effects in Edison Format, Gemini Monsters), **Time Rule** (45 minutes, 0-1-2-3 procedure, tiebreaker Duel, Sudden Death, with sources) and **Card Abbreviations & Sets** (every abbreviation with the English and German card name, plus the legal sets with code, name and release date). The **Original Documents**: rulebook 7.0 (Dec 2008) and 7.1 (Feb 2010), each in English and in an unofficial German translation, errata list, Konami's ruling documents for the sets of that time, Konami's gameplay FAQ and card FAQ and the tournament penalty guidelines valid as of April 1, 2010
 - **Search box at the top of the rules menu:** finds topics by their German or English title and by their text (e.g. “Damage Step” or “Sangan”). Title matches come first, then topics with the term in the text, with the number of hits. The opened topic highlights the term; `Enter` opens the first match, `Esc` or ✕ clears the box, and the `/` key jumps into it on the rules page.
 - Most topics have a button to the matching FAQs
 
@@ -319,7 +319,7 @@ Fan-Projekt ohne Verbindung zu Konami. Yu-Gi-Oh! ist eine Marke von Konami. Die 
 | [edisonrulings.org](https://edisonrulings.org) | FAQ / card interactions, rule topics and “targets / does not target” per card |
 | [ygoretroformat](https://ygoretroformat.com) | Additional rulings (no source cited; in case of conflict, edisonformat.net applies) |
 | [web.archive.org](https://web.archive.org) | Archive: a few rulings from Konami's old card FAQ (2008/09) and earlier edisonformat.net rulings, gameplay FAQ and tournament penalties from Konami |
-| [edisonformat.com/legal-sets](https://www.edisonformat.com/legal-sets.html) | Legal sets |
+| [edisonformat.com/legal-sets](https://www.edisonformat.com/legal-sets.html) | Legal sets (in the rule topic “Card Abbreviations & Sets”) |
 | [YGOPRODeck](https://ygoprodeck.com/) | First TCG set, attribute, level, type, ATK/DEF per card |
 | [YGO_ProxyForge](https://github.com/GregorioCavulla/YGO_ProxyForge) | Printed text before errata (MIT license) |
 | [Konami Europe, tournament policy 02/2010](data/pdf/KDE_YuGiOh_Policy1-0_EN.pdf) | Basis of “Time Rule”; the English original and the German translation are in `data/pdf/` |
@@ -377,10 +377,10 @@ data/
 tools/                      Data tools (not used by the page)
   daten.py                  Read, check, write the data files
   seite_aktualisieren.py    Set VERSION in sw.js and the date
-  legale_sets.py            Build the “Legal Sets” rule topic
+  legale_sets.py            Build the legal sets (section of “Card Abbreviations & Sets”)
   erstes_set.py             Add the first TCG set per card
   text_vor_errata.py        Add the printed text before errata
-  abkuerzungen.py           Abbreviations (MST, LADD …) and the Card Abbreviations topic
+  abkuerzungen.py           Abbreviations (MST, LADD …) and the “Card Abbreviations & Sets” topic
   kartenwerte.py            Add attribute, type, level, ATK/DEF
   zielt.py                  Add “targets / does not target”
   vorschau_seiten.py        Build preview pages per card (k/), only when publishing
@@ -412,7 +412,7 @@ Every Monday at 00:01 (German time) the GitHub action **Rulings prüfen** (`.git
 - Each entry names the file in `data/js/`, the card (`"name"`) or FAQ (`"i"`), the field and the line. **ENGLISCH** shows OLD (ALT) and NEW (NEU) from the source; **DEUTSCH** shows the current German text, and the new spot holds `»HIER DEUTSCH EINTRAGEN«` for your translation.
 - ALT and NEU are written exactly as in the file (`\"` = quotation mark, `\n` = line break). German „ “ quotes can be typed directly, straight quotes as `\"`. Work from the bottom up so the line numbers stay correct.
 - The check always compares source with source, so your own corrections and hand-entered texts do not come back every week. If a source cannot be reached or a file in `data/js/` cannot be read (e.g. a forgotten `\"`), the run shows a red X, GitHub sends you an e-mail and the issue explains what is wrong. If you upload something while the check is running, it fetches your upload and saves afterwards; if that fails, you also get a red X and the same changes come back next week. If a card on edisonformat.net cannot be fetched once, the check keeps its old text and compares again next time.
-- Not checked weekly: the archive, legal sets, first TCG set, printed text before errata and the own rule topics “Original Documents”, “Time Rule” and “Card Abbreviations” and the “Separate Rules” on cards (field `cp`). Legal sets, first set and printed text before errata can be refreshed with the tools in `tools/` (see **Development**).
+- Not checked weekly: the archive, legal sets, first TCG set, printed text before errata and the own rule topics “Original Documents”, “Time Rule” and “Card Abbreviations & Sets” and the “Separate Rules” on cards (field `cp`). Legal sets, first set and printed text before errata can be refreshed with the tools in `tools/` (see **Development**).
 - Running since 2026-12-22. The saved state lives in its own branch `rulings-stand` (visible top left under **main** ▾). It is not part of the site, and an upload to the main branch cannot delete it; do not delete that branch. Each run adds a line to `data/update/protokoll.txt`, which keeps the schedule active (GitHub otherwise switches it off after 60 days without changes in the repository). Start by hand: **Actions → Rulings prüfen → Run workflow**. The schedule is changed in `.github/workflows/rulings-pruefung.yml`; there is no longer a copy of it.
 
 ### Error and vulnerability reports via GitHub
@@ -452,10 +452,10 @@ The site needs these settings; all of them are switched on (as of 2026-12-23). O
 - **Tools** (Python 3.11+, nothing else to install), run in the main folder as `python3 -I tools/<name>.py`:
   - `tools/daten.py`: check the data files only (also: only comments in the file header, only simple HTML in the texts, without events such as `onclick=`, without `<script>`/`<img>` and without `javascript:` links; allowed tags are listed in `HTML_TAGS`)
   - `tools/seite_aktualisieren.py`: same as the action (`--pruefen` only checks whether `VERSION` matches: exit 2 = no match, exit 1 = error)
-  - `tools/legale_sets.py`: fetch the “Legal Sets” rule topic again from edisonformat.com (`--datei X.html` uses a saved page)
+  - `tools/legale_sets.py`: fetch the “Legal Sets” section of the rule topic “Card Abbreviations & Sets” again from edisonformat.com (`--datei X.html` uses a saved page; the “Card Abbreviations” section is kept as it is)
   - `tools/erstes_set.py`: fetch the first TCG set per card again from YGOPRODeck (`--quelle FOLDER` uses saved data)
   - `tools/text_vor_errata.py`: fetch the printed text before errata again from YGO_ProxyForge (`--datei X.json` uses a saved file)
-  - `tools/abkuerzungen.py`: write the abbreviations listed in the script into the card data and rebuild the rule topic “Card Abbreviations” (table DE + EN) (new abbreviation: add it there and run the script)
+  - `tools/abkuerzungen.py`: write the abbreviations listed in the script into the card data and rebuild the “Card Abbreviations” section of the rule topic “Card Abbreviations & Sets” (table DE + EN) (new abbreviation: add it there and run the script)
   - `tools/kartenwerte.py`: fetch attribute, type, level, ATK/DEF again from YGOPRODeck (`--quelle FOLDER` uses a saved `cardinfo.json`)
   - `tools/zielt.py`: fetch “targets / does not target” again from edisonrulings.org (`--quelle FILE` uses a saved `cards.json`; reports notes without a German version)
   - `tools/vorschau_seiten.py`: write the preview pages per card to `k/` (`--pruefen` trial only; otherwise the action does it)

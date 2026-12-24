@@ -1064,6 +1064,13 @@ test("Kürzel in der FAQ-Suche und im FAQ-Kartenfilter, Regelthema Kartenkürzel
 	await pg.click('#rbody a.rc[data-n="Mystical Space Typhoon"]');
 	await pg.waitForSelector("#list details[open] .meta");
 	assert.match(await pg.textContent("#list details[open] summary"), /Mystical Space Typhoon/);
+	// Abkürzung und erstes TCG-Set in der Infozeile führen zurück zu „Kartenkürzel & Sets“
+	const ks = '#list details[open] .meta a.rl[data-r="card-abbreviations"]';
+	assert.deepEqual(await pg.$$eval(ks, (as) => as.length), 2);
+	await pg.click(ks + ":last-child");
+	await pg.waitForFunction(() => location.hash === "#rules/card-abbreviations" && document.querySelector("#rbody table.kk"));
+	await pg.click('#rbody a.rc[data-n="Mystical Space Typhoon"]');
+	await pg.waitForSelector("#list details[open] .meta");
 	await pg.click('#glang button[data-g="en"]');
 	await pg.goto(BASE + "#rules/card-abbreviations");
 	await pg.waitForFunction(() => document.querySelector("#rbody h2")?.textContent === "Card Abbreviations & Sets");
