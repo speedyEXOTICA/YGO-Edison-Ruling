@@ -549,7 +549,7 @@
 							: ED.g === "de" && el.dataset.de1 !== undefined
 								? el.dataset.de1
 								: ED.g === "both"
-									? el.dataset.deo + ' <span class="bi" lang="en">' + el.dataset.en + "</span>"
+									? el.dataset.deo + ' · <span class="bi" lang="en">' + el.dataset.en + "</span>"
 									: el.dataset.deo;
 					});
 					document.querySelectorAll("[data-en-ph]").forEach((el) => {
