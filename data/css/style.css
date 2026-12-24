@@ -2802,3 +2802,33 @@ details.pe > .src {
 	display: block;
 	margin-left: 0;
 }
+
+@media (max-width: 767px) {
+	/* Aktionsleiste: „Link teilen“ und „Fehler melden“ auf gleicher Höhe */
+	.factions,
+	.faction-row,
+	.fmeta {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 8px;
+	}
+
+	.factions > a,
+	.factions > button,
+	.faction-row > a,
+	.faction-row > button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 32px;
+		margin: 0;
+		white-space: nowrap;
+	}
+
+	.factions .bi,
+	.faction-row .bi {
+		display: inline;
+		margin-left: 0.35em;
+	}
+}
