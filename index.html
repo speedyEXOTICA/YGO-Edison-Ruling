@@ -1360,18 +1360,24 @@
 					if (ul) out.push("<ul>" + ul.join("") + "</ul>");
 					return out.join("");
 				}
+				// Frühere Regelthemen, deren Inhalt jetzt bei einer Karte steht: alte Direktlinks und Kompendium-Links öffnen die Karte
+				const RKARTE = { ryko: "Ryko, Lightsworn Hunter", prohibition: "Prohibition" };
 				const CMAP = {
 					"union-monsters": "union-monster-conditions",
 					"substep-triggers": "battle-phase",
 					"damage-step": "battle-phase",
 					"damage-substeps": "battle-phase",
 					"segoc-and-early-trigger": "simultaneous-effects-go-on-chain",
+					"both-those-them": "conjunctions",
 				};
 				function compLink(slug, en) {
 					let id = slug.toLowerCase();
 					id = CMAP[id] || id;
 					const t = R.topics.find((x) => x.id === id);
-					if (!t) return null;
+					if (!t) {
+						const c = RKARTE[id] && byName.get(tight(RKARTE[id]));
+						return c ? cLink(c, "📖 " + esc(en ? c.en : c.de || c.en)) : null;
+					}
 					return (
 						'<a class="rl" href="#rules/' + id + '" data-r="' + id + '">📖 ' + esc(en ? t.t : t.td || t.t) + "</a>"
 					);
@@ -3566,12 +3572,15 @@
 						history.pushState(null, "", url);
 					} catch (e) {}
 				}
-				// Frühere Regelthemen, deren Inhalt jetzt bei einer Karte steht: alte Direktlinks öffnen die Karte
-				const RKARTE = { ryko: "Ryko, Lightsworn Hunter", prohibition: "Prohibition" };
 				// Frühere Regelthemen, die in einem anderen aufgegangen sind: alte Direktlinks führen dorthin
 				const RALT = {
 					"the-starting-player-draws-a-card": "end-of-turn-discard",
 					"the-7-timing-damage-step": "battle-phase",
+					"ignition-effect-priority": "priority",
+					"both-those-them": "conjunctions",
+					"phase-dependent-mandatory-trigger-effects": "trigger-location-recognition",
+					"0-atk-monsters": "battle-phase",
+					"retaining-information": "changing-control",
 				};
 				function route(st) {
 					openLater = false; // neuer Link: ein noch wartender alter (vor dem Laden der FAQ) gilt nicht mehr

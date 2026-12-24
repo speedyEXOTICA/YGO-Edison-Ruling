@@ -214,12 +214,17 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	await pg.click('#flist a.x[data-n="Sangan"]');
 	await pg.waitForSelector("#list details[open]");
 	assert.equal(await pg.inputValue("#topic"), "damage-step");
-	// Älteres Regelthema: Hinweis-Link und "Quelle" führen zur Quelle auf edisonformat.net, nicht auf das Thema selbst
+	// Priorität: der Hinweis im Abschnitt „Schritt für Schritt“ führt zur Quelle auf edisonformat.net, nicht auf das
+	// Thema selbst; „Quelle“ oben zeigt auf edisonformat.com (Hauptteil)
 	await pg.click('#tabs button[data-v="rules"]');
 	await pg.click('#rnav a[data-r="priority"]');
-	const ziele = await pg.$$eval("#rbody .rmeta a, #rbody em a", (as) => as.map((a) => a.getAttribute("href")));
-	assert.ok(ziele.length >= 2, "Quell-Links fehlen");
+	const ziele = await pg.$$eval("#rbody em a", (as) => as.map((a) => a.getAttribute("href")));
+	assert.ok(ziele.length >= 1, "Quell-Link im Hinweis fehlt");
 	for (const z of ziele) assert.equal(z, "https://edisonformat.net/rules/compendium/Priority");
+	assert.equal(
+		await pg.getAttribute('#rbody .rmeta a[href^="https:"]', "href"),
+		"https://www.edisonformat.com/priority.html",
+	);
 	assert.deepEqual(fehler, []);
 });
 
@@ -279,7 +284,7 @@ test("Quellenverweise [REF], Quell-Links, Anführungszeichen, Leerzeichen, Direk
 	await pg.click('#rnav a[data-r="gemini-monsters"]');
 	assert.match(await pg.textContent("#rbody .rmeta .rt"), /^FAQs on “Gemini” \(\d+\)$/);
 	// Regelthemen aus edisonrulings.org: "Source" führt auf das Rule Compendium, nicht auf eine Rohdatei
-	for (const id of ["atk-def-modifiers", "retaining-information", "summon-negate", "does-this-card-target"]) {
+	for (const id of ["atk-def-modifiers", "changing-control", "summon-negate", "does-this-card-target"]) {
 		await pg.click(`#rnav a[data-r="${id}"]`);
 		assert.equal(await pg.getAttribute("#rbody .rmeta > a", "href"), "https://edisonrulings.org/rules/compendium", id);
 	}
@@ -1076,7 +1081,7 @@ test("Suchfeld im Regelmenü: Titel und Text, Markierung, Enter, Esc, Taste /, H
 	assert.equal((await menue())[0], "summon-negate");
 	await pg.fill("#rq", "Priority");
 	await pg.press("#rq", "Enter");
-	assert.match(await pg.evaluate(() => location.hash), /^#rules\/(ignition-effect-priority|priority)$/);
+	assert.equal(await pg.evaluate(() => location.hash), "#rules/priority");
 	await pg.fill("#rq", "xyzzy");
 	assert.equal(await pg.textContent("#rqn"), "Kein Thema gefunden");
 	await pg.press("#rq", "Escape");
@@ -1192,6 +1197,21 @@ test("Separate Regeln bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 	b = await block();
 	assert.equal(b.titel, "Separate Regeln · Separate Rules");
 	assert.equal(b.li, 12);
+	// Der alte Kompendium-Link bei Neos Alius (edisonformat.net …/prohibition, dort 404) führt jetzt zur Karte
+	await pg.goto(BASE + "#" + encodeURIComponent("Elemental HERO Neos Alius"));
+	await pg.waitForFunction(() =>
+		document.querySelector("#list details[open] summary")?.textContent.includes("Neos Alius"),
+	);
+	await pg.waitForSelector("#list details[open] .sec.net");
+	const alius = await pg.evaluate(() => {
+		const n = document.querySelector("#list details[open] .sec.net");
+		return {
+			karte: [...n.querySelectorAll('a.x[data-n="Prohibition"]')].map((a) => a.textContent),
+			extern: n.querySelectorAll('a[href*="compendium/prohibition"]').length,
+		};
+	});
+	assert.equal(alius.extern, 0);
+	for (const x of ["📖 Prohibition", "📖 Verbot"]) assert.ok(alius.karte.includes(x), x);
 	// Ryko: alter Link, ein Eintrag mit Link auf Stardust Dragon
 	await pg.goto(BASE + "#rules/ryko");
 	await pg.waitForFunction(() => location.hash === "#" + encodeURIComponent("Ryko, Lightsworn Hunter"));
@@ -1219,39 +1239,108 @@ test("Separate Regeln bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 	assert.deepEqual(fehler, []);
 });
 
-test("Priorität und Priorität für Aktivierungseffekte verlinken sich gegenseitig: DE, EN, DE+EN", async (t) => {
+test("Zusammengelegte Regelthemen: alte Links, Abschnitte, FAQ-Knöpfe, Kartenlinks (DE, EN, DE+EN)", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 1280 });
-	const ziele = (sp) =>
-		pg.$$eval("#rbody .rcol[lang=" + sp + "] a.rl", (as) =>
-			as.map((a) => a.getAttribute("href") + "=" + a.textContent),
-		);
+	const thema = () =>
+		pg.evaluate(() => ({
+			hash: location.hash,
+			h2: document.querySelector("#rbody h2").textContent,
+			h3: [...document.querySelectorAll("#rbody .rcol[lang=de] h3")].map((h) => h.textContent),
+			h3en: [...document.querySelectorAll("#rbody .rcol[lang=en] h3")].map((h) => h.textContent),
+			h4: document.querySelectorAll("#rbody .rcol[lang=de] h4").length,
+			chips: [...document.querySelectorAll("#rbody .rmeta .chip.rt")].map((b) => b.dataset.t),
+			rl: [...document.querySelectorAll("#rbody a.rl")].map((a) => a.getAttribute("href")),
+		}));
+	const oeffne = async (alt, neu) => {
+		await pg.goto(BASE + "#rules/" + alt);
+		await pg.waitForFunction((n) => location.hash === "#rules/" + n && document.querySelector("#rbody .rcol"), neu);
+		return thema();
+	};
 	await pg.goto(BASE);
 	await bereit(pg);
 	await pg.click('#glang button[data-g="both"]');
-	await pg.goto(BASE + "#rules/ignition-effect-priority");
-	await pg.waitForSelector("#rbody .rcol[lang=en]");
-	assert.deepEqual(await ziele("de"), ["#rules/priority=Priorität"]);
-	assert.deepEqual(await ziele("en"), ["#rules/priority=Priority"]);
-	// Klick führt zum Thema Priorität, von dort zurück zu Priorität für Aktivierungseffekte
-	await pg.click("#rbody .rcol[lang=de] a.rl");
-	await pg.waitForFunction(() => location.hash === "#rules/priority");
-	assert.match(await pg.textContent("#rbody h2"), /^Priorität$/);
-	assert.ok((await ziele("en")).includes("#rules/ignition-effect-priority=Ignition Effect Priority"));
-	await pg.click('#rbody .rcol[lang=en] a.rl[href="#rules/ignition-effect-priority"]');
-	await pg.waitForFunction(() => location.hash === "#rules/ignition-effect-priority");
-	// Nur Englisch und nur Deutsch: der Link ist auch da
-	for (const [g, wort] of [
-		["en", "Priority"],
-		["de", "Priorität"],
+	// 1 Priorität: Aktivierungseffekte-Artikel vorn, Ablauf Schritt 0–7 hinten, kein Link mehr auf sich selbst
+	let r = await oeffne("ignition-effect-priority", "priority");
+	assert.equal(r.h2, "Priorität");
+	assert.deepEqual(r.h3, [
+		"Was ist Priorität?",
+		"Priorität für Aktivierungseffekte",
+		"Wird jemals angenommen, dass ich die Priorität abgegeben habe?",
+		"Beeinflusst Priorität Triggereffekte?",
+		"Priorität Schritt für Schritt",
+	]);
+	assert.deepEqual(r.h3en, [
+		"What is Priority?",
+		"Ignition Effect Priority",
+		"Is it ever assumed I have passed Priority?",
+		"Does Priority affect Trigger Effects?",
+		"Priority Step by Step",
+	]);
+	assert.equal(r.h4, 8);
+	assert.deepEqual(r.chips, ["priority"]);
+	assert.deepEqual([...new Set(r.rl)], ["#rules/simultaneous-effects-go-on-chain"]);
+	// Zwillingsmonster verweist jetzt auf Priorität
+	r = await oeffne("gemini-monsters", "gemini-monsters");
+	assert.ok(r.rl.includes("#rules/priority") && !r.rl.some((h) => /ignition/.test(h)));
+	// 2 Kartentext lesen (PSCT)
+	r = await oeffne("both-those-them", "conjunctions");
+	assert.equal(r.h2, "Kartentext lesen (PSCT)");
+	assert.deepEqual(r.h3, ["Konjunktionen", "Beide / Diese / Sie"]);
+	assert.deepEqual(r.h3en, ["Conjunctions", "Both / Those / Them"]);
+	assert.equal(r.h4, 4);
+	assert.deepEqual(r.chips, ["conjunctions", "both-those-them"]);
+	// 3 Triggereffekte im Edison-Format
+	r = await oeffne("phase-dependent-mandatory-trigger-effects", "trigger-location-recognition");
+	assert.equal(r.h2, "Triggereffekte im Edison-Format");
+	assert.deepEqual(r.h3, ["Ort und Erkennung von Auslösern", "Phasenabhängige verpflichtende Triggereffekte"]);
+	assert.deepEqual(r.chips, ["trigger-location-recognition", "phase-dependent-mandatory-trigger-effects"]);
+	// 5 Infos & Kontrolle = Kontrollwechsel + Informationen behalten, beide FAQ-Knöpfe
+	r = await oeffne("retaining-information", "changing-control");
+	assert.equal(r.h2, "Infos & Kontrolle");
+	assert.deepEqual(r.h3, ["Kontrollwechsel", "Informationen behalten"]);
+	assert.deepEqual(r.h3en, ["Changing Control", "Retaining Information"]);
+	assert.deepEqual(r.chips, ["changing-control", "retaining-information"]);
+	// 4 Monster mit 0 ATK steht jetzt in Battle Phase & Damage Step
+	r = await oeffne("0-atk-monsters", "battle-phase");
+	assert.equal(r.h3.at(-1), "Monster mit 0 ATK");
+	assert.equal(r.h3en.at(-1), "0 ATK Monsters");
+	// Menü: die alten Themen gibt es nicht mehr, Englisch heißt das PSCT-Thema „Reading Card Text (PSCT)“
+	const weg = [
+		"ignition-effect-priority",
+		"both-those-them",
+		"phase-dependent-mandatory-trigger-effects",
+		"0-atk-monsters",
+		"retaining-information",
+	];
+	assert.equal(await pg.$$eval("#rnav a[data-r]", (as, w) => as.filter((a) => w.includes(a.dataset.r)).length, weg), 0);
+	await pg.click('#glang button[data-g="en"]');
+	await pg.goto(BASE + "#rules/conjunctions");
+	await pg.waitForFunction(() => document.querySelector("#rbody h2")?.textContent === "Reading Card Text (PSCT)");
+	// FAQ-Knöpfe der früheren Themen führen zum neuen Thema
+	const faq = await pg.evaluate(() => {
+		const i = (tg) => window.EDFAQ.items.find((x) => x.t.includes(tg)).i;
+		return {
+			b: i("both-those-them"),
+			p: i("phase-dependent-mandatory-trigger-effects"),
+			r: i("retaining-information"),
+		};
+	});
+	for (const [i, tg, ziel] of [
+		[faq.b, "both-those-them", "conjunctions"],
+		[faq.p, "phase-dependent-mandatory-trigger-effects", "trigger-location-recognition"],
+		[faq.r, "retaining-information", "changing-control"],
 	]) {
-		await pg.click('#glang button[data-g="' + g + '"]');
-		await pg.waitForFunction(
-			(w) =>
-				[...document.querySelectorAll('#rbody .rcols.one a.rl[href="#rules/priority"]')]
-					.map((a) => a.textContent)
-					.join() === w,
-			wort,
-		);
+		await pg.goto(BASE + "#faq?i=" + i);
+		await pg.waitForSelector('#flist .rtg[data-t="' + tg + '"]');
+		assert.equal(await pg.getAttribute('#flist .rtg[data-t="' + tg + '"]', "data-r"), ziel);
 	}
+	// Kompendium-Link „both-those-them“ bei Snowman Eater führt zum neuen Thema
+	await pg.click('#glang button[data-g="both"]');
+	await pg.goto(BASE + "#" + encodeURIComponent("Snowman Eater"));
+	await pg.waitForSelector("#list details[open] .sec.net");
+	assert.deepEqual(
+		await pg.$$eval('#list details[open] .sec.net a.rl[data-r="conjunctions"]', (as) => as.map((a) => a.textContent)),
+		["📖 Kartentext lesen (PSCT)", "📖 Reading Card Text (PSCT)"],
+	);
 	assert.deepEqual(fehler, []);
 });

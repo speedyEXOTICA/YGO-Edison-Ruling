@@ -1259,6 +1259,10 @@ body:not(.faqv) #faqView {
 	font-size: 16px;
 	margin: 16px 0 4px;
 }
+#rbody h4 {
+	font-size: 15px;
+	margin: 12px 0 4px;
+}
 #rbody ul {
 	padding-left: 22px;
 }
