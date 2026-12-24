@@ -1204,6 +1204,13 @@ test("Separate Regeln bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte
 	await pg.click('#tabs button[data-v="rules"]');
 	await pg.waitForSelector("#rnav a[data-r]", { state: "attached" });
 	assert.equal(await pg.$('#rnav a[data-r="ryko"], #rnav a[data-r="prohibition"]'), null);
+	// FAQ-Knopf heißt wie das Regelthema „Den Zeitpunkt verpassen (Timing)“
+	await pg.goto(BASE + "#rules/missing-the-timing");
+	await pg.waitForSelector("#rbody .rmeta .chip.rt");
+	assert.match(
+		await pg.textContent("#rbody .rmeta .chip.rt"),
+		/^FAQs zum Thema „Den Zeitpunkt verpassen \(Timing\)“ \(\d+\)$/,
+	);
 	// Ruling-Text-Suche findet die Ergänzungen (ohne sie fehlt Prohibition bei „Plaguespreader Prohibited“)
 	await pg.click('#tabs button[data-v="cards"]');
 	await pg.click("#optT");
