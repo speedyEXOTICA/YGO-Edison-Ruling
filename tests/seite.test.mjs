@@ -728,7 +728,12 @@ test("Kürzel, Meinten Sie, Kartenwerte, zielt, Tab-Titel, Sprungknöpfe, FAQs i
 	const meta = () => pg.textContent("#list details[open] .meta");
 	assert.match(await meta(), /Effect Monster · LIGHT · Level 8 · Dragon · ATK 3000 \/ DEF 2600/);
 	assert.match(await meta(), /JD/);
-	assert.equal(await pg.textContent("#list details[open] .meta .tgt.n"), "Zielt nicht");
+	// Schilder oben: zielt nicht, Bannliste (Langfassung als Tooltip), Quelle .com; nicht mehr in der Infozeile
+	const sch = "#list details[open] > summary .tags";
+	assert.equal(await pg.textContent(sch + " .tag.tg.t0"), "Zielt nicht");
+	assert.match(await pg.getAttribute(sch + " .tag.b2", "title"), /^Edison-Bannliste: Semi-limitiert \(max\. 2 Exemplare\)$/);
+	assert.equal(await pg.textContent(sch + " .tag.r"), "edisonformat.com");
+	assert.doesNotMatch(await meta(), /Zielt|Bannliste|banlist/i);
 	// FAQs: am Handy je 10 (Zahl wie im Sprungknopf)
 	const qa = () => pg.locator("#list details[open] .sec.faq .qa").count();
 	assert.equal(await qa(), 10);
@@ -757,9 +762,17 @@ test("Kürzel, Meinten Sie, Kartenwerte, zielt, Tab-Titel, Sprungknöpfe, FAQs i
 	await pg.fill("#q", "Mystical Space Typhoon");
 	await pg.waitForFunction(() => /Mystical Space Typhoon/.test(document.querySelector("#list summary")?.textContent));
 	await pg.click("#list details summary");
-	await pg.waitForSelector("#list details[open] .meta .tgt.y");
+	await pg.waitForSelector("#list details[open] > summary .tag.tg.t1");
 	assert.match(await meta(), /Schnellzauberkarte/);
-	assert.match(await pg.textContent("#list details[open] .meta .tgt.y"), /Zielt/);
+	assert.equal(await pg.textContent("#list details[open] > summary .tag.tg.t1"), "🎯 Zielt");
+	// welcher Effekt zielt: steht am Schild nur bei geöffneter Karte
+	await pg.fill("#q", "Black Rose Dragon");
+	await pg.waitForFunction(() => /Black Rose Dragon/.test(document.querySelector("#list summary")?.textContent));
+	const tgd = pg.locator("#list details > summary .tag.tg.t1 .tgd").first();
+	assert.equal(await tgd.isVisible(), false);
+	await pg.click("#list details summary");
+	await tgd.waitFor({ state: "visible" });
+	assert.equal(await pg.textContent("#list details[open] > summary .tag.tg.t1"), "🎯 Zielt: der zweite Effekt");
 	// Karte zu: wieder der Seitentitel
 	await pg.click("#list details[open] summary");
 	await pg.waitForFunction(() => document.title === "Edison-Format – Individual Card Rulings");
