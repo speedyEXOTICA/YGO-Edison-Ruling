@@ -327,6 +327,11 @@ mark {
 	margin: 2px 0 6px;
 	word-break: break-all;
 }
+/* Quellzeile des Rule Compendium: Wörter ganz lassen, nur die Adresse umbrechen */
+.net .src.cps {
+	word-break: normal;
+	overflow-wrap: anywhere;
+}
 .net h2 {
 	font-size: 11px;
 	text-transform: uppercase;

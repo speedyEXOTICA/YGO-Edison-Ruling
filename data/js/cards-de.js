@@ -3,6 +3,7 @@
 	page.ctDe Kartentext (Ersatz), page.dsDe Damage-Step-Teilschritte (gleiche Reihenfolge wie page.ds),
 	page.yDe ygoretroformat-Rulings (gleiche Reihenfolge wie page.y in cards-en.js),
 	page.arDe Archiv-Rulings (gleiche Reihenfolge wie page.ar in cards-en.js),
+	page.cpDe Ergänzungen aus dem Rule Compendium (gleiche Reihenfolge wie page.cp in cards-en.js),
 	page.tgnDe welcher Effekt zielt (zu page.tgn in cards-en.js, tools/zielt.py).
 	Je Karte nur name + page (die Felder, die die Seite anzeigt). */
 window.EDCARDS_DE=[
@@ -26047,6 +26048,14 @@ window.EDCARDS_DE=[
 				"Wird „Donnerdrache“, „Aufrichtig“ oder „Kuriboh“ mit „Verbot“ genannt, kann es mit „Kartenzerstörung“ abgeworfen werden, aber nicht abgeworfen werden, um seinen Effekt zu aktivieren.",
 				"Nennt „Verbot“ „Jinzo“ und wird danach von „Kaiserlicher Befehl“ annulliert, annulliert ein beschworener „Jinzo“ „Kaiserlicher Befehl“, seine Effekte werden aber weiterhin angewendet, da er bereits auf dem Spielfeld liegt, wenn „Verbot“ wieder angewendet wird.",
 				"Wird eine „Spirit Message“-Karte mit „Verbot“ genannt, kann sie trotzdem durch den Effekt von „Schicksalstafel“ aufs Spielfeld gelegt werden."
+			],
+			"cpDe": [
+				"Du kannst die verbotene Karte weiterhin von anderen Orten als der Hand beschwören. Du kannst also „Maschinenwesen Festung“ aus dem Friedhof beschwören, auch wenn sie verboten ist. Du kannst jedoch den Effekt der verbotenen Karte nicht aktivieren, daher kannst du „Seuchenverbreitender Zombie“ nicht aus dem Friedhof beschwören, wenn er verboten ist (außer er lag beim Verbieten auf dem Spielfeld).",
+				"Karten, die auf dem Spielfeld lagen, als „Verbot“ zum ersten Mal abgehandelt wurde, sind davon nicht betroffen. Das gilt auch noch beim ersten Mal, wenn sie in den Friedhof oder in die Verbannung kommen. Beispiel: „Baumfrosch“ wird verboten, und es liegt bereits ein Baumfrosch auf dem Spielfeld. Kommt dieser Baumfrosch auf den Friedhof, bleibt er von „Verbot“ unbetroffen und kann sich in der Standby Phase selbst aus dem Friedhof beschwören. Kommt er jedoch ein zweites Mal auf den Friedhof, kann er sich nicht mehr selbst beschwören, bis „Verbot“ nicht mehr angewendet wird.",
+				"Gegen „Zukunftsfusion“: Du kannst verbotene Monster auf den Friedhof legen, da sie erst zu Fusionsmaterialien werden, wenn „Zukunftsfusion“ das Monster tatsächlich beschwört.",
+				"Gegen „Schwarzflügel - Vayu das Symbol der Ehre“: Ist „Schwarzflügel - Sirocco die Morgenröte“ verboten, kannst du den Effekt von Vayu trotzdem verwenden, um Sirocco und sich selbst zu verbannen und „Schwarzflügel-Waffenmeister“ als Spezialbeschwörung zu beschwören. Ist „Schwarzflügel-Waffenmeister“ verboten, kannst du ihn nicht mit dem Effekt von Vayu als Spezialbeschwörung beschwören.",
+				"Gegen „Törichtes Begräbnis“ / „Begräbnis aus einer anderen Dimension“: Ein Monster vom Deck auf den Friedhof zu legen bzw. ein verbanntes Monster in den Friedhof zurückzugeben gehört nicht zu den verbotenen Handlungen.",
+				"Gegen „Heldenexplosion“: Ist „Elementar-HELD Another Neos“ verboten, kannst du ihn trotzdem mit „Heldenexplosion“ auf die Hand zurückgeben. Ein Monster auf die Hand zurückzugeben ist keine verbotene Handlung."
 			]
 		}
 	},
@@ -28411,6 +28420,9 @@ window.EDCARDS_DE=[
 			],
 			"dsDe": [
 				"Teilschritt 6 (Effekte abhandeln) · verpflichtend · als angegriffenes Monster"
+			],
+			"cpDe": [
+				"Ein Ziel zu wählen ist optional. Wählst du ein Ziel, kann der Effekt durch „Sternenstaubdrache“ annulliert werden."
 			]
 		}
 	},

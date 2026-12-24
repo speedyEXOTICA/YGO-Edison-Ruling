@@ -1028,7 +1028,7 @@ test("Englische Kartenlinks in FAQ und Regeln wie im Deutschen, Regeltext bleibt
 	assert.ok(!en.some((x) => x.startsWith("Sangan=")), "Link auf die Karte selbst");
 	// Regeln: englische Namen in "geraden" Anführungszeichen und ohne werden Kartenlinks (a.rc wie im Deutschen)
 	for (const [id, n] of [
-		["prohibition", "Machina Fortress"],
+		["conjunctions", "Torrential Tribute"],
 		["simultaneous-effects-go-on-chain", "Dupe Frog"],
 		["changing-control", "Brain Control"],
 	]) {
@@ -1140,5 +1140,64 @@ test("Deutsche Kartenlinks in der FAQ: Namen ohne Anführungszeichen, Apostroph 
 		"Sangan fehlt",
 	);
 	assert.ok(!d.some((x) => x.startsWith("Caius the Shadow Monarch=")), "Link auf die Karte selbst");
+	assert.deepEqual(fehler, []);
+});
+
+test("Rule Compendium bei Ryko und Prohibition: DE, EN, DE+EN, Kartenlinks, alte Regel-Links, Ruling-Text-Suche", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	const block = () =>
+		pg.evaluate(() => {
+			const d = document.querySelector("#list details[open]");
+			const h = [...d.querySelectorAll(".sec.net h2")].find((x) => x.textContent === "Rule Compendium");
+			if (!h) return null;
+			const src = h.nextElementSibling;
+			return {
+				src: src.querySelector("a").getAttribute("href"),
+				li: [...src.nextElementSibling.querySelectorAll("li")].length,
+				links: [...src.nextElementSibling.querySelectorAll("a.x")].map((a) => a.dataset.n),
+				text: src.nextElementSibling.textContent,
+			};
+		});
+	// Alter Direktlink auf das frühere Regelthema öffnet die Karte, die Adresse zeigt dann die Karte
+	await pg.goto(BASE);
+	await bereit(pg);
+	await pg.click('#glang button[data-g="de"]');
+	await pg.goto(BASE + "#rules/prohibition");
+	await pg.waitForSelector("#list details[open] .sec.net");
+	assert.equal(await pg.evaluate(() => location.hash), "#Prohibition");
+	let b = await block();
+	assert.equal(b.src, "https://edisonformat.net/rules/compendium/Prohibition");
+	assert.equal(b.li, 6);
+	assert.match(b.text, /zweites Mal auf den Friedhof/);
+	for (const n of ["Treeborn Frog", "Future Fusion", "Blackwing Armed Wing", "Hero Blast", "Elemental HERO Neos Alius"])
+		assert.ok(b.links.includes(n), n);
+	await pg.click('#glang button[data-g="en"]');
+	b = await block();
+	assert.equal(b.li, 6);
+	assert.match(b.text, /sent to the GY a second time/);
+	assert.doesNotMatch(b.text, /Friedhof/);
+	await pg.click('#glang button[data-g="both"]');
+	b = await block();
+	assert.equal(b.li, 12);
+	// Ryko: alter Link, ein Eintrag mit Link auf Stardust Dragon
+	await pg.goto(BASE + "#rules/ryko");
+	await pg.waitForFunction(() => location.hash === "#" + encodeURIComponent("Ryko, Lightsworn Hunter"));
+	await pg.waitForSelector("#list details[open] .sec.net");
+	b = await block();
+	assert.equal(b.src, "https://edisonformat.net/rules/compendium/Ryko");
+	assert.equal(b.li, 2);
+	assert.ok(b.links.includes("Stardust Dragon"));
+	// Die Regelthemen gibt es nicht mehr
+	await pg.click('#tabs button[data-v="rules"]');
+	await pg.waitForSelector("#rnav a[data-r]", { state: "attached" });
+	assert.equal(await pg.$('#rnav a[data-r="ryko"], #rnav a[data-r="prohibition"]'), null);
+	// Ruling-Text-Suche findet die Ergänzungen (ohne sie fehlt Prohibition bei „Plaguespreader Prohibited“)
+	await pg.click('#tabs button[data-v="cards"]');
+	await pg.click("#optT");
+	if (!(await pg.isChecked("#full"))) await pg.check("#full");
+	await pg.fill("#q", "Plaguespreader Prohibited");
+	await pg.waitForFunction(() =>
+		[...document.querySelectorAll("#list details > summary")].some((s) => /Prohibition/.test(s.textContent)),
+	);
 	assert.deepEqual(fehler, []);
 });

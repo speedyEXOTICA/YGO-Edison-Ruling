@@ -11129,14 +11129,6 @@ window.EDRULES={
 			]
 		},
 		{
-			"id": "prohibition",
-			"t": "Prohibition",
-			"h": "<p>Prohibition&#x27;s Edison-Accurate Card Text</p>\n<p>① If this card is activated: Declare 1 card name.</p>\n<p>② Cards/effects with that name (except cards already on the field, even if Set) can&#x27;t be used.</p>\n<p>What does &quot;used&quot; mean!?</p>\n<p>“Used” means that that card can’t:</p>\n<p>- Be Activated from hand.</p>\n<p>- Be Set from hand.</p>\n<p>- Be Summoned from hand nor Extra Deck.</p>\n<p>- Activate/Apply its effects.</p>\n<p>- Be used as Material for a Fusion/Synchro Summon.</p>\n<p>- Change its Battle Position</p>\n<p>- Declare an Attack.</p>\n<p>On Summoning things from Deck/GY/Banished:</p>\n<p>- You can still Summon the prohibited card from locations other than the hand. This means that you can Summon &quot;Machina Fortress&quot; from the GY even if Fortress was Prohibited.</p>\n<p>However, you can&#x27;t activate the prohibited card&#x27;s effect, so you can&#x27;t Summon &quot;Plaguespreader Zombie&quot; from the GY if Plaguespreader is Prohibited (unless it was on the field when prohibited - more on this below).</p>\n<p>Prohibiting cards already on the field:</p>\n<p>- Cards which were on the field when Prohibition first resolved are unaffected by it.</p>\n<p>This extends to the first time they are moved into the GY or banished zone.</p>\n<p>- EG: &quot;Treeborn Frog&quot; is Prohibited, and there is already a Treeborn on the field.</p>\n<p>When that Treeborn is sent to the GY, it remains unaffected by Prohibition, so it can Summon itself from the GY in the Standby Phase.</p>\n<p>However, if it&#x27;s sent to the GY a second time, it can&#x27;t Summon itself again until Prohibition stops applying.</p>\n<p>Misc. Prohibition Rulings:</p>\n<p>Prohibition Vs Future Fusion:</p>\n<p>- You can send Prohibited monsters to the GY, as they only become Fusion Materials once Future Fusion actually Summons the monster.</p>\n<p>Prohibition Vs Vayu</p>\n<p>- If Sirocco is Prohibited, you can still use Vayu&#x27;s effect to banish Sirocco and itself to Special Summon &quot;Blackwing - Armed Wing&quot;.</p>\n<p>- If Armed Wing is Prohibited, you cannot use Vayu&#x27;s effect to Special Summon &quot;Blackwing - Armed Wing&quot;.</p>\n<p>Prohibition Vs Foolish Burial / Burial from a Different Dimension</p>\n<p>- Sending a monster from the Deck to the GY / Returning a banished monster to the GY is not one of the prohibited actions (shown above).</p>\n<p>Prohibition Vs Hero Blast</p>\n<p>- If &quot;Elemental Hero Neos Alius&quot; is Prohibited, you can still return it to the hand with &quot;Hero Blast&quot;. Returning a monster to the hand is not a Prohibited action.</p>",
-			"src": "https://edisonformat.net/rules/compendium/Prohibition",
-			"old": 1,
-			"tags": []
-		},
-		{
 			"id": "gemini-monsters",
 			"t": "Gemini Monsters",
 			"h": "<p><strong>Gemini Monsters</strong></p>\n<p>On being treated as Normal Monsters.</p>\n<ul>\n<li>This card is treated as a Normal Monster while face-up on the field or in the GY.</li>\n<li>This is the effect of an Effect Monster.</li>\n<li>All Gemini Monsters are originally Effect Monsters, and are treated as Effect Monsters in all locations, except while this effect is applying on the field/in the GY.</li>\n<li>It's an unclassified effect, meaning it continuously applies (does not activate), and can be negated.</li>\n</ul>\n<p><strong>Negating Gemini Effects</strong></p>\n<p>While \"Skill Drain\" is applying:</p>\n<ul>\n<li>Their effects are negated (but it does not forget that it has its Gemini Effect, if it gained one).</li>\n<li>They are treated as Effect Monsters (even if they weren't Gemini Summoned).</li>\n<li>You cannot Gemini Summon them.</li>\n</ul>\n<p>Once Skill Drain has left the field / is no longer applying:</p>\n<ul>\n<li>If the Gemini Monster was previously Gemini Summoned, it gains its effects again.</li>\n<li>Their effects are no longer negated.</li>\n<li>You can Gemini Summon them if they weren't yet Gemini Summoned.</li>\n</ul>\n<p><strong>Gemini Summoning</strong></p>\n<p>While this card is a Normal Monster on the field, you can Normal Summon it to have it become an Effect Monster with this effect.</p>\n<ul>\n<li>This is not an effect. It is a condition and cannot be negated.</li>\n<li>It does not use the chain (\"Pulling the Rug\" cannot be activated).</li>\n</ul>\n<p>When you Gemini Summon a Gemini Monster:</p>\n<ul>\n<li>You cannot choose a new Battle Position for it.</li>\n<li>You cannot change its Battle Position after Gemini Summoning it.</li>\n<li>You can change its Battle Position and Gemini Summon it after.</li>\n<li><a href=\"#rules/ignition-effect-priority\" class=\"rl\">Ignition Priority</a> is retained.</li>\n<li>It does not leave the field (equip cards remain equipped).</li>\n<li>It remains targeted by cards like \"Call of the Haunted\".</li>\n<li>If its level/ATK/etc were altered (e.g., \"Rush Recklessly\"), its stats remain altered.</li>\n<li>You don't Tribute monsters for Level 5+ Gemini Monsters.</li>\n<li>Cards like \"Trap Hole\" and \"Solemn Judgment\" can be activated, since it's still a Normal Summon.</li>\n<li>If the Summon is negated, it's not treated as being sent from the field to the GY.</li>\n</ul>",
@@ -11185,15 +11177,6 @@ window.EDRULES={
 			"tags": [
 				"target"
 			]
-		},
-		{
-			"id": "ryko",
-			"t": "Ryko",
-			"h": "<p>Card: \"<a href=\"#\" class=\"rc\" data-n=\"Ryko, Lightsworn Hunter\">Ryko, Lightsworn Hunter</a>\"</p><h3>How does Ryko work?</h3><p><em>FLIP: You can target 1 card on the field; destroy that target (if any), then (regardless), send the top 3 cards of your Deck to the GY.</em></p><ul><li>If you want to destroy a card, you must target that card.</li><li>Targeting is optional. If you target, it can be negated by \"<a href=\"#\" class=\"rc\" data-n=\"Stardust Dragon\">Stardust Dragon</a>\".</li><li>You always mill, even if you do not destroy a card.</li></ul>",
-			"src": "https://edisonformat.net/rules/compendium/Ryko",
-			"old": 0,
-			"tags": [],
-			"net": 1
 		},
 		{
 			"id": "legal-sets",

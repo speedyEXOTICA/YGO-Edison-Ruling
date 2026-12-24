@@ -5,6 +5,7 @@
 	page.y ygoretroformat [EN,""], page.pg/.yu Quellseiten, page.erNote Hinweis zu den Errata,
 	page.ar Archiv-Rulings [EN,""] (alte Konami-Card-FAQ 2008/09 bzw. alte edisonformat.net-Rulings 2023, nur noch auf
 	web.archive.org), page.au Quellseite dazu,
+	page.cp Ergänzungen aus dem Rule Compendium .net [EN,""], die nicht in page.nr stehen (Ryko, Prohibition), page.cpu Quellseite dazu,
 	page.nn Name auf edisonformat.net, page.al fruehere Namen, page.g Sammel-Eintrag (Gruppe),
 	page.fs erstes TCG-Set [Kartennummer, Set, Datum] (YGOPRODeck, tools/erstes_set.py),
 	page.pe gedruckter Text vor der Errata, nur wenn anders als ct (YGO_ProxyForge, tools/text_vor_errata.py),
@@ -62370,7 +62371,34 @@ window.EDCARDS=[
 					""
 				]
 			],
-			"yu": "https://ygoretroformat.com/rulings/prohibition/"
+			"yu": "https://ygoretroformat.com/rulings/prohibition/",
+			"cp": [
+				[
+					"You can still Summon the prohibited card from locations other than the hand. This means that you can Summon \"Machina Fortress\" from the GY even if Fortress was Prohibited. However, you can't activate the prohibited card's effect, so you can't Summon \"Plaguespreader Zombie\" from the GY if Plaguespreader is Prohibited (unless it was on the field when prohibited).",
+					""
+				],
+				[
+					"Cards which were on the field when Prohibition first resolved are unaffected by it. This extends to the first time they are moved into the GY or banished zone. Example: \"Treeborn Frog\" is Prohibited, and there is already a Treeborn on the field. When that Treeborn is sent to the GY, it remains unaffected by Prohibition, so it can Summon itself from the GY in the Standby Phase. However, if it's sent to the GY a second time, it can't Summon itself again until Prohibition stops applying.",
+					""
+				],
+				[
+					"VS. \"Future Fusion\": You can send Prohibited monsters to the GY, as they only become Fusion Materials once Future Fusion actually Summons the monster.",
+					""
+				],
+				[
+					"VS. \"Blackwing - Vayu the Emblem of Honor\": If \"Blackwing - Sirocco the Dawn\" is Prohibited, you can still use Vayu's effect to banish Sirocco and itself to Special Summon \"Blackwing Armed Wing\". If Armed Wing is Prohibited, you cannot use Vayu's effect to Special Summon \"Blackwing Armed Wing\".",
+					""
+				],
+				[
+					"VS. \"Foolish Burial\" / \"Burial from a Different Dimension\": Sending a monster from the Deck to the GY / Returning a banished monster to the GY is not one of the prohibited actions.",
+					""
+				],
+				[
+					"VS. \"Hero Blast\": If \"Elemental HERO Neos Alius\" is Prohibited, you can still return it to the hand with \"Hero Blast\". Returning a monster to the hand is not a Prohibited action.",
+					""
+				]
+			],
+			"cpu": "https://edisonformat.net/rules/compendium/Prohibition"
 		}
 	},
 	{
@@ -67873,7 +67901,14 @@ window.EDCARDS=[
 			"yu": "https://ygoretroformat.com/rulings/ryko-lightsworn-hunter/",
 			"ds": [
 				"Substep 6 (Resolve Effects) · mandatory · as the attacked monster"
-			]
+			],
+			"cp": [
+				[
+					"Targeting is optional. If you target, it can be negated by \"Stardust Dragon\".",
+					""
+				]
+			],
+			"cpu": "https://edisonformat.net/rules/compendium/Ryko"
 		}
 	},
 	{
