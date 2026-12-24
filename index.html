@@ -914,7 +914,7 @@
 					// aber "ms" nicht jede Karte mit "MS" im Kürzel
 					c.abk = (c.ab || []).map(tight);
 				}
-				const hasR = (c) => !!(c.r || c.er || c.nr || c.np || c.fq || c.y || c.ar);
+				const hasR = (c) => !!(c.r || c.er || c.nr || c.np || c.cp || c.fq || c.y || c.ar);
 				C.forEach((c, i) => {
 					keys(c, i);
 					c.hasR = hasR(c);
@@ -1362,7 +1362,9 @@
 				}
 				const CMAP = {
 					"union-monsters": "union-monster-conditions",
-					"substep-triggers": "the-7-timing-damage-step",
+					"substep-triggers": "battle-phase",
+					"damage-step": "battle-phase",
+					"damage-substeps": "battle-phase",
 					"segoc-and-early-trigger": "simultaneous-effects-go-on-chain",
 				};
 				function compLink(slug, en) {
@@ -1450,6 +1452,7 @@
 									"No rulings for this card on edisonformat.net.",
 								) +
 								"</p>") +
+						(c.cp ? cpB(c, sn) : "") +
 						dsB(c) +
 						(c.y ? yrf(c) : "") +
 						(c.ar ? arB(c) : "") +
@@ -1520,6 +1523,41 @@
 						) +
 						mkLeg(mkVis(c.y.map((x) => x[0]).join(" "), c.y.map((x) => x[1] || "").join(" ")), new Set()) +
 						"</div>"
+					);
+				}
+				// Ergänzungen aus dem Rule Compendium von edisonformat.net (page.cp/.cpu), die nicht in den Karten-Rulings stehen
+				// (früher eigene Regelthemen „Ryko“ und „Verbot“)
+				function cpB(c, sn) {
+					const ul = (a) => "<ul>" + a.map((x) => "<li>" + esc(x).replace(/&quot;/g, '"') + "</li>").join("") + "</ul>";
+					const de = c.cp.every((x) => x[1]);
+					return (
+						'<h2 class="cph">' +
+						(ED.g === "en"
+							? "Separate Rules"
+							: "Separate Regeln" + (ED.g === "both" ? ' <span lang="en">· Separate Rules</span>' : "")) +
+						"</h2>" +
+						'<div class="src cps">' +
+						T("Quelle:", "Source:") +
+						' <a href="' +
+						esc(c.cpu) +
+						'" target="_blank" rel="noopener">' +
+						esc(c.cpu) +
+						"</a> · " +
+						T(
+							"Ergänzungen von edisonformat.net (Rule Compendium), die nicht in den Karten-Rulings oben stehen.",
+							"Additions from the edisonformat.net Rule Compendium that are not in the card rulings above.",
+						) +
+						"</div>" +
+						both(
+							bx(ul(c.cp.map((x) => x[0]))),
+							de
+								? bx(ul(c.cp.map((x) => x[1])))
+								: c.cp.some((x) => x[1])
+									? bx(ul(c.cp.map((x) => x[1] || "(Übersetzung folgt) " + x[0])))
+									: "",
+							false,
+						) +
+						mkLeg(mkVis(c.cp.map((x) => x[0]).join(" "), c.cp.map((x) => x[1] || "").join(" ")), sn)
 					);
 				}
 				// Archiv-Rulings (page.ar/.au): alte Konami-Card-FAQ 2008/09 oder alte edisonformat.net-Rulings, nur noch auf web.archive.org
@@ -1931,6 +1969,8 @@
 								(c.y || []).map((x) => x[0] + " " + x[1]).join(" ") +
 								" " +
 								(c.ar || []).map((x) => x[0] + " " + x[1]).join(" ") +
+								" " +
+								(c.cp || []).map((x) => x[0] + " " + x[1]).join(" ") +
 								" " +
 								(c.fq || [])
 									.map((j) => {
@@ -3526,13 +3566,28 @@
 						history.pushState(null, "", url);
 					} catch (e) {}
 				}
+				// Frühere Regelthemen, deren Inhalt jetzt bei einer Karte steht: alte Direktlinks öffnen die Karte
+				const RKARTE = { ryko: "Ryko, Lightsworn Hunter", prohibition: "Prohibition" };
 				// Frühere Regelthemen, die in einem anderen aufgegangen sind: alte Direktlinks führen dorthin
-				const RALT = { "the-starting-player-draws-a-card": "end-of-turn-discard" };
+				const RALT = {
+					"the-starting-player-draws-a-card": "end-of-turn-discard",
+					"the-7-timing-damage-step": "battle-phase",
+				};
 				function route(st) {
 					openLater = false; // neuer Link: ein noch wartender alter (vor dem Laden der FAQ) gilt nicht mehr
 					const hh = location.hash;
 					if (hh.startsWith("#rules")) {
-						const id = RALT[safeDec(hh.slice(7))] || safeDec(hh.slice(7));
+						const alt = safeDec(hh.slice(7)),
+							id = RALT[alt] || alt;
+						if (RKARTE[alt]) {
+							history.replaceState(
+								null,
+								"",
+								location.pathname + location.search + "#" + encodeURIComponent(RKARTE[alt]),
+							);
+							return route();
+						}
+						if (id !== alt) history.replaceState(null, "", "#rules/" + id);
 						// schon angezeigt (die Zurueck-Taste meldet popstate und hashchange): nichts tun
 						if (curV() === "rules" && id === curRule && rShown === id) return;
 						curRule = id;
@@ -3775,7 +3830,7 @@
 							'<p style="margin-top:14px;font-size:13px;color:var(--mut)">' +
 							T("Quelle:", "Source:") +
 							' <a href="https://edisonrulings.org/rules/compendium" target="_blank" rel="noopener">edisonrulings.org – Rule Compendium</a>' +
-							T("; „Ryko“ und „Originaldokumente“: ", "; “Ryko” and “Original Documents”: ") +
+							T("; „Originaldokumente“: ", "; “Original Documents”: ") +
 							'<a href="https://edisonformat.net/rules/rulebook" target="_blank" rel="noopener">edisonformat.net</a>' +
 							T("; „Legale Sets“: ", "; “Legal Sets”: ") +
 							'<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>' +
@@ -4128,6 +4183,8 @@
 									if (e.page.y) e.page.y = e.page.y.map((r, j) => [r[0], d.page.yDe[j] || ""]);
 								} else if (k === "arDe") {
 									if (e.page.ar) e.page.ar = e.page.ar.map((r, j) => [r[0], d.page.arDe[j] || ""]);
+								} else if (k === "cpDe") {
+									if (e.page.cp) e.page.cp = e.page.cp.map((r, j) => [r[0], d.page.cpDe[j] || ""]);
 								} else e.page[k] = d.page[k];
 							}
 					});
