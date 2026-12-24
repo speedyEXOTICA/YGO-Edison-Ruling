@@ -548,7 +548,7 @@
 							? el.dataset.en
 							: ED.g === "de" && el.dataset.de1 !== undefined
 								? el.dataset.de1
-								: ED.g === "both" && el.dataset.noBi === undefined.includes(el.dataset.en.replace(/^\S+\s+/, "").length > 3 ? el.dataset.en.replace(/^[^A-Za-z0-9]+/, "") : el.dataset.en))
+								: ED.g === "both" && el.dataset.noBi === undefined && el.dataset.de1 === undefined && !(el.dataset.deo || "").includes("class=\"bi\"").includes(el.dataset.en.replace(/^\S+\s+/, "").length > 3 ? el.dataset.en.replace(/^[^A-Za-z0-9]+/, "") : el.dataset.en))
 									? el.dataset.deo + ' · <span class="bi" lang="en">' + el.dataset.en + "</span>"
 									: el.dataset.deo;
 					});
