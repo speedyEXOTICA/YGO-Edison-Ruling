@@ -2804,44 +2804,22 @@ details.pe > .src {
 }
 
 @media (max-width: 640px) {
-	/* GitHub-Buttons (.ghB) auf Mobile auf gleicher Höhe und ohne Platzverlust */
-	.ghB {
-		display: flex;
-		align-items: center;
-		flex-wrap: wrap;
-		gap: 8px;
-	}
-
-	.ghB > a {
-		display: inline-flex;
-		align-items: center;
+	/* Mobile: Link teilen und Fehler melden möglichst in einer Zeile halten */
+	.repr {
+		flex-wrap: nowrap;
+		justify-content: space-between;
+		align-items: stretch;
 		gap: 6px;
-		margin: 0;
-		margin-left: 0;
-		min-height: 36px;
-		line-height: 1.2;
 	}
-}
-
-@media (max-width: 640px) {
-	/* Karten-Aktionszeile (.repRow): Link teilen und Fehler melden bündig auf einer Höhe */
 	.repr .shr {
 		margin-right: 0;
+		flex: 0 0 auto;
 	}
-	.repRow,
-	.repr {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		flex-wrap: wrap;
-		gap: 6px;
-	}
-	.repRow .repb,
 	.repr > .repb {
 		margin: 0;
-		min-height: 32px;
-		padding: 5px 9px;
-		font-size: 12px;
+		min-height: 30px;
+		padding: 5px 8px;
+		font-size: 11px;
 		line-height: 1.2;
 		white-space: nowrap;
 	}
