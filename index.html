@@ -3232,9 +3232,20 @@
 					}
 					const want = "#faq" + (pr.toString() ? "?" + pr.toString() : "");
 					if (document.body.classList.contains("faqv") && location.hash !== want) history.replaceState(null, "", want);
-				}
+					}
+					let flang = "";
+					const tcache = new Map();
+					const tightC = (s) => {
+					if (!s) return "";
+						let v = tcache.get(s);
+					if (v === undefined) tcache.set(s, (v = tight(s)));
+						return v;
+					};
 				function fsearch(keep) {
-					if (keep && fready) return;
+					const lang = EN() ? "en" : "de";
+					if (keep && fready && flang === lang) return;
+						flang = lang;
+
 					if (!faqOk) {
 						$("flist").innerHTML = faqSt
 							? '<div class="empty">' +
@@ -3242,101 +3253,117 @@
 									"Die FAQ-Datei (faq-en.js) konnte nicht geladen werden.",
 									"The FAQ file (faq-en.js) could not be loaded.",
 								) +
-								"</div>"
-							: ldBox(B("FAQs werden geladen …", "Loading FAQs …"));
-						$("fmore2").hidden = true;
-						$("fcount").textContent = $("ftotal").textContent = "";
+							"</div>"
+						: ldBox(B("FAQs werden geladen …", "Loading FAQs …"));
+					$("fmore2").hidden = true;
+					$("fcount").textContent = $("ftotal").textContent = "";
 						return;
 					}
 					fready = true;
+
 					const W = [];
 					// ein Kürzel mit Bindestrich ("E-Con" -> "e con") zählt als ein Wort
 					norm($("fqq").value)
 						.split(" ")
 						.filter(Boolean)
 						.forEach((w, i, a) => {
-							if (i && FABK.has(a[i - 1] + w) && W[W.length - 1] === a[i - 1]) W[W.length - 1] += w;
-							else W.push(w);
-						});
-					// Wort = Kürzel einer Karte: passt bei jeder FAQ mit dieser Karte oder als ganzes Wort im Text
-					// (nicht als Wortteil, sonst fände "TT" jedes "Battle"); andere Wörter wie bisher als Wortteil
-					const WA = W.map((w) =>
-						FABK.has(w) ? FABK.get(w).flatMap((c) => [tight(c.en), tight(c.nn || c.en)]) : null,
-					);
-					const passt = (k, cs) =>
-						W.every((w, i) =>
-							WA[i]
-								? WA[i].some((n) => cs.includes(n)) || (!FWAUS.has(w) && (" " + k + " ").includes(" " + w + " "))
-								: k.includes(w),
-						);
-					const out = [];
-					if (fOne && (W.length || fSelT.length || fSelC.length)) fOne = "";
-					F.items.forEach((it, j) => {
-						if (fOne) {
-							if (it.i === fOne) out.push(j);
-							return;
-						}
-						if (W.length) {
-							fk(it);
-							const cs = (it.c || []).map(tight);
-							if (!passt(it.k1, cs) && !passt(it.k2, cs)) return;
-						}
-						if (fSelT.length && !fSelT.every((t) => it.t.includes(t))) return;
-						if (fSelC.length && !fSelC.every((c) => (it.c || []).some((n) => tight(n) === tight(c)))) return;
-						out.push(j);
-					});
-					const ex = (j) => {
-						const cs = (F.items[j].c || []).map(tight);
-						return fSelC.length && cs.length === fSelC.length && fSelC.every((c) => cs.includes(tight(c))) ? 0 : 1;
-					};
-					out.sort((a, b) => (F.items[b].v ? 1 : 0) - (F.items[a].v ? 1 : 0) || ex(a) - ex(b) || a - b);
-					fres = out;
-					// erkannte Kürzel nennen, damit klar ist, wonach gesucht wurde ("MST = Mystical Space Typhoon")
-					const kw = W.filter((w) => FABK.has(w)),
-						kn = (w) =>
-							FABK.get(w)
-								.map((c) => cname(c))
-								.join(" / "),
-						kz = kw.map(
-							(w) =>
-								ksL(esc(FABK.get(w)[0].ab.find((a) => tight(a) === w)), T("Kartenkürzel", "Card Abbreviations")) +
-								" = " +
-								esc(kn(w)),
-						);
-					$("flist").innerHTML = out.length
-						? ""
-						: '<div class="empty">' +
-							(kw.length === 1 && W.length === 1 && !fSelT.length && !fSelC.length
-								? B(
-										"Zu „" + esc(kn(kw[0])) + "“ gibt es keine Interaktion in der FAQ.",
-										"There is no interaction with “" + esc(kn(kw[0])) + "” in the FAQ.",
-									)
-								: B("Keine Interaktion passt zu dieser Suche.", "No interaction matches this search.")) +
-							"</div>";
-					fshown = 0;
-					fpage();
-					const LC = EN() ? "en-US" : "de-DE";
-					$("fcount").innerHTML =
-						fres.length.toLocaleString(LC) +
-						(fres.length === 1 ? B(" Interaktion", " interaction") : B(" Interaktionen", " interactions")) +
-						(kz.length ? " · " + kz.join(", ") : "");
-					$("ftotal").innerHTML = F.items.length.toLocaleString(LC) + B(" gesamt", " total");
-					$("fsel").innerHTML = fSelC
-						.map((c) => '<button type="button" data-c="' + esc(c) + '">' + esc(fname(c)) + " ×</button>")
-						.join("");
-					document
-						.querySelectorAll("#ftags button")
-						.forEach((b) => b.classList.toggle("on", fSelT.includes(b.dataset.t)));
-					fxLbl();
-					fsync();
-				}
-				function fpage() {
-					let h = "";
-					fres.slice(fshown, fshown + FSTEP2).forEach((j) => (h += fitem(j)));
-					fshown = Math.min(fres.length, fshown + FSTEP2);
-					$("flist").insertAdjacentHTML("beforeend", h);
-					$("fmore2").hidden = fshown >= fres.length;
-				}
+					if (i && FABK.has(a[i - 1] + w) && W[W.length - 1] === a[i - 1]) W[W.length - 1] += w;
+					else W.push(w);
+				});
+
+				// Wort = Kürzel einer Karte: passt bei jeder FAQ mit dieser Karte oder als ganzes Wort im Text
+				// (nicht als Wortteil, sonst fände "TT" jedes "Battle"); andere Wörter wie bisher als Wortteil
+				const WA = W.map((w) =>
+				FABK.has(w) ? FABK.get(w).flatMap((c) => [tightC(c.en), tightC(c.nn || c.en)]) : null,
+				);
+				const passt = (k, cs) =>
+					W.every((w, i) =>
+					WA[i]
+					? WA[i].some((n) => cs.includes(n)) || (!FWAUS.has(w) && (" " + k + " ").includes(" " + w + " "))
+					: k.includes(w),
+				);
+
+	const hasFilter = W.length || fSelT.length || fSelC.length;
+	if (fOne && hasFilter) fOne = "";
+
+	const out = [];
+	F.items.forEach((it, j) => {
+		if (fOne) {
+			if (it.i === fOne) out.push(j);
+			return;
+		}
+		if (W.length) {
+			if (!it._fk) {
+				fk(it);
+				it._fk = true;
+			}
+			const cs = (it.c || []).map(tightC);
+			if (!passt(it.k1, cs) && !passt(it.k2, cs)) return;
+		}
+		if (fSelT.length && !fSelT.every((t) => it.t.includes(t))) return;
+		if (fSelC.length && !fSelC.every((c) => (it.c || []).some((n) => tightC(n) === tightC(c)))) return;
+		out.push(j);
+	});
+
+	const selTight = fSelC.map(tightC);
+	const ex = (j) => {
+		if (!fSelC.length) return 1;
+		const cs = (F.items[j].c || []).map(tightC);
+		return cs.length === selTight.length && selTight.every((c) => cs.includes(c)) ? 0 : 1;
+	};
+	out.sort((a, b) => (F.items[b].v ? 1 : 0) - (F.items[a].v ? 1 : 0) || ex(a) - ex(b) || a - b);
+	fres = out;
+
+	// erkannte Kürzel nennen, damit klar ist, wonach gesucht wurde ("MST = Mystical Space Typhoon")
+	const kw = W.filter((w) => FABK.has(w));
+	const kn = (w) =>
+		(FABK.get(w) || [])
+			.map((c) => cname(c))
+			.join(" / ");
+	const kz = kw.map((w) => {
+		const cards = FABK.get(w) || [];
+		const abbr = cards.flatMap((c) => c.ab || []).find((a) => tightC(a) === w) || w;
+		return ksL(esc(abbr), T("Kartenkürzel", "Card Abbreviations")) + " = " + esc(kn(w));
+	});
+
+	$("flist").innerHTML = out.length
+		? ""
+		: '<div class="empty">' +
+			(kw.length === 1 && W.length === 1 && !fSelT.length && !fSelC.length
+				? B(
+						"Zu „" + esc(kn(kw[0])) + "“ gibt es keine Interaktion in der FAQ.",
+						"There is no interaction with “" + esc(kn(kw[0])) + "” in the FAQ.",
+					)
+				: B("Keine Interaktion passt zu dieser Suche.", "No interaction matches this search.")) +
+			"</div>";
+
+	fshown = 0;
+	fpage();
+
+	const LC = lang === "en" ? "en-US" : "de-DE";
+	$("fcount").innerHTML =
+		fres.length.toLocaleString(LC) +
+		(fres.length === 1 ? B(" Interaktion", " interaction") : B(" Interaktionen", " interactions")) +
+		(kz.length ? " · " + kz.join(", ") : "");
+	$("ftotal").innerHTML = F.items.length.toLocaleString(LC) + B(" gesamt", " total");
+	$("fsel").innerHTML = fSelC
+		.map((c) => '<button type="button" data-c="' + esc(c) + '">' + esc(fname(c)) + " ×</button>")
+		.join("");
+	document
+		.querySelectorAll("#ftags button")
+		.forEach((b) => b.classList.toggle("on", fSelT.includes(b.dataset.t)));
+	fxLbl();
+	fsync();
+}
+
+function fpage() {
+	if (!Array.isArray(fres)) return;
+	let h = "";
+	fres.slice(fshown, fshown + FSTEP2).forEach((j) => (h += fitem(j)));
+	fshown = Math.min(fres.length, fshown + FSTEP2);
+	$("flist").insertAdjacentHTML("beforeend", h);
+	$("fmore2").hidden = fshown >= fres.length;
+}
 				function fxLbl() {
 					const b = $("fxT");
 					if (!b) return;
