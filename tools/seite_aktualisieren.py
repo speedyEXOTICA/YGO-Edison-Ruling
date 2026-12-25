@@ -89,7 +89,7 @@ def main():
     if not STAND.search(html):
         print('Hinweis: <meta name="ed-stand" …> fehlt in index.html, Stand nicht gesetzt.')
     heute = datetime.datetime.now(ZoneInfo('Europe/Berlin')).date().isoformat()
-    schreib('index.html', STAND.sub(lambda m: m.group(1) + heute + m.group(10), html, count=1))
+    schreib('index.html', STAND.sub(lambda m: m.group(1) + heute + m.group(3), html, count=1))
     schreib('sw.js', VERS.sub(f'const VERSION = "{neu}";', sw, count=1))
     print(f'Daten in Ordnung. Neue VERSION {neu} (vorher {alt}), Stand {heute}.')
     return 0
