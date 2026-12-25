@@ -86,6 +86,20 @@ test("Kartenliste, Suche und Kartendetails", async (t) => {
 	assert.deepEqual(fehler, []);
 });
 
+test("Kartennamen im Plural in Karten-Rulings verlinken", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	await pg.goto(BASE + "#3-Hump%20Lacooda");
+	await bereit(pg);
+	await pg.waitForSelector("#list details[open] .sec.com");
+	const links = (lang) =>
+		pg.$$eval(`#list details[open] .sec.com [lang="${lang}"] a.x`, (as) =>
+			as.map((a) => a.dataset.n + "=" + a.textContent),
+		);
+	assert.ok((await links("en")).includes("3-Hump Lacooda=3-Hump Lacoodas"));
+	assert.ok((await links("de")).includes("3-Hump Lacooda=3-Höcker-Lacoodas"));
+	assert.deepEqual(fehler, []);
+});
+
 test("FAQ, Regeln und Legale Sets", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 1280 });
 	await pg.goto(BASE + "#faq");
@@ -219,15 +233,18 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	await pg.click("#optT");
 	await pg.selectOption("#topic", "damage-step");
 	await pg.click('#tabs button[data-v="faq"]');
-	await pg.waitForSelector('#flist a.x[data-n="Honest"]');
-	await pg.click('#flist a.x[data-n="Honest"]');
+	// Green Gadget steht in der gefilterten Liste, hat aber selbst keine Damage-Step-FAQ; bis dahin weiterblättern
+	const link = '#flist a.x[data-n="Green Gadget"]';
+	await pg.waitForSelector("#flist a.x");
+	while (!(await pg.$(link)) && (await pg.isVisible("#fmore2"))) await pg.click("#fmore2");
+	await pg.click(link);
 	await pg.waitForSelector("#list details[open]");
-	assert.match(await pg.textContent("#list details[open] summary"), /Honest/);
+	assert.match(await pg.textContent("#list details[open] summary"), /Green Gadget/);
 	assert.equal(await pg.inputValue("#topic"), "");
 	// Passt die Karte zum Thema, bleibt der Filter
 	await pg.selectOption("#topic", "damage-step");
 	await pg.click('#tabs button[data-v="faq"]');
-	await pg.click('#flist a.x[data-n="Sangan"]');
+	await pg.click('#flist a.x[data-n="Honest"]');
 	await pg.waitForSelector("#list details[open]");
 	assert.equal(await pg.inputValue("#topic"), "damage-step");
 	// Priorität: der Hinweis im Abschnitt „Schritt für Schritt“ führt zur Quelle auf edisonformat.net, nicht auf das
@@ -1069,7 +1086,9 @@ test("Kürzel in der FAQ-Suche und im FAQ-Kartenfilter, Regelthema Kartenkürzel
 	assert.deepEqual(await pg.$$eval(ks, (as) => as.map((a) => a.textContent)), ["MST"]);
 	assert.match(await pg.textContent("#list details[open] .meta"), /1\. Set: Magic Ruler \(MRL-047\)/);
 	await pg.click(ks);
-	await pg.waitForFunction(() => location.hash === "#rules/card-abbreviations" && document.querySelector("#rbody table.kk"));
+	await pg.waitForFunction(
+		() => location.hash === "#rules/card-abbreviations" && document.querySelector("#rbody table.kk"),
+	);
 	await pg.click('#rbody a.rc[data-n="Mystical Space Typhoon"]');
 	await pg.waitForSelector("#list details[open] .meta");
 	await pg.click('#glang button[data-g="en"]');
