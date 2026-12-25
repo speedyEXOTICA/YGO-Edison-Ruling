@@ -1524,7 +1524,6 @@ body:not(.faqv) #faqView {
 	}
 	body:not(.ui-de):not(.ui-en) #faqView .hero h2 .fh2en {
 		display: block;
-		font-size: 14px;
 		margin-top: 2px;
 	}
 	#faqView .hero h2 .fh2en .sep {
