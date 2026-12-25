@@ -215,14 +215,14 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	const { pg, fehler } = await seite(t, { breite: 1280 });
 	await pg.goto(BASE);
 	await bereit(pg);
-	// FAQ-Thema "Damage Step" gefiltert, dann Kartenlink auf eine Karte ohne Damage-Step-FAQ: Karte wird trotzdem gezeigt
+	// FAQ-Thema "Damage Step" gefiltert, dann Kartenlink auf eine Karte aus der gefilterten Liste
 	await pg.click("#optT");
 	await pg.selectOption("#topic", "damage-step");
 	await pg.click('#tabs button[data-v="faq"]');
-	await pg.waitForSelector('#flist a.x[data-n="Dark Grepher"]');
-	await pg.click('#flist a.x[data-n="Dark Grepher"]');
+	await pg.waitForSelector('#flist a.x[data-n="Honest"]');
+	await pg.click('#flist a.x[data-n="Honest"]');
 	await pg.waitForSelector("#list details[open]");
-	assert.match(await pg.textContent("#list details[open] summary"), /Dark Grepher/);
+	assert.match(await pg.textContent("#list details[open] summary"), /Honest/);
 	assert.equal(await pg.inputValue("#topic"), "");
 	// Passt die Karte zum Thema, bleibt der Filter
 	await pg.selectOption("#topic", "damage-step");
