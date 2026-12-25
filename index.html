@@ -1132,12 +1132,12 @@
 									lc(n),
 								]);
 						});
-						if (ab) (c.ab || []).forEach((a) => ps.push([rx(esc(a)), c, a.length, null, lc(a)]));
+						if (ab) (c.ab || []).forEach((a) => ps.push([rx(esc(a)) + "s?", c, a.length, null, lc(a)]));
 					});
 					ps.sort((a, b) => b[2] - a[2]);
 					ps.forEach((p) => (p[3] = new RegExp("^(?:" + p[0] + ")$", fl)));
 					// Wortgrenze auch fuer Umlaute (sonst traefe "Umi" in "Fürumi")
-					const W = "\\w\\u00c0-\\u024f-";
+					const W = "\\w\\u00c0-\\u024f";
 					return {
 						ps,
 						lc,
@@ -3154,10 +3154,11 @@
 					const L = $("flang").value;
 					const ti =
 						L === "en"
-							? esc(circ(it.q))
+							? fenLink(esc(circ(it.q)), it, null, "en")
 							: it.qd
-								? esc(circ(it.qd)) + (L === "both" ? '<small lang="en">' + esc(circ(it.q)) + "</small>" : "")
-								: esc(circ(it.q));
+								? fenLink(esc(circ(it.qd)), it, null, "de") +
+									(L === "both" ? '<small lang="en">' + fenLink(esc(circ(it.q)), it, null, "en") + "</small>" : "")
+								: fenLink(esc(circ(it.q)), it, null, "en");
 					const vb = it.v
 						? '<button type="button" class="vb ok" aria-expanded="false" aria-label="' +
 							T("Geprüft – Erklärung", "Verified – explanation") +

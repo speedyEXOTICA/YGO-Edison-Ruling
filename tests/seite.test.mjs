@@ -1280,6 +1280,27 @@ test("Deutsche Kartenlinks in der FAQ: Namen ohne Anführungszeichen, Apostroph 
 	await pg.goto(BASE + "#faq?i=ieb");
 	await pg.waitForSelector(de);
 	assert.ok((await links(de)).includes("Double Tool C&D=Doppelwerkzeug S&B"));
+	// Shorthand card names in German questions/scenarios use the card's alternate name.
+	await pg.goto(BASE + "#faq?i=i1yb");
+	await pg.waitForSelector("#flist .fitem h3 > a.x");
+	assert.deepEqual(await links("#flist .fitem h3 > a.x"), [
+		"Destiny HERO - Diamond Dude=Diamond Dude",
+		"Allure of Darkness=Verlockung der Finsternis",
+	]);
+	assert.deepEqual(await links(de), [
+		"Destiny HERO - Diamond Dude=Diamond Dude",
+		"Allure of Darkness=Allure",
+	]);
+	// Card names in German compounds remain links (for example "Pole-Position-Schleife").
+	await pg.goto(BASE + "#faq?i=i1j");
+	await pg.waitForSelector("#flist .fitem h3 > a.x");
+	assert.ok((await links("#flist .fitem h3 > a.x")).includes("Pole Position=Pole-Position"));
+	await pg.goto(BASE + "#faq?i=i2z");
+	await pg.waitForSelector(de);
+	assert.ok((await links(de)).includes("Future Fusion=Future-Fusion"));
+	await pg.goto(BASE + "#faq?i=if4");
+	await pg.waitForSelector(de);
+	assert.ok((await links(de)).includes("Light and Darkness Dragon=LADDs"));
 	// Kürzel im deutschen Text
 	await pg.goto(BASE + "#faq?i=i4h");
 	await pg.waitForSelector(de);
