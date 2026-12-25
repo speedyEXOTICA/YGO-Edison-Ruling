@@ -1211,6 +1211,14 @@ test("Englische Kartenlinks in FAQ und Regeln wie im Deutschen, Regeltext bleibt
 	await pg.goto(BASE + "#rules/simultaneous-effects-go-on-chain");
 	await pg.waitForSelector("#rbody .rcol");
 	assert.ok((await links("#rbody .rcol a.rc")).filter((x) => x === "Sangan=Sangan").length >= 5);
+	assert.ok((await links("#rbody .rcol a.rc")).includes("Dandylion=Löwenzahn-Löwe"));
+	await pg.goto(BASE + "#rules/battle-phase");
+	await pg.waitForSelector("#rbody .rcol");
+	assert.ok((await links("#rbody .rcol a.rc")).includes("Ancient Gear=Antiker Antrieb"));
+	await pg.goto(BASE + "#rules/does-this-card-target");
+	await pg.waitForSelector("#rbody .rcol");
+	assert.ok((await links("#rbody .rcol a.rc")).includes("D.D. Crow=D.D. Krähe"));
+	assert.ok((await links("#rbody .rcol a.rc")).includes("Dust Tornado=Staubtornado"));
 	assert.deepEqual(fehler, []);
 });
 
