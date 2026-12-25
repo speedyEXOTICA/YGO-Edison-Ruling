@@ -86,6 +86,20 @@ test("Kartenliste, Suche und Kartendetails", async (t) => {
 	assert.deepEqual(fehler, []);
 });
 
+test("Kartennamen im Plural in Karten-Rulings verlinken", async (t) => {
+	const { pg, fehler } = await seite(t, { breite: 1280 });
+	await pg.goto(BASE + "#3-Hump%20Lacooda");
+	await bereit(pg);
+	await pg.waitForSelector("#list details[open] .sec.com");
+	const links = (lang) =>
+		pg.$$eval(`#list details[open] .sec.com [lang="${lang}"] a.x`, (as) =>
+			as.map((a) => a.dataset.n + "=" + a.textContent),
+		);
+	assert.ok((await links("en")).includes("3-Hump Lacooda=3-Hump Lacoodas"));
+	assert.ok((await links("de")).includes("3-Hump Lacooda=3-Höcker-Lacoodas"));
+	assert.deepEqual(fehler, []);
+});
+
 test("FAQ, Regeln und Legale Sets", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 1280 });
 	await pg.goto(BASE + "#faq");
@@ -600,7 +614,7 @@ test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) =
 		k.every((x) => x.neu),
 		"Knöpfe öffnen nicht im neuen Tab mit noopener",
 	);
-	assert.equal(k[1].text, "Sicherheitslücke melden (nicht öffentlich) - Report a Vulnerability (private)");
+	assert.equal(k[1].text, "Sicherheitslücke melden (nicht öffentlich) · Report a Vulnerability (private)");
 	// Auch auf einem schmalen Handy (320 px) ragt nichts über den Rand
 	assert.ok(
 		await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth),

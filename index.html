@@ -63,10 +63,10 @@
 				</h1>
 				<nav class="tabs" id="tabs">
 					<button type="button" data-v="cards" class="on" data-de1="🔎 Suche" data-en="🔎 Search" data-no-bi>
-						🔎 Suche - Search</button
+						🔎 Suche · Search</button
 					><button type="button" data-v="faq" data-de1="💬 FAQ (DE)" data-en="💬 FAQ (EN)">
-						💬 FAQ (DE) - FAQ (EN)</button
-					><button type="button" data-v="rules" data-de1="📖 Regeln" data-en="📖 Rules">📖 Regeln - Rules</button
+						💬 FAQ (DE) · FAQ (EN)</button
+					><button type="button" data-v="rules" data-de1="📖 Regeln" data-en="📖 Rules">📖 Regeln · Rules</button
 					><span class="glang" id="glang" role="group" aria-label="Sprache · Language" title="Sprache · Language"
 						><button type="button" data-g="de">DE</button><button type="button" data-g="en">EN</button
 						><button type="button" data-g="both">DE+EN</button></span
@@ -255,7 +255,7 @@
 					<p class="eyebrow">edisonrulings.org</p>
 					<h2>
 						<span data-en="Card Interactions (FAQ)" data-no-bi>Karten-Interaktionen (FAQ)</span>
-						<span class="g-both fh2en" style="font-weight: 400; color: var(--mut); font-size: inherit"
+						<span class="g-both fh2en" style="font-weight: 400; color: var(--mut)"
 							><span class="sep">· </span>Card Interactions (FAQ)</span
 						>
 					</h2>
@@ -493,7 +493,7 @@
 							data-de1="Sicherheitslücke melden (nicht&nbsp;öffentlich)"
 							data-en="Report a Vulnerability (private)"
 							data-no-bi
-							><span class="ghP">Sicherheitslücke melden (nicht&nbsp;öffentlich)&nbsp;-</span>
+							><span class="ghP">Sicherheitslücke melden (nicht&nbsp;öffentlich)&nbsp;·</span>
 							<span class="ghP">Report a Vulnerability (private)</span></span
 						></a
 					><a
@@ -879,7 +879,7 @@
 					faqSt = 0; // 0 FAQ wird geladen, 1 da, 2 fehlt
 				const FTL = new Map();
 				const FTLE = {
-					segoc: "SEGOC",
+					segoc: "Early Trigger & SEGOC",
 					priority: "Priority",
 					"damage-step": "Damage Step",
 					"missing-timing": "Missing Timing",
@@ -1092,7 +1092,8 @@
 				function linkify(html, cls, self) {
 					// Kartennamen in Anfuehrungszeichen anklickbar machen (auch innere ‚Namen‘), nicht die Karte self
 					const one = (a, n, b) => {
-						const c = byName.get(tight(ue(n)));
+						const k = tight(ue(n)),
+							c = byName.get(k) || (k.endsWith("s") && byName.get(k.slice(0, -1)));
 						return c && c !== self ? a + cLink(c, n, cls) + b : null;
 					};
 					return outsideA(html, (t) =>
@@ -2180,7 +2181,16 @@
 							T("Nicht in der Deckliste: ", "Not in the deck list: ") +
 							aus.map((c) => cname(c)).join(", ") +
 							T(". Suchfeld leeren zeigt wieder die Liste.", ". Clear the search to see the list again.");
-					if (!faqSt) cnt.textContent += T(" FAQs werden geladen …", " Loading FAQs …");
+					// bei DE+EN steht die Bedeutung zusätzlich auf Englisch dahinter; die Zahlen nur einmal
+					if (ED.g === "both" && !aus.length) {
+						cnt.textContent = cnt.textContent.replace(/\.$/, "");
+						const en = document.createElement("span");
+						en.className = "bi";
+						en.lang = "en";
+						en.textContent = tp ? "cards with FAQ shown" : deck ? "cards from the deck list shown" : "cards shown";
+						cnt.append(" · ", en);
+					}
+					if (!faqSt) cnt.append(T(" FAQs werden geladen …", " Loading FAQs …"));
 					if (window.edOptAct) window.edOptAct();
 					if (wantOpen) {
 						wantOpen = false;
@@ -4191,6 +4201,7 @@
 							if (x.label && !FTLE[x.id]) FTLE[x.id] = x.label;
 						});
 						if (FTL.has("missing-timing")) FTL.set("missing-timing", "Timing verpassen");
+						if (FTL.has("segoc")) FTL.set("segoc", "Early Trigger & SEGOC");
 						F.items.forEach((it) => (it.k1 = it.k2 = undefined));
 						fBuild();
 					}
