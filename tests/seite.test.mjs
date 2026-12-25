@@ -1203,6 +1203,14 @@ test("Englische Kartenlinks in FAQ und Regeln wie im Deutschen, Regeltext bleibt
 	await pg.click('#rbody .rmeta .chip.rt[data-t="battle-phase"]');
 	await pg.waitForSelector("#list details");
 	assert.equal(await pg.inputValue("#topic"), "battle-phase");
+	// German rules also link quoted card names to the matching card page.
+	await pg.click('#glang button[data-g="de"]');
+	await pg.goto(BASE + "#rules/missing-the-timing");
+	await pg.waitForSelector("#rbody .rcol");
+	assert.ok((await links("#rbody .rcol a.rc")).includes("Dupe Frog=Täuschungsfrosch"));
+	await pg.goto(BASE + "#rules/simultaneous-effects-go-on-chain");
+	await pg.waitForSelector("#rbody .rcol");
+	assert.ok((await links("#rbody .rcol a.rc")).filter((x) => x === "Sangan=Sangan").length >= 5);
 	assert.deepEqual(fehler, []);
 });
 
@@ -1321,6 +1329,9 @@ test("Deutsche Kartenlinks in der FAQ: Namen ohne Anführungszeichen, Apostroph 
 		"Sangan fehlt",
 	);
 	assert.ok(!d.some((x) => x.startsWith("Caius the Shadow Monarch=")), "Link auf die Karte selbst");
+	await pg.goto(BASE + "#Amplifier");
+	await pg.waitForSelector("#list details[open] .sec.com");
+	assert.ok((await links("#list details[open] .sec.com a.x")).includes("Jinzo=Jinzo"));
 	assert.deepEqual(fehler, []);
 });
 

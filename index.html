@@ -1074,14 +1074,22 @@
 					QRE2 = /(‚)([^‚‘<]{2,80})(‘)/g;
 				// Link auf eine Karte; cls "rc" in den Regeln (eigener Klick-Handler), sonst "x"
 				const cLink = (c, txt, cls) =>
-					'<a class="' + (cls || "x") + '" href="#" data-n="' + esc(c.en) + '">' + txt + "</a>";
+					'<a class="' + (cls || "x") + '" href="#" data-n="' + esc(c.linkTarget || c.en) + '">' + txt + "</a>";
 				function linkify(html, cls, self) {
 					// Kartennamen in Anfuehrungszeichen anklickbar machen (auch innere ‚Namen‘), nicht die Karte self
+					const linked = new Map();
+					const remember = (c, n) => {
+						if (!c || !n) return;
+						if (!linked.has(n)) linked.set(n, new Set());
+						linked.get(n).add(c);
+					};
 					const one = (a, n, b) => {
 						const c = byName.get(tight(ue(n)));
-						return c && c !== self ? a + cLink(c, n, cls) + b : null;
+						if (!c || c === self) return null;
+						remember(c, n);
+						return a + cLink(c, n, cls) + b;
 					};
-					return outsideA(html, (t) =>
+					let h = outsideA(html, (t) =>
 						t.replace(
 							QRE,
 							(m, a, n, b) =>
@@ -1089,6 +1097,22 @@
 								(n.includes("‚") ? a + n.replace(QRE2, (m2, a2, n2, b2) => one(a2, n2, b2) || m2) + b : m),
 						),
 					);
+					for (const m of h.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a\s*>/gi)) {
+						const target = m[1].match(/\bdata-n="([^"]+)"/i);
+						if (!target) continue;
+						const c = byName.get(tight(ue(target[1])));
+						const n = ue(m[2].replace(/<[^>]*>/g, "").replace(/^📖\s*/, ""));
+						if (!c || c === self || ["tribut", "einsatz", "verschwinden", "fallenmonster", "spirit-monster"].includes(tight(n)))
+							continue;
+						remember(c, n);
+					}
+					for (const [n, cards] of linked) {
+						if (cards.size !== 1) continue;
+						const target = [...cards][0];
+						const alias = { en: n, linkTarget: target.en };
+						h = nameLink(h, nameRe([alias], false, "i", false), (c) => c.linkTarget !== (self && self.en), cls);
+					}
+					return h;
 				}
 				// Karten, die linkify in einem Text verlinkt (Namen in Anfuehrungszeichen)
 				function qCards(t) {
@@ -3914,11 +3938,12 @@ function fpage() {
 					const pd = de
 						? tidy(de)
 						: '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>";
-					if (L === "de") return '<div class="rcols one"><div class="rcol">' + circ(pd) + "</div></div>";
+					const deLinks = linkify(circ(pd), "rc");
+					if (L === "de") return '<div class="rcols one"><div class="rcol">' + deLinks + "</div></div>";
 					if (L === "en") return '<div class="rcols one"><div class="rcol">' + circ(en) + "</div></div>";
 					return (
 						'<div class="rcols"><div class="rcol" lang="de"><div class="lh">Deutsch</div>' +
-						circ(pd) +
+						deLinks +
 						'</div><div class="rcol" lang="en"><div class="lh">English</div>' +
 						circ(en) +
 						"</div></div>"
