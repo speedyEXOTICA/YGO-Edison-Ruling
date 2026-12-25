@@ -1092,7 +1092,8 @@
 				function linkify(html, cls, self) {
 					// Kartennamen in Anfuehrungszeichen anklickbar machen (auch innere ‚Namen‘), nicht die Karte self
 					const one = (a, n, b) => {
-						const c = byName.get(tight(ue(n)));
+						const k = tight(ue(n)),
+							c = byName.get(k) || (k.endsWith("s") && byName.get(k.slice(0, -1)));
 						return c && c !== self ? a + cLink(c, n, cls) + b : null;
 					};
 					return outsideA(html, (t) =>
