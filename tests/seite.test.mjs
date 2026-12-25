@@ -614,7 +614,7 @@ test("GitHub-Block unten: zugeklappt, Reihenfolge, Ziele, Sprachen", async (t) =
 		k.every((x) => x.neu),
 		"Knöpfe öffnen nicht im neuen Tab mit noopener",
 	);
-	assert.equal(k[1].text, "Sicherheitslücke melden (nicht öffentlich) - Report a Vulnerability (private)");
+	assert.equal(k[1].text, "Sicherheitslücke melden (nicht öffentlich) · Report a Vulnerability (private)");
 	// Auch auf einem schmalen Handy (320 px) ragt nichts über den Rand
 	assert.ok(
 		await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
