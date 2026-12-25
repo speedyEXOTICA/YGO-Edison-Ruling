@@ -215,19 +215,22 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	const { pg, fehler } = await seite(t, { breite: 1280 });
 	await pg.goto(BASE);
 	await bereit(pg);
-	// FAQ-Thema "Damage Step" gefiltert, dann Kartenlink auf eine Karte aus der gefilterten Liste
+	// FAQ-Thema "Damage Step" gefiltert, dann Kartenlink auf eine Karte ohne Damage-Step-FAQ: Karte wird trotzdem gezeigt
 	await pg.click("#optT");
 	await pg.selectOption("#topic", "damage-step");
 	await pg.click('#tabs button[data-v="faq"]');
-	await pg.waitForSelector('#flist a.x[data-n="Honest"]');
-	await pg.click('#flist a.x[data-n="Honest"]');
+	// Green Gadget steht in der gefilterten Liste, hat aber selbst keine Damage-Step-FAQ; bis dahin weiterblättern
+	const link = '#flist a.x[data-n="Green Gadget"]';
+	await pg.waitForSelector("#flist a.x");
+	while (!(await pg.$(link)) && (await pg.isVisible("#fmore2"))) await pg.click("#fmore2");
+	await pg.click(link);
 	await pg.waitForSelector("#list details[open]");
-	assert.match(await pg.textContent("#list details[open] summary"), /Honest/);
+	assert.match(await pg.textContent("#list details[open] summary"), /Green Gadget/);
 	assert.equal(await pg.inputValue("#topic"), "");
 	// Passt die Karte zum Thema, bleibt der Filter
 	await pg.selectOption("#topic", "damage-step");
 	await pg.click('#tabs button[data-v="faq"]');
-	await pg.click('#flist a.x[data-n="Sangan"]');
+	await pg.click('#flist a.x[data-n="Honest"]');
 	await pg.waitForSelector("#list details[open]");
 	assert.equal(await pg.inputValue("#topic"), "damage-step");
 	// Priorität: der Hinweis im Abschnitt „Schritt für Schritt“ führt zur Quelle auf edisonformat.net, nicht auf das
@@ -1069,7 +1072,9 @@ test("Kürzel in der FAQ-Suche und im FAQ-Kartenfilter, Regelthema Kartenkürzel
 	assert.deepEqual(await pg.$$eval(ks, (as) => as.map((a) => a.textContent)), ["MST"]);
 	assert.match(await pg.textContent("#list details[open] .meta"), /1\. Set: Magic Ruler \(MRL-047\)/);
 	await pg.click(ks);
-	await pg.waitForFunction(() => location.hash === "#rules/card-abbreviations" && document.querySelector("#rbody table.kk"));
+	await pg.waitForFunction(
+		() => location.hash === "#rules/card-abbreviations" && document.querySelector("#rbody table.kk"),
+	);
 	await pg.click('#rbody a.rc[data-n="Mystical Space Typhoon"]');
 	await pg.waitForSelector("#list details[open] .meta");
 	await pg.click('#glang button[data-g="en"]');
