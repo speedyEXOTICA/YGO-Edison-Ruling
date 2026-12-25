@@ -548,6 +548,8 @@
 							? el.dataset.en
 							: ED.g === "de" && el.dataset.de1 !== undefined
 								? el.dataset.de1
+								: ED.g === "both" && el.dataset.bi !== undefined
+									? el.dataset.deo + ' <span class="bi" lang="en">' + el.dataset.en + "</span>"
 								: ED.g === "both" && el.dataset.noBi === undefined && el.dataset.de1 === undefined && !(el.dataset.deo || "").includes('class="bi"') && !(el.dataset.en && (el.dataset.deo || "").includes(el.dataset.en))
 									? el.dataset.deo + ' · <span class="bi" lang="en">' + el.dataset.en + "</span>"
 									: el.dataset.deo;
