@@ -1483,6 +1483,7 @@ window.EDCARDS=[
 		"passcode": "01475311",
 		"page": {
 			"en": "Allure of Darkness",
+			"nn": "Allure",
 			"ab": [
 				"AoD"
 			],
@@ -22087,6 +22088,7 @@ window.EDCARDS=[
 		"passcode": "13093792",
 		"page": {
 			"en": "Destiny HERO - Diamond Dude",
+			"nn": "Diamond Dude",
 			"t": "Effect Monster",
 			"at": "DARK",
 			"ra": "Warrior",

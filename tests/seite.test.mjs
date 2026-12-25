@@ -229,7 +229,7 @@ test("Kartenlink trotz FAQ-Thema-Filter, Quell-Links älterer Regelthemen", asyn
 	const { pg, fehler } = await seite(t, { breite: 1280 });
 	await pg.goto(BASE);
 	await bereit(pg);
-	// FAQ-Thema "Damage Step" gefiltert, dann Kartenlink auf eine Karte ohne Damage-Step-FAQ: Karte wird trotzdem gezeigt
+	// FAQ-Thema "Damage Step" gefiltert, dann Kartenlink auf eine Karte aus der gefilterten Liste
 	await pg.click("#optT");
 	await pg.selectOption("#topic", "damage-step");
 	await pg.click('#tabs button[data-v="faq"]');
@@ -1222,6 +1222,22 @@ test("Englische Kartenlinks in FAQ und Regeln wie im Deutschen, Regeltext bleibt
 	await pg.click('#rbody .rmeta .chip.rt[data-t="battle-phase"]');
 	await pg.waitForSelector("#list details");
 	assert.equal(await pg.inputValue("#topic"), "battle-phase");
+	// German rules also link quoted card names to the matching card page.
+	await pg.click('#glang button[data-g="de"]');
+	await pg.goto(BASE + "#rules/missing-the-timing");
+	await pg.waitForSelector("#rbody .rcol");
+	assert.ok((await links("#rbody .rcol a.rc")).includes("Dupe Frog=Täuschungsfrosch"));
+	await pg.goto(BASE + "#rules/simultaneous-effects-go-on-chain");
+	await pg.waitForSelector("#rbody .rcol");
+	assert.ok((await links("#rbody .rcol a.rc")).filter((x) => x === "Sangan=Sangan").length >= 5);
+	assert.ok((await links("#rbody .rcol a.rc")).includes("Dandylion=Löwenzahn-Löwe"));
+	await pg.goto(BASE + "#rules/battle-phase");
+	await pg.waitForSelector("#rbody .rcol");
+	assert.ok((await links("#rbody .rcol a.rc")).includes("Ancient Gear=Antiker Antrieb"));
+	await pg.goto(BASE + "#rules/does-this-card-target");
+	await pg.waitForSelector("#rbody .rcol");
+	assert.ok((await links("#rbody .rcol a.rc")).includes("D.D. Crow=D.D. Krähe"));
+	assert.ok((await links("#rbody .rcol a.rc")).includes("Dust Tornado=Staubtornado"));
 	assert.deepEqual(fehler, []);
 });
 
@@ -1299,6 +1315,24 @@ test("Deutsche Kartenlinks in der FAQ: Namen ohne Anführungszeichen, Apostroph 
 	await pg.goto(BASE + "#faq?i=ieb");
 	await pg.waitForSelector(de);
 	assert.ok((await links(de)).includes("Double Tool C&D=Doppelwerkzeug S&B"));
+	// Shorthand card names in German questions/scenarios use the card's alternate name.
+	await pg.goto(BASE + "#faq?i=i1yb");
+	await pg.waitForSelector("#flist .fitem h3 > a.x");
+	assert.deepEqual(await links("#flist .fitem h3 > a.x"), [
+		"Destiny HERO - Diamond Dude=Diamond Dude",
+		"Allure of Darkness=Verlockung der Finsternis",
+	]);
+	assert.deepEqual(await links(de), ["Destiny HERO - Diamond Dude=Diamond Dude", "Allure of Darkness=Allure"]);
+	// Card names in German compounds remain links (for example "Pole-Position-Schleife").
+	await pg.goto(BASE + "#faq?i=i1j");
+	await pg.waitForSelector("#flist .fitem h3 > a.x");
+	assert.ok((await links("#flist .fitem h3 > a.x")).includes("Pole Position=Pole-Position"));
+	await pg.goto(BASE + "#faq?i=i2z");
+	await pg.waitForSelector(de);
+	assert.ok((await links(de)).includes("Future Fusion=Future-Fusion"));
+	await pg.goto(BASE + "#faq?i=if4");
+	await pg.waitForSelector(de);
+	assert.ok((await links(de)).includes("Light and Darkness Dragon=LADDs"));
 	// Kürzel im deutschen Text
 	await pg.goto(BASE + "#faq?i=i4h");
 	await pg.waitForSelector(de);
@@ -1319,6 +1353,9 @@ test("Deutsche Kartenlinks in der FAQ: Namen ohne Anführungszeichen, Apostroph 
 		"Sangan fehlt",
 	);
 	assert.ok(!d.some((x) => x.startsWith("Caius the Shadow Monarch=")), "Link auf die Karte selbst");
+	await pg.goto(BASE + "#Amplifier");
+	await pg.waitForSelector("#list details[open] .sec.com");
+	assert.ok((await links("#list details[open] .sec.com a.x")).includes("Jinzo=Jinzo"));
 	assert.deepEqual(fehler, []);
 });
 
