@@ -2215,6 +2215,7 @@
 					if (ch) {
 						e.preventDefault();
 						$("topic").value = ch.dataset.t;
+						syncFaqTopic(true);
 						search();
 						window.scrollTo(0, 0);
 						return;
@@ -2273,12 +2274,20 @@
 						gleich = (c) => tight(c.en) === tn || tight(c.de) === tn || c.abk.includes(tn);
 					if (tp && !C.some((c) => gleich(c) && c.fq && c.fq.some((j) => F.items[j].t.includes(tp))))
 						$("topic").value = "";
+					syncFaqTopic(true);
 					if (kfOn() && !C.some((c) => gleich(c) && kfOk(c))) kfReset();
 				}
 				// Karte aus einem Link (Kartenliste, FAQ, Regeln) in der Kartensuche oeffnen
+				let topicResetOnFaqLink = false;
 				function openCard(n) {
+					const faqLink = curV() === "faq";
 					navPush("#" + encodeURIComponent(n));
 					setView("cards");
+					if (faqLink && !topicResetOnFaqLink && $("topic").value) {
+						$("topic").value = "";
+						syncFaqTopic(true);
+						topicResetOnFaqLink = true;
+					}
 					topicFit(n);
 					q.value = n;
 					search();
@@ -2324,7 +2333,11 @@
 						history.replaceState({ v: "cards", q: q.value }, "", qUrl());
 					} catch (e) {}
 				}
-				["onlyR", "full", "open", "lang", "topic"].forEach((id) => $(id).addEventListener("change", search));
+				["onlyR", "full", "open", "lang"].forEach((id) => $(id).addEventListener("change", search));
+				$("topic").addEventListener("change", () => {
+					syncFaqTopic(true);
+					search();
+				});
 				$("optT").addEventListener("click", ftWarm);
 				$("full").addEventListener("change", () => {
 					if ($("full").checked) ftWarm();
@@ -3055,7 +3068,7 @@
 					fSelT = [],
 					fSelC = [],
 					fOne = "";
-				const FSTEP2 = 3;
+				const FSTEP2 = 250;
 				const fcard = (n) => FBYEN.get(tight(n));
 				// Abkürzungen (MST, CD, Plague …) auch in der FAQ: Kürzel (tight) -> seine Karten
 				const FABK = new Map();
@@ -3234,6 +3247,12 @@
 					}
 					const want = "#faq" + (pr.toString() ? "?" + pr.toString() : "");
 					if (document.body.classList.contains("faqv") && location.hash !== want) history.replaceState(null, "", want);
+					}
+					function syncFaqTopic(clear) {
+						const tp = $("topic").value;
+						if (tp) fSelT = [tp];
+						else if (clear) fSelT = [];
+						fready = false;
 					}
 					let flang = "";
 					const tcache = new Map();
@@ -3697,6 +3716,7 @@ function fpage() {
 					document.body.classList.toggle("rules", v === "rules");
 					document.body.classList.toggle("faqv", v === "faq");
 					if (v === "faq") {
+						syncFaqTopic(false);
 						fsearch(true);
 						fsync();
 					}
