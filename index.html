@@ -1116,12 +1116,14 @@
 						const target = m[1].match(/\bdata-n="([^"]+)"/i);
 						if (!target) continue;
 						const c = byName.get(tight(ue(target[1])));
-						const n = ue(
-							m[2]
-								.replace(/<[^>]*>/g, "")
-								.replace(/</g, "")
-								.replace(/^📖\s*/, ""),
-						);
+						// Tags so lange entfernen, bis sich nichts mehr ändert; ein einzelnes "<" fällt danach auch weg (CodeQL)
+						let txt = m[2],
+							vorher;
+						do {
+							vorher = txt;
+							txt = txt.replace(/<[^>]*>|</g, "");
+						} while (txt !== vorher);
+						const n = ue(txt.replace(/^📖\s*/, ""));
 						if (
 							!c ||
 							c === self ||
