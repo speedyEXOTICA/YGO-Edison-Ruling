@@ -48,7 +48,7 @@
 		<link rel="manifest" href="data/css/manifest.webmanifest" />
 		<meta name="apple-mobile-web-app-title" content="Edison Rulings" />
 		<!-- Stand der Seite (Fusszeile). Setzt die GitHub Action "Seite aktualisieren" bei jeder Aenderung selbst. -->
-		<meta name="ed-stand" content="2026-12-24" />
+		<meta name="ed-stand" content="2026-12-25" />
 		<link rel="stylesheet" href="data/css/style.css" />
 	</head>
 	<body>
@@ -62,7 +62,7 @@
 					>
 				</h1>
 				<nav class="tabs" id="tabs">
-					<button type="button" data-v="cards" class="on" data-de1="🔎 Suche" data-en="🔎 Search">
+					<button type="button" data-v="cards" class="on" data-de1="🔎 Suche" data-en="🔎 Search" data-no-bi>
 						🔎 Suche - Search</button
 					><button type="button" data-v="faq" data-de1="💬 FAQ (DE)" data-en="💬 FAQ (EN)">
 						💬 FAQ (DE) - FAQ (EN)</button
@@ -99,7 +99,7 @@
 					</div>
 					<div class="opts optRow">
 						<button type="button" id="optT" aria-expanded="false">
-							<span data-en="⚙️ Filters &amp; View">⚙️ Filter &amp; Ansicht</span> <span id="optA"></span
+							⚙️ <span data-en="Filters &amp; View">Filter &amp; Ansicht</span> <span id="optA"></span
 							><b>▾</b></button
 						><span id="count" role="status"></span>
 					</div>
@@ -255,8 +255,8 @@
 				<div>
 					<p class="eyebrow">edisonrulings.org</p>
 					<h2>
-						<span data-en="Card Interactions (FAQ)">Karten-Interaktionen (FAQ)</span>
-						<span class="g-both fh2en" style="font-weight: 400; color: var(--mut); font-size: 16px"
+						<span data-en="Card Interactions (FAQ)" data-no-bi>Karten-Interaktionen (FAQ)</span>
+						<span class="g-both fh2en" style="font-weight: 400; color: var(--mut); font-size: inherit"
 							><span class="sep">· </span>Card Interactions (FAQ)</span
 						>
 					</h2>
@@ -490,7 +490,7 @@
 							<path
 								d="m8.533.133 5.25 1.68A1.75 1.75 0 0 1 15 3.48V7c0 1.566-.32 3.182-1.303 4.682-.983 1.498-2.585 2.813-5.032 3.855a1.697 1.697 0 0 1-1.33 0c-2.447-1.042-4.049-2.357-5.032-3.855C1.32 10.182 1 8.566 1 7V3.48a1.75 1.75 0 0 1 1.217-1.667l5.25-1.68a1.748 1.748 0 0 1 1.066 0Zm-.61 1.429.001.001-5.25 1.68a.251.251 0 0 0-.174.237V7c0 1.36.275 2.666 1.057 3.859.784 1.194 2.121 2.342 4.366 3.298a.196.196 0 0 0 .154 0c2.245-.957 3.582-2.103 4.366-3.297C13.225 9.666 13.5 8.358 13.5 7V3.48a.25.25 0 0 0-.174-.238l-5.25-1.68a.25.25 0 0 0-.153 0ZM9.5 6.5c0 .536-.286 1.032-.75 1.3v2.45a.75.75 0 0 1-1.5 0V7.8A1.5 1.5 0 1 1 9.5 6.5Z"
 							/></svg
-						><span data-de1="Sicherheitslücke melden (nicht&nbsp;öffentlich)" data-en="Report a Vulnerability (private)"
+						><span data-de1="Sicherheitslücke melden (nicht&nbsp;öffentlich)" data-en="Report a Vulnerability (private)" data-no-bi
 							><span class="ghP">Sicherheitslücke melden (nicht&nbsp;öffentlich)&nbsp;-</span>
 							<span class="ghP">Report a Vulnerability (private)</span></span
 						></a
@@ -550,11 +550,17 @@
 								? el.dataset.de1
 								: ED.g === "both" && el.dataset.bi !== undefined
 									? el.dataset.deo + ' <span class="bi" lang="en">' + el.dataset.en + "</span>"
+								: ED.g === "both" && el.dataset.noBi === undefined && el.dataset.de1 === undefined && !(el.dataset.deo || "").includes('class="bi"') && !(el.dataset.en && (el.dataset.deo || "").includes(el.dataset.en))
+									? el.dataset.deo + ' · <span class="bi" lang="en">' + el.dataset.en + "</span>"
 									: el.dataset.deo;
 					});
 					document.querySelectorAll("[data-en-ph]").forEach((el) => {
 						if (el.dataset.pho === undefined) el.dataset.pho = el.placeholder;
-						el.placeholder = en ? el.dataset.enPh : el.dataset.pho;
+						el.placeholder = en
+							? el.dataset.enPh
+							: ED.g === "both" && el.dataset.enPh
+								? el.dataset.pho + " / " + el.dataset.enPh
+								: el.dataset.pho;
 					});
 					document.querySelectorAll("[data-en-t]").forEach((el) => {
 						if (el.dataset.to === undefined) el.dataset.to = el.title;
@@ -662,8 +668,9 @@
 					const C = document.createElement("canvas").getContext("2d");
 					const fit = (el) => {
 						const en = ED.g === "en",
-							full = en ? el.dataset.enPh : el.dataset.pho,
-							sh = en ? el.dataset.enPhS : el.dataset.phS;
+							both = ED.g === "both",
+							full = en ? el.dataset.enPh : both && el.dataset.enPh ? el.dataset.pho + " / " + el.dataset.enPh : el.dataset.pho,
+							sh = en ? el.dataset.enPhS : both && el.dataset.enPhS ? el.dataset.phS + " / " + el.dataset.enPhS : el.dataset.phS;
 						if (!full || !sh) return;
 						const s = getComputedStyle(el),
 							room = el.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight);
@@ -1652,8 +1659,8 @@
 						"</p>"
 					);
 				}
-				// FAQs in der Karte: je FSTEP auf einmal (am Handy 10, am PC 40), danach "Weitere FAQs anzeigen"
-				const FSTEP = matchMedia("(max-width:700px)").matches ? 10 : 40,
+				// FAQs in der Karte: je FSTEP auf einmal (am Handy 3, am PC 10), danach "Weitere FAQs anzeigen"
+				const FSTEP = matchMedia("(max-width:700px)").matches ? 10 : 50,
 					FFIRST = FSTEP;
 				// self: die aufgeklappte Karte, sie verlinkt nicht auf sich selbst
 				function fboth(en, de, self) {
@@ -3048,7 +3055,7 @@
 					fSelT = [],
 					fSelC = [],
 					fOne = "";
-				const FSTEP2 = 10;
+				const FSTEP2 = 3;
 				const fcard = (n) => FBYEN.get(tight(n));
 				// Abkürzungen (MST, CD, Plague …) auch in der FAQ: Kürzel (tight) -> seine Karten
 				const FABK = new Map();

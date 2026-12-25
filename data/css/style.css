@@ -2787,3 +2787,39 @@ details.pe > .src {
 		right: 10px;
 	}
 }
+
+/* FAQ-Tag-Chips (#ftags): DE und EN zentriert untereinander */
+#ftags button:has(.bi) {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	gap: 2px;
+	line-height: 1.2;
+}
+#ftags button .bi {
+	display: block;
+	margin-left: 0;
+}
+
+@media (max-width: 640px) {
+	/* Mobile: Link teilen und Fehler melden sauber ohne Overflow ausrichten */
+	.repr {
+		flex-wrap: wrap;
+		justify-content: space-between;
+		align-items: center;
+		gap: 6px;
+	}
+	.repr .shr {
+		margin-right: 0;
+		flex: 0 0 auto;
+	}
+	.repr > .repb {
+		margin: 0;
+		min-height: 30px;
+		padding: 5px 8px;
+		font-size: 11px;
+		line-height: 1.2;
+	}
+}
