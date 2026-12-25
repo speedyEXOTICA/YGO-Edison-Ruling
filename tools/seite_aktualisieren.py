@@ -60,7 +60,7 @@ def version():
             raise daten.DatenFehler(f'sw.js nennt {pfad}, die Datei fehlt aber (sonst funktioniert der Offline-Speicher nicht).')
         inhalt = lies(pfad, True)
         if pfad == 'index.html':
-            inhalt = STAND.sub(r'\g<1>\g<3>', inhalt.decode('utf-8')).encode('utf-8')
+            inhalt = STAND.sub(r'\g<1>\g<10>', inhalt.decode('utf-8')).encode('utf-8')
         h.update(f.encode('utf-8') + b'\0' + inhalt)
     return h.hexdigest()[:12]
 
