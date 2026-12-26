@@ -1,0 +1,4799 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="light dark" />
+		<title>Edison-Format – Individual Card Rulings</title>
+		<meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)" />
+		<script>
+			/* Hell/Dunkel: die gemerkte Wahl (Schalter ◐ im Kopf, localStorage "edTheme") vor dem ersten Zeichnen setzen,
+				sonst blitzt kurz die andere Farbe auf. Ohne Wahl gilt die Einstellung des Geräts. */
+			(function () {
+				let t = "";
+				try {
+					t = localStorage.getItem("edTheme") || "";
+				} catch (e) {}
+				if (t !== "light" && t !== "dark") return;
+				document.documentElement.dataset.theme = t;
+				const c = t === "dark" ? "#141416" : "#f6f5f2";
+				document.querySelectorAll('meta[name="theme-color"]').forEach((m) => (m.content = c));
+			})();
+		</script>
+		<!-- Vorschau beim Teilen (WhatsApp, Discord, Telegram ...). Bild und Adresse muessen vollstaendige https-Adressen sein. -->
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="YGO Edison Rulings" />
+		<meta property="og:title" content="Edison-Format – Individual Card Rulings (DE/EN)" />
+		<meta
+			property="og:description"
+			content="Alle Yu-Gi-Oh! Individual Card Rulings des Edison-Formats auf Deutsch und Englisch, mit Live-Suche nach Kartenname oder Passcode, FAQs und Regeln."
+		/>
+		<meta property="og:url" content="https://rulings.speedy-tools.info/" />
+		<meta property="og:image" content="https://rulings.speedy-tools.info/data/img/preview.png" />
+		<meta property="og:image:type" content="image/png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta
+			property="og:image:alt"
+			content="Edison-Format – Individual Card Rulings, alle Rulings auf Deutsch und Englisch"
+		/>
+		<meta property="og:locale" content="de_DE" />
+		<meta property="og:locale:alternate" content="en_US" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<!-- Symbole (Browser-Tab, Handy-Startbildschirm) und App (manifest.webmanifest + sw.js neben index.html) -->
+		<link rel="icon" href="data/img/favicon-32.png" sizes="32x32" type="image/png" />
+		<link rel="icon" href="data/img/favicon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" href="data/img/apple-touch-icon.png" />
+		<link rel="manifest" href="data/css/manifest.webmanifest" />
+		<meta name="apple-mobile-web-app-title" content="Edison Rulings" />
+		<!-- Stand der Seite (Fusszeile). Setzt die GitHub Action "Seite aktualisieren" bei jeder Aenderung selbst. -->
+		<meta name="ed-stand" content="2026-12-25" />
+		<link rel="stylesheet" href="data/css/style.css" />
+	</head>
+	<body>
+		<header>
+			<div class="wrap">
+				<h1>
+					Edison-Format · Individual Card Rulings
+					<small
+						><span data-en="Sources:">Quellen:</span> edisonformat.com · edisonformat.net · edisonrulings.org ·
+						ygoretroformat.com</small
+					>
+				</h1>
+				<nav class="tabs" id="tabs">
+					<button type="button" data-v="cards" class="on" data-de1="🔎 Suche" data-en="🔎 Search" data-no-bi>
+						🔎 Suche · Search</button
+					><button type="button" data-v="faq" data-de1="💬 FAQ (DE)" data-en="💬 FAQ (EN)">
+						💬 FAQ (DE) · FAQ (EN)</button
+					><button type="button" data-v="rules" data-de1="📖 Regeln" data-en="📖 Rules">📖 Regeln · Rules</button
+					><span class="glang" id="glang" role="group" aria-label="Sprache · Language" title="Sprache · Language"
+						><button type="button" data-g="de">DE</button><button type="button" data-g="en">EN</button
+						><button type="button" data-g="both">DE+EN</button></span
+					><button type="button" id="thm" class="thm" title="Hell / Dunkel" aria-label="Hell / Dunkel">◐</button>
+				</nav>
+				<div id="cardsBar">
+					<div class="qwrap">
+						<input
+							id="q"
+							type="search"
+							aria-label="Suche: Kartenname oder Passcode"
+							data-en-al="Search: card name or passcode"
+							placeholder="Kartenname (DE/EN) oder Passcode …"
+							data-en-ph="Card name (EN/DE) or passcode …"
+							data-ph-s="Name/Passcode …"
+							data-en-ph-s="Name/passcode …"
+							autocomplete="off"
+							autofocus
+						/><button
+							type="button"
+							id="qClear"
+							class="qclr"
+							title="Suche leeren"
+							data-en-t="Clear search"
+							aria-label="Suche leeren"
+							hidden
+						>
+							✕
+						</button>
+					</div>
+					<div class="opts optRow">
+						<button type="button" id="optT" aria-expanded="false">
+							⚙️ <span data-en="Filters &amp; View">Filter &amp; Ansicht</span> <span id="optA"></span><b>▾</b></button
+						><span id="count" role="status"></span>
+					</div>
+					<div class="opts" id="optBox" hidden>
+						<label class="chk"
+							><input type="checkbox" id="onlyR" checked />
+							<span data-en="only cards with rulings or PSCT">nur Karten mit Rulings oder PSCT</span></label
+						>
+						<label class="chk"
+							><input type="checkbox" id="full" />
+							<span data-en="also search ruling text">auch im Ruling-Text suchen</span></label
+						>
+						<label class="chk"
+							><input type="checkbox" id="open" /> <span data-en="expand all">alle aufklappen</span></label
+						>
+						<label
+							><span data-en="FAQ topic:">FAQ-Thema:</span>
+							<select id="topic">
+								<option value="" data-en="all topics">alle Themen</option>
+							</select></label
+						>
+						<span class="kf" id="kf"
+							><label
+								><span data-en="Card type:">Kartenart:</span>
+								<select id="fArt"></select></label
+							><label
+								><span data-en="Attribute:">Attribut:</span>
+								<select id="fAt"></select></label
+							><label
+								><span data-en="Type:">Typ:</span>
+								<select id="fRa"></select></label
+							><label
+								><span data-en="Level:">Stufe:</span>
+								<select id="fLv"></select></label
+						></span>
+						<button type="button" id="deckT" class="deckT" aria-expanded="false">
+							<span data-en="🃏 Check a deck list">🃏 Deckliste prüfen</span>
+						</button>
+						<select id="lang" hidden>
+							<option value="both">Deutsch + Englisch</option>
+							<option value="de">nur Deutsch</option>
+							<option value="en">nur Englisch</option>
+						</select>
+						<span class="layL" role="group" aria-labelledby="layLbl"
+							><span id="layLbl" data-en="Sections:">Abschnitte:</span>
+							<span class="lay" id="lay"
+								><button
+									type="button"
+									data-l="stack"
+									title="Abschnitte untereinander"
+									data-en-t="Sections stacked"
+									data-en="stacked"
+								>
+									untereinander</button
+								><button
+									type="button"
+									data-l="side"
+									title=".com, .net und FAQ nebeneinander"
+									data-en-t=".com, .net and FAQ side by side"
+									data-en="side by side"
+								>
+									nebeneinander
+								</button></span
+							></span
+						>
+					</div>
+				</div>
+			</div>
+		</header>
+		<noscript
+			><div class="nojs">
+				<b>Diese Seite braucht JavaScript.</b> Bitte <code>index.html</code> in einem Browser wie Safari, Chrome oder
+				Firefox öffnen, nicht in einer Dateivorschau (z. B. der Vorschau der iPhone-App „Dateien“).<br /><br /><b
+					>This page needs JavaScript.</b
+				>
+				Please open <code>index.html</code> in a browser such as Safari, Chrome or Firefox, not in a file preview (e.g.
+				the preview of the iPhone “Files” app).
+			</div></noscript
+		>
+		<div
+			id="loadbox"
+			hidden
+			style="
+				max-width: 700px;
+				margin: 30px auto;
+				padding: 16px 20px;
+				border: 1px solid var(--line);
+				border-radius: 10px;
+				background: var(--card);
+			"
+		>
+			<b id="lbH"></b> <span id="lbI"></span><br /><br /><span id="lbS"></span><br /><br /><label
+				><span id="lbL"></span> <input type="file" id="lbFile" accept=".js,.json" multiple
+			/></label>
+			<button type="button" id="lbGo" hidden></button>
+			<button type="button" id="lbRe" hidden></button>
+			<div id="lbMsg" style="color: var(--warn); margin-top: 8px"></div>
+			<p id="lbP" style="font-size: 13px; color: var(--mut); margin: 12px 0 0"></p>
+		</div>
+		<main class="wrap" id="cardsView">
+			<!-- Deckliste prüfen (Knopf "Deckliste prüfen" unter "Filter & Ansicht"); solange eine geprüfte Liste offen ist,
+				zeigt die Kartenliste nur deren Karten -->
+			<section id="deckBox" class="deckBox" hidden aria-labelledby="deckH">
+				<div class="dkHead">
+					<h2 id="deckH" data-en="Check a deck list">Deckliste prüfen</h2>
+					<button
+						type="button"
+						id="deckX"
+						class="dkX"
+						title="Schließen und wieder alle Karten zeigen"
+						data-en-t="Close and show all cards again"
+						aria-label="Schließen"
+						data-en-al="Close"
+					>
+						✕
+					</button>
+				</div>
+				<div id="deckForm">
+					<p
+						class="dkInfo"
+						data-en="One card per line, e.g. “3 Judgment Dragon”, “Mystical Space Typhoon x2” or a passcode. A .ydk file or a ydke:// link works too. The page checks the Edison banlist, copies and deck size, then shows only the cards from your list with their rulings."
+					>
+						Je Zeile eine Karte, z. B. „3 Judgment Dragon“, „Mystical Space Typhoon x2“ oder ein Passcode. Eine
+						.ydk-Datei oder ein ydke://-Link geht auch. Die Seite prüft Edison-Bannliste, Anzahl und Deckgröße und zeigt
+						danach nur die Karten aus deiner Liste mit ihren Rulings.
+					</p>
+					<textarea
+						id="deckIn"
+						rows="7"
+						spellcheck="false"
+						autocomplete="off"
+						aria-label="Deckliste"
+						data-en-al="Deck list"
+						placeholder="3 Judgment Dragon&#10;2 Lightsworn Sabre&#10;Mystical Space Typhoon x2&#10;…"
+						data-en-ph="3 Judgment Dragon&#10;2 Lightsworn Sabre&#10;Mystical Space Typhoon x2&#10;…"
+					></textarea>
+					<div class="dkBtns">
+						<button type="button" id="deckGo" class="dkGo"><span data-en="Check">Prüfen</span></button
+						><label class="dkFile"
+							><span data-en="Open .ydk file">.ydk-Datei öffnen</span>
+							<input type="file" id="deckFile" accept=".ydk,.txt,text/plain"
+						/></label>
+					</div>
+				</div>
+				<div id="deckOut" role="status" tabindex="-1"></div>
+				<button type="button" id="deckEd" class="dkEd" hidden><span data-en="Edit list">Liste ändern</span></button>
+			</section>
+			<div id="list"></div>
+			<button id="more" hidden>Mehr anzeigen</button>
+		</main>
+		<main class="wrap" id="faqView">
+			<div class="hero">
+				<div>
+					<p class="eyebrow">edisonrulings.org</p>
+					<h2>
+						<span data-en="Card Interactions (FAQ)" data-no-bi>Karten-Interaktionen (FAQ)</span>
+						<span class="g-both fh2en" style="font-weight: 400; color: var(--mut)"
+							><span class="sep">· </span>Card Interactions (FAQ)</span
+						>
+					</h2>
+					<p class="subt" data-bi data-en="Search interaction scenarios by card name, ruling text or reference.">
+						Durchsuche Interaktions-Szenarien nach Kartenname, Ruling-Text oder Verweis.
+					</p>
+				</div>
+			</div>
+			<div class="flay">
+				<aside class="fpanel">
+					<div class="frow">
+						<h3 data-bi data-en="Search">Suche</h3>
+						<button type="button" class="clr" id="fclr" data-bi data-en="Reset filters">Filter zurücksetzen</button>
+					</div>
+					<p data-bi data-en="Cards, rulings or references.">Karten, Rulings oder Verweise.</p>
+					<input
+						id="fqq"
+						type="search"
+						aria-label="FAQ durchsuchen"
+						data-en-al="Search the FAQ"
+						placeholder="z. B. „Sangan“ oder „Damage Step“"
+						data-en-ph="e.g. “Sangan” or “Damage Step”"
+						data-ph-s="z. B. „Sangan“"
+						data-en-ph-s="e.g. “Sangan”"
+						autocomplete="off"
+					/>
+					<div class="fmeta" role="status"><span id="fcount"></span><span id="ftotal"></span></div>
+					<button type="button" class="fxt" id="fxT" aria-expanded="false"></button>
+					<div class="fx">
+						<hr />
+						<p data-bi data-en="Must include specific card(s)">Muss bestimmte Karte(n) enthalten</p>
+						<div class="selc" id="fsel"></div>
+						<div class="ac">
+							<input
+								id="fcq"
+								type="search"
+								aria-label="Karte für den Filter suchen"
+								data-en-al="Find a card for the filter"
+								placeholder="z. B. „Sangan“"
+								data-en-ph="e.g. “Sangan”"
+								autocomplete="off"
+							/>
+							<div class="sugg" id="fsug" hidden></div>
+							<span class="vh" id="fsugN" aria-live="polite"></span>
+						</div>
+						<hr />
+						<p data-bi data-en="Filter by rule topic. Multiple selection possible.">
+							Nach Regelthema filtern. Mehrfachauswahl möglich.
+						</p>
+						<div class="tf" id="ftags"></div>
+					</div>
+					<select id="flang" hidden>
+						<option value="both">Deutsch + Englisch</option>
+						<option value="de">nur Deutsch</option>
+						<option value="en">nur Englisch</option>
+					</select>
+				</aside>
+				<div class="fres">
+					<div id="flist"></div>
+					<button id="fmore2" hidden data-bi data-en="Load more">Mehr laden</button>
+				</div>
+			</div>
+		</main>
+		<main id="rulesView">
+			<aside id="rnav">
+				<button type="button" class="rnt" aria-expanded="false"></button>
+				<div class="rns">
+					<div class="rqw">
+						<input
+							id="rq"
+							type="search"
+							aria-label="Regelthemen durchsuchen"
+							data-en-al="Search the rule topics"
+							placeholder="Thema suchen, z. B. „Damage Step“"
+							data-en-ph="Search topics, e.g. “Damage Step”"
+							data-ph-s="Thema suchen …"
+							data-en-ph-s="Search topics …"
+							autocomplete="off"
+							enterkeyhint="go"
+						/><button
+							type="button"
+							id="rqClear"
+							class="qclr"
+							title="Suche leeren"
+							data-en-t="Clear search"
+							aria-label="Suche leeren"
+							data-en-al="Clear search"
+							hidden
+						>
+							✕
+						</button>
+					</div>
+					<div class="rqn" id="rqn" role="status"></div>
+				</div>
+				<div id="rnl"></div>
+			</aside>
+			<article id="rbody"></article>
+		</main>
+		<footer>
+			<div class="ft-de">
+				<p><b>Quellen</b></p>
+				<ul class="ftq">
+					<li>
+						<i class="sw sc"></i><b>Grün:</b> Pre-UTW-Rulings und Errata von
+						<a href="https://www.edisonformat.com/rulings.html" target="_blank" rel="noopener">edisonformat.com</a>
+					</li>
+					<li>
+						<i class="sw sn"></i><b>Gold:</b> PSCT, Revised/Post-UTW-Rulings und Damage-Step-Angaben von
+						<a href="https://edisonformat.net/card" target="_blank" rel="noopener">edisonformat.net</a>
+					</li>
+					<li>
+						<i class="sw sy"></i><b>Lila:</b> weitere Pre-UTW-Rulings von
+						<a href="https://ygoretroformat.com/rulings/" target="_blank" rel="noopener">ygoretroformat.com</a> (ohne
+						Quellenangabe, bei Widerspruch gilt edisonformat.net)
+					</li>
+					<li>
+						<i class="sw sa"></i><b>Grau:</b> Archiv, einzelne offizielle Rulings aus Konamis alter Card-FAQ (2008/09)
+						und frühere Rulings von edisonformat.net, beide nur noch auf
+						<a href="https://web.archive.org/" target="_blank" rel="noopener">web.archive.org</a>
+					</li>
+					<li>
+						<i class="sw sf"></i><b>Blau:</b> <span class="nFaq"></span>FAQs von
+						<a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> („geprüft“ = dort
+						verifiziert)
+					</li>
+				</ul>
+				<p>
+					<b>Außerdem:</b> <a href="#rules/card-abbreviations">legale Sets</a> von
+					<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>,
+					erstes TCG-Set je Karte von <a href="https://ygoprodeck.com/" target="_blank" rel="noopener">YGOPRODeck</a>,
+					gedruckter Text vor der Errata von
+					<a href="https://github.com/GregorioCavulla/YGO_ProxyForge" target="_blank" rel="noopener">YGO_ProxyForge</a>
+				</p>
+				<p>
+					<b>Bannliste (März 2010, edisonformat.net):</b> <span class="tag b0">Verboten</span>
+					<span class="tag b1">Limitiert</span> <span class="tag b2">Semi-limitiert</span>
+					<span class="tag b3">Nicht erlaubt</span> (= im Format nicht zugelassen)
+				</p>
+				<p>
+					<b>Kürzel:</b> <b>Ⓒ</b> Bedingung · <b>Ⓢ</b> Beschwörung (keine Kette) · <b>Ⓤ</b> nicht klassifizierter Effekt
+					· <b>Ⓜ</b> Erhaltungskosten · <b>Ⓛ</b> fortdauernder Effekt · <b>①②③</b> nummerierte Effekte
+				</p>
+				<p>
+					<b>Übersetzung:</b> Rulings, PSCT und FAQs sind im Original englisch, die deutsche Fassung ist von Übersetzern
+					&amp; KI übersetzt. Deutsche Kartennamen und Kartentexte stammen aus der deutschen Kartenliste.
+				</p>
+				<p><b>Stand:</b> <span class="stand"></span></p>
+			</div>
+			<div class="ft-en">
+				<p><b>Sources</b></p>
+				<ul class="ftq">
+					<li>
+						<i class="sw sc"></i><b>Green:</b> Pre-UTW rulings and errata from
+						<a href="https://www.edisonformat.com/rulings.html" target="_blank" rel="noopener">edisonformat.com</a>
+					</li>
+					<li>
+						<i class="sw sn"></i><b>Gold:</b> PSCT, Revised/Post-UTW rulings and Damage Step data from
+						<a href="https://edisonformat.net/card" target="_blank" rel="noopener">edisonformat.net</a>
+					</li>
+					<li>
+						<i class="sw sy"></i><b>Purple:</b> further Pre-UTW rulings from
+						<a href="https://ygoretroformat.com/rulings/" target="_blank" rel="noopener">ygoretroformat.com</a> (no
+						source cited; in case of conflict, edisonformat.net applies)
+					</li>
+					<li>
+						<i class="sw sa"></i><b>Grey:</b> archive, a few official rulings from Konami's old card FAQ (2008/09) and
+						earlier rulings from edisonformat.net, both only available on
+						<a href="https://web.archive.org/" target="_blank" rel="noopener">web.archive.org</a>
+					</li>
+					<li>
+						<i class="sw sf"></i><b>Blue:</b> <span class="nFaq"></span>FAQs from
+						<a href="https://edisonrulings.org/" target="_blank" rel="noopener">edisonrulings.org</a> (“verified” =
+						verified there)
+					</li>
+				</ul>
+				<p>
+					<b>Also:</b> <a href="#rules/card-abbreviations">legal sets</a> from
+					<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>,
+					first TCG set per card from <a href="https://ygoprodeck.com/" target="_blank" rel="noopener">YGOPRODeck</a>,
+					printed text before errata from
+					<a href="https://github.com/GregorioCavulla/YGO_ProxyForge" target="_blank" rel="noopener">YGO_ProxyForge</a>
+				</p>
+				<p>
+					<b>Banlist (March 2010, edisonformat.net):</b> <span class="tag b0">Forbidden</span>
+					<span class="tag b1">Limited</span> <span class="tag b2">Semi-Limited</span>
+					<span class="tag b3">Not allowed</span> (= not legal in the format)
+				</p>
+				<p>
+					<b>Markers:</b> <b>Ⓒ</b> Condition · <b>Ⓢ</b> Summon (no Chain) · <b>Ⓤ</b> Unclassified Effect ·
+					<b>Ⓜ</b> Maintenance Cost · <b>Ⓛ</b> Lingering Effect · <b>①②③</b> numbered effects
+				</p>
+				<p>
+					<b>Translation:</b> Rulings, PSCT and FAQs are originally in English; the German version is translated by
+					translators &amp; AI. German card names and card texts come from the German card list.
+				</p>
+				<p><b>As of:</b> <span class="stand"></span></p>
+			</div>
+			<!-- Block "Mitmachen auf GitHub": beim Oeffnen der Seite zugeklappt, Klick auf die Ueberschrift klappt ihn auf -->
+			<details class="gh" id="ghBar">
+				<summary class="ghT" title="Aufklappen und zuklappen" data-en-t="Expand and collapse">
+					<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+						<path
+							d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"
+						/></svg
+					><span data-de1="Mitmachen auf GitHub" data-en="Contribute on GitHub"
+						>Mitmachen auf GitHub · Contribute on GitHub</span
+					>
+				</summary>
+				<div class="ghB">
+					<a
+						class="pri"
+						id="ghNew"
+						href="https://github.com/speedyexotica/YGO-Edison-Ruling/issues/new?template=fehler-melden.yml"
+						target="_blank"
+						rel="noopener"
+						title="Neue Fehlermeldung auf GitHub schreiben"
+						data-en-t="Write a new error report on GitHub"
+						><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+							<path
+								d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"
+							/></svg
+						><span data-de1="Fehler melden" data-en="Report an error">Fehler melden - Report an error</span></a
+					><a
+						id="ghSec"
+						href="https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new"
+						target="_blank"
+						rel="noopener"
+						title="Sicherheitslücke vertraulich auf GitHub melden: nur du und der Betreiber sehen die Meldung (siehe .github/SECURITY.md)"
+						data-en-t="Report a security vulnerability privately on GitHub: only you and the maintainer can see the report (see .github/SECURITY.md)"
+						><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+							<path
+								d="m8.533.133 5.25 1.68A1.75 1.75 0 0 1 15 3.48V7c0 1.566-.32 3.182-1.303 4.682-.983 1.498-2.585 2.813-5.032 3.855a1.697 1.697 0 0 1-1.33 0c-2.447-1.042-4.049-2.357-5.032-3.855C1.32 10.182 1 8.566 1 7V3.48a1.75 1.75 0 0 1 1.217-1.667l5.25-1.68a1.748 1.748 0 0 1 1.066 0Zm-.61 1.429.001.001-5.25 1.68a.251.251 0 0 0-.174.237V7c0 1.36.275 2.666 1.057 3.859.784 1.194 2.121 2.342 4.366 3.298a.196.196 0 0 0 .154 0c2.245-.957 3.582-2.103 4.366-3.297C13.225 9.666 13.5 8.358 13.5 7V3.48a.25.25 0 0 0-.174-.238l-5.25-1.68a.25.25 0 0 0-.153 0ZM9.5 6.5c0 .536-.286 1.032-.75 1.3v2.45a.75.75 0 0 1-1.5 0V7.8A1.5 1.5 0 1 1 9.5 6.5Z"
+							/></svg
+						><span
+							data-de1="Sicherheitslücke melden (nicht&nbsp;öffentlich)"
+							data-en="Report a Vulnerability (private)"
+							data-no-bi
+							><span class="ghP">Sicherheitslücke melden (nicht&nbsp;öffentlich)&nbsp;·</span>
+							<span class="ghP">Report a Vulnerability (private)</span></span
+						></a
+					><a
+						id="ghDisc"
+						href="https://github.com/speedyexotica/YGO-Edison-Ruling/discussions"
+						target="_blank"
+						rel="noopener"
+						title="Fragen stellen und Ideen besprechen auf GitHub"
+						data-en-t="Ask questions and discuss ideas on GitHub"
+						><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+							<path
+								d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1ZM1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25Zm13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"
+							/></svg
+						><span data-de1="Diskussionen" data-en="Discussions">Diskussionen - Discussions</span></a
+					><a
+						id="ghPR"
+						href="https://github.com/speedyexotica/YGO-Edison-Ruling/pulls"
+						target="_blank"
+						rel="noopener"
+						title="Eingereichte Änderungen am Code und an den Daten auf GitHub ansehen"
+						data-en-t="See submitted changes to the code and data on GitHub"
+						><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+							<path
+								d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"
+							/></svg
+						><span data-de1="Änderungsvorschläge" data-en="Pull Requests">Änderungsvorschläge - Pull Requests</span></a
+					><small
+						><span
+							data-de1="Zum Melden und Mitreden braucht man ein kostenloses GitHub-Konto."
+							data-en="Reporting and discussing need a free GitHub account."
+							>Zum Melden und Mitreden braucht man ein kostenloses GitHub-Konto. · Reporting and discussing need a free
+							GitHub account.</span
+						></small
+					>
+				</div>
+			</details>
+		</footer>
+		<script>
+			(function () {
+				let g = "both";
+				try {
+					g = localStorage.getItem("edGL") || "both";
+				} catch (e) {}
+				if (!["de", "en", "both"].includes(g)) g = "both";
+				const ED = (window.ED_UI = { g: g, T: (de, en) => (ED.g === "en" ? en : de), set: null });
+				function apply() {
+					const en = ED.g === "en";
+					document.documentElement.lang = en ? "en" : "de";
+					document.body.classList.toggle("ui-en", en);
+					document.body.classList.toggle("ui-de", ED.g === "de");
+					document.querySelectorAll("[data-en]").forEach((el) => {
+						if (el.dataset.deo === undefined) el.dataset.deo = el.innerHTML;
+						el.innerHTML = en
+							? el.dataset.en
+							: ED.g === "de" && el.dataset.de1 !== undefined
+								? el.dataset.de1
+								: ED.g === "both" && el.dataset.bi !== undefined
+									? el.dataset.deo + ' <span class="bi" lang="en">' + el.dataset.en + "</span>"
+									: ED.g === "both" &&
+										  el.dataset.noBi === undefined &&
+										  el.dataset.de1 === undefined &&
+										  !(el.dataset.deo || "").includes('class="bi"') &&
+										  !(el.dataset.en && (el.dataset.deo || "").includes(el.dataset.en))
+										? el.dataset.deo + ' · <span class="bi" lang="en">' + el.dataset.en + "</span>"
+										: el.dataset.deo;
+					});
+					document.querySelectorAll("[data-en-ph]").forEach((el) => {
+						if (el.dataset.pho === undefined) el.dataset.pho = el.placeholder;
+						el.placeholder = en
+							? el.dataset.enPh
+							: ED.g === "both" && el.dataset.enPh
+								? el.dataset.pho + " / " + el.dataset.enPh
+								: el.dataset.pho;
+					});
+					document.querySelectorAll("[data-en-t]").forEach((el) => {
+						if (el.dataset.to === undefined) el.dataset.to = el.title;
+						el.title = en ? el.dataset.enT : el.dataset.to;
+					});
+					document.querySelectorAll("[data-en-al]").forEach((el) => {
+						if (el.dataset.alo === undefined) el.dataset.alo = el.getAttribute("aria-label") || "";
+						el.setAttribute("aria-label", en ? el.dataset.enAl : el.dataset.alo);
+					});
+					document.querySelectorAll("#glang button").forEach((b) => b.classList.toggle("on", b.dataset.g === ED.g));
+					["lang", "flang"].forEach((id) => {
+						const x = document.getElementById(id);
+						if (x) x.value = ED.g;
+					});
+				}
+				ED.set = function (v) {
+					ED.g = v;
+					try {
+						localStorage.setItem("edGL", v);
+					} catch (e) {}
+					apply();
+					document.dispatchEvent(new Event("edgl"));
+				};
+				apply();
+				document.getElementById("glang").addEventListener("click", (e) => {
+					const b = e.target.closest("button");
+					if (b && b.dataset.g !== ED.g) ED.set(b.dataset.g);
+				});
+				// Hell/Dunkel-Schalter: wechselt zwischen hell und dunkel. Ist das Ergebnis gleich der Einstellung des Geräts,
+				// gilt wieder "wie das Gerät" (nichts gemerkt). Gemerkt in localStorage "edTheme", gesetzt schon im <head>.
+				{
+					const b = document.getElementById("thm"),
+						h = document.documentElement,
+						mq = matchMedia("(prefers-color-scheme: dark)");
+					const cur = () => h.dataset.theme || (mq.matches ? "dark" : "light");
+					const lab = () => {
+						const d = cur() === "dark";
+						b.textContent = d ? "☀\ufe0e" : "☾\ufe0e";
+						b.title = d
+							? ED.T("Helle Farben einschalten", "Switch to light colours")
+							: ED.T("Dunkle Farben einschalten", "Switch to dark colours");
+						b.setAttribute("aria-label", b.title);
+					};
+					b.addEventListener("click", () => {
+						const n = cur() === "dark" ? "light" : "dark",
+							dev = mq.matches ? "dark" : "light";
+						if (n === dev) delete h.dataset.theme;
+						else h.dataset.theme = n;
+						document.querySelectorAll('meta[name="theme-color"]').forEach((m, i) => {
+							m.content = n === dev ? (i ? "#141416" : "#f6f5f2") : n === "dark" ? "#141416" : "#f6f5f2";
+						});
+						try {
+							if (n === dev) localStorage.removeItem("edTheme");
+							else localStorage.setItem("edTheme", n);
+						} catch (e) {}
+						lab();
+					});
+					if (mq.addEventListener) mq.addEventListener("change", lab);
+					document.addEventListener("edgl", lab);
+					lab();
+				}
+				// Stand der Seite in der Fusszeile (aus <meta name="ed-stand">, setzt die GitHub Action)
+				{
+					const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(
+						(document.querySelector('meta[name="ed-stand"]') || {}).content || "",
+					);
+					if (m) {
+						document.querySelectorAll(".ft-de .stand").forEach((e) => (e.textContent = m[3] + "." + m[2] + "." + m[1]));
+						document.querySelectorAll(".ft-en .stand").forEach((e) => (e.textContent = m[0]));
+					}
+				}
+				// Ladeanzeige, bis die Kartendaten da sind; start() ersetzt sie durch die Liste. Ein Reiter-Klick waehrend
+				// des Ladens wird gemerkt und nach dem Start ausgefuehrt (boot).
+				{
+					const l = document.getElementById("list");
+					if (l && !l.firstChild) {
+						l.innerHTML =
+							'<div class="ldg" id="ldg" role="status"><i aria-hidden="true"></i>' +
+							'<b data-de1="Daten werden geladen …" data-en="Loading data …">Daten werden geladen … · Loading data …</b>' +
+							'<small data-de1="Beim ersten Aufruf kann das einige Sekunden dauern, danach geht es schneller." data-en="The first visit can take a few seconds, after that it is faster.">' +
+							"Beim ersten Aufruf kann das einige Sekunden dauern. · The first visit can take a few seconds.</small></div>";
+						apply();
+					}
+				}
+				document.getElementById("tabs").addEventListener("click", (e) => {
+					const b = e.target.closest("button[data-v]");
+					if (!b || window.edStarted) return;
+					window.edWantTab = b.dataset.v;
+					document.querySelectorAll("#tabs button[data-v]").forEach((x) => x.classList.toggle("on", x === b));
+				});
+				// Höhe des festen Kopfs (nur wenn er klebt) für FAQ-Filter und Regel-Menü (CSS-Variable --hdrH)
+				{
+					const hd = document.querySelector("header");
+					const hset = () =>
+						document.documentElement.style.setProperty(
+							"--hdrH",
+							(getComputedStyle(hd).position === "sticky" ? hd.offsetHeight : 0) + "px",
+						);
+					hset();
+					if (window.ResizeObserver) new ResizeObserver(hset).observe(hd);
+					addEventListener("resize", hset);
+				}
+				// kurzer Platzhalter (data-ph-s), wenn der lange nicht ins Suchfeld passt (Handy 320-360 px)
+				{
+					const C = document.createElement("canvas").getContext("2d");
+					const fit = (el) => {
+						const en = ED.g === "en",
+							both = ED.g === "both",
+							full = en
+								? el.dataset.enPh
+								: both && el.dataset.enPh
+									? el.dataset.pho + " / " + el.dataset.enPh
+									: el.dataset.pho,
+							sh = en
+								? el.dataset.enPhS
+								: both && el.dataset.enPhS
+									? el.dataset.phS + " / " + el.dataset.enPhS
+									: el.dataset.phS;
+						if (!full || !sh) return;
+						const s = getComputedStyle(el),
+							room = el.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight);
+						if (room <= 0) return;
+						C.font = s.fontStyle + " " + s.fontWeight + " " + s.fontSize + " " + s.fontFamily;
+						const v = C.measureText(full).width <= room ? full : sh;
+						if (el.placeholder !== v) el.placeholder = v;
+					};
+					const all = () => document.querySelectorAll("[data-ph-s]").forEach(fit);
+					all();
+					document.addEventListener("edgl", all);
+					if (window.ResizeObserver) {
+						const ro = new ResizeObserver((es) => es.forEach((e) => fit(e.target)));
+						document.querySelectorAll("[data-ph-s]").forEach((el) => ro.observe(el));
+					} else addEventListener("resize", all);
+				}
+			})();
+		</script>
+		<script>
+			/* GitHub-Knoepfe. "Fehler melden" oeffnet ein neues Issue mit der Vorlage .github/ISSUE_TEMPLATE/fehler-melden.yml;
+				title, karte und link werden ueber die Adresse vorausgefuellt (karte/link = ids der Felder in der Vorlage).
+				"Sicherheitsluecke melden" (#ghSec, nur in der Fusszeile) fuehrt zum privaten Meldeformular von GitHub
+				(security/advisories/new): kein Issue, nur der Melder und der Betreiber sehen es. Dafuer muss im Repository
+				"Private vulnerability reporting" eingeschaltet sein (siehe .github/SECURITY.md und README).
+				Repository-Adresse nur hier und in der Fusszeile. */
+			(function () {
+				const REPO = "https://github.com/speedyexotica/YGO-Edison-Ruling",
+					SITE = "https://rulings.speedy-tools.info/",
+					TPL = "fehler-melden.yml";
+				const I =
+					'<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg>';
+				const enc = encodeURIComponent,
+					att = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+				const G = () => (window.ED_UI && window.ED_UI.g) || "both",
+					T = (de, en) => (G() === "en" ? en : de);
+				const cut = (s, n) => {
+					s = String(s || "")
+						.replace(/\s+/g, " ")
+						.trim();
+					return s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s;
+				};
+				function url(o) {
+					let u = REPO + "/issues/new?template=" + TPL;
+					["title", "karte", "link"].forEach((k) => {
+						if (o[k]) u += "&" + k + "=" + enc(o[k]);
+					});
+					return u;
+				}
+				function lbl() {
+					const g = G();
+					return g === "en" ? "Report an error" : g === "de" ? "Fehler melden" : "Fehler melden - Report an error";
+				}
+				function tip() {
+					return T(
+						"Öffnet auf GitHub eine Fehlermeldung, in der Karte und Link schon eingetragen sind (GitHub-Konto nötig).",
+						"Opens an error report on GitHub with the card and link already filled in (GitHub account needed).",
+					);
+				}
+				function a(o, cls) {
+					return (
+						'<a class="' +
+						cls +
+						'" href="' +
+						att(url(o)) +
+						'" target="_blank" rel="noopener" title="' +
+						att(tip()) +
+						'">' +
+						I +
+						"<span>" +
+						lbl() +
+						"</span></a>"
+					);
+				}
+				window.ED_GH = {
+					REPO: REPO,
+					SITE: SITE,
+					url: url,
+					// Ordnername der Vorschauseite je Karte (SITE + "k/<slug>/", Knopf "Link teilen"); gleiche Regel wie slug() in
+					// tools/vorschau_seiten.py, der Kurztest vergleicht beide
+					slug: (n) =>
+						String(n)
+							.toLowerCase()
+							.normalize("NFKD")
+							.replace(/[\u0300-\u036f]/g, "")
+							.replace(/[^a-z0-9]+/g, "-")
+							.replace(/^-+|-+$/g, ""),
+					// vor: HTML, das links in derselben Zeile steht (Knopf "Link teilen")
+					card(c, vor) {
+						const n = c.en + (c.de && c.de !== c.en ? " / " + c.de : "");
+						const pc = []
+							.concat(c.pc || [])
+							.filter(Boolean)
+							.join(", ");
+						return (
+							'<div class="repr">' +
+							(vor || "") +
+							a(
+								{
+									title: T("Fehler: ", "Error: ") + n,
+									karte: n + (pc ? " (Passcode " + pc + ")" : ""),
+									link: SITE + "#" + enc(c.en),
+								},
+								"repb",
+							) +
+							"</div>"
+						);
+					},
+					faq(it) {
+						if (!it || !it.i) return "";
+						const n = "FAQ " + it.i;
+						return a(
+							{
+								title: T("Fehler: ", "Error: ") + n + " – " + cut(G() === "en" ? it.q : it.qd || it.q, 70),
+								karte: n + " – " + cut(it.q, 160),
+								link: SITE + "#faq?i=" + enc(it.i),
+							},
+							"rep",
+						);
+					},
+				};
+				function gen() {
+					const b = document.getElementById("ghNew");
+					if (!b) return;
+					const h = location.hash && location.hash !== "#" ? location.hash : "";
+					b.href = url({ title: T("Fehler: ", "Error: "), link: h ? SITE + h : "" });
+				}
+				// Bricht ein Knopftext in der Fusszeile um (am Handy bei DE+EN), waere der Knopf sonst so breit wie die ganze
+				// Zeile und rechts bliebe leerer Platz. fit() setzt die Breite des Textes auf seine laengste Zeile.
+				function fit() {
+					document.querySelectorAll("#ghBar .ghB > a > span").forEach((s) => {
+						s.style.width = "";
+						const tw = document.createTreeWalker(s, NodeFilter.SHOW_TEXT),
+							r = document.createRange(),
+							tops = new Set();
+						let n,
+							right = 0;
+						while ((n = tw.nextNode())) {
+							if (!n.data.trim()) continue;
+							r.selectNodeContents(n);
+							for (const x of r.getClientRects()) {
+								right = Math.max(right, x.right);
+								tops.add(Math.round(x.top));
+							}
+						}
+						if (tops.size > 1) s.style.width = Math.ceil(right - s.getBoundingClientRect().left) + "px";
+					});
+				}
+				document.addEventListener("DOMContentLoaded", () => {
+					const b = document.getElementById("ghNew");
+					if (b) ["pointerdown", "focus", "click", "contextmenu"].forEach((e) => b.addEventListener(e, gen));
+					// neu anpassen beim Aufklappen, bei anderer Breite (Drehen, Fenster) und beim Sprachwechsel
+					const bar = document.getElementById("ghBar");
+					if (!bar) return;
+					if (window.ResizeObserver) new ResizeObserver(fit).observe(bar);
+					else addEventListener("resize", fit);
+					bar.addEventListener("toggle", fit);
+					document.addEventListener("edgl", fit);
+				});
+			})();
+		</script>
+		<!-- Kartendaten sofort, FAQ und Regeln (faq-en.js, faq-de.js) laedt boot() erst nach der Kartenliste nach -->
+		<script src="data/js/cards-en.js"></script>
+		<script src="data/js/cards-de.js"></script>
+		<script>
+			function start(D) {
+				const C = D.cards;
+				const norm = (s) =>
+					(s || "")
+						.toLowerCase()
+						.replace(/ß/g, "ss")
+						.normalize("NFKD")
+						.replace(/[\u0300-\u036f]/g, "")
+						.replace(
+							/[^0-9a-z\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u024f\u0370-\u03ff\u0400-\u04ff\u3040-\u30fa\u30fc-\u30ff\u3400-\u9fff]+/g,
+							" ",
+						)
+						.replace(/\s+/g, " ")
+						.trim();
+				const tight = (s) => norm(s).replace(/ /g, "");
+				// <template> statt <div>: dessen Inhalt ist "tot" (Bilder laden nicht, nichts wird ausgefuehrt), auch wenn
+				// in den Daten einmal HTML mit Ereignissen steht (tools/daten.py lehnt das ab, das hier ist die zweite Sicherung)
+				const tmp = document.createElement("template");
+				const strip = (h) => {
+					tmp.innerHTML = h || "";
+					return tmp.content.textContent;
+				};
+				// FAQ und Regeln kommen erst nach der Kartenliste: faqInit() baut alles Abhaengige neu, sobald faq-en.js
+				// und faq-de.js geladen sind. Bis dahin zeigen FAQ- und Regel-Reiter eine Ladeanzeige.
+				let F = { tags: [], items: [], slug: {} },
+					R = { topics: [] },
+					faqOk = false,
+					faqSt = 0; // 0 FAQ wird geladen, 1 da, 2 fehlt
+				const FTL = new Map();
+				const FTLE = {
+					segoc: "Early Trigger & SEGOC",
+					priority: "Priority",
+					"damage-step": "Damage Step",
+					"missing-timing": "Missing Timing",
+					"both-those-them": "Multiple Targets",
+					"only-1-active-field-spell": "1 Field Spell",
+					"phase-dependent-mandatory-trigger-effects": "Phase Triggers",
+					"trigger-location-recognition": "Trigger Recognition",
+					"life-points-costs": "Pay Life",
+					"end-of-turn-discard": "End-Turn Discard",
+					"changing-control": "Changing Control",
+					"trap-monster-zone-blocking": "Trap Monsters",
+					"infinite-loops": "Infinite Loops",
+					"summon-negate": "Summon Negate",
+					union: "Union",
+					conjunctions: "Conjunctions",
+					gemini: "Gemini",
+					target: "Target",
+					modifiers: "ATK/DEF Modifiers",
+					"retaining-information": "Retaining Information",
+					"battle-phase": "Battle Phase",
+					"battle-replay": "Battle Replay",
+				};
+				const tlE = (id) => FTLE[id] || id.charAt(0).toUpperCase() + id.slice(1).replace(/-/g, " ");
+				const tl = (id) => (window.ED_UI.g === "en" ? tlE(id) : FTL.get(id) || id);
+				const tlH = (id) =>
+					esc(tl(id)) +
+					(window.ED_UI.g === "both" && tlE(id) !== tl(id)
+						? ' <span class="bi" lang="en">' + esc(tlE(id)) + "</span>"
+						: "");
+				const GEN = {
+					en: "General FAQ (no specific card)",
+					de: "Allgemeine FAQ (ohne bestimmte Karte)",
+					g: 1,
+					gf: 1,
+					t: "Gruppe",
+					fq: [],
+				};
+				const xAl = (c) => {
+					const o = [];
+					[c.en, c.de].forEach((s) => {
+						if (s && /[äöüÄÖÜ]/.test(s))
+							o.push(
+								s
+									.replace(/ä/g, "ae")
+									.replace(/ö/g, "oe")
+									.replace(/ü/g, "ue")
+									.replace(/Ä/g, "Ae")
+									.replace(/Ö/g, "Oe")
+									.replace(/Ü/g, "Ue"),
+							);
+					});
+					const m = /^(Elemental|Destiny) HERO(.*)$/.exec(c.en || "");
+					if (m) o.push((m[1] === "Elemental" ? "E-HERO" : "D-HERO") + m[2]);
+					return o;
+				};
+				function keys(c, i) {
+					c.i = i;
+					const al = (c.al || []).concat(xAl(c));
+					c.k = [c.en, c.de, ...al].map(tight).join("|");
+					c.kw = [c.en, c.de, ...al].map(norm).join(" | ");
+					// Abkürzungen (page.ab, tools/abkuerzungen.py) nur als ganzes Wort: "MST" findet Mystical Space Typhoon,
+					// aber "ms" nicht jede Karte mit "MS" im Kürzel
+					c.abk = (c.ab || []).map(tight);
+				}
+				const hasR = (c) => !!(c.r || c.er || c.nr || c.np || c.cp || c.fq || c.y || c.ar);
+				C.forEach((c, i) => {
+					keys(c, i);
+					c.hasR = hasR(c);
+				});
+				const byName = new Map();
+				C.forEach((c) => {
+					byName.set(tight(c.en), c);
+					if (c.de) byName.set(tight(c.de), c);
+				});
+				const $ = (id) => document.getElementById(id);
+				const ED = window.ED_UI,
+					T = (de, en) => ED.T(de, en),
+					EN = () => ED.g === "en",
+					// bei DE+EN beide Sprachen (Englisch grau dahinter, nur fuer innerHTML), sonst wie T
+					B = (de, en) => (ED.g === "both" ? de + ' <span class="bi" lang="en">' + en + "</span>" : T(de, en));
+				const BANLd = ["Verboten", "Limitiert", "Semi-limitiert", "Nicht erlaubt"],
+					BANXd = ["0 Exemplare erlaubt", "max. 1 Exemplar", "max. 2 Exemplare", "im Format nicht zugelassen"];
+				const BANLe = ["Forbidden", "Limited", "Semi-Limited", "Not allowed"],
+					BANXe = ["0 copies allowed", "max. 1 copy", "max. 2 copies", "not legal in the format"];
+				const BANL = new Proxy([], { get: (o, k) => (EN() ? BANLe : BANLd)[k] }),
+					BANX = new Proxy([], { get: (o, k) => (EN() ? BANXe : BANXd)[k] });
+				const TYDE = {
+					"Effect Monster": "Effektmonster",
+					"Spell Card": "Zauberkarte",
+					"Trap Card": "Fallenkarte",
+					"Normal Monster": "Normales Monster",
+					"Fusion Monster": "Fusionsmonster",
+					"Flip Effect Monster": "Flippeffektmonster",
+					"Tuner Monster": "Empfängermonster",
+					"Synchro Monster": "Synchromonster",
+					"Gemini Monster": "Zwillingsmonster",
+					"Union Effect Monster": "Union-Effektmonster",
+					"Spirit Monster": "Spiritmonster",
+					"Ritual Monster": "Ritualmonster",
+					"Ritual Effect Monster": "Ritual-Effektmonster",
+					"Toon Monster": "Toonmonster",
+					"Normal Tuner Monster": "Normales Empfängermonster",
+					"Im Format nicht erlaubt": "Im Format nicht erlaubt",
+					"Gruppe / Allgemein": "Gruppe / Allgemein",
+				};
+				const TYEN = {
+					"Im Format nicht erlaubt": "Not allowed in the format",
+					"Gruppe / Allgemein": "Group / General",
+				};
+				const ty = (t) => (ED.g === "de" ? TYDE[t] || t : ED.g === "en" ? TYEN[t] || t : t);
+				const q = $("q"),
+					list = $("list"),
+					more = $("more"),
+					cnt = $("count");
+				let res = [],
+					shown = 0;
+				const PAGE = 60,
+					PAGE_M = 20;
+				const pgN = () => ($("open").checked && matchMedia("(max-width:900px)").matches ? PAGE_M : PAGE);
+				const ldBox = (m) => '<div class="ldg" role="status"><i aria-hidden="true"></i><b>' + m + "</b></div>";
+				const esc = (s) =>
+					String(s).replace(
+						/[&<>"']/g,
+						(m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[m],
+					);
+				// Gegenstueck zu esc fuer Namen aus HTML (Koa&#39;ki Meiru, Doppelwerkzeug S&amp;B)
+				const ue = (t) =>
+					String(t)
+						.replace(/&quot;/g, '"')
+						.replace(/&#x27;|&#39;/gi, "'")
+						.replace(/&amp;/g, "&");
+				// Suchbegriff als Muster fuer die Markierung: Umlaute, ae/oe/ue und ss/ß gelten als gleich
+				function hlP(t) {
+					const Q = {
+							a: "[aàáâãäå]",
+							e: "[eèéêë]",
+							i: "[iìíîï]",
+							o: "[oòóôõö]",
+							u: "[uùúûü]",
+							n: "[nñ]",
+							c: "[cç]",
+							y: "[yýÿ]",
+						},
+						U = { a: "ä", o: "ö", u: "ü" };
+					t = t
+						.toLowerCase()
+						.normalize("NFKD")
+						.replace(/[\u0300-\u036f]/g, "");
+					let o = "";
+					for (let i = 0; i < t.length; i++) {
+						const a = t[i],
+							b = t[i + 1];
+						if (b === "e" && U[a]) {
+							o += "(?:" + a + "e|" + U[a] + ")";
+							i++;
+							continue;
+						}
+						if (a === "s" && b === "s") {
+							o += "(?:ss|ß)";
+							i++;
+							continue;
+						}
+						if (a === "ß") {
+							o += "(?:ß|ss)";
+							continue;
+						}
+						o += Q[a] || a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+					}
+					return o;
+				}
+				function hl(text, terms) {
+					text = String(text);
+					const ts = [
+						...new Set(
+							terms
+								.flatMap((t) => String(t).split(/[^\p{L}\p{N}]+/u))
+								.filter((t) => t.length >= 2)
+								.map((t) => t.toLowerCase()),
+						),
+					]
+						.sort((a, b) => b.length - a.length)
+						.map(hlP);
+					if (!ts.length) return esc(text);
+					const re = new RegExp("(" + ts.join("|") + ")", "ig");
+					return text
+						.split(re)
+						.map((s, i) => (i % 2 ? "<mark>" + esc(s) + "</mark>" : esc(s)))
+						.join("");
+				}
+				// Nur Text zwischen den Tags bearbeiten, nicht in Attributen (data-r="prohibition") und nicht in vorhandenen Links
+				function outsideA(html, f) {
+					let inA = 0;
+					return String(html)
+						.split(/(<[^>]*>)/)
+						.map((p) => {
+							if (p.charAt(0) === "<") {
+								if (/^<a[\s>]/i.test(p)) inA++;
+								else if (/^<\/a\s*>/i.test(p)) inA = Math.max(0, inA - 1);
+								return p;
+							}
+							return inA ? p : f(p);
+						})
+						.join("");
+				}
+				const QRE = /([„“"])([^„“”"<]{2,80})([“”"])/g,
+					QRE2 = /(‚)([^‚‘<]{2,80})(‘)/g;
+				// Link auf eine Karte; cls "rc" in den Regeln (eigener Klick-Handler), sonst "x"
+				const cLink = (c, txt, cls) =>
+					'<a class="' + (cls || "x") + '" href="#" data-n="' + esc(c.linkTarget || c.en) + '">' + txt + "</a>";
+				function linkify(html, cls, self) {
+					// Kartennamen in Anfuehrungszeichen anklickbar machen (auch innere ‚Namen‘), nicht die Karte self
+					const linked = new Map();
+					const remember = (c, n) => {
+						if (!c || !n) return;
+						if (!linked.has(n)) linked.set(n, new Set());
+						linked.get(n).add(c);
+					};
+					const one = (a, n, b) => {
+						const k = tight(ue(n)),
+							c = byName.get(k) || (k.endsWith("s") && byName.get(k.slice(0, -1)));
+						if (!c || c === self) return null;
+						remember(c, n);
+						return a + cLink(c, n, cls) + b;
+					};
+					let h = outsideA(html, (t) =>
+						t.replace(
+							QRE,
+							(m, a, n, b) =>
+								one(a, n, b) ||
+								(n.includes("‚") ? a + n.replace(QRE2, (m2, a2, n2, b2) => one(a2, n2, b2) || m2) + b : m),
+						),
+					);
+					for (const m of h.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a\s*>/gi)) {
+						const target = m[1].match(/\bdata-n="([^"]+)"/i);
+						if (!target) continue;
+						const c = byName.get(tight(ue(target[1])));
+						// Tags so lange entfernen, bis sich nichts mehr ändert; ein einzelnes "<" fällt danach auch weg (CodeQL)
+						let txt = m[2],
+							vorher;
+						do {
+							vorher = txt;
+							txt = txt.replace(/<[^>]*>|</g, "");
+						} while (txt !== vorher);
+						const n = ue(txt.replace(/^📖\s*/, ""));
+						if (
+							!c ||
+							c === self ||
+							["tribut", "einsatz", "verschwinden", "fallenmonster", "spirit-monster"].includes(tight(n))
+						)
+							continue;
+						remember(c, n);
+					}
+					for (const [n, cards] of linked) {
+						if (cards.size !== 1) continue;
+						const target = [...cards][0];
+						const alias = { en: n, linkTarget: target.en };
+						h = nameLink(h, nameRe([alias], false, "i", false), (c) => c.linkTarget !== (self && self.en), cls);
+					}
+					return h;
+				}
+				// Karten, die linkify in einem Text verlinkt (Namen in Anfuehrungszeichen)
+				function qCards(t) {
+					const s = new Set();
+					const add = (n) => {
+						const c = byName.get(tight(ue(n)));
+						if (c) s.add(c);
+						return c;
+					};
+					String(t || "").replace(QRE, (m, a, n) => {
+						if (!add(n) && n.includes("‚")) n.replace(QRE2, (m2, a2, n2) => add(n2));
+						return m;
+					});
+					return s;
+				}
+				// Muster fuer die Namen der Karten cs als ganzes Wort: "-" und Leerzeichen gelten gleich ("Light Imprisoning
+				// Mirror"), Mehrzahl-/Genitiv-s zaehlt mit ("Dupe Frogs", "Sangans"); mit ab auch die Kuerzel (MST, DDV …),
+				// mit de auch der deutsche Name; fl "i" = Gross/klein egal (nameLink nimmt aber kein klein geschriebenes Wort
+				// fuer einen gross geschriebenen Namen: "verschwinden" ist nicht die Karte „Verschwinden“)
+				function nameRe(cs, ab, fl, de) {
+					// Sonderzeichen: im Text als Zeichen oder als HTML-Entity (Harpie&#39;s, Harpie&#x27;s, Harpie’s)
+					const rx = (t) =>
+						t
+							.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+							.replace(/&#39;/g, "(?:&#39;|&#x27;|'|’)")
+							.replace(/&quot;/g, '(?:&quot;|")')
+							.replace(/&amp;/g, "(?:&amp;|&)");
+					const ps = [];
+					const lc = (n) => /^[a-z\u00df-\u00ff]/.test(n);
+					cs.forEach((c) => {
+						[c.en, c.nn, de && c.de].forEach((n) => {
+							if (n && n.length > 2)
+								ps.push([
+									esc(n)
+										.split(/[\s-]+/)
+										.map(rx)
+										.join("[\\s-]+") + (/[a-rt-z]$/i.test(n) ? "s?" : ""),
+									c,
+									n.length,
+									null,
+									lc(n),
+								]);
+						});
+						if (ab) (c.ab || []).forEach((a) => ps.push([rx(esc(a)) + "s?", c, a.length, null, lc(a)]));
+					});
+					ps.sort((a, b) => b[2] - a[2]);
+					ps.forEach((p) => (p[3] = new RegExp("^(?:" + p[0] + ")$", fl)));
+					// Wortgrenze auch fuer Umlaute (sonst traefe "Umi" in "Fürumi")
+					const W = "\\w\\u00c0-\\u024f";
+					return {
+						ps,
+						lc,
+						re: ps.length
+							? new RegExp("(^|[^" + W + "])(" + ps.map((p) => p[0]).join("|") + ")(?![" + W + "])", "g" + fl)
+							: null,
+					};
+				}
+				// Treffer von nameRe in html verlinken (nicht in Tags und vorhandenen Links); ok(c) entscheidet je Treffer
+				function nameLink(html, o, ok, cls) {
+					if (!o.re) return html;
+					return outsideA(html, (t) =>
+						t.replace(o.re, (m, a, n) => {
+							const p = o.ps.find((x) => x[3].test(n));
+							return p && ok(p[1]) && (p[4] || !o.lc(n)) ? a + cLink(p[1], n, cls) : m;
+						}),
+					);
+				}
+				// Englischer Regeltext: Kartennamen stehen dort in "geraden" Anfuehrungszeichen (im HTML &quot;) oder gar
+				// nicht. Darum: Namen in Anfuehrungszeichen verlinken wie im Deutschen, dann jede Karte, die der deutsche Text
+				// (de) verlinkt, im Englischen aber noch fehlt, beim ersten Vorkommen.
+				function renLink(en, de) {
+					if (!en) return en;
+					const ns = (h) =>
+						new Set([...String(h || "").matchAll(/data-n="([^"]+)"/g)].map((m) => byName.get(tight(ue(m[1])))));
+					const h = linkify(
+						outsideA(en, (t) => t.replace(/&quot;/g, '"')),
+						"rc",
+					);
+					const has = ns(h);
+					const cs = [...ns(de)].filter((c) => c && !has.has(c));
+					return cs.length ? nameLink(h, nameRe(cs, false, ""), (c) => !has.has(c) && has.add(c), "rc") : h;
+				}
+				function dotCls(t) {
+					t = t || "";
+					return /Spell/.test(t) ? "s" : /Trap/.test(t) ? "t" : /Gruppe/.test(t) || !t ? "g" : "";
+				}
+				function render(c, terms) {
+					const d = document.createElement("details");
+					d.className = "c";
+					d.dataset.i = c.i;
+					if ($("open").checked) d.open = true;
+					const tags = [];
+					// Bannliste: das Schild steht nur oben (die Langfassung mit Anzahl als Tooltip)
+					if (c.b != null)
+						tags.push(
+							'<span class="tag b' +
+								c.b +
+								'" title="' +
+								esc(T("Edison-Bannliste: ", "Edison banlist: ") + BANL[c.b] + " (" + BANX[c.b] + ")") +
+								'">' +
+								BANL[c.b] +
+								"</span>",
+						);
+					// zielt / zielt nicht gleich nach der Bannliste: erst die Eigenschaften der Karte, dann die Quellen
+					// (so passen am Handy auch Karten mit allen Schildern in zwei Zeilen)
+					const tg = tgH(c);
+					if (tg) tags.push(tg);
+					// Quellen-Schilder in den Farben ihrer Abschnitte (grün .com, gold .net, lila ygoretroformat, grau Archiv, blau FAQ)
+					if (c.r) tags.push('<span class="tag r">edisonformat.com</span>');
+					if (c.er) tags.push('<span class="tag e">Errata</span>');
+					if (c.ar) tags.push('<span class="tag a">' + T("Archiv", "Archive") + "</span>");
+					if (c.y) tags.push('<span class="tag y">ygoretroformat</span>');
+					if (c.nm) tags.push('<span class="tag gap">' + T("DE-Name fehlt", "no German name") + "</span>");
+					if (c.g && !c.gf) tags.push('<span class="tag">' + T("Allgemein", "General") + "</span>");
+					if (c.np || c.nr) tags.push('<span class="tag n">edisonformat.net</span>');
+					if (c.fq) tags.push('<span class="tag f">FAQ ' + c.fq.length + "</span>");
+					const gde = ED.g === "de" && c.de;
+					d.innerHTML =
+						'<summary><span class="dot ' +
+						dotCls(c.t) +
+						'"></span><span class="en" lang="' +
+						(gde ? "de" : "en") +
+						'">' +
+						hl(gde ? c.de : c.en, terms) +
+						"</span>" +
+						(c.de && c.de !== c.en
+							? '<span class="de" lang="' + (gde ? "en" : "de") + '">' + hl(gde ? c.en : c.de, terms) + "</span>"
+							: "") +
+						(() => {
+							const pq = pcQ(tight(q.value));
+							return pq && c.pc && pcS(c, pq) ? '<span class="pc">Passcode ' + pcH(c, pq) + "</span>" : "";
+						})() +
+						'<span class="tags">' +
+						tags.join("") +
+						"</span></summary>";
+					d.addEventListener("toggle", () => {
+						if (d.open && !d.querySelector(".body")) d.appendChild(body(c));
+					});
+					if (d.open) d.appendChild(body(c));
+					return d;
+				}
+				function effN(t) {
+					return String(t || "")
+						.replace(/\r/g, "")
+						.replace(/([.!?)])[ \t]+(?=[A-ZÄÖÜ①-⑳„"“])/g, "$1\n")
+						.replace(/\n{2,}/g, "\n");
+				}
+				function eff(t) {
+					return String(t || "")
+						.replace(/\r/g, "")
+						.replace(/([.!?)])[ \t]+(?=[A-ZÄÖÜ①-⑳Ⓐ-Ⓩ„"“]|\([A-Z]\)\s)/g, (m, p, o, s) =>
+							p === ")" && /^\([A-Z]$/.test(s.slice(Math.max(0, o - 2), o)) ? m : p + "\n",
+						)
+						.replace(/(^|[\s-])([Bw])\.\n(?=Dra)/g, "$1$2. ")
+						.replace(/\n{2,}/g, "\n");
+				}
+				function numDe(en, de, dn) {
+					if (!en || !de) return de;
+					if (dn && !/[①-⑳]/.test(circN(de))) {
+						const L = effN(circN(de))
+							.split("\n")
+							.filter((s) => s.trim());
+						if (L.length === dn.length)
+							return L.map((s, i) =>
+								dn[i] >= "1" && dn[i] <= "9" ? String.fromCharCode(0x245f + +dn[i]) + " " + s : s,
+							).join("\n");
+					}
+					const ce = effN(circN(en)),
+						m = ce.match(/^[①-⑳]/gm) || [];
+					if (!m.length || /[①-⑳]/.test(circN(de))) return de;
+					const L = effN(circN(de))
+						.split("\n")
+						.filter((s) => s.trim());
+					return L.length === m.length ? L.map((s, i) => m[i] + " " + s).join("\n") : de;
+				}
+				// mehrere Leerzeichen mitten in einer Zeile (so in einigen PSCT und .net-Rulings der Quelle) als eines zeigen:
+				// .ps und .nr erhalten Leerzeichen (white-space: pre-wrap)
+				const ws1 = (s) => String(s || "").replace(/(\S)[ \t]{2,}(?=\S)/g, "$1 ");
+				function circN(s) {
+					return String(s || "").replace(/\((\d{1,2})\)/g, (m, n) =>
+						n >= 1 && n <= 20 ? String.fromCharCode(0x245f + +n) : m,
+					);
+				}
+				function circ(s) {
+					return circN(s)
+						.replace(/©/g, "Ⓒ")
+						.replace(/\(([CSUML])\)/g, (m, a) => String.fromCharCode(0x24b6 + a.charCodeAt(0) - 65));
+				}
+				const MKD = {
+					C: [
+						"Bedingung",
+						"Condition",
+						"kein Effekt, kann nicht annulliert werden",
+						"not an effect, cannot be negated",
+					],
+					S: [
+						"Beschwörung",
+						"Summon",
+						"eingebaute Beschwörung oder Beschwörungsbedingung, beginnt keine Kette",
+						"built-in Summon or Summoning condition, does not start a Chain",
+					],
+					U: ["nicht klassifizierter Effekt", "Unclassified Effect", "", ""],
+					M: [
+						"Erhaltungskosten",
+						"Maintenance Cost",
+						"kein Effekt, wird nicht aktiviert",
+						"not an effect, does not activate",
+					],
+					L: ["fortdauernder Effekt", "Lingering Effect", "", ""],
+				};
+				const MKRE = /\(([CSUML])\)|([ⒸⓈⓊⓂⓁ©])/g;
+				const mkK = (a, b) => a || (b === "©" ? "C" : String.fromCharCode(b.charCodeAt(0) - 0x24b6 + 65));
+				function mkT(k) {
+					const d = MKD[k];
+					if (ED.g === "en") return d[1] + (d[3] ? " – " + d[3] : "");
+					return d[0] + (ED.g === "both" ? " (" + d[1] + ")" : "") + (d[2] ? " – " + d[2] : "");
+				}
+				function mkWrap(h) {
+					return String(h).replace(
+						MKRE,
+						(m, a, b) => '<abbr class="mk" title="' + esc(mkT(mkK(a, b))) + '">' + m + "</abbr>",
+					);
+				}
+				function mkC(k) {
+					return String.fromCharCode(0x24b6 + k.charCodeAt(0) - 65);
+				}
+				function mkVis(en, de) {
+					const L = $("lang").value;
+					return L === "en" ? en || "" : L === "de" ? de || en || "" : (en || "") + " " + (de || "");
+				}
+				function mkLeg(s, seen) {
+					const ks = [];
+					String(s || "").replace(MKRE, (m, a, b) => {
+						const k = mkK(a, b);
+						if (!ks.includes(k) && !(seen && seen.has(k))) ks.push(k);
+						return m;
+					});
+					if (seen) ks.forEach((k) => seen.add(k));
+					return ks.length
+						? '<p class="mkl">' +
+								T("Kürzel: ", "Markers: ") +
+								ks.map((k) => "<b>" + mkC(k) + "</b> " + esc(mkT(k))).join(" · ") +
+								"</p>"
+						: "";
+				}
+				function bx(h) {
+					return h ? '<div class="bx">' + mkWrap(circ(h)) + "</div>" : h;
+				}
+				function both(en, de, wrap) {
+					const L = $("lang").value;
+					const W = (h) => (wrap ? '<div class="err">' + h + "</div>" : h);
+					if (L === "both" && de)
+						return (
+							'<div class="cols"><div class="col" lang="de"><div class="lang">Deutsch</div>' +
+							W(linkify(de)) +
+							'</div><div class="col cen" lang="en"><div class="lang">English</div>' +
+							W(linkify(en)) +
+							"</div></div>"
+						);
+					let h = "";
+					if (L !== "en") {
+						h +=
+							(L === "both" ? '<div class="lang">Deutsch</div>' : "") +
+							(de
+								? W(linkify(de))
+								: '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>");
+					}
+					if (L !== "de" || !de) {
+						h +=
+							'<div lang="en">' +
+							(L === "both" || (L === "de" && !de) ? '<div class="lang">English</div>' : "") +
+							W(linkify(en)) +
+							"</div>";
+					}
+					return h;
+				}
+				function netList(h) {
+					h = String(h)
+						.replace(/(^|●)[ \t]*The[ \t]*●/gm, "●")
+						.replace(/(\S)[ \t]*●/g, "$1\n●");
+					const out = [];
+					let ul = null;
+					h.split("\n").forEach((l) => {
+						const m = /^\s*●\s*/.exec(l);
+						if (m) {
+							if (!ul) {
+								ul = [];
+							}
+							ul.push("<li>" + l.slice(m[0].length) + "</li>");
+						} else {
+							if (ul) {
+								out.push("<ul>" + ul.join("") + "</ul>");
+								ul = null;
+							}
+							if (l.trim()) out.push('<p class="nr">' + l + "</p>");
+						}
+					});
+					if (ul) out.push("<ul>" + ul.join("") + "</ul>");
+					return out.join("");
+				}
+				// Link zum Regelthema „Kartenkürzel & Sets“ (Kürzel in Infozeile und FAQ-Suche); title nennt den Abschnitt
+				const ksL = (h, sec) =>
+					'<a class="rl" href="#rules/card-abbreviations" data-r="card-abbreviations" title="' +
+					esc(
+						T("Regelthema „Kartenkürzel & Sets“, Abschnitt ", "Rule topic “Card Abbreviations & Sets”, section ") + sec,
+					) +
+					'">' +
+					h +
+					"</a>";
+				// Frühere Regelthemen, deren Inhalt jetzt bei einer Karte steht: alte Direktlinks und Kompendium-Links öffnen die Karte
+				const RKARTE = { ryko: "Ryko, Lightsworn Hunter", prohibition: "Prohibition" };
+				const CMAP = {
+					"union-monsters": "union-monster-conditions",
+					"substep-triggers": "battle-phase",
+					"damage-step": "battle-phase",
+					"damage-substeps": "battle-phase",
+					"segoc-and-early-trigger": "simultaneous-effects-go-on-chain",
+					"both-those-them": "conjunctions",
+				};
+				function compLink(slug, en) {
+					let id = slug.toLowerCase();
+					id = CMAP[id] || id;
+					const t = R.topics.find((x) => x.id === id);
+					if (!t) {
+						const c = RKARTE[id] && byName.get(tight(RKARTE[id]));
+						return c ? cLink(c, "📖 " + esc(en ? c.en : c.de || c.en)) : null;
+					}
+					return (
+						'<a class="rl" href="#rules/' + id + '" data-r="' + id + '">📖 ' + esc(en ? t.t : t.td || t.t) + "</a>"
+					);
+				}
+				function netTxt(s, en) {
+					return linkify(esc(s).replace(/&quot;/g, '"'))
+						.replace(
+							/https?:\/\/(?:www\.)?edisonformat\.net\/rules\/compendium\/([A-Za-z0-9-]+)/g,
+							(m, sl) => compLink(sl, en) || m,
+						)
+						.replace(/(https?:\/\/[^\s<"]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+				}
+				const SLUGEN = {};
+				function fixLinks(h, self) {
+					if (!h) return h;
+					const ids = R.topics.map((t) => t.id);
+					return String(h)
+						.replace(/<a\b[^>]*href="http:\/\/localhost:3000\/cards\/([^"#?]+)"[^>]*>/g, (m, sl) =>
+							SLUGEN[sl] ? '<a class="rc" href="#" data-n="' + esc(SLUGEN[sl]) + '">' : m,
+						)
+						.replace(/<a\b[^>]*href="https:\/\/edisonrulings\.org\/\?i=([\w-]+)"[^>]*>/g, (m, i) =>
+							F.items.some((x) => x.i === i) ? '<a href="#faq?i=' + i + '">' : m,
+						)
+						.replace(
+							/<a\b[^>]*href="https?:\/\/(?:www\.)?edisonformat\.(?:com\/format-rules\.html|net\/rules\/compendium\/([A-Za-z0-9-]+))"[^>]*>/g,
+							(m, sl) => {
+								let id = sl ? sl.toLowerCase() : "end-of-turn-discard";
+								id = CMAP[id] || id;
+								// Link auf das gerade gezeigte Thema = Quelle auf edisonformat.net: extern lassen
+								return ids.includes(id) && id !== self
+									? '<a class="rl" href="#rules/' + id + '" data-r="' + id + '">'
+									: m;
+							},
+						)
+						.replace(/https:\/\/edisonrulings\.org\/home\//g, "https://www.edisonformat.com/home/")
+						.replace(/https:\/\/db\.ygorganization\.com\//g, "https://db.ygoresources.com/");
+				}
+				function net(c) {
+					const sn = new Set();
+					const u = "https://edisonformat.net/card?name=" + encodeURIComponent(c.nn || c.en);
+					return (
+						'<section class="sec net"><div class="nt" role="button" tabindex="0" aria-expanded="true" title="' +
+						T("Abschnitt ein-/ausklappen", "Collapse/expand section") +
+						'">Edisonformat.net <span>(Revised, Post-UTW Rulings)</span></div><div class="src">' +
+						T("Quelle:", "Source:") +
+						" " +
+						(c.np || c.nr || c.b === 3
+							? '<a href="' + u + '" target="_blank" rel="noopener">' + esc(u) + "</a>"
+							: '<span class="nolink">' +
+								T(
+									"– (diese Karte steht nicht auf edisonformat.net)",
+									"– (this card is not listed on edisonformat.net)",
+								) +
+								"</span>") +
+						"</div>" +
+						"<h2>Edison-Accurate PSCT</h2>" +
+						(c.np
+							? both(
+									'<pre class="ps">' + mkWrap(esc(circ(ws1(c.np)))) + "</pre>",
+									c.npDe ? '<pre class="ps">' + mkWrap(esc(circ(ws1(c.npDe)))) + "</pre>" : "",
+									false,
+								) + mkLeg(mkVis(c.np, c.npDe), sn)
+							: '<p class="none">' +
+								T("Kein Edison-Accurate PSCT für diese Karte.", "No Edison-Accurate PSCT for this card.") +
+								"</p>") +
+						"<h2>" +
+						(ED.g === "de" ? "Karten-Rulings" : "Card Rulings") +
+						"</h2>" +
+						(c.nr
+							? both(
+									bx(netList(netTxt(ws1(c.nr), true))),
+									c.nrDe ? bx(netList(netTxt(ws1(c.nrDe), false))) : "",
+									false,
+								) + mkLeg(mkVis(c.nr, c.nrDe), sn)
+							: '<p class="none">' +
+								T(
+									"Auf edisonformat.net keine Rulings für diese Karte.",
+									"No rulings for this card on edisonformat.net.",
+								) +
+								"</p>") +
+						(c.cp ? cpB(c, sn) : "") +
+						dsB(c) +
+						(c.y ? yrf(c) : "") +
+						(c.ar ? arB(c) : "") +
+						"</section>"
+					);
+				}
+				function dsL(a) {
+					return (
+						'<div class="bx"><ul>' +
+						a.map((x) => "<li>" + esc(x).replace(/\n/g, "<br>") + "</li>").join("") +
+						"</ul></div>"
+					);
+				}
+				function dsB(c) {
+					if (!c.ds) return "";
+					const u = "https://edisonformat.net/rules/compendium/Substep-Triggers",
+						rl = compLink("substep-triggers", EN());
+					return (
+						"<h2>" +
+						(ED.g === "de"
+							? "Damage Step – Teilschritt, in dem der Effekt aktiviert wird"
+							: "Damage Step – substep in which the effect activates") +
+						"</h2>" +
+						both(dsL(c.ds), c.dsDe ? dsL(c.dsDe) : "", false) +
+						'<div class="src">' +
+						T("Quelle:", "Source:") +
+						' <a href="' +
+						u +
+						'" target="_blank" rel="noopener">' +
+						u +
+						"</a>" +
+						(rl ? " · " + rl : "") +
+						"</div>"
+					);
+				}
+				function yrf(c) {
+					const ul = (a) => "<ul>" + a.map((x) => "<li>" + esc(x).replace(/&quot;/g, '"') + "</li>").join("") + "</ul>";
+					const de = c.y.every((x) => x[1]);
+					return (
+						'<div class="yrf"><div class="yt" tabindex="-1">Ygoretroformat.com <span>' +
+						T("(zusätzliche Pre-UTW-Rulings, ohne Quellenangabe)", "(additional Pre-UTW rulings, no source cited)") +
+						'</span></div><div class="src">' +
+						T("Quelle:", "Source:") +
+						' <a href="' +
+						esc(c.yu) +
+						'" target="_blank" rel="noopener">' +
+						esc(c.yu) +
+						"</a> · " +
+						c.y.length +
+						(c.y.length === 1
+							? T(
+									" Ruling, das weder auf edisonformat.com/.net noch in den FAQ steht. Bei Widerspruch gilt edisonformat.net.",
+									" ruling that is neither on edisonformat.com/.net nor in the FAQ. In case of conflict, edisonformat.net takes precedence.",
+								)
+							: T(
+									" Rulings, die weder auf edisonformat.com/.net noch in den FAQ stehen. Bei Widerspruch gilt edisonformat.net.",
+									" rulings that are neither on edisonformat.com/.net nor in the FAQ. In case of conflict, edisonformat.net takes precedence.",
+								)) +
+						"</div>" +
+						both(
+							bx(ul(c.y.map((x) => x[0]))),
+							de
+								? bx(ul(c.y.map((x) => x[1])))
+								: c.y.some((x) => x[1])
+									? bx(ul(c.y.map((x) => x[1] || "(Übersetzung folgt) " + x[0])))
+									: "",
+							false,
+						) +
+						mkLeg(mkVis(c.y.map((x) => x[0]).join(" "), c.y.map((x) => x[1] || "").join(" ")), new Set()) +
+						"</div>"
+					);
+				}
+				// Ergänzungen aus dem Rule Compendium von edisonformat.net (page.cp/.cpu), die nicht in den Karten-Rulings stehen
+				// (früher eigene Regelthemen „Ryko“ und „Verbot“)
+				function cpB(c, sn) {
+					const ul = (a) => "<ul>" + a.map((x) => "<li>" + esc(x).replace(/&quot;/g, '"') + "</li>").join("") + "</ul>";
+					const de = c.cp.every((x) => x[1]);
+					return (
+						'<h2 class="cph">' +
+						(ED.g === "en"
+							? "Separate Rules"
+							: "Separate Regeln" + (ED.g === "both" ? ' <span lang="en">· Separate Rules</span>' : "")) +
+						"</h2>" +
+						'<div class="src cps">' +
+						T("Quelle:", "Source:") +
+						' <a href="' +
+						esc(c.cpu) +
+						'" target="_blank" rel="noopener">' +
+						esc(c.cpu) +
+						"</a> · " +
+						T(
+							"Ergänzungen von edisonformat.net (Rule Compendium), die nicht in den Karten-Rulings oben stehen.",
+							"Additions from the edisonformat.net Rule Compendium that are not in the card rulings above.",
+						) +
+						"</div>" +
+						both(
+							bx(ul(c.cp.map((x) => x[0]))),
+							de
+								? bx(ul(c.cp.map((x) => x[1])))
+								: c.cp.some((x) => x[1])
+									? bx(ul(c.cp.map((x) => x[1] || "(Übersetzung folgt) " + x[0])))
+									: "",
+							false,
+						) +
+						mkLeg(mkVis(c.cp.map((x) => x[0]).join(" "), c.cp.map((x) => x[1] || "").join(" ")), sn)
+					);
+				}
+				// Archiv-Rulings (page.ar/.au): alte Konami-Card-FAQ 2008/09 oder alte edisonformat.net-Rulings, nur noch auf web.archive.org
+				function arB(c) {
+					const ul = (a) => "<ul>" + a.map((x) => "<li>" + esc(x).replace(/&quot;/g, '"') + "</li>").join("") + "</ul>";
+					const k = /yugioh-card\.com/.test(c.au || ""),
+						de = c.ar.every((x) => x[1]);
+					return (
+						'<div class="yrf arc"><div class="yt">' +
+						(k ? "Konami Card FAQ <span>" : "Edisonformat.net <span>") +
+						(k
+							? T("(Archiv, Stand Dez. 2008/Jan. 2009)", "(archive, Dec 2008/Jan 2009)")
+							: T("(Archiv, frühere Rulings, Stand Okt. 2023)", "(archive, earlier rulings, Oct 2023)")) +
+						'</span></div><div class="src">' +
+						T("Quelle:", "Source:") +
+						' <a href="' +
+						esc(c.au) +
+						'" title="' +
+						esc(c.au) +
+						'" target="_blank" rel="noopener">web.archive.org · ' +
+						(k ? "yugioh-card.com" : "edisonformat.net") +
+						"</a> · " +
+						(k
+							? T(
+									"Offizielle Rulings von Konami (Kopie der Upper-Deck-Datenbank) aus der Zeit vor dem Edison-Format, die sonst nirgends auf dieser Seite stehen. Konami hat die Seite später entfernt.",
+									"Official Konami rulings (copy of the Upper Deck database) from before the Edison Format that are not listed anywhere else on this site. Konami later removed the page.",
+								)
+							: T(
+									"Frühere Rulings von edisonformat.net, die dort heute nicht mehr stehen.",
+									"Earlier rulings from edisonformat.net that are no longer listed there.",
+								)) +
+						T(" Bei Widerspruch gilt edisonformat.net.", " In case of conflict, edisonformat.net takes precedence.") +
+						"</div>" +
+						both(
+							bx(ul(c.ar.map((x) => x[0]))),
+							de
+								? bx(ul(c.ar.map((x) => x[1])))
+								: c.ar.some((x) => x[1])
+									? bx(ul(c.ar.map((x) => x[1] || "(Übersetzung folgt) " + x[0])))
+									: "",
+							false,
+						) +
+						mkLeg(mkVis(c.ar.map((x) => x[0]).join(" "), c.ar.map((x) => x[1] || "").join(" ")), new Set()) +
+						"</div>"
+					);
+				}
+				// fenLink verlinkt die Kartennamen der FAQ it (siehe dort), ausser der Karte selbst (self); lang "de" fuer den deutschen Text
+				function qa(q, s, a, it, self, lang) {
+					const x = (t) => fenLink(esc(circ(t)), it, self, lang);
+					return (
+						'<p class="fq">' +
+						x(q) +
+						"</p>" +
+						(s ? '<p class="fs">' + x(s) + "</p>" : "") +
+						'<p class="fa">' +
+						x(a) +
+						"</p>"
+					);
+				}
+				// FAQs in der Karte: je FSTEP auf einmal (am Handy 10, am PC 40), danach "Weitere FAQs anzeigen"
+				const FSTEP = matchMedia("(max-width:700px)").matches ? 10 : 40,
+					FFIRST = FSTEP;
+				// self: die aufgeklappte Karte, sie verlinkt nicht auf sich selbst
+				function fboth(en, de, self) {
+					const lk = (h) => linkify(h, "", self);
+					const L = $("lang").value;
+					const P = '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>";
+					if (L === "en") return lk(en);
+					if (L === "de") return de ? lk(de) : P + '<div lang="en">' + lk(en) + "</div>";
+					return (
+						'<div class="cols"><div class="col" lang="de"><div class="lang">Deutsch</div>' +
+						(de ? lk(de) : P) +
+						'</div><div class="col cen" lang="en"><div class="lang">English</div>' +
+						lk(en) +
+						"</div></div>"
+					);
+				}
+				function faqItems(c, from, k) {
+					const tp = $("topic").value;
+					let ids = c.fq || [];
+					if (tp) ids = ids.filter((j) => F.items[j].t.includes(tp));
+					let h = "";
+					ids.slice(from, from + (k || FSTEP)).forEach((j) => {
+						const it = F.items[j];
+						const oth = (it.c || []).filter((n) => tight(n) !== tight(c.en) && tight(n) !== tight(c.nn || ""));
+						const chips =
+							it.t
+								.map(
+									(x) =>
+										'<button type="button" class="chip' +
+										(x === tp ? " on" : "") +
+										'" aria-pressed="' +
+										(x === tp) +
+										'" data-t="' +
+										esc(x) +
+										'">' +
+										esc(tl(x)) +
+										"</button>",
+								)
+								.join("") +
+							(it.v ? '<span class="tag ok">' + T("geprüft", "verified") + "</span>" : "") +
+							(oth.length
+								? "<span>" +
+									T("mit: ", "with: ") +
+									oth
+										.map((n) =>
+											fcard(n)
+												? '<a class="x" href="#" data-n="' +
+													esc(fcard(n).en) +
+													'">' +
+													esc(ED.g === "de" && fcard(n).de ? fcard(n).de : n) +
+													"</a>"
+												: '<span class="nolink" title="' +
+													T("keine Edison-Karte, daher keine Kartenseite", "not an Edison card, so no card page") +
+													'">' +
+													esc(n) +
+													"</span>",
+										)
+										.join(", ") +
+									"</span>"
+								: "");
+						h +=
+							'<div class="qa"><div class="chips">' +
+							chips +
+							"</div>" +
+							fboth(qa(it.q, it.s, it.a, it, c), it.qd ? qa(it.qd, it.sd, it.ad, it, c, "de") : "", c) +
+							"</div>";
+					});
+					return [h, ids.length];
+				}
+				function faq(c) {
+					const tp = $("topic").value;
+					const all = (c.fq || []).length;
+					const [h0, n] = faqItems(c, 0, FFIRST);
+					const u = c.gf
+						? "https://edisonrulings.org/"
+						: F.slug[c.en] || F.slug[c.nn]
+							? "https://edisonrulings.org/cards/" + (F.slug[c.en] || F.slug[c.nn])
+							: "https://edisonrulings.org/?q=" + encodeURIComponent(c.en);
+					let h =
+						'<section class="sec faq"><div class="nt" role="button" tabindex="0" aria-expanded="true" title="' +
+						T("Abschnitt ein-/ausklappen", "Collapse/expand section") +
+						'">Edisonrulings.org <span>(FAQ / Card Interactions)</span></div><div class="src">' +
+						T("Quelle:", "Source:") +
+						' <a href="' +
+						u +
+						'" target="_blank" rel="noopener">' +
+						esc(u) +
+						"</a></div>";
+					h +=
+						'<div class="fnote">' +
+						(tp
+							? n +
+								T(" von ", " of ") +
+								all +
+								(all === 1 ? T(" FAQ zum Thema „", " FAQ on “") : T(" FAQs zum Thema „", " FAQs on “")) +
+								esc(tl(tp)) +
+								T("“", "”")
+							: all + (all === 1 ? " FAQ" : " FAQs")) +
+						'</div><div class="fl">' +
+						h0 +
+						"</div>";
+					if (n > FFIRST) h += fmoreH(FFIRST, n);
+					return h + "</section>";
+				}
+				// Knopf unter den FAQs einer Karte: "Weitere FAQs anzeigen (n)" lädt FSTEP nach
+				function fmoreH(k, n) {
+					return (
+						'<div class="fmw"><button type="button" class="fmore" data-k="' +
+						k +
+						'">' +
+						T("Weitere FAQs anzeigen (", "Show more FAQs (") +
+						(n - k) +
+						")</button></div>"
+					);
+				}
+				function deD(s) {
+					const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
+					return m ? m[3] + "." + m[2] + "." + m[1] : s;
+				}
+				function body(c) {
+					const b = document.createElement("div");
+					b.className = "body";
+					let h = "";
+					const sc = new Set();
+					if (c.gf) {
+						b.innerHTML = ctools(c) + faq(c) + repRow(c);
+						return b;
+					}
+					h += ctools(c);
+					// Quelle .com: die Ruling-Seite der Karte (page.pg; bei zwei Seiten eine Liste), sonst die Uebersicht aller
+					// Ruling-Seiten; bei Errata auch deren Seite (Ancient Fairy Dragon aus "Functional Errata", wie data/update/pruefung.py)
+					const COM = "https://www.edisonformat.com/";
+					const comL = []
+						.concat(c.pg || [])
+						.filter((p) => /^[a-z0-9-]+$/.test(p))
+						.map((p) => COM + "rulings/" + p);
+					if (!comL.length) comL.push(COM + "rulings");
+					if (c.er)
+						comL.push(
+							c.en === "Ancient Fairy Dragon" ? COM + "functional-errata.html" : COM + "rulings/relevant-errata",
+						);
+					if (c.t && !c.g)
+						h +=
+							'<div class="meta">' +
+							esc(tyX(c)) +
+							kwH(c) +
+							(c.d ? T(" · seit ", " · since ") + esc(EN() ? c.d : deD(c.d)) : "") +
+							(c.fs
+								? T(" · 1. Set: ", " · 1st set: ") +
+									'<span class="fset" title="' +
+									T("erstes TCG-Set", "first TCG set") +
+									'">' +
+									esc(c.fs[1]) +
+									" (" +
+									esc(c.fs[0]) +
+									(c.fs[2] !== c.d ? ", " + esc(EN() ? c.fs[2] : deD(c.fs[2])) : "") +
+									")</span>"
+								: "") +
+							(c.pc ? ' <span class="pcm">· Passcode ' + pcH(c, pcQ(tight(q.value))) + "</span>" : "") +
+							(c.al ? T(" · früher: ", " · formerly: ") + esc(c.al.join(" / ")) : "") +
+							(c.ab
+								? T(" · Abkürzung: ", " · abbreviation: ") +
+									c.ab.map((a) => ksL(esc(a), T("Kartenkürzel", "Card Abbreviations"))).join(", ")
+								: "") +
+							"</div>";
+					if (c.g) {
+						h += c.x ? '<p class="txt">' + esc(c.x) + "</p>" : "";
+					} else h += '<div class="secs">';
+					h +=
+						'<section class="sec com"><div class="nt" role="button" tabindex="0" aria-expanded="true" title="' +
+						T("Abschnitt ein-/ausklappen", "Collapse/expand section") +
+						'">Edisonformat.com <span>(Historical, Pre-UTW Rulings)</span></div><div class="src">' +
+						T("Quelle:", "Source:") +
+						" " +
+						comL.map((u) => '<a href="' + u + '" target="_blank" rel="noopener">' + u + "</a>").join(" · ") +
+						"</div>";
+					if (!c.g && (c.x || c.ct || c.ctDe)) {
+						h += "<h2>" + (ED.g === "de" ? "Kartentext" : "Card Text") + "</h2>";
+						const tde = numDe(c.ct, numFix(c), c.dn);
+						h +=
+							(c.ct
+								? both(
+										'<pre class="ps" lang="en">' + mkWrap(esc(eff(circ(c.ct)))) + "</pre>",
+										tde ? '<pre class="ps">' + mkWrap(esc(eff(circ(tde)))) + "</pre>" : "",
+										false,
+									)
+								: '<pre class="ps">' + mkWrap(esc(eff(circ(tde)))) + "</pre>") + mkLeg(mkVis(c.ct, tde), sc);
+					}
+					if (c.pe)
+						h +=
+							'<details class="pe"><summary>' +
+							T("Gedruckter Text vor der Errata", "Printed text before errata") +
+							'</summary><pre class="ps" lang="en">' +
+							esc(eff(c.pe)) +
+							'</pre><div class="src">' +
+							T("Quelle:", "Source:") +
+							' <a href="https://github.com/GregorioCavulla/YGO_ProxyForge" target="_blank" rel="noopener">YGO_ProxyForge</a> ' +
+							T(
+								"(so stand der Text in der Edison-Zeit auf der Karte; nur Englisch)",
+								"(the text as printed on the card in the Edison era)",
+							) +
+							"</div></details>";
+					if (c.er)
+						h +=
+							"<h2>" +
+							(ED.g === "de" ? "Relevante funktionale Errata" : "Relevant Functional Errata") +
+							"" +
+							(c.erNote ? " – " + esc(c.erNote) : "") +
+							"</h2>" +
+							both(fixLinks(c.er), fixLinks(c.erDe), true);
+					if (c.r)
+						h +=
+							"<h2>" +
+							(ED.g === "de" ? "Karten-Rulings" : "Card Rulings") +
+							"</h2>" +
+							both(bx(fixLinks(c.r)), bx(fixLinks(c.rDe)), false) +
+							mkLeg(mkVis(c.r, c.rDe), sc);
+					if (!c.r && !c.er)
+						h +=
+							'<p class="none">' +
+							T(
+								"Für diese Karte stehen auf edisonformat.com keine individuellen Rulings.",
+								"edisonformat.com lists no individual rulings for this card.",
+							) +
+							"</p>";
+					if (c.r && !/<li/.test(c.r))
+						h +=
+							'<p class="none">' +
+							T(
+								"Auf edisonformat.com steht hier nur der Kartentext, keine einzelnen Rulings.",
+								"edisonformat.com only lists the card text here, no individual rulings.",
+							) +
+							"</p>";
+					if (c.y && c.g) h += yrf(c);
+					if (c.ar && c.g) h += arB(c);
+					h += "</section>" + (c.g ? "" : net(c)) + (c.fq ? faq(c) : "") + (c.g ? "" : "</div>");
+					h += repRow(c);
+					b.innerHTML = h;
+					return b;
+				}
+				// Passcode-Suche: fuehrende Nullen duerfen fehlen
+				const pcN = (p) => String(p).replace(/^0+(?=\d)/, "");
+				function pcQ(tq) {
+					return /^\d+$/.test(tq) ? tq : "";
+				}
+				const pcK = (c, pq) => {
+					for (const p of c.pc) {
+						if (p.startsWith(pq)) return p;
+						if (!/^0/.test(pq) && pcN(p).startsWith(pq)) return pcN(p);
+					}
+					return c.pc[0];
+				};
+				function pcH(c, pq) {
+					const s = c.pc.join(" / ");
+					if (!pq) return esc(s);
+					if (pq.length >= 4) {
+						const n = pcN(pq),
+							w = [pq];
+						if (n !== pq && !/^0+$/.test(pq) && c.pc.some((p) => pcN(p) === n)) w.push(n);
+						return hl(s, w);
+					}
+					return c.pc
+						.map((p) => {
+							if (p.startsWith(pq)) return "<mark>" + esc(pq) + "</mark>" + esc(p.slice(pq.length));
+							const z = p.length - pcN(p).length;
+							if (!/^0/.test(pq) && pcN(p).startsWith(pq))
+								return esc(p.slice(0, z)) + "<mark>" + esc(pq) + "</mark>" + esc(p.slice(z + pq.length));
+							return esc(p);
+						})
+						.join(" / ");
+				}
+				// Passcode-Treffer: reine Nullen woertlich; Teiltreffer hinter Namenstreffern (ganz 100, Anfang 48, Teil 45, kurz 40)
+				function pcS(c, pq) {
+					const z = /^0/.test(pq);
+					if (pq.length < 4) return c.pc.some((p) => p.startsWith(pq) || (!z && pcN(p).startsWith(pq))) ? 40 : 0;
+					const n = pcN(pq),
+						nz = !/^0+$/.test(pq);
+					return c.pc.reduce(
+						(m, p) =>
+							Math.max(
+								m,
+								p === pq || (nz && pcN(p) === n)
+									? 100
+									: p.startsWith(pq) || (!z && pcN(p).startsWith(pq))
+										? 48
+										: p.includes(pq)
+											? 45
+											: 0,
+							),
+						0,
+					);
+				}
+				// Volltext (Rulings, Texte, FAQs einer Karte) im Hintergrund vorbereiten
+				function ftB(c) {
+					if (c.ft === undefined)
+						c.ft = norm(
+							strip(c.r) +
+								" " +
+								strip(c.rDe) +
+								" " +
+								strip(c.er) +
+								" " +
+								strip(c.erDe) +
+								" " +
+								(c.x || "") +
+								" " +
+								(c.ct || "") +
+								" " +
+								(c.pe || "") +
+								" " +
+								(c.nr || "") +
+								" " +
+								(c.nrDe || "") +
+								" " +
+								(c.np || "") +
+								" " +
+								(c.npDe || "") +
+								" " +
+								(c.ds || []).join(" ") +
+								" " +
+								(c.dsDe || []).join(" ") +
+								" " +
+								(c.y || []).map((x) => x[0] + " " + x[1]).join(" ") +
+								" " +
+								(c.ar || []).map((x) => x[0] + " " + x[1]).join(" ") +
+								" " +
+								(c.cp || []).map((x) => x[0] + " " + x[1]).join(" ") +
+								" " +
+								(c.fq || [])
+									.map((j) => {
+										const it = F.items[j];
+										return (
+											it.q + " " + it.s + " " + it.a + " " + (it.qd || "") + " " + (it.sd || "") + " " + (it.ad || "")
+										);
+									})
+									.join(" "),
+						);
+					return c.ft;
+				}
+				let ftI = 0,
+					ftRun = false,
+					ftWait = false;
+				function ftWarm() {
+					if (ftRun || ftI >= C.length) return;
+					ftRun = true;
+					const ric = window.requestIdleCallback
+						? (f) => requestIdleCallback(f, { timeout: 150 })
+						: (f) => setTimeout(() => f({ timeRemaining: () => 10 }), 16);
+					const step = (d) => {
+						const end = performance.now() + (ftWait ? 45 : Math.max(8, Math.min(40, d.timeRemaining())));
+						while (ftI < C.length && performance.now() < end) ftB(C[ftI++]);
+						if (ftI < C.length) ric(step);
+						else {
+							ftRun = false;
+							if (ftWait) {
+								ftWait = false;
+								search();
+							}
+						}
+					};
+					ric(step);
+				}
+				let wantOpen = false, // Karte nach Kartenlink (#Name) aufklappen
+					openLater = false; // ... sobald die FAQ da ist (die Gruppe "Allgemeine FAQ" entsteht erst dann)
+				function hashOpen() {
+					const tq = tight(q.value);
+					if (!tq) return;
+					if (!res.length) {
+						if (!faqSt) openLater = true;
+						return;
+					}
+					const c = res[0];
+					if (res.length === 1 || tight(c.en) === tq || tight(c.de || "") === tq || c.abk.includes(tq)) {
+						const d = list.querySelector("details");
+						if (d && !d.open) d.open = true;
+					}
+				}
+				function search() {
+					$("qClear").hidden = !q.value;
+					const raw = ((r) => (/[\p{L}\p{N}]/u.test(r) ? r : ""))(q.value.trim());
+					const nq = norm(raw),
+						tq = tight(raw);
+					const only = $("onlyR").checked,
+						full = $("full").checked;
+					if (!(full && tq)) ftWait = false;
+					if (full && tq && ftI < C.length) {
+						ftWait = true;
+						ftWarm();
+						const m = T("Ruling-Text wird vorbereitet …", "Preparing ruling text …");
+						cnt.textContent = m;
+						list.innerHTML = ldBox(m);
+						shown = 0;
+						more.hidden = true;
+						return;
+					}
+					const words = nq.split(" ").filter(Boolean);
+					const lq = raw.toLowerCase();
+					const pcq = pcQ(tq);
+					// Deckliste aktiv: nur die Karten daraus (auch ohne Rulings); sonst wie gewohnt. Der genaue Name (oder die
+					// Abkürzung) einer Karte findet sie immer, auch ohne Rulings und ausserhalb der Deckliste (Kartenlinks)
+					const genau = (c) => tq && (tight(c.en) === tq || tight(c.de) === tq || c.abk.includes(tq));
+					let pool = deck ? C.filter((c) => deck.has(c.i) || genau(c)) : only ? C.filter((c) => c.hasR || genau(c)) : C;
+					const tp = $("topic").value;
+					if (tp) pool = pool.filter((c) => c.fq && c.fq.some((j) => F.items[j].t.includes(tp)));
+					const kfA = kfOn();
+					if (kfA) pool = pool.filter(kfOk);
+					if (!tq) {
+						res = pool;
+					} else {
+						const scored = [];
+						for (const c of pool) {
+							let s = 0,
+								pk = "";
+							const en = tight(c.en),
+								de = tight(c.de);
+							if (en === tq || de === tq)
+								s = lq && (c.en.toLowerCase() === lq || (c.de || "").toLowerCase() === lq) ? 101 : 100; // exakte Schreibweise vor Variante
+							else if (c.abk.includes(tq))
+								s = 99; // Abkürzung (MST, LADD …) direkt nach dem genauen Namen
+							else if (en.startsWith(tq) || de.startsWith(tq)) s = 80;
+							else if (c.k.includes(tq)) s = 60;
+							else if (words.every((w) => c.kw.includes(w))) s = 50;
+							else if (full) {
+								if (words.every((w) => ftB(c).includes(w))) s = 10;
+							}
+							if (pcq && c.pc) {
+								let ps = pcS(c, pcq);
+								if (ps && ps < 100 && full) ps /= 10;
+								if (ps > s) {
+									s = ps;
+									pk = pcK(c, pcq);
+								}
+							}
+							if (s) scored.push([s, c, pk]);
+						}
+						scored.sort(
+							(a, b) => b[0] - a[0] || (a[2] && b[2] ? a[2].localeCompare(b[2]) : 0) || a[1].en.localeCompare(b[1].en),
+						);
+						res = scored.map((x) => x[1]);
+					}
+					list.innerHTML = "";
+					shown = 0;
+					page();
+					if (!res.length) {
+						const b = [];
+						const k = (x, de, en) => '<button type="button" data-x="' + x + '">' + T(de, en) + "</button>";
+						if (tq && !full) b.push(k("full", "Auch im Ruling-Text suchen", "Also search ruling text"));
+						if (only && !deck) b.push(k("onlyR", "Auch Karten ohne Rulings zeigen", "Also show cards without rulings"));
+						if (tp) b.push(k("topic", "FAQ-Thema zurücksetzen", "Clear FAQ topic"));
+						if (kfA) b.push(k("kf", "Kartenfilter zurücksetzen", "Clear card filters"));
+						if (deck) b.push(k("deck", "Deckliste schließen (alle Karten)", "Close deck list (all cards)"));
+						const dm = pcq ? [] : dym(tq);
+						list.innerHTML =
+							'<div class="empty">' +
+							T("Keine Karte gefunden.", "No card found.") +
+							(dm.length
+								? '<div class="dym">' +
+									T("Meinten Sie: ", "Did you mean: ") +
+									dm
+										.map(
+											(c) =>
+												'<button type="button" data-n="' +
+												esc(c.en) +
+												'">' +
+												esc(ED.g === "de" && c.de ? c.de : c.en) +
+												"</button>",
+										)
+										.join(" ") +
+									"</div>"
+								: "") +
+							(b.length ? (dm.length ? "" : "<br>") + T("Tipp: ", "Tip: ") + b.join(" ") : "") +
+							"</div>";
+					}
+					const nf = (x) => x.toLocaleString(EN() ? "en-US" : "de-DE"),
+						aus = deck ? res.filter((c) => !deck.has(c.i)) : [],
+						tot = deck
+							? pool.length - pool.filter((c) => !deck.has(c.i)).length
+							: tp || only || kfA
+								? pool.length
+								: C.length;
+					cnt.textContent =
+						nf(res.length) +
+						T(" von ", " of ") +
+						nf(tot) +
+						(tp
+							? (tot === 1
+									? T(" Karte mit FAQ zu „", " card with FAQ on “")
+									: T(" Karten mit FAQ zu „", " cards with FAQ on “")) +
+								tl(tp) +
+								T("“ angezeigt.", "” shown.")
+							: deck
+								? tot === 1
+									? T(" Karte aus der Deckliste angezeigt.", " card from the deck list shown.")
+									: T(" Karten aus der Deckliste angezeigt.", " cards from the deck list shown.")
+								: tot === 1
+									? T(" Karte angezeigt.", " card shown.")
+									: T(" Karten angezeigt.", " cards shown."));
+					// über einen Kartenlink geöffnete Karte, die nicht in der Deckliste steht
+					if (aus.length)
+						cnt.textContent =
+							T("Nicht in der Deckliste: ", "Not in the deck list: ") +
+							aus.map((c) => cname(c)).join(", ") +
+							T(". Suchfeld leeren zeigt wieder die Liste.", ". Clear the search to see the list again.");
+					// bei DE+EN steht die Bedeutung zusätzlich auf Englisch dahinter; die Zahlen nur einmal
+					if (ED.g === "both" && !aus.length) {
+						cnt.textContent = cnt.textContent.replace(/\.$/, "");
+						const en = document.createElement("span");
+						en.className = "bi";
+						en.lang = "en";
+						en.textContent = tp ? "cards with FAQ shown" : deck ? "cards from the deck list shown" : "cards shown";
+						cnt.append(" · ", en);
+					}
+					if (!faqSt) cnt.append(T(" FAQs werden geladen …", " Loading FAQs …"));
+					if (window.edOptAct) window.edOptAct();
+					if (wantOpen) {
+						wantOpen = false;
+						hashOpen();
+					} else if (openLater && faqSt) {
+						// Kartenlink kam vor der FAQ (z. B. "Allgemeine FAQ"): erst jetzt, mit fertiger Trefferliste, aufklappen
+						// (nicht schon in faqDone: mit "Auch im Ruling-Text suchen" kommt die Liste erst nach dem Vorbereiten)
+						openLater = false;
+						hashOpen();
+					}
+					docT();
+				}
+				function page() {
+					const terms = q.value.trim().split(/\s+/).filter(Boolean);
+					const f = document.createDocumentFragment();
+					const n = pgN();
+					res.slice(shown, shown + n).forEach((c) => f.appendChild(render(c, terms)));
+					shown = Math.min(res.length, shown + n);
+					list.appendChild(f);
+					more.hidden = shown >= res.length;
+					more.textContent =
+						T("Mehr anzeigen (", "Show more (") +
+						(res.length - shown).toLocaleString(EN() ? "en-US" : "de-DE") +
+						T(" weitere)", " more)");
+				}
+				// alle Klicks in der Kartenliste: Tipp-Knoepfe, Themen-Chips, weitere FAQs, Regel- und Kartenlinks
+				list.addEventListener("click", (e) => {
+					const x = e.target.closest(".empty button[data-x]");
+					if (x) {
+						const k = x.dataset.x,
+							el = $(k);
+						if (k === "kf") {
+							kfReset();
+							search();
+							return;
+						}
+						if (k === "deck") {
+							deckShow(false);
+							return;
+						}
+						if (k === "full") el.checked = true;
+						else if (k === "onlyR") el.checked = false;
+						else el.value = "";
+						el.dispatchEvent(new Event("change"));
+						return;
+					}
+					const ch = e.target.closest(".chip");
+					if (ch) {
+						e.preventDefault();
+						$("topic").value = ch.dataset.t;
+						syncFaqTopic(true);
+						search();
+						window.scrollTo(0, 0);
+						return;
+					}
+					const fm = e.target.closest(".fmore");
+					if (fm) {
+						const d = fm.closest("details");
+						const c = C[+d.dataset.i];
+						const k = +fm.dataset.k,
+							w = fm.closest(".fmw");
+						const [h, n] = faqItems(c, k, FSTEP);
+						w.previousElementSibling.insertAdjacentHTML("beforeend", h);
+						const k2 = d.querySelectorAll(".sec.faq .qa").length;
+						const fo = document.activeElement === fm;
+						if (k2 >= n) w.remove();
+						else {
+							w.outerHTML = fmoreH(k2, n);
+							if (fo) d.querySelector(".fmore").focus();
+						}
+						return;
+					}
+					const dy = e.target.closest(".dym button[data-n]");
+					if (dy) {
+						openCard(dy.dataset.n);
+						return;
+					}
+					const sh = e.target.closest(".shr");
+					if (sh) {
+						share(C[+sh.closest("details").dataset.i], sh);
+						return;
+					}
+					const jb = e.target.closest(".jmp button[data-j]");
+					if (jb) {
+						jump(jb);
+						return;
+					}
+					const rl = e.target.closest("a.rl");
+					if (rl) {
+						e.preventDefault();
+						navPush("#rules/" + rl.dataset.r);
+						setView("rules", rl.dataset.r);
+						return;
+					}
+					const a = e.target.closest("a.x");
+					if (a) {
+						e.preventDefault();
+						openCard(a.dataset.n);
+					}
+				});
+				// Filter loesen, die die Karte eines Kartenlinks ausblenden wuerden (sonst "Keine Karte gefunden"): das FAQ-Thema,
+				// wenn die Karte keine FAQ dazu hat, und die Kartenfilter (Kartenart, Attribut, Typ, Stufe), wenn sie nicht passt.
+				// Eine Karte ausserhalb einer geprüften Deckliste zeigt search() trotzdem (exakter Name).
+				function topicFit(n) {
+					const tp = $("topic").value,
+						tn = tight(n),
+						gleich = (c) => tight(c.en) === tn || tight(c.de) === tn || c.abk.includes(tn);
+					if (tp && !C.some((c) => gleich(c) && c.fq && c.fq.some((j) => F.items[j].t.includes(tp))))
+						$("topic").value = "";
+					syncFaqTopic(true);
+					if (kfOn() && !C.some((c) => gleich(c) && kfOk(c))) kfReset();
+				}
+				// Karte aus einem Link (Kartenliste, FAQ, Regeln) in der Kartensuche oeffnen
+				function openCard(n) {
+					navPush("#" + encodeURIComponent(n));
+					setView("cards");
+					topicFit(n);
+					q.value = n;
+					search();
+					const f = list.querySelector("details");
+					if (f) {
+						f.open = true;
+						f.querySelector("summary").focus({ preventScroll: true });
+					}
+					window.scrollTo(0, 0);
+				}
+				let tm;
+				q.addEventListener("input", () => {
+					openLater = false;
+					$("qClear").hidden = !q.value;
+					clearTimeout(tm);
+					tm = setTimeout(() => {
+						search();
+						qHash();
+					}, 80);
+				});
+				$("qClear").addEventListener("click", () => {
+					q.value = "";
+					search();
+					qHash();
+					q.focus();
+				});
+				document.addEventListener("edgl", () => {
+					const b = $("qClear");
+					b.setAttribute("aria-label", b.title);
+				});
+				$("qClear").setAttribute("aria-label", $("qClear").title);
+				function qUrl() {
+					const v = q.value.trim();
+					return (
+						location.pathname +
+						location.search +
+						(v && !/^(rules|faq)/.test(v) ? "#" + encodeURIComponent(q.value) : "")
+					);
+				}
+				function qHash() {
+					if (curV() !== "cards") return;
+					try {
+						history.replaceState({ v: "cards", q: q.value }, "", qUrl());
+					} catch (e) {}
+				}
+				["onlyR", "full", "open", "lang"].forEach((id) => $(id).addEventListener("change", search));
+				$("topic").addEventListener("change", () => {
+					syncFaqTopic(true);
+					search();
+				});
+				$("optT").addEventListener("click", ftWarm);
+				$("full").addEventListener("change", () => {
+					if ($("full").checked) ftWarm();
+				});
+				function topicOpts() {
+					const cnt = {};
+					F.items.forEach((it) => it.t.forEach((x) => (cnt[x] = (cnt[x] || 0) + 1)));
+					const sel = $("topic");
+					const v = sel.value;
+					sel.querySelectorAll('option[value]:not([value=""])').forEach((o) => o.remove());
+					Object.keys(cnt)
+						.sort((a, b) => cnt[b] - cnt[a])
+						.forEach((x) => {
+							const o = document.createElement("option");
+							o.value = x;
+							o.textContent = tl(x) + " (" + cnt[x] + ")";
+							sel.appendChild(o);
+						});
+					sel.value = v;
+				}
+				function setLay(l) {
+					document.body.classList.toggle("side", l === "side");
+					document.querySelectorAll("#lay button").forEach((b) => b.classList.toggle("on", b.dataset.l === l));
+					try {
+						localStorage.setItem("edLay", l);
+					} catch (e) {}
+				}
+				let L0 = "stack";
+				try {
+					L0 = localStorage.getItem("edLay") || "stack";
+				} catch (e) {}
+				setLay(L0);
+				$("lay").addEventListener("click", (e) => {
+					const b = e.target.closest("button");
+					if (b) setLay(b.dataset.l);
+				});
+				more.addEventListener("click", page);
+
+				// ---- Kartenwerte (tools/kartenwerte.py): Art, Attribut, Typ, Stufe, ATK/DEF in der Karte und als Filter ----
+				// Spielbegriffe wie ty(): Deutsch nur bei "DE", sonst Englisch
+				const gt = (de, en) => (ED.g === "de" ? de : en);
+				const ATDE = {
+					DARK: "FINSTERNIS",
+					LIGHT: "LICHT",
+					EARTH: "ERDE",
+					WATER: "WASSER",
+					FIRE: "FEUER",
+					WIND: "WIND",
+					DIVINE: "GÖTTLICH",
+				};
+				const RADE = {
+					Aqua: "Aqua",
+					Beast: "Ungeheuer",
+					"Beast-Warrior": "Ungeheuer-Krieger",
+					Dinosaur: "Dinosaurier",
+					Dragon: "Drache",
+					Fairy: "Fee",
+					Fiend: "Unterweltler",
+					Fish: "Fisch",
+					Insect: "Insekt",
+					Machine: "Maschine",
+					Plant: "Pflanze",
+					Psychic: "Psi",
+					Pyro: "Pyro",
+					Reptile: "Reptil",
+					Rock: "Fels",
+					"Sea Serpent": "Seeschlange",
+					Spellcaster: "Hexer",
+					Thunder: "Donner",
+					Warrior: "Krieger",
+					"Winged Beast": "Geflügeltes Ungeheuer",
+					Zombie: "Zombie",
+					"Divine-Beast": "Göttliches Ungeheuer",
+				};
+				const STDE = {
+					s: {
+						Normal: ["Normale Zauberkarte", "Normal Spell Card"],
+						"Quick-Play": ["Schnellzauberkarte", "Quick-Play Spell Card"],
+						Continuous: ["Permanente Zauberkarte", "Continuous Spell Card"],
+						Equip: ["Ausrüstungszauberkarte", "Equip Spell Card"],
+						Field: ["Feldzauberkarte", "Field Spell Card"],
+						Ritual: ["Ritualzauberkarte", "Ritual Spell Card"],
+					},
+					t: {
+						Normal: ["Normale Fallenkarte", "Normal Trap Card"],
+						Continuous: ["Permanente Fallenkarte", "Continuous Trap Card"],
+						Counter: ["Konterfallenkarte", "Counter Trap Card"],
+					},
+				};
+				// m Monster, s Zauber, t Falle, "" Gruppe
+				const kind = (c) => (c.g ? "" : /Spell/.test(c.t) ? "s" : /Trap/.test(c.t) ? "t" : c.at ? "m" : "");
+				function tyX(c) {
+					const k = kind(c),
+						st = (k === "s" || k === "t") && c.ra && STDE[k][c.ra];
+					return st ? gt(st[0], st[1]) : ty(c.t);
+				}
+				function kwH(c) {
+					if (kind(c) !== "m") return "";
+					const v = (x) => (x < 0 ? "?" : String(x)),
+						o = [];
+					if (c.at) o.push(gt(ATDE[c.at] || c.at, c.at));
+					if (c.lv != null) o.push(gt("Stufe ", "Level ") + c.lv);
+					if (c.ra) o.push(gt(RADE[c.ra] || c.ra, c.ra));
+					if (c.ak != null) o.push("ATK " + v(c.ak) + " / DEF " + v(c.df));
+					return o.length ? ' · <span class="kw">' + esc(o.join(" · ")) + "</span>" : "";
+				}
+				// Schild zielt / zielt nicht (tools/zielt.py, Quelle edisonrulings.org); bei Monstern ohne Effekt nicht.
+				// Welcher Effekt zielt (.tgd), zeigt das Schild nur bei geöffneter Karte (CSS), zugeklappt bleibt es kurz.
+				function tgH(c) {
+					if (c.tg == null || /^Normal/.test(c.t || "")) return "";
+					const n = EN() ? c.tgn : c.tgnDe || c.tgn;
+					return (
+						'<span class="tag tg ' +
+						(c.tg ? (n ? "t1 tgl" : "t1") : "t0") +
+						'" title="' +
+						esc(
+							T(
+								"Bestimmt die Karte ein Ziel? Quelle: edisonrulings.org",
+								"Does the card target? Source: edisonrulings.org",
+							),
+						) +
+						'">' +
+						(c.tg
+							? "🎯 " + T("Zielt", "Targets") + (n ? '<span class="tgd">: ' + esc(n) + "</span>" : "")
+							: T("Zielt nicht", "Does not target")) +
+						"</span>"
+					);
+				}
+				const KF = ["fArt", "fAt", "fRa", "fLv"];
+				const ART = [
+					[
+						["Monster", "Monsters"],
+						[
+							["m", "Monster (alle)", "Monsters (all)"],
+							["m:Normal", "Normale Monster", "Normal Monsters"],
+							["m:Fusion", "Fusionsmonster", "Fusion Monsters"],
+							["m:Synchro", "Synchromonster", "Synchro Monsters"],
+							["m:Ritual", "Ritualmonster", "Ritual Monsters"],
+							["m:Tuner", "Empfängermonster", "Tuner Monsters"],
+							["m:Flip", "Flippeffektmonster", "Flip Effect Monsters"],
+							["m:Gemini", "Zwillingsmonster", "Gemini Monsters"],
+							["m:Union", "Union-Monster", "Union Monsters"],
+							["m:Spirit", "Spiritmonster", "Spirit Monsters"],
+							["m:Toon", "Toonmonster", "Toon Monsters"],
+						],
+					],
+					[
+						["Zauberkarten", "Spell Cards"],
+						[
+							["s", "Zauberkarten (alle)", "Spell Cards (all)"],
+							["s:Normal", "Normale Zauber", "Normal Spells"],
+							["s:Quick-Play", "Schnellzauber", "Quick-Play Spells"],
+							["s:Continuous", "Permanente Zauber", "Continuous Spells"],
+							["s:Equip", "Ausrüstungszauber", "Equip Spells"],
+							["s:Field", "Feldzauber", "Field Spells"],
+							["s:Ritual", "Ritualzauber", "Ritual Spells"],
+						],
+					],
+					[
+						["Fallenkarten", "Trap Cards"],
+						[
+							["t", "Fallenkarten (alle)", "Trap Cards (all)"],
+							["t:Normal", "Normale Fallen", "Normal Traps"],
+							["t:Continuous", "Permanente Fallen", "Continuous Traps"],
+							["t:Counter", "Konterfallen", "Counter Traps"],
+						],
+					],
+				];
+				function kfArt(c, v) {
+					const [k, s] = v.split(":");
+					if (kind(c) !== k) return false;
+					return !s || (k === "m" ? (c.t || "").includes(s) : c.ra === s);
+				}
+				const kfOn = () => KF.some((id) => $(id).value);
+				function kfOk(c) {
+					const a = $("fArt").value,
+						at = $("fAt").value,
+						ra = $("fRa").value,
+						lv = $("fLv").value;
+					if (a && !kfArt(c, a)) return false;
+					if ((at || ra || lv) && kind(c) !== "m") return false;
+					return !(at && c.at !== at) && !(ra && c.ra !== ra) && !(lv && String(c.lv) !== lv);
+				}
+				function kfReset() {
+					KF.forEach((id) => ($(id).value = ""));
+				}
+				// Auswahl der Kartenfilter neu füllen. Spielbegriffe wie in der Infozeile der Karte (gt: Deutsch nur bei "DE").
+				// Die Zahlen in Klammern zählen wie die Liste: bei "nur Karten mit Rulings" nur diese Karten.
+				function kfOpts() {
+					const o = (v, t) => '<option value="' + esc(v) + '">' + esc(t) + "</option>",
+						all = o("", T("alle", "all")),
+						loc = ED.g === "de" ? "de" : "en",
+						B = $("onlyR").checked ? C.filter((c) => c.hasR) : C;
+					const fill = (id, h) => {
+						const s = $(id),
+							v = s.value;
+						s.innerHTML = h;
+						s.value = v;
+						if (s.value !== v) s.value = "";
+					};
+					const zahl = (f) => {
+						const m = {};
+						B.forEach((c) => {
+							const k = kind(c) === "m" ? f(c) : null;
+							if (k != null && k !== "") m[k] = (m[k] || 0) + 1;
+						});
+						return m;
+					};
+					fill(
+						"fArt",
+						all +
+							ART.map(
+								([g, a]) =>
+									'<optgroup label="' +
+									esc(gt(g[0], g[1])) +
+									'">' +
+									a
+										.map(([v, de, en]) => {
+											const n = B.reduce((s, c) => s + (kfArt(c, v) ? 1 : 0), 0);
+											return n ? o(v, gt(de, en) + " (" + n + ")") : "";
+										})
+										.join("") +
+									"</optgroup>",
+							).join(""),
+					);
+					const at = zahl((c) => c.at),
+						ra = zahl((c) => c.ra),
+						lv = zahl((c) => c.lv);
+					const srt = (m, L) =>
+						Object.keys(m)
+							.map((k) => [k, L(k)])
+							.sort((a, b) => a[1].localeCompare(b[1], loc))
+							.map(([k, l]) => o(k, l + " (" + m[k] + ")"))
+							.join("");
+					fill("fAt", all + srt(at, (k) => gt(ATDE[k] || k, k)));
+					fill("fRa", all + srt(ra, (k) => gt(RADE[k] || k, k)));
+					fill(
+						"fLv",
+						all +
+							Object.keys(lv)
+								.sort((a, b) => a - b)
+								.map((k) => o(k, k + " (" + lv[k] + ")"))
+								.join(""),
+					);
+				}
+				kfOpts();
+				KF.forEach((id) => $(id).addEventListener("change", search));
+				// "nur Karten mit Rulings" ändert die Zahlen; fällt dabei eine gewählte Auswahl weg, die Liste neu suchen
+				$("onlyR").addEventListener("change", () => {
+					const v = KF.map((id) => $(id).value).join("|");
+					kfOpts();
+					if (KF.map((id) => $(id).value).join("|") !== v) search();
+				});
+
+				// ---- "Meinten Sie …?" bei Tippfehlern (keine Karte gefunden) ----
+				// Abstand nach Damerau (Tauschen zweier Buchstaben zählt 1), bricht ab, sobald er über max liegt
+				function osa(a, b, max) {
+					const la = a.length,
+						lb = b.length;
+					if (Math.abs(la - lb) > max) return max + 1;
+					let p2 = null,
+						p = [];
+					for (let j = 0; j <= lb; j++) p[j] = j;
+					for (let i = 1; i <= la; i++) {
+						const cur = [i];
+						let mn = i;
+						for (let j = 1; j <= lb; j++) {
+							let v = Math.min(p[j] + 1, cur[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+							if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, p2[j - 2] + 1);
+							cur[j] = v;
+							if (v < mn) mn = v;
+						}
+						if (mn > max) return max + 1;
+						p2 = p;
+						p = cur;
+					}
+					return p[lb];
+				}
+				// bis zu 3 Karten, deren Name (DE, EN, früher) dem Suchtext ähnelt; Namensanfang zählt einen halben Fehler mehr
+				function dym(tq) {
+					if (tq.length < 4) return [];
+					const max = tq.length < 5 ? 1 : tq.length < 9 ? 2 : 3,
+						best = [];
+					for (const c of C) {
+						if (c.gf) continue;
+						let d = max + 1;
+						for (const k of c.k.split("|")) {
+							if (!k) continue;
+							d = Math.min(d, osa(tq, k, max));
+							for (let L = tq.length - 1; L <= tq.length + 1; L++)
+								if (L >= 4 && L < k.length) d = Math.min(d, osa(tq, k.slice(0, L), max) + 0.5);
+						}
+						if (d <= max) best.push([d, c]);
+					}
+					best.sort((a, b) => a[0] - b[0] || b[1].hasR - a[1].hasR || a[1].en.localeCompare(b[1].en));
+					return best.slice(0, 3).map((x) => x[1]);
+				}
+
+				// ---- Werkzeugzeile oben in jeder Karte: Link teilen, zu den Abschnitten springen ----
+				const cname = (c) => (ED.g === "de" && c.de ? c.de : c.en);
+				const shrL = () => "🔗 " + T("Link teilen", "Share link");
+				// Knopf "Link teilen": unten in der Karte links in der Zeile von "Fehler melden" (repRow)
+				function shrB() {
+					return (
+						'<button type="button" class="repb shr" title="' +
+						esc(
+							T(
+								"Link zu dieser Karte kopieren oder teilen (mit Vorschau in WhatsApp, Discord …)",
+								"Copy or share a link to this card (with preview in WhatsApp, Discord …)",
+							),
+						) +
+						'">' +
+						shrL() +
+						"</button>"
+					);
+				}
+				function repRow(c) {
+					return window.ED_GH ? ED_GH.card(c, shrB()) : '<div class="repr">' + shrB() + "</div>";
+				}
+				// Sprungknöpfe oben in der Karte (nur bei mindestens zwei Abschnitten)
+				function ctools(c) {
+					const s = [];
+					// am Handy nur ".com", ".net" und "ygoretro" (CSS blendet "edisonformat" und "format" aus)
+					if (!c.gf) s.push(["com", '<span class="lg">edisonformat</span>.com']);
+					if (!c.g) s.push(["net", '<span class="lg">edisonformat</span>.net']);
+					// lila Kasten von ygoretroformat (steht im .net-Abschnitt, bei Gruppen im .com-Abschnitt)
+					if (c.y) s.push(["yrf", 'ygoretro<span class="lg">format</span>']);
+					if (c.fq) s.push(["faq", "FAQ (" + c.fq.length + ")"]);
+					if (s.length < 2) return "";
+					return (
+						'<div class="ctools"><span class="jmp"><span>' +
+						T("Springen zu:", "Jump to:") +
+						"</span>" +
+						s.map(([k, l]) => '<button type="button" data-j="' + k + '">' + l + "</button>").join("") +
+						"</span></div>"
+					);
+				}
+				function shareUrl(c) {
+					const site = window.ED_GH && ED_GH.SITE;
+					if (site && !c.gf && location.hostname === new URL(site).hostname)
+						return site + "k/" + ED_GH.slug(c.en) + "/";
+					return location.href.split("#")[0] + "#" + encodeURIComponent(c.en);
+				}
+				function share(c, b) {
+					const u = shareUrl(c),
+						t = cname(c) + " – Edison-Format Rulings";
+					const zeig = (m) => {
+						b.textContent = m;
+						clearTimeout(b._t);
+						b._t = setTimeout(() => (b.textContent = shrL()), 2500);
+					};
+					const manuell = () => {
+						// weder Teilen noch Zwischenablage: Link zum Markieren anzeigen
+						let i = b.parentNode.querySelector(".shrU");
+						if (!i) {
+							i = document.createElement("input");
+							i.className = "shrU";
+							i.readOnly = true;
+							i.setAttribute("aria-label", T("Link zu dieser Karte", "Link to this card"));
+							b.after(i);
+						}
+						i.value = u;
+						i.focus();
+						i.select();
+					};
+					if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+						navigator.share({ title: t, url: u }).catch((e) => {
+							if (!e || e.name !== "AbortError") manuell();
+						});
+						return;
+					}
+					const alt = () => {
+						const ta = document.createElement("textarea");
+						ta.value = u;
+						ta.setAttribute("readonly", "");
+						ta.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+						document.body.appendChild(ta);
+						ta.select();
+						let ok = false;
+						try {
+							ok = document.execCommand("copy");
+						} catch (e) {}
+						ta.remove();
+						b.focus();
+						if (ok) zeig("✓ " + T("Link kopiert", "Link copied"));
+						else manuell();
+					};
+					if (navigator.clipboard && window.isSecureContext)
+						navigator.clipboard.writeText(u).then(() => zeig("✓ " + T("Link kopiert", "Link copied")), alt);
+					else alt();
+				}
+				function jump(b) {
+					const k = b.dataset.j,
+						bd = b.closest(".body");
+					// Ziel: ein Abschnitt (.sec.com/.net/.faq) oder der lila ygoretroformat-Kasten in einem Abschnitt
+					const s = k === "yrf" ? bd.querySelector(".yrf:not(.arc)") : bd.querySelector(".sec." + k);
+					if (!s) return;
+					const sec = s.closest(".sec"),
+						nt = sec && sec.querySelector(".nt");
+					if (sec && sec.classList.contains("zu") && nt) nt.click();
+					// am Handy bleibt die Abschnitts-Überschrift oben kleben: der Kasten muss darunter stehen, nicht dahinter
+					if (k === "yrf") {
+						const st = nt && getComputedStyle(nt).position === "sticky" ? nt.getBoundingClientRect().height : 0;
+						s.style.scrollMarginTop = "calc(var(--hdrH, 0px) + " + Math.ceil(10 + st) + "px)";
+					}
+					s.scrollIntoView({
+						block: "start",
+						behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+					});
+					const f = k === "yrf" ? s.querySelector(".yt") : nt;
+					if (f) f.focus({ preventScroll: true });
+				}
+				// Titel im Browser-Tab: geöffnete Karte, Regelthema oder FAQ (beim Teilen und in Lesezeichen erkennbar)
+				const T0 = document.title;
+				function docT() {
+					let t = "";
+					const v = curV();
+					if (v === "cards") {
+						const d = list.querySelector("details.c[open]");
+						if (d && !($("open").checked && res.length > 1)) t = cname(C[+d.dataset.i]);
+					} else if (v === "faq") t = T("FAQ (Karten-Interaktionen)", "FAQ (Card Interactions)");
+					else {
+						const r = R.topics.find((x) => x.id === curRule);
+						t = r ? (EN() ? r.t : r.td || r.t) : T("Regeln", "Rules");
+					}
+					const n = t ? t + " – Edison-Format Rulings" : T0;
+					if (document.title !== n) document.title = n;
+				}
+				list.addEventListener("toggle", docT, true);
+
+				// ---- Tastatur: "/" springt ins Suchfeld der Ansicht (bei den Regeln ins Suchfeld des Menüs), Esc leert es ----
+				document.addEventListener("keydown", (e) => {
+					if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+					const t = e.target;
+					if (t && t.closest && t.closest("input,textarea,select,[contenteditable]:not([contenteditable='false'])"))
+						return;
+					e.preventDefault();
+					if (curV() === "rules" && !$("rnav").classList.contains("open") && !$("rq").offsetWidth)
+						$("rnav").querySelector(".rnt").click();
+					const f = curV() === "faq" ? $("fqq") : curV() === "rules" ? $("rq") : q;
+					f.focus();
+					f.select();
+				});
+				q.addEventListener("keydown", (e) => {
+					if (e.key !== "Escape" || !q.value) return;
+					e.preventDefault();
+					q.value = "";
+					search();
+					qHash();
+				});
+
+				// ---- Deckliste prüfen: Text ("3 Kartenname", "Name x3", Passcodes), .ydk-Datei oder ydke://-Link ----
+				let deck = null, // Kartennummern (c.i) der geprüften Liste; null = Liste nicht aktiv
+					deckR = null; // letztes Ergebnis (für den Sprachwechsel)
+				// PCX: Passcode -> Karte; NML: Name genau (klein, ohne doppelte Leerzeichen) -> Karte; NMX: Name ohne Leer- und
+				// Satzzeichen -> Karte (so wie die Suche vergleicht). NML zuerst: "Raimei" und "Rai-Mei" sind zwei Karten.
+				const PCX = new Map(),
+					NML = new Map(),
+					NMX = new Map();
+				const klein = (x) =>
+					String(x || "")
+						.toLowerCase()
+						.replace(/\s+/g, " ")
+						.trim();
+				C.forEach((c) => {
+					if (c.g) return;
+					(c.pc || []).forEach((p) => PCX.set(pcN(p), c));
+					[c.en, c.de, ...(c.al || [])].forEach((n) => n && !NML.has(klein(n)) && NML.set(klein(n), c));
+					c.k.split("|").forEach((k) => k && !NMX.has(k) && NMX.set(k, c));
+				});
+				{
+					const ab = new Map();
+					C.forEach((c) => c.abk.forEach((a) => ab.set(a, ab.has(a) ? null : c)));
+					ab.forEach((c, a) => c && !NMX.has(a) && NMX.set(a, c)); // nur eindeutige Abkürzungen
+				}
+				const EXTRA = (c) => /Fusion|Synchro/.test(c.t || "");
+				function deckParse(txt) {
+					const z = { main: new Map(), extra: new Map(), side: new Map() },
+						bad = [];
+					const add = (w, c, n) => z[w].set(c, (z[w].get(c) || 0) + n);
+					txt = String(txt || "");
+					const y = /ydke:\/\/([A-Za-z0-9+/=]*)!([A-Za-z0-9+/=]*)!([A-Za-z0-9+/=]*)/.exec(txt);
+					if (y) {
+						["main", "extra", "side"].forEach((w, i) => {
+							let b = "";
+							try {
+								b = atob(y[i + 1]);
+							} catch (e) {}
+							for (let j = 0; j + 3 < b.length; j += 4) {
+								const p = String(
+									(b.charCodeAt(j) |
+										(b.charCodeAt(j + 1) << 8) |
+										(b.charCodeAt(j + 2) << 16) |
+										(b.charCodeAt(j + 3) << 24)) >>>
+										0,
+								);
+								const c = PCX.get(pcN(p));
+								if (c) add(w, c, 1);
+								else bad.push(p);
+							}
+						});
+						return { z, bad };
+					}
+					let w = "main";
+					for (let line of txt.split(/\r?\n/)) {
+						line = line.replace(/\s+/g, " ").trim();
+						if (!line) continue;
+						const lo = line.toLowerCase();
+						if (/^#\s*main/.test(lo)) w = "main";
+						else if (/^#\s*extra/.test(lo)) w = "extra";
+						else if (/^!\s*side/.test(lo)) w = "side";
+						if (/^(#|!|\/\/)/.test(line)) continue;
+						const l0 = line.replace(/^[-*•·]\s*/, "");
+						const wer = (x) => {
+							x = x.replace(/^["„“”']+|["„“”']+$/g, "").trim();
+							return /^\d{5,9}$/.test(x) ? PCX.get(pcN(x)) : NML.get(klein(x)) || NMX.get(tight(x));
+						};
+						// zuerst die ganze Zeile (Namen wie "7 Colored Fish"), dann "3 Name", "3x Name", "Name x3", "Name (x3)"
+						let n = 1,
+							nm = l0,
+							c = wer(l0),
+							m;
+						if (!c && (m = /^(\d{1,2})\s*[x×]?\s+(.+)$/i.exec(l0))) [n, nm, c] = [+m[1], m[2], wer(m[2])];
+						if (!c && (m = /^(.+?)\s*\(?\s*[x×]\s*(\d{1,2})\s*\)?$/i.exec(l0))) [n, nm, c] = [+m[2], m[1], wer(m[1])];
+						if (c) {
+							add(w, c, n);
+							continue;
+						}
+						// Überschriften wie "Main Deck:", "Extra Deck (6)", "Side", "Monsters (17)", "Monster Cards", "Effect Monsters",
+						// "Zauber:", "Fusion", "Synchromonster" (Zahlen, Klammern und "Cards"/"Karten" zählen nicht)
+						const hd = lo
+							.replace(/[\d():\-–—[\]]+/g, " ")
+							.replace(/\b(?:cards?|karten)\b/g, " ")
+							.replace(/\s+/g, " ")
+							.trim();
+						const hDeck = /^(?:(main|haupt|extra|side|neben) ?)?(?:deck)?$/.exec(hd),
+							hExtra = /^(?:fusions?|synchros?)(?: ?monsters?)?$/.test(hd),
+							hArt =
+								/^(?:(?:effect|effekt|normal|normale|ritual|tuner|flipp?|union|spirit|toon|gemini|zwillings|empfänger) ?)?(?:monsters?|monsterkarten)$|^(?:spells?|traps?|zauber(?:karten)?|fallen(?:karten)?)$/.test(
+									hd,
+								);
+						if (!hd || !(hDeck || hExtra || hArt)) bad.push(l0);
+						else if (hDeck && hDeck[1])
+							w = { main: "main", haupt: "main", extra: "extra", side: "side", neben: "side" }[hDeck[1]];
+						else if (hExtra && w === "main") w = "extra"; // "Fusion"/"Synchro" ohne eigene Überschrift "Extra Deck"
+					}
+					return { z, bad };
+				}
+				function deckCheck() {
+					const txt = $("deckIn").value;
+					try {
+						localStorage.setItem("edDeck", txt);
+					} catch (e) {}
+					deckR = deckParse(txt);
+					const all = deckOut();
+					deck = all.size ? new Set([...all.keys()].map((c) => c.i)) : null;
+					document.body.classList.toggle("deckOn", !!deck);
+					$("deckEd").hidden = !deck;
+					$("deckForm").hidden = !!deck;
+					q.value = "";
+					qHash();
+					search();
+					if (deck) $("deckOut").focus({ preventScroll: true });
+				}
+				// Ergebnis der Prüfung als Text (auch nach einem Sprachwechsel); gibt alle Karten mit Anzahl zurück
+				function deckOut() {
+					const { z, bad } = deckR;
+					const sum = (m) => [...m.values()].reduce((a, b) => a + b, 0);
+					const nM = sum(z.main),
+						nE = sum(z.extra),
+						nS = sum(z.side);
+					const all = new Map();
+					[z.main, z.extra, z.side].forEach((m) => m.forEach((n, c) => all.set(c, (all.get(c) || 0) + n)));
+					const nm = (c) => T("„", "“") + esc(cname(c)) + T("“", "”");
+					const P = []; // Probleme
+					if (all.size) {
+						if (nM < 40 || nM > 60)
+							P.push(
+								T("Main Deck: ", "Main Deck: ") +
+									nM +
+									(nM === 1 ? T(" Karte", " card") : T(" Karten", " cards")) +
+									T(" – erlaubt sind 40 bis 60.", " – 40 to 60 allowed."),
+							);
+						if (nE > 15)
+							P.push(T("Extra Deck: ", "Extra Deck: ") + nE + T(" Karten – höchstens 15.", " cards – 15 at most."));
+						if (nS > 15)
+							P.push(T("Side Deck: ", "Side Deck: ") + nS + T(" Karten – höchstens 15.", " cards – 15 at most."));
+					}
+					all.forEach((n, c) => {
+						const lim = c.b == null ? 3 : [0, 1, 2, 0][c.b];
+						if (c.b === 0 || c.b === 3)
+							P.push(nm(c) + " – " + T("Edison-Bannliste: ", "Edison banlist: ") + BANL[c.b] + " (" + BANX[c.b] + ").");
+						else if (n > lim)
+							P.push(
+								nm(c) +
+									": " +
+									n +
+									T(" Exemplare – ", " copies – ") +
+									(c.b != null
+										? T("Edison-Bannliste: ", "Edison banlist: ") + BANL[c.b] + " (" + BANX[c.b] + ")."
+										: T("höchstens 3.", "3 at most.")),
+							);
+					});
+					z.main.forEach((n, c) => {
+						if (EXTRA(c))
+							P.push(
+								nm(c) +
+									T(" gehört ins Extra Deck, nicht ins Main Deck.", " belongs in the Extra Deck, not the Main Deck."),
+							);
+					});
+					z.extra.forEach((n, c) => {
+						if (!EXTRA(c))
+							P.push(
+								nm(c) +
+									T(" gehört ins Main Deck, nicht ins Extra Deck.", " belongs in the Main Deck, not the Extra Deck."),
+							);
+					});
+					let h = "";
+					if (!all.size && !bad.length) h = "<p>" + T("Keine Karten erkannt.", "No cards recognised.") + "</p>";
+					else {
+						h +=
+							'<p class="dkSum"><b>Main ' +
+							nM +
+							" · Extra " +
+							nE +
+							" · Side " +
+							nS +
+							"</b> – " +
+							all.size +
+							(all.size === 1
+								? T(" verschiedene Karte", " different card")
+								: T(" verschiedene Karten", " different cards")) +
+							"</p>";
+						if (bad.length) {
+							const sg = (x) => {
+								// Vorschlag ohne Anzahl ("3 Name", "Name x3")
+								const n = x.replace(/^\d{1,2}\s*[x×]?\s+/i, "").replace(/\s*\(?\s*[x×]\s*\d{1,2}\s*\)?$/i, ""),
+									d = /^\d+$/.test(n) ? [] : dym(tight(n));
+								return d.length ? T(" (meinten Sie „", " (did you mean “") + esc(cname(d[0])) + T("“?)", "”?)") : "";
+							};
+							P.push(
+								T(
+									"Nicht erkannt (nicht im Edison-Format oder Tippfehler): ",
+									"Not recognised (not in the Edison format or a typo): ",
+								) +
+									bad
+										.slice(0, 20)
+										.map((x) => T("„", "“") + esc(x) + T("“", "”") + sg(x))
+										.join(", ") +
+									(bad.length > 20 ? " …" : ""),
+							);
+						}
+						h += P.length
+							? '<ul class="dkP">' + P.map((x) => "<li>" + x + "</li>").join("") + "</ul>"
+							: '<p class="dkOk">✓ ' +
+								T("Bannliste, Anzahl und Deckgröße sind in Ordnung.", "Banlist, copies and deck size are fine.") +
+								"</p>";
+						if (all.size)
+							h +=
+								'<p class="dkN">' +
+								T(
+									"Unten stehen jetzt nur die Karten aus dieser Liste, mit allen Rulings und FAQs. Schließen (✕) zeigt wieder alle Karten.",
+									"Below are now only the cards from this list, with all rulings and FAQs. Close (✕) shows all cards again.",
+								) +
+								"</p>";
+					}
+					$("deckOut").innerHTML = h;
+					return all;
+				}
+				function deckShow(o) {
+					$("deckBox").hidden = !o;
+					$("deckT").setAttribute("aria-expanded", String(o));
+					if (o) {
+						$("deckForm").hidden = !!deck;
+						window.scrollTo(0, 0);
+						if (!deck) $("deckIn").focus({ preventScroll: true });
+					} else if (deck) {
+						deck = deckR = null;
+						document.body.classList.remove("deckOn");
+						$("deckOut").innerHTML = "";
+						$("deckEd").hidden = true;
+						search();
+					}
+				}
+				try {
+					$("deckIn").value = localStorage.getItem("edDeck") || "";
+				} catch (e) {}
+				$("deckT").addEventListener("click", () => {
+					if (curV() !== "cards") $("tabs").querySelector('button[data-v="cards"]').click();
+					deckShow($("deckBox").hidden);
+				});
+				$("deckX").addEventListener("click", () => {
+					deckShow(false);
+					// Fokus zurück auf "Deckliste prüfen"; ist "Filter & Ansicht" inzwischen zu, auf dessen Knopf
+					($("optBox").hidden ? $("optT") : $("deckT")).focus();
+				});
+				$("deckGo").addEventListener("click", deckCheck);
+				$("deckEd").addEventListener("click", () => {
+					$("deckForm").hidden = false;
+					$("deckEd").hidden = true;
+					$("deckIn").focus();
+				});
+				$("deckFile").addEventListener("change", (e) => {
+					const f = e.target.files && e.target.files[0];
+					if (!f) return;
+					const r = new FileReader();
+					r.onload = () => {
+						$("deckIn").value = String(r.result || "");
+						e.target.value = "";
+						deckCheck();
+					};
+					r.readAsText(f);
+				});
+				document.addEventListener("edgl", () => {
+					if (deckR && !$("deckBox").hidden) deckOut();
+				});
+
+				// ---- Ansicht Karten-Interaktionen (FAQ), aufgebaut wie edisonrulings.org ----
+				const FBYEN = new Map();
+				C.forEach((c) => {
+					if (c.gf) return;
+					FBYEN.set(tight(c.en), c);
+					if (c.nn) FBYEN.set(tight(c.nn), c);
+				});
+				let fres = [],
+					fshown = 0,
+					fready = false,
+					fSelT = [],
+					fSelC = [],
+					fOne = "";
+				const FSTEP2 = 10;
+				const fcard = (n) => FBYEN.get(tight(n));
+				// Abkürzungen (MST, CD, Plague …) auch in der FAQ: Kürzel (tight) -> seine Karten
+				const FABK = new Map();
+				C.forEach((c) => {
+					if (!c.gf) c.abk.forEach((a) => FABK.set(a, (FABK.get(a) || []).concat(c)));
+				});
+				// "CED" steht in zwei FAQ-Antworten von edisonrulings.org für Compulsory Evacuation Device, gemeint ist hier
+				// aber nur Chaos Emperor Dragon (Nutzer, 23.12.2026): dort nur über die Karte suchen, nicht im Text
+				const FWAUS = new Set(["ced"]);
+				// Die englischen FAQ-Texte setzen Kartennamen nicht in Anfuehrungszeichen, linkify findet dort also nichts.
+				// Darum dort die Karten der Frage (it.c) und die Karten, die der deutsche Text verlinkt, als ganzes Wort
+				// verlinken, dazu ihre Kuerzel (MST, DDV …). Nur diese Karten: sonst wuerden Woerter wie "Contact" oder
+				// die Zahl 7 zu Kartenlinks.
+				// Im deutschen Text genauso fuer Namen ohne Anfuehrungszeichen ("Sangan wird als Tribut angeboten"), dort auch
+				// mit dem deutschen Namen. lang "de" oder "en", je Sprache ein eigenes Muster.
+				const FENL = new WeakMap();
+				function fenRe(it, lang) {
+					const de = !!(it.qd || it.sd || it.ad);
+					const m0 = FENL.get(it) || {};
+					FENL.set(it, m0);
+					const o0 = m0[lang || "en"];
+					if (o0 && o0.de === de) return o0;
+					const cs = new Set();
+					(it.c || []).forEach((n) => {
+						const c = fcard(n);
+						if (c) cs.add(c);
+					});
+					if (de) [it.qd, it.sd, it.ad].forEach((t) => qCards(t).forEach((c) => c.gf || cs.add(c)));
+					const o = nameRe(cs, true, "i", lang === "de");
+					o.de = de;
+					m0[lang || "en"] = o;
+					return o;
+				}
+				// self: die gerade aufgeklappte Karte, ein Link auf sie selbst bringt nichts
+				function fenLink(h, it, self, lang) {
+					return it ? nameLink(h, fenRe(it, lang), (c) => c !== self) : h;
+				}
+				const fname = (n) => {
+					const c = fcard(n);
+					return !EN() && c && c.de && c.de !== c.en ? c.de + " · " + n : n;
+				};
+				function fk(it) {
+					if (it.k1 === undefined) {
+						const dn = (it.c || [])
+							.map((n) => {
+								const c = fcard(n);
+								return n + " " + ((c && c.de) || "");
+							})
+							.join(" ");
+						it.k1 = norm((it.q || "") + " " + (it.qd || "") + " " + dn);
+						it.k2 = norm(
+							it.s +
+								" " +
+								it.a +
+								" " +
+								(it.sd || "") +
+								" " +
+								(it.ad || "") +
+								" " +
+								it.t.map((t) => (FTL.get(t) || "") + " " + (FTLE[t] || "") + " " + t).join(" "),
+						);
+					}
+				}
+				function ftopic(tg) {
+					const t = R.topics.find((x) => (x.tags || []).includes(tg));
+					return t ? t.id : "";
+				}
+				function fcol(de, en) {
+					const L = $("flang").value;
+					const P = '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>";
+					if (L === "en") return en;
+					if (L === "de") return de || P + '<div lang="en">' + en + "</div>";
+					return (
+						'<div class="cols"><div class="col" lang="de"><div class="lang">Deutsch</div>' +
+						(de || P) +
+						'</div><div class="col cen" lang="en"><div class="lang">English</div>' +
+						en +
+						"</div></div>"
+					);
+				}
+				function fitem(j) {
+					const it = F.items[j];
+					const L = $("flang").value;
+					const ti =
+						L === "en"
+							? fenLink(esc(circ(it.q)), it, null, "en")
+							: it.qd
+								? fenLink(esc(circ(it.qd)), it, null, "de") +
+									(L === "both" ? '<small lang="en">' + fenLink(esc(circ(it.q)), it, null, "en") + "</small>" : "")
+								: fenLink(esc(circ(it.q)), it, null, "en");
+					const vb = it.v
+						? '<button type="button" class="vb ok" aria-expanded="false" aria-label="' +
+							T("Geprüft – Erklärung", "Verified – explanation") +
+							'" title="' +
+							T(
+								"Von einer Person geprüft, die sich mit den Yu-Gi-Oh!-Regeln auskennt. Geprüfte Interaktionen geben die Ruling-Logik mit höherer Wahrscheinlichkeit richtig wieder.",
+								"Verified by someone familiar with the Yu-Gi-Oh! rules. Verified interactions are more likely to reflect the correct ruling logic.",
+							) +
+							'">✓</button>'
+						: '<button type="button" class="vb no" aria-expanded="false" aria-label="' +
+							T("Ungeprüft – Erklärung", "Not verified – explanation") +
+							'" title="' +
+							T(
+								"Diese Interaktion ist noch nicht geprüft. Bis zur Bestätigung als vorläufig betrachten.",
+								"This interaction has not been verified yet. Treat it as provisional until confirmed.",
+							) +
+							'">!</button>';
+					const chips = (it.c || [])
+						.map((n) =>
+							fcard(n)
+								? '<a class="x" href="#" data-n="' + esc(fcard(n).en) + '">' + esc(fname(n)) + "</a>"
+								: '<span class="nolink" title="' +
+									T("keine Edison-Karte, daher keine Kartenseite", "not an Edison card, so no card page") +
+									'">' +
+									esc(n) +
+									"</span>",
+						)
+						.join("");
+					const sc = (s, a, lang) =>
+						'<div class="sct">' +
+						linkify(fenLink(esc(circ(s)), it, null, lang)) +
+						"</div><p>" +
+						linkify(fenLink(esc(circ(a)), it, null, lang)) +
+						"</p>";
+					const tags = it.t
+						.map(
+							(tg) =>
+								'<button type="button" class="rtg" data-t="' +
+								esc(tg) +
+								'" data-r="' +
+								ftopic(tg) +
+								'" title="' +
+								(ftopic(tg) ? T("Regelthema öffnen", "open rule topic") : T("nach Thema filtern", "filter by topic")) +
+								'">' +
+								tlH(tg) +
+								"</button>",
+						)
+						.join("");
+					return (
+						'<article class="fitem"><div class="fh"><h3>' +
+						ti +
+						"</h3>" +
+						vb +
+						"</div>" +
+						(chips ? '<div class="fchips">' + chips + "</div>" : "") +
+						'<div class="fsc">' +
+						fcol(it.qd ? sc(it.sd, it.ad, "de") : "", sc(it.s, it.a, "en")) +
+						"</div>" +
+						'<div class="rtags">' +
+						tags +
+						'<button type="button" class="cpy" data-i="' +
+						esc(it.i || "") +
+						'"' +
+						(/^https?:$/.test(location.protocol)
+							? ""
+							: ' title="' +
+								T(
+									"Kopiert den Link zu dieser Frage auf edisonrulings.org (eine lokale Datei lässt sich nicht verlinken).",
+									"Copies the link to this question on edisonrulings.org (a local file cannot be linked).",
+								) +
+								'"') +
+						">" +
+						T("Link kopieren", "Copy link") +
+						"</button>" +
+						(window.ED_GH ? ED_GH.faq(it) : "") +
+						"</div></article>"
+					);
+				}
+				function fsync() {
+					const pr = new URLSearchParams();
+					const qv = $("fqq").value.trim();
+					if (fOne) pr.set("i", fOne);
+					else {
+						if (qv) pr.set("q", qv);
+						if (fSelT.length) pr.set("tag", fSelT.join(","));
+						fSelC.forEach((c) => pr.append("card", c));
+					}
+					const want = "#faq" + (pr.toString() ? "?" + pr.toString() : "");
+					if (document.body.classList.contains("faqv") && location.hash !== want) history.replaceState(null, "", want);
+				}
+				function syncFaqTopic(clear) {
+					const tp = $("topic").value;
+					if (tp) fSelT = [tp];
+					else if (clear) fSelT = [];
+					fready = false;
+				}
+				let flang = "";
+				const tcache = new Map();
+				const tightC = (s) => {
+					if (!s) return "";
+					let v = tcache.get(s);
+					if (v === undefined) tcache.set(s, (v = tight(s)));
+					return v;
+				};
+				function fsearch(keep) {
+					const lang = EN() ? "en" : "de";
+					if (keep && fready && flang === lang) return;
+					flang = lang;
+
+					if (!faqOk) {
+						$("flist").innerHTML = faqSt
+							? '<div class="empty">' +
+								B(
+									"Die FAQ-Datei (faq-en.js) konnte nicht geladen werden.",
+									"The FAQ file (faq-en.js) could not be loaded.",
+								) +
+								"</div>"
+							: ldBox(B("FAQs werden geladen …", "Loading FAQs …"));
+						$("fmore2").hidden = true;
+						$("fcount").textContent = $("ftotal").textContent = "";
+						return;
+					}
+					fready = true;
+
+					const W = [];
+					// ein Kürzel mit Bindestrich ("E-Con" -> "e con") zählt als ein Wort
+					norm($("fqq").value)
+						.split(" ")
+						.filter(Boolean)
+						.forEach((w, i, a) => {
+							if (i && FABK.has(a[i - 1] + w) && W[W.length - 1] === a[i - 1]) W[W.length - 1] += w;
+							else W.push(w);
+						});
+
+					// Wort = Kürzel einer Karte: passt bei jeder FAQ mit dieser Karte oder als ganzes Wort im Text
+					// (nicht als Wortteil, sonst fände "TT" jedes "Battle"); andere Wörter wie bisher als Wortteil
+					const WA = W.map((w) =>
+						FABK.has(w) ? FABK.get(w).flatMap((c) => [tightC(c.en), tightC(c.nn || c.en)]) : null,
+					);
+					const passt = (k, cs) =>
+						W.every((w, i) =>
+							WA[i]
+								? WA[i].some((n) => cs.includes(n)) || (!FWAUS.has(w) && (" " + k + " ").includes(" " + w + " "))
+								: k.includes(w),
+						);
+
+					const hasFilter = W.length || fSelT.length || fSelC.length;
+					if (fOne && hasFilter) fOne = "";
+
+					const out = [];
+					F.items.forEach((it, j) => {
+						if (fOne) {
+							if (it.i === fOne) out.push(j);
+							return;
+						}
+						if (W.length) {
+							if (!it._fk) {
+								fk(it);
+								it._fk = true;
+							}
+							const cs = (it.c || []).map(tightC);
+							if (!passt(it.k1, cs) && !passt(it.k2, cs)) return;
+						}
+						if (fSelT.length && !fSelT.every((t) => it.t.includes(t))) return;
+						if (fSelC.length && !fSelC.every((c) => (it.c || []).some((n) => tightC(n) === tightC(c)))) return;
+						out.push(j);
+					});
+
+					const selTight = fSelC.map(tightC);
+					const ex = (j) => {
+						if (!fSelC.length) return 1;
+						const cs = (F.items[j].c || []).map(tightC);
+						return cs.length === selTight.length && selTight.every((c) => cs.includes(c)) ? 0 : 1;
+					};
+					out.sort((a, b) => (F.items[b].v ? 1 : 0) - (F.items[a].v ? 1 : 0) || ex(a) - ex(b) || a - b);
+					fres = out;
+
+					// erkannte Kürzel nennen, damit klar ist, wonach gesucht wurde ("MST = Mystical Space Typhoon")
+					const kw = W.filter((w) => FABK.has(w));
+					const kn = (w) => (FABK.get(w) || []).map((c) => cname(c)).join(" / ");
+					const kz = kw.map((w) => {
+						const cards = FABK.get(w) || [];
+						const abbr = cards.flatMap((c) => c.ab || []).find((a) => tightC(a) === w) || w;
+						return ksL(esc(abbr), T("Kartenkürzel", "Card Abbreviations")) + " = " + esc(kn(w));
+					});
+
+					$("flist").innerHTML = out.length
+						? ""
+						: '<div class="empty">' +
+							(kw.length === 1 && W.length === 1 && !fSelT.length && !fSelC.length
+								? B(
+										"Zu „" + esc(kn(kw[0])) + "“ gibt es keine Interaktion in der FAQ.",
+										"There is no interaction with “" + esc(kn(kw[0])) + "” in the FAQ.",
+									)
+								: B("Keine Interaktion passt zu dieser Suche.", "No interaction matches this search.")) +
+							"</div>";
+
+					fshown = 0;
+					fpage();
+
+					const LC = lang === "en" ? "en-US" : "de-DE";
+					$("fcount").innerHTML =
+						fres.length.toLocaleString(LC) +
+						(fres.length === 1 ? B(" Interaktion", " interaction") : B(" Interaktionen", " interactions")) +
+						(kz.length ? " · " + kz.join(", ") : "");
+					$("ftotal").innerHTML = F.items.length.toLocaleString(LC) + B(" gesamt", " total");
+					$("fsel").innerHTML = fSelC
+						.map((c) => '<button type="button" data-c="' + esc(c) + '">' + esc(fname(c)) + " ×</button>")
+						.join("");
+					document
+						.querySelectorAll("#ftags button")
+						.forEach((b) => b.classList.toggle("on", fSelT.includes(b.dataset.t)));
+					fxLbl();
+					fsync();
+				}
+
+				function fpage() {
+					if (!Array.isArray(fres)) return;
+					let h = "";
+					fres.slice(fshown, fshown + FSTEP2).forEach((j) => (h += fitem(j)));
+					fshown = Math.min(fres.length, fshown + FSTEP2);
+					$("flist").insertAdjacentHTML("beforeend", h);
+					$("fmore2").hidden = fshown >= fres.length;
+				}
+				function fxLbl() {
+					const b = $("fxT");
+					if (!b) return;
+					const n = fSelT.length + fSelC.length;
+					const o = b.parentNode.classList.contains("fxo");
+					b.innerHTML =
+						B("Karten- und Themenfilter", "Card and topic filters") +
+						(n ? " · " + n + B(" aktiv", " active") : "") +
+						(o ? " ▴" : " ▾");
+					b.setAttribute("aria-expanded", o);
+				}
+				let fcnt = {},
+					NAMES = [];
+				// Themen-Zaehler und Kartennamen fuer die Filter (neu, sobald die FAQ geladen ist)
+				function fBuild() {
+					fcnt = {};
+					F.items.forEach((it) => it.t.forEach((x) => (fcnt[x] = (fcnt[x] || 0) + 1)));
+					NAMES = [];
+					const seen = new Set();
+					F.items.forEach((it) =>
+						(it.c || []).forEach((n) => {
+							const k = tight(n);
+							if (!seen.has(k)) {
+								seen.add(k);
+								const c = fcard(n);
+								NAMES.push([n, norm(n + " " + ((c && c.de) || "")), c ? c.abk : [], c && c.ab ? c.ab.join(", ") : ""]);
+							}
+						}),
+					);
+				}
+				function ftagsR() {
+					$("ftags").innerHTML = F.tags
+						.filter((t) => fcnt[t.id])
+						.map(
+							(t) =>
+								'<button type="button" data-t="' +
+								esc(t.id) +
+								'" title="' +
+								fcnt[t.id] +
+								(fcnt[t.id] === 1 ? T(" Interaktion", " interaction") : T(" Interaktionen", " interactions")) +
+								'">' +
+								tlH(t.id) +
+								"</button>",
+						)
+						.join("");
+				}
+				function fparse(hs) {
+					const i = hs.indexOf("?");
+					if (i < 0) return;
+					const pr = new URLSearchParams(hs.slice(i + 1));
+					const qv = pr.get("q") || "",
+						tg = (pr.get("tag") || "").split(",").filter(Boolean),
+						cd = pr.getAll("card"),
+						one = pr.get("i") || "";
+					// dieselben Filter wie angezeigt (die Zurueck-Taste meldet popstate und hashchange): nicht neu aufbauen
+					if (
+						fready &&
+						qv === $("fqq").value.trim() &&
+						one === fOne &&
+						tg.join(",") === fSelT.join(",") &&
+						cd.join("\n") === fSelC.join("\n")
+					)
+						return;
+					$("fqq").value = qv;
+					fSelT = tg;
+					fSelC = cd;
+					fOne = one;
+					fready = false;
+				}
+				{
+					let ftm;
+					const re = () => {
+						fready = false;
+						fsearch();
+					};
+					$("fqq").addEventListener("input", () => {
+						clearTimeout(ftm);
+						ftm = setTimeout(re, 120);
+					});
+					$("flang").addEventListener("change", re);
+					document.addEventListener("edgl", () => {
+						const n = document.querySelectorAll("#flist .fitem").length;
+						let a = null;
+						for (const it of document.querySelectorAll("#flist .fitem")) {
+							const r = it.getBoundingClientRect();
+							if (r.bottom > 0) {
+								const c = it.querySelector(".cpy");
+								a = [c ? c.dataset.i : "", r.top];
+								break;
+							}
+						}
+						ftagsR();
+						re();
+						let g = 0;
+						while (fshown < n && fshown < fres.length && g++ < 2000) fpage();
+						if (a && a[0] && document.body.classList.contains("faqv")) {
+							const c = [...document.querySelectorAll("#flist .cpy")].find((x) => x.dataset.i === a[0]);
+							if (c) {
+								window.scrollBy(0, c.closest(".fitem").getBoundingClientRect().top - a[1]);
+							}
+						}
+					});
+					$("ftags").addEventListener("click", (e) => {
+						const b = e.target.closest("button");
+						if (!b) return;
+						const t = b.dataset.t;
+						fSelT = fSelT.includes(t) ? fSelT.filter((x) => x !== t) : [...fSelT, t];
+						re();
+					});
+					$("fclr").addEventListener("click", () => {
+						$("fqq").value = "";
+						$("fcq").value = "";
+						fSelT = [];
+						fSelC = [];
+						fOne = "";
+						$("fsug").hidden = true;
+						re();
+					});
+					$("fcq").addEventListener("input", () => {
+						const v = norm($("fcq").value);
+						const sg = $("fsug");
+						if (!v) {
+							sg.hidden = true;
+							return;
+						}
+						// zuerst Karten, deren Kürzel genau passt (MST, CD …), dann Namen, die den Text enthalten
+						const ta = tight($("fcq").value),
+							frei = (x) => !fSelC.includes(x[0]),
+							ab = NAMES.filter((x) => x[2].includes(ta) && frei(x)),
+							hit = ab.concat(NAMES.filter((x) => x[1].includes(v) && frei(x) && !ab.includes(x))).slice(0, 8);
+						sg.innerHTML = hit
+							.map(
+								(x) =>
+									'<button type="button" data-c="' +
+									esc(x[0]) +
+									'">' +
+									esc(fname(x[0])) +
+									(ab.includes(x) ? ' <span class="abk">(' + esc(x[3]) + ")</span>" : "") +
+									"</button>",
+							)
+							.join("");
+						sg.hidden = !hit.length;
+						$("fsugN").textContent = hit.length
+							? hit.length + (hit.length === 1 ? T(" Vorschlag", " suggestion") : T(" Vorschläge", " suggestions"))
+							: "";
+					});
+					$("fsug").addEventListener("click", (e) => {
+						const b = e.target.closest("button");
+						if (!b) return;
+						fSelC.push(b.dataset.c);
+						$("fcq").value = "";
+						$("fsug").hidden = true;
+						re();
+					});
+					$("fsel").addEventListener("click", (e) => {
+						const b = e.target.closest("button");
+						if (!b) return;
+						fSelC = fSelC.filter((c) => c !== b.dataset.c);
+						re();
+					});
+					// Kartenfilter: Enter nimmt den ersten Vorschlag, Pfeil runter springt in die Liste, Esc schließt
+					$("fcq").addEventListener("keydown", (e) => {
+						const sg = $("fsug"),
+							b = sg.hidden ? null : sg.querySelector("button");
+						if (e.key === "Enter" && b) {
+							e.preventDefault();
+							b.click();
+						} else if (e.key === "ArrowDown" && b) {
+							e.preventDefault();
+							b.focus();
+						} else if (e.key === "Escape") sg.hidden = true;
+					});
+					// Vorschläge schließen, sobald woanders hingetippt wird
+					document.addEventListener("pointerdown", (e) => {
+						if (!e.target.closest("#faqView .ac")) $("fsug").hidden = true;
+					});
+					$("fmore2").addEventListener("click", fpage);
+					$("fxT").addEventListener("click", () => {
+						$("fxT").parentNode.classList.toggle("fxo");
+						fxLbl();
+					});
+					fxLbl();
+					$("flist").addEventListener("click", (e) => {
+						// ✓ / ! antippen: Erklärung (Text aus dem title) unter der Frage ein-/ausblenden
+						const vbn = e.target.closest(".vb");
+						if (vbn) {
+							const fh = vbn.closest(".fh");
+							let x = fh.nextElementSibling;
+							if (!x || !x.classList.contains("vbx")) {
+								x = document.createElement("p");
+								x.className = "vbx";
+								x.textContent = vbn.title;
+								x.hidden = true;
+								fh.after(x);
+							}
+							x.hidden = !x.hidden;
+							vbn.setAttribute("aria-expanded", String(!x.hidden));
+							return;
+						}
+						const t = e.target.closest(".rtg");
+						if (t) {
+							if (t.dataset.r) {
+								navPush("#rules/" + t.dataset.r);
+								setView("rules", t.dataset.r);
+							} else {
+								fSelT = [t.dataset.t];
+								re();
+								window.scrollTo(0, 0);
+							}
+							return;
+						}
+						const cp = e.target.closest(".cpy");
+						if (cp) {
+							const web = /^https?:$/.test(location.protocol);
+							const u = web
+								? location.href.split("#")[0] + "#faq?i=" + encodeURIComponent(cp.dataset.i)
+								: "https://edisonrulings.org/?i=" + encodeURIComponent(cp.dataset.i);
+							const done = () => {
+								cp.textContent = web
+									? T("Kopiert", "Copied")
+									: T("edisonrulings.org-Link kopiert", "edisonrulings.org link copied");
+								setTimeout(() => (cp.textContent = T("Link kopieren", "Copy link")), 2000);
+							};
+							if (navigator.clipboard && cp.dataset.i)
+								navigator.clipboard
+									.writeText(u)
+									.then(done, () => window.prompt(T("Diesen Link kopieren:", "Copy this link:"), u));
+							else window.prompt(T("Diesen Link kopieren:", "Copy this link:"), u);
+							return;
+						}
+						const a = e.target.closest("a.x");
+						if (a) {
+							e.preventDefault();
+							openCard(a.dataset.n);
+						}
+					});
+				}
+				let curRule = "",
+					rShown = null;
+				function safeDec(s) {
+					try {
+						return decodeURIComponent(s);
+					} catch (e) {
+						return s;
+					}
+				}
+				// "#k/<ordnername>": so leitet sw.js ohne Internet einen geteilten Kartenlink (Vorschauseite k/<ordnername>/) zur
+				// Startseite weiter. Gibt den Kartennamen zurück (gleiche Regel wie ED_GH.slug) und setzt die Adresse auf "#Name".
+				function kHash(h) {
+					const m = /^k\/([a-z0-9-]+)\/?$/.exec(h);
+					if (!m || !window.ED_GH) return h;
+					const c = C.find((x) => !x.gf && ED_GH.slug(x.en) === m[1]),
+						n = c ? c.en : m[1].replace(/-/g, " ");
+					try {
+						history.replaceState(null, "", location.pathname + location.search + "#" + encodeURIComponent(n));
+					} catch (e) {}
+					return n;
+				}
+				function curV() {
+					return document.body.classList.contains("rules")
+						? "rules"
+						: document.body.classList.contains("faqv")
+							? "faq"
+							: "cards";
+				}
+				function navPush(url) {
+					try {
+						const cur = curV() === "cards" ? qUrl() : location.href;
+						history.replaceState({ v: curV(), q: q.value }, "", cur);
+						history.pushState(null, "", url);
+					} catch (e) {}
+				}
+				// Frühere Regelthemen, die in einem anderen aufgegangen sind: alte Direktlinks führen dorthin
+				const RALT = {
+					"the-starting-player-draws-a-card": "end-of-turn-discard",
+					"the-7-timing-damage-step": "battle-phase",
+					"ignition-effect-priority": "priority",
+					"both-those-them": "conjunctions",
+					"phase-dependent-mandatory-trigger-effects": "trigger-location-recognition",
+					"0-atk-monsters": "battle-phase",
+					"retaining-information": "changing-control",
+					"legal-sets": "card-abbreviations",
+				};
+				function route(st) {
+					openLater = false; // neuer Link: ein noch wartender alter (vor dem Laden der FAQ) gilt nicht mehr
+					const hh = location.hash;
+					if (hh.startsWith("#rules")) {
+						const alt = safeDec(hh.slice(7)),
+							id = RALT[alt] || alt;
+						if (RKARTE[alt]) {
+							history.replaceState(
+								null,
+								"",
+								location.pathname + location.search + "#" + encodeURIComponent(RKARTE[alt]),
+							);
+							return route();
+						}
+						if (id !== alt) history.replaceState(null, "", "#rules/" + id);
+						// schon angezeigt (die Zurueck-Taste meldet popstate und hashchange): nichts tun
+						if (curV() === "rules" && id === curRule && rShown === id) return;
+						curRule = id;
+						setView("rules", curRule);
+						return;
+					}
+					if (hh.startsWith("#faq")) {
+						fparse(hh);
+						if (curV() === "faq" && fready) return;
+						setView("faq");
+						return;
+					}
+					const want = st && st.q != null ? st.q : kHash(safeDec(hh.slice(1)));
+					setView("cards");
+					if (q.value !== want) {
+						if (!st || st.q == null) topicFit(want);
+						q.value = want;
+						if (!st || st.q == null) wantOpen = true;
+						search();
+					}
+				}
+				function rntLabel() {
+					const t = R.topics.find((x) => x.id === curRule);
+					return (
+						"☰ " +
+						(t ? T("Thema: ", "Topic: ") + (EN() ? t.t : t.td || t.t) : T("Themen – Übersicht", "Topics – Overview")) +
+						" ▾"
+					);
+				}
+				function setView(v, rid) {
+					document.body.classList.toggle("rules", v === "rules");
+					document.body.classList.toggle("faqv", v === "faq");
+					if (v === "faq") {
+						syncFaqTopic(false);
+						fsearch(true);
+						fsync();
+					}
+					document.querySelectorAll("#tabs button[data-v]").forEach((b) => b.classList.toggle("on", b.dataset.v === v));
+					if (v === "rules") {
+						showRule(rid || curRule || "");
+					} else if (v !== "faq") {
+						if (location.hash.startsWith("#rules") || location.hash.startsWith("#faq"))
+							history.replaceState(null, "", location.pathname + location.search);
+					}
+					docT();
+				}
+				// Regelmenü: diese Themen fest oben direkt unter "Übersicht", danach alle anderen von A bis Z (auch "Time Rule")
+				const R_OBEN = ["original-documents"];
+				function rSort(en) {
+					const ti = (x) => (en ? x.t : x.td || x.t),
+						oben = R_OBEN.map((id) => R.topics.find((x) => x.id === id)).filter(Boolean);
+					return oben.concat(
+						R.topics
+							.filter((x) => !R_OBEN.includes(x.id))
+							.sort((a, b) => ti(a).localeCompare(ti(b), en ? "en" : "de", { numeric: true, sensitivity: "base" })),
+					);
+				}
+				// ---- Suchfeld im Regelmenü: Titel und Abschnittsüberschriften (Deutsch und Englisch) und Text der Themen in den
+				// angezeigten Sprachen. Über die Überschriften findet die Suche auch frühere Themen, die jetzt ein Abschnitt sind ----
+				// Umlaute: "ue", "oe", "ae" gelten wie ü, ö, ä (beide Seiten gleich gefaltet); alle Wörter müssen vorkommen
+				const rq = $("rq");
+				const rFold = (s) => norm(s).replace(/([aou])e/g, "$1");
+				const rTxt = (h) => (h ? new DOMParser().parseFromString(h, "text/html").body.textContent : "");
+				const rSec = (h) =>
+					h
+						? [...new DOMParser().parseFromString(h, "text/html").querySelectorAll("h3")].map((x) => {
+								const s = x.textContent.trim();
+								return { s, f: rFold(s) };
+							})
+						: [];
+				function rHay(t) {
+					if (!t._rs || t._rs.hd !== t.hd)
+						t._rs = {
+							hd: t.hd,
+							ti: rFold((t.td || "") + " " + t.t),
+							de: rFold(rTxt(t.hd)),
+							en: rFold(rTxt(t.h)),
+							sde: rSec(t.hd),
+							sen: rSec(t.h),
+						};
+					return t._rs;
+				}
+				const rWords = () => rFold(rq.value).split(" ").filter(Boolean);
+				// Trefferliste: zuerst Themen mit dem Begriff im Titel (Menü-Reihenfolge), dann in einer Abschnittsüberschrift
+				// (beide Sprachen, die angezeigte zuerst), dann nach Treffern im Text
+				function rFind(en) {
+					const w = rWords(),
+						L = ED.g;
+					if (!w.length) return null;
+					const out = [];
+					rSort(en).forEach((t, i) => {
+						const s = rHay(t),
+							tx = (L === "en" ? "" : s.de) + " " + (L === "de" && t.hd ? "" : s.en);
+						const sec = (en ? s.sen.concat(s.sde) : s.sde.concat(s.sen)).find((h) =>
+							w.every((x) => s.ti.includes(x) || h.f.includes(x)),
+						);
+						if (w.every((x) => s.ti.includes(x))) out.push({ t, i, ti: 2, n: 0 });
+						else if (sec) out.push({ t, i, ti: 1, n: 0, sec: sec.s });
+						else if (w.every((x) => s.ti.includes(x) || tx.includes(x))) {
+							// Treffer: wie oft die Wörter zusammen vorkommen, sonst wie oft das seltenste Wort im Text steht
+							const c = (x) => tx.split(x).length - 1;
+							out.push({ t, i, ti: 0, n: c(w.join(" ")) || Math.min(...w.filter((x) => tx.includes(x)).map(c)) });
+						}
+					});
+					return out.sort((a, b) => b.ti - a.ti || b.n - a.n || a.i - b.i);
+				}
+				function ruleNav() {
+					const nav = $("rnav");
+					const en = EN(),
+						bo = ED.g === "both",
+						hits = rFind(en),
+						wq = hits ? [rq.value] : [],
+						mk = (s) => (wq.length ? hl(s, wq) : esc(s));
+					let h = hits
+						? ""
+						: '<a href="#rules" data-r="">' +
+							(en ? "Overview" : "Übersicht" + (bo ? "<small>Overview</small>" : "")) +
+							"</a>";
+					(hits || rSort(en).map((t) => ({ t }))).forEach(({ t, ti: inTi, n, sec }) => {
+						const ti = en ? t.t : t.td || t.t,
+							sub = bo && t.td && t.td !== t.t ? mk(t.t) : "",
+							old = t.old ? T("älterer Eintrag", "older entry") : "",
+							fx =
+								!hits || inTi === 2
+									? ""
+									: inTi === 1
+										? T("Abschnitt „", "Section “") + mk(sec) + T("“", "”")
+										: n + T(" Treffer im Text", n === 1 ? " hit in the text" : " hits in the text"),
+							sm = [sub, old, fx].filter(Boolean).join(" · ");
+						h +=
+							'<a href="#rules/' +
+							t.id +
+							'" data-r="' +
+							t.id +
+							'">' +
+							mk(ti) +
+							(sm ? "<small>" + sm + "</small>" : "") +
+							"</a>";
+					});
+					$("rnl").innerHTML = h;
+					$("rqClear").hidden = !rq.value;
+					$("rqn").textContent = !hits
+						? ""
+						: !faqOk
+							? T("Regeln werden geladen …", "Loading rules …")
+							: hits.length
+								? hits.length +
+									(hits.length === 1 ? T(" Thema", " topic") : T(" Themen", " topics")) +
+									T(" gefunden", " found")
+								: T("Kein Thema gefunden", "No topic found");
+					nav
+						.querySelectorAll("#rnl a")
+						.forEach((a) =>
+							a.classList.toggle("on", a.dataset.r === curRule && document.body.classList.contains("rules")),
+						);
+				}
+				// Suchbegriff im geöffneten Thema markieren (nur Text, nicht in Attributen)
+				function rMark() {
+					const ws = rq.value
+							.toLowerCase()
+							.split(/[^\p{L}\p{N}]+/u)
+							.filter((x) => x.length >= 2),
+						w = [...new Set(ws)].sort((a, b) => b.length - a.length).map(hlP);
+					if (!w.length) return null;
+					// mehrere Wörter: steht die ganze Wendung („Damage Step“) im Text, nur sie markieren, sonst jedes Wort
+					if (ws.length > 1) {
+						const ph = ws.map(hlP).join("[^\\p{L}\\p{N}]+");
+						if (new RegExp(ph, "iu").test($("rbody").textContent)) w.splice(0, w.length, ph);
+					}
+					const re = new RegExp("(" + w.join("|") + ")", "iu"),
+						tw = document.createTreeWalker($("rbody"), NodeFilter.SHOW_TEXT),
+						ns = [];
+					while (tw.nextNode()) if (re.test(tw.currentNode.data)) ns.push(tw.currentNode);
+					ns.forEach((n) => {
+						const f = document.createDocumentFragment();
+						n.data.split(re).forEach((p, i) => {
+							if (!p) return;
+							if (i % 2) {
+								const m = document.createElement("mark");
+								m.textContent = p;
+								f.appendChild(m);
+							} else f.appendChild(document.createTextNode(p));
+						});
+						n.replaceWith(f);
+					});
+					return $("rbody").querySelector(".rcols mark");
+				}
+				rq.addEventListener("input", () => {
+					ruleNav();
+					if (document.body.classList.contains("rules") && rShown !== null) showRule(curRule, "keep");
+				});
+				rq.addEventListener("keydown", (e) => {
+					if (e.key === "Enter") {
+						const a = $("rnl").querySelector("a");
+						e.preventDefault();
+						if (a && rq.value.trim()) a.click();
+					} else if (e.key === "Escape" && rq.value) {
+						e.preventDefault();
+						e.stopPropagation();
+						rq.value = "";
+						rq.dispatchEvent(new Event("input"));
+					}
+				});
+				$("rqClear").addEventListener("click", () => {
+					rq.value = "";
+					rq.dispatchEvent(new Event("input"));
+					rq.focus();
+				});
+
+				// Regeltext fuer sich parsen: ueberzaehlige </div> (englische Battle Phase hat vier) schliessen sonst die
+				// Spalte, und der Rest des Textes rutscht unter beide Spalten
+				const tidy = (h) => {
+					const tp = document.createElement("template");
+					tp.innerHTML = h || "";
+					// Tabellen ohne Huelle .tw einpacken: zu breite Tabellen scrollen dann fuer sich, statt die Seite zu verbreitern
+					tp.content.querySelectorAll("table").forEach((tb) => {
+						if (tb.parentElement && tb.parentElement.classList.contains("tw")) return;
+						const w = document.createElement("div");
+						w.className = "tw";
+						tb.replaceWith(w);
+						w.appendChild(tb);
+					});
+					return tp.innerHTML;
+				};
+				function rcols(de, en) {
+					const L = $("lang").value;
+					en = tidy(en);
+					const pd = de
+						? tidy(de)
+						: '<p class="pend">' + T("Deutsche Übersetzung folgt noch.", "German translation pending.") + "</p>";
+					const deLinks = linkify(circ(pd), "rc");
+					if (L === "de") return '<div class="rcols one"><div class="rcol">' + deLinks + "</div></div>";
+					if (L === "en") return '<div class="rcols one"><div class="rcol">' + circ(en) + "</div></div>";
+					return (
+						'<div class="rcols"><div class="rcol" lang="de"><div class="lh">Deutsch</div>' +
+						deLinks +
+						'</div><div class="rcol" lang="en"><div class="lh">English</div>' +
+						circ(en) +
+						"</div></div>"
+					);
+				}
+				function showRule(id, how) {
+					curRule = id;
+					docT();
+					const b = $("rbody");
+					if (!faqOk) {
+						rShown = null;
+						b.innerHTML = faqSt
+							? '<div class="empty">' +
+								T(
+									"Die Regeln stehen in faq-en.js, und diese Datei konnte nicht geladen werden.",
+									"The rules are in faq-en.js, and this file could not be loaded.",
+								) +
+								"</div>"
+							: ldBox(T("Regeln werden geladen …", "Loading rules …"));
+						return;
+					}
+					rShown = id;
+					const t = R.topics.find((x) => x.id === id);
+					document.querySelectorAll("#rnav a").forEach((a) => a.classList.toggle("on", a.dataset.r === (t ? id : "")));
+					if (!t) {
+						b.innerHTML =
+							"<h2>" +
+							(EN()
+								? "Edison Rules"
+								: "Edison-Regeln" +
+									(ED.g === "both" ? ' <span style="font-weight:400;color:var(--mut)">· Edison Rules</span>' : "")) +
+							'</h2><div class="sub">' +
+							T(
+								"Regeln, in denen sich das Edison-Format vom heutigen Yu-Gi-Oh! unterscheidet. Ein Thema im Menü wählen.",
+								"Rules in which the Edison Format differs from modern Yu-Gi-Oh!. Choose a topic from the menu.",
+							) +
+							"</div>" +
+							rcols(fixLinks(R.introd), renLink(fixLinks(R.intro), fixLinks(R.introd))) +
+							'<p style="margin-top:14px;font-size:13px;color:var(--mut)">' +
+							T("Quelle:", "Source:") +
+							' <a href="https://edisonrulings.org/rules/compendium" target="_blank" rel="noopener">edisonrulings.org – Rule Compendium</a>' +
+							T("; „Originaldokumente“: ", "; “Original Documents”: ") +
+							'<a href="https://edisonformat.net/rules/rulebook" target="_blank" rel="noopener">edisonformat.net</a>' +
+							T(
+								"; „Time Rule“: Konami-Turnierregeln 02/2010 (Quellen im Thema)",
+								"; “Time Rule”: Konami tournament policy 02/2010 (sources in the topic)",
+							) +
+							T("; „Kartenkürzel & Sets“: Sets von ", "; “Card Abbreviations & Sets”: sets from ") +
+							'<a href="https://www.edisonformat.com/legal-sets.html" target="_blank" rel="noopener">edisonformat.com</a>' +
+							T(
+								", Kürzel aus eigener Liste (aus den FAQs von edisonrulings.org und der Edison-Community)",
+								", abbreviations from an own list (from the edisonrulings.org FAQs and the Edison community)",
+							) +
+							"</p>";
+					} else {
+						const cnt = (tg) => F.items.reduce((n, it) => n + (it.t.includes(tg) ? 1 : 0), 0);
+						let meta = t.tags
+							.map((tg) => {
+								const n = cnt(tg);
+								return n
+									? '<button type="button" class="chip rt" data-t="' +
+											tg +
+											'">' +
+											T("FAQs zum Thema „", "FAQs on “") +
+											esc(tl(tg)) +
+											T("“ (", "” (") +
+											n +
+											")</button>"
+									: "";
+							})
+							.join("");
+						if (t.src) {
+							const su =
+								!t.net && !t.old && /edisonformat\.net\/rules\/compendium/i.test(t.src)
+									? "https://edisonrulings.org/rules/compendium"
+									: t.src.charAt(0) === "/"
+										? "https://edisonrulings.org" + t.src
+										: t.src;
+							meta += '<a href="' + su + '" target="_blank" rel="noopener">' + T("Quelle ↗", "Source ↗") + "</a>";
+						}
+						b.innerHTML =
+							"<h2>" +
+							esc(EN() ? t.t : t.td || t.t) +
+							"</h2>" +
+							(t.td && t.td !== t.t && ED.g === "both" ? '<div class="sub">' + esc(t.t) + "</div>" : "") +
+							'<div class="rmeta">' +
+							meta +
+							"</div>" +
+							rcols(fixLinks(t.hd, t.id), renLink(fixLinks(t.h, t.id), fixLinks(t.hd, t.id)));
+					}
+					const want = t ? "#rules/" + id : "#rules";
+					if (location.hash !== want) history.replaceState(null, "", want);
+					const rb = document.querySelector("#rnav .rnt");
+					if (rb) rb.textContent = rntLabel();
+					// Suchbegriff aus dem Regelmenü markieren; steht er nur im Text, zur ersten Stelle springen
+					const m1 = t ? rMark() : null;
+					if (m1 && how === "jump" && !rWords().every((x) => rHay(t).ti.includes(x))) {
+						m1.scrollIntoView({ block: "center" });
+					} else if (how === "keep") {
+					} else if (
+						how === "jump" &&
+						matchMedia("(max-width:900px)").matches &&
+						document.body.classList.contains("rules")
+					) {
+						const hd = document.querySelector("header");
+						const off = getComputedStyle(hd).position === "sticky" ? hd.offsetHeight : 0;
+						window.scrollTo(0, Math.max(0, $("rulesView").getBoundingClientRect().top + scrollY - off - 6));
+					} else window.scrollTo(0, 0);
+				}
+				ruleNav();
+				$("tabs").addEventListener("click", (e) => {
+					const bt = e.target.closest("button[data-v]");
+					if (!bt) return;
+					const v = bt.dataset.v;
+					if (v !== curV()) navPush(v === "cards" ? qUrl() : "#" + v + (v === "rules" && curRule ? "/" + curRule : ""));
+					setView(v);
+				});
+				$("rnav").addEventListener("click", (e) => {
+					const rt = e.target.closest(".rnt");
+					if (rt) {
+						rt.setAttribute("aria-expanded", $("rnav").classList.toggle("open"));
+						return;
+					}
+					const a = e.target.closest("a");
+					if (!a) return;
+					e.preventDefault();
+					if (a.dataset.r !== curRule) navPush(a.dataset.r ? "#rules/" + a.dataset.r : "#rules");
+					$("rnav").classList.remove("open");
+					$("rnav").querySelector(".rnt").setAttribute("aria-expanded", "false");
+					showRule(a.dataset.r, "jump");
+				});
+				$("rbody").addEventListener("click", (e) => {
+					const a = e.target.closest("a.rc");
+					if (a) {
+						e.preventDefault();
+						openCard(a.dataset.n);
+						return;
+					}
+					const r = e.target.closest("a.rl");
+					if (r) {
+						e.preventDefault();
+						navPush(r.getAttribute("href"));
+						showRule(r.getAttribute("href").slice(7), "jump");
+						return;
+					}
+					const c = e.target.closest(".rt");
+					if (c) {
+						navPush(location.pathname + location.search);
+						setView("cards");
+						$("topic").value = c.dataset.t;
+						q.value = "";
+						search();
+						const s1 = list.querySelector("summary");
+						if (s1) s1.focus({ preventScroll: true });
+						window.scrollTo(0, 0);
+					}
+				});
+				// Zustand der Liste (geoeffnete Karten, zugeklappte Abschnitte, Scrollstelle) beim Neuzeichnen behalten
+				function keepSt() {
+					const st = { n: shown, o: [], a: null };
+					list.querySelectorAll("details[open]").forEach((d) => {
+						st.o.push([
+							d.dataset.i,
+							[...d.querySelectorAll(".sec.zu")].map((s) => [...s.classList].find((x) => x !== "sec" && x !== "zu")),
+							d.querySelectorAll(".sec.faq .qa").length,
+						]);
+					});
+					for (const d of list.querySelectorAll("details")) {
+						const r = d.getBoundingClientRect();
+						if (r.bottom > 0) {
+							st.a = [d.dataset.i, r.top];
+							break;
+						}
+					}
+					return st;
+				}
+				function restSt(st) {
+					while (shown < st.n && shown < res.length) page();
+					st.o.forEach(([i, zu, nq]) => {
+						const d = list.querySelector('details[data-i="' + i + '"]');
+						if (!d) return;
+						d.open = true;
+						if (!d.querySelector(".body")) d.appendChild(body(C[+i]));
+						let fm,
+							g = 0;
+						while (d.querySelectorAll(".sec.faq .qa").length < nq && (fm = d.querySelector(".fmore")) && g++ < 300)
+							fm.click();
+						zu.forEach((k) => {
+							const s = k && d.querySelector(".sec." + k);
+							if (s) {
+								s.classList.add("zu");
+								const nt = s.querySelector(".nt");
+								if (nt) nt.setAttribute("aria-expanded", "false");
+							}
+						});
+					});
+					if (st.a && curV() === "cards") {
+						const d = list.querySelector('details[data-i="' + st.a[0] + '"]');
+						if (d) window.scrollBy(0, d.getBoundingClientRect().top - st.a[1]);
+					}
+				}
+				document.addEventListener("edgl", () => {
+					const st = keepSt();
+					topicOpts();
+					kfOpts();
+					ruleNav();
+					if (document.body.classList.contains("rules")) showRule(curRule, "keep");
+					search();
+					restSt(st);
+				});
+				window.addEventListener("popstate", (e) => route(e.state));
+				window.addEventListener("hashchange", () => route(history.state));
+				// FAQ und Regeln sind da (oder fehlen endgueltig): alles davon Abhaengige neu aufbauen und neu zeichnen
+				function faqDone() {
+					if (window.EDFAQ && !faqOk) {
+						F = window.EDFAQ;
+						R = window.EDRULES || R;
+						// Robust gegen Fehler bei der Handpflege: fehlende Listen als leer behandeln statt FAQ und Regeln abzubrechen
+						if (!Array.isArray(F.tags)) F.tags = [];
+						F.items.forEach((it) => {
+							if (!Array.isArray(it.t)) it.t = [];
+							if (!Array.isArray(it.c)) it.c = [];
+						});
+						(R.topics || []).forEach((t) => {
+							if (!Array.isArray(t.tags)) t.tags = [];
+						});
+						faqOk = true;
+						// FAQs den Karten zuordnen; FAQs ohne Edison-Karte kommen in die Gruppe "Allgemeine FAQ"
+						const byEn = new Map();
+						C.forEach((c) => {
+							byEn.set(tight(c.en), c);
+							if (c.nn) byEn.set(tight(c.nn), c);
+						});
+						F.items.forEach((it, j) => {
+							let hit = 0;
+							(it.c || []).forEach((n) => {
+								const c = byEn.get(tight(n));
+								if (c) {
+									if (!c.fq) c.fq = [];
+									if (!c.fq.includes(j)) c.fq.push(j);
+									hit = 1;
+								}
+							});
+							if (!hit) GEN.fq.push(j);
+						});
+						if (GEN.fq.length) {
+							C.push(GEN);
+							keys(GEN, C.length - 1);
+						}
+						C.forEach((c) => {
+							c.hasR = hasR(c);
+							delete c.ft;
+						});
+						ftI = 0;
+						for (const k in F.slug || {}) SLUGEN[F.slug[k]] = k;
+						const n = (sel, lc) =>
+							document.querySelectorAll(sel).forEach((e) => (e.textContent = F.items.length.toLocaleString(lc) + " "));
+						n(".ft-de .nFaq", "de-DE");
+						n(".ft-en .nFaq", "en-US");
+					}
+					if (faqOk) {
+						// Themennamen und Suchschluessel neu (auch wenn faq-de.js erst spaeter ueber die Dateiauswahl kommt)
+						F.tags.forEach((x) => {
+							FTL.set(x.id, x.de || x.label);
+							if (x.label && !FTLE[x.id]) FTLE[x.id] = x.label;
+						});
+						if (FTL.has("missing-timing")) FTL.set("missing-timing", "Timing verpassen");
+						if (FTL.has("segoc")) FTL.set("segoc", "Early Trigger & SEGOC");
+						F.items.forEach((it) => (it.k1 = it.k2 = undefined));
+						fBuild();
+					}
+					faqSt = faqOk ? 1 : 2;
+					window.edFaqOk = faqOk;
+					topicOpts();
+					kfOpts();
+					ftagsR();
+					ruleNav();
+					const st = keepSt();
+					search();
+					restSt(st);
+					if (curV() === "faq") {
+						fready = false;
+						fsearch();
+					}
+					if (curV() === "rules") showRule(curRule, "keep");
+				}
+				const h = kHash(safeDec(location.hash.slice(1)));
+				if (h && !h.startsWith("rules") && !h.startsWith("faq")) {
+					q.value = h;
+					wantOpen = true;
+				}
+				search();
+				// Regelthema über route(): frühere Themen (RALT, RKARTE) führen auch beim ersten Öffnen der Seite ans neue Ziel
+				if (h.startsWith("rules")) route();
+				else if (h.startsWith("faq")) {
+					fparse(h);
+					setView("faq");
+				}
+				return faqDone;
+			}
+			/* 4 DE-Nummern ①②③ von Hand für Karten, bei denen die Zeilen-Zuordnung nicht reicht (Nummer folgt dem Inhalt des EN-Texts) */
+			function numFix(c) {
+				const de = c.x || c.ctDe;
+				const M =
+					numFix.M ||
+					(numFix.M = {
+						"Alien Grey": [
+							["(Falls ein Monster", "(① Falls ein Monster"],
+							["Nachdem diese Karte", "② Nachdem diese Karte"],
+						],
+						"Alien Kid": [
+							["Lege 1 A-Zählmarke", "① Lege 1 A-Zählmarke"],
+							["(Falls ein Monster", "② (Falls ein Monster"],
+						],
+						"Alien Overlord": [
+							["Einmal pro Spielzug", "① Einmal pro Spielzug"],
+							["(Falls ein Monster", "(② Falls ein Monster"],
+							["Du kannst nur 1", "③ Du kannst nur 1"],
+						],
+						"Angel O7": [["●Kein Spieler", "● ① Kein Spieler"]],
+						"Blazewing Butterfly": [["●Du kannst", "● ① Du kannst"]],
+						"Doom Shaman": [
+							["Diese Karte wird als", "① Diese Karte wird als"],
+							["●Einmal pro Spielzug", "● ② Einmal pro Spielzug"],
+							["Wenn diese Karte das Spielfeld", "③ Wenn diese Karte das Spielfeld"],
+						],
+						"Enemy Controller": [
+							["●Wähle 1 offenes", "● ① Wähle 1 offenes"],
+							["●Biete 1 Monster", "● ② Biete 1 Monster"],
+						],
+						Gigaplant: [["●Einmal pro Spielzug", "● ① Einmal pro Spielzug"]],
+						"The Six Samurai - Zanji": [
+							["Am Ende des Damage Steps", "① Am Ende des Damage Steps"],
+							["Falls diese Karte zerstört würde", "② Falls diese Karte zerstört würde"],
+						],
+						"XX-Saber Gottoms": [["Du kannst 1 ", "① Du kannst 1 "]],
+						"Light and Darkness Dragon": [
+							["Solange diese Karte offen", "① Solange diese Karte offen"],
+							["Einmal pro Kette", "② Einmal pro Kette"],
+							["Wenn diese Karte zerstört", "③ Wenn diese Karte zerstört"],
+						],
+						"Alien Hypno": [
+							["● Während deiner Main Phase", "● ① Während deiner Main Phase"],
+							["Während jeder deiner End Phasen", "② Während jeder deiner End Phasen"],
+							["Falls alle A-Zählmarken", "③ Falls alle A-Zählmarken"],
+						],
+						"Blackwing - Gale the Whirlwind": [
+							["Einmal pro Spielzug: Du kannst 1 offenes", "① Einmal pro Spielzug: Du kannst 1 offenes"],
+						],
+						"Chimeratech Fortress Dragon": [["Die Grund-ATK dieser Karte", "① Die Grund-ATK dieser Karte"]],
+						"Cyber Valley": [
+							["●Wenn diese Karte als Ziel", "● ① Wenn diese Karte als Ziel"],
+							["●Du kannst 1 offenes Monster", "● ② Du kannst 1 offenes Monster"],
+							["●Du kannst 1 Karte in deinem Friedhof", "● ③ Du kannst 1 Karte in deinem Friedhof"],
+						],
+						"Elemental HERO Absolute Zero": [
+							["Erhält 500 ATK", "① Erhält 500 ATK"],
+							["Falls diese Karte das Spielfeld verlässt", "② Falls diese Karte das Spielfeld verlässt"],
+						],
+						"Gladiator Beast Gyzarus": [
+							[
+								"Wenn diese Karte als Spezialbeschwörung beschworen wird:",
+								"① Wenn diese Karte als Spezialbeschwörung beschworen wird:",
+							],
+							["Am Ende der Battle Phase", "② Am Ende der Battle Phase"],
+						],
+						"Goyo Guardian": [
+							["Wenn diese Karte ein Monster eines Gegners", "① Wenn diese Karte ein Monster eines Gegners"],
+						],
+						"Eccentric Boy": [["Der Effekt des Synchromonsters", "① Der Effekt des Synchromonsters"]],
+						"Il Blud": [
+							["●Einmal pro Spielzug", "● ① Einmal pro Spielzug"],
+							[", aber falls diese Karte das Spielfeld verlässt", ", aber ② falls diese Karte das Spielfeld verlässt"],
+						],
+					});
+				const L = M[c.en];
+				if (!L || !de || /[①-⑳]|\(\d{1,2}\)/.test(de)) return de;
+				return L.reduce((s, [a, b]) => s.replace(a, b), de);
+			}
+			function mergeDE() {
+				const C = window.EDCARDS,
+					CD = window.EDCARDS_DE;
+				if (C && CD && !C._de) {
+					C._de = 1;
+					CD.forEach((d, i) => {
+						let e = C[i];
+						if (!e || e.name !== d.name) e = C.find((x) => x.name === d.name);
+						if (!e) return;
+						for (const k in d) if (k !== "page" && k !== "name") e[k] = d[k];
+						if (d.page && e.page)
+							for (const k in d.page) {
+								if (k === "yDe") {
+									if (e.page.y) e.page.y = e.page.y.map((r, j) => [r[0], d.page.yDe[j] || ""]);
+								} else if (k === "arDe") {
+									if (e.page.ar) e.page.ar = e.page.ar.map((r, j) => [r[0], d.page.arDe[j] || ""]);
+								} else if (k === "cpDe") {
+									if (e.page.cp) e.page.cp = e.page.cp.map((r, j) => [r[0], d.page.cpDe[j] || ""]);
+								} else e.page[k] = d.page[k];
+							}
+					});
+				}
+				if (C && !CD)
+					C.forEach((e) => {
+						if (e.page && !e.page.de) e.page.de = e.page.en;
+					});
+				const F = window.EDFAQ,
+					FD = window.EDFAQ_DE;
+				if (F && FD && !F._de) {
+					F._de = 1;
+					F.tags.forEach((t) => {
+						if (FD.tags[t.id]) t.de = FD.tags[t.id];
+					});
+					const m = new Map(FD.items.map((x) => [x.i, x]));
+					F.items.forEach((it) => {
+						const d = m.get(it.i);
+						if (d) {
+							for (const k of ["qd", "sd", "ad"]) if (d[k] !== undefined) it[k] = d[k];
+						}
+					});
+				}
+				const R = window.EDRULES,
+					RD = window.EDRULES_DE;
+				if (R && RD && !R._de) {
+					R._de = 1;
+					R.introd = RD.introd;
+					const m = new Map(RD.topics.map((x) => [x.id, x]));
+					R.topics.forEach((t) => {
+						const d = m.get(t.id);
+						if (d) {
+							t.td = d.td;
+							t.hd = d.hd;
+						}
+					});
+				}
+			}
+			const NEED = [
+				["EDCARDS", "cards-en.js"],
+				["EDCARDS_DE", "cards-de.js"],
+				["EDFAQ", "faq-en.js"],
+				["EDFAQ_DE", "faq-de.js"],
+			];
+			const LT = (de, en) => (window.ED_UI && window.ED_UI.g === "en" ? en : de);
+			let faqDone = null;
+			function boot() {
+				mergeDE();
+				const cards = window.EDCARDS.map((e) => {
+					const p = e.page;
+					if (p && e.passcode && !p.pc) p.pc = [].concat(e.passcode).map(String);
+					return p;
+				})
+					.filter(Boolean)
+					.sort((a, b) => a.en.toLowerCase().localeCompare(b.en.toLowerCase()));
+				document.getElementById("loadbox").hidden = true;
+				faqDone = start({ cards });
+				window.edStarted = true;
+				const w = window.edWantTab;
+				window.edWantTab = null;
+				if (w) {
+					const b = document.querySelector('#tabs button[data-v="' + w + '"]');
+					if (b) b.click();
+				}
+				faqLoad();
+			}
+			// FAQ und Regeln erst nach der Kartenliste laden: Beim ersten Aufruf erscheint die Liste nach gut der Haelfte
+			// der Daten. Der Service Worker (sw.js) wird erst danach angemeldet und findet die Dateien schon im Browser-Cache.
+			function faqLoad() {
+				const miss = NEED.slice(2).filter((x) => !window[x[0]]);
+				let n = miss.length;
+				if (!n) return faqFertig();
+				miss.forEach((x) => {
+					const sc = document.createElement("script");
+					sc.src = "data/js/" + x[1];
+					sc.onload = sc.onerror = () => {
+						if (--n === 0) faqFertig();
+					};
+					document.body.appendChild(sc);
+				});
+			}
+			function faqFertig() {
+				mergeDE();
+				edMiss();
+				const lb = document.getElementById("loadbox");
+				if (!window.EDFAQ && location.protocol === "file:") {
+					lb.hidden = false;
+					lbRender();
+					document.getElementById("lbGo").hidden = true;
+				} else lb.hidden = true;
+				if (faqDone) faqDone();
+			}
+			function edMissTxt(m) {
+				const nm = m.map((x) => x[1]).join(", ");
+				const p = [];
+				const has = (v) => !m.some((x) => x[0] === v);
+				if (!has("EDCARDS_DE") || (!has("EDFAQ_DE") && has("EDFAQ")))
+					p.push(LT("deutsche Texte fehlen", "German texts are missing"));
+				if (m.some((x) => x[0] === "EDFAQ")) p.push(LT("FAQ und Regeln fehlen", "FAQ and rules are missing"));
+				return (
+					LT("Hinweis: ohne " + nm + " gestartet – ", "Note: started without " + nm + " – ") +
+					p.join(LT(" und ", " and ")) +
+					"."
+				);
+			}
+			// Hinweis oben, solange eine Datei fehlt (erst nach dem Laden von FAQ und Regeln)
+			function edMiss() {
+				const m = NEED.filter((x) => !window[x[0]]);
+				let d = document.getElementById("mwarn");
+				if (!m.length) {
+					if (d) d.remove();
+					return;
+				}
+				if (!d) {
+					d = document.createElement("div");
+					d.className = "mwarn";
+					d.id = "mwarn";
+					document.querySelector("header .wrap").appendChild(d);
+				}
+				d.textContent = edMissTxt(m);
+				if (/^https?:$/.test(location.protocol)) {
+					const b = document.createElement("button");
+					b.type = "button";
+					b.textContent = LT("Neu laden", "Reload");
+					b.addEventListener("click", () => location.reload());
+					d.append(" ", b);
+				}
+			}
+			function lbRender() {
+				const cd = (x) => "<code>" + x + "</code>";
+				const fl = NEED.map((x) => cd(x[1]));
+				const lst = fl.slice(0, -1).join(", ") + LT(" und ", " and ") + fl[fl.length - 1];
+				const g = (id) => document.getElementById(id);
+				{
+					const ms = NEED.filter((x) => !window[x[0]]);
+					g("lbH").textContent =
+						ms.length && ms.length < NEED.length
+							? ms.every((x) => /_DE$/.test(x[0]))
+								? LT("Deutsche Dateien fehlen.", "German files are missing.")
+								: LT("Nicht alle Dateien gefunden.", "Not all files found.")
+							: LT("Daten nicht gefunden.", "Data not found.");
+				}
+				g("lbI").innerHTML = LT(
+					"Normalerweise liegen " +
+						lst +
+						" im Ordner " +
+						cd("data/js") +
+						" (der Ordner " +
+						cd("data") +
+						" liegt neben " +
+						cd("index.html") +
+						") und werden automatisch geladen.",
+					"Normally " +
+						lst +
+						" are in the folder " +
+						cd("data/js") +
+						" (the " +
+						cd("data") +
+						" folder sits next to " +
+						cd("index.html") +
+						") and load automatically.",
+				);
+				g("lbS").innerHTML = NEED.map(
+					(x, i) =>
+						cd(x[1]) +
+						": <b>" +
+						(window[x[0]]
+							? LT("geladen ✓", "loaded ✓")
+							: i > 1 && !window.edStarted
+								? LT("wird nach dem Start geladen", "loads after the start")
+								: LT("fehlt", "missing")) +
+						"</b>",
+				).join(" · ");
+				g("lbL").textContent = LT(
+					"Dateien hier auswählen (alle .js-Dateien aus dem Ordner data/js, auch mehrere zugleich):",
+					"Select the files here (all .js files from the data/js folder, several at once):",
+				);
+				g("lbGo").textContent = LT("Mit den vorhandenen Dateien starten", "Start with the available files");
+				// Website statt lokaler Datei: meist nur kurz keine Verbindung, daher zuerst "Erneut versuchen"
+				const web = /^https?:$/.test(location.protocol);
+				g("lbRe").hidden = !web;
+				g("lbP").hidden = web;
+				if (web) {
+					g("lbH").textContent = LT("Daten konnten nicht geladen werden.", "Data could not be loaded.");
+					g("lbI").textContent = LT(
+						"Meist war die Internetverbindung kurz weg. Bitte erneut versuchen.",
+						"The connection probably dropped for a moment. Please try again.",
+					);
+					g("lbRe").textContent = LT("Erneut versuchen", "Try again");
+				}
+				g("lbP").textContent = LT(
+					"Am Smartphone: das ZIP zuerst entpacken. Öffnet der Dateimanager die Seite ohne Daten, hier einfach alle vier .js-Dateien aus dem Ordner data/js auswählen (mehrere auf einmal möglich).",
+					"On a smartphone: unzip the ZIP first. If the file manager opens the page without data, simply select all four .js files from the data/js folder here (several at once).",
+				);
+			}
+			// Start, sobald die Kartendaten da sind (FAQ und Regeln folgen); fehlen sie, die Dateiauswahl zeigen
+			function tryBoot(force) {
+				const miss = NEED.slice(0, 2).filter((x) => !window[x[0]]);
+				if (window.EDCARDS && (!miss.length || force)) return boot();
+				document.getElementById("loadbox").hidden = false;
+				lbRender();
+				document.getElementById("lbGo").hidden = !window.EDCARDS;
+				const ld = document.getElementById("ldg");
+				if (ld) ld.remove();
+			}
+			document.addEventListener("edgl", () => {
+				if (!document.getElementById("loadbox").hidden) lbRender();
+				if (document.getElementById("mwarn")) edMiss();
+			});
+			// Notfall-Ladefenster: liest die gewaehlten Dateien nur als Daten. Aus einer .js-Datei werden die Zeilen
+			// "window.NAME=…;" als JSON gelesen, nur fuer die bekannten Namen; ausgefuehrt wird nichts.
+			const DATA_VARS = NEED.map((x) => x[0]).concat(["EDRULES", "EDRULES_DE"]);
+			function readData(txt) {
+				txt = txt.replace(/^\uFEFF/, "");
+				if (/^\s*[\[{]/.test(txt)) {
+					const o = JSON.parse(txt);
+					if (Array.isArray(o)) window.EDCARDS = o;
+					else if (o && o.items) window.EDFAQ = o;
+					else throw new Error(LT("unbekanntes Format", "unknown format"));
+					return;
+				}
+				const hits = [...txt.matchAll(/^window\.([A-Z_]+)\s*=/gm)];
+				if (!hits.length) throw new Error(LT("keine Edison-Daten gefunden", "no Edison data found"));
+				const got = {};
+				hits.forEach((m, k) => {
+					if (!DATA_VARS.includes(m[1])) throw new Error(LT("unbekannter Name ", "unknown name ") + m[1]);
+					const end = k + 1 < hits.length ? hits[k + 1].index : txt.length;
+					got[m[1]] = JSON.parse(
+						txt
+							.slice(m.index + m[0].length, end)
+							.trim()
+							.replace(/;$/, ""),
+					);
+				});
+				Object.assign(window, got);
+			}
+			const readF = (f) =>
+				f.text
+					? f.text()
+					: new Promise((ok, no) => {
+							const r = new FileReader();
+							r.onload = () => ok(r.result);
+							r.onerror = () => no(r.error);
+							r.readAsText(f);
+						});
+			document.getElementById("lbFile").addEventListener("change", async (ev) => {
+				const msg = document.getElementById("lbMsg");
+				msg.textContent = "";
+				for (const f of ev.target.files) {
+					try {
+						readData(await readF(f));
+					} catch (e) {
+						msg.textContent = LT("Konnte " + f.name + " nicht lesen: ", "Could not read " + f.name + ": ") + e.message;
+					}
+				}
+				ev.target.value = "";
+				if (window.edStarted) faqFertig();
+				else tryBoot(false);
+			});
+			document.getElementById("lbGo").addEventListener("click", () => tryBoot(true));
+			document.getElementById("lbRe").addEventListener("click", () => location.reload());
+			tryBoot(false);
+		</script>
+		<script>
+			(function () {
+				const t = document.getElementById("optT"),
+					b = document.getElementById("optBox"),
+					a = document.getElementById("optA");
+				function set(o) {
+					b.hidden = !o;
+					document.body.classList.toggle("optOpen", !!o);
+					t.setAttribute("aria-expanded", o);
+					try {
+						localStorage.setItem("edOpt", o ? "1" : "0");
+					} catch (e) {}
+				}
+				function act() {
+					const n = [
+						document.getElementById("topic").value,
+						document.getElementById("full").checked,
+						!document.getElementById("onlyR").checked,
+						document.getElementById("open").checked,
+						document.getElementById("fArt").value,
+						document.getElementById("fAt").value,
+						document.getElementById("fRa").value,
+						document.getElementById("fLv").value,
+						document.body.classList.contains("deckOn"),
+					].filter(Boolean).length;
+					a.textContent = n ? "· " + n + (window.ED_UI.g === "en" ? " active " : " aktiv ") : "";
+				}
+				window.edOptAct = act;
+				let o = false;
+				try {
+					o = localStorage.getItem("edOpt") === "1";
+				} catch (e) {}
+				set(o);
+				t.addEventListener("click", () => set(b.hidden));
+				b.addEventListener("change", act);
+				document.addEventListener("edgl", act);
+				act();
+			})();
+			(function () {
+				const b = document.createElement("button");
+				b.id = "toTop";
+				b.type = "button";
+				b.textContent = "↑";
+				const tt = () => {
+					b.title = window.ED_UI.T("Nach oben", "Back to top");
+					b.setAttribute("aria-label", b.title);
+				};
+				tt();
+				document.addEventListener("edgl", tt);
+				b.hidden = true;
+				document.body.appendChild(b);
+				let tk = 0;
+				const mq = matchMedia("(max-width:700px),(max-height:500px) and (orientation:landscape),(max-height:860px)");
+				addEventListener(
+					"scroll",
+					() => {
+						if (tk) return;
+						tk = requestAnimationFrame(() => {
+							tk = 0;
+							b.hidden = !(mq.matches || document.body.classList.contains("optOpen")) || scrollY < innerHeight * 1.2;
+						});
+					},
+					{ passive: true },
+				);
+				b.addEventListener("click", () =>
+					window.scrollTo({
+						top: 0,
+						behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+					}),
+				);
+			})();
+		</script>
+		<script>
+			/* Abschnitte ein-/ausklappen */
+			(function () {
+				function tg(nt) {
+					const s = nt.parentNode;
+					const z = s.classList.toggle("zu");
+					nt.setAttribute("aria-expanded", String(!z));
+					if (z && nt.getBoundingClientRect().top < 0) s.scrollIntoView({ block: "start" });
+				}
+				document.addEventListener("click", (e) => {
+					const nt = e.target.closest && e.target.closest(".sec>.nt");
+					if (!nt || e.target.closest("a,button")) return;
+					tg(nt);
+				});
+				document.addEventListener("keydown", (e) => {
+					if (e.key !== "Enter" && e.key !== " ") return;
+					const nt = e.target.closest && e.target.closest(".sec>.nt");
+					if (!nt) return;
+					e.preventDefault();
+					tg(nt);
+				});
+			})();
+		</script>
+		<script>
+			/* aktive Knoepfe fuer Bildschirmleser */
+			(function () {
+				function sy() {
+					document.querySelectorAll("#tabs button[data-v],#glang button,#lay button,#ftags button").forEach((b) => {
+						const v = String(b.classList.contains("on"));
+						if (b.getAttribute("aria-pressed") !== v) b.setAttribute("aria-pressed", v);
+					});
+					document.querySelectorAll("#rnav a").forEach((a) => {
+						if (a.classList.contains("on")) {
+							if (a.getAttribute("aria-current") !== "page") a.setAttribute("aria-current", "page");
+						} else if (a.hasAttribute("aria-current")) a.removeAttribute("aria-current");
+					});
+				}
+				const mo = new MutationObserver(sy);
+				["tabs", "lay", "ftags", "rnav"].forEach((id) => {
+					const e = document.getElementById(id);
+					if (e) mo.observe(e, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
+				});
+				sy();
+			})();
+		</script>
+		<script>
+			/* Installierbare App: sw.js speichert die Seite fuer offline (nur http/https, nicht file://).
+				Neue Fassung angekommen: unten "Neue Version geladen" mit Knopf zum Neuladen. */
+			(function () {
+				if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
+				let had = !!navigator.serviceWorker.controller; // erste Uebernahme beim Erstbesuch ist kein Update
+				navigator.serviceWorker.addEventListener("controllerchange", () => {
+					if (had) upd();
+					had = true;
+				});
+				window.addEventListener("load", () => {
+					navigator.serviceWorker.register("sw.js").catch(() => {});
+				});
+				function upd() {
+					if (document.getElementById("upd")) return;
+					let g = "both";
+					try {
+						g = localStorage.getItem("edGL") || "both";
+					} catch (e) {}
+					const t =
+						g === "de"
+							? ["Neue Version geladen.", "Neu laden", "Schließen"]
+							: g === "en"
+								? ["New version available.", "Reload", "Close"]
+								: [["Neue Version", "New version"], "Neu laden - Reload", "Schließen - Close"];
+					const d = document.createElement("div");
+					d.id = "upd";
+					d.setAttribute("role", "status");
+					const s = document.createElement("span");
+					if (Array.isArray(t[0])) s.append(t[0][0], document.createElement("br"), t[0][1]);
+					else s.textContent = t[0];
+					const b = document.createElement("button");
+					b.type = "button";
+					b.textContent = t[1];
+					b.addEventListener("click", () => location.reload());
+					const x = document.createElement("button");
+					x.type = "button";
+					x.className = "x";
+					x.textContent = "✕";
+					x.title = t[2];
+					x.setAttribute("aria-label", t[2]);
+					x.addEventListener("click", () => d.remove());
+					d.append(s, b, x);
+					document.body.appendChild(d);
+				}
+			})();
+		</script>
+	</body>
+</html>

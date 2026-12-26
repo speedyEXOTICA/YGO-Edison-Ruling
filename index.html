@@ -4795,5 +4795,31 @@
 				}
 			})();
 		</script>
-	</body>
+	
+<script>
+(() => {
+  const setQuery = (raw) => {
+    const q = String(raw || '').trim();
+    if (!q) return false;
+    const input = document.querySelector('input[type="search"], input[placeholder*="Passcode" i], input[placeholder*="Name" i]');
+    if (!input) return false;
+    input.value = q;
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+    input.dispatchEvent(new Event('change', { bubbles: true }));
+    return true;
+  };
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get('q') || params.get('card') || '';
+  if (q && !setQuery(q)) {
+    window.addEventListener('DOMContentLoaded', () => setQuery(q), { once: true });
+    setTimeout(() => setQuery(q), 400);
+  }
+  window.addEventListener('message', (ev) => {
+    if (ev.data?.type === 'EDISON_RULING_QUERY' && ev.data.query) {
+      setQuery(ev.data.query);
+    }
+  });
+})();
+</script>
+</body>
 </html>
