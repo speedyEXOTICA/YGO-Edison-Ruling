@@ -4640,9 +4640,6 @@
 					b.hidden = !o;
 					document.body.classList.toggle("optOpen", !!o);
 					t.setAttribute("aria-expanded", o);
-					try {
-						localStorage.setItem("edOpt", o ? "1" : "0");
-					} catch (e) {}
 				}
 				function act() {
 					const n = [
@@ -4659,11 +4656,11 @@
 					a.textContent = n ? "· " + n + (window.ED_UI.g === "en" ? " active " : " aktiv ") : "";
 				}
 				window.edOptAct = act;
-				let o = false;
+				// Beim Laden immer zu, aufklappen nur von Hand (früher gemerkter Zustand "edOpt" wird gelöscht)
 				try {
-					o = localStorage.getItem("edOpt") === "1";
+					localStorage.removeItem("edOpt");
 				} catch (e) {}
-				set(o);
+				set(false);
 				t.addEventListener("click", () => set(b.hidden));
 				b.addEventListener("change", act);
 				document.addEventListener("edgl", act);
