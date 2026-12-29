@@ -864,7 +864,7 @@ test("Kürzel, Meinten Sie, Kartenwerte, zielt, Tab-Titel, Sprungknöpfe, FAQs i
 	assert.deepEqual(fehler, []);
 });
 
-test("Link teilen, Kartenfilter, Tasten / und Esc, Hell/Dunkel-Schalter", async (t) => {
+test("Link teilen, Kartenfilter, Tasten / und Esc, Hell/Dunkel-Schalter, Filter & Ansicht beim Laden zu", async (t) => {
 	const { pg, fehler } = await seite(t, { breite: 1280 });
 	await pg.context().grantPermissions(["clipboard-read", "clipboard-write"], { origin: BASE.slice(0, -1) });
 	await pg.goto(BASE + "#Sangan");
@@ -912,9 +912,19 @@ test("Link teilen, Kartenfilter, Tasten / und Esc, Hell/Dunkel-Schalter", async 
 	await pg.click("#thm");
 	assert.deepEqual(await thema(), ["dark", "dark"]);
 	assert.equal(await pg.evaluate(() => getComputedStyle(document.body).backgroundColor), "rgb(20, 20, 22)");
+	// "Filter & Ansicht" ist offen; nach dem Neuladen ist es trotzdem zu, auch mit einem früher gemerkten "offen"
+	assert.equal(await pg.isVisible("#optBox"), true);
+	await pg.evaluate(() => localStorage.setItem("edOpt", "1"));
 	await pg.reload();
 	assert.equal(await pg.evaluate(() => document.documentElement.dataset.theme), "dark");
 	await bereit(pg);
+	assert.equal(await pg.isHidden("#optBox"), true);
+	assert.equal(await pg.getAttribute("#optT", "aria-expanded"), "false");
+	assert.equal(await pg.evaluate(() => document.body.classList.contains("optOpen")), false);
+	assert.equal(await pg.evaluate(() => localStorage.getItem("edOpt")), null);
+	await pg.click("#optT");
+	assert.equal(await pg.isVisible("#optBox"), true);
+	assert.equal(await pg.evaluate(() => localStorage.getItem("edOpt")), null);
 	await pg.click("#thm");
 	assert.deepEqual(await thema(), ["", null]);
 	assert.equal(await pg.evaluate(() => getComputedStyle(document.body).backgroundColor), "rgb(246, 245, 242)");
