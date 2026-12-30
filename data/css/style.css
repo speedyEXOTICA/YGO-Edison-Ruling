@@ -2825,7 +2825,7 @@ details.pe > .src {
 	}
 }
 /* Eingebettet (Klasse "embed" am <html>, gesetzt im <head> von index.html: ?embed=1 oder in einem fremden Rahmen mit
-   Kartenname): nur die Karte. Vom Kopf bleiben Sprachwahl und Hell/Dunkel-Schalter in einer schmalen Zeile, nicht fest oben.
+   Kartenname): nur die Karte. Vom Kopf bleibt die Sprachwahl in einer schmalen Zeile, nicht fest oben.
    Titel, Reiter, Suche, Filter & Ansicht, Deckliste und Fusszeile sind ausgeblendet. */
 html.embed header {
 	position: static;
@@ -2869,7 +2869,7 @@ html.embed #list.ein > details[open] > .body > .ctools {
 html.embed #list.ein > details[open] > .body > .ctools .jmp > span:first-child {
 	display: none;
 }
-/* Eingebettet kompakt und gerade: Sprachwahl und Hell/Dunkel stehen rechts in der Zeile der Sprungknöpfe (embLang() in
+/* Eingebettet kompakt und gerade: die Sprachwahl steht rechts in der Zeile der Sprungknöpfe (embLang() in
    index.html, der leere Kopf fällt weg), kurze Knopftexte (.com, .net, ygoretro), Abschnittstitel und Quelle in je einer
    Zeile, Rulings ohne eigenen Kasten im Abschnitt, weniger Abstände */
 html.embed header.leer {
@@ -2900,20 +2900,26 @@ html.embed .ctools .glang button {
 	border: 0;
 	border-radius: 0;
 }
-html.embed .ctools .thm {
-	flex: none;
-	width: 26px;
-	height: 26px;
-	padding: 0;
-	font: inherit;
-	font-size: 15px;
-	line-height: 1;
-	color: var(--mut);
-	background: var(--card);
-	min-height: 0;
-	border: 1px solid var(--line);
-	border-radius: 999px;
-	cursor: pointer;
+/* sehr schmales Fenster: etwas engere Knöpfe, damit Sprungknöpfe und Sprachwahl ab etwa 320 px in einer Zeile bleiben */
+@media (max-width: 359px) {
+	html.embed #list.ein > details[open] > .body > .ctools {
+		gap: 4px;
+	}
+	html.embed .ctools .jmp {
+		gap: 4px;
+	}
+	html.embed .ctools .jmp button {
+		font-size: 10.5px;
+		padding: 3px 5px;
+	}
+	html.embed .ctools .glang button {
+		font-size: 10.5px;
+		padding: 5px 5px;
+	}
+}
+/* kein Hell/Dunkel-Schalter im Fenster: die Farben folgen dem Gerät (oder ?theme=dark / ?theme=light) */
+html.embed #thm {
+	display: none;
 }
 html.embed main {
 	padding: 10px 10px 12px;

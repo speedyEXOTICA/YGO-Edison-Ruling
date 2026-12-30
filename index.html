@@ -1274,23 +1274,23 @@
 					t = t || "";
 					return /Spell/.test(t) ? "s" : /Trap/.test(t) ? "t" : /Gruppe/.test(t) || !t ? "g" : "";
 				}
-				// Eingebettet mit genau einer Karte: Sprachwahl und Hell/Dunkel rechts in die Zeile der Sprungknöpfe (spart eine
-				// Zeile), der leere Kopf fällt weg. search() holt beide vor jedem Neuaufbau der Liste zurück in den Kopf.
-				const embR = document.createElement("span"); // hält beide zusammen (brechen nur gemeinsam um)
+				// Eingebettet mit genau einer Karte: die Sprachwahl rechts in die Zeile der Sprungknöpfe (spart eine Zeile), der
+				// leere Kopf fällt weg (Hell/Dunkel gibt es eingebettet nicht, siehe style.css). search() holt sie vor jedem
+				// Neuaufbau der Liste zurück in den Kopf, an ihren Platz vor dem Hell/Dunkel-Schalter.
+				const embR = document.createElement("span");
 				embR.className = "embR";
 				function embLang(zurueck) {
 					const gl = $("glang"),
-						th = $("thm"),
 						ct =
 							!zurueck &&
 							document.documentElement.classList.contains("embed") &&
 							list.classList.contains("ein") &&
 							list.querySelector(":scope > details[open] > .body > .ctools");
 					if (ct) {
-						if (gl.parentNode !== embR) embR.append(gl, th);
+						if (gl.parentNode !== embR) embR.append(gl);
 						if (embR.parentNode !== ct) ct.append(embR);
 					} else if (gl.parentNode !== $("tabs")) {
-						$("tabs").append(gl, th);
+						$("tabs").insertBefore(gl, $("thm"));
 						embR.remove();
 					}
 					document.querySelector("header").classList.toggle("leer", !!ct);

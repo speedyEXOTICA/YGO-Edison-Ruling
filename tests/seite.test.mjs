@@ -1679,6 +1679,15 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 					!!document.querySelector("header").offsetParent,
 					[...document.querySelectorAll("#list h2")].some((h) => /Kartentext|Card Text|PSCT/.test(h.textContent)),
 				],
+				hellDunkel: !!document.getElementById("thm").offsetParent,
+				// Sprachwahl in derselben Zeile wie die Sprungknöpfe (gleiche Oberkante, ±2 px)
+				eineZeile: (() => {
+					const j = document.querySelector("#list .ctools .jmp"),
+						g = document.getElementById("glang");
+					return (
+						!!(j && g.offsetParent) && Math.abs(j.getBoundingClientRect().top - g.getBoundingClientRect().top) <= 2
+					);
+				})(),
 				teile: ["summary", ".body > .ctools", ".body > .meta"].map(
 					(s) => !!document.querySelector("#list > details > " + s)?.offsetParent,
 				),
@@ -1696,8 +1705,10 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.equal(z.mark, 0, "Markierung im Namen");
 	// gleich die Rulings: ohne Namenszeile und Infozeile (zeigt die Duellseite selbst); von „Springen zu“ nur die Knöpfe
 	assert.deepEqual(z.teile, [false, true, false]);
-	// kompakt: Sprachwahl und Hell/Dunkel rechts in der Zeile der Sprungknöpfe, kein Kopf, kein Kartentext
+	// kompakt: Sprachwahl rechts in der Zeile der Sprungknöpfe, kein Kopf, kein Kartentext, kein Hell/Dunkel-Schalter
 	assert.deepEqual(z.ort, [true, false, false]);
+	assert.equal(z.hellDunkel, false);
+	assert.equal(z.eineZeile, true, "Sprachwahl nicht in der Zeile der Sprungknöpfe");
 	assert.equal(
 		await f.evaluate(() => [...document.querySelectorAll("#list h2")].filter((h) => h.offsetParent).length),
 		0,
@@ -1743,6 +1754,8 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	z = await zustand(f);
 	assert.equal(z.teile[0], true, "Namenszeile fehlt bei mehreren Karten");
 	assert.deepEqual(z.ort.slice(0, 2), [false, true], "Sprachwahl nicht zurück im Kopf");
+	assert.equal(z.hellDunkel, false);
+	assert.equal(await f.evaluate(() => document.getElementById("glang").nextElementSibling.id), "thm");
 	// 3. Regelthema und FAQ-Thema öffnen die ganze Seite in einem neuen Tab, der Rahmen bleibt bei der Karte
 	await pg.evaluate(() =>
 		document.getElementById("f").contentWindow.postMessage({ type: "EDISON_RULING_QUERY", query: "Sangan" }, "*"),
@@ -1772,6 +1785,7 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.equal(z.offen, 1);
 	assert.deepEqual(z.teile, [true, true, true]);
 	assert.deepEqual(z.ort, [false, true, true]);
+	assert.equal(z.hellDunkel, true);
 	assert.equal(await pg.isVisible("h1"), true);
 	// 6. ?embed=1 ohne Rahmen, Sprache und Farben aus der Adresse (nicht gemerkt); Nachricht vor dem Laden der Daten
 	let los;
