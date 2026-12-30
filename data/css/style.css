@@ -2824,3 +2824,25 @@ details.pe > .src {
 		line-height: 1.2;
 	}
 }
+/* Eingebettet (Klasse "embed" am <html>, gesetzt im <head> von index.html: ?embed=1 oder in einem fremden Rahmen mit
+   Kartenname): nur die Karte. Vom Kopf bleiben Sprachwahl und Hell/Dunkel-Schalter in einer schmalen Zeile, nicht fest oben.
+   Titel, Reiter, Suche, Filter & Ansicht, Deckliste und Fusszeile sind ausgeblendet. */
+html.embed header {
+	position: static;
+	border-bottom: 0;
+	padding: 8px 12px 0;
+}
+html.embed h1,
+html.embed #tabs > button[data-v],
+html.embed #cardsBar,
+html.embed #deckBox,
+html.embed footer {
+	display: none !important;
+}
+html.embed #tabs {
+	margin: 0;
+	justify-content: flex-end;
+}
+html.embed main {
+	padding: 8px 12px 16px;
+}

@@ -32,6 +32,20 @@ let server, browser, BASE;
 before(async () => {
 	server = createServer(async (req, res) => {
 		const p = decodeURIComponent(new URL(req.url, "http://x").pathname);
+		// Probe-"Duellseite" für den Test "Eingebettet": bettet die Adresse aus ?src= in einen Rahmen (iframe) ein
+		if (p === "/__einbett.html") {
+			const src = (new URL(req.url, "http://x").searchParams.get("src") || "").replace(
+				/[&"<>]/g,
+				(c) => "&#" + c.charCodeAt(0) + ";",
+			);
+			return res
+				.writeHead(200, { "content-type": TYP[".html"] })
+				.end(
+					'<!doctype html><link rel="icon" href="data:,"><iframe id="f" style="width:380px;height:700px;border:0" src="' +
+						src +
+						'"></iframe>',
+				);
+		}
 		const f = normalize(join(ROOT, p.endsWith("/") ? p + "index.html" : p));
 		if (!f.startsWith(ROOT)) return res.writeHead(403).end();
 		try {
@@ -1016,7 +1030,10 @@ test("Vorschauseiten je Karte: gleiche Ordnernamen wie der Knopf Link teilen", a
 	assert.match(h, /<meta property="og:url" content="https:\/\/rulings\.speedy-tools\.info\/k\/judgment-dragon\/">/);
 	// Kleine Vorschau (kein großer Banner): kleines quadratisches Bild + twitter:card "summary", wie auf der Startseite
 	const klein = (x) => {
-		assert.match(x, /<meta property="og:image" content="https:\/\/rulings\.speedy-tools\.info\/data\/img\/preview-klein\.png"/);
+		assert.match(
+			x,
+			/<meta property="og:image" content="https:\/\/rulings\.speedy-tools\.info\/data\/img\/preview-klein\.png"/,
+		);
 		assert.match(x, /<meta property="og:image:width" content="256"/);
 		assert.match(x, /<meta property="og:image:height" content="256"/);
 		assert.match(x, /<meta name="twitter:card" content="summary"/);
@@ -1632,4 +1649,116 @@ test("Regelthemen bei 901 bis 1180 px in DE+EN: Tabellen scrollen für sich, die
 		assert.deepEqual(zuBreit, [], breite + " px");
 		assert.deepEqual(fehler, []);
 	}
+});
+
+test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und Filter; Nachricht, ?q=, ?lang=, ?theme=", async (t) => {
+	const { pg, fehler } = await seite(t);
+	const ctx = pg.context();
+	// Rahmen auf einer anderen Herkunft (localhost statt 127.0.0.1), wie eine fremde Duellseite
+	const rahmen = async (src) => {
+		await pg.goto(BASE.replace("127.0.0.1", "localhost") + "__einbett.html?src=" + encodeURIComponent(src));
+		const f = await (await pg.waitForSelector("#f")).contentFrame();
+		await bereit(f);
+		return f;
+	};
+	const zustand = (f) =>
+		f.evaluate(() => {
+			const zu = (s) =>
+				[...document.querySelectorAll(s)].every((e) => !e.offsetParent && getComputedStyle(e).position !== "fixed");
+			return {
+				embed: document.documentElement.classList.contains("embed"),
+				kopfWeg: zu("h1") && zu("#cardsBar") && zu("footer") && zu("#tabs button[data-v]"),
+				sprache: !!document.getElementById("glang").offsetParent,
+				karten: [...document.querySelectorAll("#list > details")].map((d) => d.querySelector("summary").textContent),
+				offen: document.querySelectorAll("#list > details[open]").length,
+				mark: document.querySelectorAll("#list > details > summary mark").length,
+			};
+		});
+	// 1. ?q=Name im fremden Rahmen: nur diese Karte, gleich aufgeklappt, ohne Titel, Reiter, Suche, Filter, Fusszeile
+	let f = await rahmen(BASE + "?q=Gladiator%20Beast%20Equeste");
+	let z = await zustand(f);
+	assert.equal(z.embed, true);
+	assert.equal(z.kopfWeg, true, "Kopf, Suche, Filter oder Fusszeile sichtbar");
+	assert.equal(z.sprache, true, "Sprachwahl fehlt");
+	assert.equal(z.karten.length, 1);
+	assert.match(z.karten[0], /^Gladiator Beast Equeste/);
+	assert.equal(z.offen, 1);
+	assert.equal(z.mark, 0, "Markierung im Namen");
+	assert.equal(await f.evaluate(() => getComputedStyle(document.querySelector("header")).position), "static");
+	// 2. Nachricht der Duellseite: andere Karte; genauer Name zeigt nur diese (nicht Dark Magician Girl), kein neuer Verlaufseintrag
+	const lang0 = await f.evaluate(() => history.length);
+	await pg.evaluate(() =>
+		document
+			.getElementById("f")
+			.contentWindow.postMessage({ type: "EDISON_RULING_QUERY", query: "Dark Magician" }, "*"),
+	);
+	await f.waitForFunction(() =>
+		/^Dark Magician/.test(document.querySelector("#list details[open] summary")?.textContent || ""),
+	);
+	z = await zustand(f);
+	assert.equal(z.karten.length, 1, z.karten.join(", "));
+	assert.equal(z.offen, 1);
+	assert.equal(await f.evaluate(() => history.length), lang0);
+	assert.match(f.url(), /#Dark%20Magician$/);
+	// 3. Regelthema und FAQ-Thema öffnen die ganze Seite in einem neuen Tab, der Rahmen bleibt bei der Karte
+	await pg.evaluate(() =>
+		document.getElementById("f").contentWindow.postMessage({ type: "EDISON_RULING_QUERY", query: "Sangan" }, "*"),
+	);
+	await f.waitForSelector("#list details[open] a.rl");
+	const [p1] = await Promise.all([ctx.waitForEvent("page"), f.click("#list details[open] a.rl")]);
+	assert.match(p1.url(), /^http:\/\/127\.0\.0\.1:\d+\/#rules\/[\w-]+$/);
+	await p1.close();
+	const [p2] = await Promise.all([ctx.waitForEvent("page"), f.click("#list details[open] .chip >> nth=0")]);
+	assert.match(p2.url(), /^http:\/\/127\.0\.0\.1:\d+\/#faq\?tag=[\w-]+$/);
+	await p2.close();
+	assert.match(f.url(), /#Sangan$/);
+	assert.equal((await zustand(f)).offen, 1);
+	// 4. ?embed=0 im Rahmen: normale Seite, die Karte trotzdem aufgeklappt
+	f = await rahmen(BASE + "?embed=0&q=Sangan");
+	z = await zustand(f);
+	assert.equal(z.embed, false);
+	assert.equal(z.kopfWeg, false);
+	assert.equal(z.offen, 1);
+	// 5. ohne Rahmen: ?q= ist eine normale Suche mit aufgeklappter Karte, ähnliche Namen bleiben in der Liste
+	await pg.goto(BASE + "?q=Dark%20Magician");
+	await bereit(pg);
+	z = await zustand(pg.mainFrame());
+	assert.equal(z.embed, false);
+	assert.equal(z.kopfWeg, false);
+	assert.ok(z.karten.length > 1, "nur " + z.karten.length + " Karte");
+	assert.equal(z.offen, 1);
+	assert.equal(await pg.isVisible("h1"), true);
+	// 6. ?embed=1 ohne Rahmen, Sprache und Farben aus der Adresse (nicht gemerkt); Nachricht vor dem Laden der Daten
+	let los;
+	const halt = new Promise((ok) => (los = ok));
+	await pg.route(/cards-en\.js$/, async (r) => {
+		await halt;
+		await r.continue();
+	});
+	await pg.goto(BASE + "?embed=1&lang=en&theme=dark", { waitUntil: "commit" });
+	await pg.waitForFunction(() => window.ED_EMB && window.ED_EMB.ok);
+	await pg.evaluate(() => window.postMessage({ type: "EDISON_RULING_QUERY", query: "Sangan" }, "*"));
+	await pg.waitForFunction(() => window.ED_EMB.pend === "Sangan");
+	los();
+	await bereit(pg);
+	await pg.waitForSelector("#list details[open]");
+	z = await zustand(pg.mainFrame());
+	assert.equal(z.embed, true);
+	assert.equal(z.kopfWeg, true);
+	assert.equal(z.karten.length, 1);
+	assert.match(z.karten[0], /^Sangan/);
+	assert.deepEqual(
+		await pg.evaluate(() => [
+			window.ED_UI.g,
+			document.documentElement.dataset.theme,
+			localStorage.getItem("edGL"),
+			localStorage.getItem("edTheme"),
+		]),
+		["en", "dark", null, null],
+	);
+	// Chrome meldet das blockierte autofocus des (ausgeblendeten) Suchfelds im fremden Rahmen als Fehler: kein Skriptfehler
+	assert.deepEqual(
+		fehler.filter((x) => !/Blocked autofocusing/.test(x)),
+		[],
+	);
 });
