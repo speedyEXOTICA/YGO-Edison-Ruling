@@ -2867,6 +2867,10 @@ html.embed .ctools .jmp,
 html.embed .ctools .jmp button {
 	font-size: 11px;
 }
+/* „Zu:“ vor den Knöpfen fett */
+html.embed .ctools .jmp > span:first-child {
+	font-weight: 700;
+}
 html.embed .ctools .jmp button {
 	padding: 3px 7px;
 }
