@@ -2207,6 +2207,8 @@
 					list.innerHTML = "";
 					shown = 0;
 					page();
+					// genau eine Karte: eingebettet ohne Namenszeile und Infozeile (CSS html.embed #list.ein)
+					list.classList.toggle("ein", res.length === 1);
 					if (!res.length) {
 						const b = [];
 						const k = (x, de, en) => '<button type="button" data-x="' + x + '">' + T(de, en) + "</button>";

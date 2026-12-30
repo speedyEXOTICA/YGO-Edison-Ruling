@@ -2846,3 +2846,22 @@ html.embed #tabs {
 html.embed main {
 	padding: 8px 12px 16px;
 }
+/* Eingebettet mit genau einer (aufgeklappten) Karte: gleich „Springen zu“ und die Rulings. Die Namenszeile mit den
+   Schildern und die Infozeile (Kartenart, Werte, Set, Passcode) zeigt die einbettende Seite selbst; kein Kasten um die Karte. */
+html.embed #list.ein > details[open] > summary,
+html.embed #list.ein > details[open] > .body > .meta {
+	display: none;
+}
+html.embed #list.ein > details[open] {
+	border: 0;
+	border-radius: 0;
+	background: none;
+	margin: 0;
+}
+html.embed #list.ein > details[open] > .body {
+	border-top: 0;
+	padding: 0;
+}
+html.embed #list.ein > details[open] > .body > .ctools {
+	margin-top: 0;
+}

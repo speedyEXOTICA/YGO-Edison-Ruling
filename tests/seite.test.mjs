@@ -1672,6 +1672,10 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 				karten: [...document.querySelectorAll("#list > details")].map((d) => d.querySelector("summary").textContent),
 				offen: document.querySelectorAll("#list > details[open]").length,
 				mark: document.querySelectorAll("#list > details > summary mark").length,
+				// sichtbar in der (ersten) Karte: Namenszeile, Springen zu, Infozeile
+				teile: ["summary", ".body > .ctools", ".body > .meta"].map(
+					(s) => !!document.querySelector("#list > details > " + s)?.offsetParent,
+				),
 			};
 		});
 	// 1. ?q=Name im fremden Rahmen: nur diese Karte, gleich aufgeklappt, ohne Titel, Reiter, Suche, Filter, Fusszeile
@@ -1684,6 +1688,8 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.match(z.karten[0], /^Gladiator Beast Equeste/);
 	assert.equal(z.offen, 1);
 	assert.equal(z.mark, 0, "Markierung im Namen");
+	// gleich die Rulings: ohne Namenszeile und Infozeile (zeigt die Duellseite selbst), „Springen zu“ bleibt
+	assert.deepEqual(z.teile, [false, true, false]);
 	assert.equal(await f.evaluate(() => getComputedStyle(document.querySelector("header")).position), "static");
 	// 2. Nachricht der Duellseite: andere Karte; genauer Name zeigt nur diese (nicht Dark Magician Girl), kein neuer Verlaufseintrag
 	const lang0 = await f.evaluate(() => history.length);
@@ -1700,6 +1706,16 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.equal(z.offen, 1);
 	assert.equal(await f.evaluate(() => history.length), lang0);
 	assert.match(f.url(), /#Dark%20Magician$/);
+	assert.deepEqual(z.teile, [false, true, false]);
+	// ohne genauen Treffer mehrere Karten: dann mit Namenszeile (zum Aufklappen)
+	await pg.evaluate(() =>
+		document
+			.getElementById("f")
+			.contentWindow.postMessage({ type: "EDISON_RULING_QUERY", query: "Gladiator Beast" }, "*"),
+	);
+	await f.waitForFunction(() => document.querySelectorAll("#list > details").length > 1);
+	z = await zustand(f);
+	assert.equal(z.teile[0], true, "Namenszeile fehlt bei mehreren Karten");
 	// 3. Regelthema und FAQ-Thema öffnen die ganze Seite in einem neuen Tab, der Rahmen bleibt bei der Karte
 	await pg.evaluate(() =>
 		document.getElementById("f").contentWindow.postMessage({ type: "EDISON_RULING_QUERY", query: "Sangan" }, "*"),
@@ -1727,6 +1743,7 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.equal(z.kopfWeg, false);
 	assert.ok(z.karten.length > 1, "nur " + z.karten.length + " Karte");
 	assert.equal(z.offen, 1);
+	assert.deepEqual(z.teile, [true, true, true]);
 	assert.equal(await pg.isVisible("h1"), true);
 	// 6. ?embed=1 ohne Rahmen, Sprache und Farben aus der Adresse (nicht gemerkt); Nachricht vor dem Laden der Daten
 	let los;
