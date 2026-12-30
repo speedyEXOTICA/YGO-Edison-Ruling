@@ -49,14 +49,16 @@
 			})();
 			/* Hell/Dunkel: die gemerkte Wahl (Schalter ◐ im Kopf, localStorage "edTheme") vor dem ersten Zeichnen setzen,
 				sonst blitzt kurz die andere Farbe auf. Ohne Wahl gilt die Einstellung des Geräts. ?theme=dark oder ?theme=light
-				in der Adresse geht vor (z. B. passend zur einbettenden Seite) und wird nicht gemerkt. */
+				in der Adresse geht vor (z. B. passend zur einbettenden Seite) und wird nicht gemerkt. Eingebettet (ohne Schalter)
+				zählt nur ?theme= oder das Gerät, nicht die gemerkte Wahl. */
 			(function () {
 				let t = "";
 				try {
 					t = new URLSearchParams(location.search).get("theme") || "";
 				} catch (e) {}
 				try {
-					if (t !== "light" && t !== "dark") t = localStorage.getItem("edTheme") || "";
+					if (t !== "light" && t !== "dark" && !document.documentElement.classList.contains("embed"))
+						t = localStorage.getItem("edTheme") || "";
 				} catch (e) {}
 				if (t !== "light" && t !== "dark") return;
 				document.documentElement.dataset.theme = t;
@@ -578,8 +580,9 @@
 		<script>
 			(function () {
 				let g = "both";
+				// eingebettet gibt es keine Sprachwahl: dort zählt nur ?lang= (sonst beide Sprachen), nicht die gemerkte Wahl
 				try {
-					g = localStorage.getItem("edGL") || "both";
+					if (!document.documentElement.classList.contains("embed")) g = localStorage.getItem("edGL") || "both";
 				} catch (e) {}
 				// ?lang=de, ?lang=en oder ?lang=both in der Adresse geht vor (z. B. Sprache der einbettenden Seite), nicht gemerkt
 				try {
@@ -1274,27 +1277,6 @@
 					t = t || "";
 					return /Spell/.test(t) ? "s" : /Trap/.test(t) ? "t" : /Gruppe/.test(t) || !t ? "g" : "";
 				}
-				// Eingebettet mit genau einer Karte: die Sprachwahl rechts in die Zeile der Sprungknöpfe (spart eine Zeile), der
-				// leere Kopf fällt weg (Hell/Dunkel gibt es eingebettet nicht, siehe style.css). search() holt sie vor jedem
-				// Neuaufbau der Liste zurück in den Kopf, an ihren Platz vor dem Hell/Dunkel-Schalter.
-				const embR = document.createElement("span");
-				embR.className = "embR";
-				function embLang(zurueck) {
-					const gl = $("glang"),
-						ct =
-							!zurueck &&
-							document.documentElement.classList.contains("embed") &&
-							list.classList.contains("ein") &&
-							list.querySelector(":scope > details[open] > .body > .ctools");
-					if (ct) {
-						if (gl.parentNode !== embR) embR.append(gl);
-						if (embR.parentNode !== ct) ct.append(embR);
-					} else if (gl.parentNode !== $("tabs")) {
-						$("tabs").insertBefore(gl, $("thm"));
-						embR.remove();
-					}
-					document.querySelector("header").classList.toggle("leer", !!ct);
-				}
 				function render(c, terms) {
 					const d = document.createElement("details");
 					d.className = "c";
@@ -1346,7 +1328,6 @@
 						"</span></summary>";
 					d.addEventListener("toggle", () => {
 						if (d.open && !d.querySelector(".body")) d.appendChild(body(c));
-						embLang();
 					});
 					if (d.open) d.appendChild(body(c));
 					return d;
@@ -2167,7 +2148,6 @@
 					}
 				}
 				function search() {
-					embLang(true);
 					$("qClear").hidden = !q.value;
 					const raw = ((r) => (/[\p{L}\p{N}]/u.test(r) ? r : ""))(q.value.trim());
 					const nq = norm(raw),
@@ -2237,7 +2217,6 @@
 					page();
 					// genau eine Karte: eingebettet ohne Namenszeile und Infozeile (CSS html.embed #list.ein)
 					list.classList.toggle("ein", res.length === 1);
-					embLang();
 					if (!res.length) {
 						const b = [];
 						const k = (x, de, en) => '<button type="button" data-x="' + x + '">' + T(de, en) + "</button>";
@@ -2827,7 +2806,10 @@
 					if (s.length < 2) return "";
 					return (
 						'<div class="ctools"><span class="jmp"><span>' +
-						T("Springen zu:", "Jump to:") +
+						// eingebettet (Fenster der Duellseite) kürzer: „Zu:“
+						(document.documentElement.classList.contains("embed")
+							? T("Zu:", "Go to:")
+							: T("Springen zu:", "Jump to:")) +
 						"</span>" +
 						s.map(([k, l]) => '<button type="button" data-j="' + k + '">' + l + "</button>").join("") +
 						"</span></div>"

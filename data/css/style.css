@@ -2825,23 +2825,12 @@ details.pe > .src {
 	}
 }
 /* Eingebettet (Klasse "embed" am <html>, gesetzt im <head> von index.html: ?embed=1 oder in einem fremden Rahmen mit
-   Kartenname): nur die Karte. Vom Kopf bleibt die Sprachwahl in einer schmalen Zeile, nicht fest oben.
-   Titel, Reiter, Suche, Filter & Ansicht, Deckliste und Fusszeile sind ausgeblendet. */
-html.embed header {
-	position: static;
-	border-bottom: 0;
-	padding: 8px 12px 0;
-}
-html.embed h1,
-html.embed #tabs > button[data-v],
-html.embed #cardsBar,
-html.embed #deckBox,
+   Kartenname): nur die Karte. Der ganze Kopf (Titel, Reiter, Suche, Filter & Ansicht, Deckliste, Sprachwahl,
+   Hell/Dunkel) und die Fusszeile sind ausgeblendet: Sprache und Farben gibt die einbettende Seite mit ?lang= und
+   ?theme= vor (sonst beide Sprachen und die Farben des Geräts). */
+html.embed header,
 html.embed footer {
 	display: none !important;
-}
-html.embed #tabs {
-	margin: 0;
-	justify-content: flex-end;
 }
 html.embed main {
 	padding: 8px 12px 16px;
@@ -2865,16 +2854,8 @@ html.embed #list.ein > details[open] > .body {
 html.embed #list.ein > details[open] > .body > .ctools {
 	margin-top: 0;
 }
-/* ... und von „Springen zu:“ nur die Knöpfe (das Wort davor fällt weg) */
-html.embed #list.ein > details[open] > .body > .ctools .jmp > span:first-child {
-	display: none;
-}
-/* Eingebettet kompakt und gerade: die Sprachwahl steht rechts in der Zeile der Sprungknöpfe (embLang() in
-   index.html, der leere Kopf fällt weg), kurze Knopftexte (.com, .net, ygoretro), Abschnittstitel und Quelle in je einer
-   Zeile, Rulings ohne eigenen Kasten im Abschnitt, weniger Abstände */
-html.embed header.leer {
-	display: none;
-}
+/* Eingebettet kompakt und gerade: oben nur „Zu:“ und die Sprungknöpfe mit kurzen Texten (.com, .net, ygoretro), Abschnittstitel
+   und Quelle in je einer Zeile, Rulings ohne eigenen Kasten im Abschnitt, weniger Abstände */
 html.embed #list.ein > details[open] > .body > .ctools {
 	gap: 6px;
 	margin: 0 0 8px;
@@ -2882,44 +2863,12 @@ html.embed #list.ein > details[open] > .body > .ctools {
 html.embed .ctools .lg {
 	display: none;
 }
+html.embed .ctools .jmp,
 html.embed .ctools .jmp button {
 	font-size: 11px;
+}
+html.embed .ctools .jmp button {
 	padding: 3px 7px;
-}
-html.embed .ctools .embR {
-	display: inline-flex;
-	align-items: center;
-	gap: 4px;
-	margin-left: auto;
-}
-html.embed .ctools .glang button {
-	font-size: 11px;
-	line-height: 1.5;
-	min-height: 0;
-	padding: 5px 7px;
-	border: 0;
-	border-radius: 0;
-}
-/* sehr schmales Fenster: etwas engere Knöpfe, damit Sprungknöpfe und Sprachwahl ab etwa 320 px in einer Zeile bleiben */
-@media (max-width: 359px) {
-	html.embed #list.ein > details[open] > .body > .ctools {
-		gap: 4px;
-	}
-	html.embed .ctools .jmp {
-		gap: 4px;
-	}
-	html.embed .ctools .jmp button {
-		font-size: 10.5px;
-		padding: 3px 5px;
-	}
-	html.embed .ctools .glang button {
-		font-size: 10.5px;
-		padding: 5px 5px;
-	}
-}
-/* kein Hell/Dunkel-Schalter im Fenster: die Farben folgen dem Gerät (oder ?theme=dark / ?theme=light) */
-html.embed #thm {
-	display: none;
 }
 html.embed main {
 	padding: 10px 10px 12px;
