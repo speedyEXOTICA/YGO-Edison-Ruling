@@ -38,13 +38,12 @@ before(async () => {
 				/[&"<>]/g,
 				(c) => "&#" + c.charCodeAt(0) + ";",
 			);
-			return res
-				.writeHead(200, { "content-type": TYP[".html"] })
-				.end(
-					'<!doctype html><link rel="icon" href="data:,"><iframe id="f" style="width:380px;height:700px;border:0" src="' +
-						src +
-						'"></iframe>',
-				);
+			return res.writeHead(200, { "content-type": TYP[".html"] }).end(
+				'<!doctype html><link rel="icon" href="data:,"><iframe id="f" style="width:380px;height:700px;border:0" src="' +
+					src +
+					// Nachrichten aus dem Rahmen sammeln (z. B. „schließen“ vom × bei ?close=1)
+					'"></iframe><script>window.got = []; addEventListener("message", (e) => got.push(e.data));</script>',
+			);
 		}
 		const f = normalize(join(ROOT, p.endsWith("/") ? p + "index.html" : p));
 		if (!f.startsWith(ROOT)) return res.writeHead(403).end();
@@ -1700,6 +1699,7 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.equal(z.sprache, false, "Sprachwahl sichtbar");
 	assert.equal(z.hellDunkel, false);
 	assert.equal(await f.evaluate(() => window.ED_UI.g), "both");
+	assert.equal(await f.evaluate(() => !!document.getElementById("embX")), false, "× ohne ?close=1");
 	assert.equal(
 		await f.evaluate(() => [...document.querySelectorAll("#list h2")].filter((h) => h.offsetParent).length),
 		0,
@@ -1740,11 +1740,39 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	z = await zustand(f);
 	assert.equal(z.teile[0], true, "Namenszeile fehlt bei mehreren Karten");
 	assert.deepEqual([z.ort[0], z.sprache, z.hellDunkel], [false, false, false], "Kopf bei mehreren Karten sichtbar");
-	// 3. Regelthema und FAQ-Thema öffnen die ganze Seite in einem neuen Tab, der Rahmen bleibt bei der Karte
+	// 2b. ?close=1 (Duellseite ohne eigene Kopfzeile): × rechts in der Zeile der Sprungknöpfe, bleibt beim Scrollen oben;
+	// Antippen und Esc schicken der Duellseite „schließen“
+	const fx = await rahmen(BASE + "?close=1&q=Gladiator%20Beast%20Equeste");
+	const xLage = () =>
+		fx.evaluate(() => {
+			const x = document.getElementById("embX").getBoundingClientRect(),
+				j = document.querySelector("#list .ctools .jmp").getBoundingClientRect(),
+				c = document.querySelector("#list .ctools").getBoundingClientRect(),
+				s = document.querySelector("#list .sec").getBoundingClientRect();
+			return {
+				zeile: Math.abs(x.top + x.height / 2 - (j.top + j.height / 2)) <= 2,
+				rechts: innerWidth - x.right <= 12 && x.left > j.right,
+				oben: Math.round(c.top),
+				frei: s.top >= c.bottom - 1 || scrollY > 0,
+			};
+		});
+	assert.deepEqual(await xLage(), { zeile: true, rechts: true, oben: 0, frei: true });
+	await fx.evaluate(() => window.scrollTo(0, 900));
+	await fx.waitForFunction(() => scrollY > 800);
+	assert.deepEqual(await xLage(), { zeile: true, rechts: true, oben: 0, frei: true }, "× nach dem Scrollen weg");
+	await fx.click("#embX");
+	await fx.press("body", "Escape");
+	await pg.waitForFunction(() => window.got.length >= 2);
+	assert.deepEqual(
+		(await pg.evaluate(() => window.got)).map((d) => d && d.type),
+		["EDISON_RULING_CLOSE", "EDISON_RULING_CLOSE"],
+	);
 	await pg.evaluate(() =>
 		document.getElementById("f").contentWindow.postMessage({ type: "EDISON_RULING_QUERY", query: "Sangan" }, "*"),
 	);
-	await f.waitForSelector("#list details[open] a.rl");
+	await fx.waitForSelector("#list details[open] a.rl");
+	f = fx;
+	// 3. Regelthema und FAQ-Thema öffnen die ganze Seite in einem neuen Tab, der Rahmen bleibt bei der Karte
 	const [p1] = await Promise.all([ctx.waitForEvent("page"), f.click("#list details[open] a.rl")]);
 	assert.match(p1.url(), /^http:\/\/127\.0\.0\.1:\d+\/#rules\/[\w-]+$/);
 	await p1.close();

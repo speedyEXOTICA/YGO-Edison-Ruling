@@ -35,7 +35,12 @@
 					h = location.hash.slice(1);
 				}
 				const karte = E.q || (h && !/^(rules|faq)/.test(h) ? h : "");
-				if (E.ok && karte) document.documentElement.classList.add("embed");
+				// ?close=1: die einbettende Seite blendet ihre eigene Kopfzeile aus, die Seite zeigt dann selbst ein × (siehe #embX)
+				E.x = /^(1|true)$/.test(p.get("close") || "");
+				if (E.ok && karte) {
+					document.documentElement.classList.add("embed");
+					if (E.x) document.documentElement.classList.add("mitX");
+				}
 				// Nachrichten der einbettenden Seite: {type: "EDISON_RULING_QUERY", query: "Kartenname"} öffnet diese Karte.
 				// Kommt sie vor dem Laden der Daten, merkt die Seite sie sich (E.pend) und öffnet sie danach.
 				window.addEventListener("message", (ev) => {
@@ -753,6 +758,29 @@
 						document.querySelectorAll("[data-ph-s]").forEach((el) => ro.observe(el));
 					} else addEventListener("resize", all);
 				}
+			})();
+			/* Eingebettet mit ?close=1 (die Duellseite blendet ihre Kopfzeile mit Name und × aus): eigenes × oben rechts in der
+				Zeile von „Zu:“ und den Sprungknöpfen. Antippen oder Esc schickt der einbettenden Seite
+				{type: "EDISON_RULING_CLOSE"}; schließen muss sie ihr Fenster selbst. */
+			(function () {
+				const E = window.ED_EMB;
+				if (!E || !E.ok || !E.x) return;
+				const zu = () => {
+					try {
+						window.parent.postMessage({ type: "EDISON_RULING_CLOSE" }, "*");
+					} catch (e) {}
+				};
+				const b = document.createElement("button");
+				b.type = "button";
+				b.id = "embX";
+				b.textContent = "✕";
+				b.title = window.ED_UI ? ED_UI.T("Schließen", "Close") : "Schließen";
+				b.setAttribute("aria-label", b.title);
+				b.addEventListener("click", zu);
+				document.body.append(b);
+				document.addEventListener("keydown", (e) => {
+					if (e.key === "Escape" && !e.defaultPrevented && document.documentElement.classList.contains("mitX")) zu();
+				});
 			})();
 		</script>
 		<script>
@@ -4356,7 +4384,10 @@
 				search();
 				// Karte auf Zuruf der einbettenden Seite (postMessage, siehe <head>): wie ein Kartenlink, ohne neuen Verlaufseintrag
 				EMB.open = (n) => {
-					if (EMB.ok) document.documentElement.classList.add("embed");
+					if (EMB.ok) {
+						document.documentElement.classList.add("embed");
+						if (EMB.x) document.documentElement.classList.add("mitX");
+					}
 					setView("cards");
 					topicFit(n);
 					q.value = n;
