@@ -121,13 +121,13 @@ def seite(c, s, url):
 <meta property="og:title" content="{e(titel)}">
 <meta property="og:description" content="{e(beschreibung(c))}">
 <meta property="og:url" content="{e(url)}">
-<meta property="og:image" content="{e(s)}data/img/preview.png">
+<meta property="og:image" content="{e(s)}data/img/preview-klein.png">
 <meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="256">
+<meta property="og:image:height" content="256">
 <meta property="og:locale" content="de_DE">
 <meta property="og:locale:alternate" content="en_US">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="../../data/img/favicon.svg" type="image/svg+xml">
 <meta http-equiv="refresh" content="0; url={e(ziel)}">
 <script>location.replace({js});</script>

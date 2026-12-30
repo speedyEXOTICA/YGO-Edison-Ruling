@@ -107,7 +107,8 @@ data/
     icon-192.png            App-Symbol
     icon-512.png            App-Symbol
     icon-maskable-512.png   App-Symbol Android (randlos)
-    preview.png             Vorschaubild beim Teilen (1200×630)
+    preview-klein.png       Vorschaubild beim Teilen (256×256, kleine Vorschau)
+    preview.png             Großes Vorschaubild (1200×630), für GitHub „Social preview“
   pdf/                      Konami-Dokumente, verlinkt bei „Time Rule“ und „Originaldokumente“
     KDE_YuGiOh_Policy1-0_EN.pdf  Turnierregeln 02/2010, Original (Englisch)
     KDE_YuGiOh_Policy1-0_DE.pdf  Deutsche Übersetzung
@@ -360,7 +361,8 @@ data/
     icon-192.png            App icon
     icon-512.png            App icon
     icon-maskable-512.png   App icon Android (full bleed)
-    preview.png             Share preview image (1200×630)
+    preview-klein.png       Share preview image (256×256, small preview)
+    preview.png             Large preview image (1200×630), for GitHub “Social preview”
   pdf/                      Konami documents, linked from “Time Rule” and “Original Documents”
     KDE_YuGiOh_Policy1-0_EN.pdf  Tournament policy 02/2010, original (English)
     KDE_YuGiOh_Policy1-0_DE.pdf  German translation

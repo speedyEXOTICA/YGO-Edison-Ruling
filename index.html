@@ -21,7 +21,8 @@
 				document.querySelectorAll('meta[name="theme-color"]').forEach((m) => (m.content = c));
 			})();
 		</script>
-		<!-- Vorschau beim Teilen (WhatsApp, Discord, Telegram ...). Bild und Adresse muessen vollstaendige https-Adressen sein. -->
+		<!-- Vorschau beim Teilen (WhatsApp, Discord, Telegram ...). Bild und Adresse muessen vollstaendige https-Adressen sein.
+			Kleines quadratisches Bild (unter 300 px breit) + twitter:card "summary" = kleine Vorschau mit Symbol statt grossem Banner. -->
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content="YGO Edison Rulings" />
 		<meta property="og:title" content="Edison-Format – Individual Card Rulings (DE/EN)" />
@@ -30,17 +31,17 @@
 			content="Alle Yu-Gi-Oh! Individual Card Rulings des Edison-Formats auf Deutsch und Englisch, mit Live-Suche nach Kartenname oder Passcode, FAQs und Regeln."
 		/>
 		<meta property="og:url" content="https://rulings.speedy-tools.info/" />
-		<meta property="og:image" content="https://rulings.speedy-tools.info/data/img/preview.png" />
+		<meta property="og:image" content="https://rulings.speedy-tools.info/data/img/preview-klein.png" />
 		<meta property="og:image:type" content="image/png" />
-		<meta property="og:image:width" content="1200" />
-		<meta property="og:image:height" content="630" />
+		<meta property="og:image:width" content="256" />
+		<meta property="og:image:height" content="256" />
 		<meta
 			property="og:image:alt"
 			content="Edison-Format – Individual Card Rulings, alle Rulings auf Deutsch und Englisch"
 		/>
 		<meta property="og:locale" content="de_DE" />
 		<meta property="og:locale:alternate" content="en_US" />
-		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:card" content="summary" />
 		<!-- Symbole (Browser-Tab, Handy-Startbildschirm) und App (manifest.webmanifest + sw.js neben index.html) -->
 		<link rel="icon" href="data/img/favicon-32.png" sizes="32x32" type="image/png" />
 		<link rel="icon" href="data/img/favicon.svg" type="image/svg+xml" />
