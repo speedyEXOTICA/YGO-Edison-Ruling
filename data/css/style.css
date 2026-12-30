@@ -2941,6 +2941,10 @@ html.embed .sec > .nt span {
 html.embed .sec h2 {
 	margin: 8px 0 3px;
 }
+/* Überschrift „Karten-Rulings“ entfällt (im Fenster ist alles Rulings); Errata und Damage Step behalten ihre */
+html.embed .sec h2.kr {
+	display: none;
+}
 html.embed .body .lang {
 	margin: 6px 0 2px;
 }

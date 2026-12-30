@@ -1698,6 +1698,11 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.deepEqual(z.teile, [false, true, false]);
 	// kompakt: Sprachwahl und Hell/Dunkel rechts in der Zeile der Sprungknöpfe, kein Kopf, kein Kartentext
 	assert.deepEqual(z.ort, [true, false, false]);
+	assert.equal(
+		await f.evaluate(() => [...document.querySelectorAll("#list h2")].filter((h) => h.offsetParent).length),
+		0,
+		"Überschrift wie „Karten-Rulings“ sichtbar",
+	);
 	await f.click('#glang button[data-g="en"]');
 	await f.waitForFunction(() => window.ED_UI.g === "en");
 	assert.deepEqual((await zustand(f)).ort, [true, false, false]);

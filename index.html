@@ -1605,7 +1605,7 @@
 									: '<p class="none">' +
 										T("Kein Edison-Accurate PSCT für diese Karte.", "No Edison-Accurate PSCT for this card.") +
 										"</p>")) +
-						"<h2>" +
+						'<h2 class="kr">' +
 						(ED.g === "de" ? "Karten-Rulings" : "Card Rulings") +
 						"</h2>" +
 						(c.nr
@@ -2001,7 +2001,7 @@
 							both(fixLinks(c.er), fixLinks(c.erDe), true);
 					if (c.r)
 						h +=
-							"<h2>" +
+							'<h2 class="kr">' +
 							(ED.g === "de" ? "Karten-Rulings" : "Card Rulings") +
 							"</h2>" +
 							both(bx(fixLinks(c.r)), bx(fixLinks(c.rDe)), false) +
