@@ -49,14 +49,16 @@
 			})();
 			/* Hell/Dunkel: die gemerkte Wahl (Schalter ◐ im Kopf, localStorage "edTheme") vor dem ersten Zeichnen setzen,
 				sonst blitzt kurz die andere Farbe auf. Ohne Wahl gilt die Einstellung des Geräts. ?theme=dark oder ?theme=light
-				in der Adresse geht vor (z. B. passend zur einbettenden Seite) und wird nicht gemerkt. */
+				in der Adresse geht vor (z. B. passend zur einbettenden Seite) und wird nicht gemerkt. Eingebettet (ohne Schalter)
+				zählt nur ?theme= oder das Gerät, nicht die gemerkte Wahl. */
 			(function () {
 				let t = "";
 				try {
 					t = new URLSearchParams(location.search).get("theme") || "";
 				} catch (e) {}
 				try {
-					if (t !== "light" && t !== "dark") t = localStorage.getItem("edTheme") || "";
+					if (t !== "light" && t !== "dark" && !document.documentElement.classList.contains("embed"))
+						t = localStorage.getItem("edTheme") || "";
 				} catch (e) {}
 				if (t !== "light" && t !== "dark") return;
 				document.documentElement.dataset.theme = t;
@@ -578,8 +580,9 @@
 		<script>
 			(function () {
 				let g = "both";
+				// eingebettet gibt es keine Sprachwahl: dort zählt nur ?lang= (sonst beide Sprachen), nicht die gemerkte Wahl
 				try {
-					g = localStorage.getItem("edGL") || "both";
+					if (!document.documentElement.classList.contains("embed")) g = localStorage.getItem("edGL") || "both";
 				} catch (e) {}
 				// ?lang=de, ?lang=en oder ?lang=both in der Adresse geht vor (z. B. Sprache der einbettenden Seite), nicht gemerkt
 				try {
@@ -1570,17 +1573,20 @@
 								) +
 								"</span>") +
 						"</div>" +
-						"<h2>Edison-Accurate PSCT</h2>" +
-						(c.np
-							? both(
-									'<pre class="ps">' + mkWrap(esc(circ(ws1(c.np)))) + "</pre>",
-									c.npDe ? '<pre class="ps">' + mkWrap(esc(circ(ws1(c.npDe)))) + "</pre>" : "",
-									false,
-								) + mkLeg(mkVis(c.np, c.npDe), sn)
-							: '<p class="none">' +
-								T("Kein Edison-Accurate PSCT für diese Karte.", "No Edison-Accurate PSCT for this card.") +
-								"</p>") +
-						"<h2>" +
+						// eingebettet ohne PSCT (Kartentext, zeigt die einbettende Seite selbst)
+						(document.documentElement.classList.contains("embed")
+							? ""
+							: "<h2>Edison-Accurate PSCT</h2>" +
+								(c.np
+									? both(
+											'<pre class="ps">' + mkWrap(esc(circ(ws1(c.np)))) + "</pre>",
+											c.npDe ? '<pre class="ps">' + mkWrap(esc(circ(ws1(c.npDe)))) + "</pre>" : "",
+											false,
+										) + mkLeg(mkVis(c.np, c.npDe), sn)
+									: '<p class="none">' +
+										T("Kein Edison-Accurate PSCT für diese Karte.", "No Edison-Accurate PSCT for this card.") +
+										"</p>")) +
+						'<h2 class="kr">' +
 						(ED.g === "de" ? "Karten-Rulings" : "Card Rulings") +
 						"</h2>" +
 						(c.nr
@@ -1938,7 +1944,9 @@
 						" " +
 						comL.map((u) => '<a href="' + u + '" target="_blank" rel="noopener">' + u + "</a>").join(" · ") +
 						"</div>";
-					if (!c.g && (c.x || c.ct || c.ctDe)) {
+					// eingebettet (z. B. Duellseite) ohne Kartentext und Text vor der Errata: den zeigt die einbettende Seite selbst
+					const emb = document.documentElement.classList.contains("embed");
+					if (!emb && !c.g && (c.x || c.ct || c.ctDe)) {
 						h += "<h2>" + (ED.g === "de" ? "Kartentext" : "Card Text") + "</h2>";
 						const tde = numDe(c.ct, numFix(c), c.dn);
 						h +=
@@ -1950,7 +1958,7 @@
 									)
 								: '<pre class="ps">' + mkWrap(esc(eff(circ(tde)))) + "</pre>") + mkLeg(mkVis(c.ct, tde), sc);
 					}
-					if (c.pe)
+					if (c.pe && !emb)
 						h +=
 							'<details class="pe"><summary>' +
 							T("Gedruckter Text vor der Errata", "Printed text before errata") +
@@ -1974,7 +1982,7 @@
 							both(fixLinks(c.er), fixLinks(c.erDe), true);
 					if (c.r)
 						h +=
-							"<h2>" +
+							'<h2 class="kr">' +
 							(ED.g === "de" ? "Karten-Rulings" : "Card Rulings") +
 							"</h2>" +
 							both(bx(fixLinks(c.r)), bx(fixLinks(c.rDe)), false) +
@@ -2207,6 +2215,8 @@
 					list.innerHTML = "";
 					shown = 0;
 					page();
+					// genau eine Karte: eingebettet ohne Namenszeile und Infozeile (CSS html.embed #list.ein)
+					list.classList.toggle("ein", res.length === 1);
 					if (!res.length) {
 						const b = [];
 						const k = (x, de, en) => '<button type="button" data-x="' + x + '">' + T(de, en) + "</button>";
@@ -2796,7 +2806,10 @@
 					if (s.length < 2) return "";
 					return (
 						'<div class="ctools"><span class="jmp"><span>' +
-						T("Springen zu:", "Jump to:") +
+						// eingebettet (Fenster der Duellseite) kürzer: „Zu:“
+						(document.documentElement.classList.contains("embed")
+							? T("Zu:", "Go to:")
+							: T("Springen zu:", "Jump to:")) +
 						"</span>" +
 						s.map(([k, l]) => '<button type="button" data-j="' + k + '">' + l + "</button>").join("") +
 						"</span></div>"

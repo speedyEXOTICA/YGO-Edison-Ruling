@@ -2825,24 +2825,93 @@ details.pe > .src {
 	}
 }
 /* Eingebettet (Klasse "embed" am <html>, gesetzt im <head> von index.html: ?embed=1 oder in einem fremden Rahmen mit
-   Kartenname): nur die Karte. Vom Kopf bleiben Sprachwahl und Hell/Dunkel-Schalter in einer schmalen Zeile, nicht fest oben.
-   Titel, Reiter, Suche, Filter & Ansicht, Deckliste und Fusszeile sind ausgeblendet. */
-html.embed header {
-	position: static;
-	border-bottom: 0;
-	padding: 8px 12px 0;
-}
-html.embed h1,
-html.embed #tabs > button[data-v],
-html.embed #cardsBar,
-html.embed #deckBox,
+   Kartenname): nur die Karte. Der ganze Kopf (Titel, Reiter, Suche, Filter & Ansicht, Deckliste, Sprachwahl,
+   Hell/Dunkel) und die Fusszeile sind ausgeblendet: Sprache und Farben gibt die einbettende Seite mit ?lang= und
+   ?theme= vor (sonst beide Sprachen und die Farben des Geräts). */
+html.embed header,
 html.embed footer {
 	display: none !important;
 }
-html.embed #tabs {
-	margin: 0;
-	justify-content: flex-end;
-}
 html.embed main {
 	padding: 8px 12px 16px;
+}
+/* Eingebettet mit genau einer (aufgeklappten) Karte: gleich „Springen zu“ und die Rulings. Die Namenszeile mit den
+   Schildern und die Infozeile (Kartenart, Werte, Set, Passcode) zeigt die einbettende Seite selbst; kein Kasten um die Karte. */
+html.embed #list.ein > details[open] > summary,
+html.embed #list.ein > details[open] > .body > .meta {
+	display: none;
+}
+html.embed #list.ein > details[open] {
+	border: 0;
+	border-radius: 0;
+	background: none;
+	margin: 0;
+}
+html.embed #list.ein > details[open] > .body {
+	border-top: 0;
+	padding: 0;
+}
+html.embed #list.ein > details[open] > .body > .ctools {
+	margin-top: 0;
+}
+/* Eingebettet kompakt und gerade: oben nur „Zu:“ und die Sprungknöpfe mit kurzen Texten (.com, .net, ygoretro), Abschnittstitel
+   und Quelle in je einer Zeile, Rulings ohne eigenen Kasten im Abschnitt, weniger Abstände */
+html.embed #list.ein > details[open] > .body > .ctools {
+	gap: 6px;
+	margin: 0 0 8px;
+}
+html.embed .ctools .lg {
+	display: none;
+}
+html.embed .ctools .jmp,
+html.embed .ctools .jmp button {
+	font-size: 11px;
+}
+html.embed .ctools .jmp button {
+	padding: 3px 7px;
+}
+html.embed main {
+	padding: 10px 10px 12px;
+}
+html.embed .sec {
+	padding: 8px 10px 10px;
+	margin: 0 0 8px;
+}
+html.embed .net {
+	margin-top: 0 !important;
+}
+html.embed .sec > .nt,
+html.embed .sec > .src {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	word-break: normal;
+}
+html.embed .sec > .src {
+	margin: 0 0 4px;
+}
+html.embed .sec > .nt span {
+	font-size: 12px;
+}
+html.embed .sec h2 {
+	margin: 8px 0 3px;
+}
+/* Überschrift „Karten-Rulings“ entfällt (im Fenster ist alles Rulings); Errata und Damage Step behalten ihre */
+html.embed .sec h2.kr {
+	display: none;
+}
+html.embed .body .lang {
+	margin: 6px 0 2px;
+}
+html.embed .sec .bx {
+	background: none;
+	border: 0;
+	border-radius: 0;
+	padding: 0;
+}
+html.embed .body ul {
+	padding-left: 16px;
+}
+html.embed .bx ul {
+	padding-left: 15px;
 }

@@ -1672,6 +1672,16 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 				karten: [...document.querySelectorAll("#list > details")].map((d) => d.querySelector("summary").textContent),
 				offen: document.querySelectorAll("#list > details[open]").length,
 				mark: document.querySelectorAll("#list > details > summary mark").length,
+				// Kopf sichtbar, Kartentext/PSCT/Text vor der Errata da
+				ort: [
+					!!document.querySelector("header").offsetParent,
+					[...document.querySelectorAll("#list h2")].some((h) => /Kartentext|Card Text|PSCT/.test(h.textContent)),
+				],
+				hellDunkel: !!document.getElementById("thm").offsetParent,
+				// sichtbar in der (ersten) Karte: Namenszeile, Springen zu, Infozeile
+				teile: ["summary", ".body > .ctools", ".body > .meta"].map(
+					(s) => !!document.querySelector("#list > details > " + s)?.offsetParent,
+				),
 			};
 		});
 	// 1. ?q=Name im fremden Rahmen: nur diese Karte, gleich aufgeklappt, ohne Titel, Reiter, Suche, Filter, Fusszeile
@@ -1679,12 +1689,31 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	let z = await zustand(f);
 	assert.equal(z.embed, true);
 	assert.equal(z.kopfWeg, true, "Kopf, Suche, Filter oder Fusszeile sichtbar");
-	assert.equal(z.sprache, true, "Sprachwahl fehlt");
 	assert.equal(z.karten.length, 1);
 	assert.match(z.karten[0], /^Gladiator Beast Equeste/);
 	assert.equal(z.offen, 1);
 	assert.equal(z.mark, 0, "Markierung im Namen");
-	assert.equal(await f.evaluate(() => getComputedStyle(document.querySelector("header")).position), "static");
+	// gleich die Rulings: ohne Namenszeile und Infozeile (zeigt die Duellseite selbst); statt „Springen zu“ kurz „Zu:“ vor den Knöpfen
+	assert.deepEqual(z.teile, [false, true, false]);
+	// kompakt: gar kein Kopf (auch keine Sprachwahl und kein Hell/Dunkel, das gibt die Duellseite vor), kein Kartentext
+	assert.deepEqual(z.ort, [false, false]);
+	assert.equal(z.sprache, false, "Sprachwahl sichtbar");
+	assert.equal(z.hellDunkel, false);
+	assert.equal(await f.evaluate(() => window.ED_UI.g), "both");
+	assert.equal(
+		await f.evaluate(() => [...document.querySelectorAll("#list h2")].filter((h) => h.offsetParent).length),
+		0,
+		"Überschrift wie „Karten-Rulings“ sichtbar",
+	);
+	assert.deepEqual(
+		await f.evaluate(() => [
+			!!document.querySelector("#list > details .jmp > span").offsetParent &&
+				document.querySelector("#list > details .jmp > span").textContent,
+			document.querySelectorAll("#list > details .jmp > button").length,
+			!!document.querySelector("#list > details .jmp > button").offsetParent,
+		]),
+		["Zu:", 4, true],
+	);
 	// 2. Nachricht der Duellseite: andere Karte; genauer Name zeigt nur diese (nicht Dark Magician Girl), kein neuer Verlaufseintrag
 	const lang0 = await f.evaluate(() => history.length);
 	await pg.evaluate(() =>
@@ -1700,6 +1729,17 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.equal(z.offen, 1);
 	assert.equal(await f.evaluate(() => history.length), lang0);
 	assert.match(f.url(), /#Dark%20Magician$/);
+	assert.deepEqual(z.teile, [false, true, false]);
+	// ohne genauen Treffer mehrere Karten: dann mit Namenszeile (zum Aufklappen)
+	await pg.evaluate(() =>
+		document
+			.getElementById("f")
+			.contentWindow.postMessage({ type: "EDISON_RULING_QUERY", query: "Gladiator Beast" }, "*"),
+	);
+	await f.waitForFunction(() => document.querySelectorAll("#list > details").length > 1);
+	z = await zustand(f);
+	assert.equal(z.teile[0], true, "Namenszeile fehlt bei mehreren Karten");
+	assert.deepEqual([z.ort[0], z.sprache, z.hellDunkel], [false, false, false], "Kopf bei mehreren Karten sichtbar");
 	// 3. Regelthema und FAQ-Thema öffnen die ganze Seite in einem neuen Tab, der Rahmen bleibt bei der Karte
 	await pg.evaluate(() =>
 		document.getElementById("f").contentWindow.postMessage({ type: "EDISON_RULING_QUERY", query: "Sangan" }, "*"),
@@ -1727,6 +1767,9 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.equal(z.kopfWeg, false);
 	assert.ok(z.karten.length > 1, "nur " + z.karten.length + " Karte");
 	assert.equal(z.offen, 1);
+	assert.deepEqual(z.teile, [true, true, true]);
+	assert.deepEqual(z.ort, [true, true]);
+	assert.deepEqual([z.sprache, z.hellDunkel], [true, true]);
 	assert.equal(await pg.isVisible("h1"), true);
 	// 6. ?embed=1 ohne Rahmen, Sprache und Farben aus der Adresse (nicht gemerkt); Nachricht vor dem Laden der Daten
 	let los;
@@ -1756,6 +1799,22 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 		]),
 		["en", "dark", null, null],
 	);
+	assert.equal(z.sprache, false);
+	await pg.unroute(/cards-en\.js$/);
+	// 7. eingebettet ohne ?lang= / ?theme=: beide Sprachen und die Farben des Geräts, nicht die gemerkte Wahl der
+	// normalen Seite (die gilt dort weiter)
+	await pg.evaluate(() => {
+		localStorage.setItem("edGL", "de");
+		localStorage.setItem("edTheme", "light");
+	});
+	const wahl = () => pg.evaluate(() => [window.ED_UI.g, document.documentElement.dataset.theme || ""]);
+	await pg.goto(BASE + "?embed=1&q=Sangan");
+	await bereit(pg);
+	assert.deepEqual(await wahl(), ["both", ""]);
+	await pg.goto(BASE + "?q=Sangan");
+	await bereit(pg);
+	assert.deepEqual(await wahl(), ["de", "light"]);
+	await pg.evaluate(() => localStorage.clear());
 	// Chrome meldet das blockierte autofocus des (ausgeblendeten) Suchfelds im fremden Rahmen als Fehler: kein Skriptfehler
 	assert.deepEqual(
 		fehler.filter((x) => !/Blocked autofocusing/.test(x)),
