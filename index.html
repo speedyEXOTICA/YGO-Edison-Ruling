@@ -1274,6 +1274,27 @@
 					t = t || "";
 					return /Spell/.test(t) ? "s" : /Trap/.test(t) ? "t" : /Gruppe/.test(t) || !t ? "g" : "";
 				}
+				// Eingebettet mit genau einer Karte: Sprachwahl und Hell/Dunkel rechts in die Zeile der Sprungknöpfe (spart eine
+				// Zeile), der leere Kopf fällt weg. search() holt beide vor jedem Neuaufbau der Liste zurück in den Kopf.
+				const embR = document.createElement("span"); // hält beide zusammen (brechen nur gemeinsam um)
+				embR.className = "embR";
+				function embLang(zurueck) {
+					const gl = $("glang"),
+						th = $("thm"),
+						ct =
+							!zurueck &&
+							document.documentElement.classList.contains("embed") &&
+							list.classList.contains("ein") &&
+							list.querySelector(":scope > details[open] > .body > .ctools");
+					if (ct) {
+						if (gl.parentNode !== embR) embR.append(gl, th);
+						if (embR.parentNode !== ct) ct.append(embR);
+					} else if (gl.parentNode !== $("tabs")) {
+						$("tabs").append(gl, th);
+						embR.remove();
+					}
+					document.querySelector("header").classList.toggle("leer", !!ct);
+				}
 				function render(c, terms) {
 					const d = document.createElement("details");
 					d.className = "c";
@@ -1325,6 +1346,7 @@
 						"</span></summary>";
 					d.addEventListener("toggle", () => {
 						if (d.open && !d.querySelector(".body")) d.appendChild(body(c));
+						embLang();
 					});
 					if (d.open) d.appendChild(body(c));
 					return d;
@@ -1570,16 +1592,19 @@
 								) +
 								"</span>") +
 						"</div>" +
-						"<h2>Edison-Accurate PSCT</h2>" +
-						(c.np
-							? both(
-									'<pre class="ps">' + mkWrap(esc(circ(ws1(c.np)))) + "</pre>",
-									c.npDe ? '<pre class="ps">' + mkWrap(esc(circ(ws1(c.npDe)))) + "</pre>" : "",
-									false,
-								) + mkLeg(mkVis(c.np, c.npDe), sn)
-							: '<p class="none">' +
-								T("Kein Edison-Accurate PSCT für diese Karte.", "No Edison-Accurate PSCT for this card.") +
-								"</p>") +
+						// eingebettet ohne PSCT (Kartentext, zeigt die einbettende Seite selbst)
+						(document.documentElement.classList.contains("embed")
+							? ""
+							: "<h2>Edison-Accurate PSCT</h2>" +
+								(c.np
+									? both(
+											'<pre class="ps">' + mkWrap(esc(circ(ws1(c.np)))) + "</pre>",
+											c.npDe ? '<pre class="ps">' + mkWrap(esc(circ(ws1(c.npDe)))) + "</pre>" : "",
+											false,
+										) + mkLeg(mkVis(c.np, c.npDe), sn)
+									: '<p class="none">' +
+										T("Kein Edison-Accurate PSCT für diese Karte.", "No Edison-Accurate PSCT for this card.") +
+										"</p>")) +
 						"<h2>" +
 						(ED.g === "de" ? "Karten-Rulings" : "Card Rulings") +
 						"</h2>" +
@@ -1938,7 +1963,9 @@
 						" " +
 						comL.map((u) => '<a href="' + u + '" target="_blank" rel="noopener">' + u + "</a>").join(" · ") +
 						"</div>";
-					if (!c.g && (c.x || c.ct || c.ctDe)) {
+					// eingebettet (z. B. Duellseite) ohne Kartentext und Text vor der Errata: den zeigt die einbettende Seite selbst
+					const emb = document.documentElement.classList.contains("embed");
+					if (!emb && !c.g && (c.x || c.ct || c.ctDe)) {
 						h += "<h2>" + (ED.g === "de" ? "Kartentext" : "Card Text") + "</h2>";
 						const tde = numDe(c.ct, numFix(c), c.dn);
 						h +=
@@ -1950,7 +1977,7 @@
 									)
 								: '<pre class="ps">' + mkWrap(esc(eff(circ(tde)))) + "</pre>") + mkLeg(mkVis(c.ct, tde), sc);
 					}
-					if (c.pe)
+					if (c.pe && !emb)
 						h +=
 							'<details class="pe"><summary>' +
 							T("Gedruckter Text vor der Errata", "Printed text before errata") +
@@ -2140,6 +2167,7 @@
 					}
 				}
 				function search() {
+					embLang(true);
 					$("qClear").hidden = !q.value;
 					const raw = ((r) => (/[\p{L}\p{N}]/u.test(r) ? r : ""))(q.value.trim());
 					const nq = norm(raw),
@@ -2209,6 +2237,7 @@
 					page();
 					// genau eine Karte: eingebettet ohne Namenszeile und Infozeile (CSS html.embed #list.ein)
 					list.classList.toggle("ein", res.length === 1);
+					embLang();
 					if (!res.length) {
 						const b = [];
 						const k = (x, de, en) => '<button type="button" data-x="' + x + '">' + T(de, en) + "</button>";

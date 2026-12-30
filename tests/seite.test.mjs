@@ -1673,6 +1673,12 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 				offen: document.querySelectorAll("#list > details[open]").length,
 				mark: document.querySelectorAll("#list > details > summary mark").length,
 				// sichtbar in der (ersten) Karte: Namenszeile, Springen zu, Infozeile
+				// Sprachwahl in der Zeile der Sprungknöpfe, Kopf sichtbar, Kartentext/PSCT/Text vor der Errata da
+				ort: [
+					!!document.getElementById("glang").closest("#list .ctools"),
+					!!document.querySelector("header").offsetParent,
+					[...document.querySelectorAll("#list h2")].some((h) => /Kartentext|Card Text|PSCT/.test(h.textContent)),
+				],
 				teile: ["summary", ".body > .ctools", ".body > .meta"].map(
 					(s) => !!document.querySelector("#list > details > " + s)?.offsetParent,
 				),
@@ -1688,8 +1694,23 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.match(z.karten[0], /^Gladiator Beast Equeste/);
 	assert.equal(z.offen, 1);
 	assert.equal(z.mark, 0, "Markierung im Namen");
-	// gleich die Rulings: ohne Namenszeile und Infozeile (zeigt die Duellseite selbst), „Springen zu“ bleibt
+	// gleich die Rulings: ohne Namenszeile und Infozeile (zeigt die Duellseite selbst); von „Springen zu“ nur die Knöpfe
 	assert.deepEqual(z.teile, [false, true, false]);
+	// kompakt: Sprachwahl und Hell/Dunkel rechts in der Zeile der Sprungknöpfe, kein Kopf, kein Kartentext
+	assert.deepEqual(z.ort, [true, false, false]);
+	await f.click('#glang button[data-g="en"]');
+	await f.waitForFunction(() => window.ED_UI.g === "en");
+	assert.deepEqual((await zustand(f)).ort, [true, false, false]);
+	await f.click('#glang button[data-g="both"]');
+	await f.evaluate(() => localStorage.removeItem("edGL")); // die Wahl im Fenster gilt sonst unten in Schritt 6 mit
+	assert.deepEqual(
+		await f.evaluate(() => [
+			!!document.querySelector("#list > details .jmp > span").offsetParent,
+			document.querySelectorAll("#list > details .jmp > button").length,
+			!!document.querySelector("#list > details .jmp > button").offsetParent,
+		]),
+		[false, 4, true],
+	);
 	assert.equal(await f.evaluate(() => getComputedStyle(document.querySelector("header")).position), "static");
 	// 2. Nachricht der Duellseite: andere Karte; genauer Name zeigt nur diese (nicht Dark Magician Girl), kein neuer Verlaufseintrag
 	const lang0 = await f.evaluate(() => history.length);
@@ -1716,6 +1737,7 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	await f.waitForFunction(() => document.querySelectorAll("#list > details").length > 1);
 	z = await zustand(f);
 	assert.equal(z.teile[0], true, "Namenszeile fehlt bei mehreren Karten");
+	assert.deepEqual(z.ort.slice(0, 2), [false, true], "Sprachwahl nicht zurück im Kopf");
 	// 3. Regelthema und FAQ-Thema öffnen die ganze Seite in einem neuen Tab, der Rahmen bleibt bei der Karte
 	await pg.evaluate(() =>
 		document.getElementById("f").contentWindow.postMessage({ type: "EDISON_RULING_QUERY", query: "Sangan" }, "*"),
@@ -1744,6 +1766,7 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.ok(z.karten.length > 1, "nur " + z.karten.length + " Karte");
 	assert.equal(z.offen, 1);
 	assert.deepEqual(z.teile, [true, true, true]);
+	assert.deepEqual(z.ort, [false, true, true]);
 	assert.equal(await pg.isVisible("h1"), true);
 	// 6. ?embed=1 ohne Rahmen, Sprache und Farben aus der Adresse (nicht gemerkt); Nachricht vor dem Laden der Daten
 	let los;

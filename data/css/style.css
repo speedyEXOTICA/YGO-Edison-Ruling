@@ -2865,3 +2865,94 @@ html.embed #list.ein > details[open] > .body {
 html.embed #list.ein > details[open] > .body > .ctools {
 	margin-top: 0;
 }
+/* ... und von „Springen zu:“ nur die Knöpfe (das Wort davor fällt weg) */
+html.embed #list.ein > details[open] > .body > .ctools .jmp > span:first-child {
+	display: none;
+}
+/* Eingebettet kompakt und gerade: Sprachwahl und Hell/Dunkel stehen rechts in der Zeile der Sprungknöpfe (embLang() in
+   index.html, der leere Kopf fällt weg), kurze Knopftexte (.com, .net, ygoretro), Abschnittstitel und Quelle in je einer
+   Zeile, Rulings ohne eigenen Kasten im Abschnitt, weniger Abstände */
+html.embed header.leer {
+	display: none;
+}
+html.embed #list.ein > details[open] > .body > .ctools {
+	gap: 6px;
+	margin: 0 0 8px;
+}
+html.embed .ctools .lg {
+	display: none;
+}
+html.embed .ctools .jmp button {
+	font-size: 11px;
+	padding: 3px 7px;
+}
+html.embed .ctools .embR {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	margin-left: auto;
+}
+html.embed .ctools .glang button {
+	font-size: 11px;
+	line-height: 1.5;
+	min-height: 0;
+	padding: 5px 7px;
+	border: 0;
+	border-radius: 0;
+}
+html.embed .ctools .thm {
+	flex: none;
+	width: 26px;
+	height: 26px;
+	padding: 0;
+	font: inherit;
+	font-size: 15px;
+	line-height: 1;
+	color: var(--mut);
+	background: var(--card);
+	min-height: 0;
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	cursor: pointer;
+}
+html.embed main {
+	padding: 10px 10px 12px;
+}
+html.embed .sec {
+	padding: 8px 10px 10px;
+	margin: 0 0 8px;
+}
+html.embed .net {
+	margin-top: 0 !important;
+}
+html.embed .sec > .nt,
+html.embed .sec > .src {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	word-break: normal;
+}
+html.embed .sec > .src {
+	margin: 0 0 4px;
+}
+html.embed .sec > .nt span {
+	font-size: 12px;
+}
+html.embed .sec h2 {
+	margin: 8px 0 3px;
+}
+html.embed .body .lang {
+	margin: 6px 0 2px;
+}
+html.embed .sec .bx {
+	background: none;
+	border: 0;
+	border-radius: 0;
+	padding: 0;
+}
+html.embed .body ul {
+	padding-left: 16px;
+}
+html.embed .bx ul {
+	padding-left: 15px;
+}
