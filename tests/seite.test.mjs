@@ -1014,6 +1014,15 @@ test("Vorschauseiten je Karte: gleiche Ordnernamen wie der Knopf Link teilen", a
 	const h = await readFile(join(ziel, "k", "judgment-dragon", "index.html"), "utf-8");
 	assert.match(h, /<meta property="og:title" content="Judgment Dragon \(Urteilsdrache\) – Edison-Format Rulings">/);
 	assert.match(h, /<meta property="og:url" content="https:\/\/rulings\.speedy-tools\.info\/k\/judgment-dragon\/">/);
+	// Kleine Vorschau (kein großer Banner): kleines quadratisches Bild + twitter:card "summary", wie auf der Startseite
+	const klein = (x) => {
+		assert.match(x, /<meta property="og:image" content="https:\/\/rulings\.speedy-tools\.info\/data\/img\/preview-klein\.png"/);
+		assert.match(x, /<meta property="og:image:width" content="256"/);
+		assert.match(x, /<meta property="og:image:height" content="256"/);
+		assert.match(x, /<meta name="twitter:card" content="summary"/);
+	};
+	klein(h);
+	klein(await readFile(join(ROOT, "index.html"), "utf-8"));
 	assert.match(h, /url=\.\.\/\.\.\/#Judgment%20Dragon"/);
 	// Weiterleitung im Browser (über den Testserver, der den Ordner nicht kennt: Seite direkt laden)
 	const s0 = h.indexOf("<script>"),
