@@ -2896,6 +2896,51 @@ html.embed .sec > .nt span {
 html.embed .sec h2 {
 	margin: 8px 0 3px;
 }
+/* Eingebettet mit ?close=1 (Duellseite ohne eigene Kopfzeile): × oben rechts in der Zeile von „Zu:“ und den
+   Sprungknöpfen (#embX, index.html). Die Zeile bleibt beim Scrollen oben stehen, damit das × immer erreichbar ist;
+   die mitlaufenden Abschnittstitel (Handy) halten darunter an. */
+#embX {
+	display: none;
+}
+html.embed.mitX #embX {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: fixed;
+	top: 10px;
+	right: 10px;
+	z-index: 30;
+	width: 30px;
+	height: 28px;
+	min-height: 0;
+	padding: 0;
+	font: inherit;
+	font-size: 14px;
+	line-height: 1;
+	color: var(--fg);
+	background: var(--card);
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	cursor: pointer;
+}
+html.embed.mitX #list.ein > details[open] {
+	overflow: visible;
+}
+html.embed.mitX #list.ein > details[open] > .body > .ctools {
+	position: sticky;
+	top: 0;
+	z-index: 20;
+	min-height: 46px;
+	margin: -10px 0 0;
+	padding: 10px 40px 8px 0;
+	background: var(--bg);
+}
+html.embed.mitX #list.ein .sec > .nt {
+	top: 46px;
+}
+html.embed.mitX #list:not(.ein) {
+	padding-top: 38px;
+}
 /* Überschrift „Karten-Rulings“ entfällt (im Fenster ist alles Rulings); Errata und Damage Step behalten ihre */
 html.embed .sec h2.kr {
 	display: none;
