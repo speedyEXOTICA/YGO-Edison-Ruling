@@ -4,7 +4,7 @@
 
 **Bitte melde Sicherheitslücken nicht öffentlich** (nicht als Issue, in den Discussions oder in einem Pull Request), sondern vertraulich über GitHub:
 
-- auf der Seite [rulings.speedy-tools.info](https://rulings.speedy-tools.info/) ganz unten **Mitmachen auf GitHub** aufklappen und auf **Sicherheitslücke melden (nicht öffentlich)** tippen, oder
+- auf der Seite [rulings.edisonformat.app](https://rulings.edisonformat.app/) ganz unten **Mitmachen auf GitHub** aufklappen und auf **Sicherheitslücke melden (nicht öffentlich)** tippen, oder
 - hier im Repository oben den Reiter **Security** öffnen → **Report a vulnerability**, oder
 - direkt: [Sicherheitslücke privat melden](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new)
 
@@ -35,13 +35,13 @@ Der Betreiber antwortet direkt in der Meldung, prüft sie und behebt die Lücke.
 
 ### Welche Fassung
 
-Nur die aktuelle Fassung auf [rulings.speedy-tools.info](https://rulings.speedy-tools.info/) (Hauptzweig `main`). Die installierte App holt sich neue Fassungen beim nächsten Öffnen selbst.
+Nur die aktuelle Fassung auf [rulings.edisonformat.app](https://rulings.edisonformat.app/) (Hauptzweig `main`). Die installierte App holt sich neue Fassungen beim nächsten Öffnen selbst.
 
 ## English
 
 **Please do not report security vulnerabilities publicly** (not as an issue, in Discussions or in a pull request). Report them privately through GitHub instead:
 
-- on the site [rulings.speedy-tools.info](https://rulings.speedy-tools.info/), expand **Contribute on GitHub** at the very bottom and tap **Report a Vulnerability (private)**, or
+- on the site [rulings.edisonformat.app](https://rulings.edisonformat.app/), expand **Contribute on GitHub** at the very bottom and tap **Report a Vulnerability (private)**, or
 - open the **Security** tab of this repository → **Report a vulnerability**, or
 - directly: [Report a vulnerability privately](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new)
 
@@ -72,4 +72,4 @@ The maintainer replies in the report, checks it and fixes the issue. Details are
 
 ### Supported version
 
-Only the current version on [rulings.speedy-tools.info](https://rulings.speedy-tools.info/) (branch `main`). The installed app fetches new versions by itself the next time it is opened.
+Only the current version on [rulings.edisonformat.app](https://rulings.edisonformat.app/) (branch `main`). The installed app fetches new versions by itself the next time it is opened.

@@ -1,6 +1,6 @@
 """Vorschau je Karte beim Teilen: kleine Weiterleitungsseiten k/<name>/index.html, eine je Karte.
 
-Ein Link wie https://rulings.speedy-tools.info/#Judgment%20Dragon zeigt in WhatsApp, Discord oder Telegram nur die
+Ein Link wie https://rulings.edisonformat.app/#Judgment%20Dragon zeigt in WhatsApp, Discord oder Telegram nur die
 allgemeine Vorschau der Startseite, weil der Teil nach "#" nie beim Server ankommt. Deshalb gibt es je Karte eine
 eigene kleine Seite (z. B. k/judgment-dragon/) mit Titel und Beschreibung der Karte für die Vorschau. Wer den Link
 öffnet, wird sofort zur Karte auf der Startseite weitergeleitet (#Judgment%20Dragon). Der Knopf "Link teilen" in jeder
@@ -38,7 +38,7 @@ BANN_EN = ['Forbidden', 'Limited', 'Semi-Limited', 'Not allowed']
 
 
 # Adresse der veröffentlichten Seite: die eigene Domain aus Settings → Pages → Custom domain (wie SITE in index.html)
-SITE = 'https://rulings.speedy-tools.info/'
+SITE = 'https://rulings.edisonformat.app/'
 
 
 def site():
