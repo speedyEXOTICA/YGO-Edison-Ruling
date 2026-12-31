@@ -161,6 +161,17 @@ jobs:
           fi
           echo "Im Paket: $(find _site -type f | wc -l) Dateien"
 
+      - name: Datendatei je Karte erzeugen
+        if: steps.pruefen.outputs.bereit == 'ja'
+        # _site/data/karte/<kartenname>.js (tools/karten_einzeln.py): Eingebettet, z. B. in der Duel Arena, lädt die Seite
+        # nur diese eine Datei statt aller Karten. Nur im Paket. Fehlen die Dateien, lädt das Fenster alles wie früher.
+        run: |
+          if ! python3 -I -B tools/karten_einzeln.py --ziel _site; then
+            rm -rf _site/data/karte
+            echo "::warning::Datendateien je Karte nicht erzeugt (Grund siehe oben). Die Seite wird trotzdem veröffentlicht; das eingebettete Ruling-Fenster lädt nur langsamer."
+          fi
+          echo "Im Paket: $(find _site -type f | wc -l) Dateien"
+
       - name: Seite packen
         if: steps.pruefen.outputs.bereit == 'ja'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
