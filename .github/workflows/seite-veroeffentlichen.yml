@@ -1,4 +1,4 @@
-# Seite veröffentlichen: stellt den Hauptzweig auf rulings.speedy-tools.info online, aber nur nach bestandener Prüfung.
+# Seite veröffentlichen: stellt den Hauptzweig auf rulings.edisonformat.app online, aber nur nach bestandener Prüfung.
 # Sind die Datendateien in data/js kaputt (z. B. ein fehlendes Komma), wird der Lauf rot, nennt Datei und Zeile und
 # veröffentlicht nichts: Alle Besucher sehen weiter die letzte geprüfte Fassung.
 #

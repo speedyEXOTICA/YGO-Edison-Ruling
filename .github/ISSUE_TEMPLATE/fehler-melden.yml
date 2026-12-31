@@ -16,7 +16,7 @@ body:
 
         Sicherheitslücke gefunden? Bitte nicht hier (Issues sind öffentlich), sondern [privat melden](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new). · Found a security vulnerability? Please do not post it here (issues are public), [report it privately](https://github.com/speedyexotica/YGO-Edison-Ruling/security/advisories/new) instead.
 
-        Seite · Site: https://rulings.speedy-tools.info/
+        Seite · Site: https://rulings.edisonformat.app/
   - type: input
     id: karte
     attributes:
@@ -30,7 +30,7 @@ body:
     attributes:
       label: "Link zur Stelle · Link"
       description: "Wird automatisch eingetragen, sonst gern die Adresse aus der Adresszeile kopieren. · Filled in automatically, otherwise copy the address from the address bar."
-      placeholder: "https://rulings.speedy-tools.info/#Change%20of%20Heart"
+      placeholder: "https://rulings.edisonformat.app/#Change%20of%20Heart"
   - type: dropdown
     id: art
     attributes:

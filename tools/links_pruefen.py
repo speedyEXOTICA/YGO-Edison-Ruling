@@ -49,7 +49,7 @@ BEKANNT_TOT = {
     'www.cogonline.net/forum/threads/strike-ninja-special-summon.38226/': 'Thread gelöscht, kein Archiv',
 }
 # eigene Adressen: nicht abfragen (die Seite prüfen die Tests)
-EIGEN = ('rulings.speedy-tools.info', 'github.com/speedyexotica/')
+EIGEN = ('rulings.edisonformat.app', 'rulings.speedy-tools.info', 'github.com/speedyexotica/')
 
 
 def fundorte():
