@@ -1844,8 +1844,73 @@ test("Eingebettet (z. B. Duellseite): nur die Karte aufgeklappt, ohne Kopf und F
 	assert.deepEqual(await wahl(), ["de", "light"]);
 	await pg.evaluate(() => localStorage.clear());
 	// Chrome meldet das blockierte autofocus des (ausgeblendeten) Suchfelds im fremden Rahmen als Fehler: kein Skriptfehler
+	// (data/karte/ gibt es hier nicht, nur veröffentlicht: Das Fenster lädt dann alle Karten, der 404 gehört dazu)
 	assert.deepEqual(
-		fehler.filter((x) => !/Blocked autofocusing/.test(x)),
+		fehler.filter((x) => !/Blocked autofocusing|Failed to load resource.*404/.test(x)),
+		[],
+	);
+});
+
+test("Eingebettet: nur die Datei der einen Karte laden (tools/karten_einzeln.py), gleiche Anzeige wie mit allen Daten", async (t) => {
+	const tmp = await mkdtemp(join(tmpdir(), "karte-"));
+	t.after(() => rm(tmp, { recursive: true, force: true }));
+	const py = spawnSync("python3", ["-I", "-B", join(ROOT, "tools/karten_einzeln.py"), "--ziel", tmp], { encoding: "utf-8" });
+	assert.equal(py.status, 0, py.stderr);
+	const { pg, fehler } = await seite(t, { breite: 900 });
+	let alle = 0; // Aufrufe der großen Datendateien
+	await pg.route("**/data/js/*.js", (r) => (alle++, r.continue()));
+	const voll = await pg.context().newPage(); // ohne data/karte/: lädt alles
+	await pg.route("**/data/karte/*.js", async (r) => {
+		const f = join(tmp, "data/karte", decodeURIComponent(new URL(r.request().url()).pathname.split("/").pop()));
+		const body = await readFile(f).catch(() => null);
+		await r.fulfill(body ? { body, contentType: TYP[".js"] } : { status: 404, body: "fehlt" });
+	});
+	const karte = async (p, q) => {
+		await p.goto(BASE + "?embed=1&q=" + encodeURIComponent(q));
+		await bereit(p);
+		await p.waitForSelector("#list details[open] .body");
+		return p.evaluate(() => [
+			window.ED_EMB.nur || "",
+			[...document.querySelectorAll("#list > details")]
+				.map((d) => d.outerHTML.replace(/ data-i="\d+"/g, ""))
+				.join("\n"),
+		]);
+	};
+	for (const [q, name] of [
+		["Sangan", "Sangan"],
+		["Royal Oppression", "Royal Oppression"],
+		["Ryko, Lightsworn Hunter", "Ryko, Lightsworn Hunter"],
+		["Mystischer Raum-Taifun", "Mystical Space Typhoon"],
+		["MST", "Mystical Space Typhoon"],
+		["26202165", "Sangan"],
+	]) {
+		alle = 0;
+		const [nur, a] = await karte(pg, q);
+		assert.equal(nur, name, q);
+		assert.equal(alle, 0, q + ": große Datendateien geladen");
+		const [nurV, b] = await karte(voll, q);
+		assert.equal(nurV, "");
+		assert.ok(a === b, q + ": Anzeige anders als mit allen Daten");
+	}
+	// Kartenlink: Fenster lädt die Datei der anderen Karte, Einstellungen in der Adresse bleiben, Zurück führt zurück
+	await pg.goto(BASE + "?embed=1&lang=de&q=Sangan");
+	await pg.waitForSelector("#list details[open] .body");
+	const n = await pg.$$eval("#list a.x", (as) => as.map((a) => a.dataset.n).find((x) => x !== "Sangan"));
+	await pg.click('#list a.x[data-n="' + n + '"] >> nth=0');
+	await pg.waitForFunction((x) => window.ED_EMB && window.ED_EMB.nur === x, n);
+	assert.match(pg.url(), /lang=de/);
+	await pg.goBack();
+	await pg.waitForFunction(() => window.ED_EMB && window.ED_EMB.nur === "Sangan");
+	// Nachricht der Duellseite
+	await bereit(pg);
+	await pg.evaluate(() => window.postMessage({ type: "EDISON_RULING_QUERY", query: "Dark Magician" }, "*"));
+	await pg.waitForFunction(() => window.ED_EMB && window.ED_EMB.nur === "Dark Magician");
+	// kein genauer Name: alle Karten, wie sonst auch
+	await pg.goto(BASE + "?embed=1&q=Gladiator%20Beast");
+	await bereit(pg);
+	assert.ok((await pg.locator("#list > details").count()) > 1);
+	assert.deepEqual(
+		fehler.filter((x) => !/Failed to load resource.*404/.test(x)),
 		[],
 	);
 });

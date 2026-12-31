@@ -41,6 +41,61 @@
 					document.documentElement.classList.add("embed");
 					if (E.x) document.documentElement.classList.add("mitX");
 				}
+				// Schneller Start im Fenster: statt aller Karten nur die Datei dieser einen laden (data/karte/<name>.js, erzeugt beim
+				// Veröffentlichen von tools/karten_einzeln.py). E.laden wird true, wenn sie da ist und passt (E.nur = Kartenname),
+				// sonst false: Dann lädt die Seite alle Daten wie sonst auch. Nicht genau gefunden: Name in _namen.js nachschlagen
+				// (deutscher Name, Kürzel, Passcode).
+				const web = /^https?:$/.test(location.protocol),
+					offen = h ? (/^(rules|faq)/.test(h) ? "" : h) : E.q; // dieselbe Karte, die start() öffnet
+				const holen = (src) =>
+					new Promise((ok) => {
+						const s = document.createElement("script");
+						s.src = src;
+						s.onload = () => ok(true);
+						s.onerror = () => ok(false);
+						document.head.append(s);
+					});
+				const ohneAkz = (x) =>
+					String(x || "")
+						.toLowerCase()
+						.replace(/ß/g, "ss")
+						.normalize("NFKD")
+						.replace(/[\u0300-\u036f]/g, "");
+				const eng = (x) => ohneAkz(x).replace(/[^0-9a-z]/g, "");
+				E.holen = holen;
+				if (E.ok && web && offen && eng(offen) && !/[\u0370-\u04ff\u3040-\u9fff]/.test(offen)) {
+					const datei = async (name) => {
+						window.ED_KARTE = null;
+						return name && (await holen("data/karte/" + name + ".js")) && window.ED_KARTE;
+					};
+					E.laden = (async () => {
+						const k = eng(offen);
+						let w = await datei(
+							ohneAkz(offen)
+								.replace(/[^a-z0-9]+/g, "-")
+								.replace(/^-+|-+$/g, ""),
+						);
+						if (!w || eng(w.en) !== k) {
+							w = null;
+							if (await holen("data/karte/_namen.js")) {
+								const n = window.ED_KNAMEN || {};
+								if (Object.prototype.hasOwnProperty.call(n, k)) w = await datei(n[k]);
+							}
+						}
+						if (!w) return false;
+						for (const v of ["EDCARDS", "EDCARDS_DE", "EDFAQ", "EDFAQ_DE", "EDRULES", "EDRULES_DE"]) window[v] = w[v];
+						E.nur = w.en;
+						return true;
+					})();
+				} else if (web)
+					// alle Karten: die Dateien schon jetzt anfordern (eingebunden werden sie erst weiter unten)
+					for (const f of ["cards-en.js", "cards-de.js"]) {
+						const l = document.createElement("link");
+						l.rel = "preload";
+						l.as = "script";
+						l.href = "data/js/" + f;
+						document.head.append(l);
+					}
 				// Nachrichten der einbettenden Seite: {type: "EDISON_RULING_QUERY", query: "Kartenname"} öffnet diese Karte.
 				// Kommt sie vor dem Laden der Daten, merkt die Seite sie sich (E.pend) und öffnet sie danach.
 				window.addEventListener("message", (ev) => {
@@ -926,8 +981,13 @@
 			})();
 		</script>
 		<!-- Kartendaten sofort, FAQ und Regeln (faq-en.js, faq-de.js) laedt boot() erst nach der Kartenliste nach -->
-		<script src="data/js/cards-en.js"></script>
-		<script src="data/js/cards-de.js"></script>
+		<script>
+			// Eingebettet mit genannter Karte lädt schon der Anfang der Seite nur deren Datei (ED_EMB.laden, siehe <head>)
+			if (!window.ED_EMB || !ED_EMB.laden)
+				document.write(
+					'<script src="data/js/cards-en.js"><\/script>' + '<script src="data/js/cards-de.js"><\/script>',
+				);
+		</script>
 		<script>
 			function start(D) {
 				const C = D.cards;
@@ -2449,8 +2509,23 @@
 					syncFaqTopic(true);
 					if (kfOn() && !C.some((c) => gleich(c) && kfOk(c))) kfReset();
 				}
+				// Im Fenster mit nur einer geladenen Karte (ED_EMB.nur): für eine andere Karte die Seite mit deren Datei neu laden.
+				// neu: mit Verlaufseintrag (Zurück-Taste). false, wenn n die gezeigte Karte ist oder alle Karten geladen sind.
+				function andereKarte(n, neu) {
+					const E = window.ED_EMB || {},
+						c = E.nur && byName.get(tight(E.nur)),
+						t = tight(n);
+					if (!c || [c.en, c.de, ...(c.pc || [])].some((x) => tight(x) === t) || c.abk.includes(t)) return false;
+					const u = new URL(location.href);
+					u.searchParams.delete("card");
+					u.searchParams.set("q", n);
+					u.hash = "";
+					location[neu ? "assign" : "replace"](u.href);
+					return true;
+				}
 				// Karte aus einem Link (Kartenliste, FAQ, Regeln) in der Kartensuche oeffnen
 				function openCard(n) {
+					if (andereKarte(n, true)) return;
 					navPush("#" + encodeURIComponent(n));
 					setView("cards");
 					topicFit(n);
@@ -4384,6 +4459,7 @@
 				search();
 				// Karte auf Zuruf der einbettenden Seite (postMessage, siehe <head>): wie ein Kartenlink, ohne neuen Verlaufseintrag
 				EMB.open = (n) => {
+					if (andereKarte(n, false)) return;
 					if (EMB.ok) {
 						document.documentElement.classList.add("embed");
 						if (EMB.x) document.documentElement.classList.add("mitX");
@@ -4767,7 +4843,12 @@
 			});
 			document.getElementById("lbGo").addEventListener("click", () => tryBoot(true));
 			document.getElementById("lbRe").addEventListener("click", () => location.reload());
-			tryBoot(false);
+			if (window.ED_EMB && ED_EMB.laden)
+				ED_EMB.laden.then(async (ok) => {
+					if (!ok) await Promise.all(NEED.slice(0, 2).map((x) => ED_EMB.holen("data/js/" + x[1])));
+					tryBoot(false);
+				});
+			else tryBoot(false);
 		</script>
 		<script>
 			(function () {
@@ -4888,6 +4969,8 @@
 				Neue Fassung angekommen: unten "Neue Version geladen" mit Knopf zum Neuladen. */
 			(function () {
 				if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
+				// im Fenster mit einer Karte nicht: Er würde im Hintergrund doch wieder alle Daten laden
+				if (window.ED_EMB && ED_EMB.laden) return;
 				let had = !!navigator.serviceWorker.controller; // erste Uebernahme beim Erstbesuch ist kein Update
 				navigator.serviceWorker.addEventListener("controllerchange", () => {
 					if (had) upd();

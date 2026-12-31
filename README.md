@@ -133,6 +133,7 @@ tools/                      Werkzeuge für die Daten (nicht für die Seite)
   kartenwerte.py            Attribut, Typ, Stufe, ATK/DEF eintragen
   zielt.py                  „zielt / zielt nicht“ eintragen
   vorschau_seiten.py        Vorschauseiten je Karte (k/) erzeugen, nur beim Veröffentlichen
+  karten_einzeln.py         Datendatei je Karte (data/karte/) für das eingebettete Fenster, nur beim Veröffentlichen
   texte_pruefen.py          Wiederkehrende Schreibfehler suchen
   links_pruefen.py          Tote Links suchen
 tests/
@@ -221,6 +222,7 @@ Diese Einstellungen braucht die Seite; alle sind eingeschaltet (Stand 23.12.2026
   - `python3 -I tools/kartenwerte.py`: Attribut, Typ, Stufe, ATK/DEF neu von YGOPRODeck holen (`--quelle ORDNER` nimmt eine gespeicherte `cardinfo.json`)
   - `python3 -I tools/zielt.py`: „zielt / zielt nicht“ neu von edisonrulings.org holen (`--quelle DATEI` nimmt eine gespeicherte `cards.json`; meldet Hinweise ohne deutsche Fassung)
   - `python3 -I tools/vorschau_seiten.py`: Vorschauseiten je Karte nach `k/` schreiben (`--pruefen` nur probeweise; macht sonst die Action)
+  - `python3 -I tools/karten_einzeln.py`: Datendatei je Karte nach `data/karte/` schreiben, damit das eingebettete Fenster nur eine Karte lädt (`--pruefen` nur probeweise; macht sonst die Action)
   - `python3 -I tools/texte_pruefen.py`: deutsche Texte auf wiederkehrende Schreibfehler prüfen (gewollte Stellen in `ERLAUBT` im Skript)
   - `python3 -I tools/links_pruefen.py`: alle Links prüfen (dauert etwa 10 Minuten; `--nur HOST` nur eine Seite)
   - **Windows:** statt `python3` den Befehl `py` nehmen (z. B. `py -I tools/daten.py`). `seite_aktualisieren.py` braucht dort einmal `py -m pip install tzdata`, weil Windows keine Zeitzonendaten mitbringt (sonst Fehler `ZoneInfoNotFoundError`). Nach einem Git-Klon mit Windows-Zeilenenden (CRLF) meldet `--pruefen` eine andere `VERSION`; das ist harmlos, die Action rechnet auf GitHub selbst.
@@ -388,6 +390,7 @@ tools/                      Data tools (not used by the page)
   kartenwerte.py            Add attribute, type, level, ATK/DEF
   zielt.py                  Add “targets / does not target”
   vorschau_seiten.py        Build preview pages per card (k/), only when publishing
+  karten_einzeln.py         Data file per card (data/karte/) for the embedded window, only when publishing
   texte_pruefen.py          Look for recurring typos
   links_pruefen.py          Look for dead links
 tests/
@@ -463,6 +466,7 @@ The site needs these settings; all of them are switched on (as of 2026-12-23). O
   - `tools/kartenwerte.py`: fetch attribute, type, level, ATK/DEF again from YGOPRODeck (`--quelle FOLDER` uses a saved `cardinfo.json`)
   - `tools/zielt.py`: fetch “targets / does not target” again from edisonrulings.org (`--quelle FILE` uses a saved `cards.json`; reports notes without a German version)
   - `tools/vorschau_seiten.py`: write the preview pages per card to `k/` (`--pruefen` trial only; otherwise the action does it)
+  - `tools/karten_einzeln.py`: write one data file per card to `data/karte/` so the embedded window loads a single card (`--pruefen` trial only; otherwise the action does it)
   - `tools/texte_pruefen.py`: check the German texts for recurring typos (intended spots in `ERLAUBT` in the script)
   - `tools/links_pruefen.py`: check all links (takes about 10 minutes; `--nur HOST` one site only)
   - **Windows:** use `py` instead of `python3` (e.g. `py -I tools/daten.py`). `seite_aktualisieren.py` needs `py -m pip install tzdata` once, because Windows has no time zone data (otherwise `ZoneInfoNotFoundError`). After a Git clone with Windows line endings (CRLF), `--pruefen` reports a different `VERSION`; that is harmless, the action computes it on GitHub.
